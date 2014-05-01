@@ -6,7 +6,7 @@
 
   **deed of supervision** has the meaning given in section 5 of the Retirement Villages Act 2003 and includes every instrument that amends the deed of supervision
 
-  **deposit taker** has the meaning given in section 157C of the Reserve Bank of New Zealand Act 1989
+  **deposit taker** means an NBDT as defined in section 5 of the Non-bank Deposit Takers Act 2013
 
   **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
@@ -34,7 +34,7 @@
 
   - **(e)** the KiwiSaver Act 2006:
 
-  - **(f)** Part 5D of the Reserve Bank of New Zealand Act 1989:
+  - **(f)** the Non-bank Deposit Takers Act 2013:
 
   - **(g)** the Securities Act 1978:
 
@@ -64,7 +64,7 @@
 
   - **(e)** the KiwiSaver Act 2006:
 
-  - **(f)** Part 5D of the Reserve Bank of New Zealand Act 1989:
+  - **(f)** the Non-bank Deposit Takers Act 2013:
 
   - **(g)** the Retirement Villages Act 2003:
 
@@ -151,3 +151,9 @@
   - **(b)** varying or removing a condition previously imposed on the licence.
 
 - **(2)** Unless the context otherwise requires, a term or expression that is defined in the Securities Act 1978 (in relation to securities) or the Retirement Villages Act 2003 (in relation to retirement villages) and used, but not defined, in this Act has the same meaning as in those Acts.
+
+## History
+
+- Section 4(1) *deposit taker*: replaced, on 1 May 2014, by section 92(2) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 4(1) *issuer obligation* paragraph (f): replaced, on 1 May 2014, by section 92(2) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 4(1) *licensee obligation* paragraph (f): replaced, on 1 May 2014, by section 92(2) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
