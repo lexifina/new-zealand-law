@@ -20,7 +20,7 @@ In this Act, unless the context otherwise requires,—
 
 **approved dispute resolution scheme** has the same meaning as in section 4 of the FSP Act, but also includes the reserve scheme within the meaning of section 71 of the FSP Act
 
-**approved rating agency** means a rating agency nominated or approved under the Reserve Bank of New Zealand Act 1989 or section 62 of the Insurance (Prudential Supervision) Act 2010
+**approved rating agency** means a rating agency nominated or approved under the Non-bank Deposit Takers Act 2013 or section 62 of the Insurance (Prudential Supervision) Act 2010
 
 **associated entity**, in relation to a QFE, means an entity that, under an approval given under section 67(4) or 71, is an associated entity of that QFE
 
@@ -358,6 +358,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *advertisement*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *approved dispute resolution scheme*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *approved rating agency*: substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5 *approved rating agency*: amended, on 1 May 2014, by section 92(2) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 5 *associated entity*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *authorised*: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 5 *authorised advertisement*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
