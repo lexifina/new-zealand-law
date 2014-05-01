@@ -14,9 +14,9 @@
 - [Section 5: Application](sections/0005-application.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
 
-*Application of Reserve Bank of New Zealand Act 1989*
+*Application of Non-bank Deposit Takers Act 2013*
 
-- [Section 7: Part 5D of Reserve Bank of New Zealand Act 1989 does not apply to Funding Agency](sections/0007-part-5d-of-reserve-bank-of-new-zealand-act-1989-does-not-apply-to-fund.md)
+- [Section 7: Funding Agency not a non-bank deposit taker](sections/0007-funding-agency-not-a-non-bank-deposit-taker.md)
 
 *Application of Securities Act 1978*
 
