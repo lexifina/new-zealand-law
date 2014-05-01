@@ -484,130 +484,130 @@
 
 ### Part 5D: Deposit takers
 
-> Part 5D: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Part 5D: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
-> Heading: inserted, on 1 December 2010, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
-> Heading: inserted, on 1 September 2009, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
-> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+> Heading: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
 
 *Preliminary provisions*
 
-- [Section 157A: Exercise of powers under this Part](sections/0157a-exercise-of-powers-under-this-part.md)
-- [Section 157B: Interpretation](sections/0157b-interpretation.md)
-- [Section 157C: Deposit taker defined](sections/0157c-deposit-taker-defined.md)
-- [Section 157D: Application of Part](sections/0157d-application-of-part.md)
-- [Section 157E: Bank to consult before recommending making of regulations under this Part](sections/0157e-bank-to-consult-before-recommending-making-of-regulations-under-this-p.md)
-- [Section 157F: Principles to be taken into account under this Part](sections/0157f-principles-to-be-taken-into-account-under-this-part.md)
-- [Section 157G: Exemptions from Part](sections/0157g-exemptions-from-part.md)
-- [Section 157H: Effect of exemption](sections/0157h-effect-of-exemption.md)
+- [Section 157A: Exercise of powers under this Part](sections/0157a-exercise-of-powers-under-this-part.md) *(repealed)*
+- [Section 157B: Interpretation](sections/0157b-interpretation.md) *(repealed)*
+- [Section 157C: Deposit taker defined](sections/0157c-deposit-taker-defined.md) *(repealed)*
+- [Section 157D: Application of Part](sections/0157d-application-of-part.md) *(repealed)*
+- [Section 157E: Bank to consult before recommending making of regulations under this Part](sections/0157e-bank-to-consult-before-recommending-making-of-regulations-under-this-p.md) *(repealed)*
+- [Section 157F: Principles to be taken into account under this Part](sections/0157f-principles-to-be-taken-into-account-under-this-part.md) *(repealed)*
+- [Section 157G: Exemptions from Part](sections/0157g-exemptions-from-part.md) *(repealed)*
+- [Section 157H: Effect of exemption](sections/0157h-effect-of-exemption.md) *(repealed)*
 
 *Credit ratings*
 
-- [Section 157I: Deposit taker must have current credit rating](sections/0157i-deposit-taker-must-have-current-credit-rating.md)
-- [Section 157J: Bank may approve rating agencies](sections/0157j-bank-may-approve-rating-agencies.md)
-- [Section 157K: Regulations relating to credit ratings](sections/0157k-regulations-relating-to-credit-ratings.md)
+- [Section 157I: Deposit taker must have current credit rating](sections/0157i-deposit-taker-must-have-current-credit-rating.md) *(repealed)*
+- [Section 157J: Bank may approve rating agencies](sections/0157j-bank-may-approve-rating-agencies.md) *(repealed)*
+- [Section 157K: Regulations relating to credit ratings](sections/0157k-regulations-relating-to-credit-ratings.md) *(repealed)*
 
 *Governance requirements*
 
-- [Section 157L: Governance requirements](sections/0157l-governance-requirements.md)
+- [Section 157L: Governance requirements](sections/0157l-governance-requirements.md) *(repealed)*
 
 *Risk management*
 
-- [Section 157M: Deposit taker must have and comply with risk management programme](sections/0157m-deposit-taker-must-have-and-comply-with-risk-management-programme.md)
-- [Section 157N: Risk management programme must be provided to trustee and must be amended if required by trustee](sections/0157n-risk-management-programme-must-be-provided-to-trustee-and-must-be-amen.md)
-- [Section 157O: Trustee may require deposit taker to have risk management programme audited](sections/0157o-trustee-may-require-deposit-taker-to-have-risk-management-programme-au.md)
+- [Section 157M: Deposit taker must have and comply with risk management programme](sections/0157m-deposit-taker-must-have-and-comply-with-risk-management-programme.md) *(repealed)*
+- [Section 157N: Risk management programme must be provided to trustee and must be amended if required by trustee](sections/0157n-risk-management-programme-must-be-provided-to-trustee-and-must-be-amen.md) *(repealed)*
+- [Section 157O: Trustee may require deposit taker to have risk management programme audited](sections/0157o-trustee-may-require-deposit-taker-to-have-risk-management-programme-au.md) *(repealed)*
 
 *Minimum capital requirement*
 
-- [Section 157P: Regulations may impose requirement that trust deed sets out minimum capital that deposit taker is required to maintain](sections/0157p-regulations-may-impose-requirement-that-trust-deed-sets-out-minimum-ca.md)
-- [Section 157Q: Deposit takers and trustees must ensure trust deed sets out minimum capital deposit taker is required to maintain](sections/0157q-deposit-takers-and-trustees-must-ensure-trust-deed-sets-out-minimum-ca.md)
-- [Section 157R: Deposit taker must maintain not less than minimum capital prescribed](sections/0157r-deposit-taker-must-maintain-not-less-than-minimum-capital-prescribed.md)
+- [Section 157P: Regulations may impose requirement that trust deed sets out minimum capital that deposit taker is required to maintain](sections/0157p-regulations-may-impose-requirement-that-trust-deed-sets-out-minimum-ca.md) *(repealed)*
+- [Section 157Q: Deposit takers and trustees must ensure trust deed sets out minimum capital deposit taker is required to maintain](sections/0157q-deposit-takers-and-trustees-must-ensure-trust-deed-sets-out-minimum-ca.md) *(repealed)*
+- [Section 157R: Deposit taker must maintain not less than minimum capital prescribed](sections/0157r-deposit-taker-must-maintain-not-less-than-minimum-capital-prescribed.md) *(repealed)*
 
 *Capital ratio requirement*
 
-- [Section 157S: Regulations may impose requirement that trust deed includes capital ratio](sections/0157s-regulations-may-impose-requirement-that-trust-deed-includes-capital-ra.md)
-- [Section 157T: Deposit takers and trustees must ensure capital ratio included in trust deed](sections/0157t-deposit-takers-and-trustees-must-ensure-capital-ratio-included-in-trus.md)
-- [Section 157U: Deposit taker must maintain capital ratio required to be included in trust deed](sections/0157u-deposit-taker-must-maintain-capital-ratio-required-to-be-included-in-t.md)
+- [Section 157S: Regulations may impose requirement that trust deed includes capital ratio](sections/0157s-regulations-may-impose-requirement-that-trust-deed-includes-capital-ra.md) *(repealed)*
+- [Section 157T: Deposit takers and trustees must ensure capital ratio included in trust deed](sections/0157t-deposit-takers-and-trustees-must-ensure-capital-ratio-included-in-trus.md) *(repealed)*
+- [Section 157U: Deposit taker must maintain capital ratio required to be included in trust deed](sections/0157u-deposit-taker-must-maintain-capital-ratio-required-to-be-included-in-t.md) *(repealed)*
 
 *Restrictions on related party exposures*
 
-- [Section 157V: Regulations may impose requirement that trust deed includes maximum limit on exposures to related parties](sections/0157v-regulations-may-impose-requirement-that-trust-deed-includes-maximum-li.md)
-- [Section 157W: Regulations may incorporate by reference framework for calculation of maximum limit on exposures to related parties](sections/0157w-regulations-may-incorporate-by-reference-framework-for-calculation-of.md)
-- [Section 157X: Deposit takers and trustees must ensure maximum limit on exposures to related parties is included in trust deed](sections/0157x-deposit-takers-and-trustees-must-ensure-maximum-limit-on-exposures-to.md)
-- [Section 157Y: Deposit taker must not exceed maximum limit on related party exposures](sections/0157y-deposit-taker-must-not-exceed-maximum-limit-on-related-party-exposures.md)
+- [Section 157V: Regulations may impose requirement that trust deed includes maximum limit on exposures to related parties](sections/0157v-regulations-may-impose-requirement-that-trust-deed-includes-maximum-li.md) *(repealed)*
+- [Section 157W: Regulations may incorporate by reference framework for calculation of maximum limit on exposures to related parties](sections/0157w-regulations-may-incorporate-by-reference-framework-for-calculation-of.md) *(repealed)*
+- [Section 157X: Deposit takers and trustees must ensure maximum limit on exposures to related parties is included in trust deed](sections/0157x-deposit-takers-and-trustees-must-ensure-maximum-limit-on-exposures-to.md) *(repealed)*
+- [Section 157Y: Deposit taker must not exceed maximum limit on related party exposures](sections/0157y-deposit-taker-must-not-exceed-maximum-limit-on-related-party-exposures.md) *(repealed)*
 
 *Liquidity requirements*
 
-- [Section 157Z: Regulations may impose requirement that liquidity requirements be included in trust deed](sections/0157z-regulations-may-impose-requirement-that-liquidity-requirements-be-incl.md)
-- [Section 157ZA: Deposit takers and trustees must ensure liquidity requirements are included in trust deeds](sections/0157za-deposit-takers-and-trustees-must-ensure-liquidity-requirements-are-inc.md)
-- [Section 157ZB: Deposit takers must comply with liquidity requirements in trust deeds](sections/0157zb-deposit-takers-must-comply-with-liquidity-requirements-in-trust-deeds.md)
+- [Section 157Z: Regulations may impose requirement that liquidity requirements be included in trust deed](sections/0157z-regulations-may-impose-requirement-that-liquidity-requirements-be-incl.md) *(repealed)*
+- [Section 157ZA: Deposit takers and trustees must ensure liquidity requirements are included in trust deeds](sections/0157za-deposit-takers-and-trustees-must-ensure-liquidity-requirements-are-inc.md) *(repealed)*
+- [Section 157ZB: Deposit takers must comply with liquidity requirements in trust deeds](sections/0157zb-deposit-takers-must-comply-with-liquidity-requirements-in-trust-deeds.md) *(repealed)*
 
 *Other matters relating to trust deeds*
 
-- [Section 157ZC: Amendment to trust deed must be treated as if authorised to be made](sections/0157zc-amendment-to-trust-deed-must-be-treated-as-if-authorised-to-be-made.md)
-- [Section 157ZD: Trustee may execute amendment to trust deed](sections/0157zd-trustee-may-execute-amendment-to-trust-deed.md)
+- [Section 157ZC: Amendment to trust deed must be treated as if authorised to be made](sections/0157zc-amendment-to-trust-deed-must-be-treated-as-if-authorised-to-be-made.md) *(repealed)*
+- [Section 157ZD: Trustee may execute amendment to trust deed](sections/0157zd-trustee-may-execute-amendment-to-trust-deed.md) *(repealed)*
 
 *Obligations of trustees to Bank*
 
-- [Section 157ZE: Bank may require trustee to attest as to deposit taker’s compliance with requirements](sections/0157ze-bank-may-require-trustee-to-attest-as-to-deposit-takers-compliance-wit.md)
-- [Section 157ZF: Trustee must report to Bank non-compliance or likely non-compliance by deposit taker](sections/0157zf-trustee-must-report-to-bank-non-compliance-or-likely-non-compliance-by.md)
-- [Section 157ZG: Obligation on trustees to disclose information to Bank in certain circumstances](sections/0157zg-obligation-on-trustees-to-disclose-information-to-bank-in-certain-circ.md)
-- [Section 157ZH: Protection of trustees](sections/0157zh-protection-of-trustees.md)
+- [Section 157ZE: Bank may require trustee to attest as to deposit taker’s compliance with requirements](sections/0157ze-bank-may-require-trustee-to-attest-as-to-deposit-takers-compliance-wit.md) *(repealed)*
+- [Section 157ZF: Trustee must report to Bank non-compliance or likely non-compliance by deposit taker](sections/0157zf-trustee-must-report-to-bank-non-compliance-or-likely-non-compliance-by.md) *(repealed)*
+- [Section 157ZG: Obligation on trustees to disclose information to Bank in certain circumstances](sections/0157zg-obligation-on-trustees-to-disclose-information-to-bank-in-certain-circ.md) *(repealed)*
+- [Section 157ZH: Protection of trustees](sections/0157zh-protection-of-trustees.md) *(repealed)*
 
 *Investigation and enforcement powers of Bank*
 
-- [Section 157ZI: Bank may require report relating to deposit taker](sections/0157zi-bank-may-require-report-relating-to-deposit-taker.md)
-- [Section 157ZJ: Power to obtain information and documents](sections/0157zj-power-to-obtain-information-and-documents.md)
-- [Section 157ZK: Limitation on information to be provided](sections/0157zk-limitation-on-information-to-be-provided.md)
-- [Section 157ZL: Limitations on entering and searching place](sections/0157zl-limitations-on-entering-and-searching-place.md)
-- [Section 157ZM: Search warrant may be issued](sections/0157zm-search-warrant-may-be-issued.md)
-- [Section 157ZN: Privileges](sections/0157zn-privileges.md)
+- [Section 157ZI: Bank may require report relating to deposit taker](sections/0157zi-bank-may-require-report-relating-to-deposit-taker.md) *(repealed)*
+- [Section 157ZJ: Power to obtain information and documents](sections/0157zj-power-to-obtain-information-and-documents.md) *(repealed)*
+- [Section 157ZK: Limitation on information to be provided](sections/0157zk-limitation-on-information-to-be-provided.md) *(repealed)*
+- [Section 157ZL: Limitations on entering and searching place](sections/0157zl-limitations-on-entering-and-searching-place.md) *(repealed)*
+- [Section 157ZM: Search warrant may be issued](sections/0157zm-search-warrant-may-be-issued.md) *(repealed)*
+- [Section 157ZN: Privileges](sections/0157zn-privileges.md) *(repealed)*
 
 *Confidentiality of information*
 
-- [Section 157ZO: Confidentiality of information](sections/0157zo-confidentiality-of-information.md)
-- [Section 157ZP: Person who does not comply with section 157ZO commits offence](sections/0157zp-person-who-does-not-comply-with-section-157zo-commits-offence.md)
-- [Section 157ZQ: Application of Official Information Act 1982, etc](sections/0157zq-application-of-official-information-act-1982-etc.md)
+- [Section 157ZO: Confidentiality of information](sections/0157zo-confidentiality-of-information.md) *(repealed)*
+- [Section 157ZP: Person who does not comply with section 157ZO commits offence](sections/0157zp-person-who-does-not-comply-with-section-157zo-commits-offence.md) *(repealed)*
+- [Section 157ZQ: Application of Official Information Act 1982, etc](sections/0157zq-application-of-official-information-act-1982-etc.md) *(repealed)*
 
 *Offences and penalties*
 
-- [Section 157ZR: Offences by deposit takers against this Part](sections/0157zr-offences-by-deposit-takers-against-this-part.md)
-- [Section 157ZS: Other offences by deposit takers against this Part](sections/0157zs-other-offences-by-deposit-takers-against-this-part.md)
-- [Section 157ZT: Defence for deposit takers charged with offences against this Part](sections/0157zt-defence-for-deposit-takers-charged-with-offences-against-this-part.md)
-- [Section 157ZU: Power of court to discharge deposit taker](sections/0157zu-power-of-court-to-discharge-deposit-taker.md)
-- [Section 157ZV: Liability of directors](sections/0157zv-liability-of-directors.md)
-- [Section 157ZW: Offences by trustees against this Part](sections/0157zw-offences-by-trustees-against-this-part.md)
-- [Section 157ZX: Penalties for offences](sections/0157zx-penalties-for-offences.md)
+- [Section 157ZR: Offences by deposit takers against this Part](sections/0157zr-offences-by-deposit-takers-against-this-part.md) *(repealed)*
+- [Section 157ZS: Other offences by deposit takers against this Part](sections/0157zs-other-offences-by-deposit-takers-against-this-part.md) *(repealed)*
+- [Section 157ZT: Defence for deposit takers charged with offences against this Part](sections/0157zt-defence-for-deposit-takers-charged-with-offences-against-this-part.md) *(repealed)*
+- [Section 157ZU: Power of court to discharge deposit taker](sections/0157zu-power-of-court-to-discharge-deposit-taker.md) *(repealed)*
+- [Section 157ZV: Liability of directors](sections/0157zv-liability-of-directors.md) *(repealed)*
+- [Section 157ZW: Offences by trustees against this Part](sections/0157zw-offences-by-trustees-against-this-part.md) *(repealed)*
+- [Section 157ZX: Penalties for offences](sections/0157zx-penalties-for-offences.md) *(repealed)*
 
 *Miscellaneous*
 
-- [Section 157ZY: Matters relating to regulation-making powers under this Part](sections/0157zy-matters-relating-to-regulation-making-powers-under-this-part.md)
-- [Section 157ZZ: Bank must review and report on operation of this Part](sections/0157zz-bank-must-review-and-report-on-operation-of-this-part.md)
+- [Section 157ZY: Matters relating to regulation-making powers under this Part](sections/0157zy-matters-relating-to-regulation-making-powers-under-this-part.md) *(repealed)*
+- [Section 157ZZ: Bank must review and report on operation of this Part](sections/0157zz-bank-must-review-and-report-on-operation-of-this-part.md) *(repealed)*
 
 ### Part 6: Financial and accountability matters
 
@@ -697,5 +697,5 @@
 
 - [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
-- [Schedule 3: General provisions relating to material incorporated by reference](schedules/0003-general-provisions-relating-to-material-incorporated-by-reference/index.md)
+- [Schedule 3: General provisions relating to material incorporated by reference](schedules/0003-general-provisions-relating-to-material-incorporated-by-reference.md) *(repealed)*
 - [Schedule 4: General provisions relating to search warrants issued under Part 5D](schedules/0004-general-provisions-relating-to-search-warrants-issued-under-part-5d.md) *(repealed)*

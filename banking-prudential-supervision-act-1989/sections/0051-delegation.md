@@ -12,11 +12,13 @@
 
 - **(4)** A Deputy Governor who is not the Deputy Chief Executive and any officer of the Bank who purports to act pursuant to any delegation under this section shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
-- **(5)** Subject to any general or special directions given or conditions attached by the Governor, any person to whom any powers or functions are delegated under this section may exercise them in the same manner and with the same effect as if they had been conferred directly by this Act or under either of the following Acts, and not by delegation:
+- **(5)** Subject to any general or special directions given or conditions attached by the Governor, any person to whom any powers or functions are delegated under this section may exercise them in the same manner and with the same effect as if they had been conferred directly by this Act or under any of the following Acts, and not by delegation:
 
   - **(a)** the Anti-Money Laundering and Countering Financing of Terrorism Act 2009:
 
-  - **(b)** the Insurance (Prudential Supervision) Act 2010.
+  - **(b)** the Insurance (Prudential Supervision) Act 2010:
+
+  - **(c)** the Non-bank Deposit Takers Act 2013.
 
 - **(6)** A delegation under this section may be revoked at any time.
 
@@ -28,9 +30,14 @@
 
   - **(a)** the Anti-Money Laundering and Countering Financing of Terrorism Act 2009:
 
-  - **(b)** the Insurance (Prudential Supervision) Act 2010.
+  - **(b)** the Insurance (Prudential Supervision) Act 2010:
+
+  - **(c)** the Non-bank Deposit Takers Act 2013.
 
 ## History
 
 - Section 51(5): replaced, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 51(5): amended, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 51(5)(c): inserted, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 51(9): replaced, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 51(9)(c): inserted, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).

@@ -1,7 +1,7 @@
 # Section 157Y: Deposit taker must not exceed maximum limit on related party exposures
 
-A deposit taker must not exceed any maximum limit on exposures to related parties required by regulations made under section 157V to be included in the trust deed.
+*[repealed]*
 
 ## History
 
-- Section 157Y: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 157Y: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).

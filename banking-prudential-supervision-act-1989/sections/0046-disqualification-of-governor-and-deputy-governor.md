@@ -4,7 +4,7 @@
 
   - **(a)** is a member of Parliament; or
 
-  - **(b)** is an employee of a registered bank or of a deposit taker as defined in section 157C or of a licensed insurer; or
+  - **(b)** is an employee of a registered bank or of a licensed NBDT as defined in the Non-bank Deposit Takers Act 2013 or of a licensed insurer; or
 
   - **(c)** is 70 years of age or over; or
 
@@ -28,8 +28,8 @@
 
 ## History
 
+- Section 46(1)(b): amended, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 46(1)(b): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
-- Section 46(1)(b): amended, on 10 September 2008, by section 11 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 46(1)(d): amended, on 25 January 2005, by section 19(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 46(1)(h): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 46(1)(i): repealed, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).

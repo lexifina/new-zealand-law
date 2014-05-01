@@ -1,7 +1,7 @@
 # Section 157U: Deposit taker must maintain capital ratio required to be included in trust deed
 
-A deposit taker must maintain any capital ratio that is required to be included in the trust deed by regulations made under section 157S.
+*[repealed]*
 
 ## History
 
-- Section 157U: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 157U: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).

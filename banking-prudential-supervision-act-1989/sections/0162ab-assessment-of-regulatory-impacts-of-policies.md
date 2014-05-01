@@ -2,9 +2,9 @@
 
 - **(1)** The Bank must—
 
-  - **(a)** assess the expected regulatory impacts of any policy that it intends to adopt under Part 5 and Parts 5B to 5D and under the Insurance (Prudential Supervision) Act 2010; and
+  - **(a)** assess the expected regulatory impacts of any policy that it intends to adopt under Part 5, Parts 5B and 5C, and under the Non-bank Deposit Takers Act 2013 and the Insurance (Prudential Supervision) Act 2010; and
 
-  - **(b)** assess the regulatory impacts of the policies adopted and applied under Part 5 and Parts 5B to 5D and under the Insurance (Prudential Supervision) Act 2010 at intervals appropriate to the nature of the policy being assessed; and
+  - **(b)** assess the regulatory impacts of the policies adopted and applied under Part 5, Parts 5B and 5C, and under the Non-bank Deposit Takers Act 2013 and the Insurance (Prudential Supervision) Act 2010 at intervals appropriate to the nature of the policy being assessed; and
 
   - **(c)** give reports on the assessments to the Minister.
 
@@ -25,5 +25,7 @@
 ## History
 
 - Section 162AB: inserted, on 10 September 2008, by section 22 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 162AB(1)(a): amended, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 162AB(1)(a): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 162AB(1)(b): amended, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 162AB(1)(b): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).

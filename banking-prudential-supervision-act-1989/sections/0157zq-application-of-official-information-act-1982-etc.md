@@ -1,7 +1,7 @@
 # Section 157ZQ: Application of Official Information Act 1982, etc
 
-Nothing in the Official Information Act 1982 or any other Act, other than this Act, applies to information to which section 157ZO applies, whether or not that information has been published or disclosed to any person under that section.
+*[repealed]*
 
 ## History
 
-- Section 157ZQ: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 157ZQ: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).

@@ -1,7 +1,7 @@
 # Section 157ZB: Deposit takers must comply with liquidity requirements in trust deeds
 
-A deposit taker must comply with the liquidity requirements required to be included in the trust deed by regulations made under section 157Z.
+*[repealed]*
 
 ## History
 
-- Section 157ZB: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 157ZB: repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).

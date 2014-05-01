@@ -6,14 +6,15 @@
 
   - **(b)** the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; and
 
-  - **(c)** the Insurance (Prudential Supervision) Act 2010.
+  - **(c)** the Insurance (Prudential Supervision) Act 2010; and
 
-- **(2)** The Governor has the authority, in the performance of those functions, to act in relation to all matters that are not by this Act, or either of the following Acts, required to be dealt with by the Board:
+  - **(d)** the Non-bank Deposit Takers Act 2013.
 
-  - **(a)** the Anti-Money Laundering and Countering Financing of Terrorism Act 2009:
-
-  - **(b)** the Insurance (Prudential Supervision) Act 2010.
+- **(2)** The Governor has the authority, in the performance of those functions, to act in relation to all matters that are not required, by any Act referred to in subsection (1), to be dealt with by the Board.
 
 ## History
 
 - Section 41: replaced, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 41(1)(c): replaced, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 41(1)(d): inserted, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 41(2): replaced, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).

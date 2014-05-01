@@ -10,9 +10,11 @@
 
   - **(d)** Part 5C:
 
-  - **(da)** Part 5D:
+  - **(da)**
 
   - **(e)** sections 163, 166, 167, and 190:
+
+  - **(ea)** the Non-bank Deposit Takers Act 2013:
 
   - **(f)** if the Minister and the Governor agree, any other provision of this Act:
 
@@ -29,4 +31,5 @@
 ## History
 
 - Section 159(1): replaced, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 159(1)(da): inserted, on 10 September 2008, by section 19 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 159(1)(da): repealed, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 159(1)(ea): inserted, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).

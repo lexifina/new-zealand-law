@@ -34,11 +34,11 @@
 
     - **(ii)** with any modifications, additions, or variations specified in the Order in Council.
 
-- **(3)** Schedule 3 applies to any material incorporated by reference in an Order in Council made under section 81.
+- **(3)** Schedule 1 of the Non-bank Deposit Takers Act 2013 applies to any material incorporated by reference in an Order in Council made under section 81 of this Act as if references in that schedule to regulations were references to an Order in Council made under section 81.
 
 ## History
 
 - Section 81AA: inserted, on 21 August 2003, by section 21 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 81AA(2)(a): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 81AA(2)(g): inserted, on 10 September 2008, by section 16(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 81AA(3): inserted, on 10 September 2008, by section 16(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 81AA(3): replaced, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
