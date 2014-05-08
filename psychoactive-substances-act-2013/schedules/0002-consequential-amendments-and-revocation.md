@@ -4,11 +4,11 @@
 
 ### Part 1: Amendments to Acts
 
-### Corrections Act 2004 (2004 No 50)
+### Corrections Act 2004 (2004 No 50)
 
 Repeal section 23(3)(c).
 
-### Misuse of Drugs Act 1975 (1975 No 116)
+### Misuse of Drugs Act 1975 (1975 No 116)
 
 In section 2(1), repeal the definitions of **temporary class drug** and **temporary class drug notice**.
 
@@ -22,17 +22,17 @@ In section 2(1), definition of **controlled drug analogue**, after paragraph (b)
 
 Repeal sections 4C to 4E.
 
-### Misuse of Drugs Amendment Act 2005 (2005 No 81)
+### Misuse of Drugs Amendment Act 2005 (2005 No 81)
 
 Repeal Part 3.
 
 Repeal Schedule 4.
 
-### Ombudsmen Act 1975 (1975 No 9)
+### Ombudsmen Act 1975 (1975 No 9)
 
 In Schedule 2, Part 2, insert in their appropriate alphabetical order Psychoactive Substances Expert Advisory Committee and Psychoactive Substances Appeals Committee.
 
-### Search and Surveillance Act 2012 (2012 No 24)
+### Search and Surveillance Act 2012 (2012 No 24)
 
 In the Schedule, insert in its appropriate alphabetical order:
 
@@ -40,7 +40,7 @@ In the Schedule, insert in its appropriate alphabetical order:
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 79 |  | Enforcement officer or constable may obtain and execute search warrant to search for evidence of offences against Psychoactive Substances Act 2013 |  | All (except sections 118 and 119 apply to constables only) |
 
-### Summary Proceedings Act 1957 (1957 No 87)
+### Summary Proceedings Act 1957 (1957 No 87)
 
 In section 2(1), definition of **infringement notice**, after paragraph (j), insert:
 

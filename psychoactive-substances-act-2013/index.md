@@ -33,7 +33,7 @@
 
 - [Section 10: Psychoactive Substances Regulatory Authority](sections/0010-psychoactive-substances-regulatory-authority.md)
 - [Section 11: Psychoactive Substances Expert Advisory Committee](sections/0011-psychoactive-substances-expert-advisory-committee.md)
-- [Section 12: Duty of advisory committee relating to use of animals when evaluating psychoactive products](sections/0012-duty-of-advisory-committee-relating-to-use-of-animals-when-evaluating.md)
+- [Section 12: Advisory committee not to have regard to results of trials involving animals](sections/0012-advisory-committee-not-to-have-regard-to-results-of-trials-involving-a.md)
 
 ### Part 2: Psychoactive substances and approved products
 

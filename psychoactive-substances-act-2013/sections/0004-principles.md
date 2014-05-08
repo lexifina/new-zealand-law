@@ -14,4 +14,10 @@ In performing functions or duties or exercising powers (either individually or c
 
 - **(d)** a psychoactive product that poses more than a low risk of harm to individuals who use the product should be prohibited:
 
-- **(e)** a psychoactive product that has not been approved by the Authority should be prohibited, on a precautionary basis, until it has been assessed by the Authority and the Authority is satisfied that it poses no more than a low risk of harm to individuals who use it.
+- **(e)** a psychoactive product that has not been approved by the Authority should be prohibited, on a precautionary basis, until it has been assessed by the Authority and the Authority is satisfied that it poses no more than a low risk of harm to individuals who use it:
+
+- **(f)** animals must not be used in trials for the purposes of assessing whether a psychoactive product should be approved.
+
+## History
+
+- Section 4(f): inserted, on 8 May 2014, by section 4 of the Psychoactive Substances Amendment Act 2014 (2014 No 24).

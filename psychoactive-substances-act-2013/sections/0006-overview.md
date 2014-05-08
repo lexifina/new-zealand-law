@@ -38,8 +38,12 @@
 
     - **(viii)** requiring the Ministry to conduct a review of the policy and operation of this Act no later than 5 years after the commencement of the Act:
 
-    - **(ix)** providing for the circumstances in which psychoactive substances that were being lawfully sold throughout the period of 3 months before the commencement of this Act may continue to be sold if certain conditions are met:
+    - **(ix)**
 
     - **(x)** amending other enactments.
 
 - **(2)** This section is a guide only to the general scheme and effect of this Act and does not limit or affect the other provisions of this Act.
+
+## History
+
+- Section 6(1)(c)(ix): repealed, on 8 May 2014, by section 5 of the Psychoactive Substances Amendment Act 2014 (2014 No 24).

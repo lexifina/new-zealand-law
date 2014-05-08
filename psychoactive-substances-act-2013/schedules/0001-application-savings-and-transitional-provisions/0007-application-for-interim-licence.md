@@ -8,11 +8,11 @@
 
   - **(c)** an interim licence to research psychoactive substances:
 
-  - **(d)** an interim licence to sell psychoactive substances:
+  - **(d)** an interim licence to sell psychoactive substances.
 
-  - **(e)** an interim licence to sell a psychoactive product granted interim approval by retail:
+  - **(e)**
 
-  - **(f)** an interim licence to sell a psychoactive product granted interim approval by wholesale.
+  - **(f)**
 
 - **(2)** An application under subclause (1) must—
 
@@ -43,3 +43,8 @@
   - **(c)** any other information that the Authority reasonably requires and that is notified in writing to the applicant.
 
 - **(4)** The Authority may, as the Authority thinks fit, waive the fee payable for an application for an interim licence, in whole or in part, in any particular case or class of cases.
+
+## History
+
+- Schedule 1 clause 7(1)(e): repealed, on 8 May 2014, by section 8 of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
+- Schedule 1 clause 7(1)(f): repealed, on 8 May 2014, by section 8 of the Psychoactive Substances Amendment Act 2014 (2014 No 24).
