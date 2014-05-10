@@ -29,6 +29,7 @@
 - [Section 11: Time of receipt](sections/0011-time-of-receipt.md)
 - [Section 12: Place of dispatch](sections/0012-place-of-dispatch.md)
 - [Section 13: Place of receipt](sections/0013-place-of-receipt.md)
+- [Section 13A: Time of communication of acceptance of offer](sections/0013a-time-of-communication-of-acceptance-of-offer.md)
 
 ### Part 3: Application of legal requirements to electronic transactions
 
