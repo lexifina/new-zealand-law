@@ -10,7 +10,7 @@ In section 122,—
 
 - **(b)** does not include email, or information that is transmitted in the form of a broadcasting service
 
-**network operator** has the same meaning as in section 3(1) of the Telecommunications (Interception Capability) Act 2004
+**network operator** has the same meaning as in section 3(1) of the Telecommunications (Interception Capability and Security) Act 2013
 
 **postal operator** has the same meaning as in section 2(1) of the Postal Services Act 1998
 
@@ -25,3 +25,4 @@ In section 122,—
 ## History
 
 - Section 122A: inserted, on 22 February 2005, by section 25 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 122A ***network operator***: amended, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
