@@ -28,10 +28,11 @@ In this subpart, unless the context otherwise requires,—
 
   - **(vii)** an arrangement that relates to ensuring compliance by Telecom, Chorus, or both with—
 
-    - **(A)** the duties imposed by the Telecommunications (Interception Capability) Act 2004 on a network operator (within the meaning of that Act); or
+    - **(A)** the duties imposed by the Telecommunications (Interception Capability and Security) Act 2013 on a network operator (within the meaning of that Act); or
 
     - **(B)** duties or requirements imposed by any other Act, interception warrant, or other lawful authority that relate to the interception of communications.
 
 ## History
 
 - Section 69C: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 69C *sharing arrangement* paragraph (c)(vii)(A): amended, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
