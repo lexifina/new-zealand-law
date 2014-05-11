@@ -4140,7 +4140,7 @@ GST) the sum of the following amounts, as applicable:
 
 **non-resident person** is defined in section CW 22(3) (Amounts derived by overseas experts and trainees in New Zealand by government arrangement) for the purposes of that section
 
-**non-resident seasonal worker**
+**non-resident seasonal worker** means a non-resident person employed under the recognised seasonal employment scheme to undertake work in New Zealand
 
 **non-resident taxpayer** is defined in section HD 26(2) (Agency in relation to non-residents generally) for the purposes of sections HD 27 and HD 28 (which relate to employers and certain payments)
 
@@ -7086,7 +7086,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *non-resident entertainer* paragraph (c): repealed (with effect on 1 April 2008), on 6 October 2009, by section 557(134) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *non-resident investment company*: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 98(31) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 *non-resident mining operator*: amended, on 1 April 2014, by section 127(37) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section YA 1 *non-resident seasonal worker*: repealed (with effect on 6 October 2009), on 21 December 2010, by section 132(31) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *non-resident seasonal worker*: replaced, on 6 October 2009, by section 557(135) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *notified foreign investor*: inserted, on 29 August 2011, by section 130(11) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *notified investor rate*: inserted, on 1 April 2010, by section 557(136) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *notified investor rate*: amended, on 1 October 2010, by section 30(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

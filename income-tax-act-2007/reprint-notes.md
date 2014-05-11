@@ -30,6 +30,8 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): se
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): section 66
 
+Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): section 123
+
 Income Tax (Minimum Family Tax Credit) Order 2013 (SR 2013/438): clause 3
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52):

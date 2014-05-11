@@ -79,7 +79,7 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 ### Companies Act 1993 (1993 No 105)
 
-Schedule 7, clause 5, paragraphs (b) to (d):
+Schedule 7, clause 1(5), paragraphs (b) to (d):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
 
 ### Companies (Bondholders Incorporation) Act 1934–35 (1934–35 No 39)
