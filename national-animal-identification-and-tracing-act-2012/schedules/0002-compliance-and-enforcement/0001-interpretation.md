@@ -6,7 +6,7 @@
 
   **access information** includes codes, passwords, and encryption keys, and any related information that enables access to a computer system or any other data storage device
 
-  **call associated data** has the meaning given in section 3(1) of the Telecommunications (Interception Capability) Act 2004
+  **call associated data** has the meaning given in section 3(1) of the Telecommunications (Interception Capability and Security) Act 2013
 
   **computer system**—
 
@@ -34,7 +34,7 @@
 
   **law enforcement agency** means the Ministry or the NAIT organisation
 
-  **network operator** has the meaning given in section 3(1) of the Telecommunications (Interception Capability) Act 2004
+  **network operator** has the meaning given in section 3(1) of the Telecommunications (Interception Capability and Security) Act 2013
 
   **Registrar** and **Deputy Registrar** mean the Registrar and Deputy Registrar of the District Court
 
@@ -51,3 +51,8 @@
   - **(b)** whether or not either or both computers are currently turned on; and
 
   - **(c)** whether or not access is currently occurring.
+
+## History
+
+- Schedule 2 clause 1(1) *call associated data*: amended, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
+- Schedule 2 clause 1(1) *network operator*: amended, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
