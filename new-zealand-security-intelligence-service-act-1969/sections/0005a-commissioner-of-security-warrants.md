@@ -20,7 +20,9 @@
 
   - **(e)** to consider advice, given to the Commissioner under section 4F(3), concerning approvals to enter certain places:
 
-  - **(f)** after consulting the Minister, to give directions under section 4F(5) (which relates to directions not to proceed with, or to discontinue, interceptions or seizures of communications at certain places).
+  - **(f)** after consulting the Minister, to give directions under section 4F(5) (which relates to directions not to proceed with, or to discontinue, interceptions or seizures of communications at certain places):
+
+  - **(g)** to conduct reviews under section 56 of the Telecommunications (Interception Capability and Security) Act 2013 relating to significant network security risks.
 
 ## History
 
@@ -29,3 +31,4 @@
 - Section 5A(5)(b): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 5A(5)(c): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 5A(5)(d): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 5A(5)(g): inserted, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
