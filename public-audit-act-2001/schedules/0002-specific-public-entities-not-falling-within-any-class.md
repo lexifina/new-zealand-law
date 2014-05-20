@@ -28,6 +28,8 @@ Fishing Industry Board
 
 Game Animal Council
 
+Heritage New Zealand Pouhere Taonga
+
 Maori Purposes Fund Board
 
 Maori Soldiers Trust
@@ -43,8 +45,6 @@ Museum of Transport and Technology
 New Zealand Council for Educational Research
 
 New Zealand Defence Force
-
-New Zealand Historic Places Trust
 
 New Zealand Horticulture Export Authority
 
@@ -120,11 +120,15 @@ Winston Churchill Memorial Trust
 
 > Schedule 2 Game Animal Council: inserted, on 28 November 2013, by section 41(2) of the Game Animal Council Act 2013 (2013 No 98).
 
+> Schedule 2 Heritage New Zealand Pouhere Taonga: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
 > Schedule 2 Māori Television Service: inserted, on 8 May 2003, by section 60 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21).
 
 > Schedule 2 Maori Trustee: repealed, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 > Schedule 2 Montfort Trimble Foundation: inserted, on 11 December 2003, by section 26 of the Masterton District Council (Montfort Trimble Foundation) Act 2003 (2003 No 5 (L)).
+
+> Schedule 2 New Zealand Historic Places Trust: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 > Schedule 2 New Zealand Registered Architects’ Board: inserted, on 1 July 2005, by section 82(2) of the Registered Architects Act 2005 (2005 No 38).
 
