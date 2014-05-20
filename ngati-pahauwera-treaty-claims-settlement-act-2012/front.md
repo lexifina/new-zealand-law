@@ -4,30 +4,27 @@ Preamble1The Treaty of Waitangi (Te Tiriti o Waitangi) was signed in 1840.
 The terms of the Treaty of Waitangi (Te Tiriti o Waitangi) in English and Māori are set out in Schedule 1 of the Treaty of Waitangi Act 1975:2Recitals (3) to (22) of this Preamble present, in summary form, the historical account set out in the deed of settlement entered into by Ngāti Pāhauwera and the Crown:Background3The Ngāti Pāhauwera confederation of hapū descend from ancestors who maintained long occupation (noho tūturu/ahi-kā-roa) and established the take whenua (rights to the land) and exclusive and other customary rights that have formed the basis of the Iwi tino rangatiratanga over the lands.
 Collectively, Ngāti Pāhauwera exercised customary interests in northern Hawke’s Bay.
 Their traditional boundary extended inland from the coast north of the Waihua River across to the Waiau River and followed its course to the headwaters in the Huiarau Ranges.
-From there the boundary extended across to Tātarakina (Te Haroto) and on to Puketītiri and from there across to Te Wai o Hinganga (Esk River) and followed its course to the sea:
-Pre-1865 transactions4In 1851, the Crown sought to purchase land in the Hawke’s Bay in response to growing settler interest.
-A Ngāti Pāhauwera chief, Paora Rerepu, heard Crown assurances about material benefits of land transactions and expressed a willingness to enter negotiations with the Crown: 5The Crown acquired a large block of land between the Mohaka and Waikari rivers from Ngāti Pāhauwera in 1851.
+From there the boundary extended across to Tātarakina (Te Haroto) and on to Puketītiri and from there across to Te Wai o Hinganga (Esk River) and followed its course to the sea:Pre-1865 transactions4In 1851, the Crown sought to purchase land in the Hawke’s Bay in response to growing settler interest.
+A Ngāti Pāhauwera chief, Paora Rerepu, heard Crown assurances about material benefits of land transactions and expressed a willingness to enter negotiations with the Crown:5The Crown acquired a large block of land between the Mohaka and Waikari rivers from Ngāti Pāhauwera in 1851.
 The Mohaka block included some of the more productive lands in the Ngāti Pāhauwera rohe.
 The price paid for the block reflected Crown policy to pay low prices for Māori land as a contribution towards the cost of developing the new colony.
 It also reflected an anticipation that economic opportunities for Māori would soon flow from proximity to European settlement.
-However, these benefits did not materialise: 6Despite the 87 500 acre Mohaka block including pā, kāinga, cultivation sites, and important food gathering areas, the Crown reserved only 100 acres at Te Heru o Tūreia for the future use of Ngāti Pāhauwera.
+However, these benefits did not materialise:6Despite the 87 500 acre Mohaka block including pā, kāinga, cultivation sites, and important food gathering areas, the Crown reserved only 100 acres at Te Heru o Tūreia for the future use of Ngāti Pāhauwera.
 Te Heru o Tūreia was of paramount importance as a kāinga, mahinga kai, and the burial place of high-ranking Ngāti Pāhauwera ancestors, including Te Kahu o Te Rangi.
-The Crown nonetheless proceeded to acquire the reserve in 1859 from only a few of those involved in the original transaction: 7The Mohaka transaction drew numerous petitions and other correspondence from Ngāti Pāhauwera in the late 19th and over the 20th century in relation to the purchase price, the sale of the reserve, and boundary issues: 8In 1864, the Crown purchased the 21 000 acre Waihua block in the northern part of the Ngāti Pāhauwera rohe.
+The Crown nonetheless proceeded to acquire the reserve in 1859 from only a few of those involved in the original transaction:7The Mohaka transaction drew numerous petitions and other correspondence from Ngāti Pāhauwera in the late 19th and over the 20th century in relation to the purchase price, the sale of the reserve, and boundary issues:8In 1864, the Crown purchased the 21 000 acre Waihua block in the northern part of the Ngāti Pāhauwera rohe.
 This transaction confirmed an alliance between the Crown and Ngāti Pāhauwera in the lead up to the outbreak of war.
 No reserves were made for Ngāti Pāhauwera as a group.
 The surveyed boundary of the Waihua block was not the same as the boundary agreed in the purchase deed.
 As a result, an additional 1 152 acres was incorrectly included in the Waihua block.
 Although Ngāti Pāhauwera complained about this the Crown did not return the 1 152 acres or purchase the additional land from Ngāti Pāhauwera.
-Instead, the land was sold into private ownership:
-War9Ngāti Pāhauwera gave political support and substantial military assistance to the Crown after war broke out on the East Coast in 1865.
+Instead, the land was sold into private ownership:War9Ngāti Pāhauwera gave political support and substantial military assistance to the Crown after war broke out on the East Coast in 1865.
 Following a limited military conflict between Crown forces and Pai Mārire in the Napier area in 1866, the Crown confiscated all Māori land between the Waikari and Esk Rivers.
 This included lands in which Ngāti Pāhauwera held interests, even though they were not considered by the Crown to have been “rebels”:10Ngāti Pāhauwera were amongst those who took up arms alongside the Crown to pursue Te Kooti and his forces after they escaped from the Chatham Islands in 1868.
 At that time, the Crown maintained ammunition reserves at Mohaka.
 The Crown ignored warnings of a possible attack on communities at Mohaka.
 In April 1869, Ngāti Pāhauwera pā and kāinga were attacked by Te Kooti’s forces resulting in the killing of 56 Ngāti Pāhauwera men, women, and children, the wounding and taking of others as prisoners, and the destruction and looting of crops, property, and supplies.
 The survivors received little assistance from the Crown to aid their recovery, and like other civilians, received no compensation for their losses.
-The loss of their men, women, and children has been felt for generations by Ngāti Pāhauwera:
-Native Land Court11The Native Land Court was established principally to speed up the alienation of Māori land to open up lands for settlement.
+The loss of their men, women, and children has been felt for generations by Ngāti Pāhauwera:Native Land Court11The Native Land Court was established principally to speed up the alienation of Māori land to open up lands for settlement.
 The Court was to determine the owners of Māori land “according to native custom” and convert customary title into title derived from the Crown.
 In 1868, Ngāti Pāhauwera sought to secure title to much of their land to the north of the confiscation area.
 At this time around 120 000 acres between the valleys of the Mohaka and Waiau Rivers remained in Ngāti Pāhauwera possession:12Land rights under customary tenure were generally communal but the new land laws gave rights to individuals with no provision for title to be held by the tribe as a whole.
