@@ -10,6 +10,10 @@ A member of Ngāti Manuhiri who removes stones under section 99 must comply with
 
 - **(d)** the stones must not be accessed or removed by using machinery or cutting equipment; and
 
-- **(e)** the removal of the stones must not affect an archaeological site or a wahi tapu area (as defined by section 2 of the Historic Places Act 1993); and
+- **(e)** the removal of the stones must not affect an archaeological site or a wahi tapu area (as defined by section 6 of the Heritage New Zealand Pouhere Taonga Act 2014); and
 
 - **(f)** the removal of the stones must not affect the conservation values of the Te Hauturu-o-Toi / Little Barrier Island gift area.
+
+## History
+
+- Section 100(e): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
