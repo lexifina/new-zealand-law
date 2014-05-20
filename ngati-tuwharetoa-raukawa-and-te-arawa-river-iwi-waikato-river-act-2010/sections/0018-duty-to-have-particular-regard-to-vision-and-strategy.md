@@ -46,7 +46,7 @@
 
   - **(d)** Health Act 1956:
 
-  - **(e)** Historic Places Act 1993:
+  - **(e)** Heritage New Zealand Pouhere Taonga Act 2014:
 
   - **(f)** Land Drainage Act 1908:
 
@@ -65,3 +65,7 @@
   - **(m)** Soil Conservation and Rivers Control Act 1941:
 
   - **(n)** Walking Access Act 2008.
+
+## History
+
+- Section 18(7)(e): replaced, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
