@@ -224,7 +224,7 @@
 
   **toxic or hazardous waste** means any waste or other matter specified as toxic or hazardous waste by regulations made under this Act
 
-  **wāhi tapu** has the same meaning as in section 2 of the Historic Places Act 1993
+  **wāhi tapu** has the same meaning as in section 6 of the Heritage New Zealand Pouhere Taonga Act 2014
 
   **warship** has the same meaning as in section 2(1) of the Maritime Transport Act 1994
 
@@ -270,4 +270,5 @@
 - Section 4(1) *radioactive waste or other radioactive matter*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *ship*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *toxic or hazardous waste*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *wāhi tapu*: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 4(1) *working day*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
