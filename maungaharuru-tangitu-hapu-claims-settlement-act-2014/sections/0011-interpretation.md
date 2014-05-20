@@ -70,7 +70,7 @@ In this Act, unless the context otherwise requires,—
 
 **gifting-back property** has the meaning given in section 107(5)
 
-**Historic Places Trust** has the meaning given to *Trust* in section 2 of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **historical claims** has the meaning given in section 13
 
@@ -137,3 +137,8 @@ In this Act, unless the context otherwise requires,—
 - **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 
 - **(d)** the days observed as the anniversaries of the provinces of Hawke's Bay and Wellington.
+
+## History
+
+- Section 11 *Heritage New Zealand Pouhere Taonga*: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 11 *Historic Places Trust*: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
