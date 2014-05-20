@@ -14,7 +14,7 @@
 
     - **(ii)** is subject to sections 39 to 42 (in the case of each of the reserves referred to in subparagraph (i)); and
 
-  - **(b)** must not contain any noting of the vesting, or cancellation of the vesting, of that vested recreation reserve under the Reserves Act 1977 (except as provided by subsection (2)(a)).
+  - **(b)** must not contain any noting of the vesting, or cancellation of the vesting, of that vested recreation reserve under the Reserves Act 1977 (except as provided by subsection (2)﻿(a)).
 
 - **(3)** Subsection (2) overrides—
 
@@ -22,4 +22,4 @@
 
   - **(b)** section 129(2), (3), and (5) of the Land Transfer Act 1952.
 
-- **(4)** Subsection (2)(b) overrides sections 27(5) and 116 of the Reserves Act 1977 and, in the event of inconsistency, any other enactment to the contrary.
+- **(4)** Subsection (2)﻿(b) overrides sections 27(5) and 116 of the Reserves Act 1977 and, in the event of inconsistency, any other enactment to the contrary.

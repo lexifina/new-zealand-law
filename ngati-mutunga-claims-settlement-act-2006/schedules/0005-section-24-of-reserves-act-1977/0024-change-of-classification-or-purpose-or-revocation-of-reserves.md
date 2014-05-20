@@ -12,7 +12,7 @@
 
 - **(2)** Before any classification or purpose is changed or any reservation is revoked pursuant to subsection (1),—
 
-  - **(a)** where subsection (1)(a) applies and there is an administering body of the reserve, the Commissioner shall notify the administering body in writing as to the Minister’s reasons for considering that a change of classification or purpose is advisable or, as the case may be, that the reservation should be revoked, and shall invite the administering body to comment thereon in writing to the Commissioner:
+  - **(a)** where subsection (1)﻿(a) applies and there is an administering body of the reserve, the Commissioner shall notify the administering body in writing as to the Minister’s reasons for considering that a change of classification or purpose is advisable or, as the case may be, that the reservation should be revoked, and shall invite the administering body to comment thereon in writing to the Commissioner:
 
   - **(b)** the administering body of the reserve after consulting the Commissioner, or the Commissioner if there is no administering body, shall publicly notify the proposed change of classification or purpose or proposed revocation of reservation, as the case may be, specifying the reason or reasons for the proposal:
 
@@ -20,7 +20,7 @@
 
     provided that, where the date of the first publication of the notice of the proposal falls between the period commencing with the tenth day of December in any year and ending with the tenth day of January in the next succeeding year, notice of objection to the proposed change or revocation may be given at any time before the tenth day of February next following that period:
 
-  - **(d)** where a local authority which is not the administering body initiates action under subsection (1)(b) to change the classification or purpose of or to revoke the reservation of the whole or part of the land as a reserve, the local authority shall notify the administering body in writing of the resolution of the local authority, and the reasons for it, and the administering body shall notify the Commissioner in writing of the attitude of the administering body to the proposed change of classification or purpose or to the proposed revocation:
+  - **(d)** where a local authority which is not the administering body initiates action under subsection (1)﻿(b) to change the classification or purpose of or to revoke the reservation of the whole or part of the land as a reserve, the local authority shall notify the administering body in writing of the resolution of the local authority, and the reasons for it, and the administering body shall notify the Commissioner in writing of the attitude of the administering body to the proposed change of classification or purpose or to the proposed revocation:
 
   - **(e)** the Minister shall as soon as practicable consider the proposed change of classification or purpose or revocation and all objections received thereto and, in the case of objections made to an administering body, the resolution of the administering body thereon, and, in any case where paragraph (d) applies, the attitude of the administering body to the proposal:
 
@@ -35,10 +35,14 @@
 - **(4)** No revocation of the reservation of any land as a nature or scientific reserve, or any part thereof, shall be made except where in the opinion of the Minister the reserve or the part thereof is, by reason of the destruction of the forest, bush, or other vegetation, or of the fauna or scientific or natural features thereon, or for any other like cause, no longer suitable for the purposes of its classification.
 
 - **(5)** No change of classification or purpose nor any revocation of reservation of an historic reserve or any part thereof shall be made, except where, in the opinion of the Minister, the reserve or the part thereof is by reason of the destruction of the historic features or for any other cause no longer suitable for the purpose of its classification, or where, in the opinion of the Minister, the change of classification or purpose or the revocation is required in the public interest.
-  The Minister shall obtain a report from the New Zealand Historic Places Trust before making his decision.
+  The Minister shall obtain a report from Heritage New Zealand Pouhere Taonga before making his decision.
 
 - **(6)** Subsection (2) shall not apply to any government purpose reserve, but no change of classification or purpose or revocation of the reservation of such a reserve or any part of such a reserve shall be made without the prior approval of the Minister appointed under section 22 or section 36 to control and manage that reserve.
 
 - **(7)** Subsection (2) shall not apply to any local purpose reserve, other than a reserve made on a subdivision of land under section 13 of the Land Subdivision in Counties Act 1946 or a reserve vested in the Corporation of a borough pursuant to the Municipal Corporations Act 1954 or the Corporation of a county pursuant to Part 2 of the Counties Amendment Act 1961 or section 16 of the Land Act 1924 or section 17 of the Land Laws Amendment Act 1920 or Part 20 of the Local Government Act 1974 (as enacted by section 2 of the Local Government Amendment Act 1978) or as a condition of any resource consent under the Resource Management Act 1991:
 
   provided that the Minister may, after considering such evidence as may be submitted to him, direct that the proposals be publicly notified, and in that case subsection (2) shall apply.
+
+## History
+
+- Schedule 5 section 24(5): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

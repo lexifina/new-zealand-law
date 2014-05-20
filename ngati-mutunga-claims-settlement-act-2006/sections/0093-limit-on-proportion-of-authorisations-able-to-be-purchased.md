@@ -10,4 +10,4 @@
 
   - **(b)** in either case, must be of not less than fair average quality in terms of the relevant portion of the specified coastal area, relative to the quality of those portions for all other authorisations that are the subject of the tender.
 
-- **(2)** The limit specified in subsection (1)(a)(i) may be exceeded if the size and shape of the part of the specified coastal area for the authorisations that are the subject of the tender make it impractical to comply with the limitation.
+- **(2)** The limit specified in subsection (1)﻿(a)﻿(i) may be exceeded if the size and shape of the part of the specified coastal area for the authorisations that are the subject of the tender make it impractical to comply with the limitation.

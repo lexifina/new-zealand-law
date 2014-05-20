@@ -30,7 +30,7 @@
 
     - **(i)** Mutunga (son of Kahukura and Hinemoe), Hinetuhi, and Hineweo; or
 
-    - **(ii)** a recognised ancestor of any whānau, hapū, or group referred to in subsection (1)(a) or (b); and
+    - **(ii)** a recognised ancestor of any whānau, hapū, or group referred to in subsection (1)﻿(a) or (b); and
 
   - **(b)** predominantly in relation to the area of interest.
 

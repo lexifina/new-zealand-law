@@ -12,6 +12,6 @@ The effects of a revocation under section 24 of the Reserves Act 1977 are thatâ€
 
   - **(i)** any restrictions, encumbrances, liens, and interests specified in the notice given by the Minister under section 24(1) of the Reserves Act 1977; and
 
-  - **(ii)** (in particular) the rights of persons referred to in section 40(3)(a) and (b) to the extent specified in those provisions; and
+  - **(ii)** (in particular) the rights of persons referred to in section 40(3)ï»¿(a) and (b) to the extent specified in those provisions; and
 
 - **(c)** sections 39, 40(1), (2), (5), and (6), and 45 cease to apply to the vested recreation reserve.

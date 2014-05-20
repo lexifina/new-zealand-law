@@ -8,6 +8,6 @@
 
   - **(b)** made in the form set out in Part 3 of Schedule 1 of the Cultural Redress Schedule, or as varied in accordance with section 67.
 
-- **(3)** If there is inconsistency between the provisions of the form used for the Nohoanga entitlement under subsection (2)(b) and the provisions of this subpart, the provisions of this subpart prevail.
+- **(3)** If there is inconsistency between the provisions of the form used for the Nohoanga entitlement under subsection (2)﻿(b) and the provisions of this subpart, the provisions of this subpart prevail.
 
 - **(4)** The Nohoanga entitlement must, at the option of the trustees, be renewed for further terms of 10 years unless the Nohoanga entitlement is terminated under section 82 or 83.

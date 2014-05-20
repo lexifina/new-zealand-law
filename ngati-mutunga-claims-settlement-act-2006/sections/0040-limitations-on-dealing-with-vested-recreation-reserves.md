@@ -18,7 +18,7 @@
 
   - **(b)** confer or impose on the trustees any rights or obligations referred to in paragraph (a).
 
-- **(4)** The rights and obligations referred to in subclause (3)(a) are limited to those rights and obligations that arise before any revocation of the reserve status of a vested recreation reserve.
+- **(4)** The rights and obligations referred to in subclause (3)﻿(a) are limited to those rights and obligations that arise before any revocation of the reserve status of a vested recreation reserve.
 
 - **(5)** The trustees must not dispose of, transfer, or charge (including mortgage) a vested recreation reserve.
 

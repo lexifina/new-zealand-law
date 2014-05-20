@@ -52,13 +52,13 @@
 
       - **(D)** section 108 (bylaws to be approved by Minister).
 
-- **(3)** If the Minister exercises his or her power, under section 27 of the Reserves Act 1977, to cancel the deemed continuation of a vesting of a vested recreation reserve under subsection (1)(a)—
+- **(3)** If the Minister exercises his or her power, under section 27 of the Reserves Act 1977, to cancel the deemed continuation of a vesting of a vested recreation reserve under subsection (1)﻿(a)—
 
   - **(a)** the reserve is to be treated as if it were revested in the Crown under section 27(1) or (4) of the Reserves Act 1977, as the case may be; and
 
   - **(b)** the Minister may then vest that reserve in a local authority, trustees, or any other lawful authority under section 26 of the Reserves Act 1977, and the reserve is then to be treated as if it were vested in that local authority, those trustees, or that other lawful authority.
 
-- **(4)** In subsections (2)(c)(ii)(C) and (3)(b), **trustees** has the meaning given to it in section 2(1) of the Reserves Act 1977.
+- **(4)** In subsections (2)﻿(c)﻿(ii)﻿(C) and (3)﻿(b), **trustees** has the meaning given to it in section 2(1) of the Reserves Act 1977.
 
 - **(5)** Subsections (2) and (3) do not limit subsection (1).
 

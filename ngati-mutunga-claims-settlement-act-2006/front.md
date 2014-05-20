@@ -1,10 +1,10 @@
 # Ngāti Mutunga Claims Settlement Act 2006: long title
 
 PreambleBackground1The Treaty of Waitangi (te Tiriti o Waitangi), as set out in English and Māori in Schedule 1 of the Treaty of Waitangi Act 1975, was signed in 1840:2Recitals (3) to (28) of this Preamble present, in summary form, the background to the Ngāti Mutunga historical claims, and a summary of the historical account, that are set out in the deed of settlement entered into by Ngāti Mutunga and the Crown:The rohe of Ngāti Mutunga3According to Ngāti Mutunga, the traditional rohe of Ngāti Mutunga is indelibly etched into both physical and historical landscapes.
-The Titoki ridge rising from the marine shelf in the northwest signals interface with Ngāti Tama.
-From here, the Titoki Stream outlines the extremities of tūpuna mana as far north as the Mangahia Stream from which an easterly direction is struck to Huanui, then northeast to Waitara-iti.
+The Titoki ridge rising from the marine shelf in the north-west signals interface with Ngāti Tama.
+From here, the Titoki Stream outlines the extremities of tūpuna mana as far north as the Mangahia Stream from which an easterly direction is struck to Huanui, then north-east to Waitara-iti.
 The rohe then finds a natural eastern definition in the Waitara River as the river flows southward to the Pouiatoa precinct.
-From here the border extends further south and then northwest along the Waitara River to a point where the river connects with the Makara Stream.
+From here the border extends further south and then north-west along the Waitara River to a point where the river connects with the Makara Stream.
 The confines of mana whenua are then traced in a northerly direction skirting slightly west of the Poukekewa, Poutotara, and Pukemai Streams.
 The Mangahewa Stream then provides an outline for the duration of the course to the coast.
 The old settlement in the district of Te Rau o te Huia was bounded by the Waiau River and its remains mark the area of Ngāti Mutunga’s traditional southern boundary:4The area of the Ngāti Mutunga rohe described above was approximately 63 200 hectares (156 000 acres) according to a digital map calculation in 2003:Taranaki wars5The Crown proclaimed martial law throughout Taranaki on 22 February 1860.

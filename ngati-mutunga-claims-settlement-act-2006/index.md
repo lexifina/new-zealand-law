@@ -117,7 +117,7 @@
 - [Section 49: Purposes of statutory acknowledgements](sections/0049-purposes-of-statutory-acknowledgements.md)
 - [Section 50: Relevant consent authorities to have regard to statutory acknowledgements](sections/0050-relevant-consent-authorities-to-have-regard-to-statutory-acknowledgeme.md)
 - [Section 51: Environment Court to have regard to statutory acknowledgements](sections/0051-environment-court-to-have-regard-to-statutory-acknowledgements.md)
-- [Section 52: Historic Places Trust and Environment Court to have regard to statutory acknowledgements](sections/0052-historic-places-trust-and-environment-court-to-have-regard-to-statutor.md)
+- [Section 52: Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgements](sections/0052-heritage-new-zealand-pouhere-taonga-and-environment-court-to-have-rega.md)
 - [Section 53: Recording statutory acknowledgements on statutory plans](sections/0053-recording-statutory-acknowledgements-on-statutory-plans.md)
 - [Section 54: Distribution of resource consent applications to trustees](sections/0054-distribution-of-resource-consent-applications-to-trustees.md)
 - [Section 55: Use of statutory acknowledgements](sections/0055-use-of-statutory-acknowledgements.md)

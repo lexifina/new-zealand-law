@@ -14,7 +14,7 @@
 
   - **(b)** signing the Okoki Pā Covenant, and returning it to the Crown, within 20 business days after the Crown provides the Okoki Pā Covenant to the trustees.
 
-- **(4)** If the trustees comply with subsection (3)(b)—
+- **(4)** If the trustees comply with subsection (3)﻿(b)—
 
   - **(a)** by or on the settlement date, the Okoki Pā site will vest in the trustees on the settlement date; or
 

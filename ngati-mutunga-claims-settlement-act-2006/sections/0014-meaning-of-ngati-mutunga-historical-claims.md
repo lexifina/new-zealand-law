@@ -38,12 +38,12 @@
 
   - **(c)** does not include the following claims:
 
-    - **(i)** a claim that a member of Ngāti Mutunga, or a whānau, hapū, or group referred to in section 13(1)(a) or (b) may have that is, or is founded on, a right arising as a result of being descended from an ancestor who is not a Ngāti Mutunga Tupuna; or
+    - **(i)** a claim that a member of Ngāti Mutunga, or a whānau, hapū, or group referred to in section 13(1)﻿(a) or (b) may have that is, or is founded on, a right arising as a result of being descended from an ancestor who is not a Ngāti Mutunga Tupuna; or
 
     - **(ii)** a claim that Ngāti Mutunga may have as a result of a loss of interest in land in New Zealand, or in the natural or physical resources in that land, if the land is outside the Taranaki Land District; or
 
     - **(iii)** a claim that a representative entity may have to the extent that the claim is, or is based on, a claim referred to in subparagraph (i) or subparagraph (ii).
 
-- **(2)** Subsection (1)(a) is not limited by subsection (1)(b).
+- **(2)** Subsection (1)﻿(a) is not limited by subsection (1)﻿(b).
 
 - **(3)** For the purposes of this section, **land in New Zealand** means land within the baseline described in sections 5, 6, and 6A of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (being the low-water mark along the coast of New Zealand, including all islands, except as otherwise provided in section 6 or section 6A of that Act).

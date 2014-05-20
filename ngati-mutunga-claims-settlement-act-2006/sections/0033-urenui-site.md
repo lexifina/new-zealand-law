@@ -16,7 +16,7 @@
 
   - **(b)** signing the Urenui Covenant, and returning it to the Crown, within 20 business days after the Crown provides the Urenui Covenant to the trustees.
 
-- **(4)** If the trustees comply with subsection (3)(b)—
+- **(4)** If the trustees comply with subsection (3)﻿(b)—
 
   - **(a)** by or on the settlement date, the Urenui site will vest in the trustees on the settlement date; or
 

@@ -1,6 +1,6 @@
 # Section 67: Terms and conditions of Nohoanga entitlement may be varied
 
-- **(1)** The form of the Nohoanga entitlement may be varied from the form specified in section 65(2)(b) by—
+- **(1)** The form of the Nohoanga entitlement may be varied from the form specified in section 65(2)﻿(b) by—
 
   - **(a)** the addition by the land holding agent, at the time of the grant of the Nohoanga entitlement, of terms reasonably required by the Crown to protect and preserve—
 

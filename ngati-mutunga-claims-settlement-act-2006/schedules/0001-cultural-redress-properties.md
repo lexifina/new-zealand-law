@@ -11,7 +11,7 @@
 | Te Rau o Te Huia Pā site | *Taranaki Land District—New Plymouth District*1 399 square metres, more or less, being Section 11 Block III Waitara Survey District. All *Gazette* Notice 191566. | Subject to the informal grazing right of R D Paul. |
 | Ngapapa site | *Taranaki Land District—New Plymouth District*1 012 square metres, more or less, being Section 101 Town of Urenui. All Computer Freehold Register TN152/197. |  |
 | Urenui site | *Taranaki Land District—New Plymouth District*112.6366 hectares, more or less, being Subdivision 2 of Section 12 Block VIII Waitara Survey District. Part *Gazette* 1864 page 461. | Subject to the conservation covenant referred to in section 33(3). |
-| Te Urenui Pā site | *Taranaki Land District—New Plymouth District*2.8834 hectares, more or less, being Urenui 2B1. All Proclamation W.2854. | Subject to the conservation covenant referred to in section 34(3). |
+| Te Urenui Pā site | *Taranaki Land District—New Plymouth District*2.8834 hectares, more or less, being Urenui 2B1. All Proclamation W﻿.﻿2854. | Subject to the conservation covenant referred to in section 34(3). |
 | Okoki Pā site | *Taranaki Land District—New Plymouth District*15.0100 hectares, more or less, being Section 2, SO 365383. Part *Gazette* Notice 148849. | Subject to the conservation covenant referred to in section 35(3).Subject to the grazing permit concession (WA-15919B-GRA) dated 22 February 2005 issued under Part 3B of the Conservation Act 1987 to Ashbrook Farms Limited. |
 
 ### Part 2: Cultural redress property vested to hold and administer as historic reserve

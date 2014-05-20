@@ -26,6 +26,6 @@
 
   - **(b)** the reservation of part of that vested recreation reserve is revoked (in which case the vesting of that part is a disposition for the purposes of Part 4A).
 
-- **(8)** Sections 24(2A), 24A, and 24AA of the Conservation Act 1987 do not apply to the dispositions referred to in subsections (5), (7)(a), and (7)(b).
+- **(8)** Sections 24(2A), 24A, and 24AA of the Conservation Act 1987 do not apply to the dispositions referred to in subsections (5), (7)﻿(a), and (7)﻿(b).
 
 - **(9)** Nothing in sections 37 to 42 affects the rights of Ngāti Mutunga or the trustees under the Protected Objects Act 1975 in relation to taonga tūturu.
