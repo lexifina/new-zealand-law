@@ -54,7 +54,7 @@
 
 - **(2)** However, **Te Arawa lakes historical claims** does not include—
 
-  - **(a)** a claim that a member of Te Arawa, or an iwi, hapū, group, family, or whānau referred to in section 12(1)(c) may have that is founded on a right arising as a result of being descended from an ancestor who is not a Te Arawa ancestor; or
+  - **(a)** a claim that a member of Te Arawa, or an iwi, hapū, group, family, or whānau referred to in section 12(1)﻿(c) may have that is founded on a right arising as a result of being descended from an ancestor who is not a Te Arawa ancestor; or
 
   - **(b)** any claim that Te Arawa has or may have to the extent that the claim does not arise from or relate to all or any of the Te Arawa lakes, the 1922 arrangements, or the annuity, including (but not limited to) any claim relating to—
 
@@ -70,4 +70,4 @@
 
   - **(c)** a claim that a representative entity may have to the extent that the claim is, or is based on, a claim referred to in paragraph (a) or paragraph (b).
 
-- **(3)** Subsection (1)(a) is not limited by subsection (1)(b) or (c).
+- **(3)** Subsection (1)﻿(a) is not limited by subsection (1)﻿(b) or (c).

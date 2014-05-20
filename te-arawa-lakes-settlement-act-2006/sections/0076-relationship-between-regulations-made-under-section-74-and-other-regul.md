@@ -14,4 +14,4 @@
 
   - **(d)** the Fisheries (Kaimoana Customary Fishing) Regulations 1998, to the extent that they apply to the included species.
 
-- **(2)** However, regulations made under section 74(1) prevail in relation to all or part of the Te Arawa fisheries area only if a management committee is appointed in accordance with section 74(1)(b) and (c) to manage customary food gathering in relation to all or part of the Te Arawa fisheries area.
+- **(2)** However, regulations made under section 74(1) prevail in relation to all or part of the Te Arawa fisheries area only if a management committee is appointed in accordance with section 74(1)﻿(b) and (c) to manage customary food gathering in relation to all or part of the Te Arawa fisheries area.

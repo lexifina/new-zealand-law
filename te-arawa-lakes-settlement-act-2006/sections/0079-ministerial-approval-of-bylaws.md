@@ -16,7 +16,7 @@
 
 - **(2)** The Minister of Fisheries, when notified of bylaws under subsection (1), must, as soon as is reasonably practicable, but not later than 40 business days after receiving that notification, determine whether to approve or to reject the bylaws.
 
-- **(3)** In making a determination under subsection (2), the Minister of Fisheries must take into account the statement provided by the Trustees of the Te Arawa Lakes Trust under subsection (1)(b)(i).
+- **(3)** In making a determination under subsection (2), the Minister of Fisheries must take into account the statement provided by the Trustees of the Te Arawa Lakes Trust under subsection (1)﻿(b)﻿(i).
 
 - **(4)** When the Minister of Fisheries approves bylaws under subsection (2), the Minister must, as soon as practicable, publish the approved bylaws in the *Gazette*.
 

@@ -6,7 +6,7 @@
 
   **customary food gathering** means the taking of included species from, or their management within, the Te Arawa fisheries area—
 
-  - **(a)** for a purpose authorised by the Trustees of the Te Arawa Lakes Trust or persons appointed in accordance with regulations made under section 74(1)(a) to (c); and
+  - **(a)** for a purpose authorised by the Trustees of the Te Arawa Lakes Trust or persons appointed in accordance with regulations made under section 74(1)﻿(a) to (c); and
 
   - **(b)** to the extent that the taking or management—
 

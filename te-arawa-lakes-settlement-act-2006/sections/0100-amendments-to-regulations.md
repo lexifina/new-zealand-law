@@ -8,8 +8,6 @@
 
   **Te Arawa fisheries area** has the same meaning as in section 72(1) of the Te Arawa Lakes Settlement Act 2006
 
-  .
-
 - **(3)** Regulation 4 of the Fisheries (Kaimoana Customary Fishing) Regulations 1998 (SR 1998/434) is amended by inserting, after subclause (1), the following subclause:
 
   - **(1A)** However, these regulations do not limit any regulations made under section 74 of the Te Arawa Lakes Settlement Act 2006, to the extent that the later regulations relate to included species in the Te Arawa fisheries area.

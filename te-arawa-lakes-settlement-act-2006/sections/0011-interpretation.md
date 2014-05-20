@@ -118,7 +118,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** the streams and rivers flowing into the Te Arawa lakes, to the extent specifically provided for in clauses 6 to 8 of the fisheries protocol
 
-**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued by section 38 of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **included species** has the meaning set out in section 72(1)
 
@@ -126,7 +126,7 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
-**member of Te Arawa** means an individual referred to in section 12(1)(b)
+**member of Te Arawa** means an individual referred to in section 12(1)﻿(b)
 
 **protected New Zealand objects protocol** means a protocol issued under section 52 by the Minister for Arts, Culture and Heritage that—
 
@@ -162,9 +162,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** a person (including a trustee) acting for, or on behalf of,—
 
-  - **(i)** the collective group referred to in section 12(1)(a):
+  - **(i)** the collective group referred to in section 12(1)﻿(a):
 
-  - **(ii)** 1 or more of the iwi, hapū, groups, families, or whānau referred to in section 12(1)(b):
+  - **(ii)** 1 or more of the iwi, hapū, groups, families, or whānau referred to in section 12(1)﻿(b):
 
   - **(iii)** 1 or more members of Te Arawa
 
@@ -269,3 +269,5 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 11 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 11 ***Heritage New Zealand Pouhere Taonga***: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 11 ***Historic Places Trust***: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

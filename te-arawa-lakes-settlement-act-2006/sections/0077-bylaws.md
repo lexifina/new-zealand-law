@@ -1,6 +1,6 @@
 # Section 77: Bylaws
 
-- **(1)** Bylaws made under regulations made under section 74(1)(f) may restrict or prohibit—
+- **(1)** Bylaws made under regulations made under section 74(1)﻿(f) may restrict or prohibit—
 
   - **(a)** the included species that may be taken or possessed:
 

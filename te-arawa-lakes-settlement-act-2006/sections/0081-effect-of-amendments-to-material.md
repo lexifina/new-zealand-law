@@ -14,8 +14,8 @@
 
   - **(b)** have been made,—
 
-    - **(i)** in the case of material referred to in subsection (1)(a) and (b), in the manner provided in the deed of settlement; and
+    - **(i)** in the case of material referred to in subsection (1)﻿(a) and (b), in the manner provided in the deed of settlement; and
 
-    - **(ii)** in the case of material referred to in subsection (1)(c), in the manner provided in that material.
+    - **(ii)** in the case of material referred to in subsection (1)﻿(c), in the manner provided in that material.
 
 - **(3)** The Trustees of the Te Arawa Lakes Trust must provide to the chief executive of the Ministry of Justice copies of any amendments to the Rotorua Lakes Strategy Group agreement as soon as is reasonably practicable after the amendments have been made.

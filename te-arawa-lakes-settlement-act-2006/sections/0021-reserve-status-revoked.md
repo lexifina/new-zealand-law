@@ -6,4 +6,4 @@
 
   - **(a)** that part vests in the Crown as Crown land under the Land Act 1948, subject to section 82(1) of the Reserves Act 1977; and
 
-  - **(b)** the Minister of Conservation may direct that the payment for that part be paid and applied in the manner provided for in section 82(1) of the Reserves Act 1977 as if the direction had been given under section 82(1)(a) of that Act.
+  - **(b)** the Minister of Conservation may direct that the payment for that part be paid and applied in the manner provided for in section 82(1) of the Reserves Act 1977 as if the direction had been given under section 82(1)﻿(a) of that Act.

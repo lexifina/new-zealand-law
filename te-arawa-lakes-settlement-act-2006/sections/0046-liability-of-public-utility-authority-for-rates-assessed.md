@@ -4,4 +4,4 @@ A public utility authority must reimburse the Trustees of the Te Arawa Lakes Tru
 
 - **(a)** liable for the rates assessed as the owners of the relevant Te Arawa lakebed; and
 
-- **(b)** not otherwise able to require reimbursement of those rates by charging under an enactment, as provided for by section 38(3)(b) or section 39(b).
+- **(b)** not otherwise able to require reimbursement of those rates by charging under an enactment, as provided for by section 38(3)﻿(b) or section 39(b).
