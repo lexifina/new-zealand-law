@@ -44,7 +44,7 @@ Hazardous Substances and New Organisms Act 1996
 
 Health Act 1956
 
-Historic Places Act 1980
+Heritage New Zealand Pouhere Taonga Act 2014
 
 Iron and Steel Industry Act 1959
 
@@ -111,6 +111,10 @@ Wildlife Act 1953
 > Schedule Hauraki Gulf Marine Park Act 2000: inserted, on 27 February 2000, by section 49 of the Hauraki Gulf Marine Park Act 2000 (2000 No 1).
 
 > Schedule Hazardous Substances and New Organisms Act 1996: inserted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+
+> Schedule Heritage New Zealand Pouhere Taonga Act 2014: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
+> Schedule Historic Places Act 1980: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 > Schedule Local Government Act 2002: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
