@@ -101,7 +101,7 @@
 - [Section 59: Statutory acknowledgements by the Crown](sections/0059-statutory-acknowledgements-by-the-crown.md)
 - [Section 60: Consent authorities must have regard to statutory acknowledgments](sections/0060-consent-authorities-must-have-regard-to-statutory-acknowledgments.md)
 - [Section 61: Environment Court to have regard to statutory acknowledgements](sections/0061-environment-court-to-have-regard-to-statutory-acknowledgements.md)
-- [Section 62: Historic Places Trust and Environment Court to have regard to statutory acknowledgements](sections/0062-historic-places-trust-and-environment-court-to-have-regard-to-statutor.md)
+- [Section 62: Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgements](sections/0062-heritage-new-zealand-pouhere-taonga-and-environment-court-to-have-rega.md)
 - [Section 63: Recording of statutory acknowledgements on statutory plans](sections/0063-recording-of-statutory-acknowledgements-on-statutory-plans.md)
 - [Section 64: Distribution of applications to Te Uri o Hau governance entity](sections/0064-distribution-of-applications-to-te-uri-o-hau-governance-entity.md)
 - [Section 65: Use of statutory acknowledgement with submissions](sections/0065-use-of-statutory-acknowledgement-with-submissions.md)

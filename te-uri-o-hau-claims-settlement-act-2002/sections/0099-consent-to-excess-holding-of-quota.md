@@ -14,4 +14,4 @@
 
   **Minister** has the same meaning as in section 2(1) of the Fisheries Act 1996
 
-  **shellfish quota** has the same meaning as in the deed granting a right of first refusal over shellfish quota referred to in subsection (3)(a)(i).
+  **shellfish quota** has the same meaning as in the deed granting a right of first refusal over shellfish quota referred to in subsection (3)﻿(a)﻿(i).

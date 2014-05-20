@@ -4,6 +4,6 @@
 
 - **(2)** An easement granted under subsection (1)—
 
-  - **(a)** is registrable under 17ZA(2) of the Conservation Act 1987 as if it were a deed to which that provision applied; and
+  - **(a)** is registrable under section 17ZA(2) of the Conservation Act 1987 as if it were a deed to which that provision applied; and
 
   - **(b)** is enforceable on its terms despite Part 3B of the Conservation Act 1987.

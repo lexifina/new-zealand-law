@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 64(2)(a): amended, on 1 August 2003, by section 107(2)(a) of the Resource Management Amendment Act 2003 (2003 No 23).
-- Section 64(2)(b): amended, on 1 August 2003, by section 107(2)(b) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 64(2)﻿(a): amended, on 1 August 2003, by section 107(2)﻿(a) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 64(2)﻿(b): amended, on 1 August 2003, by section 107(2)﻿(b) of the Resource Management Amendment Act 2003 (2003 No 23).

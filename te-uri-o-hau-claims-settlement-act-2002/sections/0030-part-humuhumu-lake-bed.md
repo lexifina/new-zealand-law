@@ -18,4 +18,4 @@
 
     - **(ii)** lawful rights to own, use, and occupy structures attached to the bed of Lake Humuhumu.
 
-- **(3)** In this section, **part Humuhumu lake bed** means the land described by that name in Schedule 2.
+- **(4)** In this section, **part Humuhumu lake bed** means the land described by that name in Schedule 2.

@@ -22,4 +22,4 @@
 
   - **(h)** a person acting on behalf of any 1 or more persons who comprise a part of, are beneficiaries of, or are members of any 1 or more persons or groups referred to in paragraphs (a) to (f).
 
-- **(2)** To avoid doubt, subsection (1)(d) does not include any individuals, families, or tribal groups who make a claim on the basis of descent from a tribal group other than Te Uri o Hau.
+- **(2)** To avoid doubt, subsection (1)﻿(d) does not include any individuals, families, or tribal groups who make a claim on the basis of descent from a tribal group other than Te Uri o Hau.

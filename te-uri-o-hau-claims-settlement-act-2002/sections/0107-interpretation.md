@@ -78,7 +78,7 @@ In this subpart,—
 
 > Section 107 *protected New Zealand object*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 
-> Section 107 *protocol* paragraph (a)(iv): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+> Section 107 *protocol* paragraph (a)﻿(iv): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 
 > Section 107 *taonga tūturu*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 

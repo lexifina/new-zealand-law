@@ -9,7 +9,7 @@
 | Pukekaroro site |  | North Auckland Land District – Kaipara District |  |  |
 |  |  | 11.1700 hectares, more or less, being Section 1 SO 70762. Part Certificate of Title 1123/287. 1.3000 hectares, more or less, being Sections 2 and 3 SO 70762. Part *Gazette* Notice 764049.1. |  | Subject to a protected private land agreement as set out in Schedule 4.2 of the deed of settlement. |
 | Pukeareinga site |  | North Auckland Land District – Kaipara District |  |  |
-|  |  | 283 square metres, more or less, being Section 1 SO 70764. Part Proclamation 5362. |  | Subject to a conservation convenant as set out in Schedule 4.3 of the deed of settlement. |
+|  |  | 283 square metres, more or less, being Section 1 SO 70764. Part Proclamation 5362. |  | Subject to a conservation covenant as set out in Schedule 4.3 of the deed of settlement. |
 | First Whakahuranga Pa site |  | North Auckland Land District – Rodney District |  |  |
 |  |  | 3 191 square metres, more or less, being Lot 1 DP 211035. All Transfer D692397.5. |  | Subject to a right of way as set out in Schedule 4.4 of the deed of settlement;Together with:a right of way created by Transfer D 036844.1;a right of way specified in Easement Certificate D194200.1;a right of way shown marked A on DP 211035. |
 | Second Whakahuranga Pa site |  | North Auckland Land District – Rodney District |  |  |

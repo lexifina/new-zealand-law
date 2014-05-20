@@ -34,7 +34,7 @@ Under section 58 of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.2 of the
 
 - **(a)** to require that consent authorities forward summaries of resource consent applications to Te Uri o Hau governance entity as required by regulations made under section 64 of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.8 of the deed of settlement); and
 
-- **(b)** to require that consent authorities, the Historic Places Trust or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Mangawhai marginal strip, as provided in sections 60 to 62 of Te Uri o Hau Claims Settlement Act 2002 (clauses 5.2.4, 5.2.5, and 5.2.6 of the deed of settlement); and
+- **(b)** to require that consent authorities, Heritage New Zealand Pouhere Taonga or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Mangawhai marginal strip, as provided in sections 60 to 62 of Te Uri o Hau Claims Settlement Act 2002 (clauses 5.2.4, 5.2.5, and 5.2.6 of the deed of settlement); and
 
 - **(c)** to enable Te Uri o Hau governance entity and any member of Te Uri o Hau to cite this statutory acknowledgement as evidence of the association of Te Uri o Hau to the Mangawhai marginal strip as provided in section 65 of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.11 of the deed of settlement); and
 
@@ -55,3 +55,5 @@ Except as expressly provided in Part 5 of Te Uri o Hau Claims Settlement Act 200
 ### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement in respect of the Mangawhai marginal strip to a party or parties other than Te Uri o Hau or Te Uri o Hau governance entity.
+
+> Schedule 6: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

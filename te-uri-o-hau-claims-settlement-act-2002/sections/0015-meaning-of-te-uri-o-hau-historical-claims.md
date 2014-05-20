@@ -12,7 +12,7 @@
 
       - **(B)** by or under legislation; and
 
-  - **(b)** all the claims to the Waitangi Tribunal to which paragraphs (a)(i) and (ii) apply that specifically relate to Te Uri o Hau claimants, including—
+  - **(b)** all the claims to the Waitangi Tribunal to which paragraphs (a)﻿(i) and (ii) apply that specifically relate to Te Uri o Hau claimants, including—
 
     - **(i)** Wai 229 (Otamatea Lands Claim); and
 
@@ -32,7 +32,7 @@
 
     - **(ix)** Wai 721 (Kaipara Lands and Resources Claim); and
 
-  - **(c)** all other claims to the Waitangi Tribunal to which paragraph (a)(i) and (ii) apply, so far as they relate to Te Uri o Hau claimants, including—
+  - **(c)** all other claims to the Waitangi Tribunal to which paragraph (a)﻿(i) and (ii) apply, so far as they relate to Te Uri o Hau claimants, including—
 
     - **(i)** Wai 121 (Ngati Whatua Lands and Fisheries Claim); and
 
@@ -54,4 +54,4 @@
 
 - **(2)** Paragraphs (b) and (c) of subsection (1) do not limit paragraph (a) of that subsection.
 
-- **(3)** For the purposes of subsection (1)(d), the **Mangawhai Deed** is the deed dated 3 March 1854 between the vendors of the Mangawhai Block and the Crown.
+- **(3)** For the purposes of subsection (1)﻿(d), the **Mangawhai Deed** is the deed dated 3 March 1854 between the vendors of the Mangawhai Block and the Crown.
