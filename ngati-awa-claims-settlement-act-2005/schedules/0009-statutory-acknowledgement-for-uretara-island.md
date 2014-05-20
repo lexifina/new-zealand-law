@@ -48,7 +48,7 @@ Uretara Island is one of the areas where the footprints of Ngāti Awa tipuna rem
 It is a place where the people of Ngāti Awa would be able to sit and reflect on the life of their ancestors sensing the ihi (power), wehi (fear), and the mauri (life force) emanating from the land and water.
 
 The Ngāti Awa tipuna had considerable knowledge of whakapapa, traditional trails and tauranga waka, places for gathering kai, other taonga, and ways in which to use the resources of Uretara Island.
-The tipuna were also knowleageable in the relationship of people with the area and their dependence on it, and tikanga for the proper and sustainable utilisation of resources.
+The tipuna were also knowledgeable in the relationship of people with the area and their dependence on it, and tikanga for the proper and sustainable utilisation of resources.
 All of these values remain important to the hapū of Ngāti Awa today.
 
 Uretara Island is also the repository of kōiwi tangata.
@@ -64,7 +64,7 @@ Mauri is a critical element of the spiritual relationship of Ngāti Awa whānui 
 
 Under section 41, and without limiting the rest of this schedule, the purposes of this statutory acknowledgement are—
 
-- **(a)** to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Uretara Island, as provided in sections 42 to 44; and
+- **(a)** to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Uretara Island, as provided in sections 42 to 44; and
 
 - **(b)** to require that relevant consent authorities forward summaries of resource consent applications to the Ngāti Awa governance entity as provided in section 46; and
 
@@ -85,3 +85,5 @@ Except as expressly provided in subpart 3 of Part 4, this statutory acknowledgem
 ### No limitation on the Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of Uretara Island to a person or persons other than Ngāti Awa or a representative entity.
+
+> Schedule 9: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

@@ -16,4 +16,4 @@
 
   - **(d)** any reference in the lease referred to in paragraph (a) to the Minister or Council must be read as a reference to the lessor under the lease.
 
-- **(5)** Despite subsection (4)(b) and (c), the lease referred to in subsection (4)(a) continues to be enforceable in accordance with its terms.
+- **(5)** Despite subsection (4)﻿(b) and (c), the lease referred to in subsection (4)﻿(a) continues to be enforceable in accordance with its terms.

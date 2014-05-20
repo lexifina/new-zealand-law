@@ -6,7 +6,7 @@
 
   - **(b)** notify the Registrar-General of his or her obligations under this section relating to the transfer.
 
-- **(2)** The Registrar-General must, on receiving notification under subsection (1)(b), note on the computer freehold registers for the transferred land a statement that the land is subject to the right of access referred to in section 147(1).
+- **(2)** The Registrar-General must, on receiving notification under subsection (1)﻿(b), note on the computer freehold registers for the transferred land a statement that the land is subject to the right of access referred to in section 147(1).
 
 - **(3)** However, if all the owners of the Kaingaroa Forest land agree in writing that a notation under subsection (2) is not required,—
 

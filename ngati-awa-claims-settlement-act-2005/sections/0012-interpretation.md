@@ -4,7 +4,7 @@ In this Act, unless the context otherwise requires,—
 
 **ancillary claims** and **ancillary deeds of settlement** have the meanings set out in section 161
 
-**archaeological site** has the meaning given by section 2 of the Historic Places Act 1993
+**archaeological site** has the meaning given by section 6 of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
@@ -78,7 +78,7 @@ In this Act, unless the context otherwise requires,—
 
 **fisheries protocol area** means the area shown on the map attached to the fisheries protocol, together with the adjacent waters
 
-**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued by section 38 of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **licensee**, in relation to a Crown forestry licence, means the holder of the licence
 
@@ -210,6 +210,9 @@ In this Act, unless the context otherwise requires,—
 
 - Section 12 *antiquities protocol*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 *antiquities protocol area*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12 *archaeological site*: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 12 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 12 *Heritage New Zealand Pouhere Taonga*: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 12 *Historic Places Trust*: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 12 *protected New Zealand objects protocol*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 *protected New Zealand objects protocol area*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).

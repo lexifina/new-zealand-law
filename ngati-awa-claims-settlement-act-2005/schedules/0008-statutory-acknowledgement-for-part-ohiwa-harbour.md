@@ -70,7 +70,7 @@ Mauri is a critical element of the spiritual relationship of Ngāti Awa whānui 
 
 Under section 41, and without limiting the rest of this schedule, the purposes of this statutory acknowledgement are—
 
-- **(a)** to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Part Ōhiwa Harbour, as provided in sections 42 to 44; and
+- **(a)** to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Part Ōhiwa Harbour, as provided in sections 42 to 44; and
 
 - **(b)** to require that relevant consent authorities forward summaries of resource consent applications to the Ngāti Awa governance entity as provided in section 46; and
 
@@ -91,3 +91,5 @@ Except as expressly provided in subpart 3 of Part 4, this statutory acknowledgem
 ### No limitation on the Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of Part Ōhiwa Harbour to a person or persons other than Ngāti Awa or a representative entity.
+
+> Schedule 8: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

@@ -16,7 +16,7 @@ In this subpart,—
 
 - **(b)** any area of land situated within the redress licensed land that—
 
-  - **(i)** becomes a registered place within the meaning of the Historic Places Act 1993; and
+  - **(i)** is, at any time, entered on the New Zealand Heritage List/Rārangi Kōrero (as defined in section 6 of the Heritage New Zealand Pouhere Taonga Act 2014); and
 
   - **(ii)** is wahi tapu or a wahi tapu area within the meaning of that Act
 
@@ -31,3 +31,7 @@ In this subpart,—
   - **(iii)** Part Rotoehu West Licensed Land; but
 
 - **(b)** excludes, subject to the terms of the Crown forestry licences, all trees and improvements that are excluded from the definition of **the land** in the relevant Crown forestry licences.
+
+## History
+
+- Section 139 *protected site* paragraph (b)﻿(i): replaced, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

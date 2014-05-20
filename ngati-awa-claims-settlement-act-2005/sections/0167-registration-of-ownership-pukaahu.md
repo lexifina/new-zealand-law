@@ -4,7 +4,7 @@ The Registrar-General must, on written application by any person authorised by t
 
 - **(a)** register the Pukaahu governance entity as the proprietor of the fee simple estate in Pukaahu as if—
 
-  - **(i)** the Pukaahu governance entity has given a direction, in compliance with sections 220A(2)(a) and 220A(4) of Te Ture Whenua Maori Act 1993, that Pukaahu be registered in the name of the Pukaahu governance entity as the trust applying to that land; and
+  - **(i)** the Pukaahu governance entity has given a direction, in compliance with sections 220A(2)﻿(a) and 220A(4) of Te Ture Whenua Maori Act 1993, that Pukaahu be registered in the name of the Pukaahu governance entity as the trust applying to that land; and
 
   - **(ii)** the Registrar-General has received, in compliance with section 220A(3) of Te Ture Whenua Maori Act 1993,—
 

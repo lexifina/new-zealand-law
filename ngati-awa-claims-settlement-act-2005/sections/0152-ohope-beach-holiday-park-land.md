@@ -18,6 +18,6 @@
 
   **Ōhope Beach Holiday Park land** means Site A and Site B
 
-  **Site A** means 3.1565 hectares, more or less, being Allotment 548 Waimana Parish, All *Gazette* Notice B.095864, South Auckland Land District
+  **Site A** means 3.1565 hectares, more or less, being Allotment 548 Waimana Parish, All *Gazette* Notice B﻿.﻿095864, South Auckland Land District
 
   **Site B** means 3.3922 hectares, more or less, being Section 1 SO 331004, Part *Gazette* 1977, page 3261, South Auckland Land District.

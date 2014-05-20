@@ -14,4 +14,4 @@
 
   - **(b)** affect any other rights to subsurface minerals.
 
-- **(4)** The vesting of the fee simple estate in land under any of sections 164(4)(a), 165, or 166 is a disposition for the purpose of Part 4A of the Conservation Act 1987, but sections 24(2A), 24A, and 24AA of that Act do not apply to the disposition.
+- **(4)** The vesting of the fee simple estate in land under any of sections 164(4)﻿(a), 165, or 166 is a disposition for the purpose of Part 4A of the Conservation Act 1987, but sections 24(2A), 24A, and 24AA of that Act do not apply to the disposition.

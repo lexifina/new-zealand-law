@@ -58,7 +58,7 @@
 
     - **(iii)** the ancillary claims:
 
-    - **(iv)** any claim that a member of Ngāti Awa or a hapū, group, family, or whānau referred to in section 13(1)(b) had at, or at any time before, the settlement date, or may have at any time after the settlement date, that is, or is founded on, a right arising from being descended from an ancestor who is not a Ngāti Awa tipuna:
+    - **(iv)** any claim that a member of Ngāti Awa or a hapū, group, family, or whānau referred to in section 13(1)﻿(b) had at, or at any time before, the settlement date, or may have at any time after the settlement date, that is, or is founded on, a right arising from being descended from an ancestor who is not a Ngāti Awa tipuna:
 
     - **(v)** any claim based on descent from a recognised ancestor of Te Tawera to the extent that the claim is, or is founded on, a right arising from being descended from an ancestor other than Awanuiārangi II:
 
@@ -72,8 +72,8 @@
 
   - **(b)** any person (including any trust or trustees) acting for, or on behalf of,—
 
-    - **(i)** the iwi, or collective group, referred to in section 13(1)(a)(i):
+    - **(i)** the iwi, or collective group, referred to in section 13(1)﻿(a)﻿(i):
 
-    - **(ii)** any 1 or more of the individuals referred to in section 13(1)(a)(ii):
+    - **(ii)** any 1 or more of the individuals referred to in section 13(1)﻿(a)﻿(ii):
 
-    - **(iii)** any 1 or more of the hapū, groups, families, or whānau referred to in section 13(1)(b).
+    - **(iii)** any 1 or more of the hapū, groups, families, or whānau referred to in section 13(1)﻿(b).

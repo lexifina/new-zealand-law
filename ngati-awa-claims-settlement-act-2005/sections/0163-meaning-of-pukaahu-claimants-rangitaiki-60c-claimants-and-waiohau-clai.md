@@ -10,7 +10,7 @@
 
     - **(ii)** the collective group composed of the individuals referred to in subparagraph (i); and
 
-  - **(b)** includes any whānau, hapū, or group to the extent that the whānau, hapū, or group includes persons referred to in paragraph (a)(i)
+  - **(b)** includes any whānau, hapū, or group to the extent that the whānau, hapū, or group includes persons referred to in paragraph (a)﻿(i)
 
   **Rangitaiki 60C claimants**—
 
@@ -22,7 +22,7 @@
 
     - **(iii)** the collective group composed of the individuals referred to in subparagraphs (i) and (ii); and
 
-  - **(b)** includes any whānau, hapū, or group to the extent that the whānau, hapū, or group includes persons referred to in paragraph (a)(i) or (ii)
+  - **(b)** includes any whānau, hapū, or group to the extent that the whānau, hapū, or group includes persons referred to in paragraph (a)﻿(i) or (ii)
 
   **Waiohau claimants**—
 
@@ -52,7 +52,7 @@
 
     - **(ii)** the collective group composed of the individuals referred to in subparagraph (i); and
 
-  - **(b)** includes any whānau, hapū, or group to the extent that the whānau, hapū, or group includes persons referred to in paragraph (a)(i).
+  - **(b)** includes any whānau, hapū, or group to the extent that the whānau, hapū, or group includes persons referred to in paragraph (a)﻿(i).
 
 - **(2)** For the purposes of the definitions of *Pukaahu claimants*, *Rangitaiki 60C claimants*, and *Waiohau claimants*, a person is descended from another person if the person is descended from the other person by—
 

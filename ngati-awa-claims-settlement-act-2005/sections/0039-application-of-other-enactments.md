@@ -8,7 +8,7 @@
 
   - **(b)** a matter incidental to, or required for the purpose of, the vesting of the fee simple estate in a cultural redress property under this subpart.
 
-- **(3)** Sections 78(1)(a) and 79 to 81 of the Reserves Act 1977 do not apply to the vesting in the Ngāti Awa governance entity of a cultural redress property under this subpart.
+- **(3)** Sections 78(1)﻿(a) and 79 to 81 of the Reserves Act 1977 do not apply to the vesting in the Ngāti Awa governance entity of a cultural redress property under this subpart.
 
 - **(4)** The vesting of the fee simple estate in a cultural redress property under this subpart does not—
 

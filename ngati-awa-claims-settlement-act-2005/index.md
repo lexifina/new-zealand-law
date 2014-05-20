@@ -104,7 +104,7 @@
 - [Section 41: Purposes of statutory acknowledgements](sections/0041-purposes-of-statutory-acknowledgements.md)
 - [Section 42: Consent authorities must have regard to statutory acknowledgements](sections/0042-consent-authorities-must-have-regard-to-statutory-acknowledgements.md)
 - [Section 43: Environment Court to have regard to statutory acknowledgements](sections/0043-environment-court-to-have-regard-to-statutory-acknowledgements.md)
-- [Section 44: Historic Places Trust and Environment Court to have regard to statutory acknowledgements](sections/0044-historic-places-trust-and-environment-court-to-have-regard-to-statutor.md)
+- [Section 44: Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgements](sections/0044-heritage-new-zealand-pouhere-taonga-and-environment-court-to-have-rega.md)
 - [Section 45: Recording statutory acknowledgements on statutory plans](sections/0045-recording-statutory-acknowledgements-on-statutory-plans.md)
 - [Section 46: Distribution of resource consent applications to Ngāti Awa governance entity](sections/0046-distribution-of-resource-consent-applications-to-ngati-awa-governance.md)
 - [Section 47: Use of statutory acknowledgement](sections/0047-use-of-statutory-acknowledgement.md)
@@ -305,10 +305,10 @@
 - [Section 152: Ōhope Beach Holiday Park land](sections/0152-ohope-beach-holiday-park-land.md)
 - [Section 153: Modifications to Conservation Act 1987 in respect of Site A](sections/0153-modifications-to-conservation-act-1987-in-respect-of-site-a.md)
 
-### Part 6: Awanuiarāngi II title
+### Part 6: Awanuiārangi II title
 
 - [Section 154: Interpretation](sections/0154-interpretation.md)
-- [Section 155: Registration of land in name of Awanuiarāngi II](sections/0155-registration-of-land-in-name-of-awanuiarangi-ii.md)
+- [Section 155: Registration of land in name of Awanuiārangi II](sections/0155-registration-of-land-in-name-of-awanuiarangi-ii.md)
 - [Section 156: Rights, powers, and duties of Ngāti Awa governance entity if land registered in name of Awanuiārangi II](sections/0156-rights-powers-and-duties-of-ngati-awa-governance-entity-if-land-regist.md)
 
 *Protected land*

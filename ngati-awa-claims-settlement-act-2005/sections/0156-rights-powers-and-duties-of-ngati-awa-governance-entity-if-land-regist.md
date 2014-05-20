@@ -4,7 +4,7 @@ If the fee simple estate of any land is registered in the name of Awanuiārangi 
 
 - **(a)** the Ngāti Awa governance entity—
 
-  - **(i)** has all the rights, duties, and powers of the registered proprietor of the land (except that the land must continue to be registered in that name unless a direction is given under section 155(1)(b)); and
+  - **(i)** has all the rights, duties, and powers of the registered proprietor of the land (except that the land must continue to be registered in that name unless a direction is given under section 155(1)﻿(b)); and
 
   - **(ii)** must exercise and perform the rights, duties, and powers in its own name and not in the name of Awanuiārangi II; and
 

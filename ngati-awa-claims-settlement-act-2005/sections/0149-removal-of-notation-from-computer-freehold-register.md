@@ -10,4 +10,4 @@
 
 - **(3)** On receipt of the application referred to in subsection (1), the Registrar-General must remove the notation from the computer freehold registers concerned.
 
-- **(4)** The Registrar-General is entitled to rely on the certified application referred to in subsection (2)(b) as conclusive proof that all of the owners of the Kaingaroa Forest land agree that the notation is no longer required.
+- **(4)** The Registrar-General is entitled to rely on the certified application referred to in subsection (2)﻿(b) as conclusive proof that all of the owners of the Kaingaroa Forest land agree that the notation is no longer required.
