@@ -27,4 +27,4 @@
 
 | *Name of property* |  | *Description* |  | *Interests* |
 | --- | --- | --- | --- | --- |
-| Te Taita |  | 6 hectares, approximately, being Part Section 21 Block IV Rotorua Survey District. Part *Gazette* 1920, p 2116 amended by *Gazette* 1967, p 1064. Subject to survey. As shown on OTS–209–37. |  | Scenic reserve subject to section 19(1)(a) of the Reserves Act 1977.Subject to an afforestation lease to OTPP New Zealand Forest Investments Limited (dated 19/9/1978). |
+| Te Taita |  | 6 hectares, approximately, being Part Section 21 Block IV Rotorua Survey District. Part *Gazette* 1920, p 2116 amended by *Gazette* 1967, p 1064. Subject to survey.As shown on OTS–209–37. |  | Scenic reserve subject to section 19(1)(a) of the Reserves Act 1977.Subject to an afforestation lease to OTPP New Zealand Forest Investments Limited (dated 19/9/1978). |

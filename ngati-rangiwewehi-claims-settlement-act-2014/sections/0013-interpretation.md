@@ -60,7 +60,7 @@ In this Act, unless the context otherwise requires,—
 
 **freshwater fisheries management plan** has the meaning given in section 2(1) of the Conservation Act 1987
 
-**Historic Places Trust** has the meaning given to **Trust** in section 2 of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **historical claims** has the meaning given in section 15
 
@@ -133,3 +133,8 @@ In this Act, unless the context otherwise requires,—
 - **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 
 - **(d)** the days observed as the anniversaries of the provinces of Auckland and Wellington.
+
+## History
+
+- Section 13 *Historic Places Trust*: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 13 *Heritage New Zealand Pouhere Taonga*: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
