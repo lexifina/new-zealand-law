@@ -1,6 +1,6 @@
 # Section 37: Presumption that certain applicants to be granted freehold interest in reclaimed land subject to this subpart
 
-- **(1)** In the case of an application made under section 35 by an eligible applicant who is a person of a kind specified in subsection (2), the Minister's determination of the matter specified in section 36(1)(a) must proceed on the basis that the person is to be granted a freehold interest in the reclaimed land unless—
+- **(1)** In the case of an application made under section 35 by an eligible applicant who is a person of a kind specified in subsection (2), the Minister's determination of the matter specified in section 36(1)﻿(a) must proceed on the basis that the person is to be granted a freehold interest in the reclaimed land unless—
 
   - **(a)** the person does not wish to be granted a freehold interest; or
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 37(2)(b): replaced, on 23 October 2013, by section 90 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 37(2)﻿(b): replaced, on 23 October 2013, by section 90 of the Maritime Transport Amendment Act 2013 (2013 No 84).

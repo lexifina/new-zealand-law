@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if an application for a resource consent for an activity to be undertaken wholly or in part within a protected customary rights area is lodged on or after the date that—
 
-  - **(a)** a protected customary rights agreement comes into effect under section 96(1)(a); or
+  - **(a)** a protected customary rights agreement comes into effect under section 96(1)﻿(a); or
 
   - **(b)** a protected customary rights order is sealed in accordance with section 113.
 
@@ -28,8 +28,8 @@
 
     - **(ii)** if more than minor or temporary in nature; or
 
-  - **(d)** a resource consent for a deemed accommodated activity (within the meaning of section 65(1)(b)(i)).
+  - **(d)** a resource consent for a deemed accommodated activity (within the meaning of section 65(1)﻿(b)﻿(i)).
 
-- **(4)** In the case where a deemed accommodated activity within the meaning of section 65(1)(b)(i) applies, the consent authority must, when considering applications for a resource consent relating to that activity, have particular regard to the nature of the protected customary right.
+- **(4)** In the case where a deemed accommodated activity within the meaning of section 65(1)﻿(b)﻿(i) applies, the consent authority must, when considering applications for a resource consent relating to that activity, have particular regard to the nature of the protected customary right.
 
 - **(5)** The provisions of Part 1 of Schedule 1 apply for the purposes of subsections (2) and (3).

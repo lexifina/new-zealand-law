@@ -18,9 +18,9 @@
 
   - **(d)** notify the customary marine title group of the determination.
 
-- **(4)** Before the Minister makes a determination under subsection (3)(c), the Minister must give the customary marine title group a reasonable opportunity to comment on the proposed determination.
+- **(4)** Before the Minister makes a determination under subsection (3)﻿(c), the Minister must give the customary marine title group a reasonable opportunity to comment on the proposed determination.
 
-- **(5)** If satisfied that a certificate under section 245(5)(b) of the Resource Management Act 1991 has been issued in respect of the reclaimed land and that any conditions determined under subsection (3)(c) have been fulfilled, the Minister may, by notice in the *Gazette*, vest in the customary marine title group an interest in the reclaimed land.
+- **(5)** If satisfied that a certificate under section 245(5)﻿(b) of the Resource Management Act 1991 has been issued in respect of the reclaimed land and that any conditions determined under subsection (3)﻿(c) have been fulfilled, the Minister may, by notice in the *Gazette*, vest in the customary marine title group an interest in the reclaimed land.
 
 - **(6)** Every *Gazette* notice published under subsection (5) must—
 
@@ -34,4 +34,4 @@
 
   - **(e)** where the Registrar receives a request under paragraph (d), be registered by the Registrar after receipt from the Minister.
 
-- **(7)** The Registrar must, in accordance with a request made under subsection (6)(d), issue a computer register under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 in respect of the interest in the land vested by the *Gazette* notice.
+- **(7)** The Registrar must, in accordance with a request made under subsection (6)﻿(d), issue a computer register under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 in respect of the interest in the land vested by the *Gazette* notice.

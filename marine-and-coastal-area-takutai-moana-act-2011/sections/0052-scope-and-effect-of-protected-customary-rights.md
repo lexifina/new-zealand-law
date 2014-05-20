@@ -26,7 +26,7 @@
 
     - **(i)** a non-commercial aquaculture activity; or
 
-    - **(ii)** a non-commercial fishery activity that is not a right or interest subject to the declarations in section 10 of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1991:
+    - **(ii)** a non-commercial fishery activity that is not a right or interest subject to the declarations in section 10 of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992:
 
   - **(c)** determine who may carry out any particular activity, use, or practice in reliance on a protected customary rights order or agreement:
 

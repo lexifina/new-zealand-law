@@ -240,7 +240,7 @@
 
   **tikanga** means Māori customary values and practices
 
-  **wāhi tapu** and **wāhi tapu area** have the meanings given to the terms **wahi tapu** and **wahi tapu area** in section 2 of the Historic Places Act 1993
+  **wāhi tapu** and **wāhi tapu area** have the meanings given to the terms **wahi tapu** and **wahi tapu area** in section 6 of the Heritage New Zealand Pouhere Taonga Act 2014
 
   **warden** means a person appointed under section 80.
 
@@ -249,3 +249,4 @@
 ## History
 
 - Section 9(1) *privilege* paragraph (a): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 9(1) *wāhi tapu* and *wāhi tapu area*: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

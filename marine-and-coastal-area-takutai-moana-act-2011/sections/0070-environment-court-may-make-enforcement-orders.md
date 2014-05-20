@@ -1,4 +1,4 @@
-# Section 70: Court may make enforcement orders
+# Section 70: Environment Court may make enforcement orders
 
 - **(1)** Subsection (3) applies only if, in relation to the exercise of a resource consent,—
 

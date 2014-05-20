@@ -24,4 +24,4 @@
 
   - **(b)** the matters provided for in sections 74 and 75.
 
-- **(6)** Nothing in this section or sections 72 and 73 applies to an accommodated activity.
+- **(6)** Nothing in this section or sections 72 or 73 applies to an accommodated activity.

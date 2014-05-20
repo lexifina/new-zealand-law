@@ -133,7 +133,7 @@
 - [Section 67: Procedural matters relevant to exercise of RMA permission right](sections/0067-procedural-matters-relevant-to-exercise-of-rma-permission-right.md)
 - [Section 68: Effect of RMA permission right](sections/0068-effect-of-rma-permission-right.md)
 - [Section 69: Offence and penalty provision](sections/0069-offence-and-penalty-provision.md)
-- [Section 70: Court may make enforcement orders](sections/0070-court-may-make-enforcement-orders.md)
+- [Section 70: Environment Court may make enforcement orders](sections/0070-environment-court-may-make-enforcement-orders.md)
 
 *Conservation permission right*
 
@@ -179,7 +179,7 @@
 *Obligations arising in respect of customary marine title planning documents*
 
 - [Section 88: Obligation on local authorities](sections/0088-obligation-on-local-authorities.md)
-- [Section 89: Obligation on New Zealand Historic Places Trust](sections/0089-obligation-on-new-zealand-historic-places-trust.md)
+- [Section 89: Obligation on Heritage New Zealand Pouhere Taonga](sections/0089-obligation-on-heritage-new-zealand-pouhere-taonga.md)
 - [Section 90: Obligation on Director-General](sections/0090-obligation-on-director-general.md)
 - [Section 91: Obligation on Minister of Fisheries](sections/0091-obligation-on-minister-of-fisheries.md)
 - [Section 92: Interpretation](sections/0092-interpretation.md)

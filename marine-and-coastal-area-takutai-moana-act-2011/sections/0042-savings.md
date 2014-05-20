@@ -6,4 +6,4 @@
 
   - **(b)** the Resource Management Act 1991 had not been amended by this Act.
 
-- **(2)** In subsection (1), **determination** includes an agreement referred to in section 355AA(2)(b) of the Resource Management Act 1991 (as in force immediately before the commencement of this Act).
+- **(2)** In subsection (1), **determination** includes an agreement referred to in section 355AA(2)﻿(b) of the Resource Management Act 1991 (as in force immediately before the commencement of this Act).

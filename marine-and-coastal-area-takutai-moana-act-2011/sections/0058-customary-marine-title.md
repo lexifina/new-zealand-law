@@ -10,15 +10,15 @@
 
     - **(ii)** received it, at any time after 1840, through a customary transfer in accordance with subsection (3).
 
-- **(2)** For the purpose of subsection (1)(b), there is no substantial interruption to the exclusive use and occupation of a specified area of the common marine and coastal area if, in relation to that area, a resource consent for an activity to be carried out wholly or partly in that area is granted at any time between—
+- **(2)** For the purpose of subsection (1)﻿(b), there is no substantial interruption to the exclusive use and occupation of a specified area of the common marine and coastal area if, in relation to that area, a resource consent for an activity to be carried out wholly or partly in that area is granted at any time between—
 
   - **(a)** the commencement of this Act; and
 
   - **(b)** the effective date.
 
-- **(3)** For the purposes of subsection (1)(b)(ii),—
+- **(3)** For the purposes of subsection (1)﻿(b)﻿(ii), a transfer is a customary transfer if—
 
-  - **(a)** a transfer is a customary transfer if a customary interest in a specified area of the common marine and coastal area was transferred—
+  - **(a)** a customary interest in a specified area of the common marine and coastal area was transferred—
 
     - **(i)** between or among members of the applicant group; or
 

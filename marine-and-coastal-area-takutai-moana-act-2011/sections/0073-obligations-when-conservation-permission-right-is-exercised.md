@@ -6,7 +6,7 @@
 
   - **(b)** give written notice of that decision to the Minister of Conservation or Director-General, as the case requires.
 
-- **(2)** The group is to be treated as having given permission if advice of its decision under subsection (1)(a) is not received under subsection (1)(b) within the stated time.
+- **(2)** The group is to be treated as having given permission if advice of its decision under subsection (1)﻿(a) is not received under subsection (1)﻿(b) within the stated time.
 
 - **(3)** To avoid doubt,—
 

@@ -12,6 +12,6 @@
 
   - **(d)** issue a computer interest register under section 9 of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 for any registered interest or current registered notification that relates to land within the common marine and coastal area that was part of the computer freehold register cancelled under paragraph (a).
 
-- **(3)** The Registrar may require the deposit of any survey plan necessary for the issue of a computer freehold register under subsection (2)(b).
+- **(3)** The Registrar may require the deposit of any survey plan necessary for the issue of a computer freehold register under subsection (2)﻿(b).
 
 - **(4)** To avoid doubt, no action taken under this section is subject to Part 10 of the Resource Management Act 1991.

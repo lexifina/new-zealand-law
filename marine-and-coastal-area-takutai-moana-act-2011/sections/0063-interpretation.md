@@ -26,7 +26,7 @@ In this section and in sections 64 and 65,—
 
   - **(vi)** a port operator (as defined in Part 3A of the Maritime Transport Act 1994):
 
-- **(c)** reasonably necessary to—
+- **(c)** reasonably necessary for—
 
   - **(i)** the national social or economic well-being; or
 
@@ -82,4 +82,4 @@ In this section and in sections 64 and 65,—
 
 ## History
 
-- Section 63 *accommodated infrastructure* paragraph (b)(vi): replaced, on 23 October 2013, by section 90 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 63 *accommodated infrastructure* paragraph (b)﻿(vi): replaced, on 23 October 2013, by section 90 of the Maritime Transport Amendment Act 2013 (2013 No 84).

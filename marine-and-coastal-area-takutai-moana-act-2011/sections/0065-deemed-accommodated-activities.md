@@ -1,6 +1,6 @@
 # Section 65: Deemed accommodated activities
 
-- **(1)** For the purpose of section 64(2)(h) and Schedule 2, the following activities are deemed to be accommodated activities:
+- **(1)** For the purpose of section 64(2)﻿(h) and Schedule 2, the following activities are deemed to be accommodated activities:
 
   - **(a)** the construction or operation of any proposed infrastructure that—
 
@@ -32,7 +32,7 @@
 
     - **(ii)** for which an agreement or arbitral award has been made under Part 2 of Schedule 2.
 
-- **(2)** Nothing in subsection (1)(a) or (b) limits the discretion of a consent authority—
+- **(2)** Nothing in subsection (1)﻿(a) or (b) limits the discretion of a consent authority—
 
   - **(a)** to decline an application for a resource consent; or
 

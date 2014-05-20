@@ -26,8 +26,12 @@
 
   - **(a)** the Conservation Act 1987 or the Acts listed in Schedule 1 of that Act:
 
-  - **(b)** the Historic Places Act 1993:
+  - **(b)** the Heritage New Zealand Pouhere Taonga Act 2014:
 
   - **(c)** the Local Government Act 2002:
 
   - **(d)** the Resource Management Act 1991.
+
+## History
+
+- Section 85(5)﻿(b): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

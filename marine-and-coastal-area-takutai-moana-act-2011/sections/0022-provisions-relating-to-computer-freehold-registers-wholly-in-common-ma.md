@@ -8,4 +8,4 @@
 
   - **(b)** record on that computer interest register that the land to which the registered interest or notification relates is located in the common marine and coastal area.
 
-- **(3)** When the interest or notification for which a computer interest register has been issued in accordance with subsection (2)(a) expires or is extinguished or is otherwise determined, the Registrar must, at the request of the Minister of Conservation and without further authority than this section, cancel the computer interest register.
+- **(3)** When the interest or notification for which a computer interest register has been issued in accordance with subsection (2)﻿(a) expires or is extinguished or is otherwise determined, the Registrar must, at the request of the Minister of Conservation and without further authority than this section, cancel the computer interest register.

@@ -14,6 +14,6 @@
 
   - **(a)** for an assessment required by the Minister of Conservation under clause 8(1), not later than 5 working days after receiving a direction from the Minister:
 
-  - **(b)** for an assessment under clause 8(4)(a) or (b), not later than 5 working days after deciding to carry out an adverse effects assessment:
+  - **(b)** for an assessment under clause 8(4)﻿(a) or (b), not later than 5 working days after deciding to carry out an adverse effects assessment:
 
-  - **(c)** for a decision referred to in subclause (1)(b), not later than 25 working days after the protected customary rights order or agreement is registered.
+  - **(c)** for a decision referred to in subclause (1)﻿(b), not later than 25 working days after the protected customary rights order or agreement is registered.

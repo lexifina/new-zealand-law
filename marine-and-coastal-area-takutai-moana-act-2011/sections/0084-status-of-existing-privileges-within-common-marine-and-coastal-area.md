@@ -14,7 +14,7 @@
 
 - **(2)** A customary marine title group is entitled to receive the following royalties:
 
-  - **(a)** from the Crown, any royalties due to the Crown under the Crown Minerals Act 1991 in respect of minerals (other than petroleum, gold, silver, and uranium existing in their natural condition) that are subject to any privilege referred to in subsection (1)(a) to (d) that applies to its customary marine title area; and
+  - **(a)** from the Crown, any royalties due to the Crown under the Crown Minerals Act 1991 in respect of minerals (other than petroleum, gold, silver, and uranium existing in their natural condition) that are subject to any privilege referred to in subsection (1)﻿(a) to (d) that applies to its customary marine title area; and
 
   - **(b)** from the regional council, any royalties for sand and shingle taken from the customary marine title area imposed by regulations made under the Resource Management Act 1991.
 
@@ -24,7 +24,7 @@
 
     - **(i)** a customary marine title order is sealed under section 113; or
 
-    - **(ii)** an agreement is brought into effect under section 96(1)(b); but
+    - **(ii)** an agreement is brought into effect under section 96(1)﻿(b); but
 
   - **(b)** must be calculated from the date on which an application is made for—
 

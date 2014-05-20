@@ -22,6 +22,6 @@
 
   - **(d)** an obligation of any kind.
 
-- **(6)** Nothing in this section limits section 10 of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1993.
+- **(6)** Nothing in this section limits section 10 of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992.
 
 - **(7)** Subsection (3) does not limit section 112.

@@ -28,7 +28,7 @@ Section 17I: add:
 
 Section 24(7C): add or under section 39 or 43 of the Marine and Coastal Area (Takutai Moana) Act 2011 after 1991.
 
-Section 26ZS(1)(ab): repeal and substitute:
+Section 26ZS(1)﻿(ab): repeal and substitute:
 
 - **(ab)** the Marine and Coastal Area (Takutai Moana) Act 2011:
 
@@ -70,7 +70,7 @@ Section 2(1): insert in their appropriate alphabetical order:
 
 Section 2(2): insert or land in the common marine and coastal area after Crown land.
 
-Section 2(2)(b): omit Crown land is public foreshore and seabed and substitute land is part of the common marine and coastal area.
+Section 2(2)﻿(b): omit Crown land is public foreshore and seabed and substitute land is part of the common marine and coastal area.
 
 Section 25(1A): repeal and substitute:
 
@@ -132,7 +132,7 @@ Section 2(1): insert the following definitions in their appropriate alphabetical
 
 .
 
-Section 11(2)(c): repeal and substitute:
+Section 11(2)﻿(c): repeal and substitute:
 
 - **(c)** sections 7 and 8 of the Hauraki Gulf Marine Park Act 2000 (for the Hauraki Gulf as defined in that Act); and
 
@@ -156,7 +156,7 @@ This subpart does not apply to fish farming undertaken in accordance with a prot
 
 Definition of **fire safety margin** in section 2(1): omit (other than land administered by the Minister of Conservation pursuant to section 9A of the Foreshore and Seabed Endowment Revesting Act 1991) and substitute other than the common marine and coastal area or any reclaimed land that is subject to subpart 3 of Part 2 of the Marine and Coastal Area (Takutai Moana) Act 2011 (as defined in section 29(1) of that Act).
 
-Paragraph (a)(v) and (va) of the definition of **state area** in section 2(1): repeal and substitute:
+Paragraph (a)﻿(v) and (va) of the definition of **state area** in section 2(1): repeal and substitute:
 
 - **(v)** the common marine and coastal area (as defined in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011; and
 
@@ -166,7 +166,7 @@ Paragraph (a)(v) and (va) of the definition of **state area** in section 2(1): r
 
 ### Hauraki Gulf Marine Park Act 2000 (2000 No 1)
 
-Section 33(2)(c): omit foreshore and seabed that is land owned by the Crown and substitute the common marine and coastal area.
+Section 33(2)﻿(c): omit foreshore and seabed that is land owned by the Crown and substitute the common marine and coastal area.
 
 Heading to section 38: omit *Crown-owned*.
 
@@ -193,7 +193,7 @@ Section 14: insert after subsection (3A):
 
 Section 20: insert after subsection (6A):
 
-- **(6B)** In determining an appeal in respect of a decision made under section 14(1)(a) or (b) that relates to a customary marine title area, the Court must have particular regard to any planning documents lodged with the New Zealand Historic Places Trust under section 89 of the Marine and Coastal Area (Takutai Moana) Act 2011 that are relevant to an archaeological site within the customary marine title area.
+- **(6B)** In determining an appeal in respect of a decision made under section 14(1)﻿(a) or (b) that relates to a customary marine title area, the Court must have particular regard to any planning documents lodged with the New Zealand Historic Places Trust under section 89 of the Marine and Coastal Area (Takutai Moana) Act 2011 that are relevant to an archaeological site within the customary marine title area.
 
 ### Local Government Act 1974 (1974 No 66)
 
@@ -273,9 +273,9 @@ Definition of **Government work** in section 2: omit public foreshore and seabed
 
 Definition of **public foreshore and seabed** in section 2: repeal.
 
-Section 52(1)(b): omit public foreshore and seabed and substitute common marine and coastal area.
+Section 52(1)﻿(b): omit public foreshore and seabed and substitute common marine and coastal area.
 
-Section 52(3)(b): omit public foreshore and seabed and substitute common marine and coastal area.
+Section 52(3)﻿(b): omit public foreshore and seabed and substitute common marine and coastal area.
 
 Section 165(1): insert: or any land situated in the common marine and coastal area after Crown land or public reserve.
 
@@ -345,11 +345,11 @@ Section 17B: repeal.
 
 Section 28(e): repeal.
 
-Section 28A(1)(c): omit recognised customary activity and substitute protected customary right.
+Section 28A(1)﻿(c): omit recognised customary activity and substitute protected customary right.
 
-Section 29(1)(p): repeal.
+Section 29(1)﻿(p): repeal.
 
-Section 30(1)(d)(ii): repeal and substitute:
+Section 30(1)﻿(d)﻿(ii): repeal and substitute:
 
 - **(ii)** the occupation of space in, and the extraction of sand, shingle, shell, or other natural material from, the coastal marine area, to the extent that it is within the common marine and coastal area:
 
@@ -357,13 +357,13 @@ Section 30(1)(d)(ii): repeal and substitute:
 
 Section 33(2): omit board of a foreshore and seabed reserve,.
 
-Section 35(2)(e): repeal and substitute:
+Section 35(2)﻿(e): repeal and substitute:
 
 - **(e)** in the case of a regional council, the exercise of a protected customary right in its region, including any controls imposed on the exercise of that right under Part 3 of the Marine and Coastal Area (Takutai Moana) Act 2011—
 
 .
 
-Section 35(5)(jb): repeal and substitute:
+Section 35(5)﻿(jb): repeal and substitute:
 
 - **(jb)** in the case of a regional council, records of every protected customary rights order or agreement relating to a part of the common marine and coastal area within its region; and
 
@@ -371,7 +371,7 @@ Section 35(5)(jb): repeal and substitute:
 
 Section 37B(d): repeal.
 
-Section 38(3)(c): repeal.
+Section 38(3)﻿(c): repeal.
 
 Section 58(d): omit in land of the Crown.
 
@@ -389,7 +389,7 @@ Section 61(2A): repeal and substitute:
 
     - **(ii)** take into account the matters in that document, to the extent that they relate to a part of the common marine and coastal area outside the customary marine title area of the relevant group.
 
-Section 62(1)(b): repeal and substitute:
+Section 62(1)﻿(b): repeal and substitute:
 
 - **(b)** the resource management issues of significance to iwi authorities in the region; and
 
@@ -401,7 +401,7 @@ Section 64A(4A): repeal and substitute:
 
 - **(4A)** A coastal occupation charge must not be imposed on a protected customary rights group or customary marine title group exercising a right under Part 3 of the Marine and Coastal Area (Takutai Moana) Act 2011.
 
-Section 66(2)(b): omit in land of the Crown.
+Section 66(2)﻿(b): omit in land of the Crown.
 
 Section 66(2A): repeal and substitute:
 
@@ -431,19 +431,19 @@ Section 85A: omit a significant adverse effect on a recognised customary activit
 
 Section 85B(1): omit If the holder of a customary rights order and substitute If a protected customary rights group.
 
-Section 85B(2)(a): repeal and substitute:
+Section 85B(2)﻿(a): repeal and substitute:
 
 - **(a)** the effects of the proposed activity on the exercise of a protected customary right; and
 
 .
 
-Section 85B(2)(b): omit recognised customary activity and substitute protected customary right.
+Section 85B(2)﻿(b): omit recognised customary activity and substitute protected customary right.
 
-Section 85B(2)(d): omit recognised customary activity and substitute exercise of a protected customary right.
+Section 85B(2)﻿(d): omit recognised customary activity and substitute exercise of a protected customary right.
 
-Section 85B(2)(e): omit recognised customary activity and substitute protected customary right.
+Section 85B(2)﻿(e): omit recognised customary activity and substitute protected customary right.
 
-Section 87A(2)(a): repeal and substitute:
+Section 87A(2)﻿(a): repeal and substitute:
 
 - **(a)** the consent authority must grant a resource consent except if—
 
@@ -487,7 +487,7 @@ Section 104: insert after subsection (2A):
 
 - **(2C)** Subsection (2B) applies until such time as the regional council, in the case of a consent authority that is a regional council, has completed its obligations in relation to its regional planning documents under section 93 of the Marine and Coastal Area (Takutai Moana) Act 2011.
 
-Section 104(3)(c)(iv): repeal and substitute:
+Section 104(3)﻿(c)﻿(iv): repeal and substitute:
 
 - **(iv)** wāhi tapu conditions included in a customary marine title order or agreement:
 
@@ -497,13 +497,13 @@ Section 104(3)(c)(iv): repeal and substitute:
 
 Sections 107A to 107D: repeal.
 
-Section 108(2)(h): omit coastal marine area (relating to land of the Crown in the coastal marine area or land in the coastal marine area vested in the regional council) and substitute common marine and coastal area.
+Section 108(2)﻿(h): omit coastal marine area (relating to land of the Crown in the coastal marine area or land in the coastal marine area vested in the regional council) and substitute common marine and coastal area.
 
 Section 116: add:
 
 - **(6)** If a resource consent is granted for an activity in a part of the common marine and coastal area where a customary marine title order or agreement is in effect, section 68(1) of the Marine and Coastal Area (Takutai Moana) Act 2011 applies.
 
-Section 122(5)(c): omit which is land of the Crown or land vested in a regional council.
+Section 122(5)﻿(c): omit which is land of the Crown or land vested in a regional council.
 
 Section 152(1): omit The Governor-General may, by Order in Council, on the advice of the Minister, in respect of any specified part of the coastal marine area, direct that a consent authority shall not grant a coastal permit in respect of any land of the Crown in that specified part which would authorise the holder of the permit (if granted) to— and substitute The Governor-General may, by Order in Council, on the advice of the Minister, direct that a consent authority must not grant a coastal permit, in respect of a specified part of the marine and coastal area (other than in respect of any specified freehold land) that would, if granted, authorise the permit holder—.
 
@@ -517,11 +517,11 @@ Section 165H: omit vested in the Crown or a regional council in a coastal marine
 
 Heading to section 237A: omit and substitute *Vesting of land in common marine and coastal area or bed of lake or river*.
 
-Section 237A(1)(b): repeal and substitute:
+Section 237A(1)﻿(b): repeal and substitute:
 
 - **(b)** show any part of the allotment that is in the coastal marine area as part of the common marine and coastal area.
 
-Section 237A(2): omit or subsection (1)(b).
+Section 237A(2): omit or subsection (1)﻿(b).
 
 Section 237G: repeal and substitute:
 
@@ -531,21 +531,21 @@ Section 237G: repeal and substitute:
 
   - **(a)** the bed of a river or lake—
 
-    - **(i)** is vested in the Crown in accordance with section 237A(1)(a); and
+    - **(i)** is vested in the Crown in accordance with section 237A(1)﻿(a); and
 
     - **(ii)** adjoins, or would adjoin if it were not for an esplanade reserve, any allotment of 4 hectares or more when land is subdivided; or
 
   - **(b)** land that is within the coastal marine area—
 
-    - **(i)** becomes part of the common marine and coastal area in accordance with section 237A(1)(b); and
+    - **(i)** becomes part of the common marine and coastal area in accordance with section 237A(1)﻿(b); and
 
     - **(ii)** adjoins, or would adjoin if it were not for an esplanade reserve, any allotment of 4 hectares or more created when land is subdivided.
 
-- **(2)** In the case of land referred to in subsection (1)(a), the Crown or territorial authority, as the case may be, must pay compensation to the registered proprietor of that land, unless the registered proprietor agrees otherwise.
+- **(2)** In the case of land referred to in subsection (1)﻿(a), the Crown or territorial authority, as the case may be, must pay compensation to the registered proprietor of that land, unless the registered proprietor agrees otherwise.
 
-- **(3)** In the case of land referred to in subsection (1)(b), the Crown must pay compensation to the registered proprietor of that land, unless the registered proprietor agrees otherwise.
+- **(3)** In the case of land referred to in subsection (1)﻿(b), the Crown must pay compensation to the registered proprietor of that land, unless the registered proprietor agrees otherwise.
 
-Section 239(1)(c): repeal and substitute:
+Section 239(1)﻿(c): repeal and substitute:
 
 - **(c)** any land or any part of the bed of a river (not being part of the coastal marine area) or lake, shown on the survey plan as land to be vested in the territorial authority or the Crown, shall vest in the territorial authority or the Crown, as the case may be, free from all interests in land, including any encumbrances (without the necessity of an instrument of release or discharge or otherwise); and
 
@@ -561,9 +561,9 @@ Section 309(4): omit recognised customary activity carried out in accordance wit
 
 Section 309(5): omit 337 and substitute 331, and omit recognised customary activity and substitute protected customary right.
 
-Section 332(1)(c): omit ; or.
+Section 332(1)﻿(c): omit ; or.
 
-Section 332(1)(d): repeal.
+Section 332(1)﻿(d): repeal.
 
 Section 333(1A): repeal.
 
@@ -592,7 +592,7 @@ Section 355AA: repeal.
 
 Section 355AB: repeal.
 
-Section 360(1)(c): repeal and substitute:
+Section 360(1)﻿(c): repeal and substitute:
 
 - **(c)** prescribing the amount, methods for calculating the amount, and circumstances and manner in which holders of resource consents are liable to pay for—
 
@@ -606,21 +606,21 @@ Section 360(1)(c): repeal and substitute:
 
 .
 
-Schedule 1: clause 2(2)(c): repeal and substitute:
+Schedule 1: clause 2(2)﻿(c): repeal and substitute:
 
 - **(c)** any customary marine title group in the region.
 
-Schedule 1: clause 3(1)(e): repeal and substitute:
+Schedule 1: clause 3(1)﻿(e): repeal and substitute:
 
 - **(e)** any customary marine title group in the area.
 
-Schedule 1: clause 5(4)(f): omit ; and.
+Schedule 1: clause 5(4)﻿(f): omit ; and.
 
-Schedule 1: clause 5(4)(g): repeal.
+Schedule 1: clause 5(4)﻿(g): repeal.
 
-Schedule 1: clause 20(4)(f): omit ; and.
+Schedule 1: clause 20(4)﻿(f): omit ; and.
 
-Schedule 1: clause 20(4)(g): repeal.
+Schedule 1: clause 20(4)﻿(g): repeal.
 
 Schedule 4: clause 1A: repeal and substitute:
 
@@ -644,7 +644,7 @@ Section 43(7): repeal.
 
 Section 72(1): omit (other than proceedings under the Foreshore and Seabed Act 2004).
 
-Section 98(3)(c): repeal.
+Section 98(3)﻿(c): repeal.
 
 Section 98(3A): repeal.
 
@@ -658,7 +658,7 @@ Clause 3: insert in its appropriate alphabetical order:
 
 .
 
-Clause 16(g)(ii): revoke and substitute:
+Clause 16(g)﻿(ii): revoke and substitute:
 
 - **(ii)** claims made under section 94 of the Marine and Coastal Area (Takutai Moana) Act 2011 for recognition of a protected customary right or customary marine title; and
 
@@ -678,7 +678,7 @@ Regulation 6: add:
 
 ### Resource Management (Forms, Fees, and Procedure) Regulations 2003 (SR 2003/153)
 
-Regulation 10(2)(h): omit the holder of a customary rights order who and substitute a protected customary rights group that.
+Regulation 10(2)﻿(h): omit the holder of a customary rights order who and substitute a protected customary rights group that.
 
 Regulation 10(2): insert after paragraph (h):
 

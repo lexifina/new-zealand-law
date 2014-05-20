@@ -32,4 +32,8 @@
 
     - **(i)** the customary marine title group; and
 
-    - **(ii)** the New Zealand Historic Places Trust.
+    - **(ii)** Heritage New Zealand Pouhere Taonga.
+
+## History
+
+- Section 110(3)﻿(b)﻿(ii): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

@@ -1,6 +1,6 @@
 # Section 97: Notification of agreement recognising protected customary rights
 
-The responsible Minister must, without delay, provide a copy of any agreement recognising a protected customary right and brought into effect under section 96(1)(a) to—
+The responsible Minister must, without delay, provide a copy of any agreement recognising a protected customary right and brought into effect under section 96(1)﻿(a) to—
 
 - **(a)** the chief executive; and
 

@@ -2,9 +2,9 @@
 
 - **(1)** If an application or a proposal is made for a conservation process, notice must be given as provided for in subsection (2), by—
 
-  - **(a)** the Director-General, in the case of those referred to in section 47(3)(a) to (d); and
+  - **(a)** the Director-General, in the case of those referred to in section 47(3)﻿(a) to (d); and
 
-  - **(b)** the applicant, in the case of an application referred to in section 47(3)(e).
+  - **(b)** the applicant, in the case of an application referred to in section 47(3)﻿(e).
 
 - **(2)** Notice must be given as soon as is reasonably practicable after the application or proposal is received by the Director-General and may be given—
 
@@ -20,7 +20,7 @@
 
   - **(c)** provide sufficient information about the subject matter and scope of the application or proposal—
 
-    - **(i)** to inform iwi, hapū, or whānau who may be affected by the obligations on the Director-General under this subpart; and
+    - **(i)** to inform iwi, hapū, or whānau who may be affected, of the obligations on the Director-General under this subpart; and
 
     - **(ii)** to assist affected iwi, hapū, or whānau to decide whether they wish to make a submission on the application or proposal; and
 

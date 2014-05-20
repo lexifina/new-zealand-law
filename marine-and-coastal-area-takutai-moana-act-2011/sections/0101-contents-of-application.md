@@ -18,4 +18,4 @@ An application for a recognition order must—
 
 - **(h)** be supported by an affidavit or affidavits that set out in full the basis on which the applicant group claims to be entitled to the recognition order; and
 
-- **(i)** contain any other information required by regulations made under section 118(1)(i).
+- **(i)** contain any other information required by regulations made under section 118(1)﻿(i).

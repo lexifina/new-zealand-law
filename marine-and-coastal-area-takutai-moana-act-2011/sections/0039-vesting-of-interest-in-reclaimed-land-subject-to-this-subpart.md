@@ -4,9 +4,9 @@
 
   - **(a)** the vesting is in accordance with a determination made under section 36(1), as varied by any variations under section 38(3); and
 
-  - **(b)** any conditions imposed under section 36(1)(c) have been complied with or that adequate provision has been made to ensure that those conditions will be complied with; and
+  - **(b)** any conditions imposed under section 36(1)﻿(c) have been complied with or that adequate provision has been made to ensure that those conditions will be complied with; and
 
-  - **(c)** a certificate under section 245(5)(b) of the Resource Management Act 1991 has been issued in respect of the reclaimed land.
+  - **(c)** a certificate under section 245(5)﻿(b) of the Resource Management Act 1991 has been issued in respect of the reclaimed land.
 
 - **(2)** Every *Gazette* notice published under subsection (1) must—
 
@@ -20,7 +20,7 @@
 
   - **(e)** where the Registrar receives a request under paragraph (d), be registered by the Registrar after receipt from the Minister.
 
-- **(3)** The Registrar must, in accordance with a request made under subsection (2)(d),—
+- **(3)** The Registrar must, in accordance with a request made under subsection (2)﻿(d),—
 
   - **(a)** issue a computer register under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 in respect of the interest in the land vested by the *Gazette* notice; and
 

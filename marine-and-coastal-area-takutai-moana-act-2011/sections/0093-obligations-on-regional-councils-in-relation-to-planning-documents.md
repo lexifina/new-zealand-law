@@ -26,9 +26,9 @@
 
 - **(6)** A regional council must initiate a process to determine whether to alter its relevant regional documents, if and to the extent that any alteration would achieve the purpose of the Resource Management Act 1991, in order to—
 
-  - **(a)** recognise and provide for any matters identified under subsection (2)(a); and
+  - **(a)** recognise and provide for any matters identified under subsection (2)﻿(a); and
 
-  - **(b)** take into account any matters identified under subsection (2)(b).
+  - **(b)** take into account any matters identified under subsection (2)﻿(b).
 
 - **(7)** The process required by subsection (6) may be commenced—
 

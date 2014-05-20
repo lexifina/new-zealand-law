@@ -10,7 +10,7 @@
 
   - **(b)** recognise and provide for the views of the group on the proposed permit, if they are provided within the specified time.
 
-- **(2)** The obligation under subsection (1)(b) does not limit the discretion of the Director-General to—
+- **(2)** The obligation under subsection (1)﻿(b) does not limit the discretion of the Director-General to—
 
   - **(a)** approve or decline an application on the grounds set out in the Marine Mammals Protection Regulations 1992; or
 

@@ -14,7 +14,7 @@
 
 - **(5)** To avoid doubt, the discretion conferred on the chief executive or other person by section 11(2) of the Protected Objects Act 1975 to apply to the Māori Land Court also applies under this section.
 
-- **(6)** If no competing claims have been lodged with the chief executive after 6 months from the date of the notice given under subsection (4)(b), the relevant customary marine title group becomes the owner of the taonga tūturu.
+- **(6)** If no competing claims have been lodged with the chief executive after 6 months from the date of the notice given under subsection (4)﻿(b), the relevant customary marine title group becomes the owner of the taonga tūturu.
 
 - **(7)** If competing claims are lodged in respect of the taonga tūturu within the specified time,—
 

@@ -10,11 +10,11 @@
 
   - **(b)** if paragraph (a) applies, the extent to which there has been such ownership or exercise of fishing rights in the specified area.
 
-- **(2)** To avoid doubt, section 10 of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 does not limit subsection (1)(a)(ii).
+- **(2)** To avoid doubt, section 10 of the Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 does not limit subsection (1)﻿(a)﻿(ii).
 
 - **(3)** The use at any time, by persons who are not members of an applicant group, of a specified area of the common marine and coastal area for fishing or navigation does not, of itself, preclude the applicant group from establishing the existence of customary marine title.
 
-- **(4)** For the purpose of subsection (1)(a)(i), **land abutting all or part of the specified area** means—
+- **(4)** For the purpose of subsection (1)﻿(a)﻿(i), **land abutting all or part of the specified area** means—
 
   - **(a)** land that directly abuts the specified area; or
 

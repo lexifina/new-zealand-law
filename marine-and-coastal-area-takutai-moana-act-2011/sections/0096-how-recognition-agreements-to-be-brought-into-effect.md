@@ -10,4 +10,4 @@
 
   - **(b)** in the case of an agreement to recognise customary marine title, by an Act of Parliament on the date specified in the enactment.
 
-- **(2)** The responsible Minister must introduce legislation into Parliament that contains the full text of the agreement for the purpose of subsection (1)(b).
+- **(2)** The responsible Minister must introduce legislation into Parliament that contains the full text of the agreement for the purpose of subsection (1)﻿(b).

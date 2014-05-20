@@ -6,7 +6,7 @@
 
   - **(b)** the proposed activity, if carried out under the resource consent, would have the effect of preventing, in whole or in part, the exercise of a protected customary right.
 
-- **(2)** The protected customary rights group must acknowledge in writing that the resource consent, if granted, would have the effect described in subclause (1)(b).
+- **(2)** The protected customary rights group must acknowledge in writing that the resource consent, if granted, would have the effect described in subclause (1)﻿(b).
 
 - **(3)** Both the written approval given under section 55(2) and the written acknowledgement required by subclause (2)—
 

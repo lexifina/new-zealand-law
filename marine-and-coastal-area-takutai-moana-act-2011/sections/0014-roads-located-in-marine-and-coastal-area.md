@@ -22,7 +22,7 @@
 
 - **(7)** In any case where a road in the marine and coastal area is not part of the common marine and coastal area, the ownership, management, and control of the road is determined and governed by the enactments that apply to the road.
 
-- **(8)** Nothing in this section (except subsection (7)) and in section 15 applies to a private road.
+- **(8)** Nothing in this section (except subsection (7)) or in section 15 applies to a private road.
 
 - **(9)** In this section,—
 
