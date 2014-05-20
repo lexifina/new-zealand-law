@@ -14,7 +14,7 @@
 
 - **(2)** If A is an **associate** of B, B is also an **associate** of A.
 
-- **(3)** For the purposes of subsection (1), it does not matter whether the control, direction power, influence, arrangement, or other relationship between A and B is—
+- **(3)** For the purposes of subsection (1), it does not matter whether the control, direction, power, influence, arrangement, or other relationship between A and B is—
 
   - **(a)** direct or indirect:
 

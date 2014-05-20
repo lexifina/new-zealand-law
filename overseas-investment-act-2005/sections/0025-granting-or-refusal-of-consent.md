@@ -16,4 +16,4 @@
 
   - **(g)** refused.
 
-- **(2)** A transaction may not be cancelled under section 29(1)(c) if it has been granted retrospective consent.
+- **(2)** A transaction may not be cancelled under section 29(1)﻿(c) if it has been granted retrospective consent.

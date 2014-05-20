@@ -20,8 +20,8 @@
 
   - **(f)** if the relevant land is or includes farm land, either that farm land or the securities to which the overseas investment relates have been offered for acquisition on the open market to persons who are not overseas persons in accordance with the procedure set out in regulations (unless the overseas investment is exempt from this criterion under section 20).
 
-- **(2)** *See* section 19 in relation to subsection (1)(c) and (d).
+- **(2)** *See* section 19 in relation to subsection (1)﻿(c) and (d).
 
 ## History
 
-- Section 16(1)(d): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 16(1)﻿(d): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

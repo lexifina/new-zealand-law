@@ -4,9 +4,9 @@
 
   - **(a)** determining how to measure value or apply the value thresholds under section 13:
 
-  - **(b)** prescribing, for the purposes of the criteria in section 16(1)(f), procedures for offering the farm land or the securities to which the overseas investment relates for acquisition on the open market to persons who are not overseas persons:
+  - **(b)** prescribing, for the purposes of the criteria in section 16(1)﻿(f), procedures for offering the farm land or the securities to which the overseas investment relates for acquisition on the open market to persons who are not overseas persons:
 
-  - **(c)** providing what is required for an offer of foreshore, seabed, riverbed, or lakebed to the Crown to be sufficient for the purposes of section 17(2)(f), including prescribing—
+  - **(c)** providing what is required for an offer of foreshore, seabed, riverbed, or lakebed to the Crown to be sufficient for the purposes of section 17(2)﻿(f), including prescribing—
 
     - **(i)** the maximum period for which the offer must be open:
 
@@ -14,9 +14,9 @@
 
     - **(iii)** on what terms and conditions the land must be offered to the Crown, with the purpose of ensuring it is offered on terms and conditions equivalent to those offered to the overseas person:
 
-    - **(iv)** power for the relevant Ministers to reject an offer as not being sufficient for the purposes of section 17(2)(f) because it is not on terms and conditions equivalent to those offered to the overseas person:
+    - **(iv)** power for the relevant Ministers to reject an offer as not being sufficient for the purposes of section 17(2)﻿(f) because it is not on terms and conditions equivalent to those offered to the overseas person:
 
-  - **(d)** prescribing other factors that the relevant Ministers may apply under section 17(2)(g) of this Act or under section 57H of the Fisheries Act 1996:
+  - **(d)** prescribing other factors that the relevant Ministers may apply under section 17(2)﻿(g) of this Act or under section 57H of the Fisheries Act 1996:
 
   - **(e)** prescribing fees and charges to be paid, or the amounts to be charged, a means by which they may be calculated and ascertained, or a rate at which they may be calculated or ascertained, for the purpose of meeting or assisting in meeting costs of Ministers and the regulator in exercising functions and powers, and performing duties, and providing services, under this Act (but also the previous costs of Ministers and the Commission in relation to those matters under the Overseas Investment Act 1973):
 
@@ -38,4 +38,4 @@
 
   - **(n)** providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
 
-- **(2)** The Minister must have regard to the purpose of this Act before recommending any regulations be made under subsection (1)(i).
+- **(2)** The Minister must have regard to the purpose of this Act before recommending any regulations be made under subsection (1)﻿(i).

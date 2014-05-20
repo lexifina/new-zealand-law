@@ -234,7 +234,7 @@
 
     - **(ii)** is residing in New Zealand with the intention of residing there indefinitely, and has done for the immediately preceding 12 months (*see* subsection (3)).
 
-- **(3)** Absence from New Zealand for no more than 183 days in aggregate in the last 12 months (counting presence in New Zealand for part of a day as presence for a whole day) does not prevent a person from satisfying the requirement for residing in New Zealand for the last 12 months under subsection (2)(b)(ii).
+- **(3)** Absence from New Zealand for no more than 183 days in aggregate in the last 12 months (counting presence in New Zealand for part of a day as presence for a whole day) does not prevent a person from satisfying the requirement for residing in New Zealand for the last 12 months under subsection (2)﻿(b)﻿(ii).
 
 - **(4)** In this Act, a person (**A**) has a **25% or more ownership or control interest** in another person (**B**) if A has—
 
@@ -257,4 +257,4 @@
 ## History
 
 - Section 6(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
-- Section 6(2)(a): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 6(2)﻿(a): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

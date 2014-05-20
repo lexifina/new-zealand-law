@@ -1,6 +1,6 @@
 # Section 20: Exemptions from farm land offer criterion
 
-Section 16(1)(f) does not apply to an overseas investment if—
+Section 16(1)﻿(f) does not apply to an overseas investment if—
 
 - **(a)** the relevant Ministers consider that the overseas investment need not meet this criterion by reason of the circumstances relating to the particular overseas investment, interest in land, or rights or interests in securities; or
 

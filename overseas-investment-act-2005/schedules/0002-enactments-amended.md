@@ -4,7 +4,7 @@
 
 ### Part 1: Amendments to other Acts
 
-### Antarctic Marine Living Resources Act 1981 (1981 No 53)
+### Antarctic Marine Living Resources Act 1981 (1981 No 53)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -12,7 +12,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Credit Contracts and Consumer Finance Act 2003 (2003 No 52)
+### Credit Contracts and Consumer Finance Act 2003 (2003 No 52)
 
 *Amendment(s) incorporated in the Act(s)*.
 
