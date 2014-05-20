@@ -216,7 +216,7 @@ If a building consent authority refuses an application for a building consent, t
 
     - **(iii)** a certificate issued under section 37 (if any); and
 
-  - **(c)** contain confirmation that the New Zealand Historic Places Trust has been notified under section 39 (if applicable); and
+  - **(c)** contain confirmation that Heritage New Zealand Pouhere Taonga has been notified under section 39 (if applicable); and
 
   - **(d)** if a compliance schedule is required as a result of the building work, state—
 
@@ -504,6 +504,7 @@ A building consent authority that has issued a commercial building consent may, 
 
 ## History
 
+- Section 17: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 17: amended, on 28 November 2013, by section 74(2) of the Building Amendment Act 2013 (2013 No 100).
 - Section 17: amended, on 28 November 2013, by section 74(3) of the Building Amendment Act 2013 (2013 No 100).
 - Section 17: amended, on 28 November 2013, by section 74(4) of the Building Amendment Act 2013 (2013 No 100).
