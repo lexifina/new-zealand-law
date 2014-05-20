@@ -6,7 +6,7 @@
 
     - **(i)** individuals descended from 1 or more Ngaa Rauru Kiitahi tupuna; and
 
-    - **(ii)** every individual referred to in paragraph (a)(i); and
+    - **(ii)** every individual referred to in paragraph (a)﻿(i); and
 
     - **(iii)** every individual who is a member of a hapuu referred to in paragraph (b); and
 
@@ -46,7 +46,7 @@
 
     - **(xvii)** Ngaati Tai; and
 
-  - **(c)** includes any whaanau, hapuu, or group of individuals composed of individuals referred to in paragraph (b)(i) to (xvii).
+  - **(c)** includes any whaanau, hapuu, or group of individuals composed of individuals referred to in paragraph (b)﻿(i) to (xvii).
 
 - **(2)** In this section and section 14, **Ngaa Rauru Kiitahi tupuna** means a person who exercised customary rights—
 
@@ -54,7 +54,7 @@
 
     - **(i)** Rauru; or
 
-    - **(ii)** a recognised ancestor of any of the hapuu referred to in subsection (1)(b); and
+    - **(ii)** a recognised ancestor of any of the hapuu referred to in subsection (1)﻿(b); and
 
   - **(b)** at any time after 6 February 1840 in relation to the area of interest.
 

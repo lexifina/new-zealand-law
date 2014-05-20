@@ -22,6 +22,6 @@
 
 - **(9)** On the creation of the computer freehold register for the Nukumaru site, the Registrar-General of Land must note that the register is subject to subsection (8).
 
-- **(10)** The Registrar-General must remove the note made under subclause (9) from the computer freehold register on receipt of a written request from the registered proprietor of the Nukumaru site, subject to subsection (11).
+- **(10)** The Registrar-General must remove the note made under subsection (9) from the computer freehold register on receipt of a written request from the registered proprietor of the Nukumaru site, subject to subsection (11).
 
 - **(11)** Any request made under subsection (10) before 1 April 2015, must include evidence demonstrating that every Nukumaru encumbrance has been terminated.

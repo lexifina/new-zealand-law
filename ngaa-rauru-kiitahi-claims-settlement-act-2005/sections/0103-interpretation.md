@@ -14,4 +14,4 @@ In this subpart, unless the context otherwise requires,—
 
 **Minister** has the meaning given to it in section 2(1) of the Fisheries Act 1996
 
-**shellfish quota** has the meaning given to it in the deed granting a right of first refusal over shellfish quota referred to in paragraph (b)(i) of the definition of excess shellfish quota.
+**shellfish quota** has the meaning given to it in the deed granting a right of first refusal over shellfish quota referred to in paragraph (b)﻿(i) of the definition of excess shellfish quota.

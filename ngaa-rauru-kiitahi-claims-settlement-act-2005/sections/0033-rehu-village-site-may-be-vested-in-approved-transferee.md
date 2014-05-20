@@ -14,7 +14,7 @@
 
   - **(d)** the approved transferee signs and provides to the Minister in Charge of Treaty of Waitangi Negotiations an easement in favour of Trustpower Limited over the Rehu Village site.
 
-- **(2)** The easement referred to in subsection (1)(d) must be substantially on the same terms and conditions as set out in Part 1 of Schedule 2 of the deed of settlement.
+- **(2)** The easement referred to in subsection (1)﻿(d) must be substantially on the same terms and conditions as set out in Part 1 of Schedule 2 of the deed of settlement.
 
 - **(3)** If this section applies,—
 

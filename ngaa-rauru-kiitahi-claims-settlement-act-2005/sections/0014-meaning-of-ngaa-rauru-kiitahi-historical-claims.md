@@ -46,8 +46,8 @@
 
   - **(d)** does not include the following claims:
 
-    - **(i)** a claim that Ngaa Uki o Ngaa Rauru Kiitahi, or a whaanau, hapuu, or group of individuals referred to in section 13(1)(c) may have that is, or is founded on, a right arising as a result of being descended from an ancestor who is not a Ngaa Rauru Kiitahi tupuna; or
+    - **(i)** a claim that Ngaa Uki o Ngaa Rauru Kiitahi, or a whaanau, hapuu, or group of individuals referred to in section 13(1)﻿(c) may have that is, or is founded on, a right arising as a result of being descended from an ancestor who is not a Ngaa Rauru Kiitahi tupuna; or
 
     - **(ii)** a claim that a representative entity may have to the extent that the claim is, or is based on, a claim referred to in subparagraph (i).
 
-- **(2)** Subsection (1)(a) is not limited by subsection (1)(b) or subsection (1)(c).
+- **(2)** Subsection (1)﻿(a) is not limited by subsection (1)﻿(b) or subsection (1)﻿(c).
