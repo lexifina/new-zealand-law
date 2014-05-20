@@ -30,7 +30,7 @@ The people of Ngati Hine believe that they did something wrong and in turn were 
 
 Under section 89, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- **(a)** to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court to have regard to this statutory acknowledgement in relation to Te Moananui A Kupe O Ngati Ruanui, as provided for in sections 90 to 92; and
+- **(a)** to require consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court to have regard to this statutory acknowledgement in relation to Te Moananui A Kupe O Ngati Ruanui, as provided for in sections 90 to 92; and
 
 - **(b)** to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 94; and
 
@@ -53,3 +53,5 @@ Under section 89, and without limiting the rest of this schedule, the only purpo
 ### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Ruanui in respect of Te Moananui A Kupe O Ngati Ruanui.
+
+> Schedule 6: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

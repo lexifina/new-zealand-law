@@ -32,7 +32,7 @@ This river, like the others within the rohe, will always be an integral part of 
 
 Under section 89, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- **(a)** to require consent authorities, the New Zealand Historic Places Trust, or the Environment Court to have regard to this statutory acknowledgement in relation to the Whenuakura River, as provided for in sections 90 to 92; and
+- **(a)** to require consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court to have regard to this statutory acknowledgement in relation to the Whenuakura River, as provided for in sections 90 to 92; and
 
 - **(b)** to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 94; and
 
@@ -57,3 +57,5 @@ Under section 89, and without limiting the rest of this schedule, the only purpo
 ### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Ruanui or the governance entity in respect of the Whenuakura River.
+
+> Schedule 8: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

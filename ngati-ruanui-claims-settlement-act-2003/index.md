@@ -190,7 +190,7 @@
 - [Section 89: Purposes of statutory acknowledgements](sections/0089-purposes-of-statutory-acknowledgements.md)
 - [Section 90: Consent authorities must have regard to statutory acknowledgments](sections/0090-consent-authorities-must-have-regard-to-statutory-acknowledgments.md)
 - [Section 91: Environment Court must have regard to statutory acknowledgements](sections/0091-environment-court-must-have-regard-to-statutory-acknowledgements.md)
-- [Section 92: New Zealand Historic Places Trust and Environment Court must have regard to statutory acknowledgements](sections/0092-new-zealand-historic-places-trust-and-environment-court-must-have-rega.md)
+- [Section 92: Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgements](sections/0092-heritage-new-zealand-pouhere-taonga-and-environment-court-to-have-rega.md)
 - [Section 93: Recording of statutory acknowledgements on statutory plans](sections/0093-recording-of-statutory-acknowledgements-on-statutory-plans.md)
 - [Section 94: Distribution of resource consent applications to governance entity](sections/0094-distribution-of-resource-consent-applications-to-governance-entity.md)
 - [Section 95: Use of statutory acknowledgement](sections/0095-use-of-statutory-acknowledgement.md)
