@@ -6,7 +6,7 @@
 
 - **(3)** The fee simple estate in Pukeamaru vests in the trustee.
 
-- **(4)** Pukeamaru is declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)(a) of the Reserves Act 1977.
+- **(4)** Pukeamaru is declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)﻿(a) of the Reserves Act 1977.
 
 - **(5)** Despite section 78(1), on the day of the vesting by subsection (3), the Director-General is to be the administering body of Pukeamaru—
 

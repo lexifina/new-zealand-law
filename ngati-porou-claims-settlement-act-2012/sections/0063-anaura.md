@@ -4,7 +4,7 @@
 
 - **(2)** The fee simple estate in Anaura vests in the trustee.
 
-- **(3)** Anaura is declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)(a) of the Reserves Act 1977.
+- **(3)** Anaura is declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)﻿(a) of the Reserves Act 1977.
 
 - **(4)** Subsections (1) to (3) are subject to the trustee providing to the Crown a registrable easement in gross for a right to convey water in favour of the Minister of Conservation, as set out in the documents schedule.
 

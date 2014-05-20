@@ -6,7 +6,7 @@
 
   - **(b)** the deferred selection RFR land; and
 
-  - **(c)** land obtained in exchange for a disposal of RFR land under section 112(1)(c) or 113.
+  - **(c)** land obtained in exchange for a disposal of RFR land under section 112(1)﻿(c) or 113.
 
 - **(2)** However, land ceases to be RFR land if—
 

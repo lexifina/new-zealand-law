@@ -6,13 +6,13 @@
 
   - **(b)** the asset-holding company of Te Runanga becomes the asset-holding company of the trustee.
 
-- **(2)** On and from the date on which the assets and liabilities vest in the trustee under section 131(1)(a),—
+- **(2)** On and from the date on which the assets and liabilities vest in the trustee under section 131(1)﻿(a),—
 
   - **(a)** the trustee is deemed to be the same person as Te Runanga; and
 
   - **(b)** everything done by Te Runanga before the assets and liabilities become those of the trustee is deemed to have been done by the trustee on the date that it was done by Te Runanga.
 
-- **(3)** Income derived or expenditure incurred by Te Runanga before the assets and liabilities become those of the trustee does not become income derived or expenditure incurred by the trustee just because the assets and liabilities become those of the trustee under section 131(1)(a).
+- **(3)** Income derived or expenditure incurred by Te Runanga before the assets and liabilities become those of the trustee does not become income derived or expenditure incurred by the trustee just because the assets and liabilities become those of the trustee under section 131(1)﻿(a).
 
 - **(4)** Subsection (5) applies if income of Te Runanga—
 

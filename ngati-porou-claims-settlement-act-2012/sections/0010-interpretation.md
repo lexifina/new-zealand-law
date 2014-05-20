@@ -48,7 +48,7 @@ In this Act, unless the context otherwise requires,—
 
 **conservation management strategy** has the meaning given in section 2(1) of the Conservation Act 1987
 
-**conservation protocol** means a protocol issued by the Minister of Conservation under section 38(1)(a), including any amendments made under section 38(1)(b)
+**conservation protocol** means a protocol issued by the Minister of Conservation under section 38(1)﻿(a), including any amendments made under section 38(1)﻿(b)
 
 **conservation protocol area** means the area shown on the map attached to the conservation protocol
 
@@ -98,7 +98,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** over which the Crown has jurisdiction under the Continental Shelf Act 1964
 
-**Crown minerals protocol** means a protocol issued by the Minister of Energy and Resources under section 38(1)(a), including any amendments made under section 38(1)(b)
+**Crown minerals protocol** means a protocol issued by the Minister of Energy and Resources under section 38(1)﻿(a), including any amendments made under section 38(1)﻿(b)
 
 **Crown minerals protocol area** means the area shown on the map attached to the Crown minerals protocol, together with the adjacent waters
 
@@ -132,7 +132,7 @@ In this Act, unless the context otherwise requires,—
 
 **encumbrance** means a lease, tenancy, licence, licence to occupy, easement, covenant, or other right or obligation affecting a settlement property
 
-**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued under section 38 of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **historical claims** has the meaning given in section 12
 
@@ -164,7 +164,7 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** has the meaning given in section 5(1) of the Local Government Act 2002
 
-**member of Ngati Porou** means every individual referred to in section 11(1)(a)
+**member of Ngati Porou** means every individual referred to in section 11(1)﻿(a)
 
 **national park management plan** has the same meaning as management plan in section 2 of the National Parks Act 1980
 
@@ -176,7 +176,7 @@ In this Act, unless the context otherwise requires,—
 
 **protected site** has the meaning given in section 94
 
-**protocol** means a protocol issued under section 38(1)(a), including any amendments made under section 38(1)(b)
+**protocol** means a protocol issued under section 38(1)﻿(a), including any amendments made under section 38(1)﻿(b)
 
 **regional council** has the meaning given in section 2(1) of the Resource Management Act 1991
 
@@ -192,9 +192,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** any person (including any trust or trustee) acting for, or on behalf of,—
 
-  - **(i)** the collective referred to in section 11(1)(a); or
+  - **(i)** the collective referred to in section 11(1)﻿(a); or
 
-  - **(ii)** 1 or more of the whanau, hapu, or groups that together form the collective group referred to in section 11(1)(a); or
+  - **(ii)** 1 or more of the whanau, hapu, or groups that together form the collective group referred to in section 11(1)﻿(a); or
 
   - **(iii)** 1 or more members of Ngati Porou
 
@@ -262,7 +262,7 @@ In this Act, unless the context otherwise requires,—
 
 **taonga tuturu** and **nga taonga tuturu** have the meanings given in section 2(1) of the Protected Objects Act 1975
 
-**taonga tuturu protocol** means a protocol issued by the Minister for Arts, Culture and Heritage under section 38(1)(a), including any amendments made under section 38(1)(b)
+**taonga tuturu protocol** means a protocol issued by the Minister for Arts, Culture and Heritage under section 38(1)﻿(a), including any amendments made under section 38(1)﻿(b)
 
 **Te Runanga o Ngati Porou** and **Te Runanga**—
 
@@ -289,3 +289,5 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 10 *business day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 10 *Heritage New Zealand Pouhere Taonga*: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 10 *Historic Places Trust*: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

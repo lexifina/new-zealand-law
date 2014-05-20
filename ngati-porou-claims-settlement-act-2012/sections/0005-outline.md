@@ -40,9 +40,9 @@
 
     - **(ii)** the transfer of the assets and liabilities of Te Runanga to the trustee, Te Runanganui o Ngati Porou Trustee Limited; and
 
-    - **(iii)** provisions recognising the status of the trustee under the Maori Fisheries Act 2004 and other matters related the recognition of the trustee as the mandated iwi organisation for Ngati Porou; and
+    - **(iii)** provisions recognising the status of the trustee under the Maori Fisheries Act 2004 and other matters related to the recognition of the trustee as the mandated iwi organisation for Ngati Porou; and
 
-  - **(b)** in subpart 2, transitional taxation arrangements relevant to the reorganisation referred to in paragraph (a)(i) and (ii); and
+  - **(b)** in subpart 2, transitional taxation arrangements relevant to the reorganisation referred to in paragraph (a)﻿(i) and (ii); and
 
   - **(c)** in subpart 3, the repeal, revocations, and consequential amendments required.
 

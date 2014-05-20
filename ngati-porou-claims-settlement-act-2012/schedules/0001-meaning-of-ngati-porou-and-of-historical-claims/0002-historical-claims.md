@@ -1,6 +1,6 @@
 # Clause 2: Historical claims
 
-- **(1)** For the purposes of section 12(1)(b), the claims are—
+- **(1)** For the purposes of section 12(1)﻿(b), the claims are—
 
   - **(1)** Wai 39 (Ngati Porou Lands, Fisheries and SOE Act claim):
 
@@ -259,7 +259,7 @@
 
   - **(128)** Wai 2210 (Descendants of Iharaira Houkamau Lands claim).
 
-- **(2)** For the purposes of section 12(1)(c), the claims are—
+- **(2)** For the purposes of section 12(1)﻿(c), the claims are—
 
   - **(a)** Wai 703 (Tauwhareparae Lands claim):
 

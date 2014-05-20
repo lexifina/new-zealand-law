@@ -2,7 +2,7 @@
 
 - **(1)** The Conservation Authority—
 
-  - **(a)** must consider the draft nga Whakahaere Takirua and any relevant information provided under section 30(1)(b); and
+  - **(a)** must consider the draft nga Whakahaere Takirua and any relevant information provided under section 30(1)﻿(b); and
 
   - **(b)** may consult with any person or organisation that it considers appropriate, including—
 
@@ -10,7 +10,7 @@
 
     - **(ii)** the Conservation Board.
 
-- **(2)** After considering the draft document and any relevant information provided under subsection (1)(a), the Conservation Authority must—
+- **(2)** After considering the draft document and any relevant information provided under subsection (1)﻿(a), the Conservation Authority must—
 
   - **(a)** make any amendments to the draft document that it considers necessary; and
 
@@ -26,4 +26,4 @@
 
   - **(a)** approve the draft document; or
 
-  - **(b)** return it to the Minister and trustee for further consideration in accordance with subsection (3)(b), with any new information that the Authority wishes them to consider, before the draft document is approved.
+  - **(b)** return it to the Minister and trustee for further consideration in accordance with subsection (3)﻿(b), with any new information that the Authority wishes them to consider, before the draft document is approved.
