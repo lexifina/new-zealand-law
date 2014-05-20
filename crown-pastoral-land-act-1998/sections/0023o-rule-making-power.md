@@ -60,7 +60,7 @@
 
   - **(b)** may prescribe different rules for different sets of pastoral leases:
 
-  - **(c)** may, in the case of rules referred to in subsection (1)(a) and (b), make different provision for the base carrying capacity and current carrying capacity of a pastoral lease:
+  - **(c)** may, in the case of rules referred to in subsection (1)﻿(a) and (b), make different provision for the base carrying capacity and current carrying capacity of a pastoral lease:
 
   - **(d)** may provide that stock carried on land for any period is counted towards the current carrying capacity of the land in proportion to the part of the year that the stock spends on the land (whether or not that stock is also grazed on any other ground that is not subject to a pastoral lease).
 

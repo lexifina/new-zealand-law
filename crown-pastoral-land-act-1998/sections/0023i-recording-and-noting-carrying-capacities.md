@@ -26,7 +26,7 @@
 
 - **(5)** The expert determiner must notify the Commissioner and the lessee of the base carrying capacity or current carrying capacity of any pastoral lease that is agreed or determined under this Part.
 
-- **(6)** If the Commissioner becomes aware of a base carrying capacity to which section 23E(a)(i) applies or receives a notice referred to in subsection (5) in relation to the base carrying capacity of a pastoral lease, the Commissioner must as soon as practicable advise the Registrar-General of Land of the base carrying capacity of the pastoral lease.
+- **(6)** If the Commissioner becomes aware of a base carrying capacity to which section 23E(a)﻿(i) applies or receives a notice referred to in subsection (5) in relation to the base carrying capacity of a pastoral lease, the Commissioner must as soon as practicable advise the Registrar-General of Land of the base carrying capacity of the pastoral lease.
 
 - **(7)** If the Registrar-General of Land receives advice under subsection (6), the Registrar-General of Land must, on any relevant computer register, note a memorial that specifies the base carrying capacity of the pastoral lease.
 

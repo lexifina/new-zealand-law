@@ -2,7 +2,7 @@
 
 If (and only if) satisfied that—
 
-- **(a)** the boundaries of the various areas shown on a plan submitted under section 62(4)(d) are, in the light of any discovered imprecisions in the boundaries shown or described in the accepted substantive proposal concerned, as close as may reasonably practicably be achieved to the boundaries shown or described in the proposal; and
+- **(a)** the boundaries of the various areas shown on a plan submitted under section 62(4)﻿(d) are, in the light of any discovered imprecisions in the boundaries shown or described in the accepted substantive proposal concerned, as close as may reasonably practicably be achieved to the boundaries shown or described in the proposal; and
 
 - **(b)** to the extent allowed by the position of the boundaries shown on the plan,—
 

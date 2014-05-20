@@ -44,16 +44,18 @@
 
   - **(b)** must promptly create the covenant over the land, on the terms and conditions specified in the substantive proposal concerned.
 
-- **(6)** When an approved plan designating any land as land over which a covenant under section 6 of the Historic Places Act 1993 is to be created has been registered,—
+- **(6)** When an approved plan designating any land as land over which a covenant under section 39 of the Heritage New Zealand Pouhere Taonga Act 2014 is to be created has been registered,—
 
   - **(a)** the Commissioner is deemed for the purposes of that section to be the owner of the land; and
 
-  - **(b)** the Commissioner must promptly execute a heritage covenant over the land in favour of the New Zealand Historic Places Trust, on the terms and conditions specified in the substantive proposal concerned; and
+  - **(b)** the Commissioner must promptly execute a heritage covenant over the land in favour of Heritage New Zealand Pouhere Taonga, on the terms and conditions specified in the substantive proposal concerned; and
 
   - **(c)** the Board of Trustees of the Trust is deemed (by virtue of having given its consent under section 40) to have agreed those terms and conditions, and must promptly do everything necessary to enable the creation of the covenant.
 
 ## History
 
 - Section 80(3): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
-- Section 80(3)(a)(ii): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
-- Section 80(3)(b): substituted, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+- Section 80(3)﻿(a)﻿(ii): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+- Section 80(3)﻿(b): substituted, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+- Section 80(6): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 80(6)﻿(b): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

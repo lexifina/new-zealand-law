@@ -28,4 +28,8 @@
 
   - **(b)** the local authority or other body has not given its prior written consent to the designation.
 
-- **(5)** A preliminary proposal may not designate land as land to be disposed of subject to the creation of a covenant under section 6 of the Historic Places Act 1993 without the prior written consent of the New Zealand Historic Places Trust.
+- **(5)** A preliminary proposal may not designate land as land to be disposed of subject to the creation of a covenant under section 39 of the Heritage New Zealand Pouhere Taonga Act 2014 without the prior written consent of Heritage New Zealand Pouhere Taonga.
+
+## History
+
+- Section 40(5): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

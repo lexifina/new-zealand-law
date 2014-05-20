@@ -1,12 +1,12 @@
 # Section 23H: Resolution hearing
 
-- **(1)** If an agreement is not reached between the lessee's assessor and the Crown assessor under section 23G before the date fixed under section 23F(4)(a), the expert determiner must chair a resolution hearing with the lessee's assessor and the Crown assessor on the date fixed under section 23F(4)(a) to—
+- **(1)** If an agreement is not reached between the lessee's assessor and the Crown assessor under section 23G before the date fixed under section 23F(4)﻿(a), the expert determiner must chair a resolution hearing with the lessee's assessor and the Crown assessor on the date fixed under section 23F(4)﻿(a) to—
 
   - **(a)** facilitate agreement between the lessee's assessor and the Crown assessor; or
 
   - **(b)** if the expert determiner considers that an agreement is unlikely during the resolution hearing, determine the base carrying capacity or current carrying capacity, or both, of the pastoral lease (as the case may be).
 
-- **(2)** A determination made under subsection (1)(b) must—
+- **(2)** A determination made under subsection (1)﻿(b) must—
 
   - **(a)** be in writing and in the form specified by the Valuer-General; and
 

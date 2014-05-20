@@ -32,9 +32,9 @@
 
   - **(b)** to the Crown assessor, the expert determiner must provide the lessee's assessor with a written summary of the guidance or assistance.
 
-- **(3)** The information required to be given by a Crown assessor under subsection (1)(c) or by a lessee's assessor under subsection (1)(d) need not be in writing or, if in writing, need not be in any particular form.
+- **(3)** The information required to be given by a Crown assessor under subsection (1)﻿(c) or by a lessee's assessor under subsection (1)﻿(d) need not be in writing or, if in writing, need not be in any particular form.
 
-- **(4)** Despite subsection (3), the information required to be given by a Crown assessor under subsection (1)(c) and by a lessee's assessor under subsection (1)(d) must be provided in writing in accordance with any regulations or rules made under this Part by the date that is 5 working days after the meeting referred to in section 23F(3).
+- **(4)** Despite subsection (3), the information required to be given by a Crown assessor under subsection (1)﻿(c) and by a lessee's assessor under subsection (1)﻿(d) must be provided in writing in accordance with any regulations or rules made under this Part by the date that is 5 working days after the meeting referred to in section 23F(3).
 
 ## History
 

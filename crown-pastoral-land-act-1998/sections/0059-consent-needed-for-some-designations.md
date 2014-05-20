@@ -11,5 +11,5 @@
 ## History
 
 - Section 59 heading: amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
-- Section 59(1)(a): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+- Section 59(1)﻿(a): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 - Section 59(2): added, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).

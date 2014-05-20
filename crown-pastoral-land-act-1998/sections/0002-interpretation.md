@@ -26,7 +26,7 @@ Unless the context requires otherwise, in this Act,—
 
 - **(b)** concession granted under Part 3B of the Conservation Act 1987 by virtue of section 59A of the Reserves Act 1977; or
 
-- **(c)** lease under section 73 of the Reserves Act 1977 granted, by virtue of subsection (3A)(b) of that section, under Part 3B of the Conservation Act 1987
+- **(c)** lease under section 73 of the Reserves Act 1977 granted, by virtue of subsection (3A)﻿(b) of that section, under Part 3B of the Conservation Act 1987
 
 **concession designation** means an element of a substantive proposal—
 
@@ -50,7 +50,7 @@ Unless the context requires otherwise, in this Act,—
 
 **ecosystem** means a system of interacting living organisms and their environment
 
-**expert determiner** means a person appointed as an expert determiner under section 23F(1)(a)(i)
+**expert determiner** means a person appointed as an expert determiner under section 23F(1)﻿(a)﻿(i)
 
 **grazing permit** means permit under section 68A of the Land Act 1948
 
@@ -92,7 +92,7 @@ Unless the context requires otherwise, in this Act,—
 
 **the land**, in relation to a reviewable instrument, means all land held under it
 
-**lessee's assessor** means an assessor appointed by the lessee under section 23F(1)(b)
+**lessee's assessor** means an assessor appointed by the lessee under section 23F(1)﻿(b)
 
 **marginal strip** means any strip of land reserved or deemed to be reserved under section 24 or section 24E(3) or section 24G of the Conservation Act 1987 for the purposes specified in section 24C of that Act; and includes part of a marginal strip
 
@@ -128,7 +128,7 @@ and **natural resource** has a corresponding meaning
 
 - **(a)** easement under section 12 of the Reserves Act 1977, section 7(2) of the Conservation Act 1987, or sections 26 to 29 of the Walking Access Act 2008; or
 
-- **(b)** covenant under section 22 of the Queen Elizabeth the Second National Trust Act 1977, section 77 of the Reserves Act 1977, section 27 of the Conservation Act 1987, or section 6 of the Historic Places Act 1993; or
+- **(b)** covenant under section 22 of the Queen Elizabeth the Second National Trust Act 1977, section 77 of the Reserves Act 1977, section 27 of the Conservation Act 1987, or section 39 of the Heritage New Zealand Pouhere Taonga Act 2014; or
 
 - **(c)** sustainable management covenant
 
@@ -180,7 +180,7 @@ and **natural resource** has a corresponding meaning
 
 - **(b)** restriction under section 66(3) of the Land Act 1948 subject to which a pastoral lease was granted after 29 November 1979
 
-**stock unit** means the standard stock unit for the purposes of Part 1A defined by the Valuer-General under section 23O(1)(a)(iii)
+**stock unit** means the standard stock unit for the purposes of Part 1A defined by the Valuer-General under section 23O(1)﻿(a)﻿(iii)
 
 **sustainable management covenant** means a covenant reserved under section 97(1)
 
@@ -219,6 +219,7 @@ and **natural resource** has a corresponding meaning
 - Section 2 *Minister*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *pastoral lease*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *protective mechanism* paragraph (a): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+- Section 2 *protective mechanism* paragraph (b): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 2 *rent review date*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *rental value*: repealed, on 6 July 2012, by section 4(2) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
 - Section 2 *stock unit*: inserted, on 6 July 2012, by section 4(1) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).

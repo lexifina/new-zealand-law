@@ -24,13 +24,13 @@
 
     - **(ii)** exemplary damages (not exceeding $50,000) for the breach.
 
-- **(3)** The District Court must not make an order under subsection (2)(c) unless satisfied that every person with an interest in the land concerned at the time the application under subsection (1) was made—
+- **(3)** The District Court must not make an order under subsection (2)﻿(c) unless satisfied that every person with an interest in the land concerned at the time the application under subsection (1) was made—
 
   - **(a)** has been given notice of the application; and
 
   - **(b)** has an adequate opportunity to appear and be heard in relation to it.
 
-- **(4)** Sections 244 to 257 of the Property Law Act 2007 is not available in respect of a forfeiture under subsection (2)(c) of this section.
+- **(4)** Sections 244 to 257 of the Property Law Act 2007 are not available in respect of a forfeiture under subsection (2)﻿(c) of this section.
 
 - **(5)** Section 105 of the Land Act 1948 does not apply to a breach of a reviewable instrument committed after the commencement of this Act.
 
