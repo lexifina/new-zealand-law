@@ -2,7 +2,7 @@
 
 In this Act, unless the context requires another meaning,—
 
-**actual deferred settlement date**, in relation to a deferred selection property, means the date on which settlement of the property takes place under clause 4.66 of the provisions schedule of the deed of settlement
+**actual deferred settlement date**, in relation to a deferred selection property, means the date on which settlement of the property takes place under clause 4.53 of the provisions schedule of the deed of settlement
 
 **aquatic life** has the meaning given to it in section 2(1) of the Conservation Act 1987
 
@@ -88,7 +88,7 @@ In this Act, unless the context requires another meaning,—
 
 **Director-General** means the Director-General of Conservation
 
-**DOC protocol** means a protocol issued by the Minister of Conservation under section 17(1)(a), including any amendments made under section 17(1)(b)
+**DOC protocol** means a protocol issued by the Minister of Conservation under section 17(1)﻿(a), including any amendments made under section 17(1)﻿(b)
 
 **DOC protocol area** means the area shown on the map attached to the DOC protocol
 
@@ -96,13 +96,13 @@ In this Act, unless the context requires another meaning,—
 
 **encumbrance** means a lease, tenancy, licence, licence to occupy, easement, covenant, or other right affecting a property
 
-**fisheries protocol** means a protocol issued by the Minister of Fisheries under section 17(1)(a), including any amendments made under section 17(1)(b)
+**fisheries protocol** means a protocol issued by the Minister of Fisheries under section 17(1)﻿(a), including any amendments made under section 17(1)﻿(b)
 
 **fisheries protocol area** means the area shown on the map attached to the fisheries protocol, together with the adjacent waters
 
 **freshwater fisheries management plan** has the meaning given to it in section 2(1) of the Conservation Act 1987
 
-**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued by section 38 of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **historical claims** has the meaning given to it in section 9
 
@@ -114,9 +114,9 @@ In this Act, unless the context requires another meaning,—
 
 **local authority** has the meaning given to it in section 5(1) of the Local Government Act 2002
 
-**member of Taranaki Whānui ki Te Upoko o Te Ika** means every individual referred to in section 8(2)(a)
+**member of Taranaki Whānui ki Te Upoko o Te Ika** means every individual referred to in section 8(2)﻿(a)
 
-**Ministry for Culture and Heritage protocol** means a protocol issued by the Minister for Arts, Culture and Heritage under section 17(1)(a), including any amendments made under section 17(1)(b)
+**Ministry for Culture and Heritage protocol** means a protocol issued by the Minister for Arts, Culture and Heritage under section 17(1)﻿(a), including any amendments made under section 17(1)﻿(b)
 
 **national park management plan** has the same meaning as management plan in section 2 of the National Parks Act 1980
 
@@ -132,7 +132,7 @@ In this Act, unless the context requires another meaning,—
 
   - **(ii)** any amendments to the deed of trust or its schedules
 
-**protocol** means a protocol issued under section 17(1)(a), including any amendments made under section 17(1)(b)
+**protocol** means a protocol issued under section 17(1)﻿(a), including any amendments made under section 17(1)﻿(b)
 
 **regional council** has the meaning given to it in section 2(1) of the Resource Management Act 1991
 
@@ -148,9 +148,9 @@ In this Act, unless the context requires another meaning,—
 
 - **(b)** any person (including any trustees) acting for, or on behalf of,—
 
-  - **(i)** the collective group referred to in section 8(2)(a); or
+  - **(i)** the collective group referred to in section 8(2)﻿(a); or
 
-  - **(ii)** 1 or more of the whānau, hapū, or groups that together form the collective group referred to in section 8(2)(a); or
+  - **(ii)** 1 or more of the whānau, hapū, or groups that together form the collective group referred to in section 8(2)﻿(a); or
 
   - **(iii)** 1 or more members of Taranaki Whānui ki Te Upoko o Te Ika
 
@@ -221,3 +221,5 @@ In this Act, unless the context requires another meaning,—
 ## History
 
 - Section 7 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 7 ***Heritage New Zealand Pouhere Taonga***: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 7 ***Historic Places Trust***: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

@@ -1,6 +1,6 @@
 # Section 77: Application of certain payments
 
-The Minister of Conservation may direct that any intra-Crown payment for the following sites be paid and applied in the manner specified in section 82(1)(a) of the Reserves Act 1977:
+The Minister of Conservation may direct that any intra-Crown payment for the following sites be paid and applied in the manner specified in section 82(1)﻿(a) of the Reserves Act 1977:
 
 - **(a)** the bed of Lake Kohangatera:
 

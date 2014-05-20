@@ -22,7 +22,7 @@
 
     - **(ii)** form the right of way to the specifications described in the easement referred to in paragraph (a).
 
-- **(5)** Each document referred to in subsection (4)(a) and (b) must be provided in the form set out in Part 4 of the documents schedule of the deed of settlement.
+- **(5)** Each document referred to in subsection (4)﻿(a) and (b) must be provided in the form set out in Part 4 of the documents schedule of the deed of settlement.
 
 - **(6)** An easement or encumbrance granted in accordance with subsections (4) and (5) is—
 

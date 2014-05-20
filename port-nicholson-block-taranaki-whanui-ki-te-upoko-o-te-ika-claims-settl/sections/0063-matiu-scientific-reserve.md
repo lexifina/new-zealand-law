@@ -33,4 +33,4 @@
   - **(c)** may be used, occupied, accessed, repaired, maintained, removed, or demolished at any time without the consent of, and without charge by, the registered proprietors.
     However, if the owner of an improvement removes or demolishes it, the registered proprietors of the land may require the owner to leave the land concerned in a clean and tidy condition.
 
-- **(10)** Subsection (9)(b) and (c) are subject to the terms of any lease granted in accordance with subsection (7).
+- **(10)** Subsection (9)﻿(b) and (c) are subject to the terms of any lease granted in accordance with subsection (7).

@@ -24,13 +24,13 @@
 
       - **(B)** the persons listed in the Schedule to the Declaration of the Native Land Court in Wellington dated 11 April 1888; and
 
-      - **(C)** other persons not referred to in subsubparagraph (A) or (B), but who exercised customary rights in the Port Nicholson Block, Wellington District, on or after 6 February 1840 by virtue of being descended from 1 or more of the recognised ancestors of the iwi referred to in paragraph (a)(i); and
+      - **(C)** other persons not referred to in subsubparagraph (A) or (B), but who exercised customary rights in the Port Nicholson Block, Wellington District, on or after 6 February 1840 by virtue of being descended from 1 or more of the recognised ancestors of the iwi referred to in paragraph (a)﻿(i); and
 
   - **(b)** any whānau, hapū, or group (including a group composed of the beneficiaries of the Wellington Tenths Trust and a group composed of the beneficiaries of the Palmerston North Māori Reserves Trust) to the extent that it is composed of individuals referred to in paragraph (a); and
 
   - **(c)** every individual referred to in paragraph (a).
 
-- **(3)** In subsection (2)(a), a person is descended from another person if the first person is descended from the other by—
+- **(3)** In subsection (2)﻿(a), a person is descended from another person if the first person is descended from the other by—
 
   - **(a)** birth; or
 
@@ -38,7 +38,7 @@
 
   - **(c)** Māori customary adoption in accordance with Taranaki Whānui ki Te Upoko o Te Ika tikanga (customary values and practices).
 
-- **(4)** In subsection (2)(a),—
+- **(4)** In subsection (2)﻿(a),—
 
   **customary rights** means rights according to tikanga Māori (Māori customary values and practices) including—
 

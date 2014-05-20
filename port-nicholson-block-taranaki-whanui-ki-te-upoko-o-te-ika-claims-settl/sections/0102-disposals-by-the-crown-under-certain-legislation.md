@@ -2,7 +2,7 @@
 
 The Crown may dispose of RFR land in accordance with—
 
-- **(a)** section 54(1)(d) of the Land Act 1948; or
+- **(a)** section 54(1)﻿(d) of the Land Act 1948; or
 
 - **(b)** section 206 of the Education Act 1989; or
 

@@ -14,7 +14,7 @@
 
     - **(ii)** a Crown body holds the fee simple estate in the land and has consented in writing to the land becoming RFR land; and
 
-  - **(c)** land obtained in exchange for a disposal of RFR land under section 103(1)(c) or (d) or 105(a) or (c).
+  - **(c)** land obtained in exchange for a disposal of RFR land under section 103(1)﻿(c) or (d) or 105(a) or (c).
 
 - **(2)** However, land ceases to be RFR land when any of the following things happen:
 

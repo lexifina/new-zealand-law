@@ -8,7 +8,7 @@
 
     - **(ii)** the Board must submit the management plan to the Minister and the chairperson of the Port Nicholson Block Settlement Trust for their approval; and
 
-  - **(b)** the Minister and the chairperson of the Port Nicholson Block Settlement Trust may together extend the period specified in paragraph (a)(i); and
+  - **(b)** the Minister and the chairperson of the Port Nicholson Block Settlement Trust may together extend the period specified in paragraph (a)﻿(i); and
 
   - **(c)** the Minister may not require the Board to review its management plan under section 41(4); and
 
@@ -16,7 +16,7 @@
 
     - **(i)** section 41(2) (Minister's power to extend the time within which the management plan must be submitted for approval):
 
-    - **(ii)** section 41(6)(aa) (requirement to send copy of draft plan to designated officer):
+    - **(ii)** section 41(6)﻿(aa) (requirement to send copy of draft plan to designated officer):
 
     - **(iii)** section 41(7) (Minister's power to direct administering body to follow specified procedure if review of plan required under section 41(4)):
 

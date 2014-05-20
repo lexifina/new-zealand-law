@@ -48,13 +48,13 @@
 
 - **(2)** However, *historical claims* does not include the following claims:
 
-  - **(a)** a claim that a member of Taranaki Whānui ki Te Upoko o Te Ika, or a whānau, hapū, or group referred to in section 8(2)(b), may have that is, or is founded on, a right arising as a result of being descended from an ancestor who is not referred to in section 8(2)(a):
+  - **(a)** a claim that a member of Taranaki Whānui ki Te Upoko o Te Ika, or a whānau, hapū, or group referred to in section 8(2)﻿(b), may have that is, or is founded on, a right arising as a result of being descended from an ancestor who is not referred to in section 8(2)﻿(a):
 
-  - **(b)** a claim that a member of Taranaki Whānui ki Te Upoko o Te Ika, or a whānau, hapū, or group referred to in section 8(2)(b), may have in relation to an excluded area:
+  - **(b)** a claim that a member of Taranaki Whānui ki Te Upoko o Te Ika, or a whānau, hapū, or group referred to in section 8(2)﻿(b), may have in relation to an excluded area:
 
   - **(c)** a claim that a representative entity may have to the extent the claim is, or is founded on, a claim referred to in paragraph (a) or (b).
 
-- **(3)** In subsection (2)(b), **excluded area** means each of the following areas to the extent it is land within New Zealand:
+- **(3)** In subsection (2)﻿(b), **excluded area** means each of the following areas to the extent it is land within New Zealand:
 
   - **(a)** the South Island:
 
@@ -72,4 +72,4 @@
 
   **Taranaki area** has the same meaning as in section 7.
 
-- **(5)** To avoid doubt, subsection (1)(a) is not limited by subsection (1)(b) or (c).
+- **(5)** To avoid doubt, subsection (1)﻿(a) is not limited by subsection (1)﻿(b) or (c).

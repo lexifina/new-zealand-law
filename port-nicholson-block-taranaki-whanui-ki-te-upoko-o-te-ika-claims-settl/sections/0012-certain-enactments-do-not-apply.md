@@ -22,8 +22,8 @@
 
   - **(a)** a deferred selection property only if—
 
-    - **(i)** the trustees elect to purchase the property under paragraph 4.7 of the provisions schedule of the deed of settlement; and
+    - **(i)** the trustees elect to purchase the property under clause 4.7 of the provisions schedule of the deed of settlement; and
 
-    - **(ii)** the purchase is settled under clause 4.66 of that schedule; or
+    - **(ii)** the purchase is settled under clause 4.53 of that schedule; or
 
   - **(b)** the urupā site only on and from the date (described in section 48(7)) on which the site vests under section 48(1).
