@@ -285,7 +285,7 @@
 - [Section 207: Distribution of applications to Te Rūnanga o Ngāi Tahu](sections/0207-distribution-of-applications-to-te-runanga-o-ngai-tahu.md)
 - [Section 208: Local authorities must have regard to statutory acknowledgements](sections/0208-local-authorities-must-have-regard-to-statutory-acknowledgements.md)
 - [Section 209: Environment Court to have regard to statutory acknowledgements](sections/0209-environment-court-to-have-regard-to-statutory-acknowledgements.md)
-- [Section 210: Historic Places Trust and Environment Court to have regard to statutory acknowledgements](sections/0210-historic-places-trust-and-environment-court-to-have-regard-to-statutor.md)
+- [Section 210: Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgements](sections/0210-heritage-new-zealand-pouhere-taonga-and-environment-court-to-have-rega.md)
 - [Section 211: Use of statutory acknowledgement with submissions](sections/0211-use-of-statutory-acknowledgement-with-submissions.md)
 - [Section 212: Authorisation to enter into deeds of recognition](sections/0212-authorisation-to-enter-into-deeds-of-recognition.md)
 - [Section 213: Form and terms of deeds of recognition](sections/0213-form-and-terms-of-deeds-of-recognition.md)

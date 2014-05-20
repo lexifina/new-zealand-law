@@ -1,6 +1,6 @@
 # Section 436: Vesting of Taiaroa Head site (No 2)
 
-- **(1)** The Taiaroa Head site (No 2) is deemed to be vested in Te Rūnanga Ōtākou (to hold but not administer) pursuant to section 26 of the Reserves Act 1997, as a nature reserve.
+- **(1)** The Taiaroa Head site (No 2) is deemed to be vested in Te Rūnanga Ōtākou (to hold but not administer) pursuant to section 26 of the Reserves Act 1977, as a nature reserve.
 
 - **(2)** The vesting by subsection (1) is effective on the business day which is 25 business days after the establishment and naming of the joint management body pursuant to clause 14.27.12 of the deed of settlement.
 

@@ -72,7 +72,7 @@ Pursuant to section 215 and without limiting the rest of this schedule, the only
 
 - **(a)** to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to section 207 (clause 12.2.3 of the deed of settlement); and
 
-- **(b)** to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Tai o Marokura, as provided in sections 208 to 210 (clause 12.2.4 of the deed of settlement); and
+- **(b)** to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Tai o Marokura, as provided in sections 208 to 210 (clause 12.2.4 of the deed of settlement); and
 
 - **(c)** to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Te Tai o Marokura as provided in section 208 (clause 12.2.5 of the deed of settlement).
 
@@ -82,8 +82,10 @@ Except as expressly provided in sections 208 to 211, 213 and 215,—
 
 - **(a)** this statutory acknowledgement does not affect, and is not to be taken into account in, the exercise of any power, duty, or function by any person or entity under any statute, regulation, or bylaw; and
 
-- **(b)** without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give any greater or lesser weight to Ngāi Tahu's association to Te Tai o Marokura (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw, if this statutory acknowlegement did not exist in respect of Te Tai o Marokura.
+- **(b)** without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give any greater or lesser weight to Ngāi Tahu's association to Te Tai o Marokura (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of Te Tai o Marokura.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Te Tai o Marokura.
+
+> Schedule 100: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

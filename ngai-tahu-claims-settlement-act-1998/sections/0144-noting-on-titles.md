@@ -1,6 +1,6 @@
 # Section 144: Noting on titles
 
-As soon as reasonably practicable after land referred to in sections 140 to 143 has been declared by notice in the *Gazette* to be protected private land and upon lodgment by the Minister of Conservation with the Registrar of the *Gazette* notice, the Registrar must make a notation upon each certificate of title to that land, to record—
+As soon as reasonably practicable after land referred to in sections 140 to 143 has been declared by notice in the *Gazette* to be protected private land and upon lodgement by the Minister of Conservation with the Registrar of the *Gazette* notice, the Registrar must make a notation upon each certificate of title to that land, to record—
 
 - **(a)** that the land is declared to be protected private land under section 76 of the Reserves Act 1977; and
 

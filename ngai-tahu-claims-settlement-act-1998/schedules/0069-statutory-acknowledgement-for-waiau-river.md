@@ -48,7 +48,7 @@ All of these values remain important to Ngāi Tahu today.
 
 Place names provide many indicators of the values associated with different areas, including Waiharakeke (flax), Papatōtara (tōtara logs or bark), Kirirua (a type of eel found in the lagoon), Te Rua o te Kaiamio (a rock shelter that was a designated meeting place for the local Māori, similar to a marae) and Kā Kerehu o Tamatea – (charcoal from the fire of Tamatea – black rocks near old Tuatapere ferry site).
 
-The Waiau River was a major travelling route connecting Murihiku and Te Ara a Kiwa (Foveaux Strait) to Te Tai Poutini (the West Coast) and, as such, was a important link between hapū and iwi.
+The Waiau River was a major travelling route connecting Murihiku and Te Ara a Kiwa (Foveaux Strait) to Te Tai Poutini (the West Coast) and, as such, was an important link between hapū and iwi.
 Pounamu on the West Coast, and summer expeditions to Manapōuri (Motu-ua or Moturau) for mahinga kai were the main motivations for movement up and down the Waiau.
 Mōkihi (vessels made from raupō) were utilised for travel down the river and were a very effective and common mode of travel, making transportation of substantial loads of resources possible.
 
@@ -70,7 +70,7 @@ Pursuant to section 215, and without limiting the rest of this schedule, the onl
 
 - **(a)** to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to section 207 (clause 12.2.3 of the deed of settlement); and
 
-- **(b)** to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Waiau, as provided in sections 208 to 210 (clause 12.2.4 of the deed of settlement); and
+- **(b)** to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Waiau, as provided in sections 208 to 210 (clause 12.2.4 of the deed of settlement); and
 
 - **(c)** to empower the Minister responsible for management of the Waiau or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in section 212 (clause 12.2.6 of the deed of settlement); and
 
@@ -87,3 +87,5 @@ Except as expressly provided in sections 208 to 211, 213, and 215,—
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Waiau.
+
+> Schedule 69: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

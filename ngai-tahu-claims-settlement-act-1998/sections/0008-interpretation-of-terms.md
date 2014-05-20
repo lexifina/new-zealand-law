@@ -144,6 +144,8 @@ In this Act, unless the context otherwise requires,—
 
 **gift date** has the meaning given to it in section 14
 
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
+
 **historic reserve** has the same meaning as in section 18 of the Reserves Act 1977
 
 **historic resources** has the same meaning as in section 2 of the Conservation Act 1987
@@ -400,5 +402,6 @@ to which any redress is provided, or any property is transferred, pursuant to th
 
 - Section 8 *Crown body*: amended, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 8 *District Land Registrar*: repealed, on 1 February 1999, pursuant to section 31(2) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
+- Section 8 *Heritage New Zealand Pouhere Taonga*: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 8 *mixed ownership model company*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 8 *Registrar*: inserted, on 1 February 1999, pursuant to section 31(2) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).

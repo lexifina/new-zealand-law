@@ -32,7 +32,7 @@ All of these values remain important to Ngāi Tahu today.
 In 1836 an eeling party was attacked by Te Puoho, a rangatira (chief) of the North Island Ngāti Tama iwi.
 Te Puoho had plans of conquering Te Wai Pounamu, beginning his campaign at the southern end of the island.
 He compared his strategy to boning an eel which is started at the tail end of the fish.
-Having travelled down Te Tai Poutini (the West Coast) to Jackson Bay, Te Puoho crossed Haast Past into Wanaka and Lake Hawea where he found a Ngāi Tahu eeling party which he captured at Makarora.
+Having travelled down Te Tai Poutini (the West Coast) to Jackson Bay, Te Puoho crossed Haast Pass into Wanaka and Lake Hawea where he found a Ngāi Tahu eeling party which he captured at Makarora.
 Two infant girls were captured and eaten.
 Te Puoho suspected this family was an outpost and so he gave instructions for two guards to follow a young teenager called Pukuharuru who was ordered to show them where the main camp was.
 However, Pukuharuru managed to escape after dark and alert his father, Te Raki.
@@ -59,7 +59,7 @@ Pursuant to section 215, and without limiting the rest of this schedule, the onl
 
 - **(a)** to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to section 207 (clause 12.2.3 of the deed of settlement); and
 
-- **(b)** to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Wanaka, as provided in sections 208 to 210 (clause 12.2.4 of the deed of settlement); and
+- **(b)** to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Wanaka, as provided in sections 208 to 210 (clause 12.2.4 of the deed of settlement); and
 
 - **(c)** to empower the Minister responsible for management of Lake Wanaka or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in section 212 (clause 12.2.6 of the deed of settlement); and
 
@@ -76,3 +76,5 @@ Except as expressly provided in sections 208 to 211, 213, and 215,—
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Lake Wanaka.
+
+> Schedule 36: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

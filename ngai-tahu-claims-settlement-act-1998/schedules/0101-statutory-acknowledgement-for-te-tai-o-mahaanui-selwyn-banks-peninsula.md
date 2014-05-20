@@ -35,13 +35,13 @@ Rakaihautu remained in this region for the rest of his life.
 For Ngāi Tahu, traditions such as these represent the links between the cosmological world of the gods and present generations.
 These histories reinforce tribal identity and solidarity, and continuity between generations, and document the events which shaped the environment of Te Wai Pounamu and Ngāi Tahu as an iwi.
 
-Because of its attractiveness as a place to establish permanent settlements, including pā (fortified settlements), the coastal area was visited and occupied by Waitaha, Ngāti Mamoe and Ngāi Tahu in succession, who through conflict and alliance, have merged in the whakapapa (geneology) of Ngāi Tahu Whānui.
+Because of its attractiveness as a place to establish permanent settlements, including pā (fortified settlements), the coastal area was visited and occupied by Waitaha, Ngāti Mamoe and Ngāi Tahu in succession, who through conflict and alliance, have merged in the whakapapa (genealogy) of Ngāi Tahu Whānui.
 Battle sites, urupā and landscape features bearing the names of tūpuna (ancestors) record this history.
 Prominent headlands, in particular, were favoured for their defensive qualities and became the headquarters for a succession of rangatira and their followers.
 
-Ngāi Tahu connections to Akaroa came after the settling of Kaiapoi Pa in North Canterbury.
+Ngāi Tahu connections to Akaroa came after the settling of Kaiapoi Pā in North Canterbury.
 Akaroa harbour was soon allocated to a number of chiefs by Tūrākautahi of Kaiapoi.
-One chief, Te Ruahikihiki, settled at Whakamoa near the Akaroa Heads at the south east end of the habour.
+One chief, Te Ruahikihiki, settled at Whakamoa near the Akaroa Heads at the south east end of the harbour.
 Te Ruahikihiki fell in love with the elder sister of his wife, Hikaiti.
 As it was customary at that time for chiefs to have several wives, Te Ruahikihiki took the elder sister, Te Ao Taurewa, as his wife.
 
@@ -54,11 +54,11 @@ This place became known as Te Tarere a Hikaiti (the place where Hikaiti leapt).
 After a long period of lamentation, Te Ruahikihiki and his people moved to the south end of Banks Peninsula to Te Waihora (Lake Ellesmere).
 
 Another one of the senior chiefs within the Akaroa harbour was Te Ake whose hapū was Ngāi Tuhaitara. Ōtokotoko was claimed by Te Ake when he staked his tokotoko (staff) at that end of the bay.
-Te Ake's daughter, Hine Ao, is now represented as a taniwha that dwells with another taniwha, Te Rangiorahina, in a rua (hole) off Opukutahi Reserve in the Akaroa Harbour.
+Te Ake's daughter, Hine Ao, is now represented as a taniwha that dwells with another taniwha, Te Rangiorahina, in a rua (hole) off Opukutahi Reserve in the Akaroa harbour.
 Hine Ao now carries the name Te Wahine Marukore.
-These taniwha act as (kaitiaki) guardians for local fisherman.
+These taniwha act as (kaitiaki) guardians for local fishermen.
 
-The results of the struggles, alliances and marriages arising out of these migrations were the eventual emergence of a stable, organised and united series of hapū located at permanent or semi-permanent settlements along the coast, with a intricate network of mahinga kai (food gathering) rights and networks that relied to a large extent on coastal resources.
+The results of the struggles, alliances and marriages arising out of these migrations were the eventual emergence of a stable, organised and united series of hapū located at permanent or semi-permanent settlements along the coast, with an intricate network of mahinga kai (food gathering) rights and networks that relied to a large extent on coastal resources.
 
 The whole of the coastal area offered a bounty of mahinga kai, including a range of kaimoana (sea food); sea fishing; eeling and harvest of other freshwater fish in lagoons and rivers; marine mammals providing whale meat and seal pups; waterfowl, sea bird egg gathering and forest birds; and a variety of plant resources, including harakeke (flax), fern and tī root.
 
@@ -85,7 +85,7 @@ Pursuant to section 215 and without limiting the rest of this schedule, the only
 
 - **(a)** to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to section 207 (clause 12.2.3 of the deed of settlement); and
 
-- **(b)** to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Tai o Mahaanui, as provided in sections 208 to 210 (clause 12.2.4 of the deed of settlement); and
+- **(b)** to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Tai o Mahaanui, as provided in sections 208 to 210 (clause 12.2.4 of the deed of settlement); and
 
 - **(c)** to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Te Tai o Mahaanui as provided in section 211 (clause 12.2.5 of the deed of settlement).
 
@@ -95,8 +95,10 @@ Except as expressly provided in sections 208 to 211, 213, and 215,—
 
 - **(a)** this statutory acknowledgement does not affect, and is not to be taken into account in, the exercise of any power, duty, or function by any person or entity under any statute, regulation, or bylaws; and
 
-- **(b)** without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give any greater or lesser weight to Ngāi Tahu's association to Te Tai o Mahaanui (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw, if this statutory acknowlegement did not exist in respect of Te Tai o Mahaanui.
+- **(b)** without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give any greater or lesser weight to Ngāi Tahu's association to Te Tai o Mahaanui (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of Te Tai o Mahaanui.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Te Tai o Mahaanui.
+
+> Schedule 101: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

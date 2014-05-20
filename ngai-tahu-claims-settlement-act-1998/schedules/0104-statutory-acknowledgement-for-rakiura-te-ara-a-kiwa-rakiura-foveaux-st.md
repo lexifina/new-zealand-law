@@ -13,7 +13,7 @@ Under section 313, the Crown acknowledges Te Rūnanga o Ngāi Tahu's statement o
 ### Ngāi Tahu association with Rakiura/Te Ara a Kiwa
 
 Generally the formation of the coastline of Te Wai Pounamu relates to the tradition of Te Waka o Aoraki, which foundered on a submerged reef, leaving its occupants, Aoraki and his brother to turn to stone.
-They are manifested now in the highest peaks of the Kā Tititiri of Te Moana (the Southern Alps).
+They are manifested now in the highest peaks of the Kā Tititiri o Te Moana (the Southern Alps).
 The bays, inlets, estuaries and fiords which stud the coast are all the creations of Tū Te Rakiwhānoa, who took on the job of making the island suitable for human habitation.
 
 The naming of various features along the coastline reflects the succession of explorers and iwi (tribes) who travelled around the coastline at various times.
@@ -37,7 +37,7 @@ Many place names on the coast can be traced back to this voyage, including Monke
 While sailing past the cliffs at Ōmaui it is said that Tamatea felt a desire to go ashore and inspect the inland, and so he turned to the helmsman and gave the order Tārere ki whenua uta (swing towards the mainland), but before they got to the shore he countermanded the order and sailed on.
 Subsequently the whole area from Ōmaui to Bluff was given the name of Te Takiwā o Tārere ki Whenua Uta.
 In olden days when people from the Bluff went visiting they were customarily welcomed on to the hosts' marae with the call, haere mai koutou te iwi tārere ki whenua uta.
-One of the whare at Te Rau Aroha marae in Bluff if also named Tārere ki Whenua uta in memory of this event.
+One of the whare at Te Rau Aroha marae in Bluff is also named Tārere ki Whenua uta in memory of this event.
 
 The Takitimu's voyage through the Strait came to an end and when the waka was overcome by three huge waves, named Ō-te-wao, Ō-roko and Ō-kaka, finally coming to rest on a reef near the mouth of the Waiau (Waimeha).
 According to this tradition, the three waves continued on across the low lying lands of Murihiku, ending up as permanent features of the landscape.
@@ -128,11 +128,11 @@ The New River Estuary contains wāhi tapu, as do many of the coastal dunes and e
 Many urupā are located on islands and prominent headlands overlooking the Strait and the surrounding lands and mountains.
 The rangatira Te Wera, of Huriawa fame, is buried at Taramea (Howells Point), near Riverton.
 There are two particularly important urupā in Colac Bay, as well as an old quarry site (Tīhaka).
-From Colac Bay to Wakapatu, the coastal sandhills are full of middens and ovens, considered to be linked to the significant mahinga kai gathering undertaken in Lake George (Urewera).
+From Colac Bay to Wakapatu, the coastal sandhills are full of middens and ovens, considered to be linked to the significant mahinga kai gathering undertaken in Lake George (Uruwera).
 Urupā are the resting places of Ngāi Tahu tūpuna and, as such, are the focus for whānau traditions.
 These are places holding the memories, traditions, victories and defeats of Ngāi Tahu tūpuna, and are frequently protected in secret locations.
 
-The mauri of the coastal area represent the essence that binds the physical and spirtual elements of all things together, generating and upholding all life.
+The mauri of the coastal area represent the essence that binds the physical and spiritual elements of all things together, generating and upholding all life.
 All elements of the natural environment possess a life force, and all forms of life are related.
 Mauri is a critical element of the spiritual relationship of Ngāi Tahu Whānui with the coastal area.
 
@@ -142,7 +142,7 @@ Pursuant to section 215, and without limiting the rest of this schedule, the onl
 
 - **(a)** to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to section 207 (clause 12.2.3 of the deed of settlement); and
 
-- **(b)** to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Rakiura/Te Ara a Kiwa, as provided in sections 208 to 210 (clause 12.2.4 of the deed of settlement); and
+- **(b)** to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Rakiura/Te Ara a Kiwa, as provided in sections 208 to 210 (clause 12.2.4 of the deed of settlement); and
 
 - **(c)** to enable Te Rūnanga o Ngāi Tahu and any member of Ngāi Tahu Whānui to cite this statutory acknowledgement as evidence of the association of Ngāi Tahu to Rakiura/Te Ara a Kiwa as provided in section 208 (clause 12.2.5 of the deed of settlement).
 
@@ -152,8 +152,10 @@ Except as expressly provided in sections 208 to 211, 213, and 215,—
 
 - **(a)** this statutory acknowledgement does not affect, and is not to be taken into account in, the exercise of any power, duty, or function by any person or entity under any statute, regulation, or bylaws; and
 
-- **(b)** without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give any greater or lesser weight to Ngāi Tahu's association to Rakiura/Te Ara a Kiwa (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw, if this statutory acknowlegement did not exist in respect of Rakiura/Te Ara a Kiwa.
+- **(b)** without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give any greater or lesser weight to Ngāi Tahu's association to Rakiura/Te Ara a Kiwa (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of Rakiura/Te Ara a Kiwa.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Rakiura/Te Ara a Kiwa.
+
+> Schedule 104: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

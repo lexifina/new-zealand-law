@@ -1,6 +1,6 @@
 # Section 357: Representative body of holders of Fenton entitlement
 
-- **(1)** The holders of a Fenton entitlement must, within 6 months of the vesting order made by the Maori Land Court in relation to the Fenton entitlement pursuant to subsection 346(1) and at all times thereafter, have a representative body for the purposes of facilitating communication by and with the land holding agent in respect of the use and management of the Fenton entitlement.
+- **(1)** The holders of a Fenton entitlement must, within 6 months of the vesting order made by the Maori Land Court in relation to the Fenton entitlement pursuant to section 346(1) and at all times thereafter, have a representative body for the purposes of facilitating communication by and with the land holding agent in respect of the use and management of the Fenton entitlement.
 
 - **(2)** The Crown may, after taking reasonable steps to notify the holders of their obligations under subsection (1), suspend a Fenton entitlement if, and for so long as, the holders of a Fenton entitlement do not comply with that subsection.
 

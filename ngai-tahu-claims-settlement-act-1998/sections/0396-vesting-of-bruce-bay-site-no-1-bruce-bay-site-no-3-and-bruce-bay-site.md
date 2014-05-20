@@ -16,7 +16,7 @@
 
 - **(4)** The vesting by subsection (3)﻿(b) is subject to the encumbrance relating to the Bruce Bay site (No 3) described in Schedule 111.
 
-- **(5)** Before the Maori Land Court makes a vesting order in relation to the Bruce Bay site (No 1) pursuant to subsection 346(1), the ancillary claims trustees must have granted an easement over the Bruce Bay site (No 1) providing access from the State highway to the river and to Bruce Bay site (No 2) and Bruce Bay site (No 3) in favour of the occupiers of those sites and New Zealand Transport Agency in the form set out in attachment 14.8 of the deed of settlement.
+- **(5)** Before the Maori Land Court makes a vesting order in relation to the Bruce Bay site (No 1) pursuant to section 346(1), the ancillary claims trustees must have granted an easement over the Bruce Bay site (No 1) providing access from the State highway to the river and to Bruce Bay site (No 2) and Bruce Bay site (No 3) in favour of the occupiers of those sites and New Zealand Transport Agency in the form set out in attachment 14.8 of the deed of settlement.
 
 - **(6)** Before the Maori Land Court makes a vesting order in relation to the Bruce Bay site (No 3) pursuant to section 346(1), the ancillary claims trustees must have granted an easement over the Bruce Bay site (No 3) providing access from the structures on that site to the Bruce Bay site (No 1) in favour of the occupiers of the Bruce Bay site (No 3) in the form set out in attachment 14.9 of the deed of settlement.
 

@@ -27,7 +27,7 @@ The bones were found by Ngāi Tahu fishermen and made into fish hooks, an act de
 Among Māori it was a practice to take the bones of enemy leaders who had recently died, fashion them into fish hooks and present fish caught with them to the enemy as a gift.
 Once the fish had been eaten, the enemy would be told they had feasted on fish that had in turn feasted on their dead.
 
-While Ngāi Tahu were fishing with their Ngāti Mamoe relations, one of the Ngāi Tahu fisherman referred to the fish biting the bones of Rakiihia.
+While Ngāi Tahu were fishing with their Ngāti Mamoe relations, one of the Ngāi Tahu fishermen referred to the fish biting the bones of Rakiihia.
 The Ngāti Mamoe fisherman recognised the insult and checked the cave in which their leader had been interred.
 Finding that the grave had been desecrated, the Ngāti Mamoe found and killed the son of a senior Ngāi Tahu rangatira (chief).
 Before Ngāi Tahu could retaliate, the Ngāti Mamoe were warned that they should leave the coast for the inland lakes where they would not be found.
@@ -53,7 +53,7 @@ Pursuant to section 215, and without limiting the rest of this schedule, the onl
 
 - **(a)** to require that consent authorities forward summaries of resource consent applications to Te Rūnanga o Ngāi Tahu as required by regulations made pursuant to section 207 (clause 12.2.3 of the deed of settlement); and
 
-- **(b)** to require that consent authorities, the Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Ana-au, as provided in sections 208 to 210 (clause 12.2.4 of the deed of settlement); and
+- **(b)** to require that consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Te Ana-au, as provided in sections 208 to 210 (clause 12.2.4 of the deed of settlement); and
 
 - **(c)** to empower the Minister responsible for management of Te Ana-au or the Commissioner of Crown Lands, as the case may be, to enter into a Deed of Recognition as provided in section 212 (clause 12.2.6 of the deed of settlement); and
 
@@ -70,3 +70,5 @@ Except as expressly provided in sections 208 to 211, 213, and 215,—
 Except as expressly provided in this Act, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in this Act, this statutory acknowledgement does not, of itself, have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, Te Ana-Au.
+
+> Schedule 58: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
