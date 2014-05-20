@@ -124,7 +124,7 @@
 
   **freshwater fisheries management plan** has the meaning given by section 2(1) of the Conservation Act 1987
 
-  **Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued by section 38 of the Historic Places Act 1993
+  **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
   **historical claims** has the meaning given by section 21
 
@@ -259,3 +259,8 @@
 - **(2)** In this Act, a reference to a transfer or vesting of any land (being the fee simple estate in the land) to or in any trustees includes the transfer or vesting of an undivided share of the fee simple estate in the land.
 
 - **(3)** Subsection (2) applies unless the context requires another meaning.
+
+## History
+
+- Section 18(1) *Heritage New Zealand Pouhere Taonga*: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 18(1) *Historic Places Trust*: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

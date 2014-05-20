@@ -12,6 +12,10 @@
 
   - **(a)** an ecological area declared under section 18 of the Conservation Act 1987; or
 
-  - **(b)** an archaeological site (as defined by section 2 of the Historic Places Act 1993); or
+  - **(b)** an archaeological site (as defined by section 6 of the Heritage New Zealand Pouhere Taonga Act 2014); or
 
   - **(c)** land described in Schedule 4 of the Crown Minerals Act 1991.
+
+## History
+
+- Section 132(3)(b): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
