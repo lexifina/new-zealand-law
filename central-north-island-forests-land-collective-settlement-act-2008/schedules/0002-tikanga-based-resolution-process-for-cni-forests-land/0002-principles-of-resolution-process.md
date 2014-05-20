@@ -16,4 +16,8 @@
 
 - **(4)** Allocation of CNI forests land will be to iwi only, or their nominees (acknowledging that it is up to iwi whether they make their own internal arrangements with hapū or other entities).
 
-- **(5)** The CNI Iwi Collective acknowledges its intention to respect any existing arrangements between iwi and district or regional councils, the Historic Places Trust, or Crown forestry licensees.
+- **(5)** The CNI Iwi Collective acknowledges its intention to respect any existing arrangements between iwi and district or regional councils, Heritage New Zealand Pouhere Taonga, or Crown forestry licensees.
+
+## History
+
+- Schedule 2 clause 2(5): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
