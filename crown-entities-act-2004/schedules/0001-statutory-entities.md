@@ -89,10 +89,10 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Families Commission |  |  |  |  |  |  |  |
 | Government Superannuation Fund Authority |  |  |  |  |  |  |  |
 | Guardians of New Zealand Superannuation |  |  |  |  |  |  |  |
+| Heritage New Zealand Pouhere Taonga |  |  |  |  |  |  |  |
 | Museum of New Zealand Te Papa Tongarewa Board |  |  |  |  |  |  |  |
 | New Zealand Artificial Limb Service |  |  |  |  |  |  |  |
 | New Zealand Film Commission |  |  |  |  |  |  |  |
-| New Zealand Historic Places Trust (Pouhere Taonga) |  |  |  |  |  |  |  |
 | New Zealand Lotteries Commission |  |  |  |  |  |  |  |
 | New Zealand Symphony Orchestra |  |  |  |  |  |  |  |
 | New Zealand Teachers Council |  |  |  |  |  |  |  |
@@ -109,9 +109,13 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 2 Environmental Risk Management Authority: repealed, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
+> Schedule 1 Part 2 Heritage New Zealand Pouhere Taonga: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
 > Schedule 1 Part 2 Mental Health Commission: repealed, on 1 July 2012, by section 7(2) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 
-> Schedule 1 Part 2 New Zealand Artificial Limb Service: amended, on 5 December 2013, by section 26 of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+> Schedule 1 Part 2 New Zealand Artificial Limb Service: amended, on 5 December 2013, by section 26 of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+
+> Schedule 1 Part 2 New Zealand Historic Places Trust (Pouhere Taonga): repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 ### Part 3: Independent Crown entities
 
