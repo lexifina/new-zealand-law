@@ -46,7 +46,7 @@ In this Act, unless the context otherwise requires,—
 
 **deed of settlement**—
 
-- **(a)** means the deed of settlement dated 16 December 2012 and signed by—
+- **(a)** means the deed of settlement dated 16 December 2012 and signed by—
 
   - **(i)** the Honourable Christopher Finlayson, Minister for Treaty of Waitangi Negotiations, and the Honourable Simon William English, Minister of Finance, for and on behalf of the Crown; and
 
@@ -64,7 +64,7 @@ In this Act, unless the context otherwise requires,—
 
 **effective date** means the date that is 6 months after the settlement date
 
-**Historic Places Trust** has the meaning given to **Trust** in section 2 of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **historical claims** has the meaning given in section 14
 
@@ -122,7 +122,7 @@ In this Act, unless the context otherwise requires,—
 
 **Tapuika** has the meaning given in section 13
 
-**Tapuika Iwi Authority Trust** means the trust of that name established by a trust deed dated 15 December 2012
+**Tapuika Iwi Authority Trust** means the trust of that name established by a trust deed dated 15 December 2012
 
 **Te Kapu o Waitaha** has the meaning given in section 9 of the Waitaha Claims Settlement Act 2013
 
@@ -148,6 +148,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday:
 
-- **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
+- **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 
 - **(d)** the days observed as the anniversaries of the provinces of Auckland and Wellington.
+
+## History
+
+- Section 12 *Heritage New Zealand Pouhere Taonga*: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 12 *Historic Places Trust*: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

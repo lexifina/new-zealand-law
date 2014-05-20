@@ -4,7 +4,7 @@
 
 - **(2)** The trustees and the Ngāti Whakaue entity must give the Minister of Conservation at least 40 working days' notice of the proposed joint vesting date.
 
-- **(3)** The joint vesting date proposed in accordance with subsection (1) must be before 31 December 2016.
+- **(3)** The joint vesting date proposed in accordance with subsection (1) must be before 31 December 2016.
 
 - **(4)** The Minister of Conservation must publish a notice in the *Gazette*—
 
