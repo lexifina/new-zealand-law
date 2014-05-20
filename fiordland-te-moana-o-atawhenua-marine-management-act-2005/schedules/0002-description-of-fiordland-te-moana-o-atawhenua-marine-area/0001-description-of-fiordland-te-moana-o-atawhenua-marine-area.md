@@ -1,8 +1,4 @@
-# Schedule 2: Description of Fiordland (Te Moana o Atawhenua) Marine Area
-
-*Made under s 6*
-
-## 1: Description of Fiordland (Te Moana o Atawhenua) Marine Area
+# Clause 1: Description of Fiordland (Te Moana o Atawhenua) Marine Area
 
 The Fiordland (Te Moana o Atawhenua) Marine Area is all of that part of the coastal marine area shown on SO Plan 345612 enclosed by a line—
 
@@ -21,7 +17,3 @@ The Fiordland (Te Moana o Atawhenua) Marine Area is all of that part of the coas
   - **(v)** in a generally north-westerly direction to the mean high-water springs of the south coast of the South Island at the southernmost point of Sandhill Point (a point approximately 46°15′20″S and 167°19′05″E); then
 
   - **(vi)** in a generally westerly direction, and then a generally northerly direction, along the line of mean high-water springs to the point of commencement.
-
-## 2: Co-ordinates in terms of WGS84 Datum
-
-The co-ordinates shown in this schedule are in terms of WGS84 Datum.

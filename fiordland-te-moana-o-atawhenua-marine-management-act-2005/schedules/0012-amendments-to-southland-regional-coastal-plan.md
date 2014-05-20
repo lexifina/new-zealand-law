@@ -290,7 +290,9 @@ Insert, after outcome 14.3.1:
 
 Omit the third sentence of paragraph 4 and substitute:
 
-Other types of organisations with a management role in the coastal marine area include Statutory Advisory Groups such as the Fiordland Marine Guardians, Fish and Game Councils, and the Historic Places Trust.
+Other types of organisations with a management role in the coastal marine area include Statutory Advisory Groups such as the Fiordland Marine Guardians, Fish and Game Councils, and Heritage New Zealand Pouhere Taonga.
+
+> Schedule 12 item relating to section 20.1: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 ### *Section 20.2—Procedures*
 
