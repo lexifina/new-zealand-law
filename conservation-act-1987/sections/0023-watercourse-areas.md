@@ -8,7 +8,7 @@
 
   - **(c)** held under section 21(2)(a) of the Queen Elizabeth the Second National Trust Act 1977; or
 
-  - **(d)** subject to an agreement under section 76 or section 77 of the Reserves Act 1977, section 22 of the Queen Elizabeth the Second National Trust Act 1977, or section 6 of the Historic Places Act 1993,—
+  - **(d)** subject to an agreement under section 76 or section 77 of the Reserves Act 1977, section 22 of the Queen Elizabeth the Second National Trust Act 1977, or section 39 of the Heritage New Zealand Pouhere Taonga Act 2014,—
 
   adjoins any river, lake, or stream, for which a water conservation order has been made under the Resource Management Act 1991, or that is otherwise protected, and has, when considered with the river, lake, or stream, outstanding wild, scenic, or other natural or recreational characteristics, the Minister may, by notice in the *Gazette*, declare it to be held for the purpose of a watercourse area; and, subject to this Act, it shall thereafter be so held.
 
@@ -29,4 +29,4 @@
 ## History
 
 - Section 23(1): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 23(1)(d): amended, on 1 July 1993, pursuant to section 118(1) of the Historic Places Act 1993 (1993 No 38).
+- Section 23(1)(d): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

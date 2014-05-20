@@ -136,7 +136,7 @@
 
   **guide dog** means a dog certified by the Royal New Zealand Foundation of the Blind as being a guide dog or a dog under training as a guide dog
 
-  **historic resource** means a historic place within the meaning of the Historic Places Act 1993; and includes any interest in a historic resource
+  **historic resource** means a historic place within the meaning of the Heritage New Zealand Pouhere Taonga Act 2014; and includes any interest in a historic resource
 
   **hunting weapon** means a weapon within the meaning of the Trespass Act 1980
 
@@ -390,7 +390,7 @@
 - Section 2(1) *game hunting guide*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 2(1) *guide dog*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Section 2(1) *guide dog*: amended, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
-- Section 2(1) *historic resource*: amended, on 1 July 1993, pursuant to section 118(1) of the Historic Places Act 1993 (1993 No 38).
+- Section 2(1) *historic resource*: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 2(1) *indigenous fish*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *lake*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *lease*: substituted, on 1 July 1996, by section 2(2) of the Conservation Amendment Act 1996 (1996 No 1).

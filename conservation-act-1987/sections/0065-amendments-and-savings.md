@@ -22,7 +22,7 @@
 
   - **(a)** any regulation, order, Proclamation, notice, rule, notification, certificate, agreement, deed, instrument, application, licence, authority, permit or other document whatsoever made, given, issued, granted, or entered into pursuant to, by, or under the Wildlife Act 1953 or any former corresponding enactment; or
 
-  - **(b)** any protection notice issued pursuant to section 36 of the Historic Places Act 1980; or
+  - **(b)**
 
   - **(c)** any District Anglers Notice given pursuant to section 71 of the Fisheries Act 1983;—
 
@@ -66,5 +66,6 @@
 
 - Section 65(2)(c): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 65(5): substituted, on 10 April 1990, by section 35(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 65(7)(b): repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 65(12): substituted, on 10 April 1990, by section 35(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 65(14): added (with effect on 1 April 1987), on 2 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
