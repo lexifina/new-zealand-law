@@ -62,7 +62,7 @@ Land used by a local authority—
 
 Land owned or used by, and for the purposes of,—
 
-- **(a)** the New Zealand Historic Places Trust:
+- **(a)** Heritage New Zealand Pouhere Taonga:
 
 - **(b)** the Queen Elizabeth the Second National Trust:
 
@@ -71,6 +71,8 @@ Land owned or used by, and for the purposes of,—
 - **(d)** the charitable trust known as Children’s Health Camps—The New Zealand Foundation for Child and Family Health and Development:
 
 - **(e)** the Royal New Zealand Foundation of the Blind, except as an endowment.
+
+> Schedule 1 Part 1 clause 5(a): replaced, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 > Schedule 1 Part 1 clause 5(e): amended, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 
