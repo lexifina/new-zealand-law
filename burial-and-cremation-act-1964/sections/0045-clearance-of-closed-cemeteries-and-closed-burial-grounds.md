@@ -5,7 +5,7 @@
 - **(2)** Any individual, body corporate, or local authority which proposes to make an application for an order under subsection (1) shall give public notice, in such form and in such manner as the Minister shall direct, of the proposed application.
   The application shall be made to the Minister and shall be accompanied by particulars of any objections to the application.
 
-- **(2A)** Every individual, body corporate, or local authority which gives public notice under subsection (2) shall send a copy of that notice to the New Zealand Historic Places Trust.
+- **(2A)** Every individual, body corporate, or local authority which gives public notice under subsection (2) shall send a copy of that notice to Heritage New Zealand Pouhere Taonga.
 
 - **(3)** Upon the removal of any monuments and tablets pursuant to subsection (1), the individual, body corporate, or local authority having the control and management of the closed cemetery or closed burial ground shall—
 
@@ -24,3 +24,4 @@
 - Section 45(1): amended, on 1 January 1969, by section 2 of the Burial and Cremation Amendment Act 1968 (1968 No 71).
 - Section 45(2): amended, on 1 January 1969, by section 2 of the Burial and Cremation Amendment Act 1968 (1968 No 71).
 - Section 45(2A): inserted, on 13 December 1979, by section 2 of the Burial and Cremation Amendment Act 1979 (1979 No 78).
+- Section 45(2A): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
