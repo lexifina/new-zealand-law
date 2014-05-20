@@ -24,7 +24,7 @@ These provided the last resting places for the communities and their defenders.
 
 Under section 54, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- **(a)** to require consent authorities, the Environment Court, or the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Pou Tehia historic reserve, as provided for in sections 55 to 57; and
+- **(a)** to require consent authorities, the Environment Court, or Heritage New Zealand Pouhere Taonga, as the case may be, to have regard to this statutory acknowledgement in relation to the Pou Tehia historic reserve, as provided for in sections 55 to 57; and
 
 - **(b)** to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 59; and
 
@@ -51,3 +51,5 @@ Under section 54, and without limiting the rest of this schedule, the only purpo
 ### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Pou Tehia historic reserve.
+
+> Schedule 8: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

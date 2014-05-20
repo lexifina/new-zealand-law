@@ -20,11 +20,11 @@
 
 - **(4)** If the Crown transfers any part of the Tongaporutu RFR site—
 
-  - **(a)** to the governance entity, the Registrar-General must cancel the memorial referred to in subsection (3)(b) in relation to that part:
+  - **(a)** to the governance entity, the Registrar-General must cancel the memorial referred to in subsection (3)﻿(b) in relation to that part:
 
   - **(b)** to a third party, and the obligations under the RFR deed no longer apply,—
 
-    - **(i)** the Crown must apply to the Registrar-General to cancel the memorial referred to in subsection (3)(b) in relation to that part; and
+    - **(i)** the Crown must apply to the Registrar-General to cancel the memorial referred to in subsection (3)﻿(b) in relation to that part; and
 
     - **(ii)** the Registrar-General must take the Crown’s application under subparagraph (i) as conclusive proof that the Crown’s obligations under the RFR deed no longer apply, and must cancel the memorial in relation to that part.
 

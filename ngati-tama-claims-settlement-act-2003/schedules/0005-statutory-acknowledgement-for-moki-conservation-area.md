@@ -19,7 +19,7 @@ This area also contains a pa site, the Tihi Manuka pa, of importance to Ngati Ta
 
 Under section 54, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- **(a)** to require consent authorities, the Environment Court, and the Historic Places Trust, as the case may be, to have regard to this statutory acknowledgement in relation to the Moki conservation area, as provided for in sections 55 to 57; and
+- **(a)** to require consent authorities, the Environment Court, and Heritage New Zealand Pouhere Taonga, as the case may be, to have regard to this statutory acknowledgement in relation to the Moki conservation area, as provided for in sections 55 to 57; and
 
 - **(b)** to require consent authorities to forward summaries of resource consent applications to the governance entity, as provided for in section 59; and
 
@@ -39,10 +39,12 @@ Under section 54, and without limiting the rest of this schedule, the only purpo
 
     - **(iii)** have the effect of granting, creating, or giving evidence of an estate or interest in, or rights relating to, the Moki conservation area; and
 
-  - **(b)** no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the Moki conservation area. described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of the Moki conservation area.
+  - **(b)** no person, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the Moki conservation area described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw, if this statutory acknowledgement did not exist in respect of the Moki conservation area.
 
 - **(2)** Clause 1(b) does not limit clause 1(a).
 
 ### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Tama or the governance entity in respect of the Moki conservation area.
+
+> Schedule 5: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

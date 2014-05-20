@@ -6,11 +6,11 @@
 
     - **(i)** is founded on a right arising—
 
-      - **(A)** from the Treaty of Waitangi or the principles of the Treaty of Waitangi: or
+      - **(A)** from the Treaty of Waitangi or the principles of the Treaty of Waitangi; or
 
       - **(B)** under legislation or at common law (including aboriginal title or customary law); or
 
-      - **(C)** from fiduciary duty, or
+      - **(C)** from fiduciary duty; or
 
       - **(D)** otherwise; and
 
@@ -38,15 +38,15 @@
 
   - **(d)** does not include—
 
-    - **(i)** a claim that an individual referred to in section 10(1)(b) may have as a result of being descended from an ancestor who is not a Ngati Tama ancestor; or
+    - **(i)** a claim that an individual referred to in section 10(1)﻿(b) may have as a result of being descended from an ancestor who is not a Ngati Tama ancestor; or
 
-    - **(ii)** any claim that a family, whanau, or group of individuals referred to in section 10(1)(b) may have as a result of being descended from an ancestor who is not a Ngati Tama ancestor; or
+    - **(ii)** any claim that a family, whanau, or group of individuals referred to in section 10(1)﻿(b) may have as a result of being descended from an ancestor who is not a Ngati Tama ancestor; or
 
     - **(iii)** a claim that Ngati Tama may have as a result of a loss of interest in land, or in the natural or physical resources, in the land area outside Taranaki; or
 
     - **(iv)** a claim that a representative entity may have, to the extent that the claim is, or is based on, a claim referred to in subparagraph (i) or subparagraph (ii).
 
-- **(2)** Subsection (1)(a) is not limited by subsection (1)(b) or (c).
+- **(2)** Subsection (1)﻿(a) is not limited by subsection (1)﻿(b) or (c).
 
 - **(3)** In this section,—
 
@@ -63,6 +63,6 @@
 
   - **(c)** a person (including a trust or trustees) acting for, or on behalf of,—
 
-    - **(i)** the iwi or collective group or 1 or more individuals referred to in section 10(1)(a):
+    - **(i)** the iwi or collective group or 1 or more individuals referred to in section 10(1)﻿(a):
 
-    - **(ii)** 1 or more of the families, whanau, or groups of individuals, referred to in section 10(1)(b).
+    - **(ii)** 1 or more of the families, whanau, or groups of individuals, referred to in section 10(1)﻿(b).

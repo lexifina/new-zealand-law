@@ -6,4 +6,4 @@
 
   - **(b)** no person, in considering a matter or making a decision under a statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Tama with the paua fishery, as acknowledged in the deed of settlement, than the person would give under the statute, regulation, or bylaw if no acknowledgement of that association existed.
 
-- **(2)** Subsection (1)(b) does not limit subsection (1)(a).
+- **(2)** Subsection (1)﻿(b) does not limit subsection (1)﻿(a).
