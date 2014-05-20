@@ -55,6 +55,6 @@
 - Section 54(2): amended, on 1 July 1996, by section 8(1)(c) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 54(2A): inserted, on 1 January 1980, by section 18(1) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 54(2A)(a): amended, on 1 July 1996, by section 8(1)(d) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 54(2A)(b): replaced, on 23 July 1993, by section 2 of the Reserves Amendment Act (No 3) 1993 (1993 No 75).
+- Section 54(2A)(b): replaced, on 23 July 1993, by section 2 of the Reserves Amendment Act (No 3) 1993 (1993 No 75).
 - Section 54(2A)(b): amended, on 1 August 2003, by section 99 of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 54(3): repealed, on 1 January 1980, by section 20(2) of the Reserves Amendment Act 1979 (1979 No 63).

@@ -6,7 +6,7 @@
 
   - **(a)** where scenic, historic, archaeological, biological, or natural features are present on the reserve, those features shall be managed and protected to the extent compatible with the principal or primary purpose of the reserve:
 
-    provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the Wildlife Act 1953 or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the Historic Places Act 1993:
+    provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the Wildlife Act 1953 or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the Heritage New Zealand Pouhere Taonga Act 2014:
 
     provided also that nothing in this paragraph shall authorise the doing of anything with respect to any esplanade reserve created under section 167 of the Land Act 1948, or section 190(3) or Part 25 of the Municipal Corporations Act 1954 or Part 2 of the Counties Amendment Act 1961 and existing at the commencement of this Act, or any local purpose reserve for esplanade purposes created under the said Part 25 or Part 2 or under Part 20 of the Local Government Amendment Act 1978 or under Part 10 of the Resource Management Act 1991 after the commencement of this Act, that would impede the right of the public freely to pass and repass over the reserve on foot, unless the administering body determines that access should be prohibited or restricted to preserve the stability of the land or the biological values of the reserve:
 
@@ -20,6 +20,6 @@
 
 - Section 23(1): replaced, on 1 January 1980, by section 6(1) of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 23(2): amended, on 1 January 1980, by section 6(2) of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 23(2) first proviso: amended, on 1 July 1993, pursuant to section 118(1) of the Historic Places Act 1993 (1993 No 38).
+- Section 23(2)(a) first proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 23(2)(a) second proviso: replaced, on 1 January 1980, by section 7 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 23(2)(a) second proviso: amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

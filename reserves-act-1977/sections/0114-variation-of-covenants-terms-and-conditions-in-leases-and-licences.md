@@ -17,5 +17,5 @@
 - Section 114(1): amended, on 1 July 1996, by section 17(1)(a) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 114(1): amended, on 1 July 1996, by section 17(1)(b) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 114(2): amended, on 1 July 1996, by section 17(1)(c) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 114(4): amended, on 1 April 1982, pursuant to section 120(1) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
+- Section 114(4): amended, on 1 April 1982, pursuant to section 120(1) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
 - Section 114(5): inserted, on 1 July 1996, by section 17(2) of the Reserves Amendment Act 1996 (1996 No 3).

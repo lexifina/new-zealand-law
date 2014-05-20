@@ -35,7 +35,7 @@
 - **(4)**
 
 - **(5)** No change of classification or purpose nor any revocation of reservation of an historic reserve or any part thereof shall be made, except where, in the opinion of the Minister, the reserve or the part thereof is by reason of the destruction of the historic features or for any other cause no longer suitable for the purpose of its classification, or where, in the opinion of the Minister, the change of classification or purpose or the revocation is required in the public interest.
-  The Minister shall obtain a report from the New Zealand Historic Places Trust before making his or her decision.
+  The Minister shall obtain a report from Heritage New Zealand Pouhere Taonga before making his or her decision.
 
 - **(6)** Subsection (2) shall not apply to any government purpose reserve, but no change of classification or purpose or revocation of the reservation of such a reserve or any part of such a reserve shall be made without the prior approval of the Minister appointed under section 22 or section 36 to control and manage that reserve.
 
@@ -66,6 +66,7 @@
 - Section 24(2)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 24(2)(c) proviso: inserted, on 1 January 1980, by section 9 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 24(4): repealed, on 24 May 2013, by section 8(1) of the Reserves Amendment Act 2013 (2013 No 17).
+- Section 24(5): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 24(7): amended, on 17 December 1997, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 24(7): amended, on 1 April 1979, by section 3(5) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 24(8): inserted, on 24 May 2013, by section 8(2) of the Reserves Amendment Act 2013 (2013 No 17).

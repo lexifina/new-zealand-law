@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 109(3): amended, on 1 April 1988, pursuant to section 52(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 109(3): amended, on 1 April 1988, pursuant to section 52(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).

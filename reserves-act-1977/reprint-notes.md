@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125
 
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89):
@@ -36,9 +38,9 @@ Reserves Amendment Act 2010
 
 Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
-Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): section 17
+Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): section 17
 
-New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): section 38
+New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): section 38
 
 Reserves Amendment Act 2008
 
@@ -56,7 +58,7 @@ Local Government (Rating) Act 2002 (2002 No 6): section 137(1)
 
 Fishing Industry Board Repeal Act 2001 (2001 No 34):  section 5(3)
 
-Public Audit Act 2001 (2001 No 10): sections 52, 53
+Public Audit Act 2001 (2001 No 10): sections 52, 53
 
 Forests (West Coast Accord) Act 2000 (2000 No 45): section 22
 
@@ -76,11 +78,9 @@ Reserves Amendment Act (No 3) 1993 (1993 No 75)
 
 Reserves Amendment Act (No 2) 1993 (1993 No 42)
 
-Historic Places Act 1993 (1993 No 38): section 118(1)
-
 Reserves Amendment Act 1993 (1993 No 8)
 
-Te Ture Whenua Maori Act 1993 (1993 No 4): section 362(2)
+Te Ture Whenua Maori Act 1993 (1993 No 4): section 362(2)
 
 Public Finance Amendment Act 1992 (1992 No 142): section 42
 
@@ -97,7 +97,7 @@ Public Finance Act 1989 (1989 No 44): sections 65R(3), 86(1)
 
 Reserves Amendment Act 1988 (1988 No 137)
 
-Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48): section 52(1)
+Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48): section 52(1)
 
 State Sector Act 1988 (1988 No 20): section 90(a)
 
@@ -105,7 +105,7 @@ State-Owned Enterprises Amendment Act 1987 (1987 No 117): section 11(1)
 
 Conservation Act 1987 (1987 No 65): section 65(1)
 
-Constitution Act 1986 (1986 No 114): section 29(2)
+Constitution Act 1986 (1986 No 114): section 29(2)
 
 Reserves Amendment Act 1985 (1985 No 188)
 

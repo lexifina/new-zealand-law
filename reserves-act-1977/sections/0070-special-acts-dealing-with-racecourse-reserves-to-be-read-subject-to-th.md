@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 70(1): amended, on 1 January 1987, pursuant to section 29(2) of the Constitution Act 1986 (1986 No 114).
+- Section 70(1): amended, on 1 January 1987, pursuant to section 29(2) of the Constitution Act 1986 (1986 No 114).

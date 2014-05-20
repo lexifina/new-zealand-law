@@ -10,7 +10,7 @@
 
   - **(a)** in the case of a reserve which a Minister of the Crown other than the Minister of Conservation has been appointed to control and manage pursuant to section 22 or section 36, the money referred to in subsection (1) shall be paid in accordance with the Public Finance Act 1989 into a Crown Bank Account, a Departmental Bank Account, or a Trust Bank Account, and applied in managing, administering, or improving reserves in accordance with this Act, or, shall be paid into a Crown Bank Account, as directed by that first-mentioned Minister:
 
-  - **(b)** in the case of a reserve of which the New Zealand Historic Places Trust is the administering body, the money referred to in subsection (1) shall be applied by that Trust for the purposes of the Historic Places Act 1993.
+  - **(b)** in the case of a reserve of which Heritage New Zealand Pouhere Taonga is the administering body, the money referred to in subsection (1) shall be applied by that Trust for the purposes of the Heritage New Zealand Pouhere Taonga Act 2014.
 
 - **(3)** All money received by way of gift or legacy or contributed by any local authority out of its general funds in respect of any reserve that is not for the time being under the control and management of an administering body or a Minister of the Crown other than the Minister of Conservation shall be paid into a Trust Bank Account established under section 67 of the Public Finance Act 1989 and applied, as directed by the Minister, in purchasing, taking on lease, managing, administering, maintaining, protecting, improving, or developing reserves of any classification, or as consideration for conservation covenants or as the Minister may direct pursuant to section 84, or otherwise in carrying out in respect of that reserve the objects of this Act.
 
@@ -26,6 +26,6 @@
 - Section 78(2)(a): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
 - Section 78(2)(a): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
 - Section 78(2)(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 78(2)(b): amended, on 1 July 1993, pursuant to section 118(1) of the Historic Places Act 1993 (1993 No 38).
+- Section 78(2)(b): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 78(3): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
 - Section 78(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

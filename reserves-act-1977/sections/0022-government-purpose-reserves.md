@@ -10,7 +10,7 @@
 
   - **(a)** where scenic, historic, archaeological, biological, cultural, scientific, or natural features or wildlife are present on the reserve, those features or wildlife shall be managed and protected to the extent compatible with the principal or primary purpose of the reserve:
 
-    provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the Wildlife Act 1953 or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the Historic Places Act 1993:
+    provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the Wildlife Act 1953 or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the Heritage New Zealand Pouhere Taonga Act 2014:
 
   - **(b)** to the extent compatible with the principal or primary purpose of the reserve, its value as a soil, water and forest conservation area shall be maintained.
 
@@ -20,5 +20,5 @@
 
 - Section 22(1): replaced, on 1 January 1980, by section 5 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 22(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 22(4)(a) proviso: amended, on 1 July 1993, pursuant to section 118(1) of the Historic Places Act 1993 (1993 No 38).
+- Section 22(4)(a) proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 22(5): amended, on 23 September 1981, by section 3(3) of the Reserves Amendment Act 1981 (1981 No 30).

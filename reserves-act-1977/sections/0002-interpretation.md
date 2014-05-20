@@ -72,6 +72,8 @@
 
   **generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
+  **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
+
   **Land Settlement Board** means the Land Settlement Board established by the Land Act 1948
 
   **lease**, in relation to a reserve vested in the Crown,—
@@ -127,8 +129,6 @@
   **Maori reservation** means a Maori reservation constituted under section 338 of Te Ture Whenua Maori Act 1993 or the corresponding provisions of any former Act
 
   **Minister** means the Minister of Conservation
-
-  **New Zealand Historic Places Trust** means the New Zealand Historic Places Trust established by the Historic Places Act 1954
 
   **Nga Whenua Rahui kawenata** means an agreement entered into under section 77A
 
@@ -224,15 +224,17 @@
 - Section 2(1) *Director-General*: replaced, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *financial statements*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) *Heritage New Zealand Pouhere Taonga*: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 2(1) *lease*: inserted, on 1 July 1996, by section 2(4) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) *licence*: inserted, on 1 July 1996, by section 2(4) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 2(1) *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *manawhenua*: inserted, on 24 March 1993, by section 2 of the Reserves Amendment Act 1993 (1993 No 8).
-- Section 2(1) *Maori* and *Maori land*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
-- Section 2(1) *Maori reservation*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 2(1) *Maori* and *Maori land*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 2(1) *Maori reservation*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 2(1) *Minister*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *National Parks and Reserves Authority*: repealed, on 10 April 1990, by section 91 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *Nature Conservation Council*: repealed, on 10 April 1990, by section 91 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *New Zealand Historic Places Trust*: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 2(1) *Nga Whenua Rahui kawenata*: inserted, on 24 March 1993, by section 2 of the Reserves Amendment Act 1993 (1993 No 8).
 - Section 2(1) *non-GAAP standard*: inserted, on 1 April 2014, by section 125 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *permit*: inserted, on 1 July 1996, by section 2(5) of the Reserves Amendment Act 1996 (1996 No 3).

@@ -18,5 +18,5 @@
 - Section 115(2): amended, on 1 July 1996, by section 18(1)(b) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 115(3): amended, on 1 July 1996, by section 18(1)(c) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 115(4): repealed, on 1 July 1996, by section 18(1)(d) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 115(5): amended, on 1 April 1982, pursuant to section 120(1) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
+- Section 115(5): amended, on 1 April 1982, pursuant to section 120(1) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
 - Section 115(6): inserted, on 1 July 1996, by section 18(2) of the Reserves Amendment Act 1996 (1996 No 3).

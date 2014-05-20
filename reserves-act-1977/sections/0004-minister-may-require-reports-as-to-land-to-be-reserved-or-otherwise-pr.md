@@ -4,7 +4,7 @@
 
   provided that no excavation or other activities may be made or carried on on any private land or any Crown land subject to a Crown lease without the consent of the owner of the land first being obtained:
 
-  provided also that no excavation or other activities shall be made or carried on that would contravene the provisions of the Historic Places Act 1993.
+  provided also that no excavation or other activities shall be made or carried on that would contravene the provisions of the Heritage New Zealand Pouhere Taonga Act 2014.
 
 - **(2)** Where any such land is Crown land, it may be set apart as a reserve under section 167 of the Land Act 1948.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 4(1) second proviso: amended, on 1 July 1993, pursuant to section 118(1) of the Historic Places Act 1993 (1993 No 38).
+- Section 4(1) second proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

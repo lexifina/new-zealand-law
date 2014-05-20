@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 44(1) proviso paragraph (e): amended, on 23 September 1981, by section 3(6) of the Reserves Amendment Act 1981 (1981 No 30).
+- Section 44(1) proviso paragraph (e): amended, on 23 September 1981, by section 3(6) of the Reserves Amendment Act 1981 (1981 No 30).
 - Section 44(1) proviso paragraph (f): repealed, on 1 July 1996, by section 5(1) of the Reserves Amendment Act 1996 (1996 No 3).
