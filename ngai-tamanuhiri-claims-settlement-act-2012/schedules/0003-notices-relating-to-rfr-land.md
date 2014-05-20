@@ -40,6 +40,6 @@ A notice by or to an RFR landowner, or the trustees, under subpart 4 of Part 3 m
 
 - **(2)** However, a notice is to be treated as having been received on the next business day if, under subclause (1), it would be treated as having been received—
 
-  - **(a)** after 5pm on a business day; or
+  - **(a)** after 5 pm on a business day; or
 
   - **(b)** on a day that is not a business day.
