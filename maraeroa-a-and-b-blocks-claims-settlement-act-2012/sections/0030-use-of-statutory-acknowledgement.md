@@ -6,6 +6,10 @@ The trustees and any member of the settling group may, as evidence of their asso
 
 - **(b)** the Environment Court; or
 
-- **(c)** the Historic Places Trust; or
+- **(c)** Heritage New Zealand Pouhere Taonga; or
 
 - **(d)** the Environmental Protection Authority or a board of inquiry under Part 6AA of the Resource Management Act 1991.
+
+## History
+
+- Section 30(c): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
