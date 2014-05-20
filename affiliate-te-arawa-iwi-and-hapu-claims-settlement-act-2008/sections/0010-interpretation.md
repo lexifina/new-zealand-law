@@ -134,7 +134,7 @@ In this Act, unless the context otherwise requires,—
 
 **geothermal statutory acknowledgement** means the acknowledgement made by the Crown under section 36 in relation to a geothermal resource, on the terms set out in sections 36 to 42 and 44 to 46
 
-**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued under section 38 of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **Karamuramu Baths land** has the meaning given to it in section 120
 
@@ -291,3 +291,5 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 10 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 10 *Heritage New Zealand Pouhere Taonga*: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 10 *Historic Places Trust*: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
