@@ -166,6 +166,8 @@ In this Act, unless the context requires otherwise,—
 
 **Galatea stewardship area** means the land described by that name in the second column of Part 1 of Schedule 3
 
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
+
 **historical claim** has the meaning given to it in section 12
 
 **jointly vested sites** means the sites described in sections 82 to 88
@@ -309,3 +311,4 @@ In this Act, unless the context requires otherwise,—
 ## History
 
 - Section 10 *business day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 10 *Heritage New Zealand Pouhere Taonga*: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
