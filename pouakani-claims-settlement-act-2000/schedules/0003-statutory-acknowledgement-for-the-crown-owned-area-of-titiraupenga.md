@@ -86,7 +86,7 @@ Under section 36 of the Pouakani Claims Settlement Act 2000 (clause 3.2.5 of the
 
 - **(a)** to require that consent authorities forward summaries of resource consent applications to the Pouakani governance entity as required by regulations made under section 37 of the Pouakani Claims Settlement Act 2000 (clause 3.2.2 of the deed of settlement); and
 
-- **(b)** to require that consent authorities, the Historic Places Trust, and the Environment Court have regard to this statutory acknowledgement in relation to the Crown-owned area of Titiraupenga, as provided in sections 38 to 40 of the Pouakani Claims Settlement Act 2000 (clause 3.2.3 of the deed of settlement); and
+- **(b)** to require that consent authorities, the Heritage New Zealand Pouhere Taonga, and the Environment Court have regard to this statutory acknowledgement in relation to the Crown-owned area of Titiraupenga, as provided in sections 38 to 40 of the Pouakani Claims Settlement Act 2000 (clause 3.2.3 of the deed of settlement); and
 
 - **(c)** to enable the Pouakani governance entity and any member of the Pouakani people to cite this statutory acknowledgement as evidence of the association of the Pouakani people to the Crown-owned area of Titiraupenga, as provided in section 41 of the Pouakani Claims Settlement Act 2000 (clause 3.2.4 of the deed of settlement).
 
@@ -103,3 +103,5 @@ Except as expressly provided in the Pouakani Claims Settlement Act 2000, this st
 Except as expressly provided in the Pouakani Claims Settlement Act 2000, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of an estate or interest in, or any rights of any kind whatsoever relating to, the Crown-owned area of Titiraupenga.
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement in respect of the Crown-owned area of Titiraupenga to persons other than the Pouakani people.
+
+> Schedule 3: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

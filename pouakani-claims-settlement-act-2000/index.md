@@ -88,7 +88,7 @@
 - [Section 37: Distribution of applications to Pouakani governance entity](sections/0037-distribution-of-applications-to-pouakani-governance-entity.md)
 - [Section 38: Consent authorities must have regard to statutory acknowledgments](sections/0038-consent-authorities-must-have-regard-to-statutory-acknowledgments.md)
 - [Section 39: Environment Court to have regard to statutory acknowledgement under section 274 of Resource Management Act 1991](sections/0039-environment-court-to-have-regard-to-statutory-acknowledgement-under-se.md)
-- [Section 40: Historic Places Trust and Environment Court to have regard to statutory acknowledgement under sections 14 and 20 of Historic Places Act 1993](sections/0040-historic-places-trust-and-environment-court-to-have-regard-to-statutor.md)
+- [Section 40: Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgement](sections/0040-heritage-new-zealand-pouhere-taonga-and-environment-court-to-have-rega.md)
 - [Section 41: Use of statutory acknowledgement with submissions](sections/0041-use-of-statutory-acknowledgement-with-submissions.md)
 - [Section 42: Recording of statutory acknowledgement on statutory plans](sections/0042-recording-of-statutory-acknowledgement-on-statutory-plans.md)
 

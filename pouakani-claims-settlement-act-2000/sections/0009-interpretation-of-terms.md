@@ -34,6 +34,8 @@ In this Act, unless the context otherwise requires,—
 
 **encumbrance** means a lease, licence, permit, easement, access arrangement, consent, or third party right, whether registered or unregistered as at 19 November 1999
 
+**Heritage New Zealand Pouhere Taonga** has the meaning given in section 6 of the Heritage New Zealand Pouhere Taonga Act 2014
+
 **Māori freehold land** has the same meaning as in section 4 of Te Ture Whenua Maori Act 1993
 
 **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
@@ -97,3 +99,4 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 9 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 9 *Heritage New Zealand Pouhere Taonga*: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
