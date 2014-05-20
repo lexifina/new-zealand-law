@@ -19,15 +19,17 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): section 27
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
-WorkSafe New Zealand Act 2013 (2013 No 94): section 22
+Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): section 27
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 27
 
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Game Animal Council Act 2013 (2013 No 98): section 41(2)
+
+WorkSafe New Zealand Act 2013 (2013 No 94): section 22
 
 Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013
 

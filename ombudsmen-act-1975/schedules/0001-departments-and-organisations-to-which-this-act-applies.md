@@ -350,6 +350,8 @@ Health Quality and Safety Commission
 
 Health Research Council of New Zealand
 
+Heritage New Zealand Pouhere Taonga
+
 Housing New Zealand Corporation
 
 Housing New Zealand Limited
@@ -421,8 +423,6 @@ New Zealand Forestry Council
 New Zealand Game Bird Habitat Trust Board
 
 New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa
-
-New Zealand Historic Places Trust (Pouhere Taonga)
 
 New Zealand Horticulture Export Authority
 
@@ -746,6 +746,8 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Health Sponsorship Council: repealed, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
+> Schedule 1 Part 2 Heritage New Zealand Pouhere Taonga: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+
 > Schedule 1 Part 2 Hillary Commission for Recreation and Sport: repealed, on 1 July 1992, pursuant to section 4(4) of the Sport, Fitness, and Leisure Amendment Act 1992 (1992 No 18).
 
 > Schedule 1 Part 2 Hillary Commission for Sport, Fitness, and Leisure: repealed, on 1 January 2003, by section 62 of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
@@ -888,7 +890,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa: inserted, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 
-> Schedule 1 Part 2 New Zealand Historic Places Trust (Pouhere Taonga): amended, on 25 January 2005, by section 131(1) of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 Part 2 New Zealand Historic Places Trust (Pouhere Taonga): repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 > Schedule 1 Part 2 New Zealand Horticulture Export Authority: inserted, on 16 July 1987, by section 64(4) of the New Zealand Horticulture Export Authority Act 1987 (1987 No 93).
 
