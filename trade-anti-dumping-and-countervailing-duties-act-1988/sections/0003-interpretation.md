@@ -2,6 +2,68 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **building material**—
+
+  - **(a)** means any structural or non-structural component and assembly incorporated into, associated with, or capable of being incorporated into or associated with a building; and
+
+  - **(b)** includes—
+
+    - **(i)** roofing, roofing underlay, flashing, cladding, building wrap, rainwater systems, trusses, framing and framing elements, supporting beams, partitioning, plasterboard and other internal linings, architraves and other trim, windows, doors, and insulation:
+
+    - **(ii)** sanitaryware:
+
+    - **(iii)** pipes, tubing, pipe fittings, tapware, hot water storage systems, hot water heating systems, and other plumbing fixtures:
+
+    - **(iv)** electrical material other than heating materials and appliances:
+
+    - **(v)** fixed cabinetry, bench tops, and splashbacks:
+
+    - **(vi)** sinks, hand basins, and washbasins:
+
+    - **(vii)** paint and varnish:
+
+    - **(viii)** reinforcing steel bar and coil:
+
+    - **(ix)** reinforcing steel mesh:
+
+    - **(x)** cement:
+
+    - **(xi)** adhesives and sealants:
+
+    - **(xii)** nails, screws, nailplates, and hinges:
+
+    - **(xiii)** locksets, passage sets, handles, door stops, and other builders hardware; but
+
+  - **(c)** does not include—
+
+    - **(i)** heating materials:
+
+    - **(ii)** heating appliances:
+
+    - **(iii)** wall and floor coverings (including wallpaper):
+
+    - **(iv)** air conditioning, ventilation components, and other ventilation products:
+
+    - **(v)** security systems:
+
+    - **(vi)** smoke alarms:
+
+    - **(vii)** lamps:
+
+    - **(viii)** decorative or removable light fittings:
+
+    - **(ix)** household appliances:
+
+    - **(x)** external drainage or pipes:
+
+    - **(xi)** landscaping:
+
+    - **(xii)** outdoor decorative items or materials:
+
+    - **(xiii)** pavers or fencing:
+
+    - **(xiv)** curtains, blinds, or drapes
+
   **Customs** or **the Customs** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
 
   **day**, except in sections 14(2), 17, and 17B(4), means any day of the week other than a day in the period beginning with 25 December in any year and ending with 15 January in the following year
@@ -14,7 +76,7 @@
 
   **foreign country** means any country other than New Zealand
 
-  **foreign government** means—
+  **foreign Government** means—
 
   - **(a)** the Government of a foreign country:
 
@@ -32,17 +94,21 @@
 
   - **(b)** in the absence of goods referred to in paragraph (a), goods which have characteristics closely resembling those goods
 
-  **Minister** means the Minister of Commerce
+  **Minister** means the Minister of the Crown for the time being responsible for the administration of this Act
 
-  **Secretary** means the chief executive of the Ministry of Economic Development
+  **Ministry** means the department of State that, with the authority of the Prime Minister, is responsible for the administration of this Act
+
+  **residential building material** means any building material that is capable of being incorporated into or associated with a residential dwelling (regardless of whether it is also capable of being incorporated into or associated with commercial premises)
+
+  **Secretary** means the chief executive of the Ministry
 
   **shipment** has the meaning given to it in section 2(1) of the Tariff Act 1988
 
-  **specific subsidy** means a subsidy that is specific to an enterprise or industry, or a group of enterprises or industries, within the jurisdiction of a foreign government
+  **specific subsidy** means a subsidy that is specific to an enterprise or industry, or a group of enterprises or industries, within the jurisdiction of a foreign Government
 
-  **subsidised goods** means goods in respect of the production, manufacture, growth, processing, purchase, distribution, transportation, sale, export, or import of which a specific subsidy has been or will be paid, granted, authorised, or otherwise provided, directly or indirectly, by a foreign government
+  **subsidised goods** means goods in respect of the production, manufacture, growth, processing, purchase, distribution, transportation, sale, export, or import of which a specific subsidy has been or will be paid, granted, authorised, or otherwise provided, directly or indirectly, by a foreign Government
 
-  **subsidy** includes any financial or other commercial benefit that has accrued or will accrue, directly or indirectly, to persons engaged in the production, manufacture, growth, processing, purchase, distribution, transportation, sale, export, or import of goods, as a result of any scheme, programme, practice, or thing done, provided, or implemented by a foreign government; but does not include the amount of any duty or internal tax imposed on goods by the Government of the country of origin or country of export from which the goods, because of their exportation from the country of export or country of origin, have been exempted or have been or will be relieved by means of refund or drawback
+  **subsidy** includes any financial or other commercial benefit that has accrued or will accrue, directly or indirectly, to persons engaged in the production, manufacture, growth, processing, purchase, distribution, transportation, sale, export, or import of goods, as a result of any scheme, programme, practice, or thing done, provided, or implemented by a foreign Government; but does not include the amount of any duty or internal tax imposed on goods by the Government of the country of origin or country of export from which the goods, because of their exportation from the country of export or country of origin, have been exempted or have been or will be relieved by means of refund or drawback
 
   **Tariff** has the meaning given to it in section 2 of the Tariff Act 1988
 
@@ -83,9 +149,14 @@
 ## History
 
 - Section 3: substituted, on 1 January 1995, by section 2 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 3(1) *building material*: inserted, on 20 May 2014, by section 4(1) of the Dumping and Countervailing Duties Amendment Act 2014 (2014 No 31).
 - Section 3(1) *collector*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 3(1) *Customs* or *the Customs*: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 3(1) *day*: inserted, on 22 November 2006 (not applying to investigations initiated before this date), by section 4(1) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
 - Section 3(1) *exporter*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 3(1) *importer*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 3(1) *Minister*: replaced, on 20 May 2014, by section 4(2) of the Dumping and Countervailing Duties Amendment Act 2014 (2014 No 31).
+- Section 3(1) *Ministry*: inserted, on 20 May 2014, by section 4(1) of the Dumping and Countervailing Duties Amendment Act 2014 (2014 No 31).
+- Section 3(1) *residential building material*: inserted, on 20 May 2014, by section 4(1) of the Dumping and Countervailing Duties Amendment Act 2014 (2014 No 31).
 - Section 3(1) *Secretary*: substituted, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 3(1) *Secretary*: amended, on 20 May 2014, by section 4(3) of the Dumping and Countervailing Duties Amendment Act 2014 (2014 No 31).

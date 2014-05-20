@@ -4,13 +4,13 @@
 
 - **(2)** For the purposes of subsection (1),—
 
-  - **(a)** the provision of equity capital by a foreign government shall not be regarded as conferring a benefit, unless the investment decision in relation to the provision of that equity capital can be regarded as inconsistent with the usual investment practice (including for the provision of risk capital) of private investors in the territory of the exporting country:
+  - **(a)** the provision of equity capital by a foreign Government shall not be regarded as conferring a benefit, unless the investment decision in relation to the provision of that equity capital can be regarded as inconsistent with the usual investment practice (including for the provision of risk capital) of private investors in the territory of the exporting country:
 
-  - **(b)** the provision of a loan by a foreign government shall not be regarded as conferring a benefit, unless the amount that the recipient of the loan pays under the loan is less than the amount that the recipient would pay under a comparable commercial loan that the recipient could obtain on the market, in which case, the benefit to the recipient shall be deemed to be the difference between those amounts:
+  - **(b)** the provision of a loan by a foreign Government shall not be regarded as conferring a benefit, unless the amount that the recipient of the loan pays under the loan is less than the amount that the recipient would pay under a comparable commercial loan that the recipient could obtain on the market, in which case, the benefit to the recipient shall be deemed to be the difference between those amounts:
 
-  - **(c)** the provision of a loan guarantee by a foreign government shall not be regarded as conferring a benefit, unless the amount that the recipient of the loan pays under the government guaranteed loan is less than the amount that the recipient would pay under a comparable commercial loan that was not so guaranteed, in which case, the benefit to the recipient shall be deemed to be the difference between those amounts:
+  - **(c)** the provision of a loan guarantee by a foreign Government shall not be regarded as conferring a benefit, unless the amount that the recipient of the loan pays under the government guaranteed loan is less than the amount that the recipient would pay under a comparable commercial loan that was not so guaranteed, in which case, the benefit to the recipient shall be deemed to be the difference between those amounts:
 
-  - **(d)** the provision of goods or services, or the purchase of goods, by a foreign government shall not be regarded as conferring a benefit, unless the goods or services are provided for less than adequate remuneration within the meaning of subsection (4), or the goods are purchased for more than adequate remuneration, as the case may be.
+  - **(d)** the provision of goods or services, or the purchase of goods, by a foreign Government shall not be regarded as conferring a benefit, unless the goods or services are provided for less than adequate remuneration within the meaning of subsection (4), or the goods are purchased for more than adequate remuneration, as the case may be.
 
 - **(3)** For the purposes of subsection (1), the following amounts shall not be included in the amount of the subsidy:
 
