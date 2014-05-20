@@ -35,7 +35,7 @@
 
 ### Part 2: National Parks and Reserves Authority
 
-> Heading: repealed, on 25 May 1990, by section 112(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+> Heading: repealed, on 25 May 1990, by section 112(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 - [Section 17: National Parks and Reserves Authority](sections/0017-national-parks-and-reserves-authority.md) *(repealed)*
 - [Section 18: Functions of Authority](sections/0018-functions-of-authority.md)

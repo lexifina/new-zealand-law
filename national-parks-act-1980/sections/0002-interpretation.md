@@ -168,7 +168,7 @@ and **permit holder** has a corresponding meaning
 
   - **(i)** is a warranted officer appointed under section 59 of the Conservation Act 1987; or
 
-  - **(ii)** is a person deemed, by section  59(2) or section 59(9) of the Conservation Act 1987, to be a warranted officer for the purposes of that Act; and
+  - **(ii)** is a person deemed, by section 59(2) or section 59(9) of the Conservation Act 1987, to be a warranted officer for the purposes of that Act; and
 
 - **(b)** is acting on or in respect of any matter or thing arising, situated, or formerly situated, in the district, area, or areas for which the person is appointed or is deemed to be a warranted officer
 
@@ -183,7 +183,7 @@ and **permit holder** has a corresponding meaning
 ## History
 
 - Section 2 *activity*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 2 *aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2 *aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2 *Authority*: inserted, on 10 April 1990, by section 109(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2 *Board*: inserted, on 10 April 1990, by section 109(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2 *certified aerodrome*: inserted, on 1 July 1996, by section 2 of the National Parks Amendment Act 1996 (1996 No 4).
