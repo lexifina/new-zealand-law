@@ -147,7 +147,7 @@
 - [Section 69: Purposes of statutory acknowledgements](sections/0069-purposes-of-statutory-acknowledgements.md)
 - [Section 70: Relevant consent authorities to have regard to statutory acknowledgements](sections/0070-relevant-consent-authorities-to-have-regard-to-statutory-acknowledgeme.md)
 - [Section 71: Environment Court to have regard to statutory acknowledgements](sections/0071-environment-court-to-have-regard-to-statutory-acknowledgements.md)
-- [Section 72: Historic Places Trust and Environment Court to have regard to statutory acknowledgements](sections/0072-historic-places-trust-and-environment-court-to-have-regard-to-statutor.md)
+- [Section 72: Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgements](sections/0072-heritage-new-zealand-pouhere-taonga-and-environment-court-to-have-rega.md)
 - [Section 73: Recording statutory acknowledgements on statutory plans](sections/0073-recording-statutory-acknowledgements-on-statutory-plans.md)
 - [Section 74: Distribution of resource consent applications to trustees of Manawhenua Trust](sections/0074-distribution-of-resource-consent-applications-to-trustees-of-manawhenu.md)
 - [Section 75: Use of statutory acknowledgements](sections/0075-use-of-statutory-acknowledgements.md)

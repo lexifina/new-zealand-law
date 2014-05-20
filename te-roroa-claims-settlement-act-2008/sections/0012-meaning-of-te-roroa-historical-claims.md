@@ -44,8 +44,8 @@
 
   - **(d)** does not include the following claims:
 
-    - **(i)** a claim that a member of Te Roroa, or a whanau, hapu, or group referred to in section 11(1)(c) may have that is, or is founded on, a right arising as a result of being descended from an ancestor who is not a Te Roroa tupuna; or
+    - **(i)** a claim that a member of Te Roroa, or a whanau, hapu, or group referred to in section 11(1)﻿(c) may have that is, or is founded on, a right arising as a result of being descended from an ancestor who is not a Te Roroa tupuna; or
 
     - **(ii)** a claim that a representative entity may have to the extent that the claim is, or is based on, a claim referred to in subparagraph (i).
 
-- **(2)** Subsection (1)(a) is not limited by subsection (1)(b) or (1)(c).
+- **(2)** Subsection (1)﻿(a) is not limited by subsection (1)﻿(b) or (1)﻿(c).

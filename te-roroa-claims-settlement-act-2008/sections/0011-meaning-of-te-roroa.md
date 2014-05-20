@@ -6,7 +6,7 @@
 
     - **(i)** individuals descended from 1 or more Te Roroa tupuna; and
 
-    - **(ii)** individuals who are members of the groups referred to in paragraph (c)(i); and
+    - **(ii)** individuals who are members of the groups referred to in paragraph (c)﻿(i); and
 
   - **(b)** means every individual referred to in paragraph (a); and
 
@@ -22,7 +22,7 @@
 
     - **(i)** Manumanu I or Rangitauwawaro; or
 
-    - **(ii)** a recognised ancestor of any of the groups referred to in subsection (1)(c)(i); and
+    - **(ii)** a recognised ancestor of any of the groups referred to in subsection (1)﻿(c)﻿(i); and
 
   - **(b)** exercised the customary rights predominantly in relation to the Te Roroa area of interest at any time after 6 February 1840.
 

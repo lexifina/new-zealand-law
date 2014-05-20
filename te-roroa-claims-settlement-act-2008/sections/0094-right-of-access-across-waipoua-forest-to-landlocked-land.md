@@ -8,7 +8,7 @@
 
   - **(b)** in accordance with any reasonable conditions specified by the forest owner.
 
-- **(3)** The forest owner must not specify an alternative route under subsection (2)(a) without the consent of the forestry right owner.
+- **(3)** The forest owner must not specify an alternative route under subsection (2)﻿(a) without the consent of the forestry right owner.
   The consent of the forestry right owner must not be unreasonably withheld.
 
 - **(4)** The forest owner or the forestry right owner may prevent a permitted person as defined in paragraph (b) of the definition of that term in subsection (6) from exercising the right of access for a period of up to 3 months if the forest owner or the forestry right owner—

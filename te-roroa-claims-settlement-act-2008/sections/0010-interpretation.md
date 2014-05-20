@@ -64,11 +64,11 @@ In this Act, unless the context otherwise requires,—
 
 **forestry right** and **forestry right owner** have the meanings set out in section 87
 
-**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued by section 38 of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **MED protocol area** means the area shown on the map attached to the Te Roroa–MED Protocol, together with the adjacent waters
 
-**member of Te Roroa** means every individual referred to in section 11(1)(b)
+**member of Te Roroa** means every individual referred to in section 11(1)﻿(b)
 
 **national park management plan** means a management plan as defined in section 2 of the National Parks Act 1980
 
@@ -90,11 +90,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** a person (including a trustee) acting for, or on behalf of,—
 
-  - **(i)** the collective group referred to in section 11(1)(a):
+  - **(i)** the collective group referred to in section 11(1)﻿(a):
 
   - **(ii)** any 1 or more members of Te Roroa:
 
-  - **(iii)** any 1 or more of the whanau, hapu, or groups referred to in section 11(1)(c)
+  - **(iii)** any 1 or more of the whanau, hapu, or groups referred to in section 11(1)﻿(c)
 
 **resource consent** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
@@ -211,3 +211,5 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 10 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 10 *Heritage New Zealand Pouhere Taonga*: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 10 *Historic Places Trust*: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
