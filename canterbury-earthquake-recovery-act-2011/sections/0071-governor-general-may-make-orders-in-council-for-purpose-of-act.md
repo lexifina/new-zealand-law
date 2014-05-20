@@ -20,7 +20,7 @@
 
   - **(g)** the Health and Disability Services (Safety) Act 2001:
 
-  - **(h)** the Historic Places Act 1993:
+  - **(h)** the Heritage New Zealand Pouhere Taonga Act 2014:
 
   - **(i)** the Land Transport Act 1998:
 
@@ -90,4 +90,5 @@
 
 ## History
 
+- Section 71(3)(h): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 71(3)(s): replaced, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
