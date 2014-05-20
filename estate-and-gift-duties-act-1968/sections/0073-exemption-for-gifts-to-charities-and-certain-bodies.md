@@ -6,7 +6,7 @@
 
   - **(aa)** any gift required by an order of a court under the Law Reform (Testamentary Promises) Act 1949 or the Family Protection Act 1955:
 
-  - **(a)** any gift to the New Zealand Historic Places Trust for the purposes of the Historic Places Act 1993:
+  - **(a)** any gift to Heritage New Zealand Pouhere Taonga for the purposes of the Heritage New Zealand Pouhere Taonga Act 2014:
 
   - **(b)** any gift of a protected New Zealand object, as defined in the Protected Objects Act 1975, to the Minister of Internal Affairs on behalf of the Crown, or to any library, museum, or other public institution for the benefit of the public:
 
@@ -69,7 +69,7 @@
 - Section 73(1): amended, on 1 July 2008, by section 57(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 73(1): amended, on 1 July 2008, by section 72 of the Charities Act 2005 (2005 No 39).
 - Section 73(2)(aa): inserted (with effect on 24 May 1999), on 7 September 2010, by section 195(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 73(2)(a): amended, on 1 July 1993, pursuant to section 118(1) of the Historic Places Act 1993 (1993 No 38).
+- Section 73(2)(a): replaced, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 73(2)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 73(2)(b): amended, on 1 April 1976, by section 23(b) of the Protected Objects Act 1975 (1975 No 41).
 - Section 73(2)(ba): inserted, on 1 July 1992, by section 31 of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).

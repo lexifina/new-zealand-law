@@ -32,7 +32,7 @@
 
 ### Estate and Gift Duties Amendment Act 1968 (1968 No 5)
 
-### Family Protection Act 1955 (1955 No 88) (1957 Reprint, Vol 4, p 848)
+### Family Protection Act 1955 (1955 No 88) (1957 Reprint, Vol 4, p 848)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -54,7 +54,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Law Reform (Testamentary Promises) Act 1949 (1949 No 33) (1957 Reprint, Vol 7, p 825)
+### Law Reform (Testamentary Promises) Act 1949 (1949 No 33) (1957 Reprint, Vol 7, p 825)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -62,7 +62,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Maori Purposes Act 1955 (1955 No 106) (Reprinted 1964, Vol 3, p 2185)
+### Maori Purposes Act 1955 (1955 No 106) (Reprinted 1964, Vol 3, p 2185)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -70,7 +70,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Patriotic and Canteen Funds Act 1947 (1947 No 63) (1957 Reprint, Vol 11, p 637)
+### Patriotic and Canteen Funds Act 1947 (1947 No 63) (1957 Reprint, Vol 11, p 637)
 
 *Amendment(s) incorporated in the Act(s).*
 

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
+
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): section 27
 
 Companies Amendment Act 2013 (2013 No 111): section 14
@@ -83,8 +85,6 @@ Income Tax Act 1994 (1994 No 164): section YB 1
 Estate and Gift Duties Amendment Act 1994 (1994 No 78)
 
 Estate and Gift Duties Amendment Act 1993
-
-Historic Places Act 1993 (1993 No 38): section 118(1)
 
 Estate and Gift Duties Amendment Act (No 2) 1992 (1992 No 117)
 
