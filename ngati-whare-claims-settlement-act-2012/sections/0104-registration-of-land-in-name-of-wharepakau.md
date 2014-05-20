@@ -10,11 +10,11 @@
 
 - **(3)** In relation to the wāhi tapu sites,—
 
-  - **(a)** the trustees of Te Rūnanga o Ngāti Whare may include in a notice under subsection (2)(a) a direction that the land be protected land:
+  - **(a)** the trustees of Te Rūnanga o Ngāti Whare may include in a notice under subsection (2)﻿(a) a direction that the land be protected land:
 
   - **(b)** the trustees of Te Rūnanga o Ngāti Whare may give the Registrar-General a written notice that land that is protected land no longer be protected land.
 
-- **(4)** If the Registrar-General receives a notice under subsection (2)(a), the Registrar-General must comply with it by—
+- **(4)** If the Registrar-General receives a notice under subsection (2)﻿(a), the Registrar-General must comply with it by—
 
   - **(a)** registering the computer freehold register to the land in the name of Wharepakau; and
 
@@ -22,17 +22,17 @@
 
   - **(c)** if the notice includes a direction that the land be protected land, entering a notation on the computer freehold register to the land that the land is protected land.
 
-- **(5)** If the Registrar-General receives a notice under subsection (2)(b), the Registrar-General must comply with it by—
+- **(5)** If the Registrar-General receives a notice under subsection (2)﻿(b), the Registrar-General must comply with it by—
 
   - **(a)** registering the computer freehold register to the land in the names of the trustees of Te Rūnanga o Ngāti Whare; and
 
-  - **(b)** cancelling the notation entered under subsection (4)(b); and
+  - **(b)** cancelling the notation entered under subsection (4)﻿(b); and
 
-  - **(c)** cancelling the notation entered under subsection (4)(c).
+  - **(c)** cancelling the notation entered under subsection (4)﻿(c).
 
-- **(6)** If the Registrar-General receives a notice under subsection (3)(b), the Registrar-General must give effect to it by cancelling the notation made under subsection (4)(c).
+- **(6)** If the Registrar-General receives a notice under subsection (3)﻿(b), the Registrar-General must give effect to it by cancelling the notation made under subsection (4)﻿(c).
 
-- **(7)** In the absence of evidence to the contrary, it is sufficient evidence that the notice has been properly given to the Registrar-General under subsection (2)(a) or (b) or (3)(a) or (b) if the notice—
+- **(7)** In the absence of evidence to the contrary, it is sufficient evidence that the notice has been properly given to the Registrar-General under subsection (2)﻿(a) or (b) or (3)﻿(a) or (b) if the notice—
 
   - **(a)** is executed or purports to be executed by the trustees of Te Rūnanga o Ngāti Whare; and
 

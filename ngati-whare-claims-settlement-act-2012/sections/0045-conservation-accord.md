@@ -6,7 +6,7 @@
 
   - **(a)** for the purpose of public notice only; and
 
-  - **(b)** not an amendment to the conservation documents for the purposes of section 171 of the Conservation Act 1987 or section 46 of the National Parks Act 1980.
+  - **(b)** not an amendment to the conservation documents for the purposes of section 17I of the Conservation Act 1987 or section 46 of the National Parks Act 1980.
 
 - **(3)** The conservation accord does not have the effect of creating, granting, or providing evidence of an estate or interest in, or rights relating to, land held, managed, or administered, or flora or fauna managed or administered, under the—
 

@@ -24,6 +24,6 @@
 
   - **(a)** must, within 6 months after the approval of the Rangitaiki River Document by the Forum, notify a variation to the proposed Bay of Plenty regional policy statement, for the purpose of recognising and providing for the Rangitaiki River Document as provided for in subsection (1); and
 
-  - **(b)** must not declare the Bay of Plenty regional policy statement operative under clause 20 of Schedule 1 of the Resource Management Act 1991 before a variation has been notified in accordance with subsection (6)(a).
+  - **(b)** must not declare the Bay of Plenty regional policy statement operative under clause 20 of Schedule 1 of the Resource Management Act 1991 before a variation has been notified in accordance with subsection (6)﻿(a).
 
 - **(7)** The obligation under subsection (6) applies only on the first occasion on which the Forum approves the Rangitaiki River Document.

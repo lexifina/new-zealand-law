@@ -12,7 +12,7 @@
 
   - **(c)** includes any whānau, hapū, or group to the extent that it is composed of individuals referred to in paragraph (a).
 
-- **(2)** For the purpose of subsection (1)(a), a person is descended from another person if descended from the other person by any 1 or more of the following:
+- **(2)** For the purpose of subsection (1)﻿(a), a person is descended from another person if descended from the other person by any 1 or more of the following:
 
   - **(a)** birth:
 

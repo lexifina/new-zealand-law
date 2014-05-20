@@ -2,7 +2,7 @@
 
 - **(1)** The Whirinaki Plan is a management plan for the purposes of section 17D(8) of the Conservation Act 1987.
 
-- **(2)** This Act is an Act for the purposes of section 17D(4)(a) of the Conservation Act 1987.
+- **(2)** This Act is an Act for the purposes of section 17D(4)﻿(a) of the Conservation Act 1987.
 
 - **(3)** The Conservation Act 1987 applies to the Whirinaki Plan as if it were a conservation management plan under the Act’s provisions, except for sections 17F, 17G, 17H, 17I, 49(2) and (3).
 

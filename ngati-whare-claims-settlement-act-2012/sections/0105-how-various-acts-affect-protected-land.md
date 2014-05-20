@@ -8,7 +8,7 @@
 
 - **(4)** In relation to the Resource Management Act 1991, section 108(9) applies to protected land as if it were Māori land within the meaning of Te Ture Whenua Maori Act 1993.
 
-- **(5)** In relation to Te Ture Whenua Maori Act 1993, sections 18(1)(c) and (d), 19(1)(a), 20, 24, 26, 194, and 342 apply to protected land as if it were Māori freehold land.
+- **(5)** In relation to Te Ture Whenua Maori Act 1993, sections 18(1)﻿(c) and (d), 19(1)﻿(a), 20, 24, 26, 194, and 342 apply to protected land as if it were Māori freehold land.
 
 - **(6)** Section 51 of the Crown Minerals Act 1991 is amended by adding the following subsections:
 
@@ -18,4 +18,4 @@
 
     - **(b)** regarded as wāhi tapu by the trustees.
 
-  - **(10)** Subsection (1)(b) applies in relation to land registered in the name of Wharepakau as protected land under section 104 of the Ngāti Whare Claims Settlement Act 2012 as if that land were Māori land and as if the trustees were the local iwi authority of that land.
+  - **(10)** Subsection (1)﻿(b) applies in relation to land registered in the name of Wharepakau as protected land under section 104 of the Ngāti Whare Claims Settlement Act 2012 as if that land were Māori land and as if the trustees were the local iwi authority of that land.

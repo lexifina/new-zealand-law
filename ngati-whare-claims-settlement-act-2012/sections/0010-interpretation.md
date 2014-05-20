@@ -64,9 +64,9 @@ In this Act, unless the context otherwise requires,—
 
 **conservation accord**—
 
-- **(a)** means the accord issued by the Minister of Conservation under section 42(1)(a); and
+- **(a)** means the accord issued by the Minister of Conservation under section 42(1)﻿(a); and
 
-- **(b)** includes amendments to the accord under section 42(1)(b)
+- **(b)** includes amendments to the accord under section 42(1)﻿(b)
 
 **conservation accord area** means the area subject to the conservation accord as shown on the map attached to the accord
 
@@ -88,9 +88,9 @@ In this Act, unless the context otherwise requires,—
 
 **Crown minerals protocol**—
 
-- **(a)** means the protocol issued by the Minister of Energy and Resources under section 42(1)(a); and
+- **(a)** means the protocol issued by the Minister of Energy and Resources under section 42(1)﻿(a); and
 
-- **(b)** includes amendments to the protocol under section 42(1)(b)
+- **(b)** includes amendments to the protocol under section 42(1)﻿(b)
 
 **Crown minerals protocol area** means the area subject to the Crown minerals protocol as shown on the map attached to the protocol
 
@@ -126,9 +126,9 @@ In this Act, unless the context otherwise requires,—
 
 **fisheries protocol**—
 
-- **(a)** means the protocol issued by the Minister of Fisheries under section 42(1)(a); and
+- **(a)** means the protocol issued by the Minister of Fisheries under section 42(1)﻿(a); and
 
-- **(b)** includes amendments to the protocol under section 42(1)(b)
+- **(b)** includes amendments to the protocol under section 42(1)﻿(b)
 
 **fisheries protocol area** means the area subject to the fisheries protocol as shown on the map attached to the protocol
 
@@ -148,9 +148,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(g)** Te Rake Pā site
 
-**historical claim** has the meaning given to it in section 12
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
-**Historic Places Trust** means the New Zealand Historic Places Trust continued by section 38 of the Historic Places Act 1993
+**historical claim** has the meaning given to it in section 12
 
 **jointly vested sites** means the sites described in sections 85 to 88
 
@@ -166,9 +166,9 @@ In this Act, unless the context otherwise requires,—
 
 **non-cultural redress property** means a site described as a non-cultural redress property in Part 2 of Schedule 3
 
-**protected land** means land in respect of which a direction has been made under section 104(3)(a)
+**protected land** means land in respect of which a direction has been made under section 104(3)﻿(a)
 
-**protocol** means a protocol issued under section 42(1)(a), including any amendments made under section 42(1)(b)
+**protocol** means a protocol issued under section 42(1)﻿(a), including any amendments made under section 42(1)﻿(b)
 
 **regeneration land** means together the following sites:
 
@@ -200,11 +200,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a person (including any trustees) acting for, or on behalf of,—
 
-  - **(i)** the collective group referred to in section 11(1)(a); or
+  - **(i)** the collective group referred to in section 11(1)﻿(a); or
 
-  - **(ii)** 1 or more of the whānau, hapū, or groups that together form the collective group referred to in section 11(1)(a); or
+  - **(ii)** 1 or more of the whānau, hapū, or groups that together form the collective group referred to in section 11(1)﻿(a); or
 
-  - **(iii)** 1 or more of the individuals referred to in section 11(1)(b)
+  - **(iii)** 1 or more of the individuals referred to in section 11(1)﻿(b)
 
 **reserve site** means each of the following sites:
 
@@ -258,9 +258,9 @@ In this Act, unless the context otherwise requires,—
 
 **taonga tūturu protocol**—
 
-- **(a)** means the protocol issued by the Minister for Arts, Culture and Heritage under section 42(1)(a); and
+- **(a)** means the protocol issued by the Minister for Arts, Culture and Heritage under section 42(1)﻿(a); and
 
-- **(b)** includes amendments to the protocol under section 42(1)(b)
+- **(b)** includes amendments to the protocol under section 42(1)﻿(b)
 
 **taonga tūturu protocol area** means the area subject to the taonga tūturu protocol as shown on the map attached to the protocol
 
@@ -337,3 +337,5 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 10 *business day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 10 ***Heritage New Zealand Pouhere Taonga***: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 10 ***Historic Places Trust***: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

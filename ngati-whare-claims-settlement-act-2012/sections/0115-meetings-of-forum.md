@@ -12,4 +12,4 @@
 
   - **(b)** 3 members appointed by the local authority appointers.
 
-- **(3)** Clauses 23(3)(b) and 30(9)(b) of Schedule 7 of the Local Government Act 2002 do not apply to the Forum.
+- **(3)** Clauses 23(3)﻿(b) and 30(9)﻿(b) of Schedule 7 of the Local Government Act 2002 do not apply to the Forum.
