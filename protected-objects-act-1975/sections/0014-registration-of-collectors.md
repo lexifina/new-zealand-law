@@ -6,7 +6,7 @@
 
   - **(a)** who is not ordinarily resident in New Zealand; or
 
-  - **(b)** who has been convicted of an offence against any provision of this Act or of the Historic Places Act 1980.
+  - **(b)** who has been convicted of an offence against any provision of this Act or of the Heritage New Zealand Pouhere Taonga Act 2014.
 
 - **(3)** It shall be a condition of registration of any person as a registered collector that—
 
@@ -20,7 +20,7 @@
 
 - **(4)** Every application for registration as a collector of ngā taonga tūturu shall be in the form provided by the chief executive, and, where registration is granted by the chief executive to any person, a certificate of registration shall be issued to the applicant under the hand of the chief executive.
 
-- **(5)** The chief executive shall revoke the registration of any registered collector who is convicted of an offence against this Act or the Historic Places Act 1980.
+- **(5)** The chief executive shall revoke the registration of any registered collector who is convicted of an offence against this Act or the Heritage New Zealand Pouhere Taonga Act 2014.
 
 - **(6)** Every person commits an offence who,—
 
@@ -46,7 +46,7 @@
 - Section 14(1): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 14(2): amended, on 1 November 2006, by section 20(2) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 14(2): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 14(2)(b): amended, on 1 February 1981, pursuant to section 61 of the Historic Places Act 1980 (1980 No 16).
+- Section 14(2)(b): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 14(3)(a): amended, on 1 November 2006, by section 20(3)(a) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 14(3)(b): amended, on 1 November 2006, by section 20(3)(b) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 14(3)(b): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
@@ -57,8 +57,8 @@
 - Section 14(3)(d): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 14(4): amended, on 1 November 2006, by section 20(4) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 14(4): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 14(5): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 14(5): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 14(5): amended, on 1 February 1981, pursuant to section 61 of the Historic Places Act 1980 (1980 No 16).
 - Section 14(6): substituted, on 1 November 2006, by section 20(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 14(7): added, on 1 November 2006, by section 20(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 14(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

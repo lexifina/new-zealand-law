@@ -9,7 +9,8 @@ This is a reprint of the Protected Objects Act 1975 that incorporates all the am
 ### 2: Legal status
 
 Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under section 17(1) of that Act.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3: Editorial and format changes
 
@@ -17,6 +18,8 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
 Auctioneers Act 2013 (2013 No 148): section 28(3)
 
@@ -41,5 +44,3 @@ Customs and Excise Act 1996 (1996 No 27): section 289(1)
 Copyright Act 1994 (1994 No 143): section 236(1)
 
 Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19): section 34
-
-Historic Places Act 1980 (1980 No 16): section 61

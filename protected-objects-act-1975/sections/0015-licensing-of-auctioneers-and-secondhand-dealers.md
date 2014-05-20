@@ -28,7 +28,7 @@
 
 - **(5)** The chief executive shall revoke the licence of any licensed auctioneer or licensed secondhand dealer—
 
-  - **(a)** who is convicted of an offence against this Act or the Historic Places Act 1980; or
+  - **(a)** who is convicted of an offence against this Act or the Heritage New Zealand Pouhere Taonga Act 2014; or
 
   - **(b)** who ceases to be an auctioneer licensed under the Auctioneers Act 1928 or, as the case may be, a secondhand dealer licensed under the Secondhand Dealers and Pawnbrokers Act 2004.
 
@@ -77,7 +77,7 @@
 - Section 15(3): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 15(4): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Section 15(5): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
-- Section 15(5)(a): amended, on 1 February 1981, pursuant to section 61 of the Historic Places Act 1980 (1980 No 16).
+- Section 15(5)(a): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 15(5)(b): amended, on 1 April 2005, by section 89 of the Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70).
 - Section 15(6): substituted, on 1 November 2006, by section 22(10) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 15(7): added, on 1 November 2006, by section 22(10) of the Protected Objects Amendment Act 2006 (2006 No 37).

@@ -10,7 +10,7 @@
 
 - **(3)** Every person who, after the commencement of this Act, finds any taonga tūturu anywhere in New Zealand or within the territorial waters of New Zealand shall, within 28 days of finding the taonga tūturu, notify either the chief executive or the nearest public museum, which shall notify the chief executive, of the finding of the taonga tūturu:
 
-  provided that in the case of any taonga tūturu found during the course of any archaeological investigation authorised by the New Zealand Historic Places Trust under section 44 of the Historic Places Act 1980, the notification shall be made within 28 days of the completion of the field work undertaken in connection with the investigation.
+  provided that in the case of any taonga tūturu found during the course of any archaeological investigation authorised by Heritage New Zealand Pouhere Taonga under section 48 of the Heritage New Zealand Pouhere Taonga Act 2014, the notification shall be made within 28 days of the completion of the field work undertaken in connection with the investigation.
 
 - **(4)** Upon receipt of a notification in accordance with subsection (3), the chief executive must—
 
@@ -51,8 +51,8 @@
 - Section 11(2) proviso: amended, on 1 November 2006, by section 16(3)(c) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 11(3): amended, on 1 November 2006, by section 16(4) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 11(3): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Section 11(3) proviso: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 11(3) proviso: amended, on 1 November 2006, by section 16(4) of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 11(3) proviso: amended, on 1 February 1981, pursuant to section 61 of the Historic Places Act 1980 (1980 No 16).
 - Section 11(4): substituted, on 1 November 2006, by section 16(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 11(5): substituted, on 1 November 2006, by section 16(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 11(6): added, on 1 November 2006, by section 16(5) of the Protected Objects Amendment Act 2006 (2006 No 37).
