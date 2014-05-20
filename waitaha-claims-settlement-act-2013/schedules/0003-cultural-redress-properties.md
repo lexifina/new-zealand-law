@@ -21,5 +21,4 @@
 
 | *Name of site* |  | *Description* |  | *Encumbrances* |
 | --- | --- | --- | --- | --- |
-| Ōtara Scenic Reserve |  | South Auckland Land District–Western Bay of Plenty District.5.0050 hectares, more or less, being Sections 1 and 2 SO 450796. Part proclamation 10017. |  | Scenic reserve subject to section 19(1)(a) of the Reserves Act 1977. |
-|  |  |  |  |  |
+| Ōtara Scenic Reserve |  | South Auckland Land District–Western Bay of Plenty District.5.0050 hectares, more or less, being Sections 1 and 2 SO 450796. Part proclamation 10017. |  | Scenic reserve subject to section 19(1)﻿(a) of the Reserves Act 1977. |

@@ -90,7 +90,7 @@
 - [Section 27: Purposes of statutory acknowledgement](sections/0027-purposes-of-statutory-acknowledgement.md)
 - [Section 28: Relevant consent authorities to have regard to statutory acknowledgement](sections/0028-relevant-consent-authorities-to-have-regard-to-statutory-acknowledgeme.md)
 - [Section 29: Environment Court to have regard to statutory acknowledgement](sections/0029-environment-court-to-have-regard-to-statutory-acknowledgement.md)
-- [Section 30: Historic Places Trust and Environment Court to have regard to statutory acknowledgement](sections/0030-historic-places-trust-and-environment-court-to-have-regard-to-statutor.md)
+- [Section 30: Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgement](sections/0030-heritage-new-zealand-pouhere-taonga-and-environment-court-to-have-rega.md)
 - [Section 31: Recording statutory acknowledgement on statutory plans](sections/0031-recording-statutory-acknowledgement-on-statutory-plans.md)
 - [Section 32: Provision of summaries or notices of resource consent applications to trustees](sections/0032-provision-of-summaries-or-notices-of-resource-consent-applications-to.md)
 - [Section 33: Use of statutory acknowledgement](sections/0033-use-of-statutory-acknowledgement.md)

@@ -38,4 +38,4 @@
 
   - **(b)** part of the site, then the Registrar-General must ensure that the records referred to in paragraph (a) remain on the computer register only for the part of the site that remains a reserve.
 
-- **(5)** The Registrar-General must comply with an application received in accordance with subsection (3)(a) or (4)(a).
+- **(5)** The Registrar-General must comply with an application received in accordance with subsection (3)﻿(a) or (4)﻿(a).

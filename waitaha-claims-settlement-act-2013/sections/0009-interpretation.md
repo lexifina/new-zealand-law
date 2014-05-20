@@ -36,9 +36,9 @@ In this Act, unless the context otherwise requires,—
 
 **Crown minerals protocol**—
 
-- **(a)** means a protocol issued by the Minister of Energy and Resources under section 19(1)(a); and
+- **(a)** means a protocol issued by the Minister of Energy and Resources under section 19(1)﻿(a); and
 
-- **(b)** includes any amendments made under section 19(1)(b)
+- **(b)** includes any amendments made under section 19(1)﻿(b)
 
 **Crown minerals protocol area** means the area shown on the map attached to the Crown minerals protocol and includes the adjacent waters
 
@@ -72,9 +72,9 @@ In this Act, unless the context otherwise requires,—
 
 **DOC protocol**—
 
-- **(a)** means a protocol issued by the Minister of Conservation under section 19(1)(a); and
+- **(a)** means a protocol issued by the Minister of Conservation under section 19(1)﻿(a); and
 
-- **(b)** includes any amendments made under section 19(1)(b)
+- **(b)** includes any amendments made under section 19(1)﻿(b)
 
 **DOC protocol area** means the area shown on the map attached to the DOC protocol
 
@@ -86,7 +86,7 @@ In this Act, unless the context otherwise requires,—
 
 **general matters schedule** means the schedule of that name that forms part of the deed of settlement
 
-**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued by section 38 of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **historical claims** has the meaning given in section 11
 
@@ -108,13 +108,13 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** has the meaning given in section 5(1) of the Local Government Act 2002
 
-**member of Waitaha** means every individual referred to in section 10(1)(a)
+**member of Waitaha** means every individual referred to in section 10(1)﻿(a)
 
 **property redress schedule** means the schedule of that name that forms part of the deed of settlement
 
 **protection principles** has the meaning given in section 41(2)
 
-**protocol** means a protocol issued under section 19(1)(a), including any amendments made under section 19(1)(b)
+**protocol** means a protocol issued under section 19(1)﻿(a), including any amendments made under section 19(1)﻿(b)
 
 **regional council** has the meaning given in section 2(1) of the Resource Management Act 1991
 
@@ -160,7 +160,7 @@ In this Act, unless the context otherwise requires,—
 
 **settlement date** means the date that is 20 business days after the date on which this Act comes into force
 
-**statements of association** has the meaning given in section 25
+**statements of association** has the meaning given in section 25
 
 **statutory acknowledgement** means the acknowledgement made by the Crown in section 26 in respect of each statutory area, on the terms set out in subpart 2 of Part 2
 
@@ -182,15 +182,15 @@ In this Act, unless the context otherwise requires,—
 
 **taonga tūturu protocol**—
 
-- **(a)** means a protocol issued by the Minister for Arts, Culture and Heritage under section 19(1)(a); and
+- **(a)** means a protocol issued by the Minister for Arts, Culture and Heritage under section 19(1)﻿(a); and
 
-- **(b)** includes any amendments made under section 19(1)(b)
+- **(b)** includes any amendments made under section 19(1)﻿(b)
 
 **Te Kapu o Waitaha** means the trust established by the Te Kapu o Waitaha Deed of Trust dated 20 September 2011
 
 **Te Puke property** means a property described as a second right of purchase Te Puke property in subpart A of part 3 of the property redress schedule
 
-**Te Whakairinga Kōrero** has the meaning given in section 41(1)
+**Te Whakairinga Kōrero** has the meaning given in section 41(1)
 
 **Te Whakairinga Kōrero site** has the meaning given in section 41(2)
 
@@ -205,3 +205,8 @@ In this Act, unless the context otherwise requires,—
 **Waitaha area of interest** and **area of interest** mean the area that Waitaha identifies as its area of interest, as set out in part 1 of the attachments to the deed of settlement
 
 **Waitaha values** has the meaning given in section 41(2).
+
+## History
+
+- Section 9 *Heritage New Zealand Pouhere Taonga*: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 9 *Historic Places Trust*: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

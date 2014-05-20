@@ -6,4 +6,4 @@
 
   - **(b)** no person, in considering a matter or making a decision or recommendation under legislation or a bylaw, may give greater or lesser weight to the association of Waitaha with a statutory area than that person would give under the relevant legislation or bylaw if there were no statutory acknowledgement or deed of recognition for the statutory area.
 
-- **(2)** Subsection (1)(b) does not limit subsection (1)(a).
+- **(2)** Subsection (1)﻿(b) does not limit subsection (1)﻿(a).

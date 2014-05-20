@@ -8,13 +8,13 @@
 
 - **(2)** The information provided in a summary of an application must be the same as would be given to an affected person by limited notification under section 95B of the Resource Management Act 1991, or as may be agreed between the trustees and the relevant consent authority.
 
-- **(3)** A summary of an application must be given under subsection (1)(a)—
+- **(3)** A summary of an application must be given under subsection (1)﻿(a)—
 
   - **(a)** as soon as is reasonably practicable after the relevant consent authority receives the application; and
 
   - **(b)** before the consent authority decides under section 95(a) of the Resource Management Act 1991 whether to notify the application.
 
-- **(4)** A copy of the notice under subsection (1)(b) must be given no later than 10 business days after the day on which the relevant consent authority receives the notice.
+- **(4)** A copy of the notice under subsection (1)﻿(b) must be given no later than 10 business days after the day on which the relevant consent authority receives the notice.
 
 - **(5)** This section does not affect a relevant consent authority's obligation—
 

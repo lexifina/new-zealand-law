@@ -8,9 +8,9 @@
 
 - **(2)** The chief executive of LINZ must issue a certificate under subsection (1) as soon as is reasonably practicable after—
 
-  - **(a)** the vesting date, in the case of a property described in section 14(1)(c); and
+  - **(a)** the vesting date, in the case of a property described in section 14(1)﻿(c); and
 
-  - **(b)** the date on which the transfer of a property described in section 14(1)(d) or (e) is settled; and
+  - **(b)** the date on which the transfer of a property described in section 14(1)﻿(d) or (e) is settled; and
 
   - **(c)** the settlement date, in the case of any other property.
 

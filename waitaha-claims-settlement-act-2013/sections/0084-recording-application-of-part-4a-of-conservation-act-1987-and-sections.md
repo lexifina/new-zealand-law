@@ -18,4 +18,4 @@
 
   - **(b)** part of the property, then the Registrar-General must ensure that the notifications referred to in paragraph (a) remain on the computer registers only for the part of the property that remains a reserve.
 
-- **(4)** The Registrar-General must comply with an application received in accordance with subsection (3)(a).
+- **(4)** The Registrar-General must comply with an application received in accordance with subsection (3)﻿(a).

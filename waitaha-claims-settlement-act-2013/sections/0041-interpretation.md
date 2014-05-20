@@ -16,7 +16,7 @@
 
   - **(a)** for Ōtawa, means the protection principles set out in relation to Ōtawa on pages 4 and 5 of part 1 of the documents schedule at the settlement date, including any amendments made to the principles under section 45(4) or (5):
 
-  - **(b)** for Te Ara a Hei, means the protection principles set out in relation to Te Ara a Hei on pages 7 and 8 of part 1 of the documents schedule at the settlement date, including any amendments made to the principles under section 45(4) or (5)
+  - **(b)** for Te Ara a Hei, means the protection principles set out in relation to Te Ara a Hei on pages 7 and 8 of part 1 of the documents schedule at the settlement date, including any amendments made to the principles under section 45(4) or (5)
 
   **statement of Waitaha values**,—
 
@@ -28,7 +28,7 @@
 
   - **(a)** means a site that is declared under section 42 to be subject to Te Whakairinga Kōrero; but
 
-  - **(b)** does not include an area that is declared under section 57(1) to be no longer subject to Te Whakairinga Kōrero
+  - **(b)** does not include an area that is declared under section 57(1) to be no longer subject to Te Whakairinga Kōrero
 
   **Waitaha values**,—
 

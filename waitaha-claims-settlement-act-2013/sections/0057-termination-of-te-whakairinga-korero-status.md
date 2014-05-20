@@ -10,7 +10,7 @@
 
 - **(3)** Subsection (4) applies if—
 
-  - **(a)** subsection (2)(a) or (b) applies; or
+  - **(a)** subsection (2)﻿(a) or (b) applies; or
 
   - **(b)** there is a change in the statutory management regime that applies to all or part of Ōtawa or Te Ara a Hei.
 

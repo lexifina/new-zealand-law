@@ -8,7 +8,7 @@
 
 - **(2)** However, if a site vested under section 68 or 70 comprises only part of a reserve,—
 
-  - **(a)** subsection (1)(a) applies only to the part of the site that is vested under the applicable section; and
+  - **(a)** subsection (1)﻿(a) applies only to the part of the site that is vested under the applicable section; and
 
   - **(b)** the Board must amend the Gazetteer so that the official geographic name applies only to the part of the reserve that is not vested under the applicable section.
 
