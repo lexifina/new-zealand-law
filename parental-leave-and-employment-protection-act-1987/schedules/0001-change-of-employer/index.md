@@ -1,4 +1,4 @@
-# Schedule : Change of employer
+# Schedule 1: Change of employer
 
 *Made under s 2(2)*
 

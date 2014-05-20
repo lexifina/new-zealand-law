@@ -18,6 +18,7 @@
 
 *Application of Act*
 
+- [Section 2C: Transitional, savings, and related provisions](sections/0002c-transitional-savings-and-related-provisions.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Application of this Act to employees who have non-statutory rights to parental leave](sections/0004-application-of-this-act-to-employees-who-have-non-statutory-rights-to.md)
 
@@ -247,4 +248,5 @@
 
 ### Schedules
 
-- [Schedule : Change of employer](schedules/9999-change-of-employer/index.md)
+- [Schedule 1AA: Transitional provisions relating to amendments to this Act coming into force on and after 1 April 2015](schedules/0001aa-transitional-provisions-relating-to-amendments-to-this-act-coming-into/index.md)
+- [Schedule 1: Change of employer](schedules/0001-change-of-employer/index.md)

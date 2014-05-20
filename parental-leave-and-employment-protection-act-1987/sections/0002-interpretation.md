@@ -90,13 +90,13 @@
 
   **union** means a union registered under the Employment Relations Act 2000.
 
-- **(2)** Where it is necessary, for the purpose of applying any of the provisions of sections 7(b), 8(1)(b), 17(c), 18(1)(b), 23(b), 24(1)(b), and 43, to ascertain, in relation to any of the circumstances mentioned in clauses 1 to 5 of the Schedule,—
+- **(2)** Where it is necessary, for the purpose of applying any of the provisions of sections 7(b), 8(1)(b), 17(c), 18(1)(b), 23(b), 24(1)(b), and 43, to ascertain, in relation to any of the circumstances mentioned in clauses 1 to 5 of Schedule 1,—
 
   - **(a)** whether any employee has remained in the employment of the same employer during any period of time; or
 
   - **(b)** whether any employee has resumed service with the same employer—
 
-  the provisions of the Schedule shall apply.
+  the provisions of Schedule 1 shall apply.
 
 - **(3)** Section 72A applies if it is necessary, for the purpose of applying any of the provisions of sections 7(b), 8(1)(b), 17(c), 18(1)(b), 23(b), and 24(1)(b), to ascertain whether an employee will have been in the employment of the same employer for at least an average of 10 hours a week during a 12-month period (or 6-month period, as the case may be).
 
