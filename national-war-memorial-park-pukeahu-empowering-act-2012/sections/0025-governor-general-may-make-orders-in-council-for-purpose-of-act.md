@@ -12,7 +12,7 @@
 
   - **(a)** the Building Act 2004:
 
-  - **(b)** the Historic Places Act 1993:
+  - **(b)** the Heritage New Zealand Pouhere Taonga Act 2014:
 
   - **(c)** the Land Transfer Act 1952:
 
@@ -37,3 +37,7 @@
   - **(c)** may provide for certification of any plans or documents in accordance with the process in subpart 5.
 
 - **(4)** A Minister must not recommend the making of an Order in Council that does anything described in subsection (3)(b) unless the Minister has considered all other reasonably practicable ways relevant to the particular circumstances to achieve the purpose specified in section 3 (in particular, that of ensuring that the National War Memorial Park (Pukeahu) is completed by April 2015).
+
+## History
+
+- Section 25(2)(b): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

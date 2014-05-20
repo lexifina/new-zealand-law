@@ -10,7 +10,7 @@
 
   - **(c)** National War Memorial Advisory Council:
 
-  - **(d)** New Zealand Historic Places Trust (Pouhere Taonga):
+  - **(d)** Heritage New Zealand Pouhere Taonga:
 
   - **(e)** Royal New Zealand Returned and Services' Association Incorporated:
 
@@ -33,3 +33,7 @@
 - **(4)** There is no requirement for the Minister to consult the forum in relation to any Order in Council that the Minister or the Minister of Transport proposes to recommend under section 25.
 
 - **(5)** This section expires and is repealed on the close of 31 July 2015.
+
+## History
+
+- Section 37(2)(d): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
