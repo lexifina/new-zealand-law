@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Climate Change Response (Unit Restriction) Amendment Act 2014
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)

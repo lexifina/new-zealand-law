@@ -8,7 +8,10 @@
 
 - **(2)** If a participant is liable to surrender units under this Act, the participant must make an application under section 18C to transfer the required number of units from the participant’s holding account to a surrender account designated by the EPA.
 
+- **(3)** Subsection (1) is subject to section 191(1)(c).
+
 ## History
 
 - Section 63: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 63(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 63(3): inserted (with effect on 16 May 2014), on 20 May 2014, by section 4 of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
