@@ -2,7 +2,7 @@
 
 - **(1)** Sections 24 and 25 of the Reserves Act 1977 do not apply to the revocation under this subpart of the reserve status of a cultural redress property vested in the governance entity under this subpart.
 
-- **(2)** Sections 78(1)(a) and 79 to 81 of the Reserves Act 1977 do not apply to the vesting in the governance entity of a cultural redress property under this subpart.
+- **(2)** Sections 78(1)﻿(a) and 79 to 81 of the Reserves Act 1977 do not apply to the vesting in the governance entity of a cultural redress property under this subpart.
 
 - **(3)** Section 11 and Part 10 of the Resource Management Act 1991 do not apply to—
 

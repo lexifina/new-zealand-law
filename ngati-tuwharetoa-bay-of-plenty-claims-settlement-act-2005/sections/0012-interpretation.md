@@ -2,7 +2,7 @@
 
 In this Act, unless the context otherwise requires,—
 
-**archaeological site** has the meaning given by section 2 of the Historic Places Act 1993
+**archaeological site** has the meaning given by section 6 of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
@@ -84,7 +84,7 @@ In this Act, unless the context otherwise requires,—
 
 **governance entity** means the Ngāti Tuwharetoa (Bay of Plenty) Settlement Trust established in accordance with clause 2.1 of the deed of settlement
 
-**Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued by section 38 of the Historic Places Act 1993
+**Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
 **licensee**, in relation to a Crown forestry licence, means the holder of the licence
 
@@ -118,11 +118,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** any person (including any trust or trustees) acting for, or on behalf of—
 
-  - **(i)** the iwi, or the collective group referred to in section 13(1)(a)(i):
+  - **(i)** the iwi, or the collective group referred to in section 13(1)﻿(a)﻿(i):
 
-  - **(ii)** any 1 or more of the individuals referred to in section 13(1)(a)(ii):
+  - **(ii)** any 1 or more of the individuals referred to in section 13(1)﻿(a)﻿(ii):
 
-  - **(iii)** any 1 or more of the hapū, groups, families, or whānau referred to in section 13(1)(b)
+  - **(iii)** any 1 or more of the hapū, groups, families, or whānau referred to in section 13(1)﻿(b)
 
 **resource consent** has the meaning given by section 87 of the Resource Management Act 1991
 
@@ -172,6 +172,9 @@ In this Act, unless the context otherwise requires,—
 
 - Section 12 *antiquities protocol*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 *antiquities protocol area*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12 *archaeological site*: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 12 *business day* paragraph (ba): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 12 *Heritage New Zealand Pouhere Taonga*: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 12 *Historic Places Trust*: repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 12 *protected New Zealand objects protocol*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 12 *protected New Zealand objects protocol area*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).

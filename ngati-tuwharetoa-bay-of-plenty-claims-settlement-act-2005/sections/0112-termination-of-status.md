@@ -12,7 +12,7 @@
 
 - **(3)** Subsection (4) applies if—
 
-  - **(a)** either of subsection (2)(b) or (c) applies; or
+  - **(a)** either of subsection (2)﻿(b) or (c) applies; or
 
   - **(b)** there is a change in the statutory management regime that applies to all or part of the Owhakatihi.
 

@@ -6,7 +6,7 @@
 
   - **(a)** the same as would be provided under section 93 of the Resource Management Act 1991 to persons likely to be adversely affected, or any other information that may be agreed between the governance entity and the relevant consent authority; and
 
-  - **(b)** provided as soon as is reasonably practicable after the application is received, and before a determination is made under section 93 to 94C of the Resource Management Act 1991.
+  - **(b)** provided as soon as is reasonably practicable after the application is received, and before a determination is made under sections 93 to 94C of the Resource Management Act 1991.
 
 - **(3)** The governance entity may, by notice in writing to a relevant consent authority,—
 

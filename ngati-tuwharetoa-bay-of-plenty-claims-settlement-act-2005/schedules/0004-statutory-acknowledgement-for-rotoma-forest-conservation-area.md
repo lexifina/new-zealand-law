@@ -16,7 +16,7 @@ For Ngāti Tuwharetoa (Bay of Plenty) whānui, Te Atua Reretahi, which is within
 This is because our eponymous ancestor Tuwharetoa is buried there.
 The caves that extend beyond Te Atua Reretahi into the adjacent Apurangi and Tautara basins are also the resting places of many of the descendants of Tuwharetoa.
 
-Te Ngako o te Rangi (a descendent of Tuwharetoa) prepared a special cave at Te Atua Reretahi as the burial place for Tuwharetoa.
+Te Ngako o te Rangi (a descendant of Tuwharetoa) prepared a special cave at Te Atua Reretahi as the burial place for Tuwharetoa.
 Other ancestors were also taken there.
 It is for this reason that Ngāti Tuwharetoa (Bay of Plenty)—whānau, hapū, and iwi—acknowledge the whakatauki: neke neke atu, ko te Waha o te Pārata, aue ko Te Atua Reretahi, ko Mawake Taupo, ko Hine-te-Ariki, ko Hāhuru, ko ngā kāhui Ariki, moe mai i te moenga roa ee ee.
 
@@ -53,7 +53,7 @@ The kaponga tree fern was valuable for many different applications: the leaves w
 
 Under section 38, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- **(a)** to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Rotoma Forest Conservation Area, as provided in sections 39 to 41; and
+- **(a)** to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Rotoma Forest Conservation Area, as provided in sections 39 to 41; and
 
 - **(b)** to require that relevant consent authorities forward summaries of resource consent applications to the governance entity as provided in section 43; and
 
@@ -74,3 +74,5 @@ Except as expressly provided in subpart 3 of Part 4, this statutory acknowledgem
 ### No limitation on Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of the Rotoma Forest Conservation Area to persons other than Ngāti Tuwharetoa (Bay of Plenty) or a representative entity.
+
+> Schedule 4: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

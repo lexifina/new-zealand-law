@@ -5,7 +5,7 @@
 ### Description of Owhakatihi
 
 South Auckland Land District—Kawerau District. 39.7943 hectares, more or less, being Sections 2 and 3 SO 330677.
-Balance *Gazette* Notice H.257899.
+Balance *Gazette* Notice H﻿.﻿257899.
 
 ### Preamble
 

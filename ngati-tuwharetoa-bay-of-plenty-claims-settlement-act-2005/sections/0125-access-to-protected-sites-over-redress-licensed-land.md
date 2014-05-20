@@ -16,6 +16,10 @@
 
 - **(3)** In this section, **protected site** means any area of land situated in the redress licensed land that—
 
-  - **(a)** becomes a registered place within the meaning of the Historic Places Act 1993; and
+  - **(a)** becomes a registered place within the meaning of the Heritage New Zealand Pouhere Taonga Act 2014; and
 
   - **(b)** is wāhi tapu or a wāhi tapu area within the meaning of that Act.
+
+## History
+
+- Section 125(3)﻿(a): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

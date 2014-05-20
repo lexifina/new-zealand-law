@@ -34,7 +34,7 @@ In this Act, **Ngāti Tuwharetoa (Bay of Plenty) historical claims**—
 
   - **(ii)** Wai 21 (Tasman Company Pollution Claim) filed with the Waitangi Tribunal on 26 April 1985 and amended on 23 October 1992 (except any further amendment to the Wai 21 claim to the extent that the further amendment is a claim referred to in paragraph (a)):
 
-  - **(iii)** any claim that a member of Ngāti Tuwharetoa (Bay of Plenty), or a hapū, group, family, or whānau referred to in section 13(1)(b) had at, or at any time before, the settlement date, or may have at any time after the settlement date, that is, or is founded on, a right arising from being descended from an ancestor who is not a Ngāti Tuwharetoa (Bay of Plenty) ancestor:
+  - **(iii)** any claim that a member of Ngāti Tuwharetoa (Bay of Plenty), or a hapū, group, family, or whānau referred to in section 13(1)﻿(b) had at, or at any time before, the settlement date, or may have at any time after the settlement date, that is, or is founded on, a right arising from being descended from an ancestor who is not a Ngāti Tuwharetoa (Bay of Plenty) ancestor:
 
   - **(iv)** any claim based on descent from a recognised ancestor of Te Tawera to the extent that the claim is, or is founded on, a right arising from being descended from Awanuiarangi II:
 

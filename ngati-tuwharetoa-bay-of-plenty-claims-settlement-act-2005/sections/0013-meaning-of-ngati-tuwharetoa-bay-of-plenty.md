@@ -18,7 +18,7 @@
 
     - **(i)** the hapū of Ngāti Tuwharetoa (Bay of Plenty); and
 
-    - **(ii)** any hapū, group, family, or whānau composed of individuals referred to in paragraph (a)(ii).
+    - **(ii)** any hapū, group, family, or whānau composed of individuals referred to in paragraph (a)﻿(ii).
 
 - **(2)** In this section and in section 14, **Ngāti Tuwharetoa (Bay of Plenty) ancestor** means a person who exercised customary rights—
 

@@ -38,7 +38,7 @@ The best time to catch the eels was at the beginning of autumn, when the eels be
 
 Under section 38, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
-- **(a)** to require that relevant consent authorities, the New Zealand Historic Places Trust, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Tamurenui Wildlife Management Reserve, as provided in sections 39 to 41; and
+- **(a)** to require that relevant consent authorities, Heritage New Zealand Pouhere Taonga, or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to Lake Tamurenui Wildlife Management Reserve, as provided in sections 39 to 41; and
 
 - **(b)** to require that relevant consent authorities forward summaries of resource consent applications to the governance entity as provided in section 43; and
 
@@ -59,3 +59,5 @@ Except as expressly provided in subpart 3 of Part 4, this statutory acknowledgem
 ### No limitation on Crown
 
 The existence of this statutory acknowledgement does not prevent the Crown from providing a statutory acknowledgement in respect of the Lake Tamurenui Wildlife Management Reserve to persons other than Ngāti Tuwharetoa (Bay of Plenty) or a representative entity.
+
+> Schedule 5: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
