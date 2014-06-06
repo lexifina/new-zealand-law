@@ -1,0 +1,15 @@
+# Section 153: Substituted notice of recognition
+
+- **(1)** A recognised agency or a recognised person may apply to the chief executive for a new notice of recognition to be issued in substitution for an existing notice of recognition if—
+
+  - **(a)** any conditions of recognition imposed on the agency or person are varied under section 147(2); or
+
+  - **(b)** the existing notice has become disfigured or dilapidated, or contains a mistake; or
+
+  - **(c)** the existing notice has been lost or destroyed.
+
+- **(2)** The chief executive must cancel the existing notice of recognition and give a new notice of recognition in substitution for it if—
+
+  - **(a)** an application for a substituted notice of recognition is made to the chief executive in the appropriate form and manner provided or approved by the chief executive for that purpose; and
+
+  - **(b)** the application is accompanied by the prescribed application fee (if any).

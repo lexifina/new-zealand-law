@@ -1,0 +1,39 @@
+# Section 385: Regulations about grading schemes
+
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations setting up a grading scheme that—
+
+  - **(a)** has the purpose of improving, promoting, or protecting the safety or suitability of food; and
+
+  - **(b)** provides consumers with information about the level of a food business's compliance with the food safety regime.
+
+- **(2)** The regulations may provide for all or any of the following matters:
+
+  - **(a)** the operation and administration of the grading scheme:
+
+  - **(b)** which food businesses are subject to the grading scheme:
+
+  - **(c)** how a food business subject to the grading scheme is assessed under it:
+
+  - **(d)** who may do the assessment of a food business under the grading scheme:
+
+  - **(e)** which information arising from an assessment under the grading scheme may be held on a register:
+
+  - **(f)** how the result of a food business's assessment under the grading scheme is to be published at the business:
+
+  - **(g)** the review of a food business's assessment under the grading scheme, including the procedure to be followed in conducting the review:
+
+  - **(h)** the relationship between—
+
+    - **(i)** the grading scheme and verification; and
+
+    - **(ii)** the grading scheme and any other means of measuring or requiring compliance with the requirements of this Act:
+
+  - **(i)** any other matters necessary to give full effect to the grading scheme.
+
+- **(3)** To avoid doubt, section 446 applies if—
+
+  - **(a)** regulations are made setting up a grading scheme for food businesses; and
+
+  - **(b)** a bylaw is made by a territorial authority that purports to set up a grading scheme for food businesses that is inconsistent with those regulations.
+
+- **(4)** Before recommending the making of regulations under this section, the Minister must be satisfied that there has been appropriate consultation on the regulations in accordance with section 379.

@@ -1,0 +1,17 @@
+# Section 32: Exemption does not apply in prescribed circumstances
+
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations providing that the exemption in section 31 does not apply to the following:
+
+  - **(a)** any food or any 1 or more classes or descriptions of food:
+
+  - **(b)** any 1 or more classes or descriptions of persons who trade in food:
+
+  - **(c)** any 1 or more classes or descriptions of operations or places in relation to any trade in food:
+
+  - **(d)** any combination of the things referred to in paragraphs (a) to (c).
+
+- **(2)** Before recommending the making of regulations under subsection (1), the Minister must—
+
+  - **(a)** take into account the need to achieve the safety and suitability of food for sale; and
+
+  - **(b)** be satisfied that there has been appropriate consultation on the regulations in accordance with section 379.

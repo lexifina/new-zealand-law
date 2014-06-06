@@ -1,0 +1,15 @@
+# Section 239: Offences involving automated electronic system
+
+- **(1)** A person commits an offence who intentionally obstructs or hinders an automated electronic system doing an action under section 374(2).
+
+- **(2)** A person commits an offence who knowingly damages or impairs an automated electronic system.
+
+- **(3)** A person who commits an offence against this section is liable on conviction,—
+
+  - **(a)** for a body corporate, to a fine not exceeding $250,000:
+
+  - **(b)** for an individual, to—
+
+    - **(i)** imprisonment for a term not exceeding 3 months; and
+
+    - **(ii)** a fine not exceeding $50,000.
