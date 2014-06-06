@@ -1,0 +1,38 @@
+# Victims’ Rights Amendment Act 2014
+
+- Act 2014 No 35
+
+## Contents
+
+- [Section 1: Title](sections/0001-title.md)
+- [Section 2: Commencement](sections/0002-commencement.md)
+- [Section 3: Principal Act amended](sections/0003-principal-act-amended.md)
+- [Section 4: Interpretation](sections/0004-interpretation.md)
+- [Section 5: Treatment](sections/0005-treatment.md)
+- [Section 6: New section 9 substituted](sections/0006-new-section-9-substituted.md)
+- [Section 7: Information about programmes, remedies, and services](sections/0007-information-about-programmes-remedies-and-services.md)
+- [Section 8: Information about proceedings](sections/0008-information-about-proceedings.md)
+- [Section 9: Information may be given to victim's support person](sections/0009-information-may-be-given-to-victim-s-support-person.md)
+- [Section 10: Restriction on giving victim's precise address in evidence or information provided to court](sections/0010-restriction-on-giving-victim-s-precise-address-in-evidence-or-informat.md)
+- [Section 11: New sections 17AA and 17AB inserted](sections/0011-new-sections-17aa-and-17ab-inserted.md)
+- [Section 12: New section 17 substituted](sections/0012-new-section-17-substituted.md)
+- [Section 13: Procedure before ascertaining information from victim](sections/0013-procedure-before-ascertaining-information-from-victim.md)
+- [Section 14: Form and verification of information ascertained](sections/0014-form-and-verification-of-information-ascertained.md)
+- [Section 15: New sections 21AA to 22B substituted](sections/0015-new-sections-21aa-to-22b-substituted.md)
+- [Section 16: New headings and sections 29 to 32B substituted](sections/0016-new-headings-and-sections-29-to-32b-substituted.md)
+- [Section 17: New sections 33 to 33C substituted](sections/0017-new-sections-33-to-33c-substituted.md)
+- [Section 18: Notice of release on bail of accused or offender](sections/0018-notice-of-release-on-bail-of-accused-or-offender.md)
+- [Section 19: New sections 35 and 35A substituted](sections/0019-new-sections-35-and-35a-substituted.md)
+- [Section 20: New sections 36 and 36A substituted](sections/0020-new-sections-36-and-36a-substituted.md)
+- [Section 21: Notice of discharge, leave of absence, or escape or death of accused or offender who is compulsorily detained in hospital or facility](sections/0021-notice-of-discharge-leave-of-absence-or-escape-or-death-of-accused-or.md)
+- [Section 22: Notice of proposal to cancel or suspend liability for deportation](sections/0022-notice-of-proposal-to-cancel-or-suspend-liability-for-deportation.md)
+- [Section 23: Representative for notice](sections/0023-representative-for-notice.md)
+- [Section 24: Effect of appointment of representative](sections/0024-effect-of-appointment-of-representative.md)
+- [Section 25: Ways in which notice required may be given](sections/0025-ways-in-which-notice-required-may-be-given.md)
+- [Section 26: New section 47 substituted](sections/0026-new-section-47-substituted.md)
+- [Section 27: Complaints](sections/0027-complaints.md)
+- [Section 28: New section 50A inserted](sections/0028-new-section-50a-inserted.md)
+- [Section 29: Return of property held as evidence](sections/0029-return-of-property-held-as-evidence.md)
+- [Section 30: New heading and sections 51A to 51E inserted](sections/0030-new-heading-and-sections-51a-to-51e-inserted.md)
+- [Section 31: Consequential amendment to Official Information Act 1982](sections/0031-consequential-amendment-to-official-information-act-1982.md)
+- [Section 32: Schedule amended](sections/0032-schedule-amended.md)
