@@ -14,4 +14,4 @@ In this section and sections 11S to 11ZE, unless the context otherwise requires,
 
 ## History
 
-- Section 11R: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
+- Section 11R: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).

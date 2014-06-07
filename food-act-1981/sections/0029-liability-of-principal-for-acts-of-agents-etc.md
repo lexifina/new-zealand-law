@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 29(2)(a): substituted, on 1 July 1996, by section 20 of the Food Amendment Act 1996 (1996 No 41).
+- Section 29(2)(a): substituted, on 1 July 1996, by section 20 of the Food Amendment Act 1996 (1996 No 41).

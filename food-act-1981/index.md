@@ -26,37 +26,37 @@
 
 ### Part 1A: Exemptions from Food Hygiene Regulations 1974
 
-> Part 1A: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+> Part 1A: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
-> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
-> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
-> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
-> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
-> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
-> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
-> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
-> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
-> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
-> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
-> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
-> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
-> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
-> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
-> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
 
 *Purpose*
@@ -175,21 +175,21 @@
 
 ### Part 2A: Food standards
 
-> Part 2A: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
+> Part 2A: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
 
-> Heading: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
+> Heading: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
 
-> Heading: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
+> Heading: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
 
-> Heading: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
+> Heading: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
 
-> Heading: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
+> Heading: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
 
-> Heading: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
+> Heading: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
 
-> Heading: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
+> Heading: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
 
-> Heading: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
+> Heading: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
 
 
 *Purposes of this Part*
@@ -275,10 +275,10 @@
 ### Part 4: Miscellaneous provisions
 
 - [Section 36: Duty of officer to procure sample for analysis on request](sections/0036-duty-of-officer-to-procure-sample-for-analysis-on-request.md)
-- [Section 37: Statements by Director-General](sections/0037-statements-by-director-general.md)
+- [Section 37: Statements by Director-General](sections/0037-statements-by-director-general.md) *(repealed)*
 - [Section 38: Examination of Customs entries](sections/0038-examination-of-customs-entries.md)
 - [Section 39: Protection of persons acting under authority of Act](sections/0039-protection-of-persons-acting-under-authority-of-act.md)
-- [Section 40: Recall of food](sections/0040-recall-of-food.md)
+- [Section 40: Recall of food](sections/0040-recall-of-food.md) *(repealed)*
 - [Section 41: Records](sections/0041-records.md)
 - [Section 42: Regulations](sections/0042-regulations.md)
 - [Section 42A: Regulations for fees and charges](sections/0042a-regulations-for-fees-and-charges.md)

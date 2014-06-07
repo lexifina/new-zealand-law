@@ -1,5 +1,7 @@
 # Section 37: Statements by Director-General
 
-- **(1)** The Director-General may from time to time, for the purpose of protecting the public, publish statements relating to any food or appliance, or to any matter contained or implied in advertisements, either generally or in any particular advertisement or class or classes of advertisements, relating to any food or appliance.
+*[repealed]*
 
-- **(2)** Every statement published under this section shall be protected by qualified privilege.
+## History
+
+- Section 37: repealed, on 7 June 2014, by section 420(1) of the Food Act 2014 (2014 No 32).

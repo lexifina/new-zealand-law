@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 8(1): substituted, on 1 July 2002, by Schedule 1 of the Food Amendment Act 2002 (2002 No 26).
-- Section 8(1A): repealed, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 8(1): substituted, on 1 July 2002, by Schedule 1 of the Food Amendment Act 2002 (2002 No 26).
+- Section 8(1A): repealed, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).

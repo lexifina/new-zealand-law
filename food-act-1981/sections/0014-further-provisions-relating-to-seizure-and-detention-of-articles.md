@@ -34,7 +34,7 @@
 
 ## History
 
-- Section 14(3)(a): amended, on 1 July 1996, by section 12 of the Food Amendment Act 1996 (1996 No 41).
+- Section 14(3)(a): amended, on 1 July 1996, by section 12 of the Food Amendment Act 1996 (1996 No 41).
 - Section 14(4)(a): amended, on 1 October 2012, by section 253(4) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 14(4)(a): amended, on 1 July 2002, by Schedule 1 of the Food Amendment Act 2002 (2002 No 26).
-- Section 14(4)(aa): repealed, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 14(4)(a): amended, on 1 July 2002, by Schedule 1 of the Food Amendment Act 2002 (2002 No 26).
+- Section 14(4)(aa): repealed, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).

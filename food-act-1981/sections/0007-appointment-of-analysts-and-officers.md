@@ -18,8 +18,8 @@
 
 ## History
 
-- Section 7(1): amended, on 1 April 1988, pursuant to section 88(2) of the State Sector Act 1988 (1988 No 20).
-- Section 7(2): amended, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Section 7(2A): inserted, on 1 July 2002, by section 5 of the Food Amendment Act 2002 (2002 No 26).
-- Section 7(4): amended, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Section 7(5): amended, on 1 April 1988, pursuant to section 88(2) of the State Sector Act 1988 (1988 No 20).
+- Section 7(1): amended, on 1 April 1988, pursuant to section 88(2) of the State Sector Act 1988 (1988 No 20).
+- Section 7(2): amended, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 7(2A): inserted, on 1 July 2002, by section 5 of the Food Amendment Act 2002 (2002 No 26).
+- Section 7(4): amended, on 1 July 1993, by section 32 of the Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
+- Section 7(5): amended, on 1 April 1988, pursuant to section 88(2) of the State Sector Act 1988 (1988 No 20).

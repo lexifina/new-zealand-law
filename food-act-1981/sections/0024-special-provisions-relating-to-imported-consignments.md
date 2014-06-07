@@ -30,8 +30,8 @@
 
 ## History
 
-- Section 24(1)(b): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 24(1)(f): amended, on 1 July 1996, by section 16 of the Food Amendment Act 1996 (1996 No 41).
-- Section 24(1)(g): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 24(2): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 24(4): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 24(1)(b): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 24(1)(f): amended, on 1 July 1996, by section 16 of the Food Amendment Act 1996 (1996 No 41).
+- Section 24(1)(g): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 24(2): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 24(4): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 31(1): amended, on 1 July 1996, by section 22(1) of the Food Amendment Act 1996 (1996 No 41).
-- Section 31(3): amended, on 1 July 1996, by section 22(2) of the Food Amendment Act 1996 (1996 No 41).
+- Section 31(1): amended, on 1 July 1996, by section 22(1) of the Food Amendment Act 1996 (1996 No 41).
+- Section 31(3): amended, on 1 July 1996, by section 22(2) of the Food Amendment Act 1996 (1996 No 41).

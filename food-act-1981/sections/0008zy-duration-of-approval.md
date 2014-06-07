@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 8ZY: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+- Section 8ZY: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).

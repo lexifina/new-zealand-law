@@ -4,4 +4,4 @@ On any appeal under section 8V, the Director-General may make an order for the p
 
 ## History
 
-- Section 8Z: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+- Section 8Z: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).

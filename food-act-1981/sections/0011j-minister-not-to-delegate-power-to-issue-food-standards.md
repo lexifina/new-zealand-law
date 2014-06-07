@@ -4,4 +4,4 @@ Notwithstanding anything in section 28 of the State Sector Act 1988, the Ministe
 
 ## History
 
-- Section 11J: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
+- Section 11J: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).

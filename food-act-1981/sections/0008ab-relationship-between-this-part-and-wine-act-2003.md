@@ -10,4 +10,4 @@ The following persons are exempt from the requirements of the Food Hygiene Regul
 
 ## History
 
-- Section 8AB: inserted, on 1 January 2004, by section 125 of the Wine Act 2003 (2003 No 114).
+- Section 8AB: inserted, on 1 January 2004, by section 125 of the Wine Act 2003 (2003 No 114).

@@ -12,4 +12,4 @@ Except as provided in section 11W or section 11Y or section 11ZA, during the tr
 
 ## History
 
-- Section 11S: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).
+- Section 11S: inserted, on 1 July 1996, by section 9 of the Food Amendment Act 1996 (1996 No 41).

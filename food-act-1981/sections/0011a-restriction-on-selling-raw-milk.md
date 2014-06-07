@@ -30,7 +30,7 @@
 
 ## History
 
-- Section 11A: inserted, on 1 April 1988, by section 27(1) of the Milk Act 1988 (1988 No 13).
+- Section 11A: inserted, on 1 April 1988, by section 27(1) of the Milk Act 1988 (1988 No 13).
 - Section 11A(1): amended, on 1 June 2005, by section 10(2) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
 - Section 11A(3): substituted, on 1 June 2005, by section 10(3) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
-- Section 11A(4): added, on 1 June 2005, by section 10(3) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Section 11A(4): added, on 1 June 2005, by section 10(3) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).

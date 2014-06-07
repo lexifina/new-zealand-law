@@ -60,7 +60,7 @@
 
 ## History
 
-- Section 12(2)(g): amended, on 1 July 1996, by section 10 of the Food Amendment Act 1996 (1996 No 41).
-- Section 12(2)(j): amended, on 1 July 1996, by section 10 of the Food Amendment Act 1996 (1996 No 41).
+- Section 12(2)(g): amended, on 1 July 1996, by section 10 of the Food Amendment Act 1996 (1996 No 41).
+- Section 12(2)(j): amended, on 1 July 1996, by section 10 of the Food Amendment Act 1996 (1996 No 41).
 - Section 12(2A): inserted, on 1 October 2012, by section 253(2) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 12(4): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 12(4): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).

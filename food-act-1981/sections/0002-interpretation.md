@@ -130,23 +130,23 @@ and **labelled** has a corresponding meaning
 
 ## History
 
-- Section 2 *appliance*: amended, on 18 June 2002, by section 15 of the Food Amendment Act 2002 (2002 No 26).
-- Section 2 *approved auditor*: inserted, on 1 July 1997, by section 2 of the Food Amendment Act (No 2) 1996 (1996 No 97).
-- Section 2 *Australia - New Zealand Joint Food Standards Agreement*: inserted, on 1 July 1996, by section 2 of the Food Amendment Act 1996 (1996 No 41).
-- Section 2 *Customs* or *the Customs*: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2 *designated officer*: inserted, on 1 July 2002, by section 4(1) of the Food Amendment Act 2002 (2002 No 26).
-- Section 2 *Director*: substituted, on 23 March 1987, by section 6 of the Health Amendment Act 1987 (1987 No 10).
-- Section 2 *Director-General*: substituted, on 1 July 2002, by section 4(1) of the Food Amendment Act 2002 (2002 No 26).
-- Section 2 *district*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2 *enforcement authority*: inserted, on 1 July 1997, by section 2 of the Food Amendment Act (No 2) 1996 (1996 No 97).
-- Section 2 *exemption*: inserted, on 1 July 1997, by section 2 of the Food Amendment Act (No 2) 1996 (1996 No 97).
-- Section 2 *food safety programme*: inserted, on 1 July 1996, by section 2 of the Food Amendment Act 1996 (1996 No 41).
-- Section 2 *food standard*: inserted, on 1 July 1996, by section 2 of the Food Amendment Act 1996 (1996 No 41).
-- Section 2 *guideline*: inserted, on 1 July 1997, by section 2 of the Food Amendment Act (No 2) 1996 (1996 No 97).
-- Section 2 *importer*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2 *local authority inspector*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2 *Minister*: substituted, on 1 July 2002, by section 4(1) of the Food Amendment Act 2002 (2002 No 26).
-- Section 2 *Ministry*: inserted, on 1 July 2002, by section 4(1) of the Food Amendment Act 2002 (2002 No 26).
-- Section 2 *officer*: substituted, on 1 July 2002, by section 4(1) of the Food Amendment Act 2002 (2002 No 26).
-- Section 2 *port*: substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *appliance*: amended, on 18 June 2002, by section 15 of the Food Amendment Act 2002 (2002 No 26).
+- Section 2 *approved auditor*: inserted, on 1 July 1997, by section 2 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+- Section 2 *Australia - New Zealand Joint Food Standards Agreement*: inserted, on 1 July 1996, by section 2 of the Food Amendment Act 1996 (1996 No 41).
+- Section 2 *Customs* or *the Customs*: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2 *designated officer*: inserted, on 1 July 2002, by section 4(1) of the Food Amendment Act 2002 (2002 No 26).
+- Section 2 *Director*: substituted, on 23 March 1987, by section 6 of the Health Amendment Act 1987 (1987 No 10).
+- Section 2 *Director-General*: substituted, on 1 July 2002, by section 4(1) of the Food Amendment Act 2002 (2002 No 26).
+- Section 2 *district*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *enforcement authority*: inserted, on 1 July 1997, by section 2 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+- Section 2 *exemption*: inserted, on 1 July 1997, by section 2 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+- Section 2 *food safety programme*: inserted, on 1 July 1996, by section 2 of the Food Amendment Act 1996 (1996 No 41).
+- Section 2 *food standard*: inserted, on 1 July 1996, by section 2 of the Food Amendment Act 1996 (1996 No 41).
+- Section 2 *guideline*: inserted, on 1 July 1997, by section 2 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+- Section 2 *importer*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2 *local authority inspector*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *Minister*: substituted, on 1 July 2002, by section 4(1) of the Food Amendment Act 2002 (2002 No 26).
+- Section 2 *Ministry*: inserted, on 1 July 2002, by section 4(1) of the Food Amendment Act 2002 (2002 No 26).
+- Section 2 *officer*: substituted, on 1 July 2002, by section 4(1) of the Food Amendment Act 2002 (2002 No 26).
+- Section 2 *port*: substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

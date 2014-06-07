@@ -5,5 +5,5 @@ Every person who commits any offence against this Act for which no penalty is pr
 ## History
 
 - Section 28: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 28: amended, on 1 July 1996, by section 19(a) of the Food Amendment Act 1996 (1996 No 41).
-- Section 28: amended, on 1 July 1996, by section 19(b) of the Food Amendment Act 1996 (1996 No 41).
+- Section 28: amended, on 1 July 1996, by section 19(a) of the Food Amendment Act 1996 (1996 No 41).
+- Section 28: amended, on 1 July 1996, by section 19(b) of the Food Amendment Act 1996 (1996 No 41).

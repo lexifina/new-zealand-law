@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 15A: inserted, on 1 July 1996, by section 13 of the Food Amendment Act 1996 (1996 No 41).
+- Section 15A: inserted, on 1 July 1996, by section 13 of the Food Amendment Act 1996 (1996 No 41).
 - Section 15A(1): amended, on 1 October 2012, by section 253(5) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 15A(2): inserted, on 1 October 2012, by section 253(6) of the Search and Surveillance Act 2012 (2012 No 24).

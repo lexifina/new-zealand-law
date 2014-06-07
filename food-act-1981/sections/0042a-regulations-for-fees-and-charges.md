@@ -50,7 +50,7 @@
 
 ## History
 
-- Section 42A: inserted, on 1 July 1996, by section 26 of the Food Amendment Act 1996 (1996 No 41).
-- Section 42A(1): substituted, on 1 July 2002, by section 6 of the Food Amendment Act 2002 (2002 No 26).
-- Section 42A(1A): inserted, on 1 July 2002, by section 6 of the Food Amendment Act 2002 (2002 No 26).
-- Section 42A(1B): inserted, on 1 July 2002, by section 6 of the Food Amendment Act 2002 (2002 No 26).
+- Section 42A: inserted, on 1 July 1996, by section 26 of the Food Amendment Act 1996 (1996 No 41).
+- Section 42A(1): substituted, on 1 July 2002, by section 6 of the Food Amendment Act 2002 (2002 No 26).
+- Section 42A(1A): inserted, on 1 July 2002, by section 6 of the Food Amendment Act 2002 (2002 No 26).
+- Section 42A(1B): inserted, on 1 July 2002, by section 6 of the Food Amendment Act 2002 (2002 No 26).

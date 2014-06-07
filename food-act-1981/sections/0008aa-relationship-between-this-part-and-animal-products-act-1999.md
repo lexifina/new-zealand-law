@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 8AA: inserted, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
-- Section 8AA(1)(ba): inserted, on 1 June 2005, by section 10(1) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Section 8AA: inserted, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
+- Section 8AA(1)(ba): inserted, on 1 June 2005, by section 10(1) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
