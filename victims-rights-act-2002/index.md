@@ -112,6 +112,8 @@
 
 ### Part 4: Miscellaneous provisions
 
+> Heading: inserted, on 7 June 2014, by section 30 of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
 
 *Complaints and other ways in which rights may be enforced*
 
@@ -121,6 +123,14 @@
 *Return of property held as evidence*
 
 - [Section 51: Return of property held as evidence](sections/0051-return-of-property-held-as-evidence.md)
+
+*Code for victims*
+
+- [Section 51A: Interpretation](sections/0051a-interpretation.md)
+- [Section 51B: Secretary to prepare code](sections/0051b-secretary-to-prepare-code.md)
+- [Section 51C: Code to be approved by Minister](sections/0051c-code-to-be-approved-by-minister.md)
+- [Section 51D: Publication of code](sections/0051d-publication-of-code.md)
+- [Section 51E: Amendment to code](sections/0051e-amendment-to-code.md)
 
 *Director-General of Health may delegate duties under Act*
 
