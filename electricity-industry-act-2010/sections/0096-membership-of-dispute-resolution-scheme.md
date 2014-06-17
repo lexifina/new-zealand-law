@@ -14,7 +14,7 @@
 
     - **(ii)** gives reasons for the exemption.
 
-- **(4)** The Minister of Consumer Affairs may grant an individual exemption to a person only if he or she is satisfied that membership of the dispute resolution scheme by the person is not necessary in order to meet the purpose of the dispute resolution scheme because complaints are unlikely to be made against the person or because complaints should be made in another forum.
+- **(4)** The Minister of Consumer Affairs may grant an individual exemption to a person only if he or she is satisfied that membership of the dispute resolution scheme by the person is not necessary in order to meet the purpose of the dispute resolution scheme because complaints are unlikely to be made against the person or because complaints should be made in another forum, and the person is unlikely to be involved in indemnity disputes.
 
 - **(5)** The Minister of Consumer Affairs may amend or revoke an individual exemption, by issuing a notice in the *Gazette* that identifies the exempt participant and gives reasons for the amendment or revocation, but only if the Minister—
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 96(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 96(4): amended, on 17 June 2014, by section 16 of the Consumer Guarantees Amendment Act 2013 (2013 No 144).

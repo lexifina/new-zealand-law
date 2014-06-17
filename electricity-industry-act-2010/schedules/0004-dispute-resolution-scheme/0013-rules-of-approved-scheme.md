@@ -1,6 +1,6 @@
 # Clause 13: Rules of approved scheme
 
-- **(1)** The rules of the approved scheme must provide for, or set out, the following:
+- **(1)** The rules of the approved scheme must provide for, or set out, with respect only to its function of dealing with complaints made under section 95 of this Act or section 43E of the Gas Act 1992, the following:
 
   - **(a)** that any person (including consumers, potential consumers, and owners and occupiers of land, but excluding members of the scheme) may make complaints for resolution by the scheme:
 
@@ -28,4 +28,11 @@
 
   - **(m)** how the provider will promote knowledge about, and accessibility to, the scheme to persons entitled to make a complaint.
 
+- **(1A)** The rules of the approved scheme must provide for, or set out, rules and procedures for dealing with indemnity disputes.
+
 - **(2)** The responsible person of the approved scheme must publicise the rules.
+
+## History
+
+- Schedule 4 clause 13(1): amended, on 17 June 2014, by section 16 of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Schedule 4 clause 13(1A): inserted, on 17 June 2014, by section 16 of the Consumer Guarantees Amendment Act 2013 (2013 No 144).

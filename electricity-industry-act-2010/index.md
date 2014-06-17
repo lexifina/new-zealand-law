@@ -198,6 +198,7 @@
 #### Subpart 1: Dispute resolution
 
 - [Section 95: Complaints about Transpower, distributors, and retailers](sections/0095-complaints-about-transpower-distributors-and-retailers.md)
+- [Section 95A: Indemnity disputes](sections/0095a-indemnity-disputes.md)
 - [Section 96: Membership of dispute resolution scheme](sections/0096-membership-of-dispute-resolution-scheme.md)
 - [Section 97: Compliance with rules and binding settlements](sections/0097-compliance-with-rules-and-binding-settlements.md)
 - [Section 98: Offence to fail to comply with District Court order](sections/0098-offence-to-fail-to-comply-with-district-court-order.md)

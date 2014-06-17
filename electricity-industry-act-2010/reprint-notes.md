@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Consumer Guarantees Amendment Act 2013 (2013 No 144): section 16
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): clause 4

@@ -20,6 +20,8 @@
 
   - **(c)** the scheme is no longer an integrated scheme for the resolution of complaints in both the electricity and gas industries:
 
+  - **(ca)** the scheme is not, or is no longer, capable of resolving indemnity disputes:
+
   - **(d)** there has been a failure to comply with the rules of the scheme:
 
   - **(e)** the provider has not publicised the rules as required by clause 13(2):
@@ -41,3 +43,7 @@
   - **(a)** notify all members of the Minister's intention to withdraw the scheme's approval; or
 
   - **(b)** provide the Minister with a list of the names and business addresses of current members so that the Minister can, if the Minister wishes, notify all members of the Minister's intention to withdraw the scheme's approval.
+
+## History
+
+- Schedule 4 clause 9(3)(ca): inserted, on 17 June 2014, by section 16 of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
