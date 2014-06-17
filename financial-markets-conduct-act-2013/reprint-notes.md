@@ -19,7 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51): clause 2(1)
+Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51): clause 2
 
 Non-bank Deposit Takers Act 2013 (2013 No 104): section 102
 
