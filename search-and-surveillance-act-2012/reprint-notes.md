@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Road User Charges Amendment Act 2014 (2014 No 23): section 16
 
+Fair Trading Amendment Act 2013 (2013 No 143): section 41(2)
+
 Non-bank Deposit Takers Act 2013 (2013 No 104): section 92(2)
 
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): section 123

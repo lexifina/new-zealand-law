@@ -67,7 +67,9 @@
 | Electricity Industry Act 2010 |  | 47(1) |  | Employee of Authority may obtain and execute warrant to search any place for purpose of ascertaining whether industry participant is in breach of Act, regulations, or Code |  | All (except sections 118 and 119) |
 | Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 |  | 141(1) and (2) |  | Enforcement officer may enter and inspect a place, vehicle, vessel, or structure to determine whether Act, regulations, marine consent, abatement notice, or enforcement order are being complied with |  | All (except subparts 2 and 8 and sections 118 and 119) |
 | Extradition Act 1999 |  | 83(2) |  | Issuing officer may issue search warrant to constable to search for evidence of extradition offence |  | All (except subpart 6) |
-| Fair Trading Act 1986 |  | 47(2) |  | Authorised employee of Commerce Commission may obtain and execute search warrant to investigate breaches of Fair Trading Act 1986 |  | All (except sections 118 and 119) |
+| Fair Trading Act 1986 |  | 33C |  | Product safety officers may obtain and execute search warrant for purposes associated with unsafe goods |  | All (except sections 118 and 119) |
+|  |  | 47(2) |  | Authorised employee may obtain and execute search warrant to investigate breaches of Fair Trading Act 1986 |  | All (except sections 118 and 119) |
+|  |  | 47L |  | Authorised employee may obtain and execute search warrant to monitor and enforce compliance with certain standards and notices |  | All (except sections 118 and 119) |
 | Films, Videos, and Publications Classification Act 1993 |  | 109 |  | Constable or inspector may obtain and execute search warrant to search for evidence of offences against Films, Videos, and Publications Classification Act 1993 (other than against sections 126 and 131A) |  | All (except sections 118 and 119) |
 |  |  | 109A(1) and 109B |  | Constable or inspector may obtain and execute search warrant to search for evidence of offences against section 126 or 131A of Films, Videos, and Publications Classification Act 1993 |  | All (except sections 118 and 119) |
 | Financial Markets Authority Act 2011 |  | 29(1) and (3) |  | Specified person may enter and search place, vehicle, or other thing by consent or with warrant to ascertain if person is contravening financial markets legislation |  | All (except sections 118 and 119) |
@@ -173,6 +175,8 @@
 |  |  | 63(1)(a) and (b) |  | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under section 62 of Wine Act 2003 |  | All (except subparts 2, 3, and 8 and sections 118 and 119) |
 |  |  | 65(1) |  | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under Wine Act 2003 has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence |  | All (except sections 118 and 119) |
 |  |  | 68 |  | Property seized under search warrant issued under section 65 of Wine Act 2003 may be disposed of |  | Subparts 1, 5, 6, 7, 9, and 10 |
+
+> Schedule: amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 
 > Schedule: amended, on 1 May 2014, by section 92(2) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 
