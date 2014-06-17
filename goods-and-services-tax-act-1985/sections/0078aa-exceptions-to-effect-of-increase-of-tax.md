@@ -44,7 +44,7 @@
 
 - **(5)** Each successive supply under the agreement that is deemed to take place on or after the rate change day is charged with tax at the original rate.
 
-- **(6)** Despite section 5(5), subsection (7) applies to a supply of goods under an agreement that is a layby sale to which the Layby Sales Act 1971 applies if—
+- **(6)** Despite section 5(5), subsection (7) applies to a supply of goods under an agreement that is a layby sale to which subpart 1 of Part 4A of the Fair Trading Act 1986 applies if—
 
   - **(a)** the agreement is made before the day on which the increase in the rate of tax is announced; and
 
@@ -120,4 +120,5 @@
 
 - Section 78AA: inserted, on 7 September 2010, by section 193 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 78AA(5): amended (with effect on 7 September 2010), on 21 December 2010, by section 23(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 78AA(6): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 78AA(12): amended (with effect on 7 September 2010), on 21 December 2010, by section 23(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

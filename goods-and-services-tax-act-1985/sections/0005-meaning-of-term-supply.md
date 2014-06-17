@@ -18,21 +18,21 @@
 
   - **(b)** any services that would be performed in New Zealand as part of the taxable activity carried on by the person at the time the person ceases to be registered are treated as performed by the person in the course of the taxable activity at a time immediately before the person ceases to be registered.
 
-- **(4)** For the purposes of this Act, a credit agreement to which the Door to Door Sales Act 1967 applies shall not constitute a supply of goods and services unless the purchaser has failed to exercise the right under section 7 of that Act to cancel the agreement within the period made available to the purchaser by that section.
+- **(4)** For the purposes of this Act, a credit agreement to which subpart 2 of Part 4A of the Fair Trading Act 1986 applies shall not constitute a supply of goods and services unless the purchaser has failed to exercise the right under section 36M of that Act to cancel the agreement within the period made available to the purchaser by that section.
 
-- **(5)** For the purposes of this Act, any contract that is a layby sale to which the Layby Sales Act 1971 applies shall not constitute a supply of goods and services unless the goods which are the subject of the contract are delivered to the buyer and the property therein is transferred to the buyer:
+- **(5)** For the purposes of this Act, any contract that is a layby sale to which subpart 1 of Part 4A of the Fair Trading Act 1986 applies shall not constitute a supply of goods and services unless the goods which are the subject of the contract are delivered to the buyer and the property therein is transferred to the buyer:
 
   provided that a supply of services shall, in respect of any such contract, be deemed to have taken place where—
 
-  - **(a)** a layby sale is cancelled pursuant to the Layby Sales Act 1971; and
+  - **(a)** a layby sale is cancelled pursuant to section 36F or 36G of the Fair Trading Act 1986; and
 
   - **(b)** the seller either—
 
-    - **(i)** retains any amount paid to the seller to recoup that seller's selling costs in respect of the layby sale; or
+    - **(i)** retains any amount paid to the seller to recoup that seller's cancellation charge in respect of the layby sale; or
 
     - **(ii)** recovers any amount (including, or in addition to, the amount referred to in subparagraph (i)) from the buyer,—
 
-    pursuant to section 9(1)(b) of the Layby Sales Act 1971.
+    pursuant to section 36H(b) and (c) of the Fair Trading Act 1986.
 
 - **(6)** For the purposes of this Act, every public authority is deemed to supply goods and services where, within the meaning of the Public Finance Act 1989, any amount is brought to charge by the public authority as revenue from the Crown for the supply of outputs.
 
@@ -247,8 +247,13 @@
 - Section 5(3): amended (with effect on 3 December 1985), on 22 June 1987 (applying to supplies made on or after 3 December 1985), by section 3(3) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
 - Section 5(3A): repealed, on 10 October 2000 (applying on 10 October 2000), by section 86(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(3B): inserted, on 1 April 2014, by section 121(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 5(4): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 5(5): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 5(5)(a): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 5(5)(b): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 5(5)(b)(i): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 5(6): substituted, on 10 April 1995, by section 3(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(6AA): inserted, on 1 January 2013, by section 103 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 5(6AA): inserted, on 1 January 2013, by section 103 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 5(6A): substituted, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(6AB): inserted (with effect on 1 October 1986), on 21 June 2005, by section 155 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 5(6AC): inserted (with effect on 1 July 2009), on 8 December 2009, by section 147 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -16,11 +16,11 @@
 
     provided that this paragraph shall not apply in any case where an invoice is issued, or any payment is made, in respect of that supply, on or before the last day for furnishing the return in relation to the taxable period during which, but for this proviso, that supply would have been made:
 
-  - **(b)** where that supply is a supply to which section 5(4) refers, on the day after the last day of the period during which the recipient may exercise the right under section 7 of the Door to Door Sales Act 1967 to cancel the agreement:
+  - **(b)** where that supply is a supply to which section 5(4) refers, on the day after the last day of the period during which the recipient may exercise the right under section 36M of the Fair Trading Act 1986 to cancel the agreement:
 
   - **(c)** where that supply is a supply to which section 5(5) refers, at the time at which the property in the goods is transferred to the recipient:
 
-    provided that in any case in which a supply of services is deemed to take place pursuant to the proviso to that subsection, that supply of services shall be deemed to take place at the time that the layby sale is cancelled pursuant to the Layby Sales Act 1971:
+    provided that in any case in which a supply of services is deemed to take place pursuant to the proviso to that subsection, that supply of services shall be deemed to take place at the time that the layby sale is cancelled pursuant to section 36F or 36G of the Fair Trading Act 1986:
 
   - **(d)** where that supply is deemed to be made pursuant to section 5(8), when and to the extent that the amount of the money is dealt with as specified in that section:
 
@@ -91,6 +91,8 @@
 - Section 9(2)(a): amended, on 3 April 2006, by section 286 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 9(2)(a)(iii): amended, on 1 January 2005, by section 147 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 9(2)(a)(iv): added, on 1 January 2005, by section 147 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 9(2)(b): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 9(2)(c) proviso: amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 9(2)(d): substituted (with effect on 3 December 1985), on 8 August 1986, by section 7(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 9(2)(e): replaced, on 17 July 2013, by section 122 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 9(2)(g): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).

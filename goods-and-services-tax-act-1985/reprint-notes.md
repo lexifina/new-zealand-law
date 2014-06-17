@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Fair Trading Amendment Act 2013 (2013 No 143): section 41(2)
+
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): section 66
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): sections 120–146
@@ -27,7 +29,7 @@ Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (20
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
-Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89): section 103
+Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89): section 103
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88):
 Part 4
