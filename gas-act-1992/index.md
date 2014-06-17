@@ -109,6 +109,7 @@
 *Dispute resolution*
 
 - [Section 43E: Access to dispute resolution scheme](sections/0043e-access-to-dispute-resolution-scheme.md)
+- [Section 43EAA: Indemnity disputes](sections/0043eaa-indemnity-disputes.md)
 - [Section 43EA: Membership of dispute resolution scheme](sections/0043ea-membership-of-dispute-resolution-scheme.md)
 - [Section 43EB: Compliance with rules and binding settlements](sections/0043eb-compliance-with-rules-and-binding-settlements.md)
 - [Section 43EC: Offence to fail to comply with District Court order](sections/0043ec-offence-to-fail-to-comply-with-district-court-order.md)

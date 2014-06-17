@@ -36,7 +36,7 @@
 
 ### Dispute resolution procedures
 
-  - **(i)** providing procedures for resolving disputes between industry participants:
+  - **(i)** providing procedures for resolving disputes between industry participants, other than indemnity disputes (as defined in section 43EAA):
 
   - **(j)** providing for the operation and facilitation of those dispute resolution procedures by a person, and the powers and procedures of that person:
 
@@ -53,4 +53,5 @@
 - Section 43G: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
 - Section 43G(2)(a): repealed, on 12 December 2012, by section 9(1) of the Gas Amendment Act 2012 (2012 No 103).
 - Section 43G(2)(c): substituted, on 20 September 2007, by section 4 of the Gas Amendment Act 2007 (2007 No 60).
+- Section 43G(2)(i): amended, on 17 June 2014, by section 16 of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
 - Section 43G(2)(k): amended, on 12 December 2012, by section 9(2) of the Gas Amendment Act 2012 (2012 No 103).

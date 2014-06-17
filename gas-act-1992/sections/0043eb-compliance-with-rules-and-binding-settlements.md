@@ -2,11 +2,13 @@
 
 - **(1)** Members of the dispute resolution scheme must comply with the rules of the scheme.
 
-- **(2)** On the application of the person responsible for the dispute resolution scheme, the District Court may require a member of the scheme to do either or both of the following:
+- **(2)** On the application of the person responsible for the dispute resolution scheme, the District Court may require a member of the scheme to do any of the following:
 
   - **(a)** comply with the rules of the scheme:
 
-  - **(b)** comply with a binding settlement determined by the scheme in response to a complaint.
+  - **(b)** comply with a binding settlement determined by the scheme in response to a complaint:
+
+  - **(c)** comply with a binding settlement determined by the scheme in an indemnity dispute.
 
 - **(3)** If a District Court is satisfied that the terms of a binding settlement are manifestly unreasonable, the court’s order under subsection (2)(b) may modify the terms of the binding settlement, provided that the modification results in a binding settlement that could have been made under the dispute resolution scheme.
 
@@ -17,4 +19,6 @@
 ## History
 
 - Section 43EB: inserted, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
+- Section 43EB(2): amended, on 17 June 2014, by section 16 of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 43EB(2)(c): inserted, on 17 June 2014, by section 16 of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
 - Section 43EB(5): inserted, on 12 December 2012, by section 6 of the Gas Amendment Act 2012 (2012 No 103).
