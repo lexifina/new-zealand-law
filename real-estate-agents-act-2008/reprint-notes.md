@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Fair Trading Amendment Act 2013 (2013 No 143): section 41(2)
+
 Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): section 23
 
 Auctioneers Act 2013 (2013 No 148): section 28(3)

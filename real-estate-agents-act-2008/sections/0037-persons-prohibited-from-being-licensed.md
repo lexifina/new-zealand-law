@@ -4,7 +4,7 @@
 
   - **(a)** a person who has been convicted, whether in New Zealand or another country, of a crime involving dishonesty (or of a crime that, if committed in New Zealand, would be a crime involving dishonesty) within the 10 years preceding the application for a licence:
 
-  - **(b)** a person who has been convicted of an offence under sections 14, 17 to 22, or 24 of the Fair Trading Act 1986, within the 5 years preceding the application for a licence:
+  - **(b)** a person who has been convicted of an offence under sections 12A, 14, 17 to 22, or 24 of the Fair Trading Act 1986, within the 5 years preceding the application for a licence:
 
   - **(c)** a person whose licence or certificate of approval has been cancelled within the preceding 5 years or whose licence is suspended at the time of application under the Real Estate Agents Act 1976:
 
@@ -28,4 +28,5 @@
 
 ## History
 
+- Section 37(1)(b): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 37(1)(d): replaced, on 12 December 2012, by section 4 of the Real Estate Agents Amendment Act 2012 (2012 No 112).
