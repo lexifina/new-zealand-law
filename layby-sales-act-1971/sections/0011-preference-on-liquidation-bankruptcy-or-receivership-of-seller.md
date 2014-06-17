@@ -24,8 +24,8 @@
 - Section 11(1): amended, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 11(1): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 11(1A): inserted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
-- Section 11(1A)(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 11(1A)(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 11(2): replaced, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 11(1A)(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 11(1A)(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 11(2): replaced, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 11(4): inserted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 11(5): inserted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).

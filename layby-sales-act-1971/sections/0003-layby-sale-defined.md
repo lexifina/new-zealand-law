@@ -1,6 +1,6 @@
 # Section 3: Layby sale defined
 
-- **(1)** For the purposes of this Act a *layby sale* is a contract of sale of goods at retail under terms, express or implied, which provide that—
+- **(1)** For the purposes of this Act a layby sale is a contract of sale of goods at retail under terms, express or implied, which provide that—
 
   - **(a)** the goods are not to be delivered to the buyer until the purchase price or a specified part or proportion thereof is paid, whether or not any charge is expressed to be payable for storage or delivery of the goods; and
 
