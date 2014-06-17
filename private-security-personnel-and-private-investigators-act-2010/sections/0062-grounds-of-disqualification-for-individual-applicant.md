@@ -18,7 +18,7 @@ The grounds of disqualification for an individual applicant for a licence, or an
 
   - **(ii)** offence under any of sections 216H to 216J of the Crimes Act 1961; or
 
-  - **(iii)** offence under section 10, 11, 13, 16, 19, 21, 24, 47F, or 47J of the Fair Trading Act 1986; or
+  - **(iii)** offence under section 10, 11, 12A, 13, 16, 19, 21, 24, 47F, or 47J of the Fair Trading Act 1986; or
 
   - **(iv)** offence under section 8 or 25 of the Harassment Act 1997; or
 
@@ -37,3 +37,7 @@ The grounds of disqualification for an individual applicant for a licence, or an
 - **(i)** does not meet the requirements prescribed in regulations made under section 114(1)(h); or
 
 - **(j)** in the case of an applicant for a licence, has not, within the preceding 5 years, had 12 months' relevant experience as a licensee or responsible employee in the class or classes of private security business to which the application relates.
+
+## History
+
+- Section 62(f)(iii): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).

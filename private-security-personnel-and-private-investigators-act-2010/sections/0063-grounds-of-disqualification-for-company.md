@@ -4,7 +4,7 @@
 
   - **(a)** the company has, within the preceding 7 years, been convicted of any—
 
-    - **(i)** offence under section 10, 11, 12, 16, 19, 21, 24, 47F, or 47J of the Fair Trading Act 1986; or
+    - **(i)** offence under section 10, 11, 12, 12A, 16, 19, 21, 24, 47F, or 47J of the Fair Trading Act 1986; or
 
     - **(ii)** offence of dishonesty; or
 
@@ -23,3 +23,7 @@
   - **(f)** every officer of the company is disqualified under section 62(i) and (j).
 
 - **(2)** For the purposes of subsection (1)(e) and (f), section 62 must be read as if the officer were the applicant for the licence.
+
+## History
+
+- Section 63(1)(a)(i): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
