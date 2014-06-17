@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Electronic Transactions (Contract Formation) Amendment Act 2014
 
+Fair Trading Amendment Act 2013 (2013 No 143): section 41(2)
+
 Immigration Act 2009 (2009 No 51): section 406(1)
 
 Electronic Transactions (Amendments to Schedule) Order 2008

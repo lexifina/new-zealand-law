@@ -42,10 +42,6 @@ Sections 8, 9, 17, 20, 21, 29(2)(a), 33, and 38
 
 Section 25F(4)
 
-### Door to Door Sales Act 1967 (1967 No 126)
-
-Section 6(1)
-
 ### Fisheries Act 1996 (1996 No 88)
 
 Part 8
@@ -73,6 +69,8 @@ Section 12
 > Schedule Part 2 Dental Act 1988: repealed, on 6 June 2008, by clause 4(1)(a) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
 > Schedule Part 2 Dieticians Act 1950: repealed, on 6 June 2008, by clause 4(1)(b) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 2 Door to Door Sales Act 1967 : repealed, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 
 > Schedule Part 2 Health Act 1956: repealed, on 6 June 2008, by clause 4(1)(c) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 

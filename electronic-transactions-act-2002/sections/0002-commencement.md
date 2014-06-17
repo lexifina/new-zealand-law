@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 2(1): Electronic Transactions Act 2002 (except sections 14(3) and 36) brought into force, on 21 November 2003, by the Electronic Transactions Act Commencement Order 2003 (SR 2003/289).
+- Section 2(1): this Act (except sections 14(3) and 36) brought into force, on 21 November 2003, by the Electronic Transactions Act Commencement Order 2003 (SR 2003/289).
