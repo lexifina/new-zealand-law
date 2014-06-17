@@ -4,4 +4,4 @@ Every bill of lading in the hands of the shipper or of a consignee or endorsee f
 
 ## History
 
-- Section 15 was amended by section 2 Mercantile Law Amendment Act 1922 (1922 No 25) by inserting the words of the shipper or. *See* also section 3 of that Act.
+- Section 15: amended, on 16 October 1922, by section 2 of the Mercantile Law Amendment Act 1922 (1922 No 25).

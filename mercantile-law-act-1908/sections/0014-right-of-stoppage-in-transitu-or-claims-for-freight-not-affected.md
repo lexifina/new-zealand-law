@@ -1,3 +1,3 @@
 # Section 14: Right of stoppage *in transitu*, or claims for freight, not affected
 
-Nothing herein shall prejudice or affect any right of stoppage *in transitu*, or any right to claim freight against the original shipper or owner, or any liability of the consignee or endorsee by reason or in consequence of his being such consignee or endorsee or of his receipt of the goods by reason or in consequence of such consignment or endorsement.
+Nothing herein shall prejudice or affect any right of stoppage *in transitu*, or any right to claim freight against the original shipper or owner, or any liability of the consignee or endorsee by reason or in consequence of his or her being such consignee or endorsee, or of his or her receipt of the goods by reason or in consequence of such consignment or endorsement.

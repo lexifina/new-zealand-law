@@ -4,7 +4,7 @@
 
 ## Contents
 
-- [Section 1: Short Title, etc](sections/0001-short-title-etc.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
 
 ### Part 1: Mercantile agents
 
@@ -24,7 +24,7 @@
 
 - [Section 10: Mode of transferring documents](sections/0010-mode-of-transferring-documents.md)
 - [Section 11: Saving of rights of true owner](sections/0011-saving-of-rights-of-true-owner.md)
-- [Section 12: Saving for common law powers of mercantile agent](sections/0012-saving-for-common-law-powers-of-mercantile-agent.md)
+- [Section 12: Saving for common-law powers of mercantile agent](sections/0012-saving-for-common-law-powers-of-mercantile-agent.md)
 
 ### Part 2: Bills of lading
 
@@ -38,18 +38,20 @@
 
 ### Part 3: Carriers
 
-- [Section 17](sections/0017.md) *(repealed)*
-- [Section 18](sections/0018.md) *(repealed)*
-- [Section 19](sections/0019.md) *(repealed)*
-- [Section 20](sections/0020.md) *(repealed)*
+> Part 3: repealed, on 2 December 1948, by section 11 of the Carriers Act 1948 (1948 No 66).
+
+- [Section 17: Carriers liable for neglect or default in carriage of goods, notwithstanding notice to contrary](sections/0017-carriers-liable-for-neglect-or-default-in-carriage-of-goods-notwithsta.md) *(repealed)*
+- [Section 18: Exception of conditions for carrying adjudged by a court or Judge to be reasonable](sections/0018-exception-of-conditions-for-carrying-adjudged-by-a-court-or-judge-to-b.md) *(repealed)*
+- [Section 19: Special contracts not binding unless signed](sections/0019-special-contracts-not-binding-unless-signed.md) *(repealed)*
+- [Section 20: Carriers not liable in certain cases beyond limited amount unless value declared and extra payment made](sections/0020-carriers-not-liable-in-certain-cases-beyond-limited-amount-unless-valu.md) *(repealed)*
 
 ### Part 4: Delivery of goods, and lien for freight
 
 - [Section 21: Interpretation](sections/0021-interpretation.md)
 - [Section 22: Power to shipowner to enter and land goods in default of entry and landing by owner of goods](sections/0022-power-to-shipowner-to-enter-and-land-goods-in-default-of-entry-and-lan.md)
-- [Section 23: Continuation of lien for freight if shipowner gives notice](sections/0023-continuation-of-lien-for-freight-if-shipowner-gives-notice.md)
+- [Section 23: If when goods are landed the shipowner gives notice for that purpose the lien for freight is to continue](sections/0023-if-when-goods-are-landed-the-shipowner-gives-notice-for-that-purpose-t.md)
 - [Section 24: Lien to be discharged on deposit with warehouse owner](sections/0024-lien-to-be-discharged-on-deposit-with-warehouse-owner.md)
-- [Section 25: Right of warehouse owner, if no notice is given, to pay deposit to shipowner](sections/0025-right-of-warehouse-owner-if-no-notice-is-given-to-pay-deposit-to-shipo.md)
+- [Section 25: Warehouse owner may at the end of 15 days, if no notice is given, pay deposit to shipowner](sections/0025-warehouse-owner-may-at-the-end-of-15-days-if-no-notice-is-given-pay-de.md)
 - [Section 26: Course to be taken if notice to retain is given](sections/0026-course-to-be-taken-if-notice-to-retain-is-given.md)
 - [Section 27: After 90 days warehouse owner may sell goods by public auction](sections/0027-after-90-days-warehouse-owner-may-sell-goods-by-public-auction.md)
 - [Section 28: Notices of sale to be given](sections/0028-notices-of-sale-to-be-given.md)
@@ -64,18 +66,20 @@
 - [Section 34: Possession of warrants prima facie evidence of ownership](sections/0034-possession-of-warrants-prima-facie-evidence-of-ownership.md)
 - [Section 35: Holder of warrant entitled to delivery](sections/0035-holder-of-warrant-entitled-to-delivery.md)
 - [Section 36: Registered holder of warrant deemed to be owner](sections/0036-registered-holder-of-warrant-deemed-to-be-owner.md)
-- [Section 37: Lien of registered transferee of warrant determined on delivery of warrant bona fide and for value](sections/0037-lien-of-registered-transferee-of-warrant-determined-on-delivery-of-war.md)
+- [Section 37: The registered transferee of warrant to lose his or her right of lien if warrant afterwards delivered over bona fide and for value](sections/0037-the-registered-transferee-of-warrant-to-lose-his-or-her-right-of-lien.md)
 - [Section 38: Warrants of free goods put on the same footing as bond warrants](sections/0038-warrants-of-free-goods-put-on-the-same-footing-as-bond-warrants.md)
 - [Section 39: Provisions same in respect of bonded and free warehouses](sections/0039-provisions-same-in-respect-of-bonded-and-free-warehouses.md)
-- [Section 40: Vendor's lien not prejudiced save as against bona fide subpurchaser or pledgee for value, etc](sections/0040-vendor-s-lien-not-prejudiced-save-as-against-bona-fide-subpurchaser-or.md)
+- [Section 40: Vendor's lien not prejudiced save as against bona fide subpurchaser or pledgee for value](sections/0040-vendor-s-lien-not-prejudiced-save-as-against-bona-fide-subpurchaser-or.md)
 - [Section 41: Goods not to be transferred in books of warehouseman except on production of warrant](sections/0041-goods-not-to-be-transferred-in-books-of-warehouseman-except-on-product.md)
-- [Section 42: Special contracts restraining negotiability of warrants](sections/0042-special-contracts-restraining-negotiability-of-warrants.md)
+- [Section 42: Special contracts restraining negotiability of warrants permitted](sections/0042-special-contracts-restraining-negotiability-of-warrants-permitted.md)
 - [Section 43: Warehouseman's lien not prejudiced by sale or transfer of goods](sections/0043-warehouseman-s-lien-not-prejudiced-by-sale-or-transfer-of-goods.md)
 
 ### Part 6: Book purchasers protection
 
-- [Section 44: Validity of agreements for purchase of books](sections/0044-validity-of-agreements-for-purchase-of-books.md)
+> Part 6: repealed, on 17 June 2014, pursuant to section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
+
+- [Section 44: When agreement for purchase of books to be void](sections/0044-when-agreement-for-purchase-of-books-to-be-void.md) *(repealed)*
 
 ### Schedules
 
-- [Schedule: Enactments consolidated](schedules/schedule-enactments-consolidated.md)
+- [Schedule : Enactments consolidated](schedules/9999-enactments-consolidated.md)
