@@ -4,7 +4,7 @@
 
   **owner**, in relation to any goods, means the person whom, under any contract of carriage or in accordance with section 22, the carrier is entitled to sue for recovery of freight due in respect of the carriage of those goods
 
-  **recoverable expenses**, means all expenses and charges that the carrier, in accordance with subsection (6)(b), is entitled to recover from the owner of any goods in respect of which the carrier is exercising or has exercised a lien in accordance with this section.
+  **recoverable expenses**, means all expenses and charges that the carrier, in accordance with subsection (6)﻿(b), is entitled to recover from the owner of any goods in respect of which the carrier is exercising or has exercised a lien in accordance with this section.
 
 - **(2)** As from the time when, in accordance with section 21(1), a carrier's right to sue for the recovery of freight arises, the carrier is entitled to an active and particular lien over the goods, which may be exercised in accordance with this section.
 

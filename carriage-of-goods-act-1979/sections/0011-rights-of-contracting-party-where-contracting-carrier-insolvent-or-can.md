@@ -1,6 +1,6 @@
 # Section 11: Rights of contracting party where contracting carrier insolvent or cannot be found
 
-- **(1)** Notwithstanding anything in section 10, where the contracting carrier is liable to the contracting party for the loss of or damage to any goods but the contracting carrier is insolvent or cannot with reasonable diligence be found, the contracting party shall be entitled to the same rights (if any) against the actual carrier as the contracting carrier has under section 10(3)(b).
+- **(1)** Notwithstanding anything in section 10, where the contracting carrier is liable to the contracting party for the loss of or damage to any goods but the contracting carrier is insolvent or cannot with reasonable diligence be found, the contracting party shall be entitled to the same rights (if any) against the actual carrier as the contracting carrier has under section 10(3)﻿(b).
 
 - **(2)** Where the liquidator or assignee in bankruptcy of an insolvent contracting carrier brings any proceeding against an actual carrier in respect of any right referred to in subsection (1), the sum recovered from the actual carrier, less all costs and expenses reasonably incurred by the liquidator or assignee in bringing and prosecuting the proceeding and not recovered by him from the actual carrier, shall be held by the liquidator or assignee upon the following trusts:
 

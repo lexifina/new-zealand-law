@@ -10,7 +10,7 @@
 
   - **(d)** the joint and several liability of every successive carrier under a contract to which section 13 applies,—
 
-  is limited in amount in each case to the sum of $1,500 for each unit of goods lost or damaged or, in the case of a contract at declared value risk, the amount specified in the contract.
+  is limited in amount in each case to the sum of $2,000 for each unit of goods lost or damaged or, in the case of a contract at declared value risk, the amount specified in the contract.
 
 - **(2)** The limitation of amount for the time being specified in subsection (1) does not apply to—
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 15(1): amended, on 1 December 1989, by section 2(1) of the Carriage of Goods Amendment Act 1989 (1989 No 100).
+- Section 15(1): amended, on 17 June 2014, by section 4 of the Carriage of Goods Amendment Act 2013 (2013 No 147).

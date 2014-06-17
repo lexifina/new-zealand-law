@@ -22,6 +22,6 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Shipping and Seamen Act 1962 (1952 No 49) (Reprinted 1965, Vol 3, p 1631)
+### Shipping and Seamen Act 1952 (1952 No 49) (Reprinted 1965, Vol 3, p 1631)
 
 *Amendment(s) incorporated in the Act(s)*.

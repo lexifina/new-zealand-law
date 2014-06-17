@@ -18,9 +18,9 @@
 
     - **(ii)** on the expiry of the 5th day (excluding any day on which the carrier's premises are not open for the collection of goods) after the date on which the contracting carrier or (as the case may require) the last actual carrier notifies the consignee that the goods are available for collection.
 
-- **(4)** In any case where, at the time when the contracting carrier or (as the case may require) the last actual carrier is able to tender the goods to the consignee in accordance with the contract, the consignee's whereabouts are unknown to that carrier, the responsibility of the contracting carrier for the goods ends when he or (as the case may require) the last actual carrier has taken reasonable steps to find the consignee and notify him of the matters referred to in paragraph (a)(ii) or (as the case may require) paragraph (b)(ii) of subsection (3).
+- **(4)** In any case where, at the time when the contracting carrier or (as the case may require) the last actual carrier is able to tender the goods to the consignee in accordance with the contract, the consignee's whereabouts are unknown to that carrier, the responsibility of the contracting carrier for the goods ends when he or (as the case may require) the last actual carrier has taken reasonable steps to find the consignee and notify him of the matters referred to in paragraph (a)﻿(ii) or (as the case may require) paragraph (b)﻿(ii) of subsection (3).
 
-- **(5)** No notice referred to in subsection (3)(a)(ii) shall take effect until it is received by the person liable to pay the freight.
+- **(5)** No notice referred to in subsection (3)﻿(a)﻿(ii) shall take effect until it is received by the person liable to pay the freight.
 
 - **(6)** Notwithstanding any of the foregoing provisions of this section, the responsibility of a contracting carrier who contracts for the carriage of goods to a destination outside New Zealand ends for the purposes of this Act at the time when the international carriage of those goods begins.
 
