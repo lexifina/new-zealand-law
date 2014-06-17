@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Fair Trading Amendment Act 2013 (2013 No 143): section 30
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
 Administration of Community Sentences and Orders Act 2013 (2013 No 88): section 60
