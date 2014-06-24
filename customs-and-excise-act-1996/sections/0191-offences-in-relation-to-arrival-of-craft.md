@@ -2,13 +2,17 @@
 
 - **(1)** Every person commits an offence who,—
 
-  - **(a)** being the person in charge of any craft, fails to comply with any of the following requirements in section 21(1) (which relates to advice of arrival):
+  - **(a)** being the person in charge of any craft, fails to comply with any of the following requirements in section 21 (which relates to advice of arrival):
 
     - **(i)** to give advance notice of any or all of the matters prescribed; or
 
     - **(ii)** to give advance notice in the form and manner approved in writing by the chief executive; or
 
     - **(iii)** to give advance notice within the time prescribed; or
+
+    - **(iiia)** to ensure that information referred to in section 21(1)(a) is accompanied by the supporting documents required under section 21(2)(b); or
+
+    - **(iiib)** to ensure that each supporting document that, as required under section 21(2)(b), accompanies information referred to in section 21(1)(a), is genuine, not erroneous in a material particular, and not misleading; or
 
     - **(iv)** to proceed to a Customs place; or
 
@@ -53,5 +57,8 @@
 ## History
 
 - Section 191(1)(a): substituted, on 6 March 2007, by section 17 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 191(1)(a): amended, on 24 June 2014, by section 20(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 191(1)(a)(iiia): inserted, on 24 June 2014, by section 20(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 191(1)(a)(iiib): inserted, on 24 June 2014, by section 20(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 191(1)(e): amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 191(1)(e): amended, on 2 July 2004, by section 37 of the Customs and Excise Amendment Act 2004 (2004 No 55).

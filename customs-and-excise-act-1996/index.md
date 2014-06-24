@@ -7,6 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
+- [Section 3A: Transitional and savings provisions relating to amendments to this Act](sections/0003a-transitional-and-savings-provisions-relating-to-amendments-to-this-act.md)
 - [Section 4: Application of Act in certain cases](sections/0004-application-of-act-in-certain-cases.md)
 
 ### Part 1: Administration
@@ -64,6 +65,7 @@
 *Arrival of craft into New Zealand*
 
 - [Section 21: Advice of arrival, etc](sections/0021-advice-of-arrival-etc.md)
+- [Section 21A: Inward cargo report](sections/0021a-inward-cargo-report.md)
 - [Section 22: Requirement to answer questions](sections/0022-requirement-to-answer-questions.md)
 - [Section 23: Bringing-to of ship](sections/0023-bringing-to-of-ship.md)
 - [Section 24: Craft to arrive at nominated Customs place only](sections/0024-craft-to-arrive-at-nominated-customs-place-only.md)
@@ -92,10 +94,12 @@
 
 - [Section 33: Clearance of craft](sections/0033-clearance-of-craft.md)
 - [Section 34: Certificate of clearance](sections/0034-certificate-of-clearance.md)
+- [Section 34AA: Advance notice of departure may be provided by, or by agent of, owner or operator of craft](sections/0034aa-advance-notice-of-departure-may-be-provided-by-or-by-agent-of-owner-or.md)
 - [Section 34A: Fees and charges relating to granting certificate of clearance](sections/0034a-fees-and-charges-relating-to-granting-certificate-of-clearance.md)
 - [Section 35: Boarding of outward craft](sections/0035-boarding-of-outward-craft.md)
 - [Section 36: Production of certificate of clearance](sections/0036-production-of-certificate-of-clearance.md)
 - [Section 37: Departure to be from Customs place only](sections/0037-departure-to-be-from-customs-place-only.md)
+- [Section 37A: Outward cargo report](sections/0037a-outward-cargo-report.md)
 - [Section 38: Regulations relating to stores for craft](sections/0038-regulations-relating-to-stores-for-craft.md)
 
 ### Part 3A: Customs access to and use of information about border-crossing goods, persons, and craft
@@ -152,6 +156,8 @@
 
 ### Part 4: Entry and accounting for goods
 
+> Heading: inserted, on 24 June 2014, by section 11 of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+
 > Heading: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
 > Heading: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
@@ -174,6 +180,10 @@
 - [Section 46: Transportation of imported goods](sections/0046-transportation-of-imported-goods.md)
 - [Section 47: Removal of goods from Customs controlled area](sections/0047-removal-of-goods-from-customs-controlled-area.md)
 - [Section 48: Temporary removal of goods from Customs controlled area](sections/0048-temporary-removal-of-goods-from-customs-controlled-area.md)
+
+*Transhipments: international or domestic*
+
+- [Section 48A: Transhipment requests](sections/0048a-transhipment-requests.md)
 
 *Exportation of goods*
 
@@ -307,7 +317,7 @@
 - [Section 115: Recovery of duty refunded in error](sections/0115-recovery-of-duty-refunded-in-error.md)
 - [Section 116: Goods temporarily imported](sections/0116-goods-temporarily-imported.md)
 - [Section 117: Drawbacks of duty on certain goods](sections/0117-drawbacks-of-duty-on-certain-goods.md)
-- [Section 118: Regulations may prescribe minimum duty collectable or refundable and minimum drawback allowable](sections/0118-regulations-may-prescribe-minimum-duty-collectable-or-refundable-and-m.md)
+- [Section 118: Regulations may prescribe minimum duty collectable, value of goods below which duty need not be collected, minimum duty refundable, and minimum drawback allowable](sections/0118-regulations-may-prescribe-minimum-duty-collectable-value-of-goods-belo.md)
 
 ### Part 9: Customs rulings
 
@@ -331,15 +341,21 @@
 - [Section 129: Obligation to pay penalty not suspended by review or appeal](sections/0129-obligation-to-pay-penalty-not-suspended-by-review-or-appeal.md)
 - [Section 130: No penalty in certain cases](sections/0130-no-penalty-in-certain-cases.md)
 
-### Part 11: Customs computerised entry processing systems
+### Part 11: Joint Border Management System (JBMS)
 
-- [Section 131: Access to Customs computerised entry processing systems](sections/0131-access-to-customs-computerised-entry-processing-systems.md)
-- [Section 132: Application to be registered user](sections/0132-application-to-be-registered-user.md)
-- [Section 133: Registered users to be allocated unique user identifier](sections/0133-registered-users-to-be-allocated-unique-user-identifier.md)
-- [Section 134: Use of unique user identifier](sections/0134-use-of-unique-user-identifier.md)
-- [Section 134A: Conditions may be imposed on registered users](sections/0134a-conditions-may-be-imposed-on-registered-users.md)
-- [Section 135: Suspension or cancellation of registration of registered user](sections/0135-suspension-or-cancellation-of-registration-of-registered-user.md)
-- [Section 136: Customs to keep records of transmissions](sections/0136-customs-to-keep-records-of-transmissions.md)
+> Part 11: replaced, on 24 June 2014, by section 16 of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+
+- [Section 131A: Joint Border Management System (JBMS) defined](sections/0131a-joint-border-management-system-jbms-defined.md)
+- [Section 131: Access generally restricted to registered users](sections/0131-access-generally-restricted-to-registered-users.md)
+- [Section 132: Application to be registered JBMS user](sections/0132-application-to-be-registered-jbms-user.md)
+- [Section 132A: Chief executive must determine application](sections/0132a-chief-executive-must-determine-application.md)
+- [Section 132B: Border-related offence, dishonesty offence, and drugs offence defined](sections/0132b-border-related-offence-dishonesty-offence-and-drugs-offence-defined.md)
+- [Section 133: Assignment, use, and security of unique user identifier](sections/0133-assignment-use-and-security-of-unique-user-identifier.md)
+- [Section 134: Use of unique user identifier presumed secure](sections/0134-use-of-unique-user-identifier-presumed-secure.md)
+- [Section 134A: Conditions on registration of registered users](sections/0134a-conditions-on-registration-of-registered-users.md)
+- [Section 134B: Border information supplied using JBMS must be supplied in approved form and manner](sections/0134b-border-information-supplied-using-jbms-must-be-supplied-in-approved-fo.md)
+- [Section 135: Cancellation or suspension of registration](sections/0135-cancellation-or-suspension-of-registration.md)
+- [Section 136: Customs must keep records of transmissions](sections/0136-customs-must-keep-records-of-transmissions.md)
 
 ### Part 12: Powers of Customs officers
 
@@ -422,8 +438,8 @@
 - [Section 179: Counterfeit seals, stamps, markings, substances, or devices](sections/0179-counterfeit-seals-stamps-markings-substances-or-devices.md)
 - [Section 180: Obligations of persons arriving in or departing from New Zealand](sections/0180-obligations-of-persons-arriving-in-or-departing-from-new-zealand.md)
 - [Section 181: Unauthorised presence in certain Customs controlled areas](sections/0181-unauthorised-presence-in-certain-customs-controlled-areas.md)
-- [Section 182: Unauthorised access to or improper use of Customs computerised entry processing system](sections/0182-unauthorised-access-to-or-improper-use-of-customs-computerised-entry-p.md)
-- [Section 183: Interference with Customs computerised entry processing system](sections/0183-interference-with-customs-computerised-entry-processing-system.md)
+- [Section 182: Unauthorised access to or improper use of JBMS](sections/0182-unauthorised-access-to-or-improper-use-of-jbms.md)
+- [Section 183: Interference with JBMS](sections/0183-interference-with-jbms.md)
 - [Section 184: Offences in relation to security of, or unauthorised use of, unique user identifiers](sections/0184-offences-in-relation-to-security-of-or-unauthorised-use-of-unique-user.md)
 
 *Offences in relation to Customs officers' powers*
@@ -443,9 +459,12 @@
 
 - [Section 191: Offences in relation to arrival of craft](sections/0191-offences-in-relation-to-arrival-of-craft.md)
 - [Section 192: Offences in relation to inward report](sections/0192-offences-in-relation-to-inward-report.md)
+- [Section 192A: Offences in relation to inward cargo report](sections/0192a-offences-in-relation-to-inward-cargo-report.md)
 - [Section 193: Offences in relation to departure of craft](sections/0193-offences-in-relation-to-departure-of-craft.md)
-- [Section 194: Offences in relation to outward report](sections/0194-offences-in-relation-to-outward-report.md)
+- [Section 194: Offences in relation to advance notice of departure](sections/0194-offences-in-relation-to-advance-notice-of-departure.md)
 - [Section 194A: Failure to comply with requirement to cease using electronic communication device](sections/0194a-failure-to-comply-with-requirement-to-cease-using-electronic-communica.md)
+- [Section 194B: Offences in relation to outward cargo report](sections/0194b-offences-in-relation-to-outward-cargo-report.md)
+- [Section 194C: Offences in relation to transhipment requests](sections/0194c-offences-in-relation-to-transhipment-requests.md)
 - [Section 195: Defences](sections/0195-defences.md)
 
 *Other offences*
@@ -459,6 +478,7 @@
 - [Section 202: Contravention of direction of chief executive under section 97](sections/0202-contravention-of-direction-of-chief-executive-under-section-97.md)
 - [Section 203: Offences in relation to entries](sections/0203-offences-in-relation-to-entries.md)
 - [Section 204: Offences in relation to declarations and documents](sections/0204-offences-in-relation-to-declarations-and-documents.md)
+- [Section 204A: Offence relating to failure to update information supplied in advance](sections/0204a-offence-relating-to-failure-to-update-information-supplied-in-advance.md)
 - [Section 205: Offences in relation to records](sections/0205-offences-in-relation-to-records.md)
 - [Section 205A: Offences relating to failure to give Customs access to information](sections/0205a-offences-relating-to-failure-to-give-customs-access-to-information.md)
 - [Section 205B: Offence relating to disclosing whether required to give Customs access to information](sections/0205b-offence-relating-to-disclosing-whether-required-to-give-customs-access.md)
@@ -623,6 +643,7 @@
 
 *Information sharing for joint border management*
 
+- [Section 282JAA: Application of sections 282J to 282L](sections/0282jaa-application-of-sections-282j-to-282l.md)
 - [Section 282J: Collection of border information](sections/0282j-collection-of-border-information.md)
 - [Section 282K: Requirement by or under this Act to supply border information is complied with if information is supplied to Ministry or other agency](sections/0282k-requirement-by-or-under-this-act-to-supply-border-information-is-compl.md)
 - [Section 282L: Customs may access border information](sections/0282l-customs-may-access-border-information.md)
@@ -666,6 +687,7 @@
 - [Section 305: Transitional provision relating to businesses not required to be licensed](sections/0305-transitional-provision-relating-to-businesses-not-required-to-be-licen.md)
 - [Section 305A: Transitional provisions relating to investigations of offences under Customs Act 1966](sections/0305a-transitional-provisions-relating-to-investigations-of-offences-under-c.md)
 - [Section 306: Power to amend Schedule 3 before this Act comes into force](sections/0306-power-to-amend-schedule-3-before-this-act-comes-into-force.md) *(repealed)*
+- [Section 306A: Transitional and savings provisions relating to amendments to this Act](sections/0306a-transitional-and-savings-provisions-relating-to-amendments-to-this-act.md)
 
 *Amendment to Goods and Services Tax Act 1985*
 
@@ -678,6 +700,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional and savings provisions relating to amendments to this Act](schedules/0001aa-transitional-and-savings-provisions-relating-to-amendments-to-this-act/index.md)
 - [Schedule 1: Prohibited imports](schedules/0001-prohibited-imports.md)
 - [Schedule 2: Valuation of goods for the purposes of the Tariff](schedules/0002-valuation-of-goods-for-the-purposes-of-the-tariff.md)
 - [Schedule 3: Excise and excise-equivalent duties](schedules/0003-excise-and-excise-equivalent-duties.md) *(repealed)*

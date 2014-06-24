@@ -6,7 +6,7 @@
 
   - **(b)** being the person in charge of any craft,—
 
-    - **(i)** fails to comply with section 34(a) (which relates to outward reports); or
+    - **(i)** fails to comply with section 34(a) (which relates to advance notices of departure); or
 
     - **(ii)** refuses to answer any question put to that person by a Customs officer under section 34(b) or knowingly gives a false answer to the question; or
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 193(1)(b): substituted, on 6 March 2007, by section 18 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 193(1)(b)(i): amended, on 24 June 2014, by section 22 of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).

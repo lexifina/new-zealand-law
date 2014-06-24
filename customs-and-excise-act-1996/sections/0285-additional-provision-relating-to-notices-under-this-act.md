@@ -20,7 +20,7 @@
 
   - **(e)** in proving the giving of notice by facsimile machine, it is sufficient to prove that the document was properly transmitted by facsimile machine to the person concerned:
 
-  - **(f)** in proving the transmitting of notice by electronic means, it is sufficient to prove that the notice was properly transmitted by electronic means in accordance with the normal operating procedure of the relevant Customs computerised entry processing system.
+  - **(f)** in proving the transmitting of notice by electronic means, it is sufficient to prove that the notice was properly transmitted by electronic means in accordance with the normal operating procedure of the JBMS.
 
 - **(3)** A notice is not to be deemed to have been given to a person if the person proves that, through no fault on the person's part, the notice was not received within the time specified or was not received at all.
 
@@ -28,4 +28,5 @@
 
 - Section 285(2)(b): amended, on 6 March 2007, by section 23(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 285(2)(c): amended, on 6 March 2007, by section 23(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 285(2)(f): amended, on 24 June 2014, by section 32 of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 285(3): amended, on 6 March 2007, by section 23(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).

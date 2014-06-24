@@ -28,11 +28,27 @@
 
   **boat** means a vessel other than a ship
 
+  **cargo aggregator** means a person who, for reward, aggregates cargo (being cargo to be carried for different people) for carriage together on a craft—
+
+  - **(a)** in bulk cargo containers, or otherwise; and
+
+  - **(b)** under a shared space, or other negotiated volume of cargo, arrangement with the craft's owner or operator
+
   **chief executive** means the person holding office under the State Sector Act 1988 as the chief executive of the New Zealand Customs Service
 
   **coastal cargo**, in relation to any ship, means goods loaded on the ship at any port in New Zealand for carriage to and unloading at any other port in New Zealand
 
   **compounding** means the manufacture of spirituous liquor, (other than perfume, culinary essences, or medicinal or toilet preparations) by imparting a flavour to, or mixing a material or ingredient with, spirits by a method of which the process of distillation is part; and **to compound** and **compounder** have corresponding meanings
+
+  **computer system** means the whole, or any part, of all or any of the 1 or more items described in the following paragraphs (each of which items includes all related input, output, processing, storage, software, or communication facilities, and stored data):
+
+  - **(a)** a computer:
+
+  - **(b)** 2 or more interconnected (within the meaning of subsection (4)) computers:
+
+  - **(c)** any communication links between computers or to remote terminals or another device:
+
+  - **(d)** 2 or more interconnected (within the meaning of subsection (4)) computers combined with any communication links between computers or to remote terminals or any other device
 
   **contractor** means a person who does work for valuable consideration on or in respect of any goods at the request of any other person (otherwise than as an employee of that other person) in circumstances where that other person supplies, but retains ownership of, some or all of the material used in the work
 
@@ -254,6 +270,8 @@
 
   - **(b)** began in New Zealand and is to continue outside New Zealand
 
+  **Joint Border Management System** or **JBMS** has the meaning given in section 131A
+
   **liquefied petroleum gas** means propane, propylene, butane, butylene, or isobutane; and includes a mixture consisting wholly or principally of any such substance, whether or not the mixture contains any other hydrocarbon
 
   **manufacture**, in relation to goods specified in the Excise and Excise-equivalent Duties Table, means,—
@@ -366,12 +384,22 @@
 
   - **(c)** labelling or marking, for the first time, containers filled with the goods.
 
+- **(4)** For the purposes of the definition of computer system, a computer is interconnected with another computer if it can be lawfully used to provide access to that other computer—
+
+  - **(a)** with or without access information; and
+
+  - **(b)** whether or not either or both computers are currently turned on; and
+
+  - **(c)** whether or not access is currently occurring.
+
 ## History
 
 - Section 2(1) *2010 Excise and Excise-equivalent Document*: inserted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) *authorised person*: amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) *biofuel*: inserted, on 6 April 2012, by section 4 of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 2(1) *biofuel blend*: inserted, on 6 April 2012, by section 4 of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 2(1) *cargo aggregator*: inserted, on 24 June 2014, by section 4(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 2(1) *computer system*: inserted, on 24 June 2014, by section 4(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 2(1) *Customs-approved area for storing exports* or *CASE*: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) *Customs-approved secure exports scheme*: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) *Customs-approved secure exports scheme* paragraph (a): amended, on 8 December 2009, by section 4(1) of the Customs and Excise Amendment Act 2009 (2009 No 61).
@@ -395,6 +423,7 @@
 - Section 2(1) *exportation*: substituted, on 22 February 2005, by section 39 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2(1) *exportation* paragraph (b): amended, on 6 March 2007, by section 4(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 2(1) *importation*: substituted, on 9 October 2002, by section 3(2) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 2(1) *Joint Border Management System* or *JBMS*: inserted, on 24 June 2014, by section 4(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 2(1) *manufacture*: substituted, on 9 October 2002, by section 3(3) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 2(1) *manufacture*: amended, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) *manufacture* paragraph (c)(ii): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
@@ -412,3 +441,4 @@
 - Section 2(2)(e): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(3): added, on 9 October 2002, by section 3(4) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 2(3): amended, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 2(4): inserted, on 24 June 2014, by section 4(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).

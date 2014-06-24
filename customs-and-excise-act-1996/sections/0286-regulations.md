@@ -8,21 +8,25 @@
 
     - **(ii)** required to be licensed as a Customs controlled area:
 
-  - **(b)** prescribing the form and content of, and the procedure to be followed in making, an application for an area to be licensed as a Customs controlled area:
+  - **(b)**
 
-  - **(ba)** prescribing the form and content of, and the procedure to be followed in making, an application for an area to be licensed as a CASE:
+  - **(ba)**
 
   - **(c)** prescribing the circumstances in which and the period or periods of time for which no charges shall be made by the licensee of a Customs controlled area for the reception or storage of imported goods:
 
   - **(d)** prescribing the content of the notice required to be given to the Customs by the person in charge of a craft under section 21, and prescribing the period of advance notice required to be given for the purposes of that section:
 
-  - **(e)** prescribing the time within which inward reports must be delivered under this Act:
+  - **(da)** prescribing the deadline before which inward cargo reports must (under section 21A(2)) be given to the Customs under this Act:
+
+  - **(db)** prescribing the deadline before which outward cargo reports must (under section 37A(2)) be given to the Customs under this Act:
+
+  - **(e)** prescribing the time within which inward reports must (under section 26(2)(a)) be delivered under this Act:
 
   - **(f)** prescribing the persons or classes of persons who are exempted from the requirements of sections 28, 29, 30, and 32:
 
   - **(g)** prescribing the craft or classes of craft that are exempt from the application of section 33 or section 37:
 
-  - **(ga)** prescribing the time within which outward reports required by section 34 must be delivered to the Customs:
+  - **(ga)** prescribing the time within which advance notices of departure required by section 34 must be delivered to the Customs:
 
   - **(gb)** prescribing, for the purposes of paragraph (e) of the definition of *person concerned in the movement of goods, persons, or craft* in section 38A, persons, or classes of persons, involved in the carriage, handling, or transportation of goods, or persons, or both, from New Zealand to a point outside New Zealand, or from a point outside New Zealand to New Zealand, for commercial purposes:
 
@@ -33,6 +37,8 @@
   - **(i)** prescribing the time within which goods must be claimed for the purposes of section 39(4)(b):
 
   - **(j)** prescribing the circumstances in which goods subject to the control of the Customs may be unloaded:
+
+  - **(ja)** prescribing the deadline before which transhipment requests must (under section 48A(2)) be made to the Customs under this Act:
 
   - **(k)** prescribing the time within which goods to which section 49(1) applies must be entered:
 
@@ -62,11 +68,17 @@
 
   - **(w)** prescribing the kinds of securities that may be taken under section 156:
 
-  - **(x)** prescribing the form of application for registration as a user of a Customs computerised entry processing system, and the information to be provided by the applicant:
+  - **(x)**
 
-  - **(xa)** prescribing, for the purposes of section 135(1)(d), 1 or more other grounds on which a registered user may be considered unfit to continue to be a registered user:
+  - **(xa)**
 
-  - **(y)** prescribing the period for which records of transmissions to or from a Customs computerised entry processing system shall be kept by the Customs:
+  - **(y)**
+
+  - **(ya)** prescribing, for the purposes of section 132A(2)(c), 1 or more other relevant grounds for considering that an applicant entity is likely to fail to comply with requirements in or under this Act, the Biosecurity Act 1993, or both:
+
+  - **(yb)** prescribing, for the purposes of section 135(1)(d), 1 or more other grounds on which a registered JBMS user (or, as the case requires, a or the nominated representative of a registered JBMS user) may be considered unfit to continue to be (or, as the case requires, to be a or the nominated representative of) a registered JBMS user:
+
+  - **(yc)** prescribing for the purposes of section 136(2)(b) a period other than that specified in section 136(2)(a) for which records of transmissions to or from the JBMS must be kept by the Customs:
 
   - **(z)** prescribing the documents that a Customs officer may require and the form of declaration to be completed under section 147(2):
 
@@ -105,12 +117,23 @@
 ## History
 
 - Section 286(1)(a): substituted, on 1 October 2008, by section 6 of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
-- Section 286(1)(ba): inserted, on 2 July 2004, by section 44(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 286(1)(b): repealed, on 24 June 2014, by section 33(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)(ba): repealed, on 24 June 2014, by section 33(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)(da): inserted, on 24 June 2014, by section 33(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)(db): inserted, on 24 June 2014, by section 33(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)(e): amended, on 24 June 2014, by section 33(3) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 286(1)(ga): substituted, on 24 September 2009, by section 17(1) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 286(1)(ga): amended, on 24 June 2014, by section 33(4) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 286(1)(gb): inserted, on 1 October 2004, by section 44(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 286(1)(gc): inserted, on 1 October 2004, by section 44(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 286(1)(ja): inserted, on 24 June 2014, by section 33(5) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 286(1)(o): amended, on 9 October 2002, by section 26 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 286(1)(pa): inserted, on 1 October 2004, by section 44(4) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 286(1)(xa): inserted, on 2 July 2004, by section 44(5) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 286(1)(x): repealed, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)(xa): repealed, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)(y): repealed, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)(ya): inserted, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)(yb): inserted, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)(yc): inserted, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 286(1)(aa): repealed, on 1 October 2012, by section 229(1) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 286(1A): inserted, on 24 September 2009, by section 17(2) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).

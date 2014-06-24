@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014
+
 Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3): section 21(1)
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 11
