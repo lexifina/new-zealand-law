@@ -20,11 +20,11 @@
 
 ## History
 
-- Section 69(1): amended, on 1 October 2012, by section 184(1)(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 69(1): amended, on 1 October 2012, by section 184(1)(b) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 69(1)(a): amended, on 18 October 2007, by section 41(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 69(1)(ba): inserted, on 1 October 2012, by section 184(2) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 69(1)(c): amended, on 1 October 2012, by section 184(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 69(1): amended, on 1 October 2012, by section 184(1)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 69(1): amended, on 1 October 2012, by section 184(1)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 69(1)﻿(a): amended, on 18 October 2007, by section 41(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 69(1)﻿(ba): inserted, on 1 October 2012, by section 184(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 69(1)﻿(c): amended, on 1 October 2012, by section 184(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 69(2): replaced, on 1 October 2012, by section 184(4) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 69(3): replaced, on 1 October 2012, by section 184(4) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 69(4): repealed, on 1 October 2012, by section 184(4) of the Search and Surveillance Act 2012 (2012 No 24).

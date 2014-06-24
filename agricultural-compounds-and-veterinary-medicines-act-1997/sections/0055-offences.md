@@ -32,7 +32,7 @@
 
   - **(h)** knowingly contravenes or knowingly permits a contravention of a prohibition notice issued in accordance with section 65; or
 
-  - **(i)** knowingly contravenes an order given in accordance with section 64(2)(d); or
+  - **(i)** knowingly contravenes an order given in accordance with section 64(2)﻿(d); or
 
   - **(j)** knowingly supplies false or misleading information to the Director-General or an ACVM officer under this Act; or
 
@@ -66,24 +66,24 @@
 
 ## History
 
-- Section 55(1)(ba): inserted, on 18 October 2007, by section 30(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(1)(bb): inserted, on 18 October 2007, by section 30(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(1)(da): inserted, on 18 October 2007, by section 30(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(1)(db): inserted, on 18 October 2007, by section 30(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(1)(dc): inserted, on 18 October 2007, by section 30(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(1)(dd): inserted, on 18 October 2007, by section 30(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(1)(de): inserted, on 18 October 2007, by section 30(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(1)(i): amended, on 18 October 2007, by section 30(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(1)(j): added, on 18 October 2007, by section 30(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(1)(k): added, on 18 October 2007, by section 30(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(1)(l): added, on 18 October 2007, by section 30(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(1)﻿(ba): inserted, on 18 October 2007, by section 30(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(1)﻿(bb): inserted, on 18 October 2007, by section 30(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(1)﻿(da): inserted, on 18 October 2007, by section 30(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(1)﻿(db): inserted, on 18 October 2007, by section 30(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(1)﻿(dc): inserted, on 18 October 2007, by section 30(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(1)﻿(dd): inserted, on 18 October 2007, by section 30(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(1)﻿(de): inserted, on 18 October 2007, by section 30(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(1)﻿(i): amended, on 18 October 2007, by section 30(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(1)﻿(j): inserted, on 18 October 2007, by section 30(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(1)﻿(k): inserted, on 18 October 2007, by section 30(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(1)﻿(l): inserted, on 18 October 2007, by section 30(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(1A): inserted, on 18 October 2007, by section 30(4) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(2)(a): repealed, on 18 October 2007, by section 30(5)(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(2)(b): repealed, on 18 October 2007, by section 30(5)(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(2)(c): amended, on 31 August 2012, by section 12(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
-- Section 55(2)(c): amended, on 18 October 2007, by section 30(5)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 55(2)(d): amended, on 31 August 2012, by section 12(2)(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
-- Section 55(2)(d): amended, on 31 August 2012, by section 12(2)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
-- Section 55(2)(d): amended, on 18 October 2007, by section 30(5)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(2)﻿(a): repealed, on 18 October 2007, by section 30(5)﻿(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(2)﻿(b): repealed, on 18 October 2007, by section 30(5)﻿(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(2)﻿(c): amended, on 31 August 2012, by section 12(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 55(2)﻿(c): amended, on 18 October 2007, by section 30(5)﻿(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(2)﻿(d): amended, on 31 August 2012, by section 12(2)﻿(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 55(2)﻿(d): amended, on 31 August 2012, by section 12(2)﻿(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 55(2)﻿(d): amended, on 18 October 2007, by section 30(5)﻿(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 55(3): amended, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 55(5): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

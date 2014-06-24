@@ -12,6 +12,7 @@
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Purpose of Act](sections/0004-purpose-of-act.md)
 - [Section 4A: Scheme of Act](sections/0004a-scheme-of-act.md)
+- [Section 4B: Border information supplied using JBMS must be supplied in approved form and manner](sections/0004b-border-information-supplied-using-jbms-must-be-supplied-in-approved-fo.md)
 
 ### Part 2: Importation, manufacture, and sale of agricultural compounds
 

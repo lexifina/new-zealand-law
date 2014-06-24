@@ -78,9 +78,9 @@
 
   **notice of recognition** means, as applicable,—
 
-  - **(a)** a notice of recognition given to a recognised agency or a recognised person in accordance with section 44N(1)(b); or
+  - **(a)** a notice of recognition given to a recognised agency or a recognised person in accordance with section 44N(1)﻿(b); or
 
-  - **(b)** a notification given to a recognised class in accordance with section 44N(1)(c)(i)
+  - **(b)** a notification given to a recognised class in accordance with section 44N(1)﻿(c)﻿(i)
 
   **operating plan** means a plan approved under section 28(2), and includes a code of practice deemed by section 21(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 to be an operating plan approved under section 28(2)
 
@@ -130,7 +130,7 @@
 
     - **(i)** to the extent that the person carries out the specified functions and activities for which the class is recognised; and
 
-    - **(ii)** while the person continues to hold the qualifications or meet the other membership criteria according to which the class is defined in the public register in accordance with section 44N(1)(a)
+    - **(ii)** while the person continues to hold the qualifications or meet the other membership criteria according to which the class is defined in the public register in accordance with section 44N(1)﻿(a)
 
   **registered** means registered under section 21 or section 27
 
@@ -146,7 +146,7 @@
 
   - **(b)** giving or distributing, in the course of business, as a sample or otherwise, without charge
 
-  **specified functions and activities** means the permissible functions and activities that are specified by the Director-General in a notice of recognition in accordance with section 44N(2)(a) as functions and activities that—
+  **specified functions and activities** means the permissible functions and activities that are specified by the Director-General in a notice of recognition in accordance with section 44N(2)﻿(a) as functions and activities that—
 
   - **(a)** a recognised agency is responsible for managing or carrying out; or
 
@@ -186,12 +186,12 @@
 
 - Section 2(1) *accredited person*: repealed, on 18 October 2007, by section 4(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) *ACVM officer*: inserted, on 18 October 2007, by section 4(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *agricultural compound*: substituted, on 18 October 2007, by section 4(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *authorised person*: repealed, on 18 October 2007, by section 4(4)(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *authorised place*: amended, on 18 October 2007, by section 4(4)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *code of practice*: repealed, on 18 October 2007, by section 4(4)(c) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *Director-General*: amended, on 18 October 2007, by section 4(4)(d) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *inspector*: repealed, on 18 October 2007, by section 4(4)(e) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *agricultural compound*: replaced, on 18 October 2007, by section 4(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *authorised person*: repealed, on 18 October 2007, by section 4(4)﻿(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *authorised place*: amended, on 18 October 2007, by section 4(4)﻿(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *code of practice*: repealed, on 18 October 2007, by section 4(4)﻿(c) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *Director-General*: amended, on 18 October 2007, by section 4(4)﻿(d) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *inspector*: repealed, on 18 October 2007, by section 4(4)﻿(e) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) *Ministry*: inserted, on 18 October 2007, by section 4(5) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 2(1) *notice of recognition*: inserted, on 31 August 2012, by section 4(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 2(1) *operating plan*: inserted, on 18 October 2007, by section 4(6) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

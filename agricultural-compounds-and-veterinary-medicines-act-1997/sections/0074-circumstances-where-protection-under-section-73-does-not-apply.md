@@ -30,7 +30,7 @@
 
     if in the opinion of the Director-General, those persons, agencies, or organisations, as the case may be, will take reasonable steps to ensure that information is kept confidential.
 
-- **(2)** The power to grant consent under subparagraph (i) of subsection (1)(a) may be exercised by a person other than the applicant referred to in that subparagraph if—
+- **(2)** The power to grant consent under subparagraph (i) of subsection (1)﻿(a) may be exercised by a person other than the applicant referred to in that subparagraph if—
 
   - **(a)** that applicant—
 

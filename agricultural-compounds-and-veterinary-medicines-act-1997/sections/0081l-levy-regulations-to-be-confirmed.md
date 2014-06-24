@@ -19,5 +19,5 @@
 ## History
 
 - Section 81L: inserted, on 18 October 2007, by section 51 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 81L(1)(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 81L(2)(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 81L(1)﻿(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 81L(2)﻿(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

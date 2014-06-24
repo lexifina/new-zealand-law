@@ -4,7 +4,7 @@
 
   - **(a)** is a registered trade name product; or
 
-  - **(b)** is exempt from registration under section 8A; or
+  - **(b)** is exempt from registration under section 8A.
 
 - **(2)** No person may manufacture in New Zealand any agricultural compound unless that agricultural compound—
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 8: substituted, on 18 October 2007, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 8: replaced, on 18 October 2007, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

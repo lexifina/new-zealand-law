@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 13(1)(b): amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 13(1)﻿(b): amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 57: substituted, on 18 October 2007, by section 32 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 57: replaced, on 18 October 2007, by section 32 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

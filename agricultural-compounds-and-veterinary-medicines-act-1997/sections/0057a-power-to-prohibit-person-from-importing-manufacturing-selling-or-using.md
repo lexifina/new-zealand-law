@@ -31,4 +31,4 @@
 ## History
 
 - Section 57A: inserted, on 18 October 2007, by section 33 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 57A(1)(b): amended, on 31 August 2012, by section 13 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 57A(1)﻿(b): amended, on 31 August 2012, by section 13 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).

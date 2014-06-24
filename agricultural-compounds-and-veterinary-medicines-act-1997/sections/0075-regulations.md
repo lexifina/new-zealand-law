@@ -60,7 +60,7 @@
 
     - **(ii)** fees, charges, or levies that are payable on an ongoing basis by a person given a particular status under this Act (for example, for ongoing recognition under Part 3A):
 
-  - **(i)** prescribing persons, organisations, or classes of persons or organisations for the purposes of section 74(1)(c):
+  - **(i)** prescribing persons, organisations, or classes of persons or organisations for the purposes of section 74(1)﻿(c):
 
   - **(j)** providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
@@ -76,7 +76,7 @@
 
 - **(3A)** When recommending the making of regulations under this section, the Minister must have regard to the desirability of maintaining consistency between those regulations and any relevant international standards, requirements, or recommended practices.
 
-- **(4)** Before recommending the making of an Order in Council under subsection (1)(d), the Minister must be satisfied that there is likely to be an adverse economic result and the agricultural compound is being sold—
+- **(4)** Before recommending the making of an Order in Council under subsection (1)﻿(d), the Minister must be satisfied that there is likely to be an adverse economic result and the agricultural compound is being sold—
 
   - **(a)** without an adequate description of the contents; or
 
@@ -84,17 +84,17 @@
 
 ## History
 
-- Section 75(1)(a): amended, on 18 October 2007, by section 44(1)(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 75(1)(a): amended, on 18 October 2007, by section 44(1)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 75(1)(ca): inserted, on 18 October 2007, by section 44(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 75(1)(cb): inserted, on 18 October 2007, by section 44(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 75(1)(cc): inserted, on 18 October 2007, by section 44(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 75(1)(cd): inserted, on 18 October 2007, by section 44(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 75(1)(cd)(iv): replaced, on 31 August 2012, by section 16(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
-- Section 75(1)(ha): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
-- Section 75(1)(hb): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
-- Section 75(1)(hc): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
-- Section 75(1)(hd): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
-- Section 75(1)(he): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 75(1)﻿(a): amended, on 18 October 2007, by section 44(1)﻿(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 75(1)﻿(a): amended, on 18 October 2007, by section 44(1)﻿(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 75(1)﻿(ca): inserted, on 18 October 2007, by section 44(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 75(1)﻿(cb): inserted, on 18 October 2007, by section 44(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 75(1)﻿(cc): inserted, on 18 October 2007, by section 44(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 75(1)﻿(cd): inserted, on 18 October 2007, by section 44(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 75(1)﻿(cd)﻿(iv): replaced, on 31 August 2012, by section 16(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 75(1)﻿(ha): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 75(1)﻿(hb): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 75(1)﻿(hc): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 75(1)﻿(hd): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 75(1)﻿(he): inserted, on 31 August 2012, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 75(1A): inserted, on 18 October 2007, by section 44(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 75(3A): inserted, on 18 October 2007, by section 44(4) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

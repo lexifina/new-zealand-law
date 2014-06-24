@@ -17,7 +17,7 @@
 
 - **(4)** The Director-General may also issue notices that set out the technical detail of how compliance with conditions imposed by regulations can be achieved.
 
-- **(5)** This Act, by its subject matter, has a relationship with other Acts such as the Animal Products Act 1999, the Food Act 1981, the Wine Act 2003, the Animal Welfare Act 1999, the Biosecurity Act 1993, the Medicines Act 1981, and the Hazardous Substances and New Organisms Act 1986.
+- **(5)** This Act, by its subject matter, has a relationship with other Acts such as the Animal Products Act 1999, the Food Act 1981, the Wine Act 2003, the Animal Welfare Act 1999, the Biosecurity Act 1993, the Medicines Act 1981, and the Hazardous Substances and New Organisms Act 1996.
   Generally, the outcomes for which this Act regulates are those set under the other related Acts.
   For example:
 

@@ -6,7 +6,7 @@
 
   - **(b)** may require additional information under section 11 in relation to the application; and
 
-  - **(c)** must investigate an application made under section 9 having regard to all relevant matters, including matters under sections 19 to 21 and the Minister’s reasons for giving the direction under section 39;
+  - **(c)** must investigate an application made under section 9 having regard to all relevant matters, including matters under sections 19 to 21 and the Minister’s reasons for giving the direction under section 39; and
 
   - **(d)** must investigate an application made under section 26 having regard to all relevant matters, including matters under section 27 and the Minister’s reasons for giving the direction under section 39.
 

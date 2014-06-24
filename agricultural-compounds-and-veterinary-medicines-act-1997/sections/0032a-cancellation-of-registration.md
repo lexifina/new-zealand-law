@@ -30,7 +30,7 @@
 
 - **(6)** If a person acting under the delegated authority of the Director-General cancels any registration under this section, the registrant may seek a review of the cancellation under section 77A.
 
-- **(7)** However, if registration is cancelled under subsection (2)(a),—
+- **(7)** However, if registration is cancelled under subsection (2)﻿(a),—
 
   - **(a)** subsection (5) does not apply; and
 

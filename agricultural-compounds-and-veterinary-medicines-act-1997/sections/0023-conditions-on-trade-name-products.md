@@ -42,11 +42,11 @@
 
 ## History
 
-- Section 23(1)(f): substituted, on 18 October 2007, by section 16(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 23(1)(ja): inserted, on 18 October 2007, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 23(1)(ja): amended, on 31 August 2012, by section 6 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
-- Section 23(1)(jb): inserted, on 18 October 2007, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 23(1)(k): amended, on 18 October 2007, by section 16(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 23(1)(l): amended, on 18 October 2007, by section 16(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 23(4): added, on 18 October 2007, by section 16(4) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 23(5): added, on 18 October 2007, by section 16(4) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 23(1)﻿(f): replaced, on 18 October 2007, by section 16(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 23(1)﻿(ja): inserted, on 18 October 2007, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 23(1)﻿(ja): amended, on 31 August 2012, by section 6 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 23(1)﻿(jb): inserted, on 18 October 2007, by section 16(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 23(1)﻿(k): amended, on 18 October 2007, by section 16(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 23(1)﻿(l): amended, on 18 October 2007, by section 16(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 23(4): inserted, on 18 October 2007, by section 16(4) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 23(5): inserted, on 18 October 2007, by section 16(4) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

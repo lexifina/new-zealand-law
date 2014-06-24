@@ -4,6 +4,6 @@ No action or proceedings may be brought against any ACVM officer, recognised age
 
 ## History
 
-- Section 63: substituted, on 18 October 2007, by section 37 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 63: replaced, on 18 October 2007, by section 37 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 63 heading: amended, on 31 August 2012, by section 15(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 63: amended, on 31 August 2012, by section 15(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).

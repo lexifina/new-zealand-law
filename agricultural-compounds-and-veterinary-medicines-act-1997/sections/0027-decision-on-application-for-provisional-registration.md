@@ -29,5 +29,5 @@
 ## History
 
 - Section 27(1): amended, on 18 October 2007, by section 20 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 27(2): substituted, on 15 November 2000, by section 4(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
+- Section 27(2): replaced, on 15 November 2000, by section 4(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
 - Section 27(5): amended, on 15 November 2000, by section 4(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).

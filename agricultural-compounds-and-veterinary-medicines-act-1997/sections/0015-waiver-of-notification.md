@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 15(1)(b): substituted, on 18 October 2007, by section 13 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 15(2): substituted, on 30 October 2003, by section 4 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
-- Section 15(3): added, on 30 October 2003, by section 4 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
-- Section 15(3)(b)(i): amended, on 7 July 2010, by section 4 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
+- Section 15(1)﻿(b): replaced, on 18 October 2007, by section 13 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 15(2): replaced, on 30 October 2003, by section 4 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
+- Section 15(3): inserted, on 30 October 2003, by section 4 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2003 (2003 No 55).
+- Section 15(3)﻿(b)﻿(i): amended, on 7 July 2010, by section 4 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).

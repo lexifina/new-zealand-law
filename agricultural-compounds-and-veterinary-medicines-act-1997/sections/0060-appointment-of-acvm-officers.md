@@ -12,9 +12,9 @@
 
 ## History
 
-- Section 60 heading: amended, on 18 October 2007, by section 34(1)(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 60(1): amended, on 18 October 2007, by section 34(1)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 60(2): amended, on 18 October 2007, by section 34(1)(c) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 60 heading: amended, on 18 October 2007, by section 34(1)﻿(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 60(1): amended, on 18 October 2007, by section 34(1)﻿(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 60(2): amended, on 18 October 2007, by section 34(1)﻿(c) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 60(2): amended, on 15 November 2000, by section 6 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
-- Section 60(3): amended, on 18 October 2007, by section 34(1)(d) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 60(4): amended, on 18 October 2007, by section 34(1)(e) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 60(3): amended, on 18 October 2007, by section 34(1)﻿(d) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 60(4): amended, on 18 October 2007, by section 34(1)﻿(e) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

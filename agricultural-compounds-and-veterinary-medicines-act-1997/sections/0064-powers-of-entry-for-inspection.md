@@ -22,7 +22,7 @@
 
 ## History
 
-- Section 64(1): substituted, on 18 October 2007, by section 38(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 64(1): replaced, on 18 October 2007, by section 38(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 64(1A): inserted, on 18 October 2007, by section 38(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 64(2): amended, on 18 October 2007, by section 38(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 64(3): replaced, on 1 October 2012, by section 183 of the Search and Surveillance Act 2012 (2012 No 24).

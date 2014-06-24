@@ -36,17 +36,17 @@
 
 - **(5)** Every person has the right to inspect the register during the ordinary office hours of the office where the register is held.
 
-- **(6)** The registrant must notify the Director-General of any change to the matters in subsection (2)(b) within 20 working days of the change taking place.
+- **(6)** The registrant must notify the Director-General of any change to the matters in subsection (2)﻿(b) within 20 working days of the change taking place.
 
 ## History
 
 - Section 24(1): amended, on 18 October 2007, by section 17(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 24(1A): inserted, on 18 October 2007, by section 17(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 24(2)(c): amended, on 18 October 2007, by section 17(3)(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 24(2)(e): repealed, on 18 October 2007, by section 17(3)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 24(2)(f): amended, on 18 October 2007, by section 17(3)(c) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 24(2)(fa): inserted, on 18 October 2007, by section 17(4) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 24(2)(j): repealed, on 31 August 2012, by section 7(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 24(2)﻿(c): amended, on 18 October 2007, by section 17(3)﻿(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 24(2)﻿(e): repealed, on 18 October 2007, by section 17(3)﻿(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 24(2)﻿(f): amended, on 18 October 2007, by section 17(3)﻿(c) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 24(2)﻿(fa): inserted, on 18 October 2007, by section 17(4) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 24(2)﻿(j): repealed, on 31 August 2012, by section 7(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 24(3): repealed, on 18 October 2007, by section 17(6) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 24(4): amended, on 18 October 2007, by section 17(7) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 24(6): amended, on 31 August 2012, by section 7(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).

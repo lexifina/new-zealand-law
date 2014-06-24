@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 28: substituted, on 18 October 2007, by section 21(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 28(1)(a)(iii): replaced, on 31 August 2012, by section 8 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 28: replaced, on 18 October 2007, by section 21(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 28(1)﻿(a)﻿(iii): replaced, on 31 August 2012, by section 8 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
