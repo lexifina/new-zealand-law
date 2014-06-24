@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Food Act 2014 (2014 No 32): section 420(1)
 
+Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): section 16
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Search and Surveillance Act 2012 (2012 No 24): section 253

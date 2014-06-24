@@ -23,6 +23,7 @@
 - [Section 7: Appointment of analysts and officers](sections/0007-appointment-of-analysts-and-officers.md)
 - [Section 7A: Designation of Director](sections/0007a-designation-of-director.md)
 - [Section 8: Exercise of powers of Director and other officers](sections/0008-exercise-of-powers-of-director-and-other-officers.md)
+- [Section 8AAA: Border information supplied using JBMS must be supplied in approved form and manner](sections/0008aaa-border-information-supplied-using-jbms-must-be-supplied-in-approved-fo.md)
 
 ### Part 1A: Exemptions from Food Hygiene Regulations 1974
 
