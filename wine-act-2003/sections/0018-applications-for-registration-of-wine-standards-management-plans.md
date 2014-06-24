@@ -16,7 +16,7 @@
 
   - **(e)** the prescribed fee (if any).
 
-- **(1A)** Despite the requirement in subsection (1)(b), the Director-General may waive or modify the requirement for an independent evaluation report where—
+- **(1A)** Despite the requirement in subsection (1)﻿(b), the Director-General may waive or modify the requirement for an independent evaluation report where—
 
   - **(a)** a wine standards management plan is fully based on a template, model, or code of practice that the Director-General considers to be valid and appropriate for the business concerned in accordance with section 8(2); or
 

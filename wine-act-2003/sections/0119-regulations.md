@@ -44,7 +44,7 @@
 
   - **(m)** prescribing forms and procedures for the purposes of this Act:
 
-  - **(n)** specifying matters that constitute offences for the purposes of section 103(1)(b):
+  - **(n)** specifying matters that constitute offences for the purposes of section 103(1)﻿(b):
 
   - **(o)** specifying any matters of a general nature that may be specified by the Director-General by notice under section 120:
 
@@ -60,8 +60,8 @@
 
 ## History
 
-- Section 119(1)(h): replaced, on 31 August 2012, by section 14(1) of the Wine Amendment Act 2012 (2012 No 70).
-- Section 119(1)(ha): inserted, on 31 August 2012, by section 14(1) of the Wine Amendment Act 2012 (2012 No 70).
-- Section 119(1)(hb): inserted, on 31 August 2012, by section 14(1) of the Wine Amendment Act 2012 (2012 No 70).
-- Section 119(1)(hc): inserted, on 31 August 2012, by section 14(1) of the Wine Amendment Act 2012 (2012 No 70).
-- Section 119(1)(j): replaced, on 31 August 2012, by section 14(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 119(1)﻿(h): replaced, on 31 August 2012, by section 14(1) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 119(1)﻿(ha): inserted, on 31 August 2012, by section 14(1) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 119(1)﻿(hb): inserted, on 31 August 2012, by section 14(1) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 119(1)﻿(hc): inserted, on 31 August 2012, by section 14(1) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 119(1)﻿(j): replaced, on 31 August 2012, by section 14(2) of the Wine Amendment Act 2012 (2012 No 70).

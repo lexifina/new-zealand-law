@@ -1,6 +1,6 @@
 # Section 118: Directions, etc, to non-Ministry persons with functions under Act
 
-- **(1)** This section applies in the case where the Director-General wishes to issue any notice, direction, or instruction or otherwise communicate any requirement (a *notification*) to a person or body (the *relevant person*) who—
+- **(1)** This section applies in the case where the Director-General wishes to issue any notice, direction, or instruction or otherwise communicate any requirement (a **notification**) to a person or body (the **relevant person**) who—
 
   - **(a)** has functions for the purposes of the administration of this Act, whether as a recognised person or recognised agency or otherwise; and
 

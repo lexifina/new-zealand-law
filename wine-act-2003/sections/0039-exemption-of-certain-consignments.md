@@ -14,7 +14,7 @@
 
 - **(2)** Regulations made under section 119 may—
 
-  - **(a)** exempt from all or any of the requirements of this subpart any class or description of consignments or wine or persons, having regard to the matters specified in subsection (1)(a) to (d):
+  - **(a)** exempt from all or any of the requirements of this subpart any class or description of consignments or wine or persons, having regard to the matters specified in subsection (1)﻿(a) to (d):
 
   - **(b)** authorise the Director-General to grant individual exemptions in accordance with any conditions set out in the regulations.
 

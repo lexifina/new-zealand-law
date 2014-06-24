@@ -26,7 +26,7 @@
 
   - **(c)** the exporter must comply with the direction.
 
-- **(4)** After considering the material (if any) supplied by a person under subsection (2)(b), the Director-General must—
+- **(4)** After considering the material (if any) supplied by a person under subsection (2)﻿(b), the Director-General must—
 
   - **(a)** make a final decision as to whether or not to remove the person from the register; and
 

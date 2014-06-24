@@ -46,12 +46,12 @@
 
 - **(2)** Any notice under subsection (1) must be notified in accordance with section 116.
 
-- **(3)** A notice under subsection (1)(o) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)** A notice under subsection (1)﻿(o) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
-- Section 120(1)(f): replaced, on 31 August 2012, by section 15(1) of the Wine Amendment Act 2012 (2012 No 70).
-- Section 120(1)(n): replaced, on 31 August 2012, by section 15(2) of the Wine Amendment Act 2012 (2012 No 70).
-- Section 120(1)(na): inserted, on 31 August 2012, by section 15(2) of the Wine Amendment Act 2012 (2012 No 70).
-- Section 120(1)(nb): inserted, on 31 August 2012, by section 15(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 120(1)﻿(f): replaced, on 31 August 2012, by section 15(1) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 120(1)﻿(n): replaced, on 31 August 2012, by section 15(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 120(1)﻿(na): inserted, on 31 August 2012, by section 15(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 120(1)﻿(nb): inserted, on 31 August 2012, by section 15(2) of the Wine Amendment Act 2012 (2012 No 70).
 - Section 120(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

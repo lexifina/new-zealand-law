@@ -22,4 +22,4 @@
 
   - **(b)** if the directions are not complied with, undertake the appropriate directed activities himself or herself (through wine officers or other Ministry officers or employees) in relation to the affected wine.
 
-- **(3)** The Director-General may recover all actual and reasonable costs of any activities undertaken under subsection (2)(b) from the person to whom the direction in question was given under subsection (2)(a) and who failed to comply with the direction.
+- **(3)** The Director-General may recover all actual and reasonable costs of any activities undertaken under subsection (2)﻿(b) from the person to whom the direction in question was given under subsection (2)﻿(a) and who failed to comply with the direction.

@@ -10,7 +10,7 @@
 
   - **(b)** on such other date as may be specified by Order in Council made under subsection (4) or subsection (5).
 
-- **(4)** The Governor-General may by Order in Council make regulations extending the transitional period provided for in subsection (3)(a) (or in subsection (5)) for a further period not exceeding 2 years.
+- **(4)** The Governor-General may by Order in Council make regulations extending the transitional period provided for in subsection (3)﻿(a) (or in subsection (5)) for a further period not exceeding 2 years.
   The extended transition period may apply to all wine businesses or operations or some classes only of wine businesses or operations.
 
 - **(5)** The Governor-General may by Order in Council, on the recommendation of the Minister after consultation in accordance with section 115, make regulations that specify a shorter transition period than that provided for in subsection (3) or subsection (4).

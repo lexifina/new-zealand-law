@@ -12,7 +12,7 @@
 
       - **(A)** to the extent that the member carries out the specified functions and activities for which the class is recognised; and
 
-      - **(B)** while the member continues to hold the qualifications or meet the other membership criteria according to which the class is defined in the public register in accordance with section 82(1)(a); and
+      - **(B)** while the member continues to hold the qualifications or meet the other membership criteria according to which the class is defined in the public register in accordance with section 82(1)﻿(a); and
 
   - **(b)** each member of the class—
 

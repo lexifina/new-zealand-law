@@ -72,9 +72,9 @@
 
   **notice of recognition** means, as applicable,—
 
-  - **(a)** a notice of recognition given to a recognised agency or a recognised person in accordance with section 82(1)(b); or
+  - **(a)** a notice of recognition given to a recognised agency or a recognised person in accordance with section 82(1)﻿(b); or
 
-  - **(b)** a notification given to a recognised class in accordance with section 82(1)(c)(i)
+  - **(b)** a notification given to a recognised class in accordance with section 82(1)﻿(c)﻿(i)
 
   **official assurance** has the meaning given by section 42
 
@@ -86,7 +86,7 @@
 
   - **(b)** other verification functions and activities in relation to export requirements:
 
-  - **(c)** the provision of independent evaluations of the validity of wine standards management plans for the purposes of section 18(1)(b):
+  - **(c)** the provision of independent evaluations of the validity of wine standards management plans for the purposes of section 18(1)﻿(b):
 
   - **(d)** functions and activities in relation to export eligibility requirements
 
@@ -112,7 +112,7 @@
 
     - **(i)** to the extent that the person carries out the specified functions and activities for which the class is recognised; and
 
-    - **(ii)** while the person continues to hold the qualifications or meet the other membership criteria according to which the class is defined in the public register in accordance with section 82(1)(a)
+    - **(ii)** while the person continues to hold the qualifications or meet the other membership criteria according to which the class is defined in the public register in accordance with section 82(1)﻿(a)
 
   **recognised verifying agency** means a recognised agency whose specified functions and activities include managing and carrying out verification functions and activities in relation to wine standards management plans
 
@@ -128,7 +128,7 @@
 
   **sell** has the same meaning as trade
 
-  **specified functions and activities** means the permissible functions and activities that are specified by the Director-General in a notice of recognition in accordance with section 82(2)(a) as functions and activities that—
+  **specified functions and activities** means the permissible functions and activities that are specified by the Director-General in a notice of recognition in accordance with section 82(2)﻿(a) as functions and activities that—
 
   - **(a)** a recognised agency is responsible for managing and carrying out; or
 

@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 65(1): amended, on 1 October 2012, by section 310(7)(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 65(1): amended, on 1 October 2012, by section 310(7)(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 65(1): amended, on 1 October 2012, by section 310(7)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 65(1): amended, on 1 October 2012, by section 310(7)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 65(2): replaced, on 1 October 2012, by section 310(8) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 65(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 65(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

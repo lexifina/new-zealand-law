@@ -50,9 +50,9 @@
 
   - **(b)** the court has not, on the application of the defendant made not less than 7 days before the hearing, ordered, not less than 4 days before the hearing (or such lesser period as the court in the special circumstances of the case thinks fit), that the certificate or document should not be admissible as evidence in the proceedings.
 
-- **(5)** The court may not make an order under subsection (4)(b) unless it is satisfied that there is a reasonable doubt as to the accuracy or validity or identity of a certificate or document.
+- **(5)** The court may not make an order under subsection (4)﻿(b) unless it is satisfied that there is a reasonable doubt as to the accuracy or validity or identity of a certificate or document.
 
 ## History
 
-- Section 105(1)(c): amended, on 31 August 2012, by section 11(1) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 105(1)﻿(c): amended, on 31 August 2012, by section 11(1) of the Wine Amendment Act 2012 (2012 No 70).
 - Section 105(3): amended, on 31 August 2012, by section 11(2) of the Wine Amendment Act 2012 (2012 No 70).

@@ -22,7 +22,7 @@
 
     - **(ii)** any lawful direction of a wine officer has been complied with.
 
-- **(2)** A wine officer must return any documents or records removed under subsection (1)(b)(i) within such time as is reasonable to allow for their copying.
+- **(2)** A wine officer must return any documents or records removed under subsection (1)﻿(b)﻿(i) within such time as is reasonable to allow for their copying.
 
 - **(2A)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subparts 2, 3, and 8, and sections 118 and 119) apply.
 

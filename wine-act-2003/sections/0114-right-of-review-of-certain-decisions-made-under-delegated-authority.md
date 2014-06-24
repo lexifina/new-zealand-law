@@ -54,10 +54,10 @@
 ## History
 
 - Section 114(1): amended, on 31 August 2012, by section 12(1) of the Wine Amendment Act 2012 (2012 No 70).
-- Section 114(1)(g): replaced, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
-- Section 114(1)(h): replaced, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
-- Section 114(1)(ha): inserted, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
-- Section 114(1)(hb): inserted, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
-- Section 114(1)(hc): inserted, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
-- Section 114(1)(hd): inserted, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
-- Section 114(1)(he): inserted, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 114(1)﻿(g): replaced, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 114(1)﻿(h): replaced, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 114(1)﻿(ha): inserted, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 114(1)﻿(hb): inserted, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 114(1)﻿(hc): inserted, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 114(1)﻿(hd): inserted, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
+- Section 114(1)﻿(he): inserted, on 31 August 2012, by section 12(2) of the Wine Amendment Act 2012 (2012 No 70).
