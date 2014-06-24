@@ -1,6 +1,6 @@
 # Section 15: Certain persons may be required to have risk management programme by Order in Council
 
-- **(1)** The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister, require any 1 or more classes of primary producer, dairy processor, secondary processor, transporter, or exporter of animal material or products who would not otherwise be required to have a risk management programme by virtue of section 13(3)(a), (b), (c), (e), or (f) to operate under a risk management programme under this Part in respect of such animal material or products, processes, operations, premises, or places as may be specified in the order.
+- **(1)** The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister, require any 1 or more classes of primary producer, dairy processor, secondary processor, transporter, or exporter of animal material or products who would not otherwise be required to have a risk management programme by virtue of section 13(3)⁠(a), (b), (c), (e), or (f) to operate under a risk management programme under this Part in respect of such animal material or products, processes, operations, premises, or places as may be specified in the order.
 
 - **(2)** The persons to whom the order applies may be defined by reference to—
 

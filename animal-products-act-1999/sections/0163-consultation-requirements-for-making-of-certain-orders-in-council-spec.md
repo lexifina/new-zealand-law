@@ -6,7 +6,7 @@
 
   - **(b)** must take into account the results of that consultation.
 
-- **(2)** Before setting any specifications or requirements for the purposes of any regulated control scheme or animal product standards under section 40(1)(a) or (c) or section 45, the Director-General must consult in accordance with subsection (3) and take into account the results of that consultation.
+- **(2)** Before setting any specifications or requirements for the purposes of any regulated control scheme or animal product standards under section 40(1)⁠(a) or (c) or section 45, the Director-General must consult in accordance with subsection (3) and take into account the results of that consultation.
 
 - **(3)** The Director-General must—
 

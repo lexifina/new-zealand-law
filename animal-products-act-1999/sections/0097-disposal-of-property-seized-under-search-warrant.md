@@ -12,7 +12,7 @@ Subparts 1, 5, 6, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012
 
 ## History
 
-- Section 97: amended, on 1 October 2012, by section 193(6)(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 97(a): repealed, on 1 October 2012, by section 193(6)(b) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 97(b): repealed, on 1 October 2012, by section 193(6)(b) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 97(c): repealed, on 1 October 2012, by section 193(6)(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 97: amended, on 1 October 2012, by section 193(6)⁠(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 97(a): repealed, on 1 October 2012, by section 193(6)⁠(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 97(b): repealed, on 1 October 2012, by section 193(6)⁠(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 97(c): repealed, on 1 October 2012, by section 193(6)⁠(b) of the Search and Surveillance Act 2012 (2012 No 24).

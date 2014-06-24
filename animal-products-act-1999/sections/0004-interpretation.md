@@ -172,9 +172,9 @@
 
   **notice of recognition** means, as applicable,—
 
-  - **(a)** a notice of recognition given to a recognised agency or a recognised person in accordance with section 112(1)(b); or
+  - **(a)** a notice of recognition given to a recognised agency or a recognised person in accordance with section 112(1)⁠(b); or
 
-  - **(b)** a notification given to a recognised class in accordance with section 112(1)(c)(i)
+  - **(b)** a notification given to a recognised class in accordance with section 112(1)⁠(c)⁠(i)
 
   **official assessor** means a person appointed as an official assessor under section 79
 
@@ -190,7 +190,7 @@
 
   - **(b)** other verification functions and activities in relation to regulated control schemes and export requirements:
 
-  - **(c)** the provision of independent evaluations of the validity of risk management programmes for the purposes of section 20(2)(b)
+  - **(c)** the provision of independent evaluations of the validity of risk management programmes for the purposes of section 20(2)⁠(b)
 
   **place** includes any building, conveyance, craft, fishing vessel, or structure; and includes any land, water, or other area where animals or animal material are produced or may be present
 
@@ -260,7 +260,7 @@
 
     - **(i)** to the extent that the person carries out the specified functions and activities for which the class is recognised; and
 
-    - **(ii)** while the person continues to hold the qualifications or meet the other membership criteria according to which the class is defined in the public register in accordance with section 112(1)(a)
+    - **(ii)** while the person continues to hold the qualifications or meet the other membership criteria according to which the class is defined in the public register in accordance with section 112(1)⁠(a)
 
   **recognised risk management programme verifier** means a recognised person whose specified functions and activities include carrying out verification functions and activities in relation to risk management programmes
 
@@ -302,7 +302,7 @@
 
   **shellfish** has the same meaning as in the Fisheries Act 1996
 
-  **specified functions and activities** means the permissible functions and activities that are specified by the Director-General in a notice of recognition in accordance with section 112(2)(a) as functions and activities that—
+  **specified functions and activities** means the permissible functions and activities that are specified by the Director-General in a notice of recognition in accordance with section 112(2)⁠(a) as functions and activities that—
 
   - **(a)** a recognised agency is responsible for managing and carrying out; or
 

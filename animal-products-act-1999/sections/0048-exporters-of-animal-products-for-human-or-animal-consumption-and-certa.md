@@ -10,7 +10,7 @@
 
     - **(ii)** by regulations under this Act or by notice given by the Director-General under section 50.
 
-- **(2)** Subject to subsection (1)(b), this Part applies to—
+- **(2)** Subject to subsection (1)⁠(b), this Part applies to—
 
   - **(a)** all animal products intended for human or animal consumption:
 
@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 48(1)(b): amended, on 1 June 2005, by section 14(1) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 48(2)(b): substituted, on 1 June 2005, by section 14(2) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 48(1)⁠(b): amended, on 1 June 2005, by section 14(1) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 48(2)⁠(b): substituted, on 1 June 2005, by section 14(2) of the Animal Products Amendment Act 2005 (2005 No 26).

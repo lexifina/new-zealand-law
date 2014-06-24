@@ -25,6 +25,6 @@
 ## History
 
 - Section 17A: inserted, on 26 September 2002, by section 13 of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 17A(2)(c): amended, on 1 June 2005, by section 10(1) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 17A(2)(d): added, on 1 June 2005, by section 10(1) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 17A(2)⁠(c): amended, on 1 June 2005, by section 10(1) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 17A(2)⁠(d): added, on 1 June 2005, by section 10(1) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 17A(5): added, on 1 June 2005, by section 10(2) of the Animal Products Amendment Act 2005 (2005 No 26).

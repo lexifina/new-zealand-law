@@ -28,8 +28,8 @@
 
 ## History
 
-- Section 20(2)(a): substituted, on 26 September 2002, by section 17 of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 20(2)(b): substituted, on 26 September 2002, by section 17 of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 20(2)(b): amended, on 1 June 2005, by section 11(1) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 20(2)(c): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 20(2)⁠(a): substituted, on 26 September 2002, by section 17 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 20(2)⁠(b): substituted, on 26 September 2002, by section 17 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 20(2)⁠(b): amended, on 1 June 2005, by section 11(1) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 20(2)⁠(c): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 20(3): added, on 1 June 2005, by section 11(2) of the Animal Products Amendment Act 2005 (2005 No 26).

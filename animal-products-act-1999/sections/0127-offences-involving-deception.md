@@ -28,8 +28,8 @@
 
 ## History
 
-- Section 127(1)(f): amended, on 31 August 2012, by section 11(a) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 127(1)(f): amended, on 31 August 2012, by section 11(b) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 127(1)(f): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 127(1)⁠(f): amended, on 31 August 2012, by section 11(a) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 127(1)⁠(f): amended, on 31 August 2012, by section 11(b) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 127(1)⁠(f): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 127(2): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 127(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 8(1)(b): repealed, on 1 June 2005, by section 7 of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 8(1)⁠(b): repealed, on 1 June 2005, by section 7 of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 8(2): repealed, on 1 June 2005, by section 7 of the Animal Products Amendment Act 2005 (2005 No 26).

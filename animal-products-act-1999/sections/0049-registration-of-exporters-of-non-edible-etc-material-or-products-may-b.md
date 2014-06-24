@@ -1,6 +1,6 @@
 # Section 49: Registration of exporters of non-edible, etc, material or products may be required by Order in Council
 
-- **(1)** The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister, require any 1 or more classes of exporter of animal material or products, being animal material or products of a kind not described in section 48(2)(a) or (b), to register as exporters under this Part in respect of such animal material or products as may be specified in the order.
+- **(1)** The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister, require any 1 or more classes of exporter of animal material or products, being animal material or products of a kind not described in section 48(2)⁠(a) or (b), to register as exporters under this Part in respect of such animal material or products as may be specified in the order.
 
 - **(2)** Without limiting the generality of subsection (1), the animal material or products to which the order relates may be defined by reference to—
 
@@ -24,4 +24,4 @@
 
     - **(iii)** to protect the integrity or reputation of New Zealand exports of animal material and products; and
 
-  - **(b)** in the case of an order recommended on a ground specified in paragraph (a)(i), there has been appropriate consultation on the subject matter of the order in accordance with section 163.
+  - **(b)** in the case of an order recommended on a ground specified in paragraph (a)⁠(i), there has been appropriate consultation on the subject matter of the order in accordance with section 163.

@@ -50,7 +50,7 @@
 
   - **(n)** prescribing forms and procedures for the purposes of this Act:
 
-  - **(o)** specifying matters which constitute offences for the purposes of section 135(1)(b):
+  - **(o)** specifying matters which constitute offences for the purposes of section 135(1)⁠(b):
 
   - **(p)** providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
@@ -64,10 +64,10 @@
 
 ## History
 
-- Section 166(1)(e): replaced, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 166(1)(ea): inserted, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 166(1)(eb): inserted, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 166(1)(ec): inserted, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 166(1)(i): replaced, on 31 August 2012, by section 16(2) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 166(1)(k): repealed, on 31 August 2012, by section 16(3) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 166(1)(ka): inserted, on 26 September 2002, by section 47 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 166(1)⁠(e): replaced, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)⁠(ea): inserted, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)⁠(eb): inserted, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)⁠(ec): inserted, on 31 August 2012, by section 16(1) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)⁠(i): replaced, on 31 August 2012, by section 16(2) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)⁠(k): repealed, on 31 August 2012, by section 16(3) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 166(1)⁠(ka): inserted, on 26 September 2002, by section 47 of the Animal Products Amendment Act 2002 (2002 No 29).

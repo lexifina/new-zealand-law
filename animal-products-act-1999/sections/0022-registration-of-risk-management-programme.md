@@ -34,7 +34,7 @@
 
 ## History
 
-- Section 22(1)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(1)⁠(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(1A): inserted, on 1 June 2005, by section 12(1) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 22(3A): inserted, on 1 June 2005, by section 12(2) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 22(4): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).

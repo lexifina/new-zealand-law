@@ -55,7 +55,7 @@
 
 ## History
 
-- Section 3(1)(a): amended, on 26 September 2002, by section 4 of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 3(1)(a): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 3(1)(d)(ii): substituted, on 1 June 2005, by section 4 of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 3(1)(d)(iii): substituted, on 1 June 2005, by section 4 of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 3(1)⁠(a): amended, on 26 September 2002, by section 4 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 3(1)⁠(a): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 3(1)⁠(d)⁠(ii): substituted, on 1 June 2005, by section 4 of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 3(1)⁠(d)⁠(iii): substituted, on 1 June 2005, by section 4 of the Animal Products Amendment Act 2005 (2005 No 26).

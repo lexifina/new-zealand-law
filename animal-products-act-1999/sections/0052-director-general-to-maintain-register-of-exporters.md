@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 52(2)(b)(i): substituted, on 1 June 2005, by section 16 of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 52(2)⁠(b)⁠(i): substituted, on 1 June 2005, by section 16 of the Animal Products Amendment Act 2005 (2005 No 26).

@@ -18,9 +18,9 @@
 
     - **(iii)** the measures to be taken to ensure that no product from the business, whether homekill, recreational catch, or regulated animal product for human or animal consumption, is exported, whether by the service provider or any other person (otherwise than as specifically provided by section 50 in the case of the person whose homekill or recreational catch it was).
 
-- **(2)** For the avoidance of doubt, homekill or recreational catch product may not be treated as regulated animal product merely because it is processed at any premises or place subject to a risk management programme as required by subsection (1)(c) and (d).
+- **(2)** For the avoidance of doubt, homekill or recreational catch product may not be treated as regulated animal product merely because it is processed at any premises or place subject to a risk management programme as required by subsection (1)⁠(c) and (d).
 
 ## History
 
-- Section 71(1)(ba): inserted, on 26 September 2002, by section 34 of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 71(1)(d)(i): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 71(1)⁠(ba): inserted, on 26 September 2002, by section 34 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 71(1)⁠(d)⁠(i): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).

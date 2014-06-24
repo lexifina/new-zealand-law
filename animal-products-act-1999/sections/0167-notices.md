@@ -14,7 +14,7 @@
 
   - **(e)** notifying requirements in relation to the termination of contracts with recognised risk management programme verifiers or recognised risk management programme verifying agencies under section 112Y:
 
-  - **(f)** setting specifications for the purposes of, or imposing, a regulated control scheme for overseas market access purposes under section 40(1)(b):
+  - **(f)** setting specifications for the purposes of, or imposing, a regulated control scheme for overseas market access purposes under section 40(1)⁠(b):
 
   - **(g)** setting specifications under a regulated control scheme in accordance with section 40:
 
@@ -66,23 +66,23 @@
 
 - **(2)** Any notice under subsection (1) must be notified in accordance with section 164.
 
-- **(3)** A notice made under subsection (1)(ma) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)** A notice made under subsection (1)⁠(ma) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
-- Section 167(1)(ba): inserted, on 26 September 2002, by section 48(1) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 167(1)(e): replaced, on 31 August 2012, by section 17(1) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 167(1)(ja): inserted, on 26 September 2002, by section 48(2) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 167(1)(ja): amended, on 20 September 2007, by section 4 of the Animal Products Amendment Act 2007 (2007 No 39).
-- Section 167(1)(jb): inserted, on 1 June 2005, by section 26 of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 167(1)(la): inserted, on 26 September 2002, by section 48(3) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 167(1)(lb): inserted, on 26 September 2002, by section 48(3) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 167(1)(lc): inserted, on 26 September 2002, by section 48(3) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 167(1)(ld): inserted, on 26 September 2002, by section 48(3) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 167(1)(m): replaced, on 31 August 2012, by section 17(2) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 167(1)(maa): inserted, on 31 August 2012, by section 17(2) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 167(1)(maab): inserted, on 31 August 2012, by section 17(2) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 167(1)(ma): inserted, on 26 September 2002, by section 48(4) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 167(1)(p): repealed, on 31 August 2012, by section 17(3) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 167(1)(q): repealed, on 31 August 2012, by section 17(3) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 167(1)⁠(ba): inserted, on 26 September 2002, by section 48(1) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 167(1)⁠(e): replaced, on 31 August 2012, by section 17(1) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 167(1)⁠(ja): inserted, on 26 September 2002, by section 48(2) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 167(1)⁠(ja): amended, on 20 September 2007, by section 4 of the Animal Products Amendment Act 2007 (2007 No 39).
+- Section 167(1)⁠(jb): inserted, on 1 June 2005, by section 26 of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 167(1)⁠(la): inserted, on 26 September 2002, by section 48(3) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 167(1)⁠(lb): inserted, on 26 September 2002, by section 48(3) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 167(1)⁠(lc): inserted, on 26 September 2002, by section 48(3) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 167(1)⁠(ld): inserted, on 26 September 2002, by section 48(3) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 167(1)⁠(m): replaced, on 31 August 2012, by section 17(2) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 167(1)⁠(maa): inserted, on 31 August 2012, by section 17(2) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 167(1)⁠(maab): inserted, on 31 August 2012, by section 17(2) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 167(1)⁠(ma): inserted, on 26 September 2002, by section 48(4) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 167(1)⁠(p): repealed, on 31 August 2012, by section 17(3) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 167(1)⁠(q): repealed, on 31 August 2012, by section 17(3) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 167(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

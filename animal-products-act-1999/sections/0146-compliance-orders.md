@@ -14,7 +14,7 @@
 
   - **(d)** require a person to pay money to or reimburse the Crown for any actual and reasonable costs and expenses that the Crown has incurred or is likely to incur in avoiding, remedying, or mitigating any adverse effect arising from the failure of the person to comply with a compliance order earlier made against them under paragraph (a) or paragraph (b) or paragraph (c).
 
-- **(2)** For the purposes of subsection (1)(d), **actual and reasonable costs** include the costs of investigation, supervision, and monitoring of the relevant situation, and the costs of any actions required to avoid, remedy, or mitigate the relevant adverse effect.
+- **(2)** For the purposes of subsection (1)⁠(d), **actual and reasonable costs** include the costs of investigation, supervision, and monitoring of the relevant situation, and the costs of any actions required to avoid, remedy, or mitigate the relevant adverse effect.
 
 - **(3)** A compliance order may be made on such terms and conditions as the court thinks fit, including the provision of security or the entry into a bond for performance.
 

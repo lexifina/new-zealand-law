@@ -56,14 +56,14 @@
 
   - **(b)** the court has not, on the application of the defendant made not less than 7 days before the hearing, ordered, not less than 4 days before the hearing (or such lesser period as the court in the special circumstances of the case thinks fit), that the certificate or document should not be admissible as evidence in the proceedings.
 
-- **(5)** The court may not make an order under subsection (4)(b) unless it is satisfied that there is a reasonable doubt as to the accuracy or validity or identity of a certificate or document.
+- **(5)** The court may not make an order under subsection (4)⁠(b) unless it is satisfied that there is a reasonable doubt as to the accuracy or validity or identity of a certificate or document.
 
 ## History
 
-- Section 140(1)(a)(i): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 140(1)(a)(i): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 140(1)(a)(iia): inserted, on 1 June 2005, by section 23 of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 140(1)(c): amended, on 31 August 2012, by section 13(1) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 140(1)(c): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 140(1)⁠(a)⁠(i): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 140(1)⁠(a)⁠(i): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 140(1)⁠(a)⁠(iia): inserted, on 1 June 2005, by section 23 of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 140(1)⁠(c): amended, on 31 August 2012, by section 13(1) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 140(1)⁠(c): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 140(3): amended, on 31 August 2012, by section 13(2) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 140(3): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).

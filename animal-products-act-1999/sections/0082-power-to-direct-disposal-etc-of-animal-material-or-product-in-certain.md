@@ -18,9 +18,9 @@
 
   - **(b)** where any such directions are not complied with, undertake the appropriate directed activities himself or herself (through animal product officers or other Ministry officers or employees) in relation to the affected animal material or product.
 
-- **(3)** The Director-General may recover all actual and reasonable costs of any activities undertaken under subsection (2)(b) from the person to whom the direction in question was given under subsection (2)(a) and who failed to comply with the direction.
+- **(3)** The Director-General may recover all actual and reasonable costs of any activities undertaken under subsection (2)⁠(b) from the person to whom the direction in question was given under subsection (2)⁠(a) and who failed to comply with the direction.
 
 ## History
 
-- Section 82(1)(d): amended, on 1 June 2005, by section 18 of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 82(1)(e): added, on 1 June 2005, by section 18 of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 82(1)⁠(d): amended, on 1 June 2005, by section 18 of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 82(1)⁠(e): added, on 1 June 2005, by section 18 of the Animal Products Amendment Act 2005 (2005 No 26).

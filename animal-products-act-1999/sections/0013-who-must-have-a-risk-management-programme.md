@@ -36,6 +36,6 @@
 
 - Section 13(1): amended, on 1 June 2005, by section 8(1) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 13(1): amended, on 26 September 2002, by section 9(a) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 13(1)(d): amended, on 26 September 2002, by section 9(a) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 13(1)⁠(d): amended, on 26 September 2002, by section 9(a) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 13(3): amended, on 26 September 2002, by section 9(b) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 13(3)(e): substituted, on 1 June 2005, by section 8(2) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 13(3)⁠(e): substituted, on 1 June 2005, by section 8(2) of the Animal Products Amendment Act 2005 (2005 No 26).

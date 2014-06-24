@@ -27,9 +27,9 @@
 ## History
 
 - Section 87(1): amended, on 1 October 2012, by section 190(1) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 87(1)(b): amended, on 26 September 2002, by section 37(1) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 87(1)(e): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 87(1)(f): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 87(1)⁠(b): amended, on 26 September 2002, by section 37(1) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 87(1)⁠(e): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 87(1)⁠(f): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 87(2): amended, on 1 October 2012, by section 190(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 87(3): repealed, on 1 October 2012, by section 190(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 87(4): amended, on 1 October 2012, by section 190(4) of the Search and Surveillance Act 2012 (2012 No 24).

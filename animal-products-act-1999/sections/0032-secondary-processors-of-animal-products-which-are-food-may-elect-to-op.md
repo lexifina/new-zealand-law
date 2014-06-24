@@ -24,4 +24,4 @@
 
   - **(b)** note the election on the register of risk management programmes in accordance with section 19.
 
-- **(7)** Where an election is treated as revoked by subsection (5), the Director-General must similarly notify the chief executive and relevant territorial authority referred to in subsection (6)(a), and must note the revocation on the register.
+- **(7)** Where an election is treated as revoked by subsection (5), the Director-General must similarly notify the chief executive and relevant territorial authority referred to in subsection (6)⁠(a), and must note the revocation on the register.

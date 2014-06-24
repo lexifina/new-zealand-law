@@ -2,7 +2,7 @@
 
 - **(1)** If the Director-General proposes to refuse an application for recognition in whole or in part, the Director-General must consult the applicant in accordance with section 112X about the proposed refusal.
 
-- **(2)** The notification given to the applicant in accordance with section 112X(a)(i) must—
+- **(2)** The notification given to the applicant in accordance with section 112X(a)⁠(i) must—
 
   - **(a)** specify the grounds for proposing to refuse the application; and
 

@@ -3,7 +3,7 @@
 - **(1)** The Director-General may from time to time appoint official assessors for the purpose of carrying out such routine examinations of animal material and products as may be required for the purposes of this Act, and particularly for the purpose of enabling official assurances to be given under this Act.
   Persons appointed under this subsection must be employed under the State Sector Act 1988.
 
-- **(2)** The Minister may from time to time appoint as official assessors for the purposes of this Act persons employed in a State enterprise within the meaning of the State-Owned Enterprises Act 1986 or within a Crown entity as defined in the Public Finance Act 1989, for the purpose of carrying out routine examinations of animal material and products for the purposes of this Act, and particularly for the purpose of enabling official assurances to be given under this Act.
+- **(2)** The Minister may from time to time appoint as official assessors for the purposes of this Act persons employed in a State enterprise within the meaning of the State-Owned Enterprises Act 1986 or in a Crown entity as defined in the Public Finance Act 1989, for the purpose of carrying out routine examinations of animal material and products for the purposes of this Act, and particularly for the purpose of enabling official assurances to be given under this Act.
 
 - **(3)** An official assessor may be authorised, on his or her appointment, to exercise all of the powers and functions conferred on official assessors under this Act, or only those powers and functions specified in the assessor's instrument of appointment or subsequent written notice from the Director-General to the assessor.
 
