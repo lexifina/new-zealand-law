@@ -78,7 +78,7 @@
 
 - **(12)** A person commits an offence against this Act who fails to comply with—
 
-  - **(a)** any of sections 17, 34, 36, 51(3), 121(2), 121A(3), 132(9), and 141D(5):
+  - **(a)** any of sections 17, 17A, 34, 36, 51(3), 121(2), 121A(3), 132(9), and 141D(5):
 
   - **(b)** a requirement imposed under section 100Q(2)(a) or 100ZG(2)(a) by an auditor acting under an authorisation:
 
@@ -135,3 +135,4 @@
 ## History
 
 - Section 154N: inserted, on 18 September 2012, by section 66 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 154N(12)(a): amended, on 24 June 2014, by section 11 of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).

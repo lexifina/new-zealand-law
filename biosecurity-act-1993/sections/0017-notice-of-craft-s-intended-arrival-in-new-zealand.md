@@ -28,13 +28,15 @@
 
   - **(d)** an agent of an operator of the craft.
 
-### Form and manner of notices
+### Form and manner of notices, and supporting documentation
 
 - **(5)** The person who is carrying out the duties must give notices under this section in the form and manner—
 
   - **(a)** approved by the Director-General; and
 
   - **(b)** available on an Internet site maintained by or on behalf of the Ministry.
+
+- **(5A)** Notices under this section must be accompanied by any supporting documents (being documents each of which is genuine, not erroneous, and not misleading) the Director-General may require.
 
 ### First notice
 
@@ -107,3 +109,5 @@
 ## History
 
 - Section 17: replaced, on 18 September 2012, by section 18 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 17(5) heading: amended, on 24 June 2014, by section 5(1) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 17(5A): inserted, on 24 June 2014, by section 5(2) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).

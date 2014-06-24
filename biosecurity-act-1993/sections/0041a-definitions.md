@@ -1,99 +1,105 @@
 # Section 41A: Definitions
 
-In this section and sections 41B to 41I, unless the context otherwise requires,—
+- **(1)** In this section and sections 41B to 41I, unless the context otherwise requires,—
 
-**access**, in relation to any information, means search, inspect, copy, process, analyse, manipulate, receive, or otherwise make use of the information in a way that is consistent with the purpose for which access has been allowed
+  **access**, in relation to any information, means search, inspect, copy, process, analyse, manipulate, receive, or otherwise make use of the information in a way that is consistent with the purpose for which access has been allowed
 
-**agency** includes a government department or Crown entity
+  **agency** includes a government department or Crown entity
 
-**biosecurity-related border management function** means—
+  **border information**—
 
-- **(a)** any function, duty, or power imposed or conferred on the Ministry by or under this Part:
+  - **(a)** means information—
 
-- **(b)** any other function, duty, or power imposed or conferred on the Ministry by or under this Act that is necessary—
+    - **(i)** that is required to be supplied to the Ministry or the Customs by or under this Act or the Customs and Excise Act 1996, or both, for a border protection purpose; or
 
-  - **(i)** to achieve the purpose of this Part; or
+    - **(ii)** that is otherwise lawfully supplied or collected for a border protection purpose; and
 
-  - **(ii)** for the administration of this Part:
+  - **(b)** includes, without limitation, information about—
 
-- **(c)** any function, duty, or power imposed or conferred on the Ministry by or under any of the following Acts in relation to the effective management of risks associated with the movement of goods, persons, or craft into or out of New Zealand:
+    - **(i)** goods, persons, or craft:
 
-  - **(i)** the Food Act 1981:
+    - **(ii)** import or export transactions:
 
-  - **(ii)** the Hazardous Substances and New Organisms Act 1996:
+    - **(iii)** importers or exporters; and
 
-  - **(iii)** the Agricultural Compounds and Veterinary Medicines Act 1997:
+  - **(c)** also includes data or information that is derived from, or related to, any information referred to in paragraphs (a) and (b) or any analysis of that information
 
-  - **(iv)** the Animal Products Act 1999:
+  **border protection purpose** means any lawful purpose relating to, or connected with, the performance or exercise of either or both of the following, as the case may be:
 
-  - **(v)** the Wine Act 2003:
+  - **(a)** a Ministry-related border management function:
 
-  - **(vi)** any other Act that is specified by the Governor-General, by Order in Council made under section 165A, to be an Act for the purposes of this definition
+  - **(b)** a customs-related border management function
 
-**border information**—
+  **chief executive** means the chief executive of the Customs
 
-- **(a)** means information—
+  **computer system** means the whole, or any part, of all or any of the 1 or more items described in the following paragraphs (each of which items includes all related input, output, processing, storage, software, or communication facilities, and stored data):
 
-  - **(i)** that is required to be supplied to the Ministry or the Customs by or under this Act or the Customs and Excise Act 1996, or both, for a border protection purpose; or
+  - **(a)** a computer:
 
-  - **(ii)** that is otherwise lawfully supplied or collected for a border protection purpose; and
+  - **(b)** 2 or more interconnected computers:
 
-- **(b)** includes, without limitation, information about—
+  - **(c)** any communication links between computers or to remote terminals or another device:
 
-  - **(i)** goods, persons, or craft:
+  - **(d)** 2 or more interconnected computers combined with any communication links between computers or to remote terminals or any other device
 
-  - **(ii)** import or export transactions:
+  **Customs**—
 
-  - **(iii)** importers or exporters; and
+  - **(a)** means the New Zealand Customs Service; and
 
-- **(c)** also includes data or information that is derived from, or related to, any information referred to in paragraphs (a) and (b) or any analysis of that information
+  - **(b)** includes the chief executive and any Customs officer
 
-**border protection purpose** means any lawful purpose relating to, or connected with, the performance or exercise of either or both of the following, as the case may be:
+  **customs-related border management function** means any function, duty, or power imposed or conferred on the Customs by or under the Customs and Excise Act 1996 that is necessary—
 
-- **(a)** a biosecurity-related border management function:
+  - **(a)** to achieve the purpose of that Act; or
 
-- **(b)** a customs-related border management function
+  - **(b)** for the administration of that Act
 
-**chief executive** means the chief executive of the Customs
+  **Joint Border Management System** or **JBMS** has the meaning given in section 131A of the Customs and Excise Act 1996
 
-**computer system**—
+  **Ministry** includes—
 
-- **(a)** means—
+  - **(a)** the Director-General; and
 
-  - **(i)** a computer; or
+  - **(b)** any inspector appointed under section 103
 
-  - **(ii)** 2 or more interconnected computers; or
+  **Ministry-related border management function** means—
 
-  - **(iii)** any communication links between computers or from computers to remote terminals or other devices; or
+  - **(a)** any function, duty, or power imposed or conferred on the Ministry by or under this Part:
 
-  - **(iv)** 2 or more interconnected computers combined with any communication links between computers or from computers to remote terminals or other devices; and
+  - **(b)** any other function, duty, or power imposed or conferred on the Ministry by or under this Act that is necessary—
 
-- **(b)** includes any part of the items described in paragraph (a) and all related input, output, processing, storage, software, or communication facilities, and stored information
+    - **(i)** to achieve the purpose of this Part; or
 
-**Customs**—
+    - **(ii)** for the administration of this Part:
 
-- **(a)** means the New Zealand Customs Service; and
+  - **(c)** any function, duty, or power imposed or conferred on the Ministry by or under any of the following Acts in relation to the effective management of risks associated with the movement of goods, persons, or craft into or out of New Zealand:
 
-- **(b)** includes the chief executive and any Customs officer
+    - **(i)** the Food Act 1981:
 
-**customs-related border management function** means any function, duty, or power imposed or conferred on the Customs by or under the Customs and Excise Act 1996 that is necessary—
+    - **(ii)** the Hazardous Substances and New Organisms Act 1996:
 
-- **(a)** to achieve the purpose of that Act; or
+    - **(iii)** the Agricultural Compounds and Veterinary Medicines Act 1997:
 
-- **(b)** for the administration of that Act
+    - **(iv)** the Animal Products Act 1999:
 
-**Joint Border Management System** or **JBMS** means an integrated border management computer system that—
+    - **(v)** the Wine Act 2003:
 
-- **(a)** is designed for the collection, storage, and use of border information by the Ministry and the Customs; and
+    - **(vi)** any other Act that is specified by the Governor-General, by Order in Council made under section 165A, to be an Act for the purposes of this definition.
 
-- **(b)** is administered by, and under the control of, the Customs
+- **(2)** For the purposes of the definition of computer system, a computer is interconnected with another computer if it can be lawfully used to provide access to that other computer—
 
-**Ministry** includes—
+  - **(a)** with or without access information; and
 
-- **(a)** the Director-General; and
+  - **(b)** whether or not either or both computers are currently turned on; and
 
-- **(b)** any inspector appointed under section 103.
+  - **(c)** whether or not access is currently occurring.
 
 ## History
 
 - Section 41A: inserted, on 6 April 2012, by section 4 of the Biosecurity Amendment Act 2012 (2012 No 26).
+- Section 41A(1) *biosecurity-related border management function*: repealed, on 24 June 2014, by section 7(1) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(1) *border protection purpose* paragraph (a): amended, on 24 June 2014, by section 7(2) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(1) *computer system*: replaced, on 24 June 2014, by section 7(3) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(1) *Joint Border Management System* or *JBMS*: replaced, on 24 June 2014, by section 7(4) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(1) *Ministry-related border management function*: inserted, on 24 June 2014, by section 7(1) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(2): inserted, on 24 June 2014, by section 7(5) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).

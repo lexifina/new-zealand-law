@@ -20,6 +20,7 @@
 - [Section 7B: Relationship with Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](sections/0007b-relationship-with-exclusive-economic-zone-and-continental-shelf-enviro.md)
 - [Section 7C: Public notice of decision to exempt action](sections/0007c-public-notice-of-decision-to-exempt-action.md)
 - [Section 7D: Regulations may continue exemption](sections/0007d-regulations-may-continue-exemption.md)
+- [Section 7E: Border information supplied using JBMS must be supplied in approved form and manner](sections/0007e-border-information-supplied-using-jbms-must-be-supplied-in-approved-fo.md)
 
 ### Part 2: Functions, powers, and duties
 
@@ -67,6 +68,7 @@
 *Arrival of craft*
 
 - [Section 17: Notice of craft's intended arrival in New Zealand](sections/0017-notice-of-craft-s-intended-arrival-in-new-zealand.md)
+- [Section 17A: Inward cargo report](sections/0017a-inward-cargo-report.md)
 - [Section 18: Arrival of craft in New Zealand](sections/0018-arrival-of-craft-in-new-zealand.md)
 - [Section 19: Persons in charge of certain craft to obey directions of inspector or authorised person](sections/0019-persons-in-charge-of-certain-craft-to-obey-directions-of-inspector-or.md)
 
@@ -145,6 +147,7 @@
 
 *Information sharing for joint border management*
 
+- [Section 41GAA: Application of sections 41G to 41I](sections/0041gaa-application-of-sections-41g-to-41i.md)
 - [Section 41G: Collection of border information](sections/0041g-collection-of-border-information.md)
 - [Section 41H: Requirement by or under this Act to supply border information is complied with if information is supplied to Customs or other agency](sections/0041h-requirement-by-or-under-this-act-to-supply-border-information-is-compl.md)
 - [Section 41I: Ministry may access border information](sections/0041i-ministry-may-access-border-information.md)
@@ -485,6 +488,7 @@
 
 - [Section 154M: Section 154M offence](sections/0154m-section-154m-offence.md)
 - [Section 154N: Section 154N offences](sections/0154n-section-154n-offences.md)
+- [Section 154NA: Section 154NA offence relating to failure to update information supplied in advance](sections/0154na-section-154na-offence-relating-to-failure-to-update-information-suppli.md)
 - [Section 154O: Section 154O offences](sections/0154o-section-154o-offences.md)
 - [Section 155: Proof of permission, etc](sections/0155-proof-of-permission-etc.md)
 - [Section 156: Liability of principals and agents](sections/0156-liability-of-principals-and-agents.md)
@@ -536,7 +540,7 @@
 - [Section 164C: Registration of unwanted organisms](sections/0164c-registration-of-unwanted-organisms.md)
 - [Section 164D: Consultation about regulations](sections/0164d-consultation-about-regulations.md)
 - [Section 165: Regulations](sections/0165-regulations.md)
-- [Section 165A: Regulations relating to definition of biosecurity-related border management function in section 41A](sections/0165a-regulations-relating-to-definition-of-biosecurity-related-border-manag.md)
+- [Section 165A: Regulations relating to definition of Ministry-related border management function in section 41A(1)](sections/0165a-regulations-relating-to-definition-of-ministry-related-border-manageme.md)
 - [Section 166: General provisions as to regulations](sections/0166-general-provisions-as-to-regulations.md)
 - [Section 167: Repeals and revocations](sections/0167-repeals-and-revocations.md)
 - [Section 168: Enactments amended](sections/0168-enactments-amended.md)

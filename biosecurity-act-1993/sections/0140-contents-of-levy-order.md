@@ -14,9 +14,15 @@
 
   - **(f)** when and how the levy is to be paid; and
 
-  - **(g)** the maximum rate of levy; and
+  - **(g)** on the rate of levy,—
 
-  - **(h)** how the actual rate of the levy is to be set; and
+    - **(i)** whether there is to be a single rate or 2 or more different rates; and
+
+    - **(ii)** if there are to be 2 or more different rates, the things to which the different rates apply; and
+
+    - **(iii)** the maximum for each rate; and
+
+  - **(h)** how each actual rate of the levy is to be set (if, or insofar as, the order does not set each actual rate); and
 
   - **(i)** how the rates of the levy and variation of rates are to be notified; and
 
@@ -34,4 +40,6 @@
 
 ## History
 
+- Section 140(1)(g): replaced, on 24 June 2014, by section 10 of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 140(1)(h): replaced, on 24 June 2014, by section 10 of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 140(2)(d): inserted, on 26 November 1997, by section 93 of the Biosecurity Amendment Act 1997 (1997 No 89).
