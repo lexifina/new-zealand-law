@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Order 2014 (LI 2014/184): clause 14
+
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): section 27
 
 Companies Amendment Act 2013 (2013 No 111): section 14
