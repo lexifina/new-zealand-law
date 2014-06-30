@@ -20,11 +20,12 @@
 
 ### Link with subpart DA
 
-- **(3)** This section overrides the exempt income limitation.
-  The general permission must still be satisfied and the other general limitations still apply.
+- **(3)** This section supplements the general permission and overrides the exempt income limitation.
+  The other general limitations still apply.
 
 *Defined in this Act: company, conduit tax relief company, deduction, dividend, exempt income, exempt income limitation, general limitation, general permission, non-resident, shareholder*
 
 ## History
 
 - Section DB 44 was inserted, as from 1 October 2005, by section 180 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section DB 44(3): replaced (with effect on 1 October 2005 and applying for expenditure incurred on and after 1 October 2005), on 30 June 2014, by section 198(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

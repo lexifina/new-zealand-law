@@ -2757,9 +2757,9 @@ where—
 
   - **(ii)** it is expected to be capable of being used for breeding when it reaches maturity
 
-**hire purchase agreement** —
+**hire purchase agreement**—
 
-- **(a)** means an agreement under which goods are let or hired with an option to purchase, however the agreement describes the payments, under which the person who agrees to purchase the goods is given possession of them before the total amount payable has been paid; and
+- **(a)** an agreement under which goods are let or hired with an option to purchase, however the agreement describes the payments; and
 
 - **(b)** means an agreement for the purchase of goods by instalment payments, however the agreement describes the payments, under which the person who agrees to purchase the goods is given possession of them before the total amount payable has been paid; and
 
@@ -7343,6 +7343,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *gifting settlor*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(20) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *group of companies*: amended, on 19 December 2007, by section 182(21) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *GST ratio*: inserted, on 1 October 2007, by section 191(26) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *hire purchase agreement* paragraph (a): replaced (with effect on 1 April 2005 and applying for the 2005–06 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2005 to 22 November 2013, and relating to the application of the Goods and Services Tax Act 1985 to hire purchase agreements, and relying on the definition of *hire purchase agreement* as it was before this amendment), on 30 June 2014, by section 204(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section OB 1 *IFRS 4*: inserted (with effect on 1 April 2006), on 6 October 2009, by section 844(14) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *IFRS*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(22) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *IFRS taxpayer method*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(22) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

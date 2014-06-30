@@ -44,7 +44,7 @@
 
 ### Election treated as continuing
 
-- **(6)** A person who has made an election is treated as making the same election for all later income years, unless—
+- **(6)** An election made by a person under subsection (2) applies for the income year referred to in subsection (1)(c) and all later income years, unless—
 
   - **(a)** the Commissioner agrees in writing to allow the person to revoke the election; or
 
@@ -93,3 +93,7 @@
   **foreign source income** means income that is not derived from New Zealand and that is not exempt income.
 
 *Defined in this Act: annual income tax balance date, assessable income, attributed CFC income, attributing interest, Commissioner, company, deduction, derived from New Zealand, dividend, exempt income, FIF income, financial arrangements rules, foreign expenditure, foreign source income, income, income year, net income, resident in New Zealand, return of income, tax year*
+
+## History
+
+- Section EG 1(6): amended (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 30 June 2014, by section 200(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

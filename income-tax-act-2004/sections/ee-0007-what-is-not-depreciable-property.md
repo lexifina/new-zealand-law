@@ -6,7 +6,7 @@ The following property is not *depreciable property*:
 
 - **(b)** trading stock:
 
-- **(c)** livestock to which subpart EB (Valuation of trading stock (including dealer's livestock)) applies:
+- **(c)** livestock to which subpart EC (Valuation of livestock) applies:
 
 - **(d)** financial arrangements:
 
@@ -27,4 +27,5 @@ The following property is not *depreciable property*:
 ## History
 
 - Paragraphs (a) to (i) were amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Section EE 7(c): amended (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 30 June 2014, by section 199(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EE 7(e): replaced (with effect on 1 April 2005, applying for the 2005–06 and later income years), on 17 July 2013, by section 158(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
