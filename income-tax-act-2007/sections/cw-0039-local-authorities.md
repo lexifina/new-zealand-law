@@ -10,7 +10,7 @@
 
 ### Exclusion: amounts received in trust
 
-- **(3)** Subsection (2) does not apply to an amount of income that a local authority derives as a trustee.
+- **(3)** Subsection (2) does not apply to an amount of income that a local authority derives as a trustee, other than an amount distributed as beneficiary income to a beneficiary who derives the amount as exempt income.
 
 ### Exclusion: certain amounts from commercial undertakings
 
@@ -34,4 +34,5 @@
 
 ## History
 
+- Section CW 39(3): amended, on 30 June 2014, by section 29 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 39(4)(c)(i): substituted, on 1 April 2008, by section 330 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

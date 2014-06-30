@@ -6,6 +6,8 @@
 
   - **(a)** a person has an income interest of 10% or more in a CFC for an accounting period under sections EX 14 to EX 17; and
 
+  - **(ab)** as a result of an income interest of the CFC in a FIF, the person has an indirect income interest (an *indirect attributing interest*) in the FIF that would be an attributing interest for the person if held as a direct income interest; and
+
   - **(b)** because section EX 21(33) applies, FIF income and FIF loss is not taken into account in calculating the net attributable CFC income or loss of the CFC for the period for the person.
 
 ### Calculation of FIF income or loss
@@ -20,7 +22,7 @@
 
   - **(a)** **income interest** is the person’s income interest in the CFC for the period under sections EX 8 to EX 13:
 
-  - **(b)** **CFC’s FIF income or loss** is the CFC’s FIF income or loss for the period calculated under subsections (4) and (5).
+  - **(b)** *CFC's FIF income or loss* is the CFC's FIF income or loss for the period, calculated under subsections (4) and (5), from FIFs in which the person has an indirect attributing interest.
 
 ### Application of FIF rules to choice of method
 
@@ -28,9 +30,9 @@
 
   - **(a)** choose, under sections EX 44 to EX 48, the calculation method for calculating the CFC’s FIF income or loss; and
 
-  - **(b)** otherwise apply the calculation rules in sections EX 44 to EX 61 as if the person directly held the attributing interest; and
+  - **(b)** otherwise apply the calculation rules in section EX 44 to EX 61 to the CFC and the CFC's interest in the FIF; and
 
-  - **(c)** apply the FIF loss ring-fencing rules in section DN 8 (Ring-fencing cap on deduction: attributable FIF income method) as if the person directly held the attributing interest.
+  - **(c)** apply the FIF loss ring-fencing rules in section DN 8 (Ring-fencing cap on deduction: attributable FIF income method) to the CFC and the CFC's interest in the FIF.
 
 ### Exceptions
 
@@ -44,13 +46,16 @@
 
 - **(7)** The CFC's FIF income or loss does not include income from an income interest of less than 10% in a FIF if the CFC meets the requirements of a determination made by the Commissioner under section 91AAQ of the Tax Administration Act 1994.
 
-*Defined in this Act: accounting period, amount, attributing interest, calculation method, CFC, company, FIF, FIF income, FIF loss, FIF rules, grey list, income interest, income year, loss*
+*Defined in this Act: accounting period, amount, attributing interest, calculation method, CFC, company, direct income interest, FIF, FIF income, FIF loss, FIF rules, grey list, income interest, income year, loss*
 
 ## History
 
 - Section EX 58(1)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 180(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 58(1)(ab): inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 97(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 58(1)(b): amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 39(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 58(4)(c): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 39(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 58(3)(b): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), by section 97(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 58(4)(b): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), by section 97(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 58(4)(c): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), by section 97(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 58(5) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 39(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 58(5): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 49(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 58(6) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 180(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -58,3 +63,4 @@
 - Section EX 58(7) heading: added (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 42(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 58(7): added (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 42(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 58 list of defined terms *branch equivalent income*: repealed (with effect on 1 July 2009), on 7 May 2012, by section 39(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 58 list of defined terms *direct income interest*: inserted (with effect on 1 April 2014), on 30 June 2014, by section 97(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

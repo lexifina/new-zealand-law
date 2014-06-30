@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when––
+- **(1)** This section applies when—
 
   - **(a)** section EW 15D(2)(ac) or (ad) (IFRS financial reporting method) modifies an IFRS rule so that the person does not allocate interest for a financial arrangement for the 2014–15 income year; and
 

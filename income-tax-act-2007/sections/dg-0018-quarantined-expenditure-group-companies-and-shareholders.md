@@ -67,7 +67,7 @@
 > Aircraft is 100% owned by Parent Ltd, which has apportioned interest expenditure of $5,000 calculated under section DG 12.
 > Parent has 2 equal shareholders, Alisa who has apportioned interest expenditure of $8,000, and Hamish who has apportioned interest expenditure of $1,000, both calculated under section DG 14.
 > Parent must apply section DG 18 first, and is not required to quarantine any of its interest expenditure; the outstanding profit balance is reduced to $7,000 ($12,000 − $5,000).
-> Alisa’s and Hamish’s share of the outstanding profit balance is $3,500 each ($7,500 × 50%).
+> Alisa’s and Hamish’s share of the outstanding profit balance is $3,500 each ($7,000 × 50%).
 > Alisa must quarantine $4,500 of interest expenditure ($8,000 − $3,500);
 > Hamish is not required to quarantine any interest expenditure.
 
@@ -76,3 +76,4 @@
 ## History
 
 - Section DG 18: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 18 example: amended (with effect on 1 April 2013), on 30 June 2014, by section 59 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

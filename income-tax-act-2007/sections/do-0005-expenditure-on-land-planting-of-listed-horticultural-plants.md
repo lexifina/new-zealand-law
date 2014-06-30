@@ -24,7 +24,8 @@
 
 - **(4)** For expenditure to which subsections (6) and (7) do not apply for the income year, the amount of the deduction under subsection (2) is calculated using the formula—
 
-> rate × diminished value.
+| rate × diminished value. |
+| --- |
 
 ### Definition of items in formula
 
@@ -63,4 +64,4 @@
 
 ## History
 
-- Section DO 5(4) formula: replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 33(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DO 5(4) formula: replaced (with effect on 1 April 2014 and applying for listed horticultural plants that are planted on land on or after the first day of the 2013–14 income year), on 30 June 2014, by section 60(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

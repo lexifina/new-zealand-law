@@ -11,11 +11,13 @@
 
 ### When election takes effect
 
-- **(3)** The election takes effect on the first day of—
+- **(3)** The election takes effect on—
 
-  - **(a)** the income year in which the person’s notice is given; or
+  - **(a)** the first day of the income year in which the person's notice is given; or
 
-  - **(b)** the next income year, if the person nominates that date in the notice.
+  - **(b)** the first day of the next income year, if the person nominates that date in the notice; or
+
+  - **(c)** the day on which the person does not comply with the person's rules contained in the register of charities under the Charities Act 2005, if the person nominates that date in the notice.
 
 ### When election no longer effective
 
@@ -26,3 +28,7 @@
   - **(b)** stops being a Maori authority.
 
 *Defined in this Act: Commissioner, income year, Maori authority, notice, notify*
+
+## History
+
+- Section HF 11(3): replaced, on 30 June 2014, by section 126 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

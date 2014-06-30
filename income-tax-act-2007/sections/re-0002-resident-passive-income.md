@@ -38,7 +38,9 @@
 
     - **(ii)** by the Commissioner under section RP 18 (Deposits in tax pooling accounts):
 
-  - **(h)** interest payable under section 120D or Part 7 of the Tax Administration Act 1994.
+  - **(h)** interest payable under section 120D or Part 7 of the Tax Administration Act 1994:
+
+  - **(i)** interest arising because section EI 2 (Interest from inflation-indexed instruments) applies to an inflation-indexed instrument.
 
 ### Inclusions in interest
 
@@ -108,6 +110,8 @@
 - Section RE 2(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 525(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RE 2(1)(c): amended, on 1 April 2008, by section 542(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2(3)(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 525(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RE 2(3)(h): amended, on 30 June 2014, by section 140(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section RE 2(3)(i): inserted, on 30 June 2014, by section 140(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section RE 2(5)(a)(i): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 127(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RE 2(5)(bb): inserted (with effect from 1 April 2008), on 29 May 2008, by section 44(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RE 2(5)(c): repealed (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 146(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -127,6 +131,7 @@
 - Section RE 2 list of defined terms *FDP ratio*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2 list of defined terms *group investment fund*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2 list of defined terms *imputation ratio*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms *inflation-indexed instrument*: inserted, on 30 June 2014, by section 140(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section RE 2 list of defined terms *non-cash dividend*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2 list of defined terms *portfolio investment entity*: inserted (with effect from 1 April 2008), on 29 May 2008, by section 44(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RE 2 list of defined terms *resident in New Zealand*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 525(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

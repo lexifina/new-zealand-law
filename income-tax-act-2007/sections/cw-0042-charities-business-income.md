@@ -41,7 +41,7 @@
 
 ### Control over business
 
-- **(5)** For the purposes of subsection (1)(c) for an income year, a person is treated as having some control over the business, and as being able to direct or divert amounts from the business to their own benefit or advantage if, in the tax year,—
+- **(5)** For the purposes of subsection (1)(c) and section CW 42B(2)(c) and (4) for an income year, a person is treated as having some control over the business, and as being able to direct or divert amounts from the business to their own benefit or advantage if, in the tax year,—
 
   - **(a)** they are, in any way, whether directly or indirectly, able to determine, or materially influence the determination of,—
 
@@ -61,7 +61,7 @@
 
 ### Control: settlor asset disposed of to trust
 
-- **(6)** For the purposes of subsection (5), a person is treated as a settlor of a trust, and as gaining a benefit or advantage in the carrying on of a business of the trust, if—
+- **(6)** For the purposes of subsection (5) and section CW 42B(2)(c) and (4), a person is treated as a settlor of a trust, and as gaining a benefit or advantage in the carrying on of a business of the trust, if—
 
   - **(a)** they have disposed of an asset to the trust, and the asset is used by the trust in the carrying on of the business; and
 
@@ -69,7 +69,7 @@
 
 ### No control
 
-- **(7)** For the purposes of subsection (1)(c), a person is not treated as having some control over the business merely because—
+- **(7)** For the purposes of subsection (1)(c) and section CW 42B(2)(c) and (5), a person is not treated as having some control over the business merely because—
 
   - **(a)** they provide professional services to the trust or company by which the business is carried on; and
 
@@ -85,7 +85,7 @@
 
 ### Benefit or advantage
 
-- **(8)** For the purposes of subsection (1)(c), a benefit or advantage to a person—
+- **(8)** For the purposes of subsection (1)(c) and section CW 42B(2)(c) and (6), a benefit or advantage to a person—
 
   - **(a)** may or may not be something that is convertible into money:
 
@@ -123,8 +123,9 @@
 
 - Section CW 42(1)(b): amended, on 1 July 2008, by section 21(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section CW 42(2): substituted, on 1 April 2008, by section 332 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 42(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 48 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CW 42(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 48 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CW 42(8): amended (with effect on 1 April 2008), on 6 October 2009, by section 48 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 42(5): amended (with effect on 14 April 2014), on 30 June 2014, by section 31(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 42(6): amended (with effect on 14 April 2014), on 30 June 2014, by section 31(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 42(7): amended (with effect on 14 April 2014), on 30 June 2014, by section 31(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 42(8): amended (with effect on 14 April 2014), on 30 June 2014, by section 31(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 42(9): amended (with effect on 1 April 2008), on 6 October 2009, by section 48 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CW 42 list of defined terms *tax charity*: inserted, on 1 July 2008, by section 21(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

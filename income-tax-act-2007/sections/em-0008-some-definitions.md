@@ -1,8 +1,8 @@
 # Section EM 8: Some definitions
 
-In this subpart,––
+In this subpart,—
 
-**Australian non-attributing shares** means a person's rights in a FIF in an income year if the rights––
+**Australian non-attributing shares** means a person's rights in a FIF in an income year if the rights—
 
 - **(a)** are a share in a company resident in Australia at all times in the year when the person holds a right in the company; and
 
@@ -12,13 +12,13 @@ In this subpart,––
 
 **fair dividend rate hedge portion** means the percentage portion of the hedging of the foreign currency exchange rate movements in the value of a person's assets for an eligible hedge under this subpart
 
-**hedge**––
+**hedge**—
 
 - **(a)** means 1 or more related financial arrangements that a person enters into with the sole purpose and net effect of offsetting exposure to foreign currency exchange rate movements in the value of their assets, and **hedging** is the effect of holding a hedge for that purpose; and
 
 - **(b)** includes, in a hedge described in paragraph (a), a hedge of that hedge
 
-**investor interest** means––
+**investor interest** means—
 
 - **(a)** if the relevant entity is a company, a shareholding that gives the holder an entitlement to a distribution of the proceeds from the entity's investments; or
 

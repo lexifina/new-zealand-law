@@ -28,7 +28,7 @@
 
 ### Single test for each CFC
 
-- **(4)** In determining whether CFCs are non-attributing active CFCs for an accounting period under a test in section EX 21D or EX 21E, an interest holder must not use the result of a test applied to a test group that includes a CFC if the person uses for the period a result of the same or a different test applied to the CFC, alone or as part of a different test group.
+- **(4)** In determining whether CFCs are non-attributing active CFCs for an accounting period under a test in section EX 21D or EX 21E, an interest holder must not use the result of a test applied to a test group that includes a CFC if the person, or a member of a wholly-owned group to which the person belongs, uses for the period a result of the same or a different test applied to the CFC, alone or as part of a different test group.
 
 *Defined in this Act: accounting period, CFC, group of companies, non-attributing active CFC*
 
@@ -38,4 +38,5 @@
 - Section EX 21B(1): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 44(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 21B(4) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 24(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21B(4): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 24(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21B(4): amended (with effect on 1 July 2009), on 30 June 2014, by section 89 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21B list of defined terms *group of companies*: inserted (with effect on 30 June 2009), on 2 November 2012, by section 44(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

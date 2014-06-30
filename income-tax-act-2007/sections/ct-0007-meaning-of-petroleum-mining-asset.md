@@ -16,7 +16,11 @@
 
 ### Exclusion
 
-- **(2)** **Petroleum mining asset** does not include land.
+- **(2)** **Petroleum mining asset** does not include—
+
+  - **(a)** land:
+
+  - **(b)** an underground gas storage facility as that term is defined in section 2 of the Crown Minerals Act 1991.
 
 ### Activities: inclusions
 
@@ -47,3 +51,7 @@
   - **(c)** it is not treatment at the production facilities.
 
 *Defined in this Act: land, permit area, petroleum, petroleum miner, petroleum mining asset, petroleum permit, removal or restoration operations*
+
+## History
+
+- Section CT 7(2): replaced, on 30 June 2014, by section 21 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

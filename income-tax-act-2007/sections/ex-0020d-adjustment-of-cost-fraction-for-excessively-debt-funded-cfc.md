@@ -52,11 +52,11 @@
 
   - **(a)** if paragraph (b) does not apply, zero; or
 
-  - **(b)** if the interest holder chooses to rely on this paragraph and the item *total CFC's assets* is greater than the item *total CFC's debts*, the lesser of the item *total CFC's debts* and the total amount of outstanding balances for financial arrangements—
+  - **(b)** if the interest holder chooses to rely on this paragraph and the item *total CFC's assets* is greater than the item *total CFC's debts*, the lesser of the item *total CFC's debts* and the total of amounts, each of which is the outstanding balance for a financial arrangement, a fixed-rate foreign equity, or a share giving a right to a deductible foreign equity distribution,—
 
-    - **(i)** under which the CFC provides funds to another CFC that is associated with the CFC under section YB 2 (Two companies) or to a FIF for which the interest holder uses the attributable FIF income method and that is associated with the CFC under section YB 2; and
+    - **(i)** under which the CFC provides funds to another CFC associated with the CFC under section YB 2 (Two companies) or to a FIF for which the interest holder uses the attributable FIF income method and that is associated with the CFC under section YB 2; and
 
-    - **(ii)** which produce for the CFC an amount included in the item *arrangement* under section EX 20B(4).
+    - **(ii)** that produces for the CFC an amount that is included in the item arrangement under section EX 20B(4) or is a deductible foreign equity distribution or a distribution for fixed-rate foreign equity.
 
 ### Total CFC's assets
 
@@ -103,8 +103,7 @@
 - Section EX 20D(1): amended (with effect on 30 June 2009), on 2 November 2012, by section 43(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20D(6)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D(6)(c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20D(7)(b)(i): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20D(7)(b)(ii): amended (with effect on 30 June 2009), on 7 December 2009, by section 25(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20D(7)(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 88(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20D(9) heading: amended (with effect on 30 June 2009), on 2 November 2012, by section 43(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20D(9): amended (with effect on 30 June 2009), on 2 November 2012, by section 43(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20D(10) heading: amended (with effect on 30 June 2009), on 2 November 2012, by section 43(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

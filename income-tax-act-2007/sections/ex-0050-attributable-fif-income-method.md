@@ -117,7 +117,7 @@
 
 ### Calculation of additional FIF income or loss
 
-- **(6)** If the FIF itself has an income interest, calculated under subsection (4), in a foreign company for the accounting period, the person has additional FIF income or loss calculated using the formula—
+- **(6)** If the FIF has an income interest in a foreign company for the accounting period and, as a result, the person has an indirect income interest (an *indirect attributing interest*) in the foreign company that would be an attributing interest for the person if held as a direct income interest, the person has additional FIF income or loss calculated using the formula—
 
 > interest × FIF’s FIF income or loss.
 
@@ -127,7 +127,7 @@
 
   - **(a)** **interest** is the person’s income interest in the FIF for the period:
 
-  - **(b)** **FIF’s FIF income or loss** is the FIF’s FIF income or loss calculated under the rules in section EX 58(4) and (5), as if—
+  - **(b)** **FIF's FIF income or loss** is the FIF's FIF income or loss for the period from foreign companies in which the person has an indirect attributing interest, calculated under the rules in section EX 58(4) and (5) as if—
 
     - **(i)** the FIF were the CFC referred to; and
 
@@ -210,6 +210,8 @@
 - Section EX 50(4C)(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by section 52(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 50(5)(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(5)(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 50(6): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 95(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 50(7)(b): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 95(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 50(7B) heading: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(7B): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(7B)(a)(i): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 48(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

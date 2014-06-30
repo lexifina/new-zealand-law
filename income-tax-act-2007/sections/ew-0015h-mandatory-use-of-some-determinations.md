@@ -13,9 +13,7 @@
   - **(c)** *Determination G22A:
     Optional convertible notes denominated in New Zealand dollars:*
 
-  - **(d)** *Determination G29:
-    Agreements for sale and purchase of property denominated in foreign currency: exchange rate to determine the acquisition price and method for spreading income and**expenditure*.
-    However, when applying *Determination G29*, *Determination G9C*, and not *Determination G9A*, must be used:
+  - **(d)**
 
   - **(e)** a method other than those set out in paragraphs (a) to (d) if the alternative—
 
@@ -34,4 +32,4 @@
 ## History
 
 - Section EW 15H: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 15H(1)(d): amended (with effect on 1 April 2009), on 6 October 2009, by section 139(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15H(1)(d): repealed (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by section 79(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

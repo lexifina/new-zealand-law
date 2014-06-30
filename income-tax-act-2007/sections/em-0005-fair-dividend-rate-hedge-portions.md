@@ -17,7 +17,7 @@
 
 - **(4)** The maximum fair dividend rate hedge portion for a person's eligible hedge (the **calculation hedge**) is the lesser of 100% and the amount, expressed as a percentage, calculated, using the formula in this subsection, when the hedge is first entered into.
   Subsection (8) overrides this subsection.
-  The formula is––
+  The formula is—
 
 | 1.05 × (eligible currency assets + proxied currency assets) − FDR hedges amount |
 | --- |
@@ -25,11 +25,11 @@
 
 ### Definition of items in formula
 
-- **(5)** In the formula in subsection (4), all items are expressed in the calculation currency (*see*: **eligible currency assets**), and––
+- **(5)** In the formula in subsection (4), all items are expressed in the calculation currency (*see*: **eligible currency assets**), and—
 
   - **(a)** **eligible currency assets** is the total market value of a person's assets described in section EM 1(1)(a) and (b) that are denominated in the same currency (the **calculation currency**) that the calculation hedge hedges:
 
-  - **(b)** **proxied currency assets** is,––
+  - **(b)** **proxied currency assets** is,—
 
     - **(i)** unless subparagraph (ii) or (iii) applies, the total market value of a person's assets described in section EM 1(1)(a) and (b) that are denominated in a currency (the **proxied currency**) other than the calculation currency, if an eligible hedge that is denominated in the calculation currency acts like hedging for the assets due to a relationship between exchange rate movements in the proxied currency and the calculation currency:
 
@@ -45,7 +45,7 @@
 
 - **(6)** The maximum fair dividend rate hedge portion for a person's eligible hedge (the **calculation hedge**) is the lesser of the amounts, expressed as percentages, calculated using the formula in this subsection and the formula in subsection (9), when the hedge is first entered into.
   Subsection (8) overrides this subsection.
-  The formula is––
+  The formula is—
 
 | 1 − |  | non-eligible currency assets |
 | --- | --- | --- |
@@ -53,7 +53,7 @@
 
 ### Definition of items in formula
 
-- **(7)** In the formula in subsection (6), all items are expressed in New Zealand currency, and––
+- **(7)** In the formula in subsection (6), all items are expressed in New Zealand currency, and—
 
   - **(a)** **non-eligible currency assets** is the total market value of a person's assets that:
 
@@ -77,7 +77,7 @@
 
 ### Definition of items in formula
 
-- **(10)** In the formula in subsection (9), all items are expressed in New Zealand currency, and––
+- **(10)** In the formula in subsection (9), all items are expressed in New Zealand currency, and—
 
   - **(a)** **eligible currency assets** is the total market value of a person's assets described in section EM 1(1)(a) and (b):
 

@@ -54,9 +54,27 @@
 
 - **(8)** For the purposes of this subpart, **asset value** means the value of the asset at the end of an income year, using—
 
-  - **(a)** for land, including an improvement to land, the amount given by the later of either its most recent capital value or annual value (as set by the relevant local authority), or its cost on acquisition (or market value, if the transaction involves an associated person):
+  - **(a)** for land, including an improvement to land, the amount given under subsection (8B):
 
   - **(b)** for other property, its adjusted tax value.
+
+### Asset value for land, including improvements to land
+
+- **(8B)** For the purposes of subsection (8)(a), the asset value is the following amount, as applicable:
+
+  - **(a)** the amount given by the later of either—
+
+    - **(i)** its most recent capital value or annual value as set by the relevant local authority; or
+
+    - **(ii)** its cost on acquisition or, if the transaction involves an associated person, its market value:
+
+  - **(b)** if the land or improvement to land is a leasehold estate in land, the market value of the leasehold estate which the person may establish by a valuation that is or has been made by a registered valuer no more than 3 years before the end of the income year:
+
+  - **(c)** if different activities are carried out on the land on a single certificate of title within the meaning of the Land Transfer Act 1952, the value applying under paragraph (a) or (b), as applicable, adjusted as follows:
+
+    - **(i)** by multiplying the value by the percentage that the area of land that is the portion of the land used in relation to the asset to which this subpart applies bears to the total land area described in the certificate of title:
+
+    - **(ii)** by a valuation that is or has been made by a registered valuer no more than 3 years before the end of the income year, of the portion of land used in relation to the asset to which this subpart applies.
 
 ### Meaning of debt value
 
@@ -72,7 +90,7 @@
 > The company has debt of $40,000, with associated interest expenditure of $4,000.
 > Since the debt value is less than the asset value, all the interest expenditure must be apportioned (section DG 11(3)).
 >
-> Boat Ltd has a charter boat whose cost is $60,000.
+> Boat Ltd has a charter boat whose adjusted tax value is $60,000.
 > The company has debt of $100,000, with associated interest expenditure of $10,000.
 > Since the debt value is more than the asset value, the company must apportion interest expenditure of $6,000 (section DG 11(4)–(6)).
 > The formula is $10,000 × ($60,000/$100,000) = $6,000.
@@ -82,3 +100,7 @@
 ## History
 
 - Section DG 11: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 11(8)(a): replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 30 June 2014, by section 55(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 11(8B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 30 June 2014, by section 55(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 11(8B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 30 June 2014, by section 55(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 11 example: amended (with effect on 1 April 2013), on 30 June 2014, by section 59 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

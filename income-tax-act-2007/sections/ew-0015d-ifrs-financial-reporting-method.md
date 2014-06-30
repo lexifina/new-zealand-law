@@ -18,6 +18,9 @@
   - **(ad)** if the financial arrangement is a loan with a fair value (the *loan initial value*) when the loan is initially entered into that, because of the loan's interest rate, is less than the face value (the *consideration initial value*) at that time, then no amount is allocated to equity or to profit or loss, to the extent to which the amount relates solely to the difference, because of interest rates, between the consideration initial value and the loan initial value.
     Also, no interest is allocated subsequent to the initial entry on account of a movement in the fair value of the loan, to the extent to which the movement relates solely to the difference, because of interest rates, between the consideration initial value and the loan initial value:
 
+  - **(ae)** if the financial arrangement is a foreign ASAP, or is an IFRS designated FX hedge for a foreign ASAP, sections EW 32 and EW 33B apply to value, for IFRS rules, the relevant property or service.
+    Section EW 33B also provides rules for subsequently adjusting the treatment of the relevant hedge:
+
   - **(b)** even though an amount arising from the use of the fair value method may be allocated to equity reserves under IFRSs, the amount must be allocated to an income year for tax purposes.
 
 ### Fair value method not used for certain financial arrangements
@@ -26,12 +29,7 @@
 
   - **(a)** the financial arrangement is treated under IFRSs by the person as a hedge of another financial arrangement; and
 
-  - **(b)** the person uses for the other financial arrangement a method that is neither of the following:
-
-    - **(i)** the IFRS financial reporting method:
-
-    - **(ii)** the method required under *Determination G29:
-      Agreements for sale and purchase of property denominated in foreign currency: exchange rate to determine the acquisition price and method for spreading income and expenditure*.
+  - **(b)** the person uses for the other financial arrangement a method that is not the IFRS financial reporting method.
 
 ### Meaning of impaired credit adjustment
 
@@ -41,7 +39,7 @@
 
   - **(b)** for a financial arrangement not accounted for under the fair value method, credit impairment adjustments made under IFRSs.
 
-*Defined in this Act: amount, derivative instrument, fair value method, IFRS, impaired credit adjustment, income year, NZIAS 23, tax*
+*Defined in this Act: amount, derivative instrument, fair value method, foreign ASAP, FX hedge, IFRS, impaired credit adjustment, income year, NZIAS 23, tax*
 
 ## History
 
@@ -50,8 +48,11 @@
 - Section EW 15D(2)(ab): inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15D(2)(ac): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 51(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EW 15D(2)(ad): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 51(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EW 15D(2)(ae): inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by section 76(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 15D(2B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15D(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15D(2B)(b): substituted (with effect on 1 April 2008), on 29 August 2011, by section 32 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EW 15D(2B)(b): replaced (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by section 76(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 15D list of defined terms *derivative instrument*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15D list of defined terms *foreign ASAP*: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by section 76(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 15D list of defined terms *FX hedge*: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by section 76(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 15D list of defined terms *NZIAS 23*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

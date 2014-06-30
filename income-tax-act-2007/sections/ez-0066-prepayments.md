@@ -6,7 +6,7 @@
 
 ### Unexpired portion
 
-- **(2)** For the purposes of subsection (1), the **unexpired portion** is the unexpired portion that New Zealand Railways Corporation would have had by applying section EA 3(4) to (7) (Prepayments) on 30 December 2012 to an amount of expenditure incurred by New Zealand Railways Corporation in connection with a Railways asset or liability, treating––
+- **(2)** For the purposes of subsection (1), the **unexpired portion** is the unexpired portion that New Zealand Railways Corporation would have had by applying section EA 3(4) to (7) (Prepayments) on 30 December 2012 to an amount of expenditure incurred by New Zealand Railways Corporation in connection with a Railways asset or liability, treating—
 
   - **(a)** 30 December 2012 as the end of an income year; and
 

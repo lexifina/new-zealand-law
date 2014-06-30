@@ -76,9 +76,9 @@
 
     - **(ii)** the amount of the expenditure on the replacement item:
 
-  - **(b)** *excess* is the excess recovery for the affected property:
+  - **(b)** *excess* is the excess recovery for the affected class:
 
-  - **(c)** *affected cost* is the total cost for the person of the affected property.
+  - **(c)** *affected cost* is the total cost for the person of the affected class.
 
 ### Effect of acquiring item of replacement property if suspended recovery income from affected property in pool
 
@@ -186,6 +186,8 @@
 - Section EZ 23B(4): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(3)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(4)(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(3)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(5)(a)(i): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(5)(b): amended (with effect on 4 September 2010), on 30 June 2014, by section 98(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EZ 23B(5)(c): amended (with effect on 4 September 2010), on 30 June 2014, by section 98(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EZ 23B(6): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(5)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(6)(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(5)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(6)(a)(ii): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(5)(c) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

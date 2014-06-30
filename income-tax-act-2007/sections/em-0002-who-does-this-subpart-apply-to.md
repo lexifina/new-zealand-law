@@ -2,7 +2,7 @@
 
 ### Who does this subpart apply to?
 
-- **(1)** This subpart applies to a person if section EM 1 applies to the person, to the extent to which the person––
+- **(1)** This subpart applies to a person if section EM 1 applies to the person, to the extent to which the person—
 
   - **(a)** is listed in schedule 29, part A or B (Portfolio investment entities: listed investors), but is not a life insurer:
 
@@ -10,7 +10,7 @@
 
   - **(c)** is a fund that is equivalent to an investor class described in section HM 22(1) (Exceptions for certain funds):
 
-  - **(d)** is a group investment fund, superannuation fund, or unit trust in which––
+  - **(d)** is a group investment fund, superannuation fund, or unit trust in which—
 
     - **(i)** 20 or more people hold an investor interest, and each person who holds an investor interest has 20% or less of the total investor interests for the fund or trust:
 

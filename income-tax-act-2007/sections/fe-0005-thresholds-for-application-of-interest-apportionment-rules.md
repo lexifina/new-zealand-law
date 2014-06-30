@@ -44,7 +44,7 @@
 
 - **(1BC)** The adjusted net profit for a group is the amount calculated using the formula—
 
-|  | net – attributed + net interest + depreciation + amortisation. |  |
+|  | net − attributed + net interest + depreciation + amortisation. |  |
 | --- | --- | --- |
 
 ### Definition of items in formula

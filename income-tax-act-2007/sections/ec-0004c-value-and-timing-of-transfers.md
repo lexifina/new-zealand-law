@@ -18,7 +18,7 @@
 
 ### Different tax year: transferee later
 
-- **(5)** If the transferee acquires the relevant livestock in a tax year (the **later tax year**) later than the tax year in which the transferor disposes of it, then––
+- **(5)** If the transferee acquires the relevant livestock in a tax year (the **later tax year**) later than the tax year in which the transferor disposes of it, then—
 
   - **(a)** the transfer is treated as a disposal and acquisition at the value of the relevant livestock under the herd scheme at the end of the transferor's corresponding income year:
 

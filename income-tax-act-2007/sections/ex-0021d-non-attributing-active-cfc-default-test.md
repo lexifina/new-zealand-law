@@ -4,9 +4,17 @@
 
 - **(1)** A person (the *interest holder*) with an interest in a CFC may choose to apply this section for the CFC as a member of a group (a *test group*) if the group consists of companies—
 
-  - **(a)** each subject to the laws of the same country or territory and having a taxed CFC connection with the country or territory; and
+  - **(a)** each of which is subject to the laws of the same country or territory and—
 
-  - **(b)** in each of which the interest holder holds an income interest of more than 50%; and
+    - **(i)** has a taxed CFC connection with the country or territory:
+
+    - **(ii)** would be a non-attributing active CFC if not treated as part of a test group and would have a taxed CFC connection with the country or territory in the absence of paragraph (c) of the definition of **taxed CFC connection**; and
+
+  - **(b)** in each of which an income interest of more than 50% is held by—
+
+    - **(i)** the interest holder:
+
+    - **(ii)** companies that are all members of a wholly-owned group of companies that includes the interest holder; and
 
   - **(c)** each of which is required to use the same currency under section EX 21(4); and
 
@@ -98,14 +106,20 @@
 
   - **(c)** income derived from a company that would meet the requirements of subsection (1)(a) to (c) for a member of a test group with the CFC:
 
+  - **(cb)** income that is derived from a fixed establishment by a member of the test group and is not an attributable CFC amount, if the member is included in the test group under subsection (1)(a)(ii):
+
   - **(d)** income from a supply that meets the requirements of section GB 15B (Supplies affecting default test for non-attributing active CFC).
 
-*Defined in this Act: accounting period, annual gross income, associated non-attributing active CFC, attributable CFC amount, CFC, company, group of companies, income, interest, non-attributing active CFC, resident in New Zealand, royalty, taxed CFC connection*
+*Defined in this Act: accounting period, annual gross income, associated non-attributing active CFC, attributable CFC amount, CFC, company, fixed establishment, group of companies, income, interest, non-attributing active CFC, resident in New Zealand, royalty, taxed CFC connection, wholly-owned group of companies*
 
 ## History
 
 - Section EX 21D: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21D(1)(a): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 26(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21D(1)(a): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 90(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21D(1)(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 90(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21D(7): amended (with effect on 30 June 2009), on 7 September 2010, by section 44 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EX 21D(7)(b): amended (with effect on 30 June 2009), on 7 December 2009, by section 27(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 21D(9)(cb): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 90(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21D list of defined terms *fixed establishment*: inserted (with effect on 30 June 2009), on 30 June 2014, by section 90(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21D list of defined terms *taxed CFC connection*: inserted (with effect on 1 July 2009), on 7 May 2012, by section 26(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21D list of defined terms *wholly-owned group companies*: inserted (with effect on 30 June 2009), on 30 June 2014, by section 90(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

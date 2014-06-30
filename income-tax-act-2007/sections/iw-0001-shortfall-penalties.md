@@ -10,7 +10,7 @@
 
 ### Wholly-owned groups choosing to use tax losses
 
-- **(3)** If a company that is part of a wholly-owned group of companies has a tax loss for a tax year, the wholly-owned group may use the amount of the tax loss to pay the penalty imposed on the company, notifying the Commissioner by the due date for the payment of the penalty.
+- **(3)** If a company that is part of a wholly-owned group of companies has a tax loss for a tax year, the wholly-owned group may use the amount of the tax loss to pay the penalty imposed on the company or on another company in the group, notifying the Commissioner by the due date for the payment of the penalty.
 
 ### Time of use
 
@@ -29,3 +29,7 @@
 - **(6)** In this section, a **tax year** includes a part of a tax year that may be taken into account under this Part for continuity or grouping purposes.
 
 *Defined in this Act: amount, Commissioner, company, income tax liability, notify, pay, shortfall penalty, tax, tax loss, tax year, wholly-owned group of companies*
+
+## History
+
+- Section IW 1(3): amended (with effect on 1 April 2008), on 30 June 2014, by section 130 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

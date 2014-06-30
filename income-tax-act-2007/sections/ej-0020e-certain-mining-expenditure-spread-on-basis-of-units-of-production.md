@@ -33,7 +33,7 @@
 
 - **(4)** In the formula,—
 
-  - **(a)** **reserve expenditure** is the total mining development expenditure for the permit area for the income year and earlier income years to which this section applies:
+  - **(a)** **reserve expenditure** is the total amount of the mineral miner's expenditure described in section DU 6(1)(a) for the permit area for the income year and earlier income years to which this section applies:
 
   - **(b)** **previous expenditure** is the total expenditure for the permit area that has been allocated to an earlier income year to which this section applied:
 
@@ -58,8 +58,10 @@
 - **(7)** Despite subsection (2), a mineral miner may make an election to apply this section in relation to an existing permit area for the 2014–15 income year.
   The election is irrevocable and applies to expenditure incurred by the mineral miner in the permit area for the income year and later income years.
 
-*Defined in this Act: amount, associated mining operations, commercial production, Commissioner, deduction, financial statements, general permission, IFRS, income, income year, listed industrial mineral, mineral miner, mining development expenditure, mining operations, permit area, return of income*
+*Defined in this Act: amount, associated mining operations, commercial production, Commissioner, deduction, financial statements, general permission, IFRS, income, income year, listed industrial mineral, mineral miner, mining operations, permit area, return of income*
 
 ## History
 
 - Section EJ 20E: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 50 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EJ 20E(4)(a): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 74(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EJ 20E list of defined terms *mining development expenditure*: repealed (with effect on 1 April 2014), on 30 June 2014, by section 74(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

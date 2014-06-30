@@ -8,9 +8,17 @@
 
   - **(b)** any of the shareholder decision-making rights for the company:
 
-  - **(c)** a right to receive, or to control the application of, any of the income of the company for the accounting period in which the time falls:
+  - **(c)** a right to—
 
-  - **(d)** a right to receive, or to control the application of, any of the value of the net assets of the company, if they are distributed.
+    - **(i)** receive any income of the company for the accounting period in which the time falls; or
+
+    - **(ii)** have the income of the company for the accounting period in which the time falls dealt with in their interest or on their behalf:
+
+  - **(d)** a right to—
+
+    - **(i)** receive any of the value of the net assets of the company, if they are distributed; or
+
+    - **(ii)** have the net value of the assets, if they are distributed, dealt with in their interest or on their behalf.
 
 ### Percentage of total is counted
 
@@ -38,4 +46,6 @@
 
 ## History
 
+- Section EX 5(1)(c): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 84(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 5(1)(d): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 84(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 5(5)(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 150 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

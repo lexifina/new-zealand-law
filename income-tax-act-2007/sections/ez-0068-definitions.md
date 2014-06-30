@@ -1,12 +1,12 @@
 # Section EZ 68: Definitions
 
-In sections EZ 64 to EZ 67,––
+In sections EZ 64 to EZ 67,—
 
-**asset**––
+**asset**—
 
 - **(a)** means property of any kind, whether or not situated in New Zealand, whether tangible or intangible, real or personal, corporeal or incorporeal, and whether or not subject to rights; and
 
-- **(b)** includes––
+- **(b)** includes—
 
   - **(i)** land, including legal and equitable rights of occupation of land or buildings:
 

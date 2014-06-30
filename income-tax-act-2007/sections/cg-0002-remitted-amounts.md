@@ -32,4 +32,13 @@
 
   - **(d)** a liability is cancelled to the extent to which it is irrecoverable or unenforceable through lapse of time.
 
+### Relationship with sections CG 2B to CG 2E
+
+- **(5)** Sections CG 2B to CG 2E override this section.
+
 *Defined in this Act: amount, deduction, dividend, income, income year, New Zealand, pay*
+
+## History
+
+- Section CG 2(5) heading: inserted (with effect on 22 November 2013), on 30 June 2014, by section 17 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CG 2(5): inserted (with effect on 22 November 2013), on 30 June 2014, by section 17 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

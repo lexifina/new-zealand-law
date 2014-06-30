@@ -16,8 +16,8 @@
 
 - **(2)** The amount of a CFC's net attributable CFC income or loss for an accounting period is calculated using the rules in section EX 21 and the formula—
 
-| attributable CFC – apportioned funding income– apportioned funding costs – other deductions. |
-| --- |
+|  | attributable CFC − apportioned funding costs − other deductions. |  |
+| --- | --- | --- |
 
 ### Definition of items in formula
 
@@ -25,14 +25,7 @@
 
   - **(a)** *attributable CFC* is the CFC's attributable CFC amount for the accounting period:
 
-  - **(b)** *apportioned funding income* is,—
-
-    - **(i)** if the CFC is an entity carrying on a business of banking or insurance or is directly or indirectly controlled by such an entity, zero:
-
-    - **(ii)** if subparagraph (i) does not apply, the amount calculated using the formula—
-
-| funding income × funding fraction × (1 – asset fraction): |
-| --- |
+  - **(b)**
 
   - **(c)** *apportioned funding costs* is the amount calculated using the formula—
 
@@ -43,19 +36,11 @@
 
 ### Definition of items in formula
 
-- **(4)** The items in the formulas in subsection (3)(b)(ii) and (c) are defined in subsections (5), (6), (8), (10), and (11).
+- **(4)** The items in the formula in subsection (3)(c) are defined in subsections (6), (10), and (11).
 
 ### Funding income
 
-- **(5)** *Funding income* is the total of the amounts in the accounting period that are included in the item *attributable CFC* and relate to a financial arrangement—
-
-  - **(a)** that provides funds for the CFC; and
-
-  - **(b)** for which there is no reasonable expectation, when the CFC enters the financial arrangement or when the terms of the financial arrangement are changed, that the CFC will have from the financial arrangement amounts that would be income for the CFC exceeding in total the amounts that would be deductions for the CFC, during—
-
-    - **(i)** the period that the CFC is a party to the financial arrangement:
-
-    - **(ii)** a period predictable in advance during which the CFC is a party to the financial arrangement.
+- **(5)**
 
 ### Funding fraction
 
@@ -67,7 +52,7 @@
 
   - **(c)** if neither of paragraphs (a) and (b) apply, the amount calculated using the formula—
 
-| funding – group funding |
+| funding − group funding |
 | --- |
 | funding. |
 
@@ -81,11 +66,11 @@
 
     - **(ii)** a fixed rate foreign equity, or share giving a right to a deductible foreign equity distribution, issued by the CFC and held by a company that is a New Zealand resident, a CFC, or a FIF for which the interest holder uses the attributable FIF income method:
 
-  - **(b)** *group funding* is the lesser of the item *funding* and the total of amounts, each of which is the outstanding balance for a financial arrangement—
+  - **(b)** *group funding* is the lesser of the item funding and the total of amounts, each of which is the outstanding balance for a financial arrangement, a fixed-rate foreign equity, or a share giving a right to a deductible foreign equity distribution,—
 
-    - **(i)** under which the CFC provides funds to another CFC associated with the CFC under section YB 2 (Two companies) or to a FIF for which the interest holder uses the attributable FIF income method and that is associated with the CFC under section YB 2); and
+    - **(i)** under which the CFC provides funds to another CFC associated with the CFC under section YB 2 (Two companies) or to a FIF for which the interest holder uses the attributable FIF income method and that is associated with the CFC under section YB 2; and
 
-    - **(ii)** that produces for the CFC an amount included in the item *arrangement* under section EX 20B(4).
+    - **(ii)** that produces for the CFC an amount that is included in the item arrangement under section EX 20B(4) or is a deductible foreign equity distribution or a distribution for fixed-rate foreign equity.
 
 ### Asset fraction
 
@@ -162,19 +147,20 @@
 ## History
 
 - Section EX 20C: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 20C(2) formula: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20C(2) formula: replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 87(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20C(3) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(3): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20C(3)(b): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 87(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20C(4) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 20C(4): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 20C(5) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 20C(5): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20C(4): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 87(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20C(5) heading: repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, pursuant to section 87(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20C(5): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 87(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20C(6) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(6): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(7) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(7): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(7)(a)(ii): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 42(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 20C(7)(b)(i): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 42(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20C(7)(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 87(5) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20C(8) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(8): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(9) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

@@ -2,15 +2,15 @@
 
 ### Application of this subpart
 
-- **(1)** This subpart applies to determine the income and expenditure for a person's hedges, to the extent to which their hedges have a fair dividend rate hedge portion (*see*: subsection (2) below, and sections EM 5 to EM 7), and their hedges hedge––
+- **(1)** This subpart applies to determine the income and expenditure for a person's hedges, to the extent to which their hedges have a fair dividend rate hedge portion (*see*: subsection (2) below, and sections EM 5 to EM 7), and their hedges hedge—
 
-  - **(a)** Australian non-attributing shares for which––
+  - **(a)** Australian non-attributing shares for which—
 
     - **(i)** amounts derived from disposal would be either excluded income of the person under section CX 55 (Proceeds from disposal of investment shares), or the person's capital receipt; and
 
     - **(ii)** the person determines the market value for each of a number of periods making up the income year:
 
-  - **(b)** attributing interests in a FIF for which the person––
+  - **(b)** attributing interests in a FIF for which the person—
 
     - **(i)** calculates FIF income using the fair dividend rate method; and
 
@@ -18,7 +18,7 @@
 
 ### Specific rules
 
-- **(2)** In this subpart,––
+- **(2)** In this subpart,—
 
   - **(a)** section EM 2 provides rules for who this subpart applies to:
 

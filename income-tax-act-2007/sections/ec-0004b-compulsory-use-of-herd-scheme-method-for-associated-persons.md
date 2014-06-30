@@ -6,13 +6,13 @@
 
 ### When this section does not apply
 
-- **(2)** This section does not apply to the transfer of livestock if,––
+- **(2)** This section does not apply to the transfer of livestock if,—
 
   - **(a)** the transferor and the transferee would not be associated if the transferee or an associate were not the descendants in relation to the transferor or an associate of the transferor; and
 
   - **(b)** the transfer is at market value and the transfer’s consideration is wholly on arm’s length commercial terms and conditions, ignoring terms and conditions relating to financing; and
 
-  - **(c)** for the transferor and associates of the transferor, but excluding their descended associates,––
+  - **(c)** for the transferor and associates of the transferor, but excluding their descended associates,—
 
     - **(i)** all of their specified livestock in the income year of the transfer have been disposed of; and
 
@@ -29,7 +29,7 @@
 
 ### Formula
 
-- **(5)** The formula, for the purposes of subsections (1) and (4), is––
+- **(5)** The formula, for the purposes of subsections (1) and (4), is—
 
 > hypothetical end herd scheme amount − minimum herd scheme amount.
 
@@ -51,7 +51,7 @@
 
   - **(a)** **descendant** means the son, daughter, or grandchild of the transferor or of an associate of the transferor:
 
-  - **(b)** **descended associate** means––
+  - **(b)** **descended associate** means—
 
     - **(i)** an associate (the **associate**) of the transferor that would not be associated if the associate or another associate were not descendants in relation to the transferor or another associate of the transferor:
 

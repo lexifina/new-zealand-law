@@ -1,0 +1,35 @@
+# Section CZ 30: Transitional provision: application of certain accommodation provisions
+
+### When this section applies
+
+- **(1)** This section applies for the purposes of sections CE 1B, CW 16B to CW 16F, and CW 17CB (which relate to expenditure on accommodation and work-related meals) when an employer provides accommodation or incurs expenditure that meets the requirements of those provisions in the period that starts on 1 January 2011 or 1 April 2011, as applicable, and ends on 31 March 2015.
+
+### Transitional period: accommodation
+
+- **(2)** Despite the commencement and application provisions in the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 relating to the accommodation provisions, the employer may choose to apply those provisions to the expenditure incurred in the period, but only if they have not, before 6 December 2012, taken a tax position that the accommodation expenditure is taxable.
+
+### Transitional period: work-related meals
+
+- **(3)** Despite the commencement and application provisions in the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 relating to the work-related meal provisions, the employer may choose to apply those provisions to expenditure incurred in the period on work-related meals, but only if they have not already taken a tax position that the expenditure is taxable.
+
+### Basis of time limits for and after transitional period
+
+- **(4)** For the purposes of this section and section CW 16C, and for the period referred to in subsection (1), a time limit may be either—
+
+  - **(a)** the actual period of continuous work of the employee at the distant workplace; or
+
+  - **(b)** a time limit based on the employer's expectation of the employee's involvement in an out-of-town secondment or project of limited duration.
+
+### Related provisions
+
+- **(5)** For the purposes of this section, the commencement and application provisions in sections 2, 15, 24, and 26 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 are treated as—
+
+  - **(a)** commencing on 1 January 2011 for the accommodation provisions, and 1 April 2011 for the work-related meal provisions:
+
+  - **(b)** applying for the person's income year that includes 1 January 2011 or 1 April 2011, as applicable, and for all later income years.
+
+*Defined in this Act: accommodation, employee, employer, tax*
+
+## History
+
+- Section CZ 30: inserted (with effect on 1 January 2011 and applying for a person's income year that includes that date and for later income years), on 30 June 2014, by section 38(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

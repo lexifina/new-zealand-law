@@ -4,7 +4,7 @@
 
 - **(1)** A person is denied a deduction in an income year for a bad debt, except to the extent to which—
 
-  - **(a)** the debt is a debt––
+  - **(a)** the debt is a debt—
 
     - **(i)** written off as bad in the income year:
 
@@ -67,7 +67,7 @@
 
 ### Definition of items in formula
 
-- **(4E)** In the formula,––
+- **(4E)** In the formula,—
 
   - **(a)** *consideration paid to the person* is the consideration paid to the person under the relevant limited-recourse arrangement in relation to the debt:
 

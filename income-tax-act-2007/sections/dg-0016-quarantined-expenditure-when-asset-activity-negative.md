@@ -8,9 +8,27 @@
 
   - **(b)** the amount of income derived for the income year from the use of an asset, other than an amount of exempt income, is less than 2% of—
 
-    - **(i)** for land, including an improvement to land, the amount given by the later of either its most recent capital value or annual value, as set by the relevant local authority, or its cost on acquisition or market value, if the transaction involves an associated person:
+    - **(i)** for land, including an improvement to land, the amount given under subsection (1B):
 
     - **(ii)** for other property to which this subpart applies, its adjusted tax value.
+
+### Amount for land, including improvements to land
+
+- **(1B)** For the purposes of subsection (1)(b)(i), the amount is the following amount, as applicable:
+
+  - **(a)** the amount given by the later of either—
+
+    - **(i)** its most recent capital value or annual value as set by the relevant local authority; or
+
+    - **(ii)** its cost on acquisition or, if the transaction involves an associated person, its market value:
+
+  - **(b)** if the land or improvement to land is a leasehold estate in land, the market value of the leasehold estate which the person may establish by a valuation that is or has been made by a registered valuer no more than 3 years before the end of the income year:
+
+  - **(c)** if different activities are carried out on the land on a single certificate of title within the meaning of the Land Transfer Act 1952, the value applying under paragraph (a) or (b), as applicable, adjusted as follows:
+
+    - **(i)** by multiplying the value by the percentage that the area of land that is the portion of the land used in relation to the asset to which this subpart applies bears to the total land area described in the certificate of title:
+
+    - **(ii)** by a valuation that is or has been made by a registered valuer no more than 3 years before the end of the income year, of the portion of land used in relation to the asset to which this subpart applies.
 
 ### Quarantined amount
 
@@ -49,7 +67,9 @@
 > He rents out the apartment and also uses it privately.
 > He receives market rate rental of $4,000 from non-associates, and $6,000 from associates.
 > David's total allowable expenditure, under sections DG 7, DG 8, and DG 11, is $15,000.
-> Since David's income from non-associates is less than 2% of the apartment's rateable value, the excess expenditure of $5,000 is denied as a deduction.
+> The income from associates is exempt under section CW 8B, and is ignored.
+> David therefore has asset income of $4,000 and deductions of $15,000, giving rise to an excess of expenditure over income of $11,000.
+> Since David's income from non-associates is less than 2% of the apartment's rateable value, the excess expenditure of $11,000 is denied as a deduction.
 > The amount denied may be allocated to a later income year under section DG 17.
 
 *Defined in this Act: adjusted tax value, amount, asset, associated person, cost, deduction, exempt income, income, income year, land, market value*
@@ -57,3 +77,7 @@
 ## History
 
 - Section DG 16: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 16(1)(b)(i): replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 30 June 2014, by section 56(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 16(1B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), by section 56(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 16(1B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), by section 56(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 16 example: amended (with effect on 1 April 2013), on 30 June 2014, by section 59 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

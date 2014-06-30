@@ -4,11 +4,12 @@
 
 - **(1)** **Attributable CFC amount**, for an accounting period and a CFC, means the amount calculated under the rules in section EX 21 using the formula—
 
-> gross + arrangement.
+| gross + arrangement − apportioned funding income. |
+| --- |
 
 ### Definition of items in formula
 
-- **(2)** The items in the formula in subsection (1) are defined in subsections (3) and (4).
+- **(2)** The items in the formula in subsection (1) are defined in subsections (3) to (4B).
 
 ### Gross
 
@@ -30,7 +31,7 @@
 
   - **(b)** a dividend that is paid by a company resident in New Zealand to the extent to which the dividend is not fully imputed:
 
-  - **(c)** an amount that is a deductible foreign equity distribution or a distribution for fixed-rate foreign equity:
+  - **(c)** an amount that is a deductible foreign equity distribution or a distribution for fixed-rate equity and is not a distribution from an associated non-attributing active CFC:
 
   - **(d)** a royalty of a type referred to in subsection (5):
 
@@ -87,6 +88,41 @@
     - **(ii)** that is not entered in the ordinary course of a business of the CFC:
 
     - **(iii)** to the extent to which the income is from a hedging relationship, of a type referred to in NZIAS 39, with income of the CFC referred to in subsection (3) or paragraph (a) or with a transaction producing such income of the CFC.
+
+### Apportioned funding income
+
+- **(4B)** *Apportioned funding income* is,—
+
+  - **(a)** if the CFC is an entity carrying on a business of banking or insurance or is directly or indirectly controlled by such an entity, zero:
+
+  - **(b)** if paragraph (a) does not apply, the amount calculated using the formula—
+
+| funding income × funding fraction × (1 − asset fraction). |
+| --- |
+
+### Definition of items in formula
+
+- **(4C)** The items in the formula in subsection (4B)(b) are defined in subsections (4D) to (4F).
+
+### Funding income
+
+- **(4D)** *Funding income* is the total of the amounts in the accounting period that are included in the items gross and arrangement and relate to a financial arrangement—
+
+  - **(a)** that provides funds for the CFC; and
+
+  - **(b)** for which there is no reasonable expectation, when the CFC enters the financial arrangement or when the terms of the financial arrangement are changed, that the CFC will have from the financial arrangement amounts that would be income for the CFC exceeding in total the amounts that would be deductions for the CFC, during—
+
+    - **(i)** the period in which the CFC is party to the financial arrangement:
+
+    - **(ii)** a period predictable in advance during which the CFC is a party to the financial arrangement.
+
+### Funding fraction
+
+- **(4E)** *Funding fraction* is the amount given by section EX 20C(6) for the CFC.
+
+### Asset fraction
+
+- **(4F)** *Asset fraction* is the amount given by section EX 20C(8) for the CFC.
 
 ### Attributable CFC amount: royalties
 
@@ -277,7 +313,10 @@
 ## History
 
 - Section EX 20B: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20B(1) formula: replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(2): amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(3)(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(3)(c): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(3)(f): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 41(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20B(3)(m)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(3)(n): amended, on 29 August 2011, by section 36(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -285,6 +324,16 @@
 - Section EX 20B(3)(p): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(4) heading: substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B(4)(b)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 23(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B(4B) heading: inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4B): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4C) heading: inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4C): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4D) heading: inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4D): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4E) heading: inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4E): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4F) heading: inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(4F): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(5)(a)(i): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 157(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20B(5)(d)(i): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(5)(d)(ii): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

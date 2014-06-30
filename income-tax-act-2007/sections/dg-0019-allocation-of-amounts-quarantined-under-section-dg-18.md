@@ -44,15 +44,18 @@
 
 > Example, *continued from section DG 18*
 >
-> In the following income year, Aircraft has calculated an outstanding profit balance of $16,000 after the application of section DG 18.
-> Section DG 19 does not apply to Parent or Alisa because they have no previously quarantined interest expenditure.
-> However, the section does apply to Hamish because he has $4,500 of quarantined interest expenditure from the previous year.
-> Hamish’s current year apportioned interest expenditure is $7,000, calculated under section DG 14, and his share of the outstanding profit balance is $8,000 ($16,000 × 50%).
-> Hamish is allowed a deduction for $1,000 of previously quarantined expenditure ($8,000 − $7,000).
-> His remaining quarantined expenditure is $3,500 ($4,500 − $1,000).
+> In the following income year, Aircraft Ltd has calculated an outstanding profit balance of $16,000.
+> Section DG 19 does not apply to Parent Ltd or Hamish because they have no previously quarantined interest expenditure.
+> However, the section does apply to Alisa because she has $4,500 of quarantined interest expenditure from the previous year.
+> Because Parent Ltd does not have any current year expenditure, Alisa's share of the outstanding profit balance of Parent Ltd is $8,000 ($16,000 × 50%).
+>
+> Alisa's current year apportioned interest expenditure is $7,000, calculated under section DG 14.
+> Alisa is allowed a deduction for all her current year expenditure and also a deduction for $1,000 of previously quarantined expenditure ($8,000 − $7,000).
+> Her remaining quarantined expenditure is $3,500 ($4,500 − $1,000).
 
 *Defined in this Act: amount, company, deduction, income year, net asset balance, shareholder*
 
 ## History
 
 - Section DG 19: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 19 example: replaced (with effect on 1 April 2013), on 30 June 2014, by section 59 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

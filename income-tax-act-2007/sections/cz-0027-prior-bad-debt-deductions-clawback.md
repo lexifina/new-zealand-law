@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when––
+- **(1)** This section applies when—
 
   - **(a)** a person acquires a debt before the introduction of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Bill (the *introduction day*); and
 

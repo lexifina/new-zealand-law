@@ -6,7 +6,7 @@
 
 ### Elections: specific
 
-- **(2)** For the purposes of subsection (1), for each eligible hedge, an election under this subsection must, unless subsection (3) applies, be made––
+- **(2)** For the purposes of subsection (1), for each eligible hedge, an election under this subsection must, unless subsection (3) applies, be made—
 
   - **(a)** when the hedge is first entered into; and
 

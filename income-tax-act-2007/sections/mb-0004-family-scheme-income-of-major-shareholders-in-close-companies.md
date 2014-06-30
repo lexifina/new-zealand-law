@@ -39,7 +39,7 @@
 
 - **(6)** In the formula in subsection (5),—
 
-  - **(a)** *dependent child interest* is the total percentage voting interests for the company held, on the last day of the company's income year, by––
+  - **(a)** *dependent child interest* is the total percentage voting interests for the company held, on the last day of the company's income year, by—
 
     - **(i)** the person's dependent children:
 

@@ -54,10 +54,11 @@
 
   - **(b)** is incurred after the start of commercial production from the mining permit area; and
 
-  - **(c)** does not create an asset that has an estimated useful life of more than 1 year.
+  - **(c)** does not create, or contribute to the creation of, an asset that has an estimated useful life of more than 1 year.
 
 *Defined in this Act: associated mining operations, commercial production, estimated useful life, income, land, listed industrial mineral, mineral miner, mining development expenditure, mining operations, New Zealand, operational expenditure, permit area, residual expenditure*
 
 ## History
 
 - Section DU 11: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 41(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DU 11(4)(c): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 63(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

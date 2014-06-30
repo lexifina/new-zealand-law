@@ -34,7 +34,7 @@
 
   - **(h)** section DB 53 (Attributed PIE losses of certain investors):
 
-  - **(i)** section DB 54 (Treatment of credits for investment fees):
+  - **(i)** section DB 54 (No deductions for fees relating to interests in multi-rate PIEs):
 
   - **(ib)** section DB 54B (Expenditure incurred by foreign investment PIEs):
 
@@ -126,6 +126,7 @@
 ## History
 
 - Section HM 1: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 1(2)(i): amended, on 30 June 2014, by section 127 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section HM 1(2)(ib): inserted, on 29 August 2011, by section 51(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 1(2B) heading: inserted, on 29 August 2011, by section 51(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 1(2B): inserted, on 29 August 2011, by section 51(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

@@ -31,7 +31,7 @@
 
 - **(4)** If an election under subsection (2) is not made, the trust is treated as follows:
 
-  - **(a)** as a foreign trust to the extent to which the distribution consists of an amount derived by the trustee before the date of the election:
+  - **(a)** as a foreign trust to the extent to which the distribution consists of an amount derived by the trustee before the election expiry date:
 
   - **(b)** as a non-complying trust to the extent to which a distribution consists of an amount derived by the trustee on or after the election expiry date.
 
@@ -52,3 +52,7 @@
 |  |  | 365. |  |  |
 
 *Defined in this Act: amount, complying trust, distribution, election expiry date, foreign trust, income tax liability, income year, non-complying trust, resident in New Zealand, settlor, taxable distribution, transitional resident, trustee*
+
+## History
+
+- Section HC 30(4)(a): amended (with effect on 1 April 2008), on 30 June 2014, by section 123 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

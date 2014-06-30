@@ -118,7 +118,7 @@
 
 ### Commissioner’s determination overriding subsection (10)(a) to (d)
 
-- **(11)** Subsection (10)(a) to (d) does not apply to a share if the Commissioner determines under section 91AAO of the Tax Administration Act 1994 that the share is an interest for which the fair dividend rate is available.
+- **(11)** Subsection (10)(a) to (d) does not apply to a share if the Commissioner determines under section 91AAO of the Tax Administration Act 1994 that the share is an interest for which the fair dividend rate method is available.
 
 ### Meaning of gifting settlor
 
@@ -163,6 +163,7 @@
 - Section EX 46(10)(cb)(i): amended (with effect on 1 April 2009), on 7 December 2009, by section 30 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 46(10)(cb)(ii): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 173(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(11) heading: amended, on 1 April 2008, by section 392(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 46(11): amended (with effect on 1 April 2008), on 30 June 2014, by section 94 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 46(11): amended, on 1 April 2008, by section 392(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(12) heading: added, on 1 April 2008, by section 392(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(12): added, on 1 April 2008, by section 392(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -104,6 +104,7 @@
 - [Section CB 13: Disposal: amount from major development or division and not already in income](sections/cb-0013-disposal-amount-from-major-development-or-division-and-not-already-in.md)
 - [Section CB 14: Disposal: amount from land affected by change and not already in income](sections/cb-0014-disposal-amount-from-land-affected-by-change-and-not-already-in-income.md)
 - [Section CB 15: Transactions between associated persons](sections/cb-0015-transactions-between-associated-persons.md)
+- [Section CB 15B: When land acquired](sections/cb-0015b-when-land-acquired.md)
 
 *Exclusions for residential land*
 
@@ -342,12 +343,17 @@
 
 - [Section CG 1: Amount of depreciation recovery income](sections/cg-0001-amount-of-depreciation-recovery-income.md)
 - [Section CG 2: Remitted amounts](sections/cg-0002-remitted-amounts.md)
+- [Section CG 2B: Remitted amounts on discharge from bankruptcy](sections/cg-0002b-remitted-amounts-on-discharge-from-bankruptcy.md)
+- [Section CG 2C: Remitted and other amounts: companies in liquidation](sections/cg-0002c-remitted-and-other-amounts-companies-in-liquidation.md)
+- [Section CG 2D: Remitted and other amounts: companies leaving groups](sections/cg-0002d-remitted-and-other-amounts-companies-leaving-groups.md)
+- [Section CG 2E: Remitted and other amounts: income apportionment](sections/cg-0002e-remitted-and-other-amounts-income-apportionment.md)
 - [Section CG 3: Bad debt repayment](sections/cg-0003-bad-debt-repayment.md)
 - [Section CG 4: Receipts for expenditure or loss from insurance, indemnity, or otherwise](sections/cg-0004-receipts-for-expenditure-or-loss-from-insurance-indemnity-or-otherwise.md)
 - [Section CG 5: Recoveries or receipts by employers from superannuation schemes](sections/cg-0005-recoveries-or-receipts-by-employers-from-superannuation-schemes.md)
 - [Section CG 5B: Receipts from insurance, indemnity, or compensation for interruption or impairment of business activities](sections/cg-0005b-receipts-from-insurance-indemnity-or-compensation-for-interruption-or.md)
 - [Section CG 6: Receipts from insurance, indemnity, or compensation for trading stock](sections/cg-0006-receipts-from-insurance-indemnity-or-compensation-for-trading-stock.md)
 - [Section CG 7: Recoveries after deduction of payments under lease](sections/cg-0007-recoveries-after-deduction-of-payments-under-lease.md)
+- [Section CG 7B: Disposals or applications after earlier deductions](sections/cg-0007b-disposals-or-applications-after-earlier-deductions.md)
 - [Section CG 8: Capital contributions](sections/cg-0008-capital-contributions.md)
 
 #### Subpart CH: Adjustments
@@ -521,7 +527,7 @@
 - [Section CV 14: Distributions from community trusts](sections/cv-0014-distributions-from-community-trusts.md)
 - [Section CV 15: Amounts derived from trusts while person absent from New Zealand](sections/cv-0015-amounts-derived-from-trusts-while-person-absent-from-new-zealand.md)
 - [Section CV 16: Non-resident shippers](sections/cv-0016-non-resident-shippers.md)
-- [Section CV 17: Non-resident film renters](sections/cv-0017-non-resident-film-renters.md) *(repealed)*
+- [Section CV 17: Non-exempt charities: taxation of tax-exempt accumulation](sections/cv-0017-non-exempt-charities-taxation-of-tax-exempt-accumulation.md)
 - [Section CV 18: Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests](sections/cv-0018-hedging-of-currency-movements-in-australian-non-attributing-shares-and.md)
 - [Section CV 19: Additional income for certain imputation credits](sections/cv-0019-additional-income-for-certain-imputation-credits.md)
 
@@ -567,6 +573,7 @@
 - [Section CW 17: Expenditure on account, and reimbursement, of employees](sections/cw-0017-expenditure-on-account-and-reimbursement-of-employees.md)
 - [Section CW 17B: Relocation payments](sections/cw-0017b-relocation-payments.md)
 - [Section CW 17C: Payments for overtime meals and certain other allowances](sections/cw-0017c-payments-for-overtime-meals-and-certain-other-allowances.md)
+- [Section CW 17CC: Payments for distinctive work clothing](sections/cw-0017cc-payments-for-distinctive-work-clothing.md)
 - [Section CW 18: Allowance for additional transport costs](sections/cw-0018-allowance-for-additional-transport-costs.md)
 - [Section CW 19: Amounts derived during short-term visits](sections/cw-0019-amounts-derived-during-short-term-visits.md)
 - [Section CW 20: Amounts derived by visiting entertainers including sportspersons](sections/cw-0020-amounts-derived-by-visiting-entertainers-including-sportspersons.md)
@@ -604,6 +611,7 @@
 - [Section CW 40: Local and regional promotion bodies](sections/cw-0040-local-and-regional-promotion-bodies.md)
 - [Section CW 41: Charities: non-business income](sections/cw-0041-charities-non-business-income.md)
 - [Section CW 42: Charities: business income](sections/cw-0042-charities-business-income.md)
+- [Section CW 42B: Community housing trusts and companies](sections/cw-0042b-community-housing-trusts-and-companies.md)
 - [Section CW 43: Charitable bequests](sections/cw-0043-charitable-bequests.md)
 - [Section CW 44: Friendly societies](sections/cw-0044-friendly-societies.md)
 - [Section CW 45: Funeral trusts](sections/cw-0045-funeral-trusts.md)
@@ -836,6 +844,10 @@
 - [Section CZ 26: Land and buildings affected by Canterbury earthquakes—sections CB 9 to CB 11 and CB 14 overridden for Crown purchases](sections/cz-0026-land-and-buildings-affected-by-canterbury-earthquakessections-cb-9-to.md)
 - [Section CZ 27: Prior bad debt deductions clawback](sections/cz-0027-prior-bad-debt-deductions-clawback.md)
 - [Section CZ 28: Transitional provision for mineral mining: previously appropriated mining expenditure](sections/cz-0028-transitional-provision-for-mineral-mining-previously-appropriated-mini.md)
+- [Section CZ 29: Accommodation expenditure: Canterbury earthquake relief](sections/cz-0029-accommodation-expenditure-canterbury-earthquake-relief.md)
+- [Section CZ 30: Transitional provision: application of certain accommodation provisions](sections/cz-0030-transitional-provision-application-of-certain-accommodation-provisions.md)
+- [Section CZ 31: Accommodation expenditure: New Zealand Defence Force](sections/cz-0031-accommodation-expenditure-new-zealand-defence-force.md)
+- [Section CZ 32: Treatment of certain petroleum storage facilities](sections/cz-0032-treatment-of-certain-petroleum-storage-facilities.md)
 
 ### Part D: Deductions
 
@@ -856,9 +868,13 @@
 
 > Heading: inserted, on 1 April 2008, by section 341 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
+> Heading: repealed (with effect on 30 June 2009 and applying for a person and income years beginning on or after 1 July 2009, except if the person meets the following requirements: applying for a person and the 2015–16 and later income years if the person takes a tax position, for an income year beginning on or after 1 July 2009, inconsistent with section 49(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014, and in a tax return filed before 22 November 2013), on 30 June 2014, pursuant to section 49(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
 > Heading: substituted (with effect on 1 January 2009), on 6 October 2009, by section 80 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: added, on 1 April 2009, by section 4 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+
+> Heading: inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 50(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 > Heading: added (with effect on 20 May 2010), on 28 May 2010 (applying for capital contributions derived after 20 May 2010), by section 76(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
@@ -898,7 +914,7 @@
 *Premises or land costs*
 
 - [Section DB 18: Transaction costs: leases](sections/db-0018-transaction-costs-leases.md)
-- [Section DB 19: Expenses of failed or withdrawn application for resource consent](sections/db-0019-expenses-of-failed-or-withdrawn-application-for-resource-consent.md)
+- [Section DB 19: Expenses in application for resource consent](sections/db-0019-expenses-in-application-for-resource-consent.md)
 - [Section DB 20: Destruction of temporary building](sections/db-0020-destruction-of-temporary-building.md)
 - [Section DB 20B: Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence](sections/db-0020b-consideration-for-agreement-to-grant-renew-extend-or-transfer-leasehol.md)
 - [Section DB 20C: Consideration for agreement to surrender leasehold estate or terminate licence](sections/db-0020c-consideration-for-agreement-to-surrender-leasehold-estate-or-terminate.md)
@@ -927,10 +943,11 @@
 - [Section DB 34: Research or development](sections/db-0034-research-or-development.md)
 - [Section DB 35: Some definitions](sections/db-0035-some-definitions.md)
 - [Section DB 36: Patent expenses](sections/db-0036-patent-expenses.md)
-- [Section DB 37: Expenses of failed or withdrawn patent application](sections/db-0037-expenses-of-failed-or-withdrawn-patent-application.md)
+- [Section DB 37: Expenses in application for patent](sections/db-0037-expenses-in-application-for-patent.md)
 - [Section DB 38: Patent rights: devising patented inventions](sections/db-0038-patent-rights-devising-patented-inventions.md)
 - [Section DB 39: Patent rights acquired before 1 April 1993](sections/db-0039-patent-rights-acquired-before-1-april-1993.md)
 - [Section DB 40: Patent applications or patent rights acquired on or after 1 April 1993](sections/db-0040-patent-applications-or-patent-rights-acquired-on-or-after-1-april-1993.md)
+- [Section DB 40BA: Expenses in application for plant variety rights](sections/db-0040ba-expenses-in-application-for-plant-variety-rights.md)
 
 *Unsuccessful software development*
 
@@ -978,7 +995,7 @@
 
 *Exempt income*
 
-- [Section DB 55: Expenditure incurred in deriving exempt dividend](sections/db-0055-expenditure-incurred-in-deriving-exempt-dividend.md)
+- [Section DB 55: Expenditure incurred in deriving exempt dividend](sections/db-0055-expenditure-incurred-in-deriving-exempt-dividend.md) *(repealed)*
 
 *Use of motor vehicle under certain arrangements*
 
@@ -1002,6 +1019,12 @@
 *Legal expenses*
 
 - [Section DB 62: Deduction for legal expenses](sections/db-0062-deduction-for-legal-expenses.md)
+
+*Miscellaneous company administration costs*
+
+- [Section DB 63: Expenses in paying dividends](sections/db-0063-expenses-in-paying-dividends.md)
+- [Section DB 63B: Periodic company registration fees](sections/db-0063b-periodic-company-registration-fees.md)
+- [Section DB 63C: Meetings of shareholders](sections/db-0063c-meetings-of-shareholders.md)
 
 *Capital contributions*
 
@@ -1350,7 +1373,7 @@
 - [Section DZ 18: Expenditure on improvements to forestry land before 1995–96 income year](sections/dz-0018-expenditure-on-improvements-to-forestry-land-before-199596-income-year.md)
 - [Section DZ 19: Attributed CFC loss carried back under section EZ 32C](sections/dz-0019-attributed-cfc-loss-carried-back-under-section-ez-32c.md) *(repealed)*
 - [Section DZ 20: Expenditure incurred while income-earning activity interrupted by Canterbury earthquake](sections/dz-0020-expenditure-incurred-while-income-earning-activity-interrupted-by-cant.md)
-- [Section DZ 21: Expenditure on certain assets before 31 March 2013](sections/dz-0021-expenditure-on-certain-assets-before-31-march-2013.md)
+- [Section DZ 21: Transfer in 2013–14 income year of assets to which subpart DG applies](sections/dz-0021-transfer-in-201314-income-year-of-assets-to-which-subpart-dg-applies.md)
 
 ### Part E: Timing and quantifying rules
 
@@ -1938,7 +1961,7 @@
 - [Section EW 5: What is an excepted financial arrangement?](sections/ew-0005-what-is-an-excepted-financial-arrangement.md)
 - [Section EW 6: Relationship between financial arrangements and excepted financial arrangements](sections/ew-0006-relationship-between-financial-arrangements-and-excepted-financial-arr.md)
 - [Section EW 7: Change from private or domestic purpose](sections/ew-0007-change-from-private-or-domestic-purpose.md)
-- [Section EW 8: Some short-term agreements for sale and purchase acquired in business: election to treat as financial arrangements](sections/ew-0008-some-short-term-agreements-for-sale-and-purchase-acquired-in-business.md)
+- [Section EW 8: Election to treat certain excepted financial arrangements as financial arrangements](sections/ew-0008-election-to-treat-certain-excepted-financial-arrangements-as-financial.md)
 
 *Application of financial arrangements rules*
 
@@ -1986,8 +2009,10 @@
 
 *Consideration when financial arrangement involves property or services*
 
-- [Section EW 32: Consideration for agreement for sale and purchase of property or services, hire purchase agreement, specified option, or finance lease](sections/ew-0032-consideration-for-agreement-for-sale-and-purchase-of-property-or-servi.md)
+- [Section EW 32: Consideration for agreement for sale and purchase (ASAP) of property or services, hire purchase agreement, specified option, or finance lease](sections/ew-0032-consideration-for-agreement-for-sale-and-purchase-asap-of-property-or.md)
 - [Section EW 33: Consideration for hire purchase agreement or finance lease](sections/ew-0033-consideration-for-hire-purchase-agreement-or-finance-lease.md)
+- [Section EW 33B: Foreign ASAPs: designated FX hedges](sections/ew-0033b-foreign-asaps-designated-fx-hedges.md)
+- [Section EW 33C: Consideration in foreign currency: some agreements for sale and purchase](sections/ew-0033c-consideration-in-foreign-currency-some-agreements-for-sale-and-purchas.md)
 - [Section EW 34: Consideration in foreign currency](sections/ew-0034-consideration-in-foreign-currency.md)
 - [Section EW 35: Value relevant for non-financial arrangements rule](sections/ew-0035-value-relevant-for-non-financial-arrangements-rule.md)
 
@@ -2477,6 +2502,9 @@
 *IFRS financial reporting method*
 
 - [Section EZ 69: IFRS financial reporting method: interest-free and low-interest loans](sections/ez-0069-ifrs-financial-reporting-method-interest-free-and-low-interest-loans.md)
+- [Section EZ 75: Consideration for property or services: IFRS foreign ASAPs before 2014–15 income year](sections/ez-0075-consideration-for-property-or-services-ifrs-foreign-asaps-before-20141.md)
+- [Section EZ 76: Consideration for property or services: non-IFRS foreign ASAPs before 2014–15 income year](sections/ez-0076-consideration-for-property-or-services-non-ifrs-foreign-asaps-before-2.md)
+- [Section EZ 77: Substituting debentures repeal: transitional rules](sections/ez-0077-substituting-debentures-repeal-transitional-rules.md)
 
 ### Part F: Recharacterisation of certain transactions
 
@@ -3578,6 +3606,8 @@
 
 > Heading: amended (with effect on 1 June 2010), on 7 September 2010, by section 76 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
+> Heading: inserted (with effect on 14 April 2014), on 30 June 2014, by section 128 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
 
 *Partnerships and joint ventures*
 
@@ -3605,6 +3635,11 @@
 - [Section HR 9: Financial institution special purpose vehicles are transparent](sections/hr-0009-financial-institution-special-purpose-vehicles-are-transparent.md)
 - [Section HR 9B: Bankruptcy-remote property during application of section HR 9](sections/hr-0009b-bankruptcy-remote-property-during-application-of-section-hr-9.md)
 - [Section HR 10: What happens when vehicle stops being financial institution special purpose vehicle?](sections/hr-0010-what-happens-when-vehicle-stops-being-financial-institution-special-pu.md)
+
+*Non-exempt charities: cessation of tax-exempt status*
+
+- [Section HR 11: Non-exempt charities: initial tax base](sections/hr-0011-non-exempt-charities-initial-tax-base.md)
+- [Section HR 12: Non-exempt charities: taxation of tax-exempt accumulation](sections/hr-0012-non-exempt-charities-taxation-of-tax-exempt-accumulation.md)
 
 #### Subpart HZ: Terminating provisions
 
@@ -4028,6 +4063,10 @@
 - [Section LU 1: Tax credits for mineral miners](sections/lu-0001-tax-credits-for-mineral-miners.md)
 
 #### Subpart LZ: Terminating provisions
+
+> Heading: repealed, on 30 June 2014, by section 134 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+> Heading: repealed, on 30 June 2014, by section 134 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 
 *Underlying foreign tax credits*
@@ -5400,6 +5439,7 @@
 - [Section RE 16: Taxable Maori authority distributions](sections/re-0016-taxable-maori-authority-distributions.md)
 - [Section RE 17: Replacement payments under share-lending arrangements](sections/re-0017-replacement-payments-under-share-lending-arrangements.md)
 - [Section RE 18: Payments made by RWT proxies](sections/re-0018-payments-made-by-rwt-proxies.md)
+- [Section RE 18B: Capital value increase under inflation-indexed instruments: RWT cap](sections/re-0018b-capital-value-increase-under-inflation-indexed-instruments-rwt-cap.md)
 - [Section RE 19: Choosing other rates](sections/re-0019-choosing-other-rates.md)
 
 *Paying amounts of tax*

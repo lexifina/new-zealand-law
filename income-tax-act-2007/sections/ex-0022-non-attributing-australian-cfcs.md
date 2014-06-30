@@ -16,7 +16,9 @@
 
     - **(i)** an exemption from income tax for income derived from business activities carried on outside Australia:
 
-    - **(ii)** a special allowance, relief, or exemption with respect to offshore banking units.
+    - **(ii)** a special allowance, relief, or exemption with respect to offshore banking units; and
+
+  - **(c)** the CFC is not a unit trust or is a unit trust subject under Australian law to income tax on its income in the same way as a company.
 
 ### No attributed CFC income or loss
 
@@ -31,3 +33,5 @@
 ## History
 
 - Section EX 22: substituted (with effect on 30 June 2009), on 6 October 2009, by section 163(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 22(1)(b)(ii): amended (with effect on 1 April 2014), on 30 June 2014, by section 92(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 22(1)(c): inserted (with effect on 1 April 2014 and applying for income years beginning on or after 1 July 2014), on 30 June 2014, by section 92(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

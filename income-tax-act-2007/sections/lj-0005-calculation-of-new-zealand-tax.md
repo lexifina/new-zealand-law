@@ -20,7 +20,7 @@
 
   - **(b)** **person's deductions** is the amount of the person's deduction for the tax year corresponding to the income year that is attributable to the segment of foreign-sourced income:
 
-  - **(c)** **person's net income** is the person's net income for the tax year corresponding to the income year under section BD 4(1) to (3) (Net income and net loss):
+  - **(c)** **person's net income** is the person's net income for the tax year corresponding to the income year under section BC 4(1) to (3) (Net income and net loss):
 
   - **(d)** **notional liability** is the person's notional income tax liability for the income year under subsection (5).
 
@@ -70,6 +70,7 @@
 - Section LJ 5(2): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(3) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(3): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section LJ 5(3)(c): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 133(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section LJ 5(4) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(4): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(4B) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

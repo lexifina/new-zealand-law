@@ -16,13 +16,15 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** **expenditure** is the total expenditure or loss that is incurred by the person for an income year in relation to the asset, and that would be deductible in the absence of this subpart, other than expenditure that is—
+  - **(a)** **expenditure** is the total expenditure or loss that is incurred by the person for an income year in relation to the asset, other than expenditure that is related solely to—
 
-    - **(i)** related solely to the income-earning use of the asset as described in section DG 7; or
+    - **(i)** the income-earning use of the asset as described in section DG 7:
 
-    - **(ii)** related solely to the private use of the asset:
+    - **(ii)** the private use of the asset:
 
-  - **(b)** **income-earning days** is the total number of days in the income year for which the person derives income from the use of the asset, other than exempt income under section CW 8B(3) (Certain amounts derived from use of assets), including any days on which—
+    - **(iii)** the capital use of the asset:
+
+  - **(b)** **income-earning days** is the total number of days in the income year for which the person derives income from the use of the asset, other than exempt income, including any days on which—
 
     - **(i)** the use made of the asset is use described in section DG 4(3) to (5):
 
@@ -49,3 +51,5 @@
 ## History
 
 - Section DG 9: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 9(3)(a): replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 30 June 2014, by section 54(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 9(3)(b): amended (with effect on 1 April 2013 and applying for 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 30 June 2014, by section 54(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

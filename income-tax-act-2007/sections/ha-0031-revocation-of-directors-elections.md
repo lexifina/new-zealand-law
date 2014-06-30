@@ -7,7 +7,14 @@
 
 ### When revocation takes effect
 
-- **(2)** The revocation of an election takes effect at the start of the income year that the board nominates in the notice of revocation.
-  If the board has not nominated an income year, the revocation takes effect at the start of the income year in which the notice of revocation is provided.
+- **(2)** The revocation of an election takes effect at the later of—
+
+  - **(a)** the start of the income year that the board nominates in the notice of registration; or
+
+  - **(b)** the start of the income year in which the notice of revocation is received by the Commissioner.
 
 *Defined in this Act: Commissioner, director, income year, notice*
+
+## History
+
+- Section HA 31(2): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 121(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

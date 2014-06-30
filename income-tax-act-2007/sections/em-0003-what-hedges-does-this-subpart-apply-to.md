@@ -1,6 +1,6 @@
 # Section EM 3: What hedges does this subpart apply to?
 
-This subpart applies to a person's hedge (an **eligible hedge**) if section EM 1 applies to the hedge, and the hedge––
+This subpart applies to a person's hedge (an **eligible hedge**) if section EM 1 applies to the hedge, and the hedge—
 
 - **(a)** is a contract to conditionally or unconditionally acquire or dispose of foreign exchange in return for New Zealand currency, or is a swap with one leg denominated in a foreign currency and the other leg denominated in New Zealand currency; and
 

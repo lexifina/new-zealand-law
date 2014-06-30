@@ -10,7 +10,7 @@
 
   - **(a)** holds the power as a provider of professional services; and
 
-  - **(b)** is a member of an approved organisation, as that term is defined in section 3(1) of the Tax Administration Act 1994, for such providers of professional services; and
+  - **(b)** is subject to a professional code of conduct, and disciplinary process intended to enforce compliance with the code, of an approved organisation as that term is defined in section 3(1) of the Tax Administration Act 1994, for such providers of professional services; and
 
   - **(c)** has not benefited from the trust; and
 
@@ -25,3 +25,4 @@
 - Section YB 11(1): replaced (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by section 99(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 11(2) heading: inserted (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by section 99(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 11(2): inserted (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by section 99(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YB 11(2)(b): replaced (with effect on 1 April 2010 and applying for the purposes of (a) provisions other than the land provisions, for the 2010–11 and later income years; (b) the land provisions other than section CB 11, for land acquired on or after 6 October 2009; (c) section CB 11, for land on which improvements are begun on or after 6 October 2009), on 30 June 2014, by section 145(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

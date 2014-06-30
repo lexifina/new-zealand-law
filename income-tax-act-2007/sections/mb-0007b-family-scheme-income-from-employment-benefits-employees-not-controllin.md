@@ -14,7 +14,7 @@
 
   - **(a)** the amount by which the employment income of the person would be greater in the absence of a benefit referred to in subsection (1)(a):
 
-  - **(b)** the value, including fringe benefit tax, of a fringe benefit provided to the person under a short-term charge facility referred to in subsection (1)(b), if the total value of such fringe benefits, not including fringe benefit tax, provided in the income year is more than the lesser for the income year of—
+  - **(b)** the value, including fringe benefit tax, of a benefit provided to the person under a short-term charge facility referred to in subsection (1)(b), if the total value of such benefits, not including fringe benefit tax, provided in the income year is more than the lesser for the income year of—
 
     - **(i)** 5% of the employee's salary or wages:
 
@@ -25,3 +25,5 @@
 ## History
 
 - Section MB 7B: inserted, on 1 April 2014, by section 76 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section MB 7B(2)(b): amended (with effect on 1 April 2014), on 30 June 2014, by section 136(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section MB 7B(2)(b): amended (with effect on 1 April 2014), on 30 June 2014, by section 136(b) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

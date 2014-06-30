@@ -10,7 +10,7 @@
 
 ### First exception: election after 18 August 2011 for fattening business
 
-- **(2)** Despite subsection (1), a valuation method other than the herd scheme is available to a person in an income year after the 2011–12 income year, if––
+- **(2)** Despite subsection (1), a valuation method other than the herd scheme is available to a person in an income year after the 2011–12 income year, if—
 
   - **(a)** the person gives a notice of election as described in subsection (1)(a); and
 
@@ -26,14 +26,14 @@
 
 ### A definition and a formula
 
-- **(4)** **Class closing animal balance** means the number of animals of a class calculated using the formula––
+- **(4)** **Class closing animal balance** means the number of animals of a class calculated using the formula—
 
 | last year's class amount + associated class transfers. |
 | --- |
 
 ### Definition of items in formula
 
-- **(5)** In the formula,––
+- **(5)** In the formula,—
 
   - **(a)** **last year's class amount** is the animals of the relevant class that the person valued under the herd scheme at the end of the year before the current year:
 

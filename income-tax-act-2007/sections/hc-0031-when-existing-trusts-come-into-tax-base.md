@@ -5,9 +5,14 @@
 - **(1)** This section applies if, through a change in circumstances, an amount derived by a trustee of a trust on a day in an income year is assessable income when it would not have been assessable income had it been derived before that day.
   Examples of a change in circumstances are—
 
-  - **(a)** a non-resident settlor becomes resident in New Zealand, *see* section HC 30:
+  - **(a)** a non-resident settlor becomes resident in New Zealand, *see* section HC 30.
 
-  - **(b)** a charitable trust loses its charitable status, *see* section HC 13.
+  - **(b)**
+
+### When this section does not apply
+
+- **(1B)** This section does not apply if the relevant change in circumstances is a charitable trust failing to meet the requirements to derive exempt income under section CW 41 or CW 42 (which relate to charities).
+  Instead, *see* sections HR 11 and HR 12 (which relate to non-exempt charities).
 
 ### Person able to make choice
 
@@ -52,4 +57,6 @@
 ## History
 
 - Section HC 31(1)(a): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section HC 31(1)(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HC 31(1)(b): repealed (with effect on 14 April 2014), on 30 June 2014, by section 124(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section HC 31(1B) heading: inserted (with effect on 14 April 2014), on 30 June 2014, by section 124(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section HC 31(1B): inserted (with effect on 14 April 2014), on 30 June 2014, by section 124(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

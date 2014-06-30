@@ -11,7 +11,7 @@
 
 ### Financial arrangements: consideration
 
-- **(3)** KiwiRail Holdings Limited is treated as––
+- **(3)** KiwiRail Holdings Limited is treated as—
 
   - **(a)** paying an amount of consideration, for a Railways asset that is a financial arrangement, equal to the amount recorded in KiwiRail Holdings Limited's financial accounts for that arrangement on 31 December 2012:
 

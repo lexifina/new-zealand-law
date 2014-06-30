@@ -10,7 +10,7 @@
 
 ### Exclusion: amounts received in trust
 
-- **(3)** Subsection (2) does not apply to an amount of income that a public authority derives as a trustee.
+- **(3)** Subsection (2) does not apply to an amount of income that a public authority derives as a trustee, other than an amount distributed as beneficiary income to a beneficiary who derives the amount as exempt income.
 
 ### Exclusion: superannuation schemes
 
@@ -38,6 +38,7 @@
 
 ## History
 
+- Section CW 38(3): amended, on 30 June 2014, by section 28 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 38(5B) heading: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section CW 38(5B): inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section CW 38 list of defined terms *mixed-ownership enterprise*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).

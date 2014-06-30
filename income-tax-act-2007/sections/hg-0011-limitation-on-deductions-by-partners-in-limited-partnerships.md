@@ -60,7 +60,7 @@
 
 - **(7B)** The amount described in subsection (7)(ab) is given by the following formula, but if the calculation returns a negative number, the amount is zero:
 
-| dividend – | FIF amount. |
+| dividend − | FIF amount. |
 | --- | --- |
 
 ### Definition of items in formula

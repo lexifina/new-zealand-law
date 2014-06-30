@@ -58,12 +58,23 @@
 
     - **(ii)** after the balance year.
 
+### Effect for deduction of early termination of leasehold estate or licence
+
+- **(5B)** If an amount of a deduction would be allocated to a spreading period of a land right under subsection (3) for a person (the *affected person*) in the absence of this subsection, the amount is allocated to an income year (the *balance year*) ending before the end of the spreading period, if—
+
+  - **(a)** the affected person holds the estate in land from which the land right is granted; and
+
+  - **(b)** the land right is surrendered or terminated in the balance year.
+
 ### Relationship between subsections
 
-- **(6)** Subsections (4) and (5) override subsection (3).
+- **(6)** Subsections (4), (5), and (5B) override subsection (3).
 
 *Defined in this Act: amount, associated, deduction, estate, income, income year, land, leasehold estate, own*
 
 ## History
 
 - Section EI 4B: inserted (with effect on 1 April 2013 and applying to an amount that is incurred or derived on or after that date in relation to a lease or licence entered, renewed, extended, or transferred on or after that date), on 17 July 2013, by section 48(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EI 4B(5B) heading: inserted (with effect on 1 April 2013 and applying to an amount that is incurred or derived on or after that date in relation to a lease or licence entered, renewed, extended, or transferred on or after that date), on 30 June 2014, by section 70(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EI 4B(5B): inserted (with effect on 1 April 2013 and applying to an amount that is incurred or derived on or after that date in relation to a lease or licence entered, renewed, extended, or transferred on or after that date), on 30 June 2014, by section 70(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EI 4B(6): replaced (with effect on 1 April 2013 and applying to an amount that is incurred or derived on or after that date in relation to a lease or licence entered, renewed, extended, or transferred on or after that date), on 30 June 2014, by section 70(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

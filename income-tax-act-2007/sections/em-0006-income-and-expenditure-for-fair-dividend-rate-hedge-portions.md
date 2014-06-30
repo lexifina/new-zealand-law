@@ -8,7 +8,7 @@
 
 ### Formula
 
-- **(2)** The formula for determining a person's income and expenditure for their fair dividend rate hedge portions is––
+- **(2)** The formula for determining a person's income and expenditure for their fair dividend rate hedge portions is—
 
 | FDR portions' value × 0.05 × |  | valuation period |
 | --- | --- | --- |
@@ -16,7 +16,7 @@
 
 ### Definition of items in formula
 
-- **(3)** In the formula,––
+- **(3)** In the formula,—
 
   - **(a)** **FDR portions' value** is the market value of a person's fair dividend rate hedge portions at the start of a relevant valuation period in New Zealand currency:
 

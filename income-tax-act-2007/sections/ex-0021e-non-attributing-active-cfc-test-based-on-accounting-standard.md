@@ -10,9 +10,17 @@
 
   - **(a)** the group consists of companies required under the applicable accounting standard to consolidate, whether or not with companies that are not in the group; and
 
-  - **(b)** each company is subject to the laws of the same country or territory and has a taxed CFC connection with the country or territory; and
+  - **(b)** each company is subject to the laws of the same country or territory and—
 
-  - **(c)** the interest holder holds an income interest of more than 50% in each company; and
+    - **(i)** has a taxed CFC connection with the country or territory:
+
+    - **(ii)** would be a non-attributing active CFC if not treated as part of a test group and would have a taxed CFC connection with the country or territory in the absence of paragraph (c) of the definition of **taxed CFC connection**; and
+
+  - **(c)** an income interest of more than 50% is held in each company by—
+
+    - **(i)** the interest holder:
+
+    - **(ii)** companies that are all members of a wholly-owned group of companies that includes the interest holder; and
 
   - **(d)** each company has the same functional currency; and
 
@@ -28,7 +36,7 @@
 
   - **(a)** the amount calculated using the formula in subsection (5) is less than 0.05; and
 
-  - **(b)** the amount calculated using the numerator in the formula in subsection (5) is equal to or more than zero; and
+  - **(b)**
 
   - **(c)** the amount calculated using the denominator in the formula in subsection (5) is more than zero.
 
@@ -72,7 +80,9 @@
 
     - **(i)** converted from the functional currency of the CFC to the presentation currency of the consolidated accounts for the test group using the average conversion rate for the accounting period; and
 
-    - **(ii)** otherwise converted between currencies under the applicable accounting standard.
+    - **(ii)** otherwise converted between currencies under the applicable accounting standard; and
+
+  - **(h)** a numerator that is a negative number is treated as being zero.
 
 ### Formula
 
@@ -106,7 +116,13 @@
 
     - **(ii)** a gain or loss on the derecognition, as defined in NZIAS 39, of the asset:
 
-    - **(iii)** a foreign exchange gain or loss on the asset:
+    - **(iii)**
+
+  - **(fb)** a foreign exchange gain or loss on—
+
+    - **(i)** a financial asset other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, if subparagraph (ii) does not apply; or
+
+    - **(ii)** a financial asset or financial liability other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, for a CFC for which foreign exchange gains and losses from financial assets are not readily distinguishable by an interest holder from foreign exchange gains and losses from financial liabilities:
 
   - **(g)** income or loss from a derivative instrument, as defined in NZIAS 39, and included in the CFC's statement of income—
 
@@ -146,7 +162,7 @@
 
   - **(c)** rent that would be included in the attributable CFC amount for the accounting period but for section EX 20B(7)(a) to (c):
 
-  - **(cb)** gain or loss from a financial asset that is a financial arrangement or agreement referred to in section EX 20B(12):
+  - **(cb)** gain or loss from a financial asset or financial liability that is a financial arrangement or agreement referred to in section EX 20B(12):
 
   - **(d)** the cost of revenue account property producing an amount (the *included amount*) included in the attributable CFC amount under section EX 20B(3)(k) to the extent, not exceeding the included amount, to which—
 
@@ -174,7 +190,13 @@
 
     - **(ii)** a gain or loss on the derecognition, as defined in NZIAS 39, of the asset:
 
-    - **(iii)** a foreign exchange gain or loss on the asset:
+    - **(iii)**
+
+  - **(cb)** a foreign exchange gain or loss on—
+
+    - **(i)** a financial asset other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, if subparagraph (ii) does not apply; or
+
+    - **(ii)** a financial asset or financial liability other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, for a CFC for which foreign exchange gains and losses from financial assets are not readily distinguishable by an interest holder from foreign exchange gains and losses from financial liabilities:
 
   - **(d)** a gain or loss from a derivative instrument, as defined in NZIAS 39, and included in the CFC's statement of income—
 
@@ -216,6 +238,8 @@
 
     - **(iii)** a foreign exchange gain or loss on the share:
 
+  - **(db)** income that is derived from a fixed establishment by a member of the test group and is not an attributable CFC amount, if the member is included in the test group under subsection (2)(b)(ii):
+
   - **(e)** income derived from another CFC that—
 
     - **(i)** is subject to the laws of the country or territory under which the CFC is liable to income tax on the CFC's income because of the CFC's domicile, residence, place of incorporation, or centre of management; and
@@ -254,21 +278,35 @@
 
     - **(iii)** incompetence of the auditor.
 
-*Defined in this Act: accounting period, associated non-attributing active CFC, attributable CFC amount, CFC, company, dividend, financial arrangement, finance lease, former generally accepted accounting practice without IFRS, group of companies, IFRS, income, life insurance policy, non-attributing active CFC, operating lease, premium, revenue account property, royalty, taxed CFC connection*
+*Defined in this Act: accounting period, associated non-attributing active CFC, attributable CFC amount, CFC, company, dividend, finance lease, financial arrangement, financial asset, financial liability, fixed establishment, former generally accepted accounting practice without IFRS, group of companies, IFRS, income, life insurance policy, non-attributing active CFC, operating lease, premium, revenue account property, royalty, taxed CFC connection, wholly-owned group of companies*
 
 ## History
 
 - Section EX 21E: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21E(2)(b): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 27(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21E(2)(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 91(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(2)(c): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(3)(b): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(4)(g)(ii): amended (with effect on 30 June 2009), by section 91(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(4)(h): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(5) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(7)(f)(iii): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(6) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(7)(fb): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(7) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(7)(g)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21E(8)(e): added, on 29 August 2011, by section 38 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 21E(9)(cb): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 27(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21E(9)(cb): amended (with effect on 1 July 2009), on 30 June 2014, by section 91(8) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(9)(d): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21E(10)(a)(i): amended, on 1 April 2014, by section 94(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21E(10)(ab): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 27(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21E(10)(c)(iii): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(9) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(10)(cb): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(10) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(10)(d)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21E(10)(e): amended, on 1 April 2014, by section 94(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E(12)(db): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(11) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(12)(f): amended, on 1 April 2014, by section 94(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21E(12)(g): amended, on 1 April 2014, by section 94(4) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E list of defined terms *financial asset*: inserted (with effect on 30 June 2009), on 30 June 2014, by section 91(12) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E list of defined terms *financial liability*: inserted (with effect on 30 June 2009), on 30 June 2014, by section 91(12) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E list of defined terms *fixed establishment*: inserted (with effect on 30 June 2009), on 30 June 2014, by section 91(12) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E list of defined terms *former generally accepted accounting practice without IFRS*: inserted, on 1 April 2014, by section 94(5) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21E list of defined terms *taxed CFC connection*: inserted (with effect on 1 July 2009), on 7 May 2012, by section 27(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21E list of defined terms *wholly-owned group of companies*: inserted (with effect on 30 June 2009), on 30 June 2014, by section 91(12) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

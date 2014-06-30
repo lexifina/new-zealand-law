@@ -14,6 +14,10 @@
 
   - **(a)** the cost of the land incurred by the deceased person; and
 
-  - **(b)** all other expenditure incurred by both the person and the deceased person that relate to the land for which no deduction has been allowed.
+  - **(b)** all other expenditure incurred by the person, the deceased person, or the administrator or executor of the deceased person, as applicable, for which no deduction has been allowed.
 
 *Defined in this Act: close relative, deduction, dispose, income, land, year*
+
+## History
+
+- Section FC 5(3)(b): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 104(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
