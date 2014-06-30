@@ -42,7 +42,7 @@
 
     - **(i)** a hospital except to the extent to which the hospital is a residential establishment:
 
-    - **(ii)** a dwelling situated in a retirement village or rest home if the consideration paid or payable for the supply of accommodation in the dwelling is for the right to occupy the dwelling
+    - **(ii)** a dwelling referred to in paragraph (b)(iii) of the definition of **dwelling**
 
   **Commissioner** means the Commissioner of Inland Revenue as defined in the Tax Administration Act 1994
 
@@ -86,7 +86,9 @@
 
     - **(i)** accommodation provided to a person who is occupying the same premises, or part of the same premises, as the supplier of the accommodation and who meets the requirements of paragraph (a)(i):
 
-    - **(ii)** any appurtenances belonging to or used with the premises; and
+    - **(ii)** any appurtenances belonging to or used with the premises:
+
+    - **(iii)** despite paragraph (a)(ii), a residential unit in a retirement village or rest home when the consideration paid or payable for the supply of accommodation in the unit is for the right to occupy the unit; and
 
   - **(c)** excludes a commercial dwelling
 
@@ -278,7 +280,13 @@
 
   - **(a)** a person shall be deemed to be resident in New Zealand to the extent that that person carries on, in New Zealand, any taxable activity or any other activity, while having any fixed or permanent place in New Zealand relating to that taxable activity or other activity:
 
-  - **(b)** a person who is an unincorporated body is deemed to be resident in New Zealand if the body has its centre of administrative management in New Zealand
+  - **(b)** a person who is an unincorporated body is deemed to be resident in New Zealand if the body has its centre of administrative management in New Zealand:
+
+  - **(c)** the effect of the rules in section YD 1(4) and (6) of that Act are ignored in determining the residence or non-residence of a natural person, and residence is treated as—
+
+    - **(i)** starting on the day immediately following the relevant day that triggers residence under section YD 1(3) of that Act; or
+
+    - **(ii)** ending on the day immediately following the relevant day that triggers non-residence under section YD 1(5) of that Act
 
   **residential establishment** means any commercial dwelling in which not less than 70% of the individuals to whom domestic goods and services are supplied reside, or are expected to reside, for a period of, or in excess of, 4 weeks; and also includes any hospital to the extent that it is used to provide domestic goods and services in a way similar to any such residential establishment
 
@@ -370,6 +378,7 @@
 - Section 2(1) *balance date*: substituted, on 1 October 2007, by section 283(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *challenge*: inserted, on 1 October 1996 (applying on and after 1 October 1996 (unless necessary for the enforcement of other provisions in this Act)), by section 2(2) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *commercial dwelling*: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) *commercial dwelling* paragraph (b)(ii): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2011 to 31 March 2015 and relating to tax treatment of a residential unit in a rest home or retirement village and relying on the definitions of commercial dwelling and dwelling as they were before the amendments made by section 185(1) and (2)), on 30 June 2014, by section 185(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 2(1) *Commissioner*: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) *company*: amended, on 1 April 2008, by section 30 of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section 2(1) *consideration*: amended, on 1 October 1988 (applying with respect to payments made on or after 1 October 1988), by section 2(1) of the Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
@@ -382,6 +391,8 @@
 - Section 2(1) *document*: substituted, on 29 August 2011, by section 235(1)(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 2(1) *due date*: substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *dwelling*: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) *dwelling* paragraph (b)(ii): amended (with effect on 1 April 2011), on 30 June 2014, by section 185(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 2(1) *dwelling* paragraph (b)(iii): inserted (with effect on 1 April 2011 and applying for the 2011–12 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2011 to 31 March 2015 and relating to tax treatment of a residential unit in a rest home or retirement village and relying on the definitions of commercial dwelling and dwelling as they were before the amendments made by section 185(1) and (2)), on 30 June 2014, by section 185(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 2(1) *emissions unit*: substituted (with effect on 1 January 2009), on 6 October 2009, by section 704(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *going concern*: inserted, on 10 April 1995 (applying with respect to supplies made pursuant to a contract or agreement entered into on or after 10 April 1995), by section 2(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
@@ -433,6 +444,7 @@
 - Section 2(1) *resident* proviso: substituted (with effect on 3 December 1985), on 8 August 1986, by section 2(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *resident* proviso: amended, on 21 December 2004, by section 144(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 2(1) *resident* proviso paragraph (b): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(7) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2(1) *resident* proviso paragraph (c): inserted, on 30 June 2014, by section 185(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 2(1) *residential establishment*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *return of income*: inserted, on 1 October 2007, by section 283(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *revenue from the Crown*: substituted (with effect on 1 July 1989), on 19 December 1989 (applying to supplies made on or after 1 July 1989), by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).

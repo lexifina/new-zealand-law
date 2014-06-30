@@ -58,6 +58,12 @@
 
     - **(ii)** to a recipient who, when the services are performed, is a non-resident and outside New Zealand; or
 
+  - **(maa)** the services are supplied—
+
+    - **(i)** directly in connection with goods, the supply of which is subject to section 11(1)(p); and
+
+    - **(ii)** to a recipient who, when the services are performed, is a non-resident and not a registered person; or
+
   - **(ma)** the services relate to goods under warranty to the extent that the services are—
 
     - **(i)** provided under the warranty; and
@@ -130,6 +136,8 @@
 
 - **(3)** For the purpose of subsection (1)(k), (1)(l) and (1)(ma), and subsection (1)(n) as modified by subsection (4)(b), **outside New Zealand**, for a company or an unincorporated body that is not resident, includes a minor presence in New Zealand, or a presence that is not effectively connected with the supply.
 
+- **(3B)** For the purpose of subsection (1)(k), **outside New Zealand**, for a natural person, includes a minor presence in New Zealand that is not directly in connection with the supply.
+
 - **(4)** Subsection (1)(n) applies only to the extent that—
 
   - **(a)** the rights are for use outside New Zealand; or
@@ -151,6 +159,7 @@
 - Section 11A(1)(l): amended, on 25 November 2003, by section 149(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)(m): substituted, on 25 November 2003, by section 149(4) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)(m)(i): amended (with effect on 17 May 2007), on 19 December 2007, by section 274 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11A(1)(maa): inserted, on 30 June 2014, by section 189(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 11A(1)(ma): inserted, on 17 October 2002 (applying on and after 1 August 2002), by section 100(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 11A(1)(ma)(ii): amended, on 25 November 2003, by section 149(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)(p): amended, on 1 January 2005, by section 149(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -166,6 +175,7 @@
 - Section 11A(1B): substituted, on 1 January 2005, by section 145(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 11A(2): amended, on 25 November 2003, by section 149(7) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(3): amended, on 17 October 2002 (applying on and after 1 August 2002), by section 100(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 11A(3B): inserted, on 30 June 2014, by section 189(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 11A(4)(b): amended, on 25 November 2003, by section 149(7) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(5): added, on 1 July 2003, by section 156(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 11A(6): added, on 1 January 2005, by section 145(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

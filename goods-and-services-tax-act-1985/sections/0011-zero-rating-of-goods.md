@@ -102,7 +102,7 @@
 
     - **(i)** jigs, patterns, templates, dies, punches, and similar machine tools to be used in New Zealand solely to manufacture goods that will be for export from New Zealand; and
 
-    - **(ii)** supplied to a recipient who is a non-resident, and is not registered.
+    - **(ii)** supplied to a recipient who is a non-resident, and not a registered person.
 
 - **(2)** For the purpose of subsection (1)(n), if a person is both a refiner of and a dealer in fine metal, the new fine metal is treated as having been supplied to the dealer at a time immediately before the making of an exempt supply of the new fine metal.
 
@@ -160,19 +160,21 @@
 
 - **(8D)** For the purposes of the zero-rating of land rules,—
 
-  - **(a)** a supply that is an assignment or surrender of an interest in land, is a supply chargeable with tax at 0%:
+  - **(a)** a supply that is an assignment or surrender of an interest in land, is a supply under subsection (1)(mb) if it meets the requirements set out in that subsection:
 
-  - **(b)** the supply of an interest in land is not a supply chargeable with tax at 0% if—
+  - **(b)** the supply of an interest in land is not a supply under subsection (1)(mb), despite meeting the requirements set out in that subsection if—
 
     - **(i)** the supply is made periodically; and
 
-    - **(ii)** an amount is paid or payable under the agreement for the supply in advance of, or contemporaneously with, the supply being made, that—
+    - **(ii)** for an amount paid or payable under the agreement for the supply in advance of, or contemporaneously with, the supply being made, the payment—
 
       - **(A)** totals 25% or less of the consideration specified in the agreement; and
 
       - **(B)** relates to the longer of 1 year and the shortest possible fixed term of the agreement; and
 
-      - **(C)** is not itself a regular payment under the agreement.
+      - **(C)** is not itself a regular payment under the agreement:
+
+  - **(c)** a supply of an interest in land by way of a procurement by a third party of an existing lease is a supply under subsection (1)(mb) if it meets the requirements set out in that subsection.
 
 - **(9)** For the purpose of this section—
 
@@ -219,6 +221,7 @@
 - Section 11(1)(o): substituted (with effect on 1 July 2010), on 21 December 2010, by section 10(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(1)(o)(ii): amended, on 1 April 2014, by section 125 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 11(1)(p): inserted, on 1 April 2014, by section 125 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 11(1)(p)(ii): amended, on 30 June 2014, by section 188(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 11(3B): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11(3C): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11(3D): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -228,6 +231,11 @@
 - Section 11(8C): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(8C): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 238(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 11(8D): inserted (with effect on 1 April 2011), on 2 November 2012, by section 212 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 11(8D)(a): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by section 188(2)(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 11(8D)(b): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by section 188(2)(b) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 11(8D)(b)(ii): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by section 188(2)(c) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 11(8D)(b)(ii)(C): amended, on 30 June 2014, by section 188(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 11(8D)(c): inserted, on 30 June 2014, by section 188(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 11(9) *consumable stores*: inserted, on 24 October 2001 (applying on and after 24 October 2001), by section 240(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 11(9) *consumable stores* paragraph (a): amended (with effect on 24 October 2001), on 19 December 2007, by section 273(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(9) *foreign-going ship*: substituted (with effect on 24 October 2001), on 19 December 2007, by section 273(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

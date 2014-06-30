@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): sections 185–195
+
 Fair Trading Amendment Act 2013 (2013 No 143): section 41(2)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): section 66
