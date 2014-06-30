@@ -44,7 +44,13 @@
 
     - **(ii)** at which RWT would have been withheld if the resident passive income had been paid or derived at the end of the relevant tax year:
 
-    - **(iii)** at which RWT was withheld during the relevant tax year, together with, if more than 1 RWT rate applied for the resident passive income, the amount to which each rate applied and the amount withheld at each rate.
+    - **(iii)** at which RWT was withheld during the relevant tax year, together with, if more than 1 RWT rate applied for the resident passive income, the amount to which each rate applied and the amount withheld at each rate; and
+
+  - **(e)** if, for an inflation-indexed instrument, the recipient derives an interest payment for which RWT is capped by the application of section RE 18B(1)﻿(a) of the Income Tax Act 2007,—
+
+    - **(i)** a statement to that effect; and
+
+    - **(ii)** a statement that the recipient may be required to file a return of income.
 
 - **(6A)**
 
@@ -95,6 +101,8 @@
 - Section 25(6)﻿(b): amended (with effect on 1 April 2008), on 7 September 2010, by section 130(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 25(6)﻿(c): amended (with effect on 1 April 2008), on 7 September 2010, by section 130(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 25(6)﻿(d): substituted (with effect on 1 April 2010), on 7 September 2010 (applying for 2010–11 and later tax years), by section 130(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 25(6)﻿(d)﻿(iii): amended, on 30 June 2014, by section 153 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 25(6)﻿(e): inserted, on 30 June 2014, by section 153 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 25(6A): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 25(6B): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 25(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

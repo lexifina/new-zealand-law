@@ -2,11 +2,11 @@
 
 - **(1)** A taxpayer, or a person on a taxpayer's behalf, applies for financial relief by either—
 
-  - **(a)** making a claim stating why recovery of outstanding tax would place the taxpayer in serious hardship; or
+  - **(a)** making a claim stating why recovery of the taxpayer's outstanding tax or a relief company's outstanding tax would place the taxpayer, being a natural person, in serious hardship; or
 
   - **(b)** requesting to enter into an instalment arrangement with the Commissioner by telephone or in writing.
 
-- **(1B)** For the purposes of subsection (1)﻿(a), when assessing whether recovery would place the taxpayer in serious hardship, the Commissioner must consider the taxpayer's financial position at the date on which the application for financial relief is made.
+- **(1B)** For the purposes of this section, the Commissioner must consider the taxpayer's financial position at the date on which the application for financial relief is made.
 
 - **(2)** The Commissioner may require a taxpayer, or a person on a taxpayer's behalf, to apply for financial relief under subsection (1)﻿(a) by notice.
 
@@ -27,5 +27,6 @@
 ## History
 
 - Section 177: substituted, on 17 October 2002, by section 92(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 177(1B): inserted, on 2 November 2012, by section 203 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 177(1)﻿(a): amended, on 30 June 2014, by section 178(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 177(1B): replaced, on 30 June 2014, by section 178(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 177(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -781,7 +781,7 @@
 - [Section 141F: Commissioner to determine portions in which shortfall penalty payable by taxpayer and officers of taxpayer](sections/0141f-commissioner-to-determine-portions-in-which-shortfall-penalty-payable.md)
 - [Section 141FB: Reduction of penalties for previous behaviour](sections/0141fb-reduction-of-penalties-for-previous-behaviour.md)
 - [Section 141FC: Loss attributing qualifying companies—reduction of shortfall penalties](sections/0141fc-loss-attributing-qualifying-companiesreduction-of-shortfall-penalties.md) *(repealed)*
-- [Section 141FD: Shareholders of loss-attributing qualifying companies](sections/0141fd-shareholders-of-loss-attributing-qualifying-companies.md)
+- [Section 141FD: Shareholders of loss-attributing qualifying companies](sections/0141fd-shareholders-of-loss-attributing-qualifying-companies.md) *(repealed)*
 - [Section 141G: Reduction in penalty for voluntary disclosure of tax shortfall](sections/0141g-reduction-in-penalty-for-voluntary-disclosure-of-tax-shortfall.md)
 - [Section 141H: Reduction for disclosure of unacceptable tax position](sections/0141h-reduction-for-disclosure-of-unacceptable-tax-position.md)
 - [Section 141I: Reduction where temporary shortfall](sections/0141i-reduction-where-temporary-shortfall.md)
@@ -927,7 +927,7 @@
 - [Section 175: Small amounts of additional tax, etc, not to be charged](sections/0175-small-amounts-of-additional-tax-etc-not-to-be-charged.md) *(repealed)*
 - [Section 176: Recovery of tax by Commissioner](sections/0176-recovery-of-tax-by-commissioner.md)
 - [Section 177: Taxpayer may apply for financial relief](sections/0177-taxpayer-may-apply-for-financial-relief.md)
-- [Section 177A: Definition of serious hardship](sections/0177a-definition-of-serious-hardship.md)
+- [Section 177A: How to apply serious hardship provisions](sections/0177a-how-to-apply-serious-hardship-provisions.md)
 - [Section 177B: Instalment arrangements](sections/0177b-instalment-arrangements.md)
 - [Section 177C: Write-off of tax by Commissioner](sections/0177c-write-off-of-tax-by-commissioner.md)
 - [Section 177CA: Proof of debt](sections/0177ca-proof-of-debt.md)
@@ -1040,6 +1040,7 @@
 - [Section 225A: Power to make interim payments of WFF tax credit](sections/0225a-power-to-make-interim-payments-of-wff-tax-credit.md)
 - [Section 225B: Order in Council amending Schedule 27](sections/0225b-order-in-council-amending-schedule-27.md)
 - [Section 225C: Order in Council amending Schedule 38 of Income Tax Act 2007](sections/0225c-order-in-council-amending-schedule-38-of-income-tax-act-2007.md)
+- [Section 225D: Regulations: community housing trusts and companies](sections/0225d-regulations-community-housing-trusts-and-companies.md)
 - [Section 226: Power to extend time for doing anything under Act](sections/0226-power-to-extend-time-for-doing-anything-under-act.md)
 - [Section 226B: Business group amnesties](sections/0226b-business-group-amnesties.md)
 - [Section 226C: Secure credit or debit card payments and fees](sections/0226c-secure-credit-or-debit-card-payments-and-fees.md)

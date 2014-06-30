@@ -8,7 +8,7 @@
 
   - **(a)** the term **tax already assessed** used in section 113 included NRWT already assessed under subsection (1) of this section or, as the case may be, an amount already assessed under subsection (2) of this section; and
 
-  - **(b)** the term **taxpayer** used in sections 109, 111, and 113 included a person who is chargeable with NRWT or, as the case may be, a person who is assessed or is liable to be assessed under subsection (2) of this section.
+  - **(b)** the term **taxpayer** used in sections 111 and 113 included a person who is chargeable with NRWT or, as the case may be, a person who is assessed or is liable to be assessed under subsection (2) of this section.
 
 - **(4)** An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under section BB 1 of the Income Tax Act 2007, and Part 8A of this Act shall apply accordingly.
 
@@ -21,6 +21,7 @@
 - Section 100(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 100(2): amended (with effect on 1 October 1996), on 25 November 2003, by section 124 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 100(3)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 100(3)﻿(b): amended (with effect on 1 October 1996), on 30 June 2014, by section 167 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 100(3)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 100(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 100(4): amended, on 1 October 1996, by section 23(2)﻿(a) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

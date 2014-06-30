@@ -2,6 +2,9 @@
 
 - **(1)** The Commissioner may write off outstanding tax that cannot be recovered.
 
+- **(1BA)** The Commissioner may use, as a ground for deciding whether or not to write off the outstanding tax of a taxpayer or of a relief company, the basis that recovery of the outstanding tax would place the taxpayer, being a natural person, in serious hardship.
+  The Commissioner is not required to write off the outstanding tax if the ground exists.
+
 - **(1B)** The Commissioner may write off an amount of outstanding tax to the extent to which the amount—
 
   - **(a)** is outstanding from the 2008–09 tax year; and
@@ -48,13 +51,13 @@
 
 - **(7)** The Commissioner may reverse a write-off if—
 
-  - **(a)** outstanding tax is written off on the grounds of serious hardship, and the taxpayer for whom the debt was written off—
+  - **(a)** outstanding tax is written off on the grounds of serious hardship, and the taxpayer for whom the debt was written off is a natural person who—
 
     - **(i)** declares bankruptcy within a year of the outstanding tax being written off; or
 
     - **(ii)** is subject to bankruptcy proceedings brought by a creditor within a year of the outstanding tax being written off; or
 
-  - **(b)** outstanding tax is written off on the grounds of serious hardship, and the taxpayer for whom the debt was written off is a company which, within a year of the outstanding tax being written off, is, or is in the course of being, liquidated; or
+  - **(b)** outstanding tax is written off on the grounds of serious hardship, and the taxpayer for whom the debt was written off is a relief company which, within a year of the outstanding tax being written off, is, or is in the course of being, liquidated; or
 
   - **(c)** the outstanding tax was written off due to false or misleading information provided by the taxpayer.
 
@@ -63,6 +66,7 @@
 ## History
 
 - Section 177C: inserted, on 17 October 2002, by section 92(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 177C(1BA): inserted, on 30 June 2014, by section 181(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 177C(1B): inserted (with effect on 1 April 2008), on 15 December 2008, by section 40 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 177C(1C): inserted (with effect on 1 April 2008), on 15 December 2008, by section 40 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 177C(1D): inserted (with effect on 1 April 2010), on 20 May 2010, by section 100 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -71,3 +75,5 @@
 - Section 177C(5C): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(6): substituted, on 21 December 2004 (applying to tax that is written off on and after 21 December 2004), by section 135(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 177C(6): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 177C(7)﻿(a): amended, on 30 June 2014, by section 181(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 177C(7)﻿(b): amended, on 30 June 2014, by section 181(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

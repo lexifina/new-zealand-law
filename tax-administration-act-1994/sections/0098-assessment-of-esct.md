@@ -4,7 +4,7 @@
 
 - **(2)** Sections 109, 111, and 113 shall apply, so far as may be, with respect to every assessment made under subsection (1) of this section as if—
 
-  - **(a)** in those sections, the term **taxpayer** included a person who is chargeable with ESCT; and
+  - **(a)** in sections 111 and 113, the term **taxpayer** included a person who is chargeable with ESCT; and
 
   - **(b)** in section 113, the term **tax already assessed** included ESCT already assessed under subsection (1) of this section.
 
@@ -18,6 +18,7 @@
 - Section 98(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 98(1): amended, on 1 October 1996, by section 21(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 98(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 98(2)﻿(a): amended (with effect on 1 October 1996), on 30 June 2014, by section 164 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 98(2)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 98(2)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 98(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

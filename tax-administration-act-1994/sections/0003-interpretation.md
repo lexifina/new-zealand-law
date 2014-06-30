@@ -366,6 +366,8 @@
 
   **incremental late payment penalty** means a late payment penalty imposed under section 139B(2)﻿(b)
 
+  **inflation-indexed instrument** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
   **information holder** is defined in section 20B(1) for the purposes of sections 20B to 20F
 
   **information requisition** is defined in section 21(8) for the purposes of that section
@@ -435,6 +437,8 @@
   - **(b)** the assessment has been made, under section 106, in the absence of the return of income or the particulars from or by reference to which, had that return of income or those particulars been furnished to the Commissioner, the assessment would have been made; or
 
   - **(c)**
+
+  **non-resident seasonal worker** has the meaning given in section YA 1 of the Income Tax Act 2007
 
   **notice** means a notice to which, as appropriate, section 14 or 14B or 14C applies
 
@@ -567,6 +571,14 @@
   **reject**, for the purposes of Parts 4A and 8A, means to reject something in whole or in part
 
   **relative** is defined in section 173M(5) for the purpose of that section
+
+  **relief company** means, in relation to a taxpayer, a company in which—
+
+  - **(a)** the taxpayer owns 50% or more of the shares:
+
+  - **(b)** the taxpayer and 1 other person jointly own 50% or more of the shares:
+
+  - **(c)** the taxpayer is a shareholder-employee, and the company satisfies paragraphs (a) and (c) of the definition of *close company* in section YA 1 of the Income Tax Act 2007
 
   **relinquishment**, in section 91, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -1020,6 +1032,7 @@
 - Section 3(1) *incremental late payment penalty*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by section 3(26) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *incremental late payment penalty*: amended, on 19 December 2007, by section 188(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) *incremental tax*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(27) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *inflation-indexed instrument*: inserted, on 30 June 2014, by section 151(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *information holder*: inserted, on 21 June 2005, by section 120(3) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) *initial late payment penalty*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(28) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *initial late payment penalty*: amended, on 19 December 2007, by section 188(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -1049,6 +1062,7 @@
 - Section 3(1) *New Zealand tax*: repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 189(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) *non-qualifying objection*: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(35) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *non-qualifying objection* paragraph (c): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1) *non-resident seasonal worker*: inserted (with effect on 1 April 2008), on 30 June 2014, by section 151(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *notice*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *notice of proposed adjustment*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(36) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *notice of proposed adjustment*: amended, on 26 November 1998 (applying on and after 1 April 1999), by section 25(1) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
@@ -1103,6 +1117,7 @@
 - Section 3(1) *registration Act to which the property is subject*: repealed, on 25 November 2003, by section 103(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 3(1) *reject*: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(50) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *relative*: inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by section 73(5) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 3(1) *relief company*: inserted, on 30 June 2014, by section 151(5) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *relinquishment*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *resident foreign trustee*: inserted, on 1 October 2006, by section 210(11) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *resident foreign trustee* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -1200,7 +1215,6 @@
 - Section 3(1) *tax position* paragraph (o): added, on 3 April 2006, by section 210(16) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *tax position* paragraph (o): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax recovery agreement*: inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(b) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 3(1) *tax return*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *tax shortfall*: substituted (with effect on 1 April 1997), on 23 September 1997, by section 68(4) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) *tax to pay*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *taxation law*: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(8) of the Tax Administration Amendment Act 1995 (1995 No 24).

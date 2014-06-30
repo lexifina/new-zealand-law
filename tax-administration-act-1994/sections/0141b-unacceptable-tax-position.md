@@ -22,7 +22,7 @@
 
 - **(1D)** A taxpayer does not take an unacceptable tax position to the extent to which they have taken their position because they have relied on a Commissioner's official opinion.
 
-- **(2)** A taxpayer is liable to pay a shortfall penalty if the taxpayer takes an unacceptable tax position in relation to income tax and the tax shortfall arising from the taxpayer's tax position is more than both—
+- **(2)** A taxpayer is liable to pay a shortfall penalty if the taxpayer takes an unacceptable tax position in relation to income tax as defined in section YA 1 of the Income Tax Act 2007, but ignoring the effect of section RA 2 of that Act, and the tax shortfall arising from the taxpayer's tax position is more than both—
 
   - **(a)** $50,000:
 
@@ -82,6 +82,7 @@
 - Section 141B(1C): inserted (with effect on 1 April 2007), on 19 December 2007, by section 252(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141B(1D): inserted, on 7 September 2010 (applying if the relevant Commissioner's official opinion was given by the Commissioner on or after 7 September 2010), by section 171(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 141B(2): substituted, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by section 252(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141B(2): amended (with effect on 1 April 2008 and applying for tax positions taken on or after 1 April 2008), on 30 June 2014, by section 170(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 141B(3): amended (with effect on 1 April 1997), on 23 September 1997, by section 94(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141B(3): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 475(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 141B(3)﻿(a): amended, on 23 September 1997, by section 94(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
