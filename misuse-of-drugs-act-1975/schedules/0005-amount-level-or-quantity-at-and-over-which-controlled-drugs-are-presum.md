@@ -31,7 +31,7 @@ The controlled drugs listed in the first column are presumed to be for supply at
 | Ephedrine |  | 10 grams, whether or not contained in a substance, preparation, or mixture |
 | Pseudoephedrine |  | 10 grams, whether or not contained in a substance, preparation, or mixture |
 
-> Schedule 5 clause 1 Amphetamine: inserted, on 9  September 2005, by clause 4 of the Misuse of Drugs (Presumption of Supply—Amphetamine) Order 2005 (SR 2005/174).
+> Schedule 5 clause 1 Amphetamine: inserted, on 9 September 2005, by clause 4 of the Misuse of Drugs (Presumption of Supply—Amphetamine) Order 2005 (SR 2005/174).
 
 > Schedule 5 clause 1 Ketamine: inserted, on 1 December 2010, by clause 3 of the Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009 (SR 2009/256).
 

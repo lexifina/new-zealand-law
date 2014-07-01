@@ -24,6 +24,10 @@
 
   - **(fb)** designated prescribers:
 
+  - **(fc)** nurse practitioners:
+
+  - **(fd)** optometrists:
+
   - **(g)** Police employees:
 
   - **(h)** persons who deal in controlled drugs in the course of business.
@@ -41,4 +45,6 @@
 - Section 20(3)(fa): inserted, on 28 August 1990, by section 15 of the Nurses Amendment Act 1990 (1990 No 107).
 - Section 20(3)(fa): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 20(3)(fb): inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 20(3)(fc): inserted, on 1 July 2014, by section 43 of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 20(3)(fd): inserted, on 1 July 2014, by section 43 of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 20(3)(g): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

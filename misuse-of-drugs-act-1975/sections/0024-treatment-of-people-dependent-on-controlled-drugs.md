@@ -6,7 +6,7 @@
 
   - **(b)** otherwise than in accordance with subsection (2).
 
-- **(1A)** Every midwife or designated prescriber commits an offence against this Act who prescribes, administers, or supplies a controlled drug for or to a person who the midwife or prescriber has reason to believe is dependent on that or any other controlled drug, in the course of, or for the purpose of, the treatment of the person for dependency.
+- **(1A)** Every midwife, nurse practitioner, optometrist, or designated prescriber commits an offence against this Act who prescribes, administers, or supplies a controlled drug for or to a person who the midwife or prescriber has reason to believe is dependent on that or any other controlled drug, in the course of, or for the purpose of, the treatment of the person for dependency.
 
 - **(2)** In the course or for the purpose of the treatment for dependency of a person who the practitioner has reason to believe is dependent on that or any other controlled drug, a medical practitioner may prescribe, administer, or provide a controlled drug for or to the person if the medical practitioner—
 
@@ -71,6 +71,7 @@
 ## History
 
 - Section 24: replaced, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 24(1A): amended, on 1 July 2014, by section 45 of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 24(1A): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 24(1A): amended, on 22 October 2003, by section 4(1) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
 - Section 24(7)(a): amended, on 22 October 2003, by section 4(2) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).

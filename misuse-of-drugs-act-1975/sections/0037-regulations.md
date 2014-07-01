@@ -16,7 +16,7 @@
 
   - **(fa)** regulating the issue of standing orders that authorise the supply and administration of controlled drugs, imposing conditions, limitations, requirements, or restrictions in relation to the contents of standing orders of that kind and their use, and providing for any other matters that are necessary or desirable for the administration of standing orders of that kind:
 
-  - **(g)** regulating the issue by medical practitioners, dentists, midwives, designated prescribers, and veterinarians of prescriptions for the supply of any controlled drug, and requiring persons issuing or dispensing prescriptions in respect of any such drug to furnish such information relating to those prescriptions as may be prescribed:
+  - **(g)** regulating the issue by medical practitioners, dentists, midwives, nurse practitioners, optometrists, designated prescribers, and veterinarians of prescriptions for the supply of any controlled drug, and requiring persons issuing or dispensing prescriptions in respect of any such drug to furnish such information relating to those prescriptions as may be prescribed:
 
   - **(ga)** prescribing the circumstances in which, and the conditions under which, any person or class of persons may possess needles or syringes notwithstanding that those needles or syringes may be intended to be used for the purpose of the commission of offences against this Act:
 
@@ -63,6 +63,7 @@
 ## History
 
 - Section 37(1)(fa): inserted, on 22 October 2003, by section 6 of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
+- Section 37(1)(g): amended, on 1 July 2014, by section 47 of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 37(1)(g): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
 - Section 37(1)(g): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 37(1)(g): amended, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).

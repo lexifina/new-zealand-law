@@ -330,7 +330,7 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 > Schedule 3 Part 5 clause 1 *Mazindol*: replaced, on 20 December 1984, by clause 2(2) of the Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
 
-> Schedule 3 Part 5 clause 1 *Medazepam*: inserted, on 1  January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
+> Schedule 3 Part 5 clause 1 *Medazepam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
 
 > Schedule 3 Part 5 clause 1 *Midazolam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
 
@@ -342,7 +342,7 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 > Schedule 3 Part 5 clause 1 *Oxazepam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
 
-> Schedule 3 Part 5 clause 1 *Oxazolam*: inserted, on 1  January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
+> Schedule 3 Part 5 clause 1 *Oxazolam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
 
 > Schedule 3 Part 5 clause 1 *Pemoline*: inserted, on 30 May 2003, by clause 6 of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 

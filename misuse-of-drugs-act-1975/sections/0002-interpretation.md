@@ -38,6 +38,22 @@
 
   **Minister** means the Minister of Health
 
+  **nurse practitioner** means a health practitioner—
+
+  - **(a)** who is, or is deemed to be, registered with the Nursing Council as a practitioner of the profession of nursing; and
+
+  - **(b)** for whom the Nursing Council has authorised a scope of practice that includes prescribing medicines
+
+  **Nursing Council** means the Nursing Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003
+
+  **optometrist** means a person—
+
+  - **(a)** who is, or is deemed to be, registered with the Optometrists and Dispensing Opticians Board as a practitioner of optometry; and
+
+  - **(b)** for whom the Optometrists and Dispensing Opticians Board has authorised a scope of practice that includes prescribing medicines
+
+  **Optometrists and Dispensing Opticians Board** means the Optometrists and Dispensing Opticians Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003
+
   **pharmacist** means a health practitioner who is, or is deemed to be, registered with the Pharmacy Council established by section 114(5) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of pharmacy
 
   **precursor substance** means any substance specified or described in Part 1 or Part 2 or Part 3 of Schedule 4
@@ -93,6 +109,10 @@
 - Section 2(1) *designated prescriber*: inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) *medical practitioner*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *midwife*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) ***nurse practitioner***: inserted, on 1 July 2014, by section 41 of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) ***Nursing Council***: inserted, on 1 July 2014, by section 41 of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) ***optometrist***: inserted, on 1 July 2014, by section 41 of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) ***Optometrists and Dispensing Opticians Board***: inserted, on 1 July 2014, by section 41 of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *pharmacist*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *precursor substance*: inserted, on 12 May 1998, by section 2 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 2(1) *precursor substance*: amended, on 22 June 2005, by section 3(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
