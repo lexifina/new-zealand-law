@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014
+
 Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): clauses 3, 4, 6(1)
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): sections 4(1), 15, 29
@@ -28,8 +30,6 @@ Companies Amendment Act 2013 (2013 No 111): section 14
 Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97): section 25
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): section 161
-
-Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2013
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
 
