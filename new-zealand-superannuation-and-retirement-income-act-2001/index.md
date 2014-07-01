@@ -125,7 +125,7 @@
 
 *Accountability*
 
-- [Section 65: Statement of intent](sections/0065-statement-of-intent.md)
+- [Section 65: Statement of performance expectations](sections/0065-statement-of-performance-expectations.md)
 - [Section 66: Financial statements of Fund](sections/0066-financial-statements-of-fund.md)
 - [Section 67: Auditor-General is auditor of Fund](sections/0067-auditor-general-is-auditor-of-fund.md)
 - [Section 68: Annual report](sections/0068-annual-report.md)

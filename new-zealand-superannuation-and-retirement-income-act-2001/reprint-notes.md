@@ -25,7 +25,7 @@ Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): sect
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
-Crown Entities Amendment Act 2013 (2013 No 51): section 42
+Crown Entities Amendment Act 2013 (2013 No 51): sections 42, 72
 
 Public Finance Amendment Act 2013 (2013 No 50): section 57
 

@@ -8,7 +8,7 @@ The annual report of the Guardians prepared each financial year under Part 4 of 
 
 - **(c)** the audit report on the financial statements; and
 
-- **(d)** an analysis and explanation of the performance of the Fund over that financial year, including a comparison with the Guardians’ expectations about the performance of the Fund that were set out in the statement of intent relating to that financial year; and
+- **(d)** an analysis and explanation of the performance of the Fund over that financial year, including a comparison with the Guardians’ expectations about the performance of the Fund that were set out in the statement of performance expectations relating to that financial year; and
 
 - **(e)** a statement of the investment policies, standards, and procedures for the Fund established by the Guardians under section 60; and
 
@@ -20,3 +20,4 @@ The annual report of the Guardians prepared each financial year under Part 4 of 
 
 - Section 68: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 68(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 68(d): amended, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
