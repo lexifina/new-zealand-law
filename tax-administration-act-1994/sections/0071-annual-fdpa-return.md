@@ -4,7 +4,7 @@ A foreign dividend payment (FDPA) company must, not later than the time allowed 
 
 - **(a)** the opening and closing balances of the FDP account for the tax year:
 
-- **(b)** the amount and source of all credits and debits that have arisen during the tax year as described in sections OA 5(3) and OA 6(3) of the Income Tax Act 2007:
+- **(b)** the amount and source of all credits and debits that have arisen during the tax year as described in sections  OA 5(3) and OA 6(3) of the Income Tax Act 2007:
 
 - **(c)** the amount of FDP payable for the tax year under sections OC 30 to OC 32 of that Act:
 

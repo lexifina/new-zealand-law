@@ -158,7 +158,11 @@
 
   **Commissioner's statement of position** means the statement of position that the Commissioner issues pursuant to a disclosure notice; and includes any additional information the Commissioner provides in respect of the statement under section 89M(8) or section 89M(11)
 
-  **competent authority** is defined in section 173B
+  **competent authority**—
+
+  - **(a)** has the meaning provided in a double tax agreement or in a tax recovery agreement; and
+
+  - **(b)** includes the Commissioner
 
   **competent objection**, for the purposes of Part 8 and in relation to a person, being a taxpayer, and to any assessment, means an objection made by the person, to the assessment, in accordance with section 126; but does not include any non-qualifying objection
 
@@ -321,6 +325,8 @@
   **first payment period**, in section 47 and 173, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
+
+  **foreign account information-sharing agreement** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **fringe benefit**, in section 22, has the meaning given by section CX 2 of the Income Tax Act 2007
 
@@ -830,13 +836,13 @@
 
   **tax recovery agreement** is defined in section 173B
 
-  **tax return** means a form or document that a taxpayer is required by a tax law—
+  **tax return**—
 
-  - **(a)** to complete; and
+  - **(a)** means a form or document that a taxpayer is required to complete and return to the Commissioner, whether in electronic or written form and whether provided in relation to a period or not; and
 
-  - **(b)** to provide to the Commissioner,—
+  - **(b)** includes a tax form issued by another taxpayer that the taxpayer provides to the Commissioner; but
 
-  whether in electronic or written form and whether provided in respect of a period or not; and also includes a tax form issued by another taxpayer that the taxpayer provides to the Commissioner
+  - **(c)** does not include the prescribed form or electronic format under section 185K
 
   **tax shortfall**, for a return period, means the difference between the tax effect of—
 
@@ -941,7 +947,7 @@
 - Section 3(1) *Commissioner's official opinion*: inserted, on 7 September 2010, by section 126(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) *Commissioner's statement of position*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(7) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *company*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 3(1) *competent authority*: inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(b) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) *competent authority*: replaced, on 1 July 2014, by section 151(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *competent objection*: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(9) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *consideration*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *consideration*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -989,7 +995,7 @@
 - Section 3(1) *due date*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(18) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *duty of the Commissioner*: inserted, on 29 August 2011, by section 142(8) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) *employer*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) *employer*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1) *employer*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section  YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *employer*: amended, on 25 September 2000 (applying on and after 1 April 2001, for an employer who pays fringe benefit tax on an annual basis and to 2001–2002 and subsequent income years, for an employer who pays fringe benefit tax on an income year basis), by section 34(1) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
 - Section 3(1) *encumbrance*: substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *exceptional circumstance*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(20) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1007,6 +1013,7 @@
 - Section 3(1) *first payment period*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *floating charge*: repealed, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 3(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 3(1) *foreign account information-sharing agreement*: inserted, on 1 July 2014, by section 151(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *foreign tax*: repealed, on 24 October 2001 (applying on first day of 2002–03 income years), by section 189(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) *fringe benefit*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *fringe benefit*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -1215,6 +1222,7 @@
 - Section 3(1) *tax position* paragraph (o): added, on 3 April 2006, by section 210(16) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *tax position* paragraph (o): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax recovery agreement*: inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(b) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) *tax return*: replaced, on 1 July 2014, by section 151(6) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) *tax shortfall*: substituted (with effect on 1 April 1997), on 23 September 1997, by section 68(4) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) *tax to pay*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *taxation law*: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(8) of the Tax Administration Amendment Act 1995 (1995 No 24).

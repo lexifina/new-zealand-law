@@ -964,6 +964,20 @@
 - [Section 185C: Establishment of Listed PAYE Intermediary Bank Account](sections/0185c-establishment-of-listed-paye-intermediary-bank-account.md)
 - [Section 185D: Payments into, and out of, Listed PAYE Intermediary Bank Account](sections/0185d-payments-into-and-out-of-listed-paye-intermediary-bank-account.md)
 
+### Part 11B: Foreign account information-sharing agreements
+
+> Part 11B: inserted, on 1 July 2014, by section 182 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+- [Section 185E: Purpose](sections/0185e-purpose.md)
+- [Section 185F: Permitted choices in relation to foreign account information-sharing agreements](sections/0185f-permitted-choices-in-relation-to-foreign-account-information-sharing-a.md)
+- [Section 185G: Obligations related to foreign account information-sharing agreements: registration](sections/0185g-obligations-related-to-foreign-account-information-sharing-agreements.md)
+- [Section 185H: Obligations related to foreign account information-sharing agreements: due diligence](sections/0185h-obligations-related-to-foreign-account-information-sharing-agreements.md)
+- [Section 185I: Obligations related to foreign account information-sharing agreements: information for NZ competent authority](sections/0185i-obligations-related-to-foreign-account-information-sharing-agreements.md)
+- [Section 185J: Obligations related to foreign account information-sharing agreements: information for third parties](sections/0185j-obligations-related-to-foreign-account-information-sharing-agreements.md)
+- [Section 185K: Information provided in form prescribed by Commissioner](sections/0185k-information-provided-in-form-prescribed-by-commissioner.md)
+- [Section 185L: Foreign account information-sharing agreements: anti-avoidance](sections/0185l-foreign-account-information-sharing-agreements-anti-avoidance.md)
+- [Section 185M: Timeframes not specified](sections/0185m-timeframes-not-specified.md)
+
 ### Part 12: Offences and penalties
 
 > Part 12: repealed, on 26 July 1996, by section 64 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

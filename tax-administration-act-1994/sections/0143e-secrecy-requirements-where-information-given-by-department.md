@@ -6,7 +6,7 @@
 
   - **(b)** having certified in the manner prescribed by section 87(3), knowingly communicates any restricted information in contravention of section 87(1)﻿(b).
 
-- **(2)** A person who is convicted of an offence against subsection (1) is liable to—
+- **(2)** A person who is convicted of an offence against subsection  (1) is liable to—
 
   - **(a)** imprisonment for a term not exceeding 6 months; or
 

@@ -12,9 +12,9 @@
 
   - **(e)** being a printer licensed under section 82 of the Stamp and Cheque Duties Act 1971, fails to comply with a provision of that section or of a licence granted under that section; or
 
-  - **(f)** fails to comply with a provision of section 84 of the Stamp and Cheque Duties Act 1971; or
+  - **(f)**
 
-  - **(g)** being licensed under section 83 of the Stamp and Cheque Duties Act 1971, or being a printer authorised under that section, fails to comply with a provision of that section, or of a licence or authority granted under that section.
+  - **(g)**
 
   - **(h)**
 
@@ -22,11 +22,7 @@
 
   - **(j)**
 
-- **(2)** A person commits an offence against this Act if the person—
-
-  - **(a)**
-
-  - **(b)** without first being licensed or authorised under Part 6 of the Stamp and Cheque Duties Act 1971 to do so, prints on a bill of exchange or bill of exchange form an inscription indicating that the cheque duty for the bill or form has been paid.
+- **(2)**
 
 - **(3)**
 
@@ -34,7 +30,7 @@
 
 - **(5)** A person who is convicted of an offence against subsection (1) is liable to a fine not exceeding $12,000.
 
-- **(6)** A person who is convicted of an offence against subsection (2) is liable to a fine not exceeding $20,000.
+- **(6)**
 
 - **(7)**
 
@@ -44,10 +40,13 @@
 - Section 144(1)﻿(a): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
 - Section 144(1)﻿(b): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
 - Section 144(1)﻿(c): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 144(1)﻿(f): repealed, on 1 July 2014, by section 4(1) of the Cheque Duty Repeal Act 2014 (2014 No 29).
+- Section 144(1)﻿(g): repealed, on 1 July 2014, by section 4(1) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 - Section 144(1)﻿(h): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
 - Section 144(1)﻿(i): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
 - Section 144(1)﻿(j): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
-- Section 144(2)﻿(a): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 144(2): repealed, on 1 July 2014, by section 4(1) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 - Section 144(3): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
 - Section 144(4): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 144(6): repealed, on 1 July 2014, by section 4(1) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 - Section 144(7): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).

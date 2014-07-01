@@ -19,7 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): section 151–183
+Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): sections 151–183
+
+Cheque Duty Repeal Act 2014 (2014 No 29): section 4(1)
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): sections 133–139
 
