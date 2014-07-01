@@ -20,7 +20,7 @@
 
     - **(i)** is registered under the Financial Service Providers (Registration and Dispute Resolution) Act 2008; or
 
-    - **(ii)** complies with section 13(a) and (b) of that Act:
+    - **(ii)** complies with section 13(a) of that Act:
 
   - **(d)** in the case of an applicant for a licence that covers a retirement village, the applicant complies with section 13(a) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
 
@@ -55,3 +55,7 @@
   **director** has the meaning given in section 126 of the Companies Act 1993, but also includes, in the case of a body corporate that is not a company, a person (including a delegate) who occupies a position comparable to that of a director
 
   **senior manager**, in relation to an applicant, means a person (including a delegate) who is not a director but occupies a position that allows the person to exercise significant influence over the management or administration of the applicant (for example, a chief executive or a chief financial officer).
+
+## History
+
+- Section 16(2)(c)(ii): amended, on 1 July 2014, by section 47 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

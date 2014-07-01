@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34): section 47
+
 Non-bank Deposit Takers Act 2013 (2013 No 104): section 92(2)
 
 Legislation Act 2012 (2012 No 119): section 77(3)
