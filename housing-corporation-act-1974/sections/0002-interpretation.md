@@ -2,6 +2,8 @@
 
 In this Act, unless the context otherwise requires,—
 
+**annual financial statements** means annual financial statements under section 154 of the Crown Entities Act 2004
+
 **approved securities** means—
 
 - **(a)** the bonds, stock, debentures, funds, or other securities of the Government of New Zealand; or
@@ -36,6 +38,8 @@ In this Act, unless the context otherwise requires,—
 
 **statement of intent** means a statement of intent under section 139 of the Crown Entities Act 2004
 
+**statement of performance expectations** means a statement of performance expectations under section 149C of the Crown Entities Act 2004
+
 **subsidiary**, in relation to the Corporation, means a body that would under the Companies Act 1993 be a subsidiary of the Corporation if the Corporation were a company within the meaning of that Act
 
 **vesting day**,—
@@ -46,6 +50,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 2 *annual financial statements*: inserted, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 2 *appointed member*: repealed, on 8 August 1991, by section 2(1) of the Housing Corporation Amendment Act 1991 (1991 No 91).
 - Section 2 *committee*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 *Corporation*: replaced, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
@@ -64,5 +69,6 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *State Services Commissioner*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2 *statement of intent*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2 *statement of intent*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2 *statement of performance expectations*: inserted, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 2 *subsidiary*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2 *vesting day*: inserted, on 1 July 2001, by section 4 of the Housing Corporation Amendment Act 2001 (2001 No 37).

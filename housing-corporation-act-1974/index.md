@@ -60,7 +60,7 @@
 
 ### Part 4: Financial provisions
 
-- [Section 30: Borrowing powers of Corporation and subsidiaries](sections/0030-borrowing-powers-of-corporation-and-subsidiaries.md)
+- [Section 30: Borrowing powers of Corporation and subsidiaries](sections/0030-borrowing-powers-of-corporation-and-subsidiaries.md) *(repealed)*
 - [Section 30AA: Loans deemed to have been lawfully raised](sections/0030aa-loans-deemed-to-have-been-lawfully-raised.md)
 - [Section 30A: Power to enter into swaps or other financial arrangements](sections/0030a-power-to-enter-into-swaps-or-other-financial-arrangements.md) *(repealed)*
 - [Section 31: Securities issued by Corporation to be guaranteed by Crown](sections/0031-securities-issued-by-corporation-to-be-guaranteed-by-crown.md)

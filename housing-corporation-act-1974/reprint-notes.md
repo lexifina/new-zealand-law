@@ -23,7 +23,7 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): se
 
 Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97): section 25
 
-Crown Entities Amendment Act 2013 (2013 No 51): section 42
+Crown Entities Amendment Act 2013 (2013 No 51): sections 42, 72
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
