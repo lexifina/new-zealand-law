@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2014 (LI 2014/174): regulations 3, 4
+
 Parental Leave and Employment Protection Amendment Act 2014
 
 Parental Leave and Employment Protection Amendment Act 2013
@@ -26,8 +28,6 @@ Parental Leave and Employment Protection Amendment Act 2013
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Legislation Act 2012 (2012 No 119): section 77(3)
-
-Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2012 (SR 2012/104): regulations 3, 4
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
