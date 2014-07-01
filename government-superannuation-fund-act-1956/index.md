@@ -77,7 +77,7 @@
 - [Section 15K: No controlling interests](sections/0015k-no-controlling-interests.md)
 - [Section 15L: Establishment of investment policies, standards, and procedures](sections/0015l-establishment-of-investment-policies-standards-and-procedures.md)
 - [Section 15M: Contents of statements of investment policies, standards, and procedures](sections/0015m-contents-of-statements-of-investment-policies-standards-and-procedures.md)
-- [Section 15N: Statement of intent](sections/0015n-statement-of-intent.md)
+- [Section 15N: Forecast financial statements](sections/0015n-forecast-financial-statements.md)
 - [Section 15O: Ministerial directions relating to investment of Fund](sections/0015o-ministerial-directions-relating-to-investment-of-fund.md)
 
 *Further provisions relating to Fund*

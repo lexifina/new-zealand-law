@@ -25,6 +25,8 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): se
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): section 66
 
+Crown Entities Amendment Act 2013 (2013 No 51): section 72
+
 Public Finance Amendment Act 2013 (2013 No 50): section 57
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
