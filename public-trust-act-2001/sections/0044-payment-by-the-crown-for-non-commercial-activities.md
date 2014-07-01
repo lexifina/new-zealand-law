@@ -6,12 +6,8 @@
 
 - **(3)** Payments by the Crown to Public Trust pursuant to an agreement under subsection (1) must be made out of money appropriated by Parliament for the purpose.
 
-- **(4)** An agreement under subsection (1)—
-
-  - **(a)** is an output agreement for the purposes of the Crown Entities Act 2004 in respect of any outputs covered by the agreement; and
-
-  - **(b)** must comply with section 170(2) to (5) of the Crown Entities Act 2004.
+- **(4)** Public Trust may include an agreement under subsection (1) in a statement of performance expectations prepared for the purpose of section 149C of the Crown Entities Act 2004.
 
 ## History
 
-- Section 44(4): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 44(4): replaced, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
