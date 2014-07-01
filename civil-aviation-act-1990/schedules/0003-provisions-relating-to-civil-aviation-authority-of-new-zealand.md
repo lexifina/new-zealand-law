@@ -236,7 +236,7 @@ For the purposes of applying the Government Superannuation Fund Act 1956, in acc
 
 ## 36
 
-The Director or the General Manager may from time to time appoint consultants, agents, specialists, and advisory committees to advise it or him or her in relation to the exercise of its or his or her functions and powers, and to exercise such functions and powers as may be delegated under this Act to such persons or committees.
+The Director or the General Manager may from time to time appoint consultants, agents, specialists, and advisory committees to advise him or her in relation to the exercise of his or her functions and powers, and to exercise such functions and powers as may be delegated under this Act to such persons or committees.
 
 > Schedule 3 clause 36: substituted, on 20 August 1993, by section 16(6) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 

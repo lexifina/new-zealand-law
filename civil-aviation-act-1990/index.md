@@ -251,7 +251,7 @@
 - [Section 72CA: Surplus of Aviation Security Service funds payable to the Crown](sections/0072ca-surplus-of-aviation-security-service-funds-payable-to-the-crown.md)
 - [Section 72D: Authority to have powers of natural person](sections/0072d-authority-to-have-powers-of-natural-person.md) *(repealed)*
 - [Section 72E: Authority to consider delegating or contracting out of functions and powers](sections/0072e-authority-to-consider-delegating-or-contracting-out-of-functions-and-p.md)
-- [Section 72F: Extra information to be included in statement of intent](sections/0072f-extra-information-to-be-included-in-statement-of-intent.md)
+- [Section 72F: Restriction applying to statement of intent](sections/0072f-restriction-applying-to-statement-of-intent.md)
 - [Section 72G: Service charter](sections/0072g-service-charter.md)
 - [Section 72H: Use of words Civil Aviation Authority](sections/0072h-use-of-words-civil-aviation-authority.md)
 - [Section 72I: Director of Civil Aviation](sections/0072i-director-of-civil-aviation.md)
