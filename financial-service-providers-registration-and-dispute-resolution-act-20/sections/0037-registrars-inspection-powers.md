@@ -8,11 +8,33 @@
 
   - **(c)** is qualified or has been qualified to be registered in accordance with section 13; or
 
+  - **(ca)** is ordinarily resident in New Zealand; or
+
+  - **(cb)** has a place of business in New Zealand; or
+
+  - **(cc)** is in the business of providing a financial service; or
+
   - **(d)** has made a false or misleading representation or omission in breach of section 41.
 
 - **(2)** The steps referred to in subsection (1) are the following:
 
   - **(a)** requiring a person to produce for inspection relevant documents within that person’s possession or control:
+
+  - **(aa)** ascertaining whether information provided to the Registrar is correct:
+
+  - **(ab)** requiring a person, in relation to information provided to the Registrar, to—
+
+    - **(i)** confirm that the information is correct; or
+
+    - **(ii)** correct the information:
+
+  - **(ac)** specifying—
+
+    - **(i)** a particular form in which the confirmation or correction referred to in paragraph (ab) must be provided; and
+
+    - **(ii)** a date by which the confirmation or correction must be provided; and
+
+    - **(iii)** whether the confirmation or correction must be verified by the production of original documents or certified copies of original documents or by a statutory declaration:
 
   - **(b)** inspecting and taking copies of relevant documents:
 
@@ -24,7 +46,7 @@
 
 - **(5)** A person must not obstruct or hinder the exercise of a power conferred by subsection (1).
 
-- **(6)** If a registered financial service provider does not comply with a requirement under subsection (2)(a) within 20 working days from the date the requirement was notified to the provider, the Registrar may assume that the provider is no longer in the business of providing a financial service and sections 18 to 20 apply.
+- **(6)** If a registered financial service provider does not comply with a requirement under subsection (2)(a) to (ab) (including compliance with the specifications in subsection (2)(ac)) within 20 working days from the date the requirement was notified to the provider, the Registrar may assume that the provider is no longer in the business of providing a financial service and sections 18 to 20 apply.
 
 - **(7)** A person who knowingly fails to comply with a requirement under subsection (2) commits an offence and is liable on conviction,—
 
@@ -46,10 +68,26 @@
 
   - **(c)** is qualified or has been qualified to be registered in accordance with section 13; or
 
+  - **(ca)** is ordinarily resident in New Zealand; or
+
+  - **(cb)** has a place of business in New Zealand; or
+
+  - **(cc)** is in the business of providing a financial service; or
+
   - **(d)** has made a false or misleading representation or omission in breach of section 41.
 
 ## History
 
+- Section 37(1)(ca): inserted, on 1 July 2014, by section 25(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 37(1)(cb): inserted, on 1 July 2014, by section 25(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 37(1)(cc): inserted, on 1 July 2014, by section 25(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 37(2)(aa): inserted, on 1 July 2014, by section 25(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 37(2)(ab): inserted, on 1 July 2014, by section 25(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 37(2)(ac): inserted, on 1 July 2014, by section 25(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 37(6): amended, on 1 July 2014, by section 25(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 37(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 37(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 37(9)(a): amended, on 1 July 2010, by section 23 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 37(9)(ca): inserted, on 1 July 2014, by section 25(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 37(9)(cb): inserted, on 1 July 2014, by section 25(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 37(9)(cc): inserted, on 1 July 2014, by section 25(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

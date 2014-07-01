@@ -2,8 +2,6 @@
 
 In this Act, unless the context otherwise requires,—
 
-**affiliated entity** means an affiliated entity that has been identified in an Order in Council in accordance with section 23(3)
-
 **annual confirmation** means the annual confirmation relating to a registered provider supplied to the Registrar under section 28
 
 **annual report** means the annual report relating to an approved dispute resolution scheme supplied to the Minister under section 68
@@ -40,9 +38,11 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** contracts specified in section 15(1)(a) or (b) of that Act:
 
-  - **(ii)** contracts to be treated as credit sales and consumer credit contracts under section 16 of that Act:
+  - **(ii)**
 
-  - **(iii)** contracts under which no interest charges as defined in section 5 of that Act are payable
+  - **(iii)** contracts under which no interest charges, and no credit fees, as defined in section 5 of that Act are payable
+
+**creditor** has the same meaning as in section 5 of the Credit Contracts and Consumer Finance Act 2003
 
 **director** has the meaning given by section 126 of the Companies Act 1993, but also includes, in relation to a body that is not a company, a person who occupies a position comparable to that of a director (such as a trustee or a partner)
 
@@ -78,6 +78,8 @@ In this Act, unless the context otherwise requires,—
 
 **financial service provider** means a person who provides or offers to provide a financial service
 
+**FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
+
 **in the business of providing a financial service** has the meaning given by section 6
 
 **incorporated law firm** has the meaning given by section 6 of the Lawyers and Conveyancers Act 2006
@@ -85,6 +87,8 @@ In this Act, unless the context otherwise requires,—
 **insurer** means a person by whom or on whose behalf the risk or part of the risk to which any contract of insurance relates is accepted
 
 **lawyer** has the meaning given by section 6 of the Lawyers and Conveyancers Act 2006
+
+**levy** means a levy prescribed by regulations made under section 68 of the Financial Markets Authority Act 2011
 
 **licensed** means licensed, registered, authorised, or otherwise approved by a licensing authority
 
@@ -128,10 +132,6 @@ In this Act, unless the context otherwise requires,—
 
 **related company** has the meaning given by section 2(3) of the Companies Act 1993
 
-**reserve scheme** has the meaning given by section 71
-
-**responsible financial service provider** is a person declared to be a responsible financial service provider under section 23(1)
-
 **retail client** has the meaning set out in section 49
 
 **senior manager** means, in relation to a financial service provider, a person who is not a director but occupies a position that allows the person to exercise significant influence over the management or administration of that provider (for example, a chief executive or a chief financial officer)
@@ -142,18 +142,26 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 4 *affiliated entity*: repealed, on 1 July 2014, by section 6(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *broker*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *broking service*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *chartered accountant*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *contract of insurance*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *conveyancing practitioner*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *credit contract* paragraph (b)(ii): repealed, on 1 July 2014, by section 6(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 4 *credit contract* paragraph (b)(iii): amended, on 1 July 2014, by section 6(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 4 *creditor*: inserted, on 1 July 2014, by section 6(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *financial adviser service*: amended, on 1 July 2010, by section 7(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *FMA*: inserted, on 1 July 2014, by section 6(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *incorporated law firm*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *insurance business*: repealed, on 1 July 2010, by section 7(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *insurer*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *levy*: inserted, on 1 July 2014, by section 6(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *licensed*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 4 *licensed service*: substituted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *licensed service*: replaced, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *licensing enactment*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *person*: amended, on 1 July 2010, by section 7(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *reserve scheme*: repealed, on 1 July 2014, by section 6(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 4 *responsible financial service provider*: repealed, on 1 July 2014, by section 6(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *retail client*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 4 *wholesale client*: added, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *wholesale client*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

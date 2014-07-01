@@ -1,3 +1,7 @@
 # Section 71: Reserve scheme
 
-The reserve scheme is a dispute resolution scheme that has been appointed by Order in Council under section 72 to fulfil the functions of the reserve scheme.
+*[repealed]*
+
+## History
+
+- Section 71: repealed, on 1 July 2014, by section 39 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

@@ -18,8 +18,15 @@
 
   - **(e)** a person who has been convicted of an offence under sections 217 to 266 of the Crimes Act 1961 within the past 5 years:
 
-  - **(f)** a person who has been convicted of a money laundering offence or an offence relating to the financing of terrorism:
+  - **(ea)** a person who has been convicted within the past 5 years, in a country other than New Zealand, of an offence that is substantially similar to an offence specified in paragraph (e):
+
+  - **(f)** a person who has been convicted of a money laundering offence or an offence relating to the financing of terrorism, whether in New Zealand or elsewhere:
 
   - **(g)** a person who is subject to a confiscation order under the Proceeds of Crime Act 1991.
 
 - **(3)** A member of a local authority must be treated as if he or she is not disqualified.
+
+## History
+
+- Section 14(2)(ea): inserted, on 1 July 2014, by section 13(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 14(2)(f): amended, on 1 July 2014, by section 13(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

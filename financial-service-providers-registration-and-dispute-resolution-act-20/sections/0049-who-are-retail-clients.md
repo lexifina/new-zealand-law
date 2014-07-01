@@ -42,4 +42,4 @@
 
 ## History
 
-- Section 49: substituted, on 1 July 2010, by section 27 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 49: replaced, on 1 July 2010, by section 27 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

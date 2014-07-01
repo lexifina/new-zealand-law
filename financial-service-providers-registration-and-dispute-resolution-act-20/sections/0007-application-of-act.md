@@ -16,7 +16,7 @@
 
   - **(f)** a non-profit organisation in respect of free financial services:
 
-  - **(g)** an affiliated entity:
+  - **(g)**
 
   - **(h)** an executor, administrator, or trustee in respect of services provided in the administration of an estate or a trustee in respect of services provided to beneficiaries of a family trust:
 
@@ -32,4 +32,5 @@
 
 ## History
 
-- Section 7: substituted, on 1 July 2010, by section 9 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 7: replaced, on 1 July 2010, by section 9 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 7(2)(g): repealed, on 1 July 2014, by section 8 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

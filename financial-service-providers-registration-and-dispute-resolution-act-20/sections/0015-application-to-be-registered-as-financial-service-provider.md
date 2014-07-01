@@ -6,7 +6,7 @@
 
     - **(i)** the name and business address of the applicant:
 
-    - **(ii)** the name and business address of the approved dispute resolution scheme or the reserve scheme of which the applicant is a member:
+    - **(ii)**
 
     - **(iii)** whether the application relates to a licensed service, and if so, which particular licensed service; and
 
@@ -22,6 +22,7 @@
 
 ## History
 
+- Section 15(1)(a)(ii): repealed, on 1 July 2014, by section 14 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 15(1)(e): amended, on 1 July 2010, by section 14(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 15(2): amended, on 1 May 2014, by section 91(3) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 15(2): amended, on 1 July 2010, by section 14(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

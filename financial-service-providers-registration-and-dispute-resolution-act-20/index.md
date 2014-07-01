@@ -9,6 +9,7 @@
 
 ### Part 1: Preliminary provisions
 
+- [Section 2A: Purposes of this Act](sections/0002a-purposes-of-this-act.md)
 - [Section 3: Overview](sections/0003-overview.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Meaning of financial service](sections/0005-meaning-of-financial-service.md)
@@ -22,16 +23,20 @@
 - [Section 9: Purpose of this Part](sections/0009-purpose-of-this-part.md)
 - [Section 10: Registration and deregistration](sections/0010-registration-and-deregistration.md)
 
-#### Subpart 1: No holding out or being in business of providing financial service unless registered
+#### Subpart 1: No holding out or being in business of providing financial service unless registered and member of approved dispute resolution scheme
 
 > Subpart 1: brought into force (in respect of financial services other than financial adviser services), on 1 December 2010, by clause 3 of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 
 > Subpart 1: brought into force (in respect of financial adviser services), on 1 April 2011, by clause 4 of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 
-- [Section 11: No being in business of providing financial service unless registered](sections/0011-no-being-in-business-of-providing-financial-service-unless-registered.md)
-- [Section 12: No holding out that in business of providing financial service unless registered](sections/0012-no-holding-out-that-in-business-of-providing-financial-service-unless.md)
+> Subpart 1 heading: amended, on 1 July 2014, by section 9 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+- [Section 11: No being in business of providing financial service unless registered and member of approved dispute resolution scheme](sections/0011-no-being-in-business-of-providing-financial-service-unless-registered.md)
+- [Section 12: No holding out that in business of providing financial service unless registered and member of approved dispute resolution scheme](sections/0012-no-holding-out-that-in-business-of-providing-financial-service-unless.md)
 
 #### Subpart 2: Registration of financial service provider
+
+> Heading: repealed, on 1 July 2014, by section 20 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 - [Section 13: Qualifications for registration as financial service provider](sections/0013-qualifications-for-registration-as-financial-service-provider.md)
 - [Section 14: Disqualified person](sections/0014-disqualified-person.md)
@@ -39,6 +44,9 @@
 *Application for registration as financial service provider*
 
 - [Section 15: Application to be registered as financial service provider](sections/0015-application-to-be-registered-as-financial-service-provider.md)
+- [Section 15A: Purpose of FMA's powers relating to registration](sections/0015a-purpose-of-fma-s-powers-relating-to-registration.md)
+- [Section 15B: FMA may prevent registration of financial service provider](sections/0015b-fma-may-prevent-registration-of-financial-service-provider.md)
+- [Section 15C: FMA may prevent registration regardless of whether applicant is otherwise qualified to be registered](sections/0015c-fma-may-prevent-registration-regardless-of-whether-applicant-is-otherw.md)
 - [Section 16: Registration of financial service provider](sections/0016-registration-of-financial-service-provider.md)
 
 *Changes relating to financial service provider*
@@ -48,6 +56,9 @@
 *Deregistration of financial service provider*
 
 - [Section 18: Deregistration of financial service provider](sections/0018-deregistration-of-financial-service-provider.md)
+- [Section 18A: Purpose of FMA's powers relating to deregistration](sections/0018a-purpose-of-fma-s-powers-relating-to-deregistration.md)
+- [Section 18B: Consideration of deregistration of financial service provider by FMA](sections/0018b-consideration-of-deregistration-of-financial-service-provider-by-fma.md)
+- [Section 18C: FMA may direct deregistration regardless of whether section 18(1) applies](sections/0018c-fma-may-direct-deregistration-regardless-of-whether-section-18-1-appli.md)
 - [Section 19: Notice of intention to deregister](sections/0019-notice-of-intention-to-deregister.md)
 - [Section 20: Objection to proposed deregistration of financial service provider](sections/0020-objection-to-proposed-deregistration-of-financial-service-provider.md)
 - [Section 21: Notification of deregistration of financial service provider](sections/0021-notification-of-deregistration-of-financial-service-provider.md)
@@ -58,7 +69,7 @@
 
 *Responsible financial service provider*
 
-- [Section 23: Responsible financial service provider](sections/0023-responsible-financial-service-provider.md)
+- [Section 23: Responsible financial service provider](sections/0023-responsible-financial-service-provider.md) *(repealed)*
 
 #### Subpart 3: Register of financial service providers
 
@@ -98,8 +109,8 @@
 
 - [Section 40: Offence also committed by director](sections/0040-offence-also-committed-by-director.md)
 - [Section 41: Offence to make false or misleading representation](sections/0041-offence-to-make-false-or-misleading-representation.md)
-- [Section 42: Appeals from Registrar’s decisions](sections/0042-appeals-from-registrars-decisions.md)
-- [Section 43: Decisions continue in effect until appeal](sections/0043-decisions-continue-in-effect-until-appeal.md)
+- [Section 42: Appeals from Registrar’s decisions and FMA directions](sections/0042-appeals-from-registrars-decisions-and-fma-directions.md)
+- [Section 43: Decisions or directions continue in effect until appeal](sections/0043-decisions-or-directions-continue-in-effect-until-appeal.md)
 - [Section 44: Regulations under Part 1 and this Part](sections/0044-regulations-under-part-1-and-this-part.md)
 
 *Review and report on operation of this Part*
@@ -164,18 +175,22 @@
 
 #### Subpart 3: Reserve scheme
 
+> Subpart 3: repealed, on 1 July 2014, by section 39 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+> Heading: repealed, on 1 July 2014, by section 39 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
 > Heading: repealed, on 1 July 2010, by section 33 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
-- [Section 71: Reserve scheme](sections/0071-reserve-scheme.md)
+- [Section 71: Reserve scheme](sections/0071-reserve-scheme.md) *(repealed)*
 
 *Appointment of reserve scheme*
 
-- [Section 72: Appointment of reserve scheme](sections/0072-appointment-of-reserve-scheme.md)
-- [Section 72A: Reserve scheme: rules about fees and charges](sections/0072a-reserve-scheme-rules-about-fees-and-charges.md)
-- [Section 73: Revocation of appointment as reserve scheme](sections/0073-revocation-of-appointment-as-reserve-scheme.md)
-- [Section 74: Notice of intention to recommend revocation of appointment as reserve scheme under section 73(2)(a) or (b)](sections/0074-notice-of-intention-to-recommend-revocation-of-appointment-as-reserve.md)
-- [Section 75: Objection to intended recommendation for revocation](sections/0075-objection-to-intended-recommendation-for-revocation.md)
-- [Section 76: Duty to co-operate and communicate information in certain circumstances](sections/0076-duty-to-co-operate-and-communicate-information-in-certain-circumstance.md)
+- [Section 72: Appointment of reserve scheme](sections/0072-appointment-of-reserve-scheme.md) *(repealed)*
+- [Section 72A: Reserve scheme: rules about fees and charges](sections/0072a-reserve-scheme-rules-about-fees-and-charges.md) *(repealed)*
+- [Section 73: Revocation of appointment as reserve scheme](sections/0073-revocation-of-appointment-as-reserve-scheme.md) *(repealed)*
+- [Section 74: Notice of intention to recommend revocation of appointment as reserve scheme under section 73(2)(a) or (b)](sections/0074-notice-of-intention-to-recommend-revocation-of-appointment-as-reserve.md) *(repealed)*
+- [Section 75: Objection to intended recommendation for revocation](sections/0075-objection-to-intended-recommendation-for-revocation.md) *(repealed)*
+- [Section 76: Duty to co-operate and communicate information in certain circumstances](sections/0076-duty-to-co-operate-and-communicate-information-in-certain-circumstance.md) *(repealed)*
 
 *Levy to fund reserve scheme*
 
@@ -183,22 +198,25 @@
 
 #### Subpart 4: Miscellaneous
 
-> Heading: inserted, on 1 July 2010, by section 34 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+> Heading: amended, on 1 July 2014, by section 40 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+
+> Heading: repealed, on 1 July 2014, by section 42 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
 > Heading: inserted, on 1 July 2010, by section 36 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 
-*Publication of details relating to approved dispute resolution schemes and reserve scheme*
+*Publication of details relating to approved dispute resolution schemes*
 
-- [Section 78: Publication of details relating to approved dispute resolution schemes and reserve scheme](sections/0078-publication-of-details-relating-to-approved-dispute-resolution-schemes.md)
+- [Section 78: Publication of details relating to approved dispute resolution schemes](sections/0078-publication-of-details-relating-to-approved-dispute-resolution-schemes.md)
 
 *Levy*
 
-- [Section 78A: Levy](sections/0078a-levy.md)
+- [Section 78A: Levy](sections/0078a-levy.md) *(repealed)*
 
 *Regulations under this Part*
 
 - [Section 79: Regulations under this Part](sections/0079-regulations-under-this-part.md)
+- [Section 79AA: Appointment of interim dispute resolution scheme](sections/0079aa-appointment-of-interim-dispute-resolution-scheme.md)
 
 *Pecuniary and compensatory orders for contravening wholesale certification requirement*
 

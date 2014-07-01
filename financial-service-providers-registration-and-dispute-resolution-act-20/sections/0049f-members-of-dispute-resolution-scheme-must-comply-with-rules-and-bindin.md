@@ -1,6 +1,6 @@
 # Section 49F: Members of dispute resolution scheme must comply with rules and binding resolutions
 
-- **(1)** A member of an approved dispute resolution scheme or the reserve scheme must comply with the rules of the scheme.
+- **(1)** A member of an approved dispute resolution scheme must comply with the rules of the scheme.
 
 - **(2)** On the application of the person responsible for the scheme, a District Court may make an order requiring a member of the scheme to do either or both of the following:
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 49F: inserted, on 1 July 2010, by section 27 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 49F(1): amended, on 1 July 2014, by section 29 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

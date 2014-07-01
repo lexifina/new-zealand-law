@@ -10,6 +10,8 @@
 
   - **(d)** whether the applicant’s directors and senior managers are competent to manage a dispute resolution scheme:
 
+  - **(da)** whether the scheme will accept all types of financial service providers as members and, if not, whether there are other approved dispute resolution schemes that cover all types of financial service providers:
+
   - **(e)** whether the scheme is capable of resolving disputes about the types of financial services provided by the members or potential members of the scheme:
 
   - **(f)** the amounts of money that complaints lodged with the scheme may be about, and whether those amounts are reasonable and appropriate:
@@ -43,3 +45,7 @@
   - **(e)** efficiency:
 
   - **(f)** effectiveness.
+
+## History
+
+- Section 52(1)(da): inserted, on 1 July 2014, by section 32 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

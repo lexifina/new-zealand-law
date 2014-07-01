@@ -1,8 +1,8 @@
 # Section 48: Financial service provider must be member of dispute resolution scheme
 
-- **(1)** Every financial service provider must be a member of either an approved dispute resolution scheme, or the reserve scheme, in respect of a financial service provided to a retail client.
+- **(1)** Every financial service provider must be a member of an approved dispute resolution scheme in respect of a financial service provided to a retail client.
 
-- **(2)** A **member**, in relation to an approved dispute resolution scheme or the reserve scheme, is a financial service provider who may be the subject of a complaint to that scheme.
+- **(2)** A **member**, in relation to an approved dispute resolution scheme, is a financial service provider who may be the subject of a complaint to that scheme.
 
 - **(3)** However, this obligation does not apply—
 
@@ -16,5 +16,7 @@
 
 ## History
 
+- Section 48(1): amended, on 1 July 2014, by section 28(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 48(1): amended, on 1 July 2010, by section 26(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 48(3): added, on 1 July 2010, by section 26(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 48(2): amended, on 1 July 2014, by section 28(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 48(3): inserted, on 1 July 2010, by section 26(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

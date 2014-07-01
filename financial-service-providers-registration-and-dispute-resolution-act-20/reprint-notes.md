@@ -29,7 +29,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): section 61
 
-Financial Markets Authority Act 2011 (2011 No 5): sections 82, 84(1)
+Financial Markets Authority Act 2011 (2011 No 5): section 84(1)
 
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): section 242
 
