@@ -2327,6 +2327,8 @@ GST) the sum of the following amounts, as applicable:
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
+**foreign account information-sharing agreement** means a double tax agreement that facilitates the exchange of information named *Agreement between the Government of the United States of America and the Government of New Zealand to Improve International Tax Compliance and to Implement FATCA*
+
 **foreign ASAP** means a financial arrangement that is an agreement for the sale and purchase of property or services and, at the time the ASAP is entered into 50% or more of the consideration in New Zealand dollars is in a foreign currency, measured using spot rates at that time
 
 **foreign attributed income** means a company’s income for the income year that is—
@@ -6929,6 +6931,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *fixed-rate share* paragraph (i): added (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 130(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *flat-owning company*: amended (with effect on 1 April 2011), on 2 November 2012, by section 154(14) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section YA 1 *foreign account information-sharing agreement*: inserted, on 1 July 2014, by section 144(15) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *foreign ASAP*: inserted (with effect on 1 April 2008), on 30 June 2014, by section 144(16) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 *foreign attributed income* paragraph (b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 132(19) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 *foreign attributed loss offsets*: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 132(20) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

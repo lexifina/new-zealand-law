@@ -8,6 +8,8 @@
 
   - **(b)** a tax imposed in a country or territory outside New Zealand that is substantially the same as income tax:
 
+  - **(bb)** an amount withheld under section 1471 or 1472 of the Internal Revenue Code of 1986 (USA), as amended from time to time:
+
   - **(c)** ancillary tax, unless listed in subsection (2):
 
   - **(d)** a civil penalty under Part 9 of the Tax Administration Act 1994:
@@ -37,3 +39,7 @@
 - **(3)** This section overrides the general permission.
 
 *Defined in this Act: ancillary tax, deduction, ESCT, FBT, general permission, income tax, New Zealand, NRWT, pay, PAYE, RWT, tax*
+
+## History
+
+- Section DB 1(1)(bb): inserted, on 1 July 2014, by section 41 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

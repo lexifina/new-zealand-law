@@ -49,4 +49,4 @@
 ## History
 
 - Section CW 42B: inserted (with effect on 14 April 2014), on 30 June 2014, by section 32(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CW 42B(aa): inserted (with effect on 14 April 2014), on 30 June 2014, by section 32(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 42B(2)(aa): inserted (with effect on 14 April 2014), on 30 June 2014, by section 32(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

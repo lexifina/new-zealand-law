@@ -40,7 +40,7 @@
 
 ### Overriding effect
 
-- **(4)** Despite anything in this Act, except subsection (5), or in any other Inland Revenue Act or the Official Information Act 1982 or the Privacy Act 1993, a double tax agreement has effect in relation to—
+- **(4)** Despite anything in this Act, except subsection (5) or (5B), or in any other Inland Revenue Act or the Official Information Act 1982 or the Privacy Act 1993, a double tax agreement has effect in relation to—
 
   - **(a)** income tax:
 
@@ -51,6 +51,10 @@
 ### Agreement for recovery of tax
 
 - **(5)** An agreement that provides for the recovery of unpaid tax is subject to Part 10A of the Tax Administration Act 1994.
+
+### Foreign account information-sharing agreements
+
+- **(5B)** A foreign account information-sharing agreement is subject to Part 11B of the Tax Administration Act 1994.
 
 ### Reference to profits
 
@@ -64,6 +68,9 @@
 
 ## History
 
+- Section BH 1(4): amended, on 1 July 2014, by section 6(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section BH 1(5B) heading: inserted, on 1 July 2014, by section 6(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section BH 1(5B): inserted, on 1 July 2014, by section 6(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section BH 1(7) heading: added, on 8 December 2009, by section 5 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section BH 1(7): added, on 8 December 2009, by section 5 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section BH 1 list of defined terms *associated*: inserted, on 8 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
