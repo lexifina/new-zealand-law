@@ -1,9 +1,7 @@
 # Section 78: Rates of cheque duty
 
-- **(1)** Cheque duty shall be computed at the rate of 5 cents per bill of exchange.
-
-- **(2)** Cheque duty prepaid on bill of exchange forms under section 81, section 82, or section 83 shall be computed at the rate of 5 cents per form.
+*[repealed]*
 
 ## History
 
-- Section 78: replaced, on 4 July 1980, by section 2 of the Stamp and Cheque Duties Amendment Act 1980 (1980 No 3).
+- Section 78: repealed, on 1 July 2014, by section 3(1) of the Cheque Duty Repeal Act 2014 (2014 No 29).

@@ -132,15 +132,15 @@
 
 ### Part 6: Cheque duty
 
-- [Section 76: Interpretation](sections/0076-interpretation.md)
-- [Section 77: Cheque duty payable](sections/0077-cheque-duty-payable.md)
-- [Section 78: Rates of cheque duty](sections/0078-rates-of-cheque-duty.md)
-- [Section 79: No cheque duty payable on certain bills](sections/0079-no-cheque-duty-payable-on-certain-bills.md)
-- [Section 80: Exemption from cheque duty by agreement](sections/0080-exemption-from-cheque-duty-by-agreement.md)
-- [Section 81: Cheque duty payable by licensed banks](sections/0081-cheque-duty-payable-by-licensed-banks.md)
-- [Section 82: Cheque duty payable by licensed printers](sections/0082-cheque-duty-payable-by-licensed-printers.md)
-- [Section 83: Cheque duty payable by other licensees](sections/0083-cheque-duty-payable-by-other-licensees.md)
-- [Section 84: Cheque duty payable otherwise than under a licence](sections/0084-cheque-duty-payable-otherwise-than-under-a-licence.md)
+- [Section 76: Interpretation](sections/0076-interpretation.md) *(repealed)*
+- [Section 77: Cheque duty payable](sections/0077-cheque-duty-payable.md) *(repealed)*
+- [Section 78: Rates of cheque duty](sections/0078-rates-of-cheque-duty.md) *(repealed)*
+- [Section 79: No cheque duty payable on certain bills](sections/0079-no-cheque-duty-payable-on-certain-bills.md) *(repealed)*
+- [Section 80: Exemption from cheque duty by agreement](sections/0080-exemption-from-cheque-duty-by-agreement.md) *(repealed)*
+- [Section 81: Cheque duty payable by licensed banks](sections/0081-cheque-duty-payable-by-licensed-banks.md) *(repealed)*
+- [Section 82: Cheque duty payable by licensed printers](sections/0082-cheque-duty-payable-by-licensed-printers.md) *(repealed)*
+- [Section 83: Cheque duty payable by other licensees](sections/0083-cheque-duty-payable-by-other-licensees.md) *(repealed)*
+- [Section 84: Cheque duty payable otherwise than under a licence](sections/0084-cheque-duty-payable-otherwise-than-under-a-licence.md) *(repealed)*
 - [Section 85: Refund of cheque duty](sections/0085-refund-of-cheque-duty.md)
 - [Section 86: Refunds payable out of Crown Bank Account](sections/0086-refunds-payable-out-of-crown-bank-account.md)
 

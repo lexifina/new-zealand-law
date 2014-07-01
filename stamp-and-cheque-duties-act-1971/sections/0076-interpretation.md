@@ -1,9 +1,7 @@
 # Section 76: Interpretation
 
-In this Part, unless the context otherwise requires,—
+*[repealed]*
 
-**bank** means any person, firm, or corporation, carrying on the business of banking
+## History
 
-**printer** means any person, firm, or corporation, engaged in printing
-
-**quarter** means a period of 3 consecutive calendar months in any year ending with the last day of March, June, September, or December.
+- Section 76: repealed, on 1 July 2014, by section 3(1) of the Cheque Duty Repeal Act 2014 (2014 No 29).

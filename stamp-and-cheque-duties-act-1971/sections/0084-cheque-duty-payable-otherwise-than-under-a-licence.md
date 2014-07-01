@@ -1,37 +1,7 @@
 # Section 84: Cheque duty payable otherwise than under a licence
 
-- **(1)** This section applies to all bills of exchange for which cheque duty has not been prepaid in accordance with section 81, or section 82, or section 83.
-
-- **(2)** In this section,—
-
-  **duly stamped** means stamped by—
-
-  - **(a)** affixing a postage stamp or stamps on the face of the bill of exchange for the amount of the cheque duty payable on the bill; and
-
-  - **(b)** effectively cancelling each postage stamp so as to render it incapable of being used again; and
-
-  - **(c)** stating on the bill the true date of cancellation
-
-  **postage stamp** has the same meaning as in section 2(1) of the Postal Services Act 1998.
-
-- **(3)** A bill of exchange drawn or made in New Zealand shall be duly stamped by the drawer or maker of the bill before he delivers it out of his hands.
-
-- **(4)** Subject to subsection (2) of section 79, a bill of exchange drawn or made out of New Zealand shall be duly stamped by the first holder of the bill in New Zealand before he presents it for acceptance or payment, or endorses, or transfers, or in any manner negotiates it.
-
-- **(5)** A bill of exchange which comes into the hands of any person before it has been duly stamped shall be duly stamped by that person before he presents it for payment, or endorses, or transfers, or otherwise negotiates it, or accepts it, or pays it; but no person shall thereby be relieved from liability for any offence committed by him against any provision of this Act in respect of that bill:
-
-  provided that a bill of exchange which is drawn or made in New Zealand and bears on its face a printed inscription indicating that the bill is exempt from cheque duty or that cheque duty has been paid shall be deemed to be duly stamped for the purposes of this subsection unless the person into whose hands the bill comes has reason to believe that the bill is not exempt from cheque duty, or that the cheque duty purporting to have been paid has not been paid.
-
-- **(6)** If a bill of exchange, to which the appropriate postage stamp is affixed, is held in good faith by a holder without notice of the stamp having been affixed otherwise than in accordance with this section, the bill of exchange shall, so far as it relates to the holder, be deemed to be duly stamped.
-
-- **(7)** No bill of exchange shall be noted or protested by any notary public or other person unless it appears to be duly stamped.
-
-- **(8)** For the purposes of subsection (6), notice of an omission by any person to cancel a stamp in the due manner shall not be notice of a breach of this section if the holder cancels the stamp as soon as the bill comes into his hands.
-
-- **(9)**
+*[repealed]*
 
 ## History
 
-- Section 84(2): replaced, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
-- Section 84(6): amended, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
-- Section 84(9): repealed, on 26 July 1996, by section 18 of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
+- Section 84: repealed, on 1 July 2014, by section 3(1) of the Cheque Duty Repeal Act 2014 (2014 No 29).
