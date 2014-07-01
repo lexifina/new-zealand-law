@@ -18,7 +18,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** is authorised or instigated by, or on behalf of, a broker or prepared with the co-operation of, or by arrangement with, a broker
 
-**approved dispute resolution scheme** has the same meaning as in section 4 of the FSP Act, but also includes the reserve scheme within the meaning of section 71 of the FSP Act
+**approved dispute resolution scheme** has the same meaning as in section 4 of the FSP Act
 
 **approved rating agency** means a rating agency nominated or approved under the Non-bank Deposit Takers Act 2013 or section 62 of the Insurance (Prudential Supervision) Act 2010
 
@@ -357,6 +357,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *acting through*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *advertisement*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *approved dispute resolution scheme*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *approved dispute resolution scheme*: amended, on 1 July 2014, by section 47 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 5 *approved rating agency*: substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 5 *approved rating agency*: amended, on 1 May 2014, by section 92(2) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 5 *associated entity*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
