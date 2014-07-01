@@ -1002,7 +1002,7 @@
 - [Section 433: Authority to have powers of natural person](sections/0433-authority-to-have-powers-of-natural-person.md) *(repealed)*
 - [Section 434: Powers of entry in respect of existing works](sections/0434-powers-of-entry-in-respect-of-existing-works.md)
 - [Section 435: Authority to consider delegating or contracting out of functions and powers](sections/0435-authority-to-consider-delegating-or-contracting-out-of-functions-and-p.md)
-- [Section 436: Extra information to be included in statement of intent](sections/0436-extra-information-to-be-included-in-statement-of-intent.md)
+- [Section 436: Restriction applying to statement of intent](sections/0436-restriction-applying-to-statement-of-intent.md)
 - [Section 437: Service charter](sections/0437-service-charter.md)
 - [Section 438: Use of words Maritime Safety Authority and Maritime New Zealand](sections/0438-use-of-words-maritime-safety-authority-and-maritime-new-zealand.md)
 - [Section 439: Director of Maritime New Zealand](sections/0439-director-of-maritime-new-zealand.md)
