@@ -15,7 +15,7 @@
 - [Section 6: Performance of functions](sections/0006-performance-of-functions.md)
 - [Section 7: Membership of Board](sections/0007-membership-of-board.md)
 - [Section 8: Restriction on power of delegation](sections/0008-restriction-on-power-of-delegation.md)
-- [Section 9: Government directions](sections/0009-government-directions.md)
+- [Section 9: Government directions](sections/0009-government-directions.md) *(repealed)*
 - [Section 10: Further provisions applying to Institute and Board](sections/0010-further-provisions-applying-to-institute-and-board.md)
 - [Section 11: Protection of names](sections/0011-protection-of-names.md)
 
