@@ -44,7 +44,17 @@
 
   **approved laboratory** means a laboratory approved by the Minister by notice in the *Gazette* for the purposes of this Act
 
-  **authorised prescriber** means a practitioner, registered midwife, or designated prescriber
+  **authorised prescriber** means—
+
+  - **(a)** a nurse practitioner; or
+
+  - **(b)** an optometrist; or
+
+  - **(c)** a practitioner; or
+
+  - **(d)** a registered midwife; or
+
+  - **(e)** a designated prescriber
 
   **bulk cargo container** means an article of transport equipment, being a lift van, movable tank, or other similar structure,—
 
@@ -86,13 +96,19 @@
 
   **decision** includes requirement
 
+  **delegated prescriber** means a health practitioner to whom a delegated prescribing order has been issued
+
+  **delegated prescribing order** means a written instruction, issued in accordance with regulations by an authorised prescriber, authorising a health practitioner to prescribe prescription medicines
+
+  **delegated prescribing rights** means prescribing rights granted by regulations made under section 105(1)(qaa)
+
   **dentifrice** means any substance or mixture of substances used or represented for use for the purpose of cleansing the mouths or teeth (natural or artificial) of human beings; and includes any denture fixative
 
   **dentist** means a health practitioner who is, or is deemed to be, registered with the Dental Council of New Zealand established by the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of dentistry
 
-  **designated prescriber** means a person, other than a practitioner or a registered midwife, who—
+  **designated prescriber** means a person, other than a practitioner, nurse practitioner, optometrist, or a registered midwife, who—
 
-  - **(a)** belongs to a class of registered health professionals authorised by regulations made under this Act to prescribe any specified class or description of prescription medicines subject to the satisfaction of requirements specified in or imposed under those regulations; and
+  - **(a)** belongs to a class of registered health professionals authorised by regulations made under this Act to prescribe any specified prescription medicines, or any specified class or description of prescription medicines subject to the satisfaction of requirements specified in or imposed under those regulations; and
 
   - **(b)** satisfies any applicable requirement relating to competency, qualifications, or training specified in or imposed under regulations made under this Act
 
@@ -152,13 +168,7 @@
 
   - **(b)** incorporating the medicine in any animal food
 
-  **medical device** means any device, instrument, apparatus, or contrivance, including component parts and accessories thereof, that is manufactured, imported, sold, or supplied for use wholly or principally on or by 1 or more human beings for a therapeutic purpose; and includes bandages and other surgical dressings, except medicated dressings where the medication has a curative function that is not limited to sterilising the dressing; but does not include—
-
-  - **(a)** any ultrasonic therapy apparatus within the meaning of section 2 of the Physiotherapy Amendment Act 1953:
-
-  - **(b)** except in section 38, any irradiating apparatus within the meaning of section 2(1) of the Radiation Protection Act 1965:
-
-  - **(c)** any article of a kind or belonging to a class that is declared by regulations made under this Act to be a kind or class of article that is not a medical device for the purposes of this Act
+  **medical device** has the meaning given to it by section 3A
 
   **Medical Officer of Health** means the Medical Officer of Health appointed under the Health Act 1956 for a health district; and includes any Deputy Medical Officer of Health; and also includes the Director-General of Health and other officers upon whom the functions of a Medical Officer of Health are conferred by section 22 of that Act
 
@@ -172,11 +182,27 @@
 
   **new organism** has the same meaning as in section 2A of the Hazardous Substances and New Organisms Act 1996
 
+  **nurse practitioner** means a health practitioner—
+
+  - **(a)** who is, or is deemed to be, registered with the Nursing Council as a practitioner of the profession of nursing; and
+
+  - **(b)** for whom the Nursing Council has authorised a scope of practice that includes prescribing medicines
+
+  **Nursing Council** means the Nursing Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003
+
   **officer** means—
 
   - **(a)** any officer of the Ministry of Health:
 
   - **(b)** any person appointed under section 15 to be an officer
+
+  **optometrist** means a person—
+
+  - **(a)** who is, or is deemed to be, registered with the Optometrists and Dispensing Opticians Board as a practitioner of optometry; and
+
+  - **(b)** for whom the Optometrists and Dispensing Opticians Board has authorised a scope of practice that includes prescribing medicines
+
+  **Optometrists and Dispensing Opticians Board** means the Optometrists and Dispensing Opticians Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003
 
   **pack** means to enclose in a container for the purpose of sale or supply
 
@@ -210,7 +236,11 @@
 
   **registered midwife** means a health practitioner who is, or is deemed to be, registered with the Midwifery Council established by the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of midwifery
 
+  **regulations** means regulations made under this Act
+
   **related product** and **new related product** have the meanings assigned to those terms by section 94
+
+  **responsible authority** has the meaning given to it in section 5(1) of the Health Practitioners Competence Assurance Act 2003
 
   **responsible person**, in relation to a licensee corporation, means an agent or employee of that corporation who is a pharmacist or a person approved by the licensing authority as a responsible person for the purposes of the licence
 
@@ -228,11 +258,11 @@
 
   **standing order** means—
 
-  - **(a)** a written instruction issued by a practitioner or registered midwife, in accordance with any applicable regulations, authorising any specified class of persons engaged in the delivery of health services to supply and administer any specified class or description of prescription medicines or controlled drugs to any specified class of persons, in circumstances specified in the instruction, without a prescription:
+  - **(a)** a written instruction issued by a practitioner, registered midwife, nurse practitioner, or optometrist, in accordance with any applicable regulations, authorising any specified class of persons engaged in the delivery of health services to supply and administer any specified class or description of prescription medicines or controlled drugs to any specified class of persons, in circumstances specified in the instruction, without a prescription:
 
   - **(b)** a written instruction issued by a veterinarian, in accordance with any applicable regulations, authorising any specified class of persons to supply and administer any specified class or description of prescription medicines or controlled drugs to any specified class of animals, in circumstances specified in the instruction, without a prescription:
 
-  - **(c)** a written instruction issued by a practitioner, or midwife, in accordance with any applicable regulations, authorising any specified class of persons engaged in the delivery of health services to supply and administer any specified class or description of pharmacy-only medicines or restricted medicines to any specified class of persons, in circumstances specified in the instruction:
+  - **(c)** a written instruction issued by a practitioner, registered midwife, nurse practitioner, or optometrist, in accordance with any applicable regulations, authorising any specified class of persons engaged in the delivery of health services to supply and administer any specified class or description of pharmacy-only medicines or restricted medicines to any specified class of persons, in circumstances specified in the instruction:
 
   - **(d)** a written instruction issued by a veterinarian in accordance with any applicable regulations, authorising any specified class of persons to supply and administer any specified class or description of pharmacy-only medicines or restricted medicines to any specified class of animals, in circumstances specified in the instruction
 
@@ -258,11 +288,16 @@
 - Section 2(1) *animal*: amended, on 28 May 2002, by section 5 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
 - Section 2(1) *animal remedy*: substituted, on 2 July 2001, by section 85 of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
 - Section 2(1) *approved laboratory*: inserted, on 1 July 1992, by section 2(2) of the Medicines Amendment Act 1992 (1992 No 50).
-- Section 2(1) *authorised prescriber*: inserted, on 18 September 2004, by section 3(1) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 2(1) *authorised prescriber*: replaced, on 1 July 2014, by section 4(1) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *controlled drug*: inserted, on 22 October 2003, by section 3(1) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 2(1) *Customs* or *the Customs*: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *delegated prescriber*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) *delegated prescribing order*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) *delegated prescribing rights*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *dentist*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *designated prescriber*: inserted, on 15 October 1999, by section 2(3) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 2(1) *designated prescriber*: amended, on 1 July 2014, by section 4(2)(a) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) *designated prescriber* paragraph (a): amended, on 1 July 2014, by section 4(2)(b) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *Director-General*: substituted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *dispensing*: inserted, on 18 September 2004, by section 3(2) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *EPA*: inserted, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
@@ -271,11 +306,16 @@
 - Section 2(1) *hospital*: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) *importer*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *licensing authority*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 2(1) *medical device*: replaced, on 1 July 2014, by section 4(3) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *Medical Officer of Health*: amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *medical practitioner*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *new organism*: inserted, on 30 October 2003, by section 3 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
+- Section 2(1) *nurse practitioner*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) *Nursing Council*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *officer*: substituted, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) *optician*: repealed, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 2(1) *optometrist*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) *Optometrists and Dispensing Opticians Board*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *pharmacist*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *pharmacy*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *pharmacy practice*: inserted, on 18 September 2004, by section 3(4) of the Medicines Amendment Act 2003 (2003 No 50).
@@ -283,10 +323,14 @@
 - Section 2(1) *qualifying organism*: inserted, on 30 October 2003, by section 3 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
 - Section 2(1) *registered health professional*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) *registered midwife*: substituted, on 18 September 2004, by section 3(3) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 2(1) *regulations*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 2(1) *responsible authority*: inserted, on 1 July 2014, by section 4(6) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *standing order*: inserted, on 15 October 1999, by section 2(3) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 2(1) *standing order* paragraph (a): amended, on 1 July 2014, by section 4(4) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *standing order* paragraph (a): amended, on 22 October 2003, by section 3(2) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 2(1) *standing order* paragraph (b): amended, on 22 October 2003, by section 3(2) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 2(1) *standing order* paragraph (c): added, on 22 October 2003, by section 3(3) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
+- Section 2(1) *standing order* paragraph (c): amended, on 1 July 2014, by section 4(5) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) *standing order* paragraph (d): added, on 22 October 2003, by section 3(3) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 2(1) *veterinarian*: added, on 15 October 1999, by section 2(2) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) *veterinarian*: amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).

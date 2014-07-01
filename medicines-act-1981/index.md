@@ -7,6 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Meaning of medicine, new medicine, prescription medicine, and restricted medicine](sections/0003-meaning-of-medicine-new-medicine-prescription-medicine-and-restricted.md)
+- [Section 3A: Meaning of medical device](sections/0003a-meaning-of-medical-device.md)
 - [Section 4: Meaning of therapeutic purpose](sections/0004-meaning-of-therapeutic-purpose.md)
 - [Section 5: Meaning of selling by wholesale, selling by retail, and selling in circumstances corresponding to retail sale](sections/0005-meaning-of-selling-by-wholesale-selling-by-retail-and-selling-in-circu.md)
 - [Section 5A: Relationship with Hazardous Substances and New Organisms Act 1996](sections/0005a-relationship-with-hazardous-substances-and-new-organisms-act-1996.md)
@@ -95,7 +96,7 @@
 
 - [Section 42A: Every pharmacy must be under supervision of pharmacist](sections/0042a-every-pharmacy-must-be-under-supervision-of-pharmacist.md)
 - [Section 42B: Security of pharmacies](sections/0042b-security-of-pharmacies.md)
-- [Section 42C: Restriction on authorised prescribers holding interest in pharmacies](sections/0042c-restriction-on-authorised-prescribers-holding-interest-in-pharmacies.md)
+- [Section 42C: Restriction on authorised prescribers and delegated prescribers holding interest in pharmacies](sections/0042c-restriction-on-authorised-prescribers-and-delegated-prescribers-holdin.md)
 
 *Miscellaneous provisions*
 
@@ -104,6 +105,7 @@
 - [Section 45: Records](sections/0045-records.md)
 - [Section 46: Custody of medicines](sections/0046-custody-of-medicines.md)
 - [Section 47: Storage and delivery of medicines](sections/0047-storage-and-delivery-of-medicines.md)
+- [Section 47A: Effect of grant of delegated prescribing rights](sections/0047a-effect-of-grant-of-delegated-prescribing-rights.md)
 - [Section 48: Powers of Minister to prohibit prescribing, etc](sections/0048-powers-of-minister-to-prohibit-prescribing-etc.md)
 - [Section 48A: Powers of councils and boards](sections/0048a-powers-of-councils-and-boards.md)
 - [Section 49: Restrictions on supply to particular persons](sections/0049-restrictions-on-supply-to-particular-persons.md)
@@ -156,7 +158,7 @@
 - [Section 74: Certificates of Director-General or Medical Officer of Health](sections/0074-certificates-of-director-general-or-medical-officer-of-health.md)
 - [Section 75: Obstruction of officers](sections/0075-obstruction-of-officers.md)
 - [Section 76: Penalty for false statement](sections/0076-penalty-for-false-statement.md)
-- [Section 76A: Offences in relation to authorised prescribers](sections/0076a-offences-in-relation-to-authorised-prescribers.md)
+- [Section 76A: Offences in relation to authorised prescribers and delegated prescribers](sections/0076a-offences-in-relation-to-authorised-prescribers-and-delegated-prescribe.md)
 - [Section 77: Jurisdiction of District Courts](sections/0077-jurisdiction-of-district-courts.md)
 - [Section 78: General penalty](sections/0078-general-penalty.md)
 - [Section 79: Liability of principal for acts of agents, etc](sections/0079-liability-of-principal-for-acts-of-agents-etc.md)
@@ -210,9 +212,12 @@
 - [Section 103: Service of documents](sections/0103-service-of-documents.md)
 - [Section 104: Amendment of Schedule 1](sections/0104-amendment-of-schedule-1.md)
 - [Section 105: Regulations](sections/0105-regulations.md)
-- [Section 105A: Regulations relating to practitioners, veterinarians, and registered midwives](sections/0105a-regulations-relating-to-practitioners-veterinarians-and-registered-mid.md)
+- [Section 105A: Regulations relating to veterinarians and authorised prescribers who are not designated prescribers](sections/0105a-regulations-relating-to-veterinarians-and-authorised-prescribers-who-a.md)
 - [Section 105B: Regulations relating to designated prescribers](sections/0105b-regulations-relating-to-designated-prescribers.md)
 - [Section 105C: Orders in Council providing for exemption from, or modifications of, restrictions on pharmacy ownership and operation](sections/0105c-orders-in-council-providing-for-exemption-from-or-modifications-of-res.md)
+- [Section 105D: Regulations relating to delegated prescribers](sections/0105d-regulations-relating-to-delegated-prescribers.md)
+- [Section 105E: Power of Director-General to specify prescription medicines for delegated prescribers](sections/0105e-power-of-director-general-to-specify-prescription-medicines-for-delega.md)
+- [Section 105F: Incorporation by reference](sections/0105f-incorporation-by-reference.md)
 - [Section 106: Minister may classify medicines by notice in the *Gazette*](sections/0106-minister-may-classify-medicines-by-notice-in-the-gazette.md)
 - [Section 107: Power to obtain information for purposes of regulations](sections/0107-power-to-obtain-information-for-purposes-of-regulations.md)
 - [Section 108: Specified publications](sections/0108-specified-publications.md)
@@ -230,3 +235,4 @@
 
 - [Schedule 1](schedules/0001.md)
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
+- [Schedule 3: Incorporation by reference](schedules/0003-incorporation-by-reference/index.md)

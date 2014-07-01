@@ -14,11 +14,15 @@
 
 - **(2)** A licence to sell medicines by retail shall not authorise the sale by retail, or the supply in circumstances corresponding to retail sale, of any prescription medicine or any restricted medicine.
 
-- **(3)** A licence shall be subject to any conditions prescribed in respect of licences of that kind by regulations made under this Act, and such other conditions as may be imposed on the licence (including, without limitation, any conditions that restrict or prohibit the licence holder from undertaking any specified activity or using any specified process).
+- **(3)** A licence is subject to—
+
+  - **(a)** any conditions imposed by the licensing authority under section 51(4)(b)(i) or (4A); and
+
+  - **(b)** any conditions specified in regulations.
 
 - **(4)** Except as may be permitted by the terms of the licence, or by any regulations made under this Act, a licence shall not authorise the manufacture, packing and labelling, or sale of a medicine elsewhere than in the premises specified or described in the licence.
 
 ## History
 
 - Section 52(1)(e): added, on 18 September 2004, by section 15(1) of the Medicines Amendment Act 2003 (2003 No 50).
-- Section 52(3): amended, on 18 September 2004, by section 15(2) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 52(3): replaced, on 1 July 2014, by section 29(2) of the Medicines Amendment Act 2013 (2013 No 141).

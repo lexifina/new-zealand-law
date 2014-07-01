@@ -18,7 +18,7 @@
 
   - **(c)** the possession or act that might otherwise be a contravention of that subsection—
 
-    - **(i)** is that of a person to whom the medicine has been lawfully supplied for his or her use, or for use by any other person, as a patient under the care of an authorised prescriber or in accordance with a standing order, and who does not have in his or her possession any other supplies of a prescription medicine prescribed or supplied for the same purpose by another authorised prescriber or in accordance with a standing order; and
+    - **(i)** is that of a person to whom the medicine has been lawfully supplied for his or her use, or for use by any other person, as a patient under the care of an authorised prescriber or a delegated prescriber or in accordance with a standing order, and who does not have in his or her possession any other supplies of a prescription medicine prescribed or supplied for the same purpose by another authorised prescriber or delegated prescriber or in accordance with a standing order; and
 
     - **(ii)** is necessary or incidental to such use; or
 
@@ -40,9 +40,11 @@
 
 - **(5)** Every person commits an offence against this Act who contravenes subsection (1).
 
-- **(6)** In this section, **authorised prescriber** means a practitioner, registered midwife, or designated prescriber.
+- **(6)**
 
 ## History
 
 - Section 43(2): substituted, on 15 October 1999, by section 8(1) of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 43(6): added, on 15 October 1999, by section 8(2) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 43(2)(c)(i): amended, on 1 July 2014, by section 23(1)(a) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 43(2)(c)(i): amended, on 1 July 2014, by section 23(1)(b) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 43(6): repealed, on 1 July 2014, by section 23(2) of the Medicines Amendment Act 2013 (2013 No 141).

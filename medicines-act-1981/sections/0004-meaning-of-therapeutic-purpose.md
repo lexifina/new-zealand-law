@@ -1,17 +1,19 @@
 # Section 4: Meaning of therapeutic purpose
 
-In this Act, unless the context otherwise requires, the term **therapeutic purpose** means—
+In this Act, unless the context otherwise requires, **therapeutic purpose** means any of the following purposes, or a purpose in connection with any of the following purposes:
 
-- **(a)** treating or preventing disease; or
+- **(a)** preventing, diagnosing, monitoring, alleviating, treating, curing, or compensating for, a disease, ailment, defect, or injury; or
 
-- **(b)** diagnosing disease or ascertaining the existence, degree, or extent of a physiological condition; or
+- **(b)** influencing, inhibiting, or modifying a physiological process; or
 
-- **(c)** effecting contraception; or
+- **(c)** testing the susceptibility of persons to a disease or ailment; or
 
-- **(d)** inducing anaesthesia; or
+- **(d)** influencing, controlling, or preventing conception; or
 
-- **(e)** altering the shape, structure, size, or weight of the human body; or
+- **(e)** testing for pregnancy; or
 
-- **(f)** otherwise preventing or interfering with the normal operation of a physiological function, whether permanently or temporarily, and whether by way of terminating or reducing or postponing, or increasing or accelerating, the operation of that function, or in any other way; or
+- **(f)** investigating, replacing, or modifying parts of the human anatomy.
 
-- **(g)** cleaning, soaking, or lubricating contact lenses.
+## History
+
+- Section 4: replaced, on 1 July 2014, by section 7 of the Medicines Amendment Act 2013 (2013 No 141).

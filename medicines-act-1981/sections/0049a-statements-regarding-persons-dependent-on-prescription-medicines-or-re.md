@@ -16,13 +16,13 @@
 
   - **(e)** managers and superintendents of institutions within the meaning of the Alcoholism and Drug Addiction Act 1966:
 
-  - **(f)** medical practitioners:
+  - **(f)** authorised prescribers:
 
-  - **(g)** dentists:
+  - **(g)** delegated prescribers:
 
-  - **(ga)** registered midwives:
+  - **(ga)**
 
-  - **(gb)** designated prescribers:
+  - **(gb)**
 
   - **(h)** Police employees:
 
@@ -40,6 +40,8 @@
 - Section 49A(3)(b): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 49A(3)(c): substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 49A(3)(d): substituted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 49A(3)(ga): inserted, on 15 October 1999, by section 11 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 49A(3)(gb): inserted, on 15 October 1999, by section 11 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 49A(3)(f): replaced, on 1 July 2014, by section 27 of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 49A(3)(g): replaced, on 1 July 2014, by section 27 of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 49A(3)(ga): repealed, on 1 July 2014, by section 27 of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 49A(3)(gb): repealed, on 1 July 2014, by section 27 of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 49A(3)(h): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

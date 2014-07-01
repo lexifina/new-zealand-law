@@ -2,7 +2,17 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council made on the advice of the Minister tendered after consultation with such organisations or bodies as appear to the Minister to be representative of persons likely to be substantially affected by the regulations, make regulations for all or any of the following purposes:
 
-  - **(a)** prescribing forms, fees, registers, particulars, notifications, and records for the purposes of this Act, the method of keeping such registers and records, and the manner of making applications under this Act; and prescribing the persons or classes of persons by or to whom any such records shall be kept or notifications given:
+  - **(a)** prescribing forms, fees, registers, particulars, notifications, and records for the purposes of this Act, the method of keeping such registers and records; and prescribing the persons or classes of persons by or to whom any such records shall be kept or notifications given:
+
+  - **(aaa)** prescribing, in relation to any application or class of application under this Act, any of the following:
+
+    - **(i)** the manner in which the application must be made; and
+
+    - **(ii)** the information that must accompany or be contained in the application; and
+
+    - **(iii)** the manner in which the application must be determined by the decision-maker; and
+
+    - **(iv)** any matters that the decision-maker must take into account when determining the application:
 
   - **(aa)** approving persons or organisations, or classes of persons or organisations, for the purposes of section 23C(1)(c)(iv):
 
@@ -20,7 +30,7 @@
 
   - **(h)** regulating the manufacture, packing, labelling, storage, safe-keeping, and destruction of medicines and medical devices:
 
-  - **(i)** specifying, by name or description, kinds or classes of substances or articles that shall not be medicines or medical devices for the purposes of this Act:
+  - **(i)** specifying, by name or description, substances or articles, or kinds or classes of substances or articles, that are, or are not, medicines or medical devices for the purposes of this Act:
 
   - **(j)** specifying descriptions of medicines that are prescription medicines or restricted medicines or pharmacy-only medicines:
 
@@ -36,9 +46,11 @@
 
   - **(p)** requiring persons who are engaged in the manufacture, import, packing, labelling, sale, or supply of any medicines, or who utilise any medicine in the course of or in connection with their profession, trade, or calling, or any occupation whether paid or unpaid, or who otherwise undertake the supply or administration of any medicine, to furnish information with respect to such matters and in such form as may be prescribed:
 
-  - **(q)** regulating the issue by practitioners, veterinarians, registered midwives, and designated prescribers of prescriptions for the supply of any medicine, and requiring persons issuing or dispensing prescriptions in respect of any medicine to furnish such information relating to those prescriptions as may be prescribed:
+  - **(q)** regulating the issue by authorised prescribers, veterinarians, and delegated prescribers of prescriptions for the supply of any medicine, including the transmission and storage of prescriptions, and requiring persons issuing or dispensing prescriptions in respect of any medicine to furnish such information relating to those prescriptions as may be prescribed:
 
-  - **(qa)** authorising any class of registered health professional, other than a practitioner or registered midwife, to prescribe prescription medicines of a specified class or description in accordance with such conditions, limitations, requirements, or restrictions specified in or imposed under the regulations:
+  - **(qa)** authorising any class of registered health professional to prescribe specified prescription medicines, or a specified class or description of prescription medicines, in accordance with any conditions, limitations, requirements, or restrictions specified in or imposed under the regulations:
+
+  - **(qaa)** granting and regulating delegated prescribing rights:
 
   - **(qb)** regulating the issue of standing orders, imposing conditions, limitations, requirements, or restrictions in relation to the contents of standing orders and their use, and providing for such other matters as are necessary or desirable for the administration of standing orders:
 
@@ -84,14 +96,29 @@
 
 - **(5)** All or any of the powers conferred by paragraphs (g), (h), (k), and (l) of subsection (1) may be exercised in respect of any cosmetic or dentifrice (whether or not it is a related product within the meaning of Part 7).
 
+- **(5A)** For the purposes of subsection (1)(qa),—
+
+  - **(a)** **specified prescription medicines** means prescription medicines specified by the Director-General by notice in the *Gazette*; and
+
+  - **(b)** **specified class or description of prescription medicines** means a class or description of prescription medicines specified by the Director-General by notice in the *Gazette*.
+
+- **(5B)** Before issuing a notice under subsection (5A), the Director-General must consult with those organisations or bodies that appear to the Director-General to be representative of persons likely to be substantially affected by the notice.
+
 - **(6)** Notwithstanding anything contained in any regulation made under this section, any person may, at any time within 12 months after the date of the commencement of the regulation, sell any medicine or medical device of which the sale is otherwise lawful, if he proves that at that date the medicine or medical device was part of the existing stock-in-trade in New Zealand of any person carrying on business there, and that since that date no act has been done whereby the medicine or medical device fails to conform to the regulation.
 
 - **(7)** For the purposes of subsection (6) any goods purchased before the said date for importation into New Zealand shall be deemed to be part of the purchaser's stock-in-trade in New Zealand.
 
 ## History
 
+- Section 105(1)(a): amended, on 1 July 2014, by section 35(1) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105(1)(aaa): inserted, on 1 July 2014, by section 35(2) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 105(1)(aa): inserted, on 1 January 1995, by section 3 of the Medicines Amendment Act 1994 (1994 No 128).
+- Section 105(1)(i): replaced, on 1 July 2014, by section 35(3) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 105(1)(q): substituted, on 15 October 1999, by section 14 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 105(1)(qa): inserted, on 15 October 1999, by section 14 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 105(1)(q): amended, on 1 July 2014, by section 35(4) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105(1)(qa): replaced, on 1 July 2014, by section 35(5) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105(1)(qaa): inserted, on 1 July 2014, by section 35(5) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 105(1)(qb): inserted, on 15 October 1999, by section 14 of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 105(2)(c): amended, on 22 October 2003, by section 5 of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
+- Section 105(5A): inserted, on 1 July 2014, by section 35(6) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 105(5B): inserted, on 1 July 2014, by section 35(6) of the Medicines Amendment Act 2013 (2013 No 141).
