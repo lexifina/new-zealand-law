@@ -27,10 +27,9 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): se
 
 WorkSafe New Zealand Act 2013 (2013 No 94): section 22
 
-Crown Entities (Crown Irrigation Investments Limited) Order 2013
+Crown Entities Amendment Act 2013
 
-Crown Entities Amendment Act 2013 (2013 No 51):
-Part 1
+Crown Entities (Crown Irrigation Investments Limited) Order 2013
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 

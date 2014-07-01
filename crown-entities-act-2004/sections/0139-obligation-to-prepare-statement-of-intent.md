@@ -1,15 +1,13 @@
 # Section 139: Obligation to prepare statement of intent
 
-- **(1)** At or before the start of each financial year, a Crown entity must prepare a statement of intent for the Crown entity for that financial year and at least the 2 following financial years.
+- **(1)** A Crown entity must provide to its responsible Minister a statement of intent for the Crown entity that complies with this section and section 141.
 
-- **(2)** However, in the case of a Crown entity group,—
+- **(2)** A statement of intent must relate to the forthcoming financial year and at least the following 3 financial years.
 
-  - **(a)** the parent Crown entity must prepare a statement of intent for the Crown entity group as if—
+- **(3)** The Crown entity must provide a statement of intent at least once in every 3-year period.
 
-    - **(i)** section 142(1)(a) required 2 forecast financial statements, 1 for the parent Crown entity and 1 for the Crown entity group; and
+- **(4)** This section applies unless the Crown entity is exempted from the requirements of this section by or under this or another Act.
 
-    - **(ii)** sections 138 to 142 otherwise required consolidated information in respect of the Crown entity group (rather than a single Crown entity); and
+## History
 
-  - **(b)** no other member of the Crown entity group needs to prepare a statement of intent.
-
-- **(3)** This section applies unless the Crown entity is exempted from its requirements by or under this or another Act.
+- Section 139: replaced, on 1 July 2014, by section 49 of the Crown Entities Amendment Act 2013 (2013 No 51).

@@ -91,7 +91,7 @@
 
 *Collective duties of board*
 
-- [Section 49: Entity must act consistently with objectives, functions, statement of intent, and output agreement](sections/0049-entity-must-act-consistently-with-objectives-functions-statement-of-in.md)
+- [Section 49: Entity must act consistently with objectives, functions, statement of intent, and statement of performance expectations](sections/0049-entity-must-act-consistently-with-objectives-functions-statement-of-in.md)
 - [Section 50: Manner in which functions must be performed](sections/0050-manner-in-which-functions-must-be-performed.md)
 - [Section 51: Entity must operate in financially responsible manner](sections/0051-entity-must-operate-in-financially-responsible-manner.md)
 - [Section 52: Subsidiaries and other interests](sections/0052-subsidiaries-and-other-interests.md)
@@ -176,7 +176,7 @@
 
 *Collective duties of board*
 
-- [Section 92: Duty to act consistently with objectives, functions, statement of intent, and output agreement](sections/0092-duty-to-act-consistently-with-objectives-functions-statement-of-intent.md)
+- [Section 92: Duty to act consistently with objectives, functions, statement of intent, and statement of performance expectations](sections/0092-duty-to-act-consistently-with-objectives-functions-statement-of-intent.md)
 - [Section 93: Subsidiaries](sections/0093-subsidiaries.md)
 - [Section 94: Accountability for collective board duties](sections/0094-accountability-for-collective-board-duties.md)
 
@@ -271,33 +271,67 @@
 
 #### Subpart 2: Reporting obligations
 
+> Heading: inserted, on 1 July 2014, by section 58 of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+> Heading: inserted, on 1 July 2014, by section 67 of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+> Heading: inserted, on 1 July 2014, by section 68 of the Crown Entities Amendment Act 2013 (2013 No 51).
+
 - [Section 137: Application of this subpart](sections/0137-application-of-this-subpart.md)
 
-*Planning: Statement of intent*
+*Planning: statement of intent*
 
 - [Section 138: Purpose of statement of intent](sections/0138-purpose-of-statement-of-intent.md)
 - [Section 139: Obligation to prepare statement of intent](sections/0139-obligation-to-prepare-statement-of-intent.md)
+- [Section 139A: Minister may require Crown entity to prepare new statement of intent at any time](sections/0139a-minister-may-require-crown-entity-to-prepare-new-statement-of-intent-a.md)
+- [Section 139B: Minister may grant extension of time for, or waive, requirement to provide statement of intent](sections/0139b-minister-may-grant-extension-of-time-for-or-waive-requirement-to-provi.md)
 - [Section 140: Statement of intent for newly established Crown entities](sections/0140-statement-of-intent-for-newly-established-crown-entities.md)
 - [Section 141: Content of statement of intent](sections/0141-content-of-statement-of-intent.md)
-- [Section 142: Extra information required in statement of intent for first financial year](sections/0142-extra-information-required-in-statement-of-intent-for-first-financial.md)
-- [Section 143: Exemption for certain outputs](sections/0143-exemption-for-certain-outputs.md)
+- [Section 142: Extra information required in statement of intent for first financial year](sections/0142-extra-information-required-in-statement-of-intent-for-first-financial.md) *(repealed)*
+- [Section 143: Exemption for certain outputs](sections/0143-exemption-for-certain-outputs.md) *(repealed)*
 - [Section 144: Application and term of statement of intent](sections/0144-application-and-term-of-statement-of-intent.md)
 - [Section 145: Ministerial involvement in statements of intent](sections/0145-ministerial-involvement-in-statements-of-intent.md)
 - [Section 146: Process for providing statement of intent to responsible Minister](sections/0146-process-for-providing-statement-of-intent-to-responsible-minister.md)
-- [Section 147: Amendments to statement of intent by responsible Minister](sections/0147-amendments-to-statement-of-intent-by-responsible-minister.md)
-- [Section 148: Amendments to statement of intent by Crown entity](sections/0148-amendments-to-statement-of-intent-by-crown-entity.md)
-- [Section 149: Obligation to present and publish statement of intent](sections/0149-obligation-to-present-and-publish-statement-of-intent.md)
+- [Section 147: Amendments to final statement of intent by responsible Minister](sections/0147-amendments-to-final-statement-of-intent-by-responsible-minister.md)
+- [Section 148: Amendments to final statement of intent by Crown entity](sections/0148-amendments-to-final-statement-of-intent-by-crown-entity.md)
+- [Section 149: Obligation to publish and present statement of intent](sections/0149-obligation-to-publish-and-present-statement-of-intent.md)
+- [Section 149A: Obligation to publish and present amendments to statement of intent](sections/0149a-obligation-to-publish-and-present-amendments-to-statement-of-intent.md)
 
-*Reporting: Annual report*
+*Planning: statement of performance expectations*
+
+- [Section 149B: Purpose of statement of performance expectations](sections/0149b-purpose-of-statement-of-performance-expectations.md)
+- [Section 149C: Obligation to prepare statement of performance expectations](sections/0149c-obligation-to-prepare-statement-of-performance-expectations.md)
+- [Section 149D: Statement of performance expectations for newly established Crown entities](sections/0149d-statement-of-performance-expectations-for-newly-established-crown-enti.md)
+- [Section 149E: Content of statement of performance expectations](sections/0149e-content-of-statement-of-performance-expectations.md)
+- [Section 149F: Exemption for certain outputs](sections/0149f-exemption-for-certain-outputs.md)
+- [Section 149G: Forecast financial statements](sections/0149g-forecast-financial-statements.md)
+- [Section 149H: Ministerial involvement in statements of performance expectations](sections/0149h-ministerial-involvement-in-statements-of-performance-expectations.md)
+- [Section 149I: Process for providing statement of performance expectations to responsible Minister](sections/0149i-process-for-providing-statement-of-performance-expectations-to-respons.md)
+- [Section 149J: Amendments to final statement of performance expectations by responsible Minister](sections/0149j-amendments-to-final-statement-of-performance-expectations-by-responsib.md)
+- [Section 149K: Amendments to final statement of performance expectations by Crown entity](sections/0149k-amendments-to-final-statement-of-performance-expectations-by-crown-ent.md)
+- [Section 149L: Obligation to publish and present statement of performance expectations](sections/0149l-obligation-to-publish-and-present-statement-of-performance-expectation.md)
+- [Section 149M: Obligation to publish and present amendments to statement of performance expectations](sections/0149m-obligation-to-publish-and-present-amendments-to-statement-of-performan.md)
+
+*Reporting: annual report*
 
 - [Section 150: Obligation to prepare, present, and publish annual report](sections/0150-obligation-to-prepare-present-and-publish-annual-report.md)
+- [Section 150A: Special annual reporting requirements](sections/0150a-special-annual-reporting-requirements.md)
 - [Section 151: Form and content of annual report](sections/0151-form-and-content-of-annual-report.md)
 - [Section 152: Disclosure of payments in respect of members, committee members, and employees](sections/0152-disclosure-of-payments-in-respect-of-members-committee-members-and-emp.md)
-- [Section 153: Form and content of statement of service performance](sections/0153-form-and-content-of-statement-of-service-performance.md)
+- [Section 153: Form and content of statement of performance](sections/0153-form-and-content-of-statement-of-performance.md)
 - [Section 154: Annual financial statements](sections/0154-annual-financial-statements.md)
 - [Section 155: Statement of responsibility](sections/0155-statement-of-responsibility.md)
 - [Section 156: Audit report](sections/0156-audit-report.md)
-- [Section 157: Reporting by multi-parent subsidiaries](sections/0157-reporting-by-multi-parent-subsidiaries.md)
+
+*Application of this subpart to Crown entity groups*
+
+- [Section 156A: Application of this subpart to Crown entity groups](sections/0156a-application-of-this-subpart-to-crown-entity-groups.md)
+- [Section 156B: Minister of Finance may require additional reporting](sections/0156b-minister-of-finance-may-require-additional-reporting.md)
+
+*Multi-parent subsidiaries: exemptions from reporting requirements under this subpart*
+
+- [Section 157: Multi-parent subsidiaries part-owned by school board of trustees or tertiary education institution](sections/0157-multi-parent-subsidiaries-part-owned-by-school-board-of-trustees-or-te.md)
+- [Section 157A: Other multi-parent subsidiaries](sections/0157a-other-multi-parent-subsidiaries.md)
 
 #### Subpart 3: Other provisions for financial accountability
 
@@ -325,7 +359,7 @@
 #### Subpart 4: Miscellaneous
 
 - [Section 169: Taxation of statutory entities](sections/0169-taxation-of-statutory-entities.md)
-- [Section 170: Power to require output agreement](sections/0170-power-to-require-output-agreement.md)
+- [Section 170: Responsible Minister may set standards, terms, and conditions in respect of certain classes of outputs](sections/0170-responsible-minister-may-set-standards-terms-and-conditions-in-respect.md)
 - [Section 171: Offences](sections/0171-offences.md)
 - [Section 172: Penalties for offences](sections/0172-penalties-for-offences.md)
 - [Section 173: Regulations under this Part](sections/0173-regulations-under-this-part.md)

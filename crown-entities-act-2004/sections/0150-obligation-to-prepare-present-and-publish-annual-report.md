@@ -2,15 +2,11 @@
 
 - **(1)** A Crown entity must—
 
-  - **(a)** at the end of each financial year, prepare a report on the affairs of the Crown entity; and
+  - **(a)** as soon as practicable after the end of each financial year, prepare a report on the affairs of the Crown entity; and
 
   - **(b)** provide the report to its responsible Minister no later than 15 working days after receiving the audit report provided under section 156.
 
-- **(2)** However, in the case of a Crown entity group,—
-
-  - **(a)** the parent Crown entity must prepare an annual report on the affairs of the Crown entity group; and
-
-  - **(b)** no other member of the Crown entity group needs to prepare an annual report.
+- **(2)**
 
 - **(3)** A responsible Minister of a Crown entity (or another Minister, if subsection (6) applies) must present the entity's annual report to the House of Representatives within 5 working days after the responsible Minister receives the annual report or, if Parliament is not in session, as soon as possible after the commencement of the next session of Parliament.
 
@@ -26,6 +22,8 @@
 
 ## History
 
+- Section 150(1)(a): amended, on 1 July 2014, by section 59(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 150(2): repealed, on 1 July 2014, by section 59(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 150(3): replaced, on 18 July 2013, by section 36(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 150(5): inserted, on 18 July 2013, by section 36(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 150(6): inserted, on 18 July 2013, by section 36(2) of the Crown Entities Amendment Act 2013 (2013 No 51).

@@ -18,7 +18,7 @@
 
   - **(a)** a Crown entity; and
 
-  - **(b)** its Crown entity subsidiaries under paragraph (a) of the definition of Crown entity subsidiaries in column 2 of section 7(1)(c); and
+  - **(b)** its Crown entity subsidiaries, other than multi-parent subsidiaries; and
 
   - **(c)** any entity that is its subsidiary for the purpose of any financial reporting standard that applies to the Crown entity under generally accepted accounting practice
 
@@ -44,17 +44,33 @@
 
   **generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
+  **next Budget day** means the day on which the Minister of Finance will next deliver a Budget under the Public Finance Act 1989
+
   **outputs**—
 
   - **(a)** means the goods or services that are supplied by a Crown entity; but
 
   - **(b)** does not include goods and services that are produced for purchase or consumption solely within the Crown entity group
 
+  **pre-Budget period** means—
+
+  - **(a)** the period of 3 months ending when the Minister of Finance next delivers a Budget under the Public Finance Act 1989; or
+
+  - **(b)** if the Minister of Finance gives less than 3 months' notice of the next Budget day, the period commencing on the day on which the Minister of Finance gives that notice and ending when the Minister of Finance delivers the Budget
+
   **public security** has the meaning set out in section 2(1) of the Public Finance Act 1989
 
   **registered bank** has the meaning set out in section 2 of the Reserve Bank of New Zealand Act 1989
 
   **registered building society** means a building society within the meaning of the Building Societies Act 1965 that is registered on the register of building societies kept under that Act
+
+  **reportable class of outputs**, in respect of a financial year, means a class of outputs—
+
+  - **(a)** that the Crown entity proposes to supply in the financial year; and
+
+  - **(b)** that is directly funded (in whole or in part) by the Crown in accordance with an appropriation for the purpose, or by grants distributed under any Act, or by levies, fees, or charges prescribed by or under any Act; and
+
+  - **(c)** that is not exempted for that financial year under section 149F
 
   **security** has the meaning set out in section 2D of the Securities Act 1978 except that it does not include the things referred to in subsection (1)(d) to (f) of that section
 
@@ -64,4 +80,8 @@
 
 ## History
 
+- Section 136(1) *Crown entity group* paragraph (b): replaced, on 1 July 2014, by section 47(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 136(1) *generally accepted accounting practice*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 136(1) *next Budget day*: inserted, on 1 July 2014, by section 47(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 136(1) *pre-Budget period*: inserted, on 1 July 2014, by section 47(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 136(1) *reportable class of outputs*: inserted, on 1 July 2014, by section 47(2) of the Crown Entities Amendment Act 2013 (2013 No 51).

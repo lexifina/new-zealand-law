@@ -8,7 +8,7 @@
 
   - **(c)** to request information from the entity under subpart 3 of Part 3, whether for a review or otherwise; and
 
-  - **(d)** to participate in the process of setting and monitoring the company's strategic direction and targets under Part 4; and
+  - **(d)** to participate in the process of setting the company's strategic direction and performance expectations and monitoring the company's performance under Part 4; and
 
   - **(e)** to do other things under this Act or another Act or the company's constitution.
 
@@ -22,5 +22,6 @@
 
 ## History
 
+- Section 88(1)(d): replaced, on 1 July 2014, by section 45 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 88(4): inserted, on 18 July 2013, by section 16 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 88(5): inserted, on 18 July 2013, by section 16 of the Crown Entities Amendment Act 2013 (2013 No 51).

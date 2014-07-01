@@ -126,8 +126,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Children's Commissioner |  |  |  |  |  |  |  |
 | Commerce Commission |  |  |  |  |  |  |  |
 | Drug Free Sport New Zealand |  |  |  |  |  |  |  |
-| Electricity Authority |  |  |  |  |  |  |  |
 | Electoral Commission |  |  |  |  |  |  |  |
+| Electricity Authority |  |  |  |  |  |  |  |
 | External Reporting Board |  |  |  |  |  |  |  |
 | Financial Markets Authority |  |  |  |  |  |  |  |
 | Health and Disability Commissioner |  |  |  |  |  |  |  |
@@ -142,14 +142,24 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 3 Accounting Standards Review Board: repealed, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
+> Schedule 1 Part 3 Drug Free Sport New Zealand: inserted, on 1 July 2007, by section 61 of the Sports Anti-Doping Act 2006 (2006 No 58).
+
+> Schedule 1 Part 3 Electricity Authority: inserted, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
+
+> Schedule 1 Part 3 Electricity Authority: amended, on 1 July 2014, by section 71 of the Crown Entities Amendment Act 2013 (2013 No 51).
+
+> Schedule 1 Part 3 Electricity Commission: repealed, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
+
 > Schedule 1 Part 3 External Reporting Board: inserted, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 
-> Schedule 1 Part 3 : amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+> Schedule 1 Part 3 Financial Markets Authority: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 
-> Schedule 1 Part 3: amended, on 21 December 2010, by section 16 of the New Zealand Productivity Commission Act 2010 (2010 No 136).
+> Schedule 1 Part 3 Independent Police Conduct Authority: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
-> Schedule 1 Part 3: amended, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
+> Schedule 1 Part 3 New Zealand Productivity Commission: inserted, on 21 December 2010, by section 16 of the New Zealand Productivity Commission Act 2010 (2010 No 136).
 
-> Schedule 1 Part 3: amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+> Schedule 1 Part 3 New Zealand Sports Drug Agency: repealed, on 1 July 2007, by section 61 of the Sports Anti-Doping Act 2006 (2006 No 58).
 
-> Schedule 1 Part 3: amended, on 1 July 2007, by section 61 of the Sports Anti-Doping Act 2006 (2006 No 58).
+> Schedule 1 Part 3 Police Complaints Authority: repealed, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
+> Schedule 1 Part 3 Securities Commission: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
