@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+KiwiSaver (Vulnerable Children) Amendment Act 2014
+
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): section 140
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): sections 91, 101(3), (6), (7), 105, 107

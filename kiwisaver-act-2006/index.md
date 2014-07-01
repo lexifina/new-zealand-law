@@ -21,7 +21,7 @@
 
 #### Subpart 1: Becoming members of overall KiwiSaver scheme
 
-> Heading: amended, on 7 September 2010, by section 177(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+> Heading: amended, on 7 September 2010, by section 177(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 - [Section 9: Outline of how people become members of overall KiwiSaver scheme](sections/0009-outline-of-how-people-become-members-of-overall-kiwisaver-scheme.md)
 
