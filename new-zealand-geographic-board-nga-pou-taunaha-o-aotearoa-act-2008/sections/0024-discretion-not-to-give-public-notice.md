@@ -1,6 +1,6 @@
 # Section 24: Discretion not to give public notice
 
-- **(1)** This section applies if the Board, in carrying out its functions under section 10(1)(b) or (d), is of the opinion that there is not likely to be public objection.
+- **(1)** This section applies if the Board, in carrying out its functions under section 10(1)﻿(b) or (d), is of the opinion that there is not likely to be public objection.
 
 - **(2)** Without giving public notice under section 16, the Board may—
 

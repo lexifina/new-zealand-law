@@ -12,7 +12,7 @@ The purposes of this Act are to—
 
 - **(b)** establish the jurisdiction of the Board; and
 
-- **(c)** set out the Board’s powers, functions, and duties, in particular providing for the Board to assign, approve, alter, or discontinue the use of official geographic names for geographic features within its jurisdiction, so as to achieve a coordinated and standardised approach to official geographic names; and
+- **(c)** set out the Board’s powers, functions, and duties, in particular providing for the Board to assign, approve, alter, or discontinue the use of official geographic names for geographic features within its jurisdiction, so as to achieve a co-ordinated and standardised approach to official geographic names; and
 
 - **(d)** provide effective notification, consultation, and decision-making procedures for naming geographic features; and
 

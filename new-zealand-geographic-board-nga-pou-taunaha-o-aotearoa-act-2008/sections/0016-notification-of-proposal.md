@@ -4,7 +4,7 @@
 
   - **(a)** submitted to the Board under section 15; or
 
-  - **(b)** made by the Board under section 10(1)(a) to (d) (unless the exceptions provided for under subpart 2 apply).
+  - **(b)** made by the Board under section 10(1)﻿(a) to (d) (unless the exceptions provided for under subpart 2 apply).
 
 - **(2)** Before the Board assigns, approves, or alters an official geographic name or recorded name, or discontinues the use of an official geographic name or recorded name, the Board must give public notice of the proposal—
 
@@ -20,7 +20,7 @@
 
   - **(a)** the geographic feature and the name proposed for it; and
 
-  - **(b)** the date by which submissions must be received by the Board (which must not be sooner than 1 month after the date of the public notice given under subsection (2)(b)); and
+  - **(b)** the date by which submissions must be received by the Board (which must not be sooner than 1 month after the date of the public notice given under subsection (2)﻿(b)); and
 
   - **(c)** the manner in which submissions must be given; and
 

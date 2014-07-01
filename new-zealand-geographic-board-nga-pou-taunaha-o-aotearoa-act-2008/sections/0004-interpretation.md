@@ -109,6 +109,6 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 4 *alternative official geographic names*: inserted, on 12 December 2012, by section 4(1) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
-- Section 4 *official geographic name* paragraph (a)(i): amended, on 12 December 2012, by section 4(2) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
-- Section 4 *official geographic name* paragraph (b)(iii): amended, on 12 December 2012, by section 4(3) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
-- Section 4 *official geographic name* paragraph (b)(iv): inserted, on 12 December 2012, by section 4(3) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
+- Section 4 *official geographic name* paragraph (a)﻿(i): amended, on 12 December 2012, by section 4(2) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
+- Section 4 *official geographic name* paragraph (b)﻿(iii): amended, on 12 December 2012, by section 4(3) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).
+- Section 4 *official geographic name* paragraph (b)﻿(iv): inserted, on 12 December 2012, by section 4(3) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012 (2012 No 110).

@@ -14,7 +14,7 @@ Section 18(3): repeal and substitute:
 
 ### Local Government Act 2002 (2002 No 84)
 
-Section 260(1)(b): add ; or.
+Section 260(1)﻿(b): add ; or.
 
 Section 260(1): add:
 
@@ -22,11 +22,9 @@ Section 260(1): add:
 
 ### Marine Reserves Act 1971 (1971 No 15)
 
-Section 5(1)(c): insert after subparagraph (iii):
+Section 5(1)﻿(c): insert after subparagraph (iii):
 
 - **(iiia)** states the proposed name of the proposed marine reserve:
-
-.
 
 Section 5: insert after subsection (7):
 
@@ -36,7 +34,7 @@ Section 5: insert after subsection (7):
 
 Section 7: insert after subsection (2):
 
-- **(2A)** Before making a recommendation under subsection (1)(d), the Minister must refer the proposed name to the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa under section 27(2) or 30 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008, as the case may be.
+- **(2A)** Before making a recommendation under subsection (1)﻿(d), the Minister must refer the proposed name to the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa under section 27(2) or 30 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008, as the case may be.
 
 ### Ngāi Tahu Claims Settlement Act 1998 (1998 No 97)
 

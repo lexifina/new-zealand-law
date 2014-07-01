@@ -1,6 +1,6 @@
 # Clause 11: Fees and allowances
 
-- **(1)** The members of the Board (other than the Surveyor-General and the official appointed under clause 1(1)(c)) and any committee appointed by the Board are entitled to be paid—
+- **(1)** The members of the Board (other than the Surveyor-General and the official appointed under clause 1(1)﻿(c)) and any committee appointed by the Board are entitled to be paid—
 
   - **(a)** fees as determined by the Minister in accordance with the fees framework; and
 
