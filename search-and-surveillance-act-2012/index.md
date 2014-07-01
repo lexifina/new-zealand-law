@@ -850,7 +850,7 @@
 - [Section 345: Disclosure of prior warrants in applications for search warrants](sections/0345-disclosure-of-prior-warrants-in-applications-for-search-warrants.md)
 - [Section 346: Transitional provision relating to Part 11A of Crimes Act 1961](sections/0346-transitional-provision-relating-to-part-11a-of-crimes-act-1961.md)
 - [Section 347: Transitional provision relating to sections 14 to 29 of Misuse of Drugs Amendment Act 1978](sections/0347-transitional-provision-relating-to-sections-14-to-29-of-misuse-of-drug.md)
-- [Section 348: Transitional provision in relation to sections 198 to 200 of Summary Proceedings Act 1957](sections/0348-transitional-provision-in-relation-to-sections-198-to-200-of-summary-p.md)
+- [Section 348: Transitional provision in relation to sections 198 to 200 of Summary Proceedings Act 1957](sections/0348-transitional-provision-in-relation-to-sections-198-to-200-of-summary-p.md) *(repealed)*
 - [Section 349: Transitional provision relating to sections 200A to 200P of Summary Proceedings Act 1957](sections/0349-transitional-provision-relating-to-sections-200a-to-200p-of-summary-pr.md)
 - [Section 350: Transitional provision relating to covert video surveillance](sections/0350-transitional-provision-relating-to-covert-video-surveillance.md)
 - [Section 351: Transitional provision relating to provisions brought into force under section 2](sections/0351-transitional-provision-relating-to-provisions-brought-into-force-under.md)

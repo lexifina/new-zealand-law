@@ -35,6 +35,8 @@ Psychoactive Substances Act 2013 (2013 No 53): sections 108, 110(1)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): section 164
 
+Public Finance Amendment Act 2013 (2013 No 50): section 104
+
 Crown Minerals Amendment Act 2013 (2013 No 14): section 65
 
 Electronic Identity Verification Act 2012 (2012 No 123): section 76
@@ -44,3 +46,5 @@ Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
 Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72): section 177
 
 Search and Surveillance Act Commencement Order 2012
+
+Search and Surveillance Act 2012 (2012 No 24): section 348(3)

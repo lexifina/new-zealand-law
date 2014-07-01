@@ -1,6 +1,6 @@
 # Section 170: Annual reporting of search and surveillance powers by Commissioner
 
-- **(1)** The Commissioner must include in every annual report prepared by him or her for the purposes of section 39 of the Public Finance Act 1989—
+- **(1)** The Commissioner must include in every annual report prepared by him or her for the purposes of section 43 of the Public Finance Act 1989—
 
   - **(a)** the number of occasions on which entry or search powers under Part 2 or 3 of this Act were exercised without a warrant in the period covered by the report:
 
@@ -37,3 +37,7 @@
   - **(b)** a visual surveillance device:
 
   - **(c)** a tracking device.
+
+## History
+
+- Section 170(1): amended, on 1 July 2014, by section 104 of the Public Finance Amendment Act 2013 (2013 No 50).
