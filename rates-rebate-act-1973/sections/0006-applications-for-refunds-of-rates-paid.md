@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 6: replaced, on 1 April 1979, by section 5(1) of the Rates Rebate Amendment Act 1978 (1978 No 35).
-- Section 6(4): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 6: replaced, on 1 April 1979, by section 5(1) of the Rates Rebate Amendment Act 1978 (1978 No 35).
+- Section 6(4): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

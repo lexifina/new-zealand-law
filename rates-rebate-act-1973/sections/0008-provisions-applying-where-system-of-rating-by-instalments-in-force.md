@@ -20,15 +20,15 @@
 
 ## History
 
-- Section 8(1): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 8(1): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 8(1): amended, on 12 December 1989, by section 4(1)(f) of the Rating Powers Amendment Act (No 2) 1989 (1989 No 135).
-- Section 8(1)(a): replaced, on 1 April 1977, by section 2 of the Rates Rebate Amendment Act 1976 (1976 No 32).
-- Section 8(1)(a): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 8(1)(a)(ii): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 8(1)(a) proviso: amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 8(1)(b): replaced, on 1 April 1977, by section 2 of the Rates Rebate Amendment Act 1976 (1976 No 32).
-- Section 8(1)(b): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 8(1)(c): repealed, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 8(1)(d): inserted, on 1 April 1977, by section 2 of the Rates Rebate Amendment Act 1976 (1976 No 32).
-- Section 8(1)(d): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 8(2): repealed, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 8(1)(a): replaced, on 1 April 1977, by section 2 of the Rates Rebate Amendment Act 1976 (1976 No 32).
+- Section 8(1)(a): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 8(1)(a)(ii): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 8(1)(a) proviso: amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 8(1)(b): replaced, on 1 April 1977, by section 2 of the Rates Rebate Amendment Act 1976 (1976 No 32).
+- Section 8(1)(b): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 8(1)(c): repealed, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 8(1)(d): inserted, on 1 April 1977, by section 2 of the Rates Rebate Amendment Act 1976 (1976 No 32).
+- Section 8(1)(d): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 8(2): repealed, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).

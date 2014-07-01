@@ -32,6 +32,6 @@
 
 ## History
 
-- Section 7(2)(b): amended, on 1 April 1977, by section 3(2) of the Rates Rebate Amendment Act 1976 (1976 No 32).
-- Section 7(2)(d): replaced, on 1 April 1979, by section 5(2) of the Rates Rebate Amendment Act 1978 (1978 No 35).
-- Section 7(5): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 7(2)(b): amended, on 1 April 1977, by section 3(2) of the Rates Rebate Amendment Act 1976 (1976 No 32).
+- Section 7(2)(d): replaced, on 1 April 1979, by section 5(2) of the Rates Rebate Amendment Act 1978 (1978 No 35).
+- Section 7(5): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

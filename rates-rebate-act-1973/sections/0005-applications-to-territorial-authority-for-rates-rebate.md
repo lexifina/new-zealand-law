@@ -22,9 +22,9 @@
 
 ## History
 
-- Section 5(3): amended, on 1 April 1977, by section 3(2) of the Rates Rebate Amendment Act 1976 (1976 No 32).
-- Section 5(4): replaced, on 1 April 1979, by section 4 of the Rates Rebate Amendment Act 1978 (1978 No 35).
-- Section 5(5): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 5(5) proviso: amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 5(3): amended, on 1 April 1977, by section 3(2) of the Rates Rebate Amendment Act 1976 (1976 No 32).
+- Section 5(4): replaced, on 1 April 1979, by section 4 of the Rates Rebate Amendment Act 1978 (1978 No 35).
+- Section 5(5): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(5) proviso: amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 5(5) proviso: amended, on 29 June 1988, by section 208(1) of the Rating Powers Act 1988 (1988 No 97).
-- Section 5(6): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(6): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

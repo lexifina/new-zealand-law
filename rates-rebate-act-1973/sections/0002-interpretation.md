@@ -82,40 +82,40 @@
 
 ## History
 
-- Section 2(1) *child*: replaced, on 1 July 2006, by section 5(1) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 2(1) *dependant*: replaced, on 1 July 1994, by section 2(1) of the Rates Rebate Amendment Act 1994 (1994 No 58).
-- Section 2(1) *dependant* paragraph (a)(i): amended, on 1 July 2006, by section 5(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 2(1) *dependant* paragraph (a)(iii): amended, on 1 July 2006, by section 5(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 2(1) *dependant* paragraph (b): amended, on 1 July 2006, by section 5(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 2(1) *dependant* paragraph (b): amended, on 1 July 2006, by section 5(3) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 2(1) *dependant* paragraph (b): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 2(1) *income*: replaced, on 1 July 1994, by section 2(1) of the Rates Rebate Amendment Act 1994 (1994 No 58).
-- Section 2(1) *income*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *child*: replaced, on 1 July 2006, by section 5(1) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) *dependant*: replaced, on 1 July 1994, by section 2(1) of the Rates Rebate Amendment Act 1994 (1994 No 58).
+- Section 2(1) *dependant* paragraph (a)(i): amended, on 1 July 2006, by section 5(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) *dependant* paragraph (a)(iii): amended, on 1 July 2006, by section 5(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) *dependant* paragraph (b): amended, on 1 July 2006, by section 5(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) *dependant* paragraph (b): amended, on 1 July 2006, by section 5(3) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) *dependant* paragraph (b): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 2(1) *income*: replaced, on 1 July 1994, by section 2(1) of the Rates Rebate Amendment Act 1994 (1994 No 58).
+- Section 2(1) *income*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) *income* paragraph (b): amended, on 7 July 2010, by section 4 of the Rates Rebate Amendment Act 2010 (2010 No 81).
-- Section 2(1) *income* paragraph (c): replaced, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 2(1) *income* paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) *income* paragraph (c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) *income* paragraph (d)(iii): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 2(1) *income* paragraph (d)(vi): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(1) *income* paragraph (d)(vi): amended (with effect from 1 April 2007), on 19 December 2007, by section 299 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 2(1) *income* paragraph (c): replaced, on 26 July 1996 (applying to the 1997–98 and subsequent income years), by section 484 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 2(1) *income* paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *income* paragraph (c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *income* paragraph (d)(iii): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 2(1) *income* paragraph (d)(vi): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *income* paragraph (d)(vi): amended (with effect from 1 April 2007), on 19 December 2007, by section 299 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 2(1) *income* paragraph (d)(vii): amended, on 15 July 2013, by section 86 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) *income* paragraph (d)(vii): amended, on 15 July 2013, by section 97 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 2(1) *income* paragraph (d)(vii): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 2(1) *income* paragraph (d)(vii): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 2(1) *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *partner*: inserted, on 1 July 2006, by section 5(4) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 2(1) *preceding income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) *preceding tax year*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) *property*: inserted, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2(1) *ratepayer*: replaced, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2(1) *rates*: replaced, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2(1) *rates*: amended, on 1 July 2006, by section 4(1)(a) of the Rates Rebate Amendment Act 2006 (2006 No 29).
-- Section 2(1) *rates* paragraph (a): repealed, on 1 July 2006, by section 4(1)(b) of the Rates Rebate Amendment Act 2006 (2006 No 29).
-- Section 2(1) *rating year*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *residential property*: amended, on 1 July 2006, by section 4(2) of the Rates Rebate Amendment Act 2006 (2006 No 29).
-- Section 2(1) *residential property*: amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2(1) *residential property*: amended (with effect on 1 April 1974), on 19 July 1974, by section 2(3) of the Rates Rebate Amendment Act 1974 (1974 No 29).
-- Section 2(1) *spouse*: replaced, on 1 July 2006, by section 5(5) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 2(1) *territorial authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2(3): replaced (with effect on 16 December 1989), on 30 March 1990, by section 40(2) of the Local Government Reform (Transitional Provisions) Act 1990 (1990 No 27).
+- Section 2(1) *income* paragraph (d)(vii): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 2(1) *income* paragraph (d)(vii): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 2(1) *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *partner*: inserted, on 1 July 2006, by section 5(4) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) *preceding income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *preceding tax year*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *property*: inserted, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2(1) *ratepayer*: replaced, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2(1) *rates*: replaced, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2(1) *rates*: amended, on 1 July 2006, by section 4(1)(a) of the Rates Rebate Amendment Act 2006 (2006 No 29).
+- Section 2(1) *rates* paragraph (a): repealed, on 1 July 2006, by section 4(1)(b) of the Rates Rebate Amendment Act 2006 (2006 No 29).
+- Section 2(1) *rating year*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *residential property*: amended, on 1 July 2006, by section 4(2) of the Rates Rebate Amendment Act 2006 (2006 No 29).
+- Section 2(1) *residential property*: amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2(1) *residential property*: amended (with effect on 1 April 1974), on 19 July 1974, by section 2(3) of the Rates Rebate Amendment Act 1974 (1974 No 29).
+- Section 2(1) *spouse*: replaced, on 1 July 2006, by section 5(5) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) *territorial authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(3): replaced (with effect on 16 December 1989), on 30 March 1990, by section 40(2) of the Local Government Reform (Transitional Provisions) Act 1990 (1990 No 27).

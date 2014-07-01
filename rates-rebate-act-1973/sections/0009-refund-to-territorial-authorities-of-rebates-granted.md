@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 9(1): amended, on 1 April 1979, by section 5(2) of the Rates Rebate Amendment Act 1978 (1978 No 35).
-- Section 9(1): amended, on 1 April 1979, by section 6 of the Rates Rebate Amendment Act 1978 (1978 No 35).
+- Section 9(1): amended, on 1 April 1979, by section 5(2) of the Rates Rebate Amendment Act 1978 (1978 No 35).
+- Section 9(1): amended, on 1 April 1979, by section 6 of the Rates Rebate Amendment Act 1978 (1978 No 35).
