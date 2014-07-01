@@ -14,9 +14,9 @@
 - [Section 5: Board has powers of natural person](sections/0005-board-has-powers-of-natural-person.md) *(repealed)*
 - [Section 6: Object of New Zealand Tourism Board](sections/0006-object-of-new-zealand-tourism-board.md)
 - [Section 7: Functions of New Zealand Tourism Board](sections/0007-functions-of-new-zealand-tourism-board.md)
-- [Section 8: Annual statements of projected outputs, liabilities, and outcomes](sections/0008-annual-statements-of-projected-outputs-liabilities-and-outcomes.md)
+- [Section 8: Annual statements of projected outputs, liabilities, and outcomes](sections/0008-annual-statements-of-projected-outputs-liabilities-and-outcomes.md) *(repealed)*
 - [Section 9: Board to comply with Government policies](sections/0009-board-to-comply-with-government-policies.md) *(repealed)*
-- [Section 10: Annual report](sections/0010-annual-report.md)
+- [Section 10: Annual report](sections/0010-annual-report.md) *(repealed)*
 - [Section 11: Membership of New Zealand Tourism Board](sections/0011-membership-of-new-zealand-tourism-board.md)
 - [Section 12: Co-opted members](sections/0012-co-opted-members.md) *(repealed)*
 - [Section 13: Disclosure of interest](sections/0013-disclosure-of-interest.md) *(repealed)*
@@ -32,6 +32,6 @@
 
 ### Schedules
 
-- [Schedule 1: Other provisions applying to New Zealand Tourism Board](schedules/0001-other-provisions-applying-to-new-zealand-tourism-board.md)
+- [Schedule 1: Other provisions applying to New Zealand Tourism Board](schedules/0001-other-provisions-applying-to-new-zealand-tourism-board/index.md)
 - [Schedule 2: Consequential amendments](schedules/0002-consequential-amendments.md)
 - [Schedule 3: Repeals](schedules/0003-repeals.md)
