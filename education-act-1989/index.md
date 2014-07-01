@@ -709,6 +709,7 @@
 - [Section 159KC: Declaration of interests](sections/0159kc-declaration-of-interests.md)
 - [Section 159KD: Superannuation](sections/0159kd-superannuation.md)
 - [Section 159KE: Statement of intent](sections/0159ke-statement-of-intent.md)
+- [Section 159KEA: Statement of performance expectations](sections/0159kea-statement-of-performance-expectations.md)
 - [Section 159KF: Annual report](sections/0159kf-annual-report.md)
 - [Section 159KG: Certain powers must not be delegated](sections/0159kg-certain-powers-must-not-be-delegated.md)
 
@@ -1310,7 +1311,7 @@
 - [Section 283: Charter of Service](sections/0283-charter-of-service.md) *(repealed)*
 - [Section 283A: Minister may require Board to negotiate document of accountability](sections/0283a-minister-may-require-board-to-negotiate-document-of-accountability.md) *(repealed)*
 - [Section 283B: Minister may prepare document where no agreement reached](sections/0283b-minister-may-prepare-document-where-no-agreement-reached.md) *(repealed)*
-- [Section 283C: Contents of statement of intent](sections/0283c-contents-of-statement-of-intent.md)
+- [Section 283C: Contents of statement of intent](sections/0283c-contents-of-statement-of-intent.md) *(repealed)*
 - [Section 283D: Amendments to documents](sections/0283d-amendments-to-documents.md) *(repealed)*
 - [Section 283E: Revocation of documents](sections/0283e-revocation-of-documents.md) *(repealed)*
 - [Section 283F: Board to comply with document of accountability](sections/0283f-board-to-comply-with-document-of-accountability.md) *(repealed)*

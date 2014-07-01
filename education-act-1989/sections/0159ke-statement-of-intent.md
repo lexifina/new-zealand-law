@@ -12,7 +12,7 @@
 
   - **(b)** a general description of the Commission's proposed strategies and activities for giving effect to, or achieving, the things referred to in paragraph (a), including a list of the intended principal activities of the Commission and how they relate to the things referred to in paragraph (a); and
 
-  - **(c)** a description of how the statement of forecast service performance in the statement of intent links to the things referred to in paragraph (a); and
+  - **(c)**
 
   - **(d)** a general description of the manner in which the Commission proposes to operate and, in particular,—
 
@@ -20,17 +20,23 @@
 
     - **(ii)** what capability it needs to do its work, and how it will develop that capability; and
 
-    - **(iii)** how it proposes to manage its risks; and
+    - **(iii)** how it proposes to manage its risks.
 
-  - **(e)** for each of the financial years to which the statement of intent relates, performance measures and targets by which the Commission's performance, and progress towards delivering the things referred to in paragraph (a) may be judged.
+  - **(e)**
 
-- **(2)** The Commission need not include in its statement of intent the information required in section 141(1)﻿(b), (e), and (f) of the Crown Entities Act 2004.
+- **(2)** The Commission need not include in its statement of intent the information required in section 141(1) and (2)﻿(a) to (c) of the Crown Entities Act 2004.
 
-- **(3)** The grouping of outputs in the statement of forecast service performance in the statement of intent must be done so that, in the case of outputs funded by appropriation, a group of outputs does not contain outputs funded from more than 1 appropriation in the Estimates.
+- **(3)**
 
-- **(4)** The Minister may, in relation to the Commission, exercise his or her powers under section 147(1) of the Crown Entities Act 2004 as if that section included a reference to subsection (1)﻿(a) and (e); and that section applies accordingly.
+- **(4)** The Minister may, in relation to the Commission, exercise his or her powers under section 147(1) of the Crown Entities Act 2004 as if that section included a reference to subsection (1)﻿(a); and that section applies accordingly.
 
 ## History
 
 - Section 159KE: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 159KE(1)﻿(a)﻿(i): amended, on 1 January 2008, by section 18 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159KE(1)﻿(c): repealed, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 159KE(1)﻿(d)﻿(iii): amended, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 159KE(1)﻿(e): repealed, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 159KE(2): amended, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 159KE(3): repealed, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 159KE(4): amended, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).

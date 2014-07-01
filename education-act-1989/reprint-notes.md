@@ -23,7 +23,7 @@ Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): sections
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
 
-Crown Entities Amendment Act 2013 (2013 No 51): section 42
+Crown Entities Amendment Act 2013 (2013 No 51): sections 42, 72
 
 Education Amendment Act 2013
 
