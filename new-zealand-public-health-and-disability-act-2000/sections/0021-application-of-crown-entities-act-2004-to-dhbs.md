@@ -26,10 +26,11 @@
 
   - **(j)** section 161 (in relation to shares and interests covered by section 28):
 
-  - **(k)** section 170(1) (in relation to any outputs covered by a Crown funding agreement):
+  - **(k)**
 
   - **(l)** Schedule 5 (board procedure for statutory entities).
 
 ## History
 
 - Section 21: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 21(3)(k): repealed, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).

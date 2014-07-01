@@ -10,7 +10,7 @@
 
   - **(c)** monitor performance under a Crown funding agreement.
 
-- **(2A)** A Crown funding agreement is an output agreement for the purposes of Part 4 of the Crown Entities Act 2004 in respect of any outputs covered by the agreement and section 170(2) to (5) of the Crown Entities Act 2004 applies to a Crown funding agreement, with any necessary modifications.
+- **(2A)**
 
 - **(3)** Except to the extent that the Minister determines by written notice to the Ministry of Health, the Ministry of Health may exercise the Minister's powers under subsection (2) on the Minister's behalf.
 
@@ -18,9 +18,9 @@
 
 - **(5)** As soon as practicable after giving a notice under subsection (3), the Minister must publish a copy of the notice in the *Gazette*.
 
-- **(6)** To avoid doubt, a Minister may not require a publicly-owned health and disability organisation to have in place a separate output agreement under section 170(1) of the Crown Entities Act 2004, in respect of any outputs covered by a Crown funding agreement.
+- **(6)**
 
 ## History
 
-- Section 10(2A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 10(6): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 10(2A): repealed, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 10(6): repealed, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
