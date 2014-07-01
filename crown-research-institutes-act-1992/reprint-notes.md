@@ -23,7 +23,7 @@ Companies Amendment Act 2013 (2013 No 111): section 14
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
-Crown Entities Amendment Act 2013 (2013 No 51): section 42
+Crown Entities Amendment Act 2013 (2013 No 51): sections 42, 72
 
 Research, Science, and Technology Act 2010 (2010 No 131): section 18
 
