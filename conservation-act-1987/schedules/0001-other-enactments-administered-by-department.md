@@ -44,9 +44,13 @@ Waitangi National Trust Board Act 1932
 
 Waitutu Block Settlement Act 1997
 
+West Coast Wind-blown Timber (Conservation Lands) Act 2014
+
 Wild Animal Control Act 1977
 
 Wildlife Act 1953
+
+> Schedule 1: amended, on 3 July 2014, by section 21 of the West Coast Wind-blown Timber (Conservation Lands) Act 2014 (2014 No 48).
 
 > Schedule 1: amended, on 28 November 2013, by section 41(2) of the Game Animal Council Act 2013 (2013 No 98).
 

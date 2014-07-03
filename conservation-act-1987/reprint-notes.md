@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+West Coast Wind-blown Timber (Conservation Lands) Act 2014 (2014 No 48): section 21
+
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
 Game Animal Council Act 2013 (2013 No 98): section 41(2)
