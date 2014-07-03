@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 50: repealed, on 1 July 2001, by section 12(1) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 50: repealed, on 1 July 2001, by section 12(1) of the Takeovers Amendment Act 2001 (2001 No 30).

@@ -4,4 +4,4 @@ In formulating recommendations concerning a takeovers code, the Minister must ha
 
 ## History
 
-- Section 24: substituted, on 1 December 2002, by section 21 of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 24: replaced, on 1 December 2002, by section 21 of the Takeovers Amendment Act 2002 (2002 No 45).

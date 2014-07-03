@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 19: substituted, on 1 December 2002, by section 16 of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 19: replaced, on 1 December 2002, by section 16 of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 19(1): amended, on 7 July 2010, by section 8 of the Takeovers Amendment Act 2010 (2010 No 88).

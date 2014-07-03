@@ -4,4 +4,4 @@ The Minister must, in formulating recommendations concerning a takeovers code, c
 
 ## History
 
-- Section 25: substituted, on 1 December 2002, by section 21 of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 25: replaced, on 1 December 2002, by section 21 of the Takeovers Amendment Act 2002 (2002 No 45).

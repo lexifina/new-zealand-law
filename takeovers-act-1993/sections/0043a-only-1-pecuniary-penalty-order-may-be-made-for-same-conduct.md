@@ -4,4 +4,4 @@ If conduct by a person constitutes a contravention of 2 or more provisions of th
 
 ## History
 
-- Section 43A: inserted, on 25 October 2006, by section 23 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 43A: inserted, on 25 October 2006, by section 23 of the Takeovers Amendment Act 2006 (2006 No 48).

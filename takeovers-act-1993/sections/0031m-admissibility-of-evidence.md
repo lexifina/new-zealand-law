@@ -8,4 +8,4 @@ The Panel may receive in evidence, whether admissible in a court of law or not, 
 
 ## History
 
-- Section 31M: substituted, on 25 October 2006, by section 9 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 31M: replaced, on 25 October 2006, by section 9 of the Takeovers Amendment Act 2006 (2006 No 48).

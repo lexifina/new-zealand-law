@@ -36,15 +36,15 @@
 
 ## History
 
-- Section 11 heading: substituted, on 1 December 2002, by section 13(1) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 11(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 11(3A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 11(3B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 11(3C): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 11(4): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 11(5): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 11(6): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 11(7): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 11(8): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 11(9): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 11(11): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11 heading: replaced, on 1 December 2002, by section 13(1) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 11(2): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(3A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(3B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(3C): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(4): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 11(5): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 11(6): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 11(7): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 11(8): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 11(9): repealed, on 1 December 2002, by section 13(3) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 11(11): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

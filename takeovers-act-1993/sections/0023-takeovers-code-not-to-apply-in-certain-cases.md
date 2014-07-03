@@ -10,4 +10,4 @@ Nothing in the takeovers code shall require any person to comply with the code�
 
 - Section 23(a): amended, on 7 July 2010, by section 12 of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 23(b): amended, on 7 July 2010, by section 12 of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 23(b): amended, on 1 December 2002, by section 20 of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 23(b): amended, on 1 December 2002, by section 20 of the Takeovers Amendment Act 2002 (2002 No 45).

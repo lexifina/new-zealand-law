@@ -12,4 +12,4 @@ For the purposes of section 32, a permanent compliance order is an order for 1 
 
 ## History
 
-- Section 33AA: inserted, on 25 October 2006, by section 13 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 33AA: inserted, on 25 October 2006, by section 13 of the Takeovers Amendment Act 2006 (2006 No 48).

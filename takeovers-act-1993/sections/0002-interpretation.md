@@ -8,7 +8,19 @@
 
   **court** means, in relation to any matter, the court before which the matter is to be determined
 
-  **director** means, in relation to a company or other body corporate, any person occupying the position of a director of the company or body by whatever name called
+  **director**,—
+
+  - **(a)** in relation to a company, means a person occupying the position of a director of the company, by whatever name called; and
+
+  - **(b)** in relation to a partnership (other than a special partnership or a limited partnership), means a partner; and
+
+  - **(c)** in relation to a special partnership or a limited partnership, means a general partner; and
+
+  - **(d)** in relation to a body corporate or unincorporate not referred to in paragraphs (a) to (c), means a person occupying a position in the body corporate that is comparable with that of a director of a company; and
+
+  - **(e)** in relation to any other person, means that person; and
+
+  - **(f)** includes a person in accordance with whose directions or instructions a person referred to in paragraphs (a) to (e) may be required or is accustomed to act in respect of the performance or exercise of duties or powers as, or comparable to those of, a director
 
   **document** means any record of information; and includes—
 
@@ -81,26 +93,27 @@
 ## History
 
 - Section 2(1) *code company*: replaced, on 31 August 2012, by section 4 of the Takeovers Amendment Act 2012 (2012 No 68).
-- Section 2(1) *company*: substituted, on 25 October 2006, by section 4(1) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 2(1) *court*: substituted, on 1 December 2002, by section 4(1) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 2(1) *document*: substituted, on 1 December 2002, by section 4(2) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 2(1) *company*: replaced, on 25 October 2006, by section 4(1) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 2(1) *court*: replaced, on 1 December 2002, by section 4(1) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 2(1) *director*: replaced, on 3 July 2014, by section 31(2) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 2(1) *document*: replaced, on 1 December 2002, by section 4(2) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 2(1) *Minister*: substituted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 2(1) *overseas regulator*: inserted, on 1 December 2002, by section 4(3) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 2(1) *Panel*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 2(1) *public issuer*: repealed, on 25 October 2006, by section 4(4) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 2(1) *quoted*: inserted, on 25 October 2006, by section 4(3) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 2(1) *Minister*: replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 2(1) *overseas regulator*: inserted, on 1 December 2002, by section 4(3) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 2(1) *Panel*: replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2(1) *public issuer*: repealed, on 25 October 2006, by section 4(4) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 2(1) *quoted*: inserted, on 25 October 2006, by section 4(3) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 2(1) *quoted*: amended, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 2(1) *registered exchange*: inserted, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 2(1) *registered exchange*: inserted, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 2(1) *registered exchange's market*: repealed, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 2(1) *registered exchange's securities market*: inserted, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 2(1) *Registrar*: inserted, on 1 June 2001, by section 4 of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 2(1) *Registrar*: inserted, on 1 June 2001, by section 4 of the Takeovers Amendment Act 2001 (2001 No 30).
 - Section 2(1) *Securities Commission*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) *security*: amended, on 7 July 2010, by section 4(2) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 2(1) *security* paragraph (b): amended, on 7 July 2010, by section 4(2) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 2(1) *security* paragraph (c): amended, on 7 July 2010, by section 4(2) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 2(1) *specified company*: repealed, on 7 July 2010, by section 4(3) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 2(1) *stock exchange*: repealed, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Section 2(1) *takeovers code*: added, on 1 December 2002, by section 4(3) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 2(1) *voting right*: added, on 25 October 2006, by section 4(3) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 2(2): substituted, on 25 October 2006, by section 4(5) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 2(1) *stock exchange*: repealed, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 2(1) *takeovers code*: inserted, on 1 December 2002, by section 4(3) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 2(1) *voting right*: inserted, on 25 October 2006, by section 4(3) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 2(2): replaced, on 25 October 2006, by section 4(5) of the Takeovers Amendment Act 2006 (2006 No 48).

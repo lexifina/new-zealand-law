@@ -4,4 +4,4 @@ Without limiting any other statutory protection from liability, no person is lia
 
 ## History
 
-- Section 31EB: inserted, on 1 December 2002, by section 26 of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 31EB: inserted, on 1 December 2002, by section 26 of the Takeovers Amendment Act 2002 (2002 No 45).

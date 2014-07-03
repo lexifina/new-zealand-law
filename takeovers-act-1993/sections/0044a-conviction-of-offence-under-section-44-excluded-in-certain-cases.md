@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 44A: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44A: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 44A(3): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

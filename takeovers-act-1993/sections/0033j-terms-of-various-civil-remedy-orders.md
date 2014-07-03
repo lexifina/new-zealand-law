@@ -36,4 +36,4 @@ A civil remedy order under section 33I may—
 
 ## History
 
-- Section 33J: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 33J: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).

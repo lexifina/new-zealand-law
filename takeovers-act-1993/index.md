@@ -40,6 +40,7 @@
 - [Section 21: Matters to be considered by Minister in making recommendations concerning takeovers code](sections/0021-matters-to-be-considered-by-minister-in-making-recommendations-concern.md)
 - [Section 22: Specific provisions applying to takeovers code](sections/0022-specific-provisions-applying-to-takeovers-code.md)
 - [Section 23: Takeovers code not to apply in certain cases](sections/0023-takeovers-code-not-to-apply-in-certain-cases.md)
+- [Section 23A: Takeovers code does not apply where court order under section 236 of Companies Act 1993](sections/0023a-takeovers-code-does-not-apply-where-court-order-under-section-236-of-c.md)
 - [Section 24: Co-ordination with Australia](sections/0024-co-ordination-with-australia.md)
 - [Section 25: Minister to consult Panel](sections/0025-minister-to-consult-panel.md)
 - [Section 26: Panel to consult with Minister](sections/0026-panel-to-consult-with-minister.md) *(repealed)*
@@ -53,30 +54,30 @@
 
 > Part 3: inserted, as Part 2A, on 1 June 2001, by section 9 of the Takeovers Amendment Act 2001 (2001 No 30).
 
-> Part 3 Part number and heading: substituted, on 1 December 2002, by section 22 of the Takeovers Amendment Act 2002 (2002 No 45).
+> Part 3 Part number and heading: replaced, on 1 December 2002, by section 22 of the Takeovers Amendment Act 2002 (2002 No 45).
 
 
 #### Subpart 1: Investigation and enforcement by Panel
 
-> Subpart 1 heading: inserted, on 25 October 2006, by section 8 of the Takeovers Amendment Act 2006 (2006 No 48).
+> Subpart 1 heading: inserted, on 25 October 2006, by section 8 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> Heading: substituted, on 1 December 2002, by section 22 of the Takeovers Amendment Act 2002 (2002 No 45).
+> Heading: replaced, on 1 December 2002, by section 22 of the Takeovers Amendment Act 2002 (2002 No 45).
 
-> Heading: repealed, on 1 December 2002, by section 27 of the Takeovers Amendment Act 2002 (2002 No 45).
+> Heading: repealed, on 1 December 2002, by section 27 of the Takeovers Amendment Act 2002 (2002 No 45).
 
-> Heading: repealed, on 1 December 2002, by section 29 of the Takeovers Amendment Act 2002 (2002 No 45).
+> Heading: repealed, on 1 December 2002, by section 29 of the Takeovers Amendment Act 2002 (2002 No 45).
 
-> Heading: inserted, on 1 December 2002, by section 33 of the Takeovers Amendment Act 2002 (2002 No 45).
+> Heading: inserted, on 1 December 2002, by section 33 of the Takeovers Amendment Act 2002 (2002 No 45).
 
-> Heading: inserted, on 1 December 2002, by section 33 of the Takeovers Amendment Act 2002 (2002 No 45).
+> Heading: inserted, on 1 December 2002, by section 33 of the Takeovers Amendment Act 2002 (2002 No 45).
 
-> Heading: inserted, on 1 December 2002, by section 33 of the Takeovers Amendment Act 2002 (2002 No 45).
+> Heading: inserted, on 1 December 2002, by section 33 of the Takeovers Amendment Act 2002 (2002 No 45).
 
-> Heading: inserted, on 1 December 2002, by section 33 of the Takeovers Amendment Act 2002 (2002 No 45).
+> Heading: inserted, on 1 December 2002, by section 33 of the Takeovers Amendment Act 2002 (2002 No 45).
 
-> Heading: substituted, on 1 December 2002, by section 34 of the Takeovers Amendment Act 2002 (2002 No 45).
+> Heading: replaced, on 1 December 2002, by section 34 of the Takeovers Amendment Act 2002 (2002 No 45).
 
-> Heading: inserted, on 1 December 2002, by section 36 of the Takeovers Amendment Act 2002 (2002 No 45).
+> Heading: inserted, on 1 December 2002, by section 36 of the Takeovers Amendment Act 2002 (2002 No 45).
 
 
 *Panel's powers of inspection*
@@ -144,19 +145,19 @@
 
 #### Subpart 2: Enforcement by court
 
-> Subpart 2 heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
+> Subpart 2 heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> Heading: substituted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: replaced, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> Heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> Heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> Heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> Heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> Heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
 
 
 *Overview of enforcement powers and civil remedies*
@@ -206,11 +207,11 @@
 
 #### Subpart 3: Offences
 
-> Subpart 3 heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
+> Subpart 3 heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> Heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> Heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 
 
 *General offences*
@@ -227,11 +228,11 @@
 
 #### Subpart 4: Other court orders
 
-> Subpart 4 heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
+> Subpart 4 heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> Heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 
-> Heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
+> Heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 
 
 *Management bans*
@@ -253,7 +254,7 @@
 
 #### Subpart 5: General
 
-> Subpart 5 heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
+> Subpart 5 heading: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 
 - [Section 44PA: Time limit for commencing proceedings for offence under section 44H, 44J, or 44P](sections/0044pa-time-limit-for-commencing-proceedings-for-offence-under-section-44h-44.md)
 - [Section 44Q: Jurisdiction of courts in New Zealand](sections/0044q-jurisdiction-of-courts-in-new-zealand.md)
@@ -267,7 +268,7 @@
 
 ### Part 4: Miscellaneous
 
-> Part 4 heading: substituted, on 25 October 2006, by section 25 of the Takeovers Amendment Act 2006 (2006 No 48).
+> Part 4 heading: replaced, on 25 October 2006, by section 25 of the Takeovers Amendment Act 2006 (2006 No 48).
 
 - [Section 45: Panel may grant exemptions](sections/0045-panel-may-grant-exemptions.md)
 - [Section 45A: Deferral of obligations, and variation or revocation of exemptions](sections/0045a-deferral-of-obligations-and-variation-or-revocation-of-exemptions.md)
@@ -279,4 +280,4 @@
 
 ### Schedules
 
-- [Schedule: Provisions applying to Takeovers Panel](schedules/schedule-provisions-applying-to-takeovers-panel.md)
+- [Schedule : Provisions applying to Takeovers Panel](schedules/9999-provisions-applying-to-takeovers-panel.md)

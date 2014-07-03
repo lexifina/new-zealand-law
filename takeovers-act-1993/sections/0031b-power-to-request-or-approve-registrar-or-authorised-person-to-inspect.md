@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 31B: substituted, on 1 December 2002, by section 22 of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 31B(4): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 31B: replaced, on 1 December 2002, by section 22 of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 31B(4): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

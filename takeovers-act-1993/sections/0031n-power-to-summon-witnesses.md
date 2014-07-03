@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 31N: inserted, on 1 December 2002, by section 33 of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 31N(1): substituted, on 25 October 2006, by section 10(1) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 31N(2)(c): amended, on 25 October 2006, by section 10(2) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 31N(3): substituted, on 25 October 2006, by section 10(3) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 31N: inserted, on 1 December 2002, by section 33 of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 31N(1): replaced, on 25 October 2006, by section 10(1) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 31N(2)(c): amended, on 25 October 2006, by section 10(2) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 31N(3): replaced, on 25 October 2006, by section 10(3) of the Takeovers Amendment Act 2006 (2006 No 48).

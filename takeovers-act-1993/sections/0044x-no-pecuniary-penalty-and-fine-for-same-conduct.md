@@ -4,4 +4,4 @@ A person cannot be ordered to pay a pecuniary penalty and be liable for a fine u
 
 ## History
 
-- Section 44X: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44X: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).

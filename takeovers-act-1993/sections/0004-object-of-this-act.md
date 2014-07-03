@@ -16,12 +16,12 @@ The object of this Act is to—
 
 ## History
 
-- Section 4(a): amended, on 1 December 2002, by section 5(1) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Sections 4(b): substituted, on 1 December 2002, by section 5(2) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 4(a): amended, on 1 December 2002, by section 5(1) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Sections 4(b): replaced, on 1 December 2002, by section 5(2) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 4(b): amended, on 7 July 2010, by section 5 of the Takeovers Amendment Act 2010 (2010 No 88).
-- Sections 4(c): substituted, on 1 December 2002, by section 5(2) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 4(ca): inserted, on 25 October 2006, by section 5 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Sections 4(c): replaced, on 1 December 2002, by section 5(2) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 4(ca): inserted, on 25 October 2006, by section 5 of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 4(ca): amended, on 7 July 2010, by section 5 of the Takeovers Amendment Act 2010 (2010 No 88).
-- Sections 4(d): substituted, on 1 December 2002, by section 5(2) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Sections 4(d): replaced, on 1 December 2002, by section 5(2) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 4(d): amended, on 7 July 2010, by section 5 of the Takeovers Amendment Act 2010 (2010 No 88).
-- Sections 4(e): substituted, on 1 December 2002, by section 5(2) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Sections 4(e): replaced, on 1 December 2002, by section 5(2) of the Takeovers Amendment Act 2002 (2002 No 45).

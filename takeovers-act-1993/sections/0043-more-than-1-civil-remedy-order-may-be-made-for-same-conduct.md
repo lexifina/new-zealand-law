@@ -10,4 +10,4 @@ The court may make a civil remedy order of one kind against a person even though
 
 ## History
 
-- Section 43: substituted, on 25 October 2006, by section 23 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 43: replaced, on 25 October 2006, by section 23 of the Takeovers Amendment Act 2006 (2006 No 48).

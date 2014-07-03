@@ -8,4 +8,4 @@ Before making an order under this Part, the court may direct the person making t
 
 ## History
 
-- Section 44T: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44T: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).

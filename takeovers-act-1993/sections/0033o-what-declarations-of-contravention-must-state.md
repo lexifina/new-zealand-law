@@ -14,5 +14,5 @@ A declaration of contravention must state the following:
 
 ## History
 
-- Section 33O: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 33O: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 33O(e): amended, on 7 July 2010, by section 15 of the Takeovers Amendment Act 2010 (2010 No 88).

@@ -4,4 +4,4 @@ The court may, on application by any person in accordance with section 35, make 
 
 ## History
 
-- Section 33I: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 33I: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).

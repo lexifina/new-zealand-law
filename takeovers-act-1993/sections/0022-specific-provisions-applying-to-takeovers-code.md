@@ -14,7 +14,7 @@ Without limiting section 19, but subject to section 23, regulations under that s
 
 ## History
 
-- Section 22: amended, on 1 December 2002, by section 19 of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 22: amended, on 1 December 2002, by section 19 of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 22(b): amended, on 7 July 2010, by section 11 of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 22(c): amended, on 7 July 2010, by section 11 of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 22(e): amended, on 7 July 2010, by section 11 of the Takeovers Amendment Act 2010 (2010 No 88).

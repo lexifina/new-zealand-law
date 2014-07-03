@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Companies Amendment Act 2014 (2014 No 46): section 31
+
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Legislation Act 2012 (2012 No 119): section 77(3)
@@ -37,16 +39,16 @@ Financial Advisers Amendment Act 2010 (2010 No 40): section 50
 
 Securities Markets Amendment Act 2009 (2009 No 54): section 23(1)
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Takeovers Amendment Act 2006
 
-Crown Entities Act 2004 (2004 No 115): section 200
+Crown Entities Act 2004 (2004 No 115): section 200
 
 Takeovers Amendment Act 2002
 
-Securities Markets Amendment Act 2002 (2002 No 44): section 30
+Securities Markets Amendment Act 2002 (2002 No 44): section 30
 
 Takeovers Amendment Act 2001
 
-Department of Justice (Restructuring) Act 1995 (1995 No 39): section 10(3)
+Department of Justice (Restructuring) Act 1995 (1995 No 39): section 10(3)

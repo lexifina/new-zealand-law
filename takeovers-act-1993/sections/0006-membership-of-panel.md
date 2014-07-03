@@ -14,10 +14,10 @@
 
 ## History
 
-- Section 6(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 6(1): amended, on 1 December 2002, by section 6(1) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 6(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 6(2A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 6(3): amended, on 1 December 2002, by section 6(2) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 6(4): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 6(5): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1): amended, on 1 December 2002, by section 6(1) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 6(2): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(2A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(3): amended, on 1 December 2002, by section 6(2) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 6(4): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(5): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -40,20 +40,20 @@
 
 ## History
 
-- Section 35(1): amended, on 25 October 2006, by section 17(1) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 35(1): amended, on 25 October 2006, by section 17(1) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 35(1)(b): amended, on 7 July 2010, by section 16(1) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 35(1)(b): amended, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 35(1)(b): amended, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 35(1)(b): amended, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 35(1)(c): amended, on 7 July 2010, by section 16(2) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 35(1)(d): amended, on 7 July 2010, by section 16(2) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 35(1)(e): amended, on 7 July 2010, by section 16(2) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 35(1)(f): amended, on 7 July 2010, by section 16(2) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 35(3): amended, on 25 October 2006, by section 17(2) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 35(3): amended, on 25 October 2006, by section 17(2) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 35(3)(a): amended, on 7 July 2010, by section 16(3) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 35(3)(a): amended, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 35(3)(a): amended, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 35(3)(a): amended, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 35(3)(b): amended, on 7 July 2010, by section 16(2) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 35(3)(c): amended, on 7 July 2010, by section 16(2) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 35(3)(d): amended, on 7 July 2010, by section 16(2) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 35(3)(e): amended, on 7 July 2010, by section 16(2) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 35(4): substituted, on 25 October 2006, by section 17(3) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 35(4): replaced, on 25 October 2006, by section 17(3) of the Takeovers Amendment Act 2006 (2006 No 48).

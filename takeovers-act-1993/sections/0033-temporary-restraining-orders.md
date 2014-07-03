@@ -20,12 +20,12 @@ For the purposes of section 32, a temporary restraining order is an order for 1
 
 ## History
 
-- Section 33 heading: amended, on 25 October 2006, by section 12(1) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 33: amended, on 25 October 2006, by section 12(2) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 33 heading: amended, on 25 October 2006, by section 12(1) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 33: amended, on 25 October 2006, by section 12(2) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 33(a): amended, on 7 July 2010, by section 13 of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 33(b): amended, on 7 July 2010, by section 13 of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 33(c): amended, on 7 July 2010, by section 13 of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 33(d): substituted, on 25 October 2006, by section 12(3) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 33(d): replaced, on 25 October 2006, by section 12(3) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 33(e): amended, on 7 July 2010, by section 13 of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 33(f): amended, on 7 July 2010, by section 13 of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 33(g): amended, on 7 July 2010, by section 13 of the Takeovers Amendment Act 2010 (2010 No 88).

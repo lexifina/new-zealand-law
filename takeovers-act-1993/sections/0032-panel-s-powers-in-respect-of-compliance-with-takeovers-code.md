@@ -38,16 +38,16 @@
 
 ## History
 
-- Section 32(2): amended, on 25 October 2006, by section 11(1) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(3A): inserted, on 25 October 2006, by section 11(2) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(4)(a): amended, on 25 October 2006, by section 11(3) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(4)(b): amended, on 25 October 2006, by section 11(3) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(4)(c): added, on 25 October 2006, by section 11(4) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(4)(d): added, on 25 October 2006, by section 11(4) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(4A): inserted, on 25 October 2006, by section 11(5) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(5): added, on 1 December 2002, by section 35 of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 32(5): amended, on 25 October 2006, by section 11(6) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(6): added, on 1 December 2002, by section 35 of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 32(6): amended, on 25 October 2006, by section 11(7) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 32(7): added, on 1 December 2002, by section 35 of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 32(7): amended, on 25 October 2006, by section 11(7) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 32(2): amended, on 25 October 2006, by section 11(1) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 32(3A): inserted, on 25 October 2006, by section 11(2) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 32(4)(a): amended, on 25 October 2006, by section 11(3) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 32(4)(b): amended, on 25 October 2006, by section 11(3) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 32(4)(c): inserted, on 25 October 2006, by section 11(4) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 32(4)(d): inserted, on 25 October 2006, by section 11(4) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 32(4A): inserted, on 25 October 2006, by section 11(5) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 32(5): inserted, on 1 December 2002, by section 35 of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 32(5): amended, on 25 October 2006, by section 11(6) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 32(6): inserted, on 1 December 2002, by section 35 of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 32(6): amended, on 25 October 2006, by section 11(7) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 32(7): inserted, on 1 December 2002, by section 35 of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 32(7): amended, on 25 October 2006, by section 11(7) of the Takeovers Amendment Act 2006 (2006 No 48).

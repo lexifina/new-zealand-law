@@ -18,7 +18,7 @@ Without limiting the matters that the Minister may consider, the Minister must, 
 
 ## History
 
-- Section 21 heading: amended, on 1 December 2002, by section 18(1) of the Takeovers Amendment Act 2002 (2002 No 45).
-- Section 21: amended, on 1 December 2002, by section 18(2) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 21 heading: amended, on 1 December 2002, by section 18(1) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 21: amended, on 1 December 2002, by section 18(2) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 21(b): amended, on 7 July 2010, by section 10 of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 21(f): amended, on 7 July 2010, by section 10 of the Takeovers Amendment Act 2010 (2010 No 88).

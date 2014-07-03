@@ -4,4 +4,4 @@ No person is excused from answering any question or providing any information or
 
 ## History
 
-- Section 33B: inserted, on 1 December 2002, by section 36 of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 33B: inserted, on 1 December 2002, by section 36 of the Takeovers Amendment Act 2002 (2002 No 45).

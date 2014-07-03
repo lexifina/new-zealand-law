@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 1(3): substituted, on 1 June 2001, by section 3 of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 1(3): replaced, on 1 June 2001, by section 3 of the Takeovers Amendment Act 2001 (2001 No 30).

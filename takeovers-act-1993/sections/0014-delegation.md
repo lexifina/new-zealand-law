@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 14: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 14(1): amended, on 25 October 2006, by section 6 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 14: replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 14(1): amended, on 25 October 2006, by section 6 of the Takeovers Amendment Act 2006 (2006 No 48).

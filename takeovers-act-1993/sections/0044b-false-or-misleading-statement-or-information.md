@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 44B: inserted, on 29 February 2008, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44B: inserted, on 29 February 2008, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 44B(1)(b)(i): amended, on 7 July 2010, by section 18 of the Takeovers Amendment Act 2010 (2010 No 88).

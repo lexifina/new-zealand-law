@@ -22,7 +22,7 @@ The following persons are entitled to appear and be heard at the hearing of an a
 
 ## History
 
-- Section 44V: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44V: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 44V(c): amended, on 7 July 2010, by section 19(1) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 44V(c): amended, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 44V(d): amended, on 7 July 2010, by section 19(2) of the Takeovers Amendment Act 2010 (2010 No 88).

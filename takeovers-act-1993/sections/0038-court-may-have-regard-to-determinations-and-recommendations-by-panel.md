@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 38(1): amended, on 25 October 2006, by section 19(1) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 38(2): amended, on 25 October 2006, by section 19(2) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 38(1): amended, on 25 October 2006, by section 19(1) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 38(2): amended, on 25 October 2006, by section 19(2) of the Takeovers Amendment Act 2006 (2006 No 48).
