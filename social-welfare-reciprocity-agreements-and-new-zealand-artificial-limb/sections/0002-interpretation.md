@@ -8,7 +8,7 @@
 
   **social security debt**,—
 
-  - **(a)** in relation to New Zealand, means an amount that may be recovered from any person under section 86 of the Social Security Act 1964; and
+  - **(a)** in relation to New Zealand, means an amount that is subject to recovery from any person under section 86(1) (chief executive's duty to recover debt referred to in section 85A) of the Social Security Act 1964; and
 
   - **(b)** in relation to any other country, means an amount that may be recovered from any person—
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 2: substituted, on 23 November 2000, by section 4(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
+- Section 2(1) *social security debt* paragraph (a): amended, on 7 July 2014, by section 35 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
