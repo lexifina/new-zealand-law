@@ -1,10 +1,15 @@
-# Section 10A: Review of decisions
+# Section 10A: Review of decisions of chief executive made under delegation by other decision makers
 
-- **(1)** This section applies to—
+- **(1)** This section applies to a person and a decision both of which are specified in any 1 of the rows of the following table, but only if the decision is made by a decision maker in the exercise of any power, function, or discretion conferred on the decision maker by delegation:
 
-  - **(a)** an applicant or beneficiary affected by a decision made by any person in the exercise of any power, function, or discretion conferred on the person by delegation, against which the applicant or beneficiary has a right of appeal under section 12J; or
-
-  - **(b)** an applicant, beneficiary, or other person in respect of whom a person makes any decision in the exercise of a power under section 19D(1)(a) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 conferred on the decision-making person by delegation, against which the applicant or beneficiary or other person has a right of appeal under section 12J.
+| *Row* | *Person* |  | *Decision* |
+| --- | --- | --- | --- |
+| 1 | An applicant or beneficiary affected by the decision (with beneficiary and affected having, in this row, the same meanings as in section 12J(1) read in the light of section 12J(4) and (5)) |  | A decision of the chief executive made under any enactment referred to in any of the paragraphs of section 12J(1) (but not being a decision referred to in section 12J(2) or (3)) |
+| 2 | An applicant or beneficiary or other person |  | A decision of the chief executive made—ain relation to the applicant or beneficiary or other person; andbusing a power under section 19D(1)(a) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (referred to in section 12J(7)) |
+| 3 | A beneficiary's spouse or partner |  | A decision of the chief executive made—ain relation to the beneficiary's spouse or partner; andbunder section 86(3) (referred to in section 12J(8), and including the component decisions specified in section 12J(9)) |
+| 4 | The personal representative of a deceased beneficiary |  | A decision of the chief executive made—ain relation to the estate of the deceased beneficiary; andbunder section 86(4) (referred to in section 12J(10)) |
+| 5 | The personal representative of a beneficiary's deceased spouse or partner |  | A decision of the chief executive made—ain relation to the estate of the beneficiary's deceased spouse or partner; andbunder section 86(5) (referred to in section 12J(11), and including the decision specified in section 12J(12)) |
+| 6 | A beneficiary's spouse or partner |  | A decision of the chief executive made—ain relation to the beneficiary's spouse or partner; andbunder section 86AA (referred to in section 12J(13), and including the decision specified in section 12J(14)) |
 
 - **(1A)** A person to whom this section applies may apply in writing for a review of the decision to the appropriate benefits review committee established under this section.
 
@@ -14,7 +19,7 @@
 
   - **(b)** if the committee considers there is good reason for the delay, within such further period as the committee may allow on application made either before or after the expiration of that period of 3 months.
 
-- **(1C)** For the purposes of subsection (1), a person in respect of whom a decision or determination is made under Part 4 or under regulations made under section 155 is to be treated as a beneficiary.
+- **(1C)**
 
 - **(2)** The Minister shall establish at least 1 benefits review committee for every office of the department where decisions or recommendations in relation to the matters to which this Act applies are made or were made.
 
@@ -55,14 +60,12 @@
 ## History
 
 - Section 10A: inserted, on 23 June 1987, by section 4 of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 10A(1): replaced, on 23 November 2000, by section 8(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Section 10A(1)(a): amended, on 26 September 2002, by section 5(a) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 10A(1)(b): amended, on 5 December 2013, by section 15(4)(b) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 10A(1)(b): amended, on 26 September 2002, by section 5(b) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 10A heading: amended, on 7 July 2014, by section 4(1) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 10A(1): replaced, on 7 July 2014, by section 4(2) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 10A(1A): inserted, on 23 November 2000, by section 8(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 - Section 10A(1A): amended, on 7 July 2010, by section 4 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 10A(1B): inserted, on 23 November 2000, by section 8(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Section 10A(1C): inserted, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 10A(1C): repealed, on 7 July 2014, by section 4(3) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 10A(2): replaced, on 1 August 1991, by section 3 of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 10A(2): amended, on 1 April 1992, pursuant to section 4(e)(i) of the Social Security Amendment Act 1992 (1992 No 15).
 - Section 10A(2): amended, on 1 April 1992, pursuant to section 4(g) of the Social Security Amendment Act 1992 (1992 No 15).

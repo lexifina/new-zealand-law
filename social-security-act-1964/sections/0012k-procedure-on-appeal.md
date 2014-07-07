@@ -16,7 +16,7 @@
 
 - **(1C)** The parties to an appeal are—
 
-  - **(a)** the applicant or beneficiary affected by the decision or determination; and
+  - **(a)** the person to whom section 12J gives the right to appeal against the decision or determination; and
 
   - **(b)** the chief executive.
 
@@ -59,6 +59,7 @@
 - Section 12K(1B): inserted, on 17 September 1997, by section 7(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 12K(1B): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(1C): inserted, on 17 September 1997, by section 7(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 12K(1C)(a): replaced, on 7 July 2014, by section 15 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 12K(1C)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

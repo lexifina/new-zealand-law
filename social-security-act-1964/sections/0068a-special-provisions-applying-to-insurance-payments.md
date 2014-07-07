@@ -14,7 +14,7 @@
 
   - **(b)** a benefit of a kind referred to in any of sections 61EA, 61G, 69C, and 124(1)(d), is, or may be, entitled or eligible to receive, or receive the benefit of, a debt insurance payment or a health or disability insurance payment,—
 
-  the chief executive may grant a benefit or a rate of benefit subject to the condition that the whole or such part of the benefit as the chief executive may require shall be repaid to the chief executive in the event that the payment is made to the applicant or to some other person on behalf of or for the benefit of the applicant or a member of his or her family; and, in any such case, the amount of the benefit or the part thereof shall constitute a charge on the amount payable to the applicant or person and may be recovered as a debt due to the Crown from the applicant or person or the person liable to make the payment.
+  the chief executive may grant a benefit or a rate of benefit subject to the condition that the whole or such part of the benefit as the chief executive may require shall be repaid to the chief executive in the event that the payment is made to the applicant or to some other person on behalf of or for the benefit of the applicant or a member of his or her family; and, in any such case, the amount of the benefit or the part thereof shall constitute a charge on the amount payable to the applicant or person and is a debt due to the Crown under section 85A(b) and (e), and subject to recovery under section 86(1) (chief executive's duty to recover debt referred to in section 85A), from the applicant or person or the person liable to make the payment.
 
 - **(6)** Where a person has been granted—
 
@@ -45,6 +45,7 @@
 - Section 68A(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 68A(3): amended, on 17 September 1997, by section 17(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 68A(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 68A(5): amended, on 7 July 2014, by section 17 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 68A(5): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 68A(6): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 68A(6)(b): amended, on 1 April 2006, by section 21 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).

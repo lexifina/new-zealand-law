@@ -22,7 +22,7 @@
 
 - **(5)** If any instalment of any benefit, or any part of any instalment, is not collected within such time as the chief executive may specify, the authority to collect such instalment, or part, shall lapse and the amount of benefit so unpaid shall be forfeited unless the chief executive is satisfied in any particular case that there was good cause for not collecting that instalment or that part of the instalment.
 
-- **(6)** If the chief executive is satisfied that an advance payment of a benefit would best meet the immediate needs of a beneficiary, the chief executive may, in the chief executive's discretion, on application by the beneficiary, make payment in advance of any number of instalments of the benefit, or part of it, not yet due, and the amount so paid in advance may be recovered under section 86(1).
+- **(6)** If the chief executive is satisfied that an advance payment of a benefit would best meet the immediate needs of a beneficiary, the chief executive may, in the chief executive's discretion, on application by the beneficiary, make payment in advance of any number of instalments of the benefit, or part of it, not yet due, and the amount so paid in advance is a debt due to the Crown under section 85A(c), and subject to recovery under section 86(1) (chief executive's duty to recover debt referred to in section 85A), from the beneficiary.
 
 - **(6A)** Despite subsection (3), if the immediate needs of the beneficiary relate to the supply of any goods or services to the beneficiary or a member of the beneficiary's family, the chief executive may pay the whole or any part of an advance payment of a benefit under subsection (6) to the supplier of the goods or services.
 
@@ -113,7 +113,7 @@
 - Section 82(4): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 82(5): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(6): inserted, on 24 August 1979, by section 11 of the Social Security Amendment Act 1979 (1979 No 14).
-- Section 82(6): amended, on 26 September 2002, by section 19 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 82(6): amended, on 7 July 2014, by section 21 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 82(6): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(6): amended, on 17 September 1997, by section 21(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 82(6): amended, on 23 June 1987, by section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).

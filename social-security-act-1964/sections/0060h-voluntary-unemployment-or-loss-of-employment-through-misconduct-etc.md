@@ -58,7 +58,7 @@
 
     - **(ii)** the chief executive, in his or her discretion, so directs.
 
-- **(7)** Any amount that the chief executive directs to be repayable under subsection (6)(b) may be recovered from the person under section 86(1).
+- **(7)** Any amount that the chief executive directs to be repayable under subsection (6)(b) is a debt due to the Crown under section 85A(b), and subject to recovery under section 86(1) (chief executive's duty to recover debt referred to in section 85A), from the person.
 
 ## History
 
@@ -79,5 +79,5 @@
 - Section 60H(6)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(6)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(6)(b)(ii): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 60H(7): amended, on 26 September 2002, by section 10 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 60H(7): amended, on 7 July 2014, by section 16 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 60H(7): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

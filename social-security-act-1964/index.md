@@ -51,7 +51,7 @@
 
 *Reviews by benefits review committee*
 
-- [Section 10A: Review of decisions](sections/0010a-review-of-decisions.md)
+- [Section 10A: Review of decisions of chief executive made under delegation by other decision makers](sections/0010a-review-of-decisions-of-chief-executive-made-under-delegation-by-other.md)
 
 *Appeals to medical board*
 
@@ -118,6 +118,8 @@
 
 > Heading: repealed, on 15 July 2013, by section 13 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
+> Heading: repealed, on 1 July 1992, pursuant to section 7(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+
 - [Section 20A: Sole parent support: meaning of applicant](sections/0020a-sole-parent-support-meaning-of-applicant.md)
 - [Section 20B: Sole parent support: when dependent child may be regarded as applicant's child](sections/0020b-sole-parent-support-when-dependent-child-may-be-regarded-as-applicant.md)
 - [Section 20C: Sole parent support: split custody](sections/0020c-sole-parent-support-split-custody.md)
@@ -150,6 +152,36 @@
 - [Section 27F: Special provisions as to maintenance](sections/0027f-special-provisions-as-to-maintenance.md) *(repealed)*
 - [Section 27G: Domestic purposes benefits for care at home of the sick or infirm](sections/0027g-domestic-purposes-benefits-for-care-at-home-of-the-sick-or-infirm.md) *(repealed)*
 - [Section 27H: Rates of domestic purposes benefits](sections/0027h-rates-of-domestic-purposes-benefits.md) *(repealed)*
+
+*Contribution towards cost of domestic purposes benefits for solo parents*
+
+- [Section 27I: Interpretation](sections/0027i-interpretation.md) *(repealed)*
+- [Section 27J: Maintenance order or agreement suspended while benefit is paid](sections/0027j-maintenance-order-or-agreement-suspended-while-benefit-is-paid.md) *(repealed)*
+- [Section 27K: Liable parent to contribute towards cost of benefit and child supplement](sections/0027k-liable-parent-to-contribute-towards-cost-of-benefit-and-child-suppleme.md) *(repealed)*
+- [Section 27L: Director-General to give liable parent notice of grant of benefit](sections/0027l-director-general-to-give-liable-parent-notice-of-grant-of-benefit.md) *(repealed)*
+- [Section 27M: Liable parent to notify Director General of total income, etc](sections/0027m-liable-parent-to-notify-director-general-of-total-income-etc.md) *(repealed)*
+- [Section 27N: Director-General to assess contribution and notify liable parent](sections/0027n-director-general-to-assess-contribution-and-notify-liable-parent.md) *(repealed)*
+- [Section 27O: Notice of objection](sections/0027o-notice-of-objection.md) *(repealed)*
+- [Section 27P: Grounds on which objection may be made](sections/0027p-grounds-on-which-objection-may-be-made.md) *(repealed)*
+- [Section 27Q: Procedure to be followed where objection received](sections/0027q-procedure-to-be-followed-where-objection-received.md) *(repealed)*
+- [Section 27R: Hearing of objection by court](sections/0027r-hearing-of-objection-by-court.md) *(repealed)*
+- [Section 27S: Findings of court](sections/0027s-findings-of-court.md) *(repealed)*
+- [Section 27T: Appeal from decisions of courts](sections/0027t-appeal-from-decisions-of-courts.md) *(repealed)*
+- [Section 27U: Proceedings not open to public](sections/0027u-proceedings-not-open-to-public.md) *(repealed)*
+- [Section 27V: Restriction of publication of reports](sections/0027v-restriction-of-publication-of-reports.md) *(repealed)*
+- [Section 27W: Costs](sections/0027w-costs.md) *(repealed)*
+- [Section 27X: Recovery of unpaid contributions](sections/0027x-recovery-of-unpaid-contributions.md) *(repealed)*
+- [Section 27Y: Deduction notices](sections/0027y-deduction-notices.md) *(repealed)*
+- [Section 27Z: Effect of deduction notices](sections/0027z-effect-of-deduction-notices.md) *(repealed)*
+- [Section 27ZA: Liability of employer](sections/0027za-liability-of-employer.md) *(repealed)*
+- [Section 27ZB: Protected earnings](sections/0027zb-protected-earnings.md) *(repealed)*
+- [Section 27ZC: Variation or discharge of deduction notice](sections/0027zc-variation-or-discharge-of-deduction-notice.md) *(repealed)*
+- [Section 27ZD: Transaction fee](sections/0027zd-transaction-fee.md) *(repealed)*
+- [Section 27ZE: Wrongful treatment of employee](sections/0027ze-wrongful-treatment-of-employee.md) *(repealed)*
+- [Section 27ZF: Extent to which deduction notices bind the Crown](sections/0027zf-extent-to-which-deduction-notices-bind-the-crown.md) *(repealed)*
+- [Section 27ZG: Relief in cases of serious hardship](sections/0027zg-relief-in-cases-of-serious-hardship.md) *(repealed)*
+- [Section 27ZH: Review of contributions](sections/0027zh-review-of-contributions.md) *(repealed)*
+- [Section 27ZI: Service of notices, etc, by Director-General](sections/0027zi-service-of-notices-etc-by-director-general.md) *(repealed)*
 
 ### Part 1C: Orphans' benefits, and unsupported child's benefit
 
@@ -476,12 +508,15 @@
 - [Section 82: Payment of benefits](sections/0082-payment-of-benefits.md)
 - [Section 82A: Duty to supply tax file number and consequence of failure to do so](sections/0082a-duty-to-supply-tax-file-number-and-consequence-of-failure-to-do-so.md)
 - [Section 83: Apportionment of benefit between spouses or partners](sections/0083-apportionment-of-benefit-between-spouses-or-partners.md)
+- [Section 83AA: Apportionment of benefit between spouses or partners: one is liable for proportion other obtained by fraud if that one knew, or ought to have known, about other's fraud](sections/0083aa-apportionment-of-benefit-between-spouses-or-partners-one-is-liable-for.md)
 - [Section 83A: Tax on benefits](sections/0083a-tax-on-benefits.md)
 - [Section 84: Benefits to be inalienable](sections/0084-benefits-to-be-inalienable.md)
 - [Section 84A: Payment of benefit not to restrict right to maintenance](sections/0084a-payment-of-benefit-not-to-restrict-right-to-maintenance.md)
 - [Section 85: Termination of benefit on death of beneficiary](sections/0085-termination-of-benefit-on-death-of-beneficiary.md) *(repealed)*
-- [Section 85A: Payments that are debts due to the Crown](sections/0085a-payments-that-are-debts-due-to-the-crown.md)
+- [Section 85A: Payments that are debts due to the Crown: general](sections/0085a-payments-that-are-debts-due-to-the-crown-general.md)
+- [Section 85B: Payments that are debts due to the Crown: examples](sections/0085b-payments-that-are-debts-due-to-the-crown-examples.md)
 - [Section 86: Recovery of payments made in excess of authorised rates](sections/0086-recovery-of-payments-made-in-excess-of-authorised-rates.md)
+- [Section 86AA: Recovery from spouse or partner of unapportioned excess amount beneficiary obtained by fraud](sections/0086aa-recovery-from-spouse-or-partner-of-unapportioned-excess-amount-benefic.md)
 - [Section 86A: Deduction notices for debt](sections/0086a-deduction-notices-for-debt.md)
 - [Section 86B: Issue of deduction notice to State sector employer](sections/0086b-issue-of-deduction-notice-to-state-sector-employer.md)
 - [Section 86C: Discharge of debt](sections/0086c-discharge-of-debt.md)
@@ -703,7 +738,8 @@
 
 *Offences and general penalty*
 
-- [Section 127: Offences](sections/0127-offences.md)
+- [Section 127: Offences: false statements, misleading, or attempting to mislead, to receive or continue to receive benefits](sections/0127-offences-false-statements-misleading-or-attempting-to-mislead-to-recei.md)
+- [Section 127A: Offences: spouse or partner benefiting from excess amount knowing, or being reckless about whether, it is obtained by beneficiary's fraud](sections/0127a-offences-spouse-or-partner-benefiting-from-excess-amount-knowing-or-be.md)
 - [Section 128: Time for filing charging document](sections/0128-time-for-filing-charging-document.md)
 - [Section 129: General penalty for offences](sections/0129-general-penalty-for-offences.md)
 - [Section 130: Exemptions from stamp duty](sections/0130-exemptions-from-stamp-duty.md) *(repealed)*

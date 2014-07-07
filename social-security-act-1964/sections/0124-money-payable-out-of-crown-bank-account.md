@@ -72,7 +72,7 @@
 
   - **(b)** as a result, it exceeded the amount (if any) that, in the chief executive's opinion, would otherwise have been paid.
 
-- **(2A)** Sections 81 and 86, as far as they are applicable and with any necessary modifications, apply to a payment to which subsection (2) applies—
+- **(2A)** Sections 81, 86, and 86AA, as far as they are applicable and with any necessary modifications, apply to a payment to which subsection (2) applies—
 
   - **(a)** as if it were made by way of benefit under Parts 1A to 1P; and
 
@@ -114,6 +114,7 @@
 - Section 124(2): replaced, on 19 December 2006, by section 6 of the Social Security Amendment Act 2006 (2006 No 90).
 - Section 124(2)(a)(ii): amended, on 15 July 2013, by section 137 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 124(2A): inserted, on 19 December 2006, by section 6 of the Social Security Amendment Act 2006 (2006 No 90).
+- Section 124(2A): amended, on 7 July 2014, by section 12 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 124(2A)(a): amended, on 15 July 2013, by section 137 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 124(3): repealed, on 1 November 1976, by section 34(3) of the Social Security Amendment Act 1976 (1976 No 40).
 - Section 124(4): repealed, on 5 November 1976, by section 28(3)(a) of the Disabled Persons Community Welfare Act 1975 (1975 No 122).

@@ -5,11 +5,15 @@
 ## Contents
 
 
-*Social Security Amendment Act 2001*
+### Part 1: Social Security Amendment Act 2001
+
+> Schedule 32 Part 1 heading: inserted, on 7 July 2014, by section 32(1) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 
 - [Clause 1: Transfer from community wage to unemployment benefit on 1 July 2001](0001-transfer-from-community-wage-to-unemployment-benefit-on-1-july-2001.md)
 
-*Social Security (Benefit Categories and Work Focus) Amendment Act 2013*
+### Part 2: Social Security (Benefit Categories and Work Focus) Amendment Act 2013
+
+> Schedule 32 Part 2 heading: inserted, on 7 July 2014, by section 32(2) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 
 - [Clause 2: Transfer from DPBs for solo parents and widows' benefits to sole parent support or jobseeker support on 15 July 2013](0002-transfer-from-dpbs-for-solo-parents-and-widows-benefits-to-sole-parent.md)
 - [Clause 3: Reciprocity agreement applicants for, or recipients of, certain DPBs for solo parents or widows' benefits](0003-reciprocity-agreement-applicants-for-or-recipients-of-certain-dpbs-for.md)
@@ -27,6 +31,14 @@
 - [Clause 15: Saving of failures and sanctions not saved by other clauses](0015-saving-of-failures-and-sanctions-not-saved-by-other-clauses.md)
 - [Clause 16: Unamended references to former benefits or amounts](0016-unamended-references-to-former-benefits-or-amounts.md)
 - [Clause 17: Regulations for transitional and savings purposes](0017-regulations-for-transitional-and-savings-purposes.md)
+
+### Part 3: Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014
+
+> Schedule 32 Part 3: inserted, on 7 July 2014, by section 32(3) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+
+- [Clause 18: Certain review and appeal amendments apply to decisions made before commencement](0018-certain-review-and-appeal-amendments-apply-to-decisions-made-before-co.md)
+- [Clause 19: Amendments generally apply in respect of excess amounts obtained or received before or after commencement](0019-amendments-generally-apply-in-respect-of-excess-amounts-obtained-or-re.md)
+- [Clause 20: Amendment, review, or replacement of existing debt-recovery decisions or determinations](0020-amendment-review-or-replacement-of-existing-debt-recovery-decisions-or.md)
 
 ## History
 

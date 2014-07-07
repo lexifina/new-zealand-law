@@ -1,6 +1,6 @@
 # Section 86A: Deduction notices for debt
 
-- **(1)** Where any amount of money may be recovered from any person as a debt due to the Crown under this Act (including, subject to section 86(2B), any penalty under section 86(2)) is not paid by the expiration of the tenth day after the day on which notice of the debt is delivered or posted to that person (whether or not the notice is received by that person), the chief executive may issue, in writing, a deduction notice requiring any other person to deduct the amount due from any sum that is payable or becomes payable, until the deduction notice is revoked, by that other person whether—
+- **(1)** If an amount of money that is a debt due to the Crown referred to in section 85A and that is subject to recovery under section 86(1) (chief executive's duty to recover debt referred to in section 85A) (including, subject to section 86(2B), any penalty under section 86(2)) is not paid by the expiration of the tenth day after the day on which notice of the debt is delivered or posted to that person (whether or not the notice is received by that person), the chief executive may issue, in writing, a deduction notice requiring any other person to deduct the amount due from any sum that is payable or becomes payable, until the deduction notice is revoked, by that other person whether—
 
   - **(a)** on his or her or its own account; or
 
@@ -22,7 +22,7 @@
 
   - **(b)** any amount of maintenance debt (within the meaning of section 61CA).
 
-- **(2)** The chief executive shall not issue a deduction notice under subsection (1) unless the chief executive has taken all reasonable steps to recover the debt, but nothing in this subsection shall require the chief executive to take proceedings in any court to recover the debt before issuing a deduction notice.
+- **(2)** The chief executive shall not issue a deduction notice under subsection (1) unless the chief executive has taken some other reasonably practicable steps to recover the debt, but nothing in this subsection shall require the chief executive to take proceedings in any court to recover the debt before issuing a deduction notice.
 
 - **(3)** The chief executive shall specify in the deduction notice—
 
@@ -43,13 +43,14 @@
 ## History
 
 - Section 86A: replaced, on 30 June 1993, by section 26 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86A(1): amended, on 7 July 2014, by section 23(1) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86A(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 86A(1): amended, on 17 September 1997, by section 23(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 86A(1A): inserted, on 17 September 1997, by section 23(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 86A(1A): amended, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
 - Section 86A(1B): replaced, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 86A(1B): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 86A(1C): inserted, on 17 September 1997, by section 23(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 86A(2): amended, on 7 July 2014, by section 23(2) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86A(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86A(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86A(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

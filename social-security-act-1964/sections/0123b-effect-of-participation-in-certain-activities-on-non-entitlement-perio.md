@@ -30,7 +30,7 @@
 
 - **(6)** If the person is still entitled to the benefit at the end of the period of satisfactory participation or non-entitlement (as the case may be), payment of the benefit is no longer subject to the condition in subsection (4).
 
-- **(7)** Any amount the person is liable to repay under this section may be recovered by the chief executive under section 86(1).
+- **(7)** Any amount the person is liable to repay under this section is a debt due to the Crown under section 85A(b), and subject to recovery under section 86(1) (chief executive's duty to recover debt referred to in section 85A), from the person.
 
 ## History
 
@@ -44,4 +44,4 @@
 - Section 123B(5)(a): amended, on 24 September 2007, by section 42(6) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 123B(5)(b): amended, on 15 July 2013, by section 98(7) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 123B(5)(b): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 123B(7): amended, on 26 September 2002, by section 26 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 123B(7): amended, on 7 July 2014, by section 27 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).

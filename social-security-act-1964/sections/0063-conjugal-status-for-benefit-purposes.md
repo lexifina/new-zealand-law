@@ -1,6 +1,6 @@
 # Section 63: Conjugal status for benefit purposes
 
-For the purposes of determining any application for any benefit, or of reviewing any benefit already granted, or of determining the rate of any benefit, or of the granting of any payment of a funeral grant under section 61DB or of any welfare programme approved by the Minister under section 124(1)(d), or of assessing the financial means of any person under section 69FA or Part 4 the chief executive may in the chief executive's discretion—
+For the purposes of determining any application for any benefit, or of reviewing any benefit already granted, or of determining the rate of any benefit, or of the granting of any payment of a funeral grant under section 61DB or of any welfare programme approved by the Minister under section 124(1)(d), or of assessing the financial means of any person under section 69FA or Part 4 (and with every determination under this section also applying for every debt-recovery or offence provision in or under this Act), but subject to section 151, the chief executive may in the chief executive's discretion—
 
 - **(a)** regard as single any applicant or beneficiary who is married or in a civil union but is living apart from his or her spouse or partner:
 
@@ -11,6 +11,7 @@ and may determine a date on which they shall be regarded as having commenced to 
 ## History
 
 - Section 63: replaced, on 11 October 1978, by section 17(1) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 63: amended, on 7 July 2014, by section 6 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 63: amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 63: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 63: amended, on 17 September 1997, by section 16 of the Social Security Amendment Act (No 4) 1997 (1997 No 63).

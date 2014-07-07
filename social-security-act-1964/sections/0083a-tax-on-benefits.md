@@ -20,7 +20,7 @@
 
     - **(iv)** the Income Tax Act 2007, be considered to be income of the person.
 
-- **(5)** If, as a result of the review, suspension, cancellation, or termination of an income-tested benefit, the chief executive determines that an amount for tax on the benefit has been paid in accordance with this section to the Commissioner in excess of the amount that is properly payable under this section, the chief executive may not recover the excess amount as a debt due to the Crown within the meaning of section 85A, but may recover that amount by—
+- **(5)** If, as a result of the review, suspension, cancellation, or termination of an income-tested benefit, the chief executive determines that an amount for tax on the benefit has been paid in accordance with this section to the Commissioner in excess of the amount that is properly payable under this section, the chief executive may not recover the excess amount under sections 85A and 86, but may recover that amount by—
 
   - **(a)** making an adjustment to any amount subsequently payable to the Commissioner under subsection (2) in respect of the source deduction payments for that or any other benefit payable to that beneficiary; or
 
@@ -49,6 +49,7 @@
 - Section 83A: inserted, on 15 April 2005, by section 12 of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 83A(4)(b)(iii): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 83A(4)(b)(iv): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 83A(5): amended, on 7 July 2014, by section 22 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 83A(6) *income-tested benefit*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 83A(6) *source deduction payment*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 83A(6) *specified provision* paragraph (d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
