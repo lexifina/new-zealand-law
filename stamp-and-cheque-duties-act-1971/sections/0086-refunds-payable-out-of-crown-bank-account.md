@@ -1,8 +1,7 @@
 # Section 86: Refunds payable out of Crown Bank Account
 
-All money payable by way of refunding any cheque duty shall be paid out of a Crown Bank Account without further appropriation than this section.
+*[repealed]*
 
 ## History
 
-- Section 86 heading: amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
-- Section 86: amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 86: repealed, on 22 July 2014, by section 5(2) of the Cheque Duty Repeal Act 2014 (2014 No 29).

@@ -8,7 +8,7 @@
 
 ### Part 1: Interpretation
 
-- [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2: Interpretation](sections/0002-interpretation.md) *(repealed)*
 - [Section 3: Meaning of the term instrument](sections/0003-meaning-of-the-term-instrument.md) *(repealed)*
 - [Section 4: Instruments written together, or relating to more than 1 transaction](sections/0004-instruments-written-together-or-relating-to-more-than-1-transaction.md) *(repealed)*
 - [Section 5: Meaning of the term executed](sections/0005-meaning-of-the-term-executed.md) *(repealed)*
@@ -141,8 +141,8 @@
 - [Section 82: Cheque duty payable by licensed printers](sections/0082-cheque-duty-payable-by-licensed-printers.md) *(repealed)*
 - [Section 83: Cheque duty payable by other licensees](sections/0083-cheque-duty-payable-by-other-licensees.md) *(repealed)*
 - [Section 84: Cheque duty payable otherwise than under a licence](sections/0084-cheque-duty-payable-otherwise-than-under-a-licence.md) *(repealed)*
-- [Section 85: Refund of cheque duty](sections/0085-refund-of-cheque-duty.md)
-- [Section 86: Refunds payable out of Crown Bank Account](sections/0086-refunds-payable-out-of-crown-bank-account.md)
+- [Section 85: Refund of cheque duty](sections/0085-refund-of-cheque-duty.md) *(repealed)*
+- [Section 86: Refunds payable out of Crown Bank Account](sections/0086-refunds-payable-out-of-crown-bank-account.md) *(repealed)*
 
 ### Part 6A: Credit card transaction duty
 
