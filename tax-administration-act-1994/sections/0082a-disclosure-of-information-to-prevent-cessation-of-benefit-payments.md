@@ -33,4 +33,4 @@
 - Section 82A: inserted, on 7 October 1998 (applying on 7 October 1998), by section 24(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 82A(5): amended (with effect on 25 November 2003), on 3 April 2006, by section 231 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 82A(8) *beneficiary information*: repealed, on 20 May 1999 (applying on and after 7 October 1998), by section 71(1)﻿(a) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 82A(8) *information about a beneficiary*: added, on 20 May 1999 (applying on and after 7 October 1998), by section 71(1)﻿(b) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 82A(8) *information about a beneficiary*: inserted, on 20 May 1999 (applying on and after 7 October 1998), by section 71(1)﻿(b) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 147: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 147: replaced, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 147(2B): inserted, on 1 October 2006, by section 255 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

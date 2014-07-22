@@ -8,4 +8,4 @@ The determination of a challenge by a hearing authority under this Part—
 
 ## History
 
-- Section 138K: substituted (with effect on 1 October 1996), on 23 September 1997, by section 143(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 138K: replaced (with effect on 1 October 1996), on 23 September 1997, by section 143(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).

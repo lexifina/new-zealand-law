@@ -4,4 +4,4 @@ An employee who receives a PAYE income payment of an income-tested benefit and a
 
 ## History
 
-- Section 24C: substituted, on 1 April 2010 (applying for 2010–11 and later income years), by section 131(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 24C: replaced, on 1 April 2010 (applying for 2010–11 and later income years), by section 131(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

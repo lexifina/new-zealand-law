@@ -20,9 +20,9 @@
 
 ## History
 
-- Section 39: substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 39: replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 39(1): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 217(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 39(2): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 217(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 39(5): added, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 39(5) formula: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by section 147(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 39(6): added, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 39(5): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 39(5) formula: replaced (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by section 147(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 39(6): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

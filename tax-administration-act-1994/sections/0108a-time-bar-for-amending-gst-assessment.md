@@ -18,8 +18,8 @@
 ## History
 
 - Section 108A: inserted, on 1 October 1996, by section 29 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 108A heading: substituted, on 1 April 2005 (applying for GST return periods beginning on or after 1 April 2005), by section 115(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 108A(1): substituted, on 1 April 2005 (applying for GST return periods beginning on or after 1 April 2005), by section 115(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 108A heading: replaced, on 1 April 2005 (applying for GST return periods beginning on or after 1 April 2005), by section 115(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 108A(1): replaced, on 1 April 2005 (applying for GST return periods beginning on or after 1 April 2005), by section 115(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 108A(2): repealed, on 1 April 2005 (applying for GST return periods beginning on or after 1 April 2005), by section 115(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 108A(3): substituted, on 1 April 2005 (applying for GST return periods beginning on or after 1 April 2005), by section 115(4) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 108A(3): replaced, on 1 April 2005 (applying for GST return periods beginning on or after 1 April 2005), by section 115(4) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 108A(3B): inserted, on 29 August 2011, by section 176 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

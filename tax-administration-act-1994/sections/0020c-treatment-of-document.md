@@ -43,11 +43,11 @@
 - Section 20C(1): amended, on 29 August 2011, by section 151(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20C(1)﻿(a): amended, on 6 October 2009, by section 601(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20C(2): amended, on 29 August 2011, by section 151(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 20C(2)﻿(a): substituted, on 6 October 2009, by section 601(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20C(2)﻿(a): replaced, on 6 October 2009, by section 601(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20C(2)﻿(b)﻿(i): amended, on 29 August 2011, by section 151(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20C(2)﻿(b)﻿(ii): amended, on 29 August 2011, by section 151(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20C(3): amended, on 29 August 2011, by section 151(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 20C(3)﻿(a): substituted, on 6 October 2009, by section 601(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20C(3)﻿(a): replaced, on 6 October 2009, by section 601(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20C(3)﻿(a): amended, on 29 August 2011, by section 151(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20C(3)﻿(b): amended, on 29 August 2011, by section 151(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20C(3)﻿(c): amended, on 29 August 2011, by section 151(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

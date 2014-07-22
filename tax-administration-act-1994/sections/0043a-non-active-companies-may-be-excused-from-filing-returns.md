@@ -62,14 +62,14 @@
 - Section 43A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(1)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 43A(2)﻿(a): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 43A(2)﻿(a): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(2)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 43A(2)﻿(b): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 43A(2)﻿(b): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(2)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 43A(2)﻿(c): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 43A(2)﻿(d): added, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 43A(2)﻿(c): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 43A(2)﻿(d): inserted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(2)﻿(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 43A(2)﻿(d)﻿(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the  Income Tax Act 2004 (2004 No 35).
+- Section 43A(2)﻿(d)﻿(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(2)﻿(d)﻿(iib): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by section 26(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 43A(2)﻿(d)﻿(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 43A(3)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

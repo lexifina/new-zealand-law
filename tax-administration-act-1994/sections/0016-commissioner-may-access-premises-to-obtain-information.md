@@ -32,10 +32,10 @@
 
 ## History
 
-- Section 16 heading: substituted, on 26 March 2003, by section 83(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16 heading: replaced, on 26 March 2003, by section 83(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 16(1): amended, on 29 August 2011, by section 143(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 16(1): amended, on 29 August 2011, by section 143(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 16(2): substituted, on 26 March 2003, by section 83(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16(2): replaced, on 26 March 2003, by section 83(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 16(2): amended, on 1 September 2013, by section 108(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 16(2): amended, on 1 September 2013, by section 302(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 16(2A): inserted, on 26 March 2003, by section 83(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

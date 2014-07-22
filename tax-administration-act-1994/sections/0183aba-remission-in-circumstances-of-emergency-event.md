@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 183ABA: substituted, on 6 October 2009, by section 698 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 183ABA: replaced, on 6 October 2009, by section 698 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

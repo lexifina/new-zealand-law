@@ -49,9 +49,9 @@
 ## History
 
 - Section 89N: inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 103(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89N(1)﻿(c)﻿(iii): substituted, on 1 April 2010, by section 645(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 89N(1)﻿(c)﻿(v): substituted, on 1 April 2010, by section 645(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 89N(1)﻿(c)﻿(iii): replaced, on 1 April 2010, by section 645(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 89N(1)﻿(c)﻿(v): replaced, on 1 April 2010, by section 645(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 89N(1)﻿(c)﻿(vi): amended, on 3 April 2006, by section 235(1)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 89N(1)﻿(c)﻿(vi): amended, on 3 April 2006, by section 235(1)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 89N(1)﻿(c)﻿(vii): repealed, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by section 173(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 89N(5): substituted, on 3 April 2006, by section 235(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 89N(5): replaced, on 3 April 2006, by section 235(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

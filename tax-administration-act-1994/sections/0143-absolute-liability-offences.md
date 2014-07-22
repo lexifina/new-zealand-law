@@ -44,13 +44,13 @@
 
 ## History
 
-- Section 143: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 143: replaced, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 143(1)﻿(a): amended, on 29 August 2011, by section 182(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 143(1)﻿(ab): inserted, on 1 July 2014, by section 174(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 143(1)﻿(ba): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 75(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 143(1B): inserted, on 1 October 2006, by section 254 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 143(1B): amended, on 29 August 2011, by section 182(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 143(1C): inserted, on 1 October 2006, by section 254 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 143(2): substituted, on 25 November 2003, by section 133 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 143(2): replaced, on 25 November 2003, by section 133 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 143(2B): inserted, on 1 July 2014, by section 174(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 143(4): added, on 7 October 1998 (applying on and after 1 April 1999), by section 36(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 143(4): inserted, on 7 October 1998 (applying on and after 1 April 1999), by section 36(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).

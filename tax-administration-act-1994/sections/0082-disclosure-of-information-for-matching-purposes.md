@@ -100,8 +100,8 @@
 - Section 82(9) *authorised officer* paragraph (a): amended, on 21 December 2004, by section 92(6)﻿(a) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 82(9) *authorised officer* paragraph (a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(9) *authorised officer* paragraph (b): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 82(9) *beneficiary*: substituted, on 21 December 2004, by section 92(6)﻿(b) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 82(9) *beneficiary*: replaced, on 21 December 2004, by section 92(6)﻿(b) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 82(9) *benefit*: inserted, on 21 December 2004, by section 92(6)﻿(c) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 82(9) *earnings related compensation* paragraph (c): added, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 82(9) *earnings related compensation* paragraph (c): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 82(9) *earnings related compensation* paragraph (c): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 82(9) *earnings related compensation* paragraph (c): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).

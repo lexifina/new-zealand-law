@@ -9,6 +9,6 @@ An information holder who is required to disclose information in relation to a p
 ## History
 
 - Section 20E: inserted, on 21 June 2005 (applying to a requirement to disclose information for which notice of the requirement is given after 21 June 2005), by section 122(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 20E heading: substituted, on 29 August 2011, by section 153(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 20E heading: replaced, on 29 August 2011, by section 153(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20E: amended, on 29 August 2011, by section 153(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20E(a): amended, on 29 August 2011, by section 153(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

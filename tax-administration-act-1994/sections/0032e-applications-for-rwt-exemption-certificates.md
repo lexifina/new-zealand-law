@@ -64,6 +64,6 @@
 - Section 32E(2)﻿(d): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 32E(2)﻿(ec): inserted, on 6 October 2009, by section 616(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32E(2)﻿(ed): inserted, on 6 October 2009, by section 616(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 32E(2)﻿(i)﻿(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 616(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 32E(2)﻿(i)﻿(ii): replaced (with effect on 1 April 2008), on 6 October 2009, by section 616(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32E(2)﻿(kb): inserted, on 1 July 2008, by section 55 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 32E(2)﻿(kc): inserted, on 1 July 2008, by section 55 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

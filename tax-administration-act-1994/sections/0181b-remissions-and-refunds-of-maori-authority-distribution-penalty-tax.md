@@ -2,7 +2,7 @@
 
 - **(1)** The Commissioner must remit any Maori authority distribution penalty tax imposed under section 140CB to the extent that the Commissioner is satisfied that—
 
-  - **(a)** liability for the penalty tax arose because of a debit arising to the Maori authority credit account under section OK 17 of the Income Tax Act 2007 in relation to an arrangement to obtain a tax advantage, and it is established subsequently that, in relation to the debit, a credit arises to the Maori authority credit account in accordance with section OK  9 of that Act; or
+  - **(a)** liability for the penalty tax arose because of a debit arising to the Maori authority credit account under section OK 17 of the Income Tax Act 2007 in relation to an arrangement to obtain a tax advantage, and it is established subsequently that, in relation to the debit, a credit arises to the Maori authority credit account in accordance with section OK 9 of that Act; or
 
   - **(b)** liability for the penalty tax arose because of a refund of a Maori authority distribution having been sent but not having been received by the Maori authority, or not having been known by the Maori authority to have been received, before the end of the tax year; or
 

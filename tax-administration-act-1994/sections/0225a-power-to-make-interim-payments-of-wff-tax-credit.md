@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 225A: substituted, on 24 May 1999 (applying on and after 1 October 1999), by section 21 of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
+- Section 225A: replaced, on 24 May 1999 (applying on and after 1 October 1999), by section 21 of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
 - Section 225A heading: amended, on 1 April 2008, by section 267(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 225A(1)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 225A(1)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

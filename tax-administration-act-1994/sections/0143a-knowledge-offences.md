@@ -81,15 +81,15 @@
 - Section 143A: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 143A(1)﻿(a): amended, on 29 August 2011, by section 183 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 143A(1)﻿(ab): inserted, on 1 July 2014, by section 175 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 143A(2): substituted, on 25 November 2003, by section 134 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 143A(2): replaced, on 25 November 2003, by section 134 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 143A(3): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 687(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 143A(5)﻿(a): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 143A(5)﻿(b): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 143A(5)﻿(c): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 143A(5)﻿(a): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 143A(5)﻿(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 143A(5)﻿(c): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)﻿(c)﻿(iii): amended (with effect on 1 April 2008), on 2 November 2012, by section 202 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 143A(5)﻿(d): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 143A(5)﻿(d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)﻿(e): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 143A(5)﻿(f): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 143A(5)﻿(g): substituted, on 1 April 2008, by section 262(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 143A(5)﻿(h): added, on 1 April 2009, by section 21 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 143A(5)﻿(g): replaced, on 1 April 2008, by section 262(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 143A(5)﻿(h): inserted, on 1 April 2009, by section 21 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 143A(6): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 687(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

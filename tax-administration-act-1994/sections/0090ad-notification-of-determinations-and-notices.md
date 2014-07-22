@@ -21,5 +21,5 @@
 - Section 90AD(1): amended, on 7 September 2010, by section 140(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 90AD(1): amended, on 21 December 2004, by section 106(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 90AD(2): amended, on 21 December 2004, by section 106(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 90AD(3): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 206(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 90AD(4): added, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 206(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 90AD(3): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 206(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 90AD(4): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 206(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

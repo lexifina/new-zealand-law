@@ -55,8 +55,8 @@
 - Section 87(5)﻿(a)﻿(i): amended, on 21 June 2005, by section 136 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 87(5)﻿(a)﻿(i): amended, on 21 December 2004 (applying for secrecy certificates that are signed on or after 21 December 2004), by section 94(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 87(5)﻿(b): amended, on 26 March 2003, by section 107(a) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 87(5)﻿(c): added, on 26 March 2003, by section 107(b) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 87(5)﻿(c): inserted, on 26 March 2003, by section 107(b) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 87(5)﻿(c): amended, on 25 November 2003 (applying on and after 25 November 2003), by section 119(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 87(5)﻿(d): substituted, on 6 October 2009, by section 641 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 87(5)﻿(e): added, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
+- Section 87(5)﻿(d): replaced, on 6 October 2009, by section 641 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 87(5)﻿(e): inserted, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
 - Section 87(5)﻿(e): amended, on 1 February 2011, by section 19 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).

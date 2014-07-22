@@ -37,8 +37,8 @@
 - Section 85E: inserted, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 85E(1): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 85E(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 85E(2)﻿(g): added, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 85E(2)﻿(h): added, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 85E(2)﻿(g): inserted, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 85E(2)﻿(h): inserted, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 85E(3) *earnings as a self-employed person*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 85E(3) *earnings as a shareholder-employee*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 85E(3) *earnings as an employee*, *employer*, *private domestic worker*, and *self-employed person*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

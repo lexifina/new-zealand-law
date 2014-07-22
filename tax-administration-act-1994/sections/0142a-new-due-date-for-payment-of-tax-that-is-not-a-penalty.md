@@ -41,12 +41,12 @@
 ## History
 
 - Section 142A: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 142A(1): substituted, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 142A(1): replaced, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142A(1): amended (with effect on 6 October 2009), on 30 June 2014, by section 173(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 142A(1)﻿(a): replaced (with effect on 6 October 2009), on 30 June 2014, by section 173(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 142A(1)﻿(b)﻿(ia): inserted (with effect on 6 October 2009), on 30 June 2014, by section 173(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 142A(1B): repealed, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 142A(2): substituted, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 142A(2): replaced, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142A(3): amended, on 1 April 2008, by section 261(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142A(3)﻿(ab): repealed (with effect on 6 October 2009), on 30 June 2014, by section 173(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 142A(3)﻿(b): amended, on 1 April 2008, by section 261(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

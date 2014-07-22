@@ -23,7 +23,7 @@
 - Section 20G(1)﻿(b): amended, on 29 August 2011, by section 155(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20G(1)﻿(c): amended, on 29 August 2011, by section 155(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20G(1): amended, on 6 October 2009, by section 604(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 20G(1)﻿(b): substituted, on 6 October 2009, by section 604(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20G(1)﻿(b): replaced, on 6 October 2009, by section 604(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20G(2): amended, on 29 August 2011, by section 155(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20G(2): amended, on 6 October 2009, by section 604(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 20G(4): added, on 6 October 2009, by section 604(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20G(4): inserted, on 6 October 2009, by section 604(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -36,6 +36,6 @@
 
 ## History
 
-- Section 69: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 69: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 69(1)﻿(e): repealed, on 1 July 2012 (applying for returns relating to income years beginning on or after that date), by section 145(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 69(1)﻿(f): repealed (with effect on 1 July 2011 and applying for returns relating to income years beginning on or after that date), on 7 May 2012, by section 145(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

@@ -35,4 +35,4 @@
 ## History
 
 - Section 120F: inserted, on 26 July 1996, by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 120F(2): substituted, on 27 March 2001 (applying on and after 1 April 1998), by section 48(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 120F(2): replaced, on 27 March 2001 (applying on and after 1 April 1998), by section 48(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).

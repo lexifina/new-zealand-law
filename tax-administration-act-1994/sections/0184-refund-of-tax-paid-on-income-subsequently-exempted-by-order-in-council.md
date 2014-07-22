@@ -4,6 +4,6 @@ If a double tax agreement exempts from tax any income derived before the date of
 
 ## History
 
-- Section 184: substituted, on 23 September 1997, by section 107 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 184: replaced, on 23 September 1997, by section 107 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 184: amended (with effect on 1 April 2013), on 17 July 2013, by section 118 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 184: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

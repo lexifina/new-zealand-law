@@ -29,7 +29,7 @@
 
 ## History
 
-- Section 20 heading: substituted (with effect on 1 April 1995), on 12 December 1995, by section 3 of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
+- Section 20 heading: replaced (with effect on 1 April 1995), on 12 December 1995, by section 3 of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
 - Section 20(1): amended, on 1 September 2013, by section 302(10) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 20(1): amended, on 29 August 2011, by section 149(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20(1): amended, on 26 July 1996, by section 8 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -42,4 +42,4 @@
 - Section 20(5): amended, on 29 August 2011, by section 149(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20(5): amended (with effect on 1 April 1995), on 12 December 1995, by section 3(1) of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
 - Section 20(6): amended, on 29 August 2011, by section 149(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 20(7): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 20(7): replaced, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).

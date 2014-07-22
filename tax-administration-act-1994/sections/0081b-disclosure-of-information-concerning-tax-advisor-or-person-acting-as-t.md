@@ -20,10 +20,10 @@
 
     - **(i)** is relevant to a decision of the Commissioner removing the person from the list of tax agents or refusing to list the person as a tax agent:
 
-    - **(ii)** in the Commissioner's opinion, is or would be relevant to a decision referred to in subparagraph  (i).
+    - **(ii)** in the Commissioner's opinion, is or would be relevant to a decision referred to in subparagraph (i).
 
 ## History
 
 - Section 81B: inserted, on 21 June 2005, by section 134 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 81B heading: substituted, on 19 December 2007, by section 221(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 81B(2): added, on 19 December 2007, by section 221(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 81B heading: replaced, on 19 December 2007, by section 221(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 81B(2): inserted, on 19 December 2007, by section 221(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

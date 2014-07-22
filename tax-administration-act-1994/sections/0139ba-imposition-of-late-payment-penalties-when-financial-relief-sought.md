@@ -21,4 +21,4 @@
 - Section 139BA: inserted, on 17 October 2002 (applying on and after 1 December 2002), by section 89(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 139BA(1): amended, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 244(1)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139BA(1): amended, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 244(1)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 139BA(3)﻿(b): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 673(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 139BA(3)﻿(b): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 673(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

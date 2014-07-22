@@ -4,4 +4,4 @@ A person who enters into a financial arrangement before the date of notification
 
 ## History
 
-- Section 90AE: substituted, on 21 December 2004, by section 107 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90AE: replaced, on 21 December 2004, by section 107 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

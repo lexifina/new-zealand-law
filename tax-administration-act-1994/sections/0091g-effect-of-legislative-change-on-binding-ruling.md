@@ -4,4 +4,4 @@ A binding ruling does not apply from the date a taxation law is repealed or amen
 
 ## History
 
-- Section 91G: substituted, on 20 May 1999 (applying on and after 20 May 1999), by section 96(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91G: replaced, on 20 May 1999 (applying on and after 20 May 1999), by section 96(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

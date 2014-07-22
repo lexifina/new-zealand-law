@@ -29,10 +29,10 @@
 ## History
 
 - Section 141E: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 141E(1)﻿(c): substituted (with effect on 6 January 2010), on 6 October 2009, by section 682 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 141E(1)﻿(c): replaced (with effect on 6 January 2010), on 6 October 2009, by section 682 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 141E(1)﻿(da): inserted, on 27 March 2001, by section 52(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 141E(1)﻿(e): amended, on 27 March 2001, by section 52(2) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 141E(1)﻿(f): added, on 27 March 2001, by section 52(2) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 141E(1)﻿(f): inserted, on 27 March 2001, by section 52(2) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 141E(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 141E(2B): inserted, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by section 254(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141E(3): amended, on 27 March 2001, by section 52(3) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).

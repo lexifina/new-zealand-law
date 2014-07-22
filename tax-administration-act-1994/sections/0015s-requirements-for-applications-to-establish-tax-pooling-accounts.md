@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 15S: substituted, on 6 October 2009, by section 598(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 15S: replaced, on 6 October 2009, by section 598(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

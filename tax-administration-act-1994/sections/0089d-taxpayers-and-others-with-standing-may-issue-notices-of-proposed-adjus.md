@@ -36,7 +36,7 @@
 
 - Section 89D: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 89D(1): amended, on 1 April 2011, by section 153 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 89D(2): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 203(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 89D(2): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 203(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89D(2A): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 203(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89D(2B): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 203(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89D(2C): inserted, on 21 December 2004 (applying for GST return periods that begin on or after 1 April 2005), by section 96(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

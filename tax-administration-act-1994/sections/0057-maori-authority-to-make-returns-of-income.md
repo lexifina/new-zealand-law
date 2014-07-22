@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 57: substituted, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 97(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 57: replaced, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 97(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

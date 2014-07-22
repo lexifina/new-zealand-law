@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 6: substituted, on 10 April 1995, by section 4 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 6: replaced, on 10 April 1995, by section 4 of the Tax Administration Amendment Act 1995 (1995 No 24).

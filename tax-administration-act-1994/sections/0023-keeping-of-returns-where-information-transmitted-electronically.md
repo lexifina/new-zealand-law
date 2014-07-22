@@ -27,4 +27,4 @@
 - Section 23(1): replaced, on 2 November 2012, by section 172 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 23(2)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 23(2)﻿(b): amended, on 7 October 1998 (applying on and after 1 April 1999), by section 6(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 23(2)﻿(c): added, on 7 October 1998 (applying on and after 1 April 1999), by section 6(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 23(2)﻿(c): inserted, on 7 October 1998 (applying on and after 1 April 1999), by section 6(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).

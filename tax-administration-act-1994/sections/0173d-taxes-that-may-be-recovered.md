@@ -7,4 +7,4 @@
 ## History
 
 - Section 173D: inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 112(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 173D(2): added (with effect on 1 April 2008), on 6 October 2009 (applying in relation to events and periods occurring before or after 1 April 2008), by section 690(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 173D(2): inserted (with effect on 1 April 2008), on 6 October 2009 (applying in relation to events and periods occurring before or after 1 April 2008), by section 690(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

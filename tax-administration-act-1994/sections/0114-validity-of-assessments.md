@@ -12,4 +12,4 @@ An assessment made by the Commissioner is not invalidated—
 
 ## History
 
-- Section 114: substituted, on 21 December 2004, by section 119 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 114: replaced, on 21 December 2004, by section 119 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

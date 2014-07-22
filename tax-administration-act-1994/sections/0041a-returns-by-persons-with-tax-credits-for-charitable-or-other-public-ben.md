@@ -45,17 +45,17 @@
 ## History
 
 - Section 41A heading: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 12(1) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section 41A: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 41A(1): substituted (with effect on 1 April 2009), on 6 October 2009, by section 623(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41A: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 41A(1): replaced (with effect on 1 April 2009), on 6 October 2009, by section 623(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(1): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 12(2) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section 41A(3): substituted (with effect on 1 April 2009), on 6 October 2009, by section 623(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41A(3): replaced (with effect on 1 April 2009), on 6 October 2009, by section 623(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(3): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 12(3)﻿(a) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(3): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 12(3)﻿(b) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(4): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 12(4)﻿(a) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(4): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 12(4)﻿(b) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(4): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 12(4)﻿(c) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 41A(5)﻿(a): repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 12(5) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section 41A(5)﻿(b): substituted (with effect on 1 April 2009), on 6 October 2009, by section 623(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41A(5)﻿(b): replaced (with effect on 1 April 2009), on 6 October 2009, by section 623(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(6): replaced, on 1 April 2014 (applying to applications made in the 2014–15 and later tax years), by section 112(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 41A(10): substituted (with effect on 1 April 2009), on 6 October 2009, by section 623(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41A(10): replaced (with effect on 1 April 2009), on 6 October 2009, by section 623(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(10): amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 12(6) of the Taxation (Budget Measures) Act 2012 (2012 No 38).

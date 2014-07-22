@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 91EJ: substituted, on 7 September 2010, by section 159 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91EJ: replaced, on 7 September 2010, by section 159 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

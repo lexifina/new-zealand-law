@@ -68,7 +68,7 @@
 ## History
 
 - Section 89K: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 89K(1)﻿(a): substituted, on 29 August 2011, by section 170(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 89K(1)﻿(a): replaced, on 29 August 2011, by section 170(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89K(1)﻿(b)﻿(i)﻿(A): amended, on 29 August 2011, by section 170(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89K(1)﻿(b)﻿(ii): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(5) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89K(1)﻿(b)﻿(ii)﻿(A): amended, on 29 August 2011, by section 170(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -76,10 +76,10 @@
 - Section 89K(1)﻿(b)﻿(ii)﻿(B): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(5) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89K(1)﻿(b)﻿(iii): inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(5) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89K(1)﻿(d): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(6) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(1)﻿(e): added, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(6) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89K(1)﻿(e): inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(6) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89K(1B): inserted, on 29 August 2011, by section 170(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 89K(3)﻿(a): substituted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(7) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(3)﻿(b): substituted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(7) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(4): added, on 29 August 2011, by section 170(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 89K(5): added, on 29 August 2011, by section 170(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 89K(6): added, on 29 August 2011, by section 170(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 89K(3)﻿(a): replaced, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(7) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89K(3)﻿(b): replaced, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(7) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89K(4): inserted, on 29 August 2011, by section 170(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 89K(5): inserted, on 29 August 2011, by section 170(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 89K(6): inserted, on 29 August 2011, by section 170(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

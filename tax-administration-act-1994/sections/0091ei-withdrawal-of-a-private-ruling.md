@@ -22,5 +22,5 @@
 - Section 91EI(3)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91EI(3)﻿(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by section 87(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EI(3)﻿(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by section 87(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91EI(3)﻿(c): added, on 20 May 1999 (applying on and after 20 May 1999), by section 87(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EI(3)﻿(c): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 87(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EI(3)﻿(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

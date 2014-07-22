@@ -42,9 +42,9 @@
 
 ### Part 2B: Intermediaries for PAYE, provisional tax, and resident passive income
 
-> Part 2B: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Part 2B: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: inserted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -638,7 +638,7 @@
 
 ### Part 7: Interest
 
-> Part 7: substituted, on 26 July 1996, by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+> Part 7: replaced, on 26 July 1996, by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 > Heading: inserted, on 26 July 1996, by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
@@ -738,7 +738,7 @@
 
 ### Part 9: Penalties
 
-> Part 9: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+> Part 9: replaced, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 > Heading: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
@@ -812,7 +812,7 @@
 - [Section 143F: Offence in relation to inquiries](sections/0143f-offence-in-relation-to-inquiries.md)
 - [Section 143G: Offence in relation to court orders](sections/0143g-offence-in-relation-to-court-orders.md)
 - [Section 143H: Obstruction](sections/0143h-obstruction.md)
-- [Section 144: Certain offences in relation to Stamp and Cheque Duties Act 1971](sections/0144-certain-offences-in-relation-to-stamp-and-cheque-duties-act-1971.md)
+- [Section 144: Certain offences in relation to Stamp and Cheque Duties Act 1971](sections/0144-certain-offences-in-relation-to-stamp-and-cheque-duties-act-1971.md) *(repealed)*
 - [Section 145: Penalties for offences for which no specific penalty imposed](sections/0145-penalties-for-offences-for-which-no-specific-penalty-imposed.md)
 - [Section 146: Publication of names](sections/0146-publication-of-names.md) *(repealed)*
 - [Section 147: Employees and officers](sections/0147-employees-and-officers.md)

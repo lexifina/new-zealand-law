@@ -65,6 +65,6 @@
 - Section 20F(2): amended, on 29 August 2011, by section 154(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20F(2)﻿(a): amended, on 18 December 2006, by section 175 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 20F(2)﻿(d): amended, on 6 October 2009, by section 603(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 20F(2)﻿(e): added, on 6 October 2009, by section 603(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20F(2)﻿(e): inserted, on 6 October 2009, by section 603(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20F(5): amended, on 6 October 2009, by section 603(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 20F(6): added, on 6 October 2009, by section 603(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20F(6): inserted, on 6 October 2009, by section 603(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -48,11 +48,11 @@
 - Section 138E(1)﻿(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 138E(1)﻿(d): amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 138E(1)﻿(e)﻿(i): amended, on 26 March 2003 (applying for 2002–03 and subsequent income years), by section 116(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 138E(1)﻿(e)﻿(iii): substituted, on 23 September 1997, by section 87(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 138E(1)﻿(e)﻿(iii): replaced, on 23 September 1997, by section 87(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 138E(1)﻿(e)﻿(iii): amended (with effect on 1 April 2013), on 17 July 2013, by section 116 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 138E(1)﻿(e)﻿(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 138E(1)﻿(e)﻿(iii): amended, on 17 October 2002 (applying on and after 17 October 2002), by section 87(1)﻿(b) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 138E(1)﻿(e)﻿(iv): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 225(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 138E(1)﻿(e)﻿(iv): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 225(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 138E(1)﻿(e)﻿(iv): amended, on 29 August 2011, by section 178 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 138E(1)﻿(e)﻿(iv): amended, on 8 December 2009, by section 141 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 138E(1)﻿(e)﻿(iv): amended, on 6 October 2009, by section 670 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -62,6 +62,6 @@
 - Section 138E(1)﻿(e)﻿(iv): amended, on 17 October 2002 (applying on and after 1 December 2002), by section 87(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 138E(1)﻿(e)﻿(iv): amended, on 24 October 2001 (applying on and after 1 April 2002), by section 225(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 138E(1)﻿(e)﻿(ivb): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
-- Section 138E(1)﻿(e)﻿(v): added, on 21 December 2004, by section 122 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 138E(1)﻿(e)﻿(v): inserted, on 21 December 2004, by section 122 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 138E(1)﻿(ea): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 110(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 138E(1)﻿(eb): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 110(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

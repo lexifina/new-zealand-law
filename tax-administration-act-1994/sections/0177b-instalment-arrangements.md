@@ -30,4 +30,4 @@
 
 - Section 177B: inserted, on 17 October 2002, by section 92(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 177B(1): amended, on 30 June 2014, by section 180 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 177B(7): added (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 693(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 177B(7): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 693(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

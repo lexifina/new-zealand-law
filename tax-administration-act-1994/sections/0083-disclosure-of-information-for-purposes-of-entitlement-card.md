@@ -53,11 +53,11 @@
 - Section 83(2): amended, on 1 April 2008, by section 222 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 83(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 83(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 83(2)﻿(e): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 83(2)﻿(e): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 83(2)﻿(e): amended, on 1 April 2014, by section 137(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 83(2)﻿(e): amended, on 1 April 2007, by section 3(2) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 83(2)﻿(e): amended, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 83(2)﻿(f): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 83(2)﻿(f): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 83(2)﻿(f): amended, on 1 April 2014, by section 137(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 83(2)﻿(f): amended, on 1 April 2007, by section 3(2) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 83(2)﻿(f): amended, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
@@ -66,9 +66,9 @@
 - Section 83(2)﻿(h): amended, on 1 April 2007, by section 3(2) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 83(2)﻿(h): amended, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 83(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 83(5): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 83(5): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 447(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 83(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 83(5): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 83(7) *authorised officer*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 83(7) *income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 83(7) *qualifying person*: added, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 83(7) *qualifying person*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

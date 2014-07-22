@@ -27,14 +27,14 @@
 ## History
 
 - Section 138I: inserted, on 1 October 1996, by section 42 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 138I heading: substituted, on 1 April 2003, by section 117(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 138I heading: replaced, on 1 April 2003, by section 117(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 138I(1): repealed, on 1 April 2003, by section 117(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 138I(2B): inserted, on 1 April 2003, by section 117(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 138I(3)﻿(a): substituted, on 1 April 2003, by section 117(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 138I(3)﻿(b): substituted, on 1 April 2003, by section 117(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 138I(4): added, on 8 September 1999 (applying on and after 1 April 1997), by section 73 of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 138I(3)﻿(a): replaced, on 1 April 2003, by section 117(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 138I(3)﻿(b): replaced, on 1 April 2003, by section 117(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 138I(4): inserted, on 8 September 1999 (applying on and after 1 April 1997), by section 73 of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 138I(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 138I(4): amended, on 1 April 2003, by section 117(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 138I(5): added, on 8 September 1999 (applying on and after 1 April 1997), by section 73 of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 138I(5): inserted, on 8 September 1999 (applying on and after 1 April 1997), by section 73 of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 138I(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 138I(5): amended, on 1 April 2003, by section 117(6) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

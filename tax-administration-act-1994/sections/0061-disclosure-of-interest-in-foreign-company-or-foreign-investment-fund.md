@@ -24,4 +24,4 @@
 - Section 61(1) proviso: amended (with effect on 1 April 2008), on 6 October 2009, by section 628(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 61(1) proviso: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 61(1B): inserted, on 1 October 2006, by section 222 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 61(1C): substituted, on 1 April 2010 (applying for 2010–11 and later income years), by section 628(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 61(1C): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by section 628(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

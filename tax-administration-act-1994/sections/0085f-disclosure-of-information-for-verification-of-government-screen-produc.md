@@ -24,8 +24,8 @@
 
 - Section 85F: inserted, on 25 November 2003 (applying on and after 25 November 2003), by section 118(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 85F heading: amended, on 6 October 2009, by section 639(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 85F(1): substituted, on 6 October 2009, by section 639(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 85F(2): substituted, on 6 October 2009, by section 639(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 85F(1): replaced, on 6 October 2009, by section 639(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 85F(2): replaced, on 6 October 2009, by section 639(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 85F(3) *company*: amended (with effect on 6 October 2009), on 21 December 2010, by section 151 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 85F(3) *company*: amended, on 6 October 2009, by section 639(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 85F(3) *company*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

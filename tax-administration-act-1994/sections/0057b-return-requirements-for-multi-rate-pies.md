@@ -63,7 +63,7 @@
 
 ## History
 
-- Section 57B: substituted, on 1 April 2010 (applying for 2010–11 and later income years), by section 626(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 57B: replaced, on 1 April 2010 (applying for 2010–11 and later income years), by section 626(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 57(5B): inserted, on 2 November 2012, by section 188 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 57B(7)﻿(a): substituted, on 1 April 2011, by section 149 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 57B(7)﻿(a): replaced, on 1 April 2011, by section 149 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 57B(7)﻿(ab): inserted, on 1 April 2011, by section 149 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

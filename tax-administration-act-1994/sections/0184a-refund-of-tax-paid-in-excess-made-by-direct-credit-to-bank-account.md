@@ -16,7 +16,7 @@
 
   - **(c)**
 
-  - **(d)** cheque duty, as provided for in section 77 of the Stamp and Cheque Duties Act 1971:
+  - **(d)**
 
   - **(e)** financial support, as defined in section 2 of the Child Support Act 1991:
 
@@ -27,7 +27,8 @@
 ## History
 
 - Section 184A: inserted, on 7 October 1998 (applying on and after 1 April 2000), by section 41(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 184A(5): substituted, on 10 October 2000 (applying to 1999–2000 and subsequent income years), by section 80(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 184A(5): replaced, on 10 October 2000 (applying to 1999–2000 and subsequent income years), by section 80(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 184A(5)﻿(c): repealed, on 27 March 2001 (applying on 27 March 2001), by section 56(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 184A(5)﻿(d): repealed, on 22 July 2014, by section 5(4) of the Cheque Duty Repeal Act 2014 (2014 No 29).
 - Section 184A(5)﻿(f): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 184A(6): added, on 8 September 1999 (applying on and after 8 September 1999), by section 75(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 184A(6): inserted, on 8 September 1999 (applying on and after 8 September 1999), by section 75(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).

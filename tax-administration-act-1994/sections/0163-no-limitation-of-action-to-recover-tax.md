@@ -8,4 +8,4 @@ No relief in respect of a claim for recovery of tax is barred or otherwise affec
 
 ## History
 
-- Section 163: substituted, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
+- Section 163: replaced, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
