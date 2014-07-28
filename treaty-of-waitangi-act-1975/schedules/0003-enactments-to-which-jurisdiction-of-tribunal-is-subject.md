@@ -72,11 +72,15 @@ Te Roroa Claims Settlement Act 2008, section 13(2) and (3)
 
 Te Uri o Hau Claims Settlement Act 2002, section 17(3) and (4)
 
+Tūhoe Claims Settlement Act 2014, section 15(4) and (5)
+
 Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 28 July 2014, by section 16 of the Tūhoe Claims Settlement Act 2014 (2014 No 50).
 
 > Schedule 3: amended, on 23 April 2014, by section 26 of the Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014 (2014 No 20).
 
