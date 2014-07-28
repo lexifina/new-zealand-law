@@ -32,7 +32,7 @@
 
   - **(o)** any other question or dispute arising out of this Act:
 
-  - **(p)** the costs of any proceedings, (including such expenses of survey as the court thinks fit) and the parties by whom and to whom costs are to be paid.
+  - **(p)** the costs of any proceedings (including such expenses of survey as the court thinks fit), and the parties by whom and to whom costs are to be paid.
 
 - **(2)** In any case where the court has jurisdiction under subsection (1) it may—
 

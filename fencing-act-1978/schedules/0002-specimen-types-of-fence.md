@@ -1,6 +1,6 @@
 # Schedule 2: Specimen types of fence
 
-*Made under s 12(2)*
+*Made under s 10(2)﻿(b)*
 
 ### Urban
 
