@@ -20,7 +20,7 @@
 
   - **(f)** take any other action that is related to achieving the purpose of the Forum.
 
-- **(3)** To avoid doubt, except as provided for in subsection (2)(a), the Forum has discretion to determine in any particular circumstances—
+- **(3)** To avoid doubt, except as provided for in subsection (2)﻿(a), the Forum has discretion to determine in any particular circumstances—
 
   - **(a)** whether to exercise any function identified in subsection (2); and
 

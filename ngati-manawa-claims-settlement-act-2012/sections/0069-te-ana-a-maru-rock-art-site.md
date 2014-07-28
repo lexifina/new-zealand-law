@@ -16,9 +16,9 @@
 
   - **(a)** the Te Ana a Maru Rock Art site has been declared a reserve and classified as an historic reserve subject to section 18 of the Reserves Act 1977; and
 
-  - **(b)** the note made under section 92(1)(b) on the computer freehold register for the site no longer applies; and
+  - **(b)** the note made under section 92(1)﻿(b) on the computer freehold register for the site no longer applies; and
 
-  - **(c)** section 92(1)(a) applies; and
+  - **(c)** section 92(1)﻿(a) applies; and
 
   - **(d)** section 90 applies, as if an application has been made under that section; and
 
@@ -26,4 +26,4 @@
 
 - **(6)** As soon as practicable after receiving the notice under subsection (5), the Registrar-General must make the appropriate entries on the computer freehold register for the Te Ana a Maru Rock Art site.
 
-- **(7)** The reserve created by subsection (3)(a) is named Te Ana a Maru Historic Reserve.
+- **(7)** The reserve created by subsection (3)﻿(a) is named Te Ana a Maru Historic Reserve.

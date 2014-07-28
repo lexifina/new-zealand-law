@@ -10,7 +10,7 @@
 
   - **(b)** affect any rights that Ngāti Manawa may have.
 
-- **(4)** The rights referred to in subsection (3)(b)—
+- **(4)** The rights referred to in subsection (3)﻿(b)—
 
   - **(a)** are rights that arise—
 
@@ -38,7 +38,7 @@
 
 - **(6)** Subsection (5) does not exclude the jurisdiction of the courts, the Waitangi Tribunal, or any other judicial bodies or tribunals in respect of the interpretation or implementation of the deed of settlement or this Act.
 
-- **(7)** Despite subsection (5)(a), the Waitangi Tribunal—
+- **(7)** Despite subsection (5)﻿(a), the Waitangi Tribunal—
 
   - **(a)** may complete its inquiry into, and make findings on, Te Urewera claims (Wai 894), including claims settled by this Act; but
 

@@ -1,6 +1,6 @@
 # Section 28: Bylaws
 
-- **(1)** The Minister of Conservation may make bylaws for the following purposes:
+- **(1)** Te Urewera Board may make bylaws for the following purposes:
 
   - **(a)** implementing objectives included in a conservation document under section 27(1); and
 
@@ -20,4 +20,5 @@
 
 ## History
 
+- Section 28(1): amended, on 28 July 2014, by section 129(2) of the Te Urewera Act 2014 (2014 No 51).
 - Section 28(2): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

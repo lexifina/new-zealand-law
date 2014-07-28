@@ -90,7 +90,7 @@ In this Act, unless the context requires otherwise,—
 
 - **(b)** a conservation management strategy as defined in section 2(1) of the Conservation Act 1987; or
 
-- **(c)** a management plan as defined in section 2 of the National Parks Act 1980
+- **(c)** Te Urewera management plan, as defined in section 7 of the Te Urewera Act 2014
 
 **Crown** has the meaning given to it in section 2(1) of the Public Finance Act 1989
 
@@ -108,9 +108,9 @@ In this Act, unless the context requires otherwise,—
 
 **Crown minerals protocol**—
 
-- **(a)** means the protocol issued by the Minister of Energy and Resources under section 34(1)(a); and
+- **(a)** means the protocol issued by the Minister of Energy and Resources under section 34(1)﻿(a); and
 
-- **(b)** includes amendments to the protocol under section 34(1)(b)
+- **(b)** includes amendments to the protocol under section 34(1)﻿(b)
 
 **Crown minerals protocol area** means the area subject to the Crown minerals protocol as shown on the map attached to the protocol
 
@@ -144,9 +144,9 @@ In this Act, unless the context requires otherwise,—
 
 **DOC protocol**—
 
-- **(a)** means the protocol issued by the Minister of Conservation under section 34(1)(a); and
+- **(a)** means the protocol issued by the Minister of Conservation under section 34(1)﻿(a); and
 
-- **(b)** includes amendments to the protocol under section 34(1)(b)
+- **(b)** includes amendments to the protocol under section 34(1)﻿(b)
 
 **DOC protocol area** means the area subject to the DOC protocol as shown on the map attached to the protocol
 
@@ -156,9 +156,9 @@ In this Act, unless the context requires otherwise,—
 
 **fisheries protocol**—
 
-- **(a)** means the protocol issued by the Minister of Fisheries under section 34(1)(a); and
+- **(a)** means the protocol issued by the Minister of Fisheries under section 34(1)﻿(a); and
 
-- **(b)** includes amendments to the protocol under section 34(1)(b)
+- **(b)** includes amendments to the protocol under section 34(1)﻿(b)
 
 **fisheries protocol area** means the area subject to the fisheries protocol as shown on the map attached to the protocol
 
@@ -192,7 +192,7 @@ In this Act, unless the context requires otherwise,—
 
 **protection principles** means the protection principles set out in Part 1 of the schedule of the deed of settlement or as amended under section 22(3)
 
-**protocol** means a protocol issued under section 34(1)(a), including any amendments made under section 34(1)(b)
+**protocol** means a protocol issued under section 34(1)﻿(a), including any amendments made under section 34(1)﻿(b)
 
 **Registrar-General** means the Registrar-General of Land appointed under section 4 of the Land Transfer Act 1952
 
@@ -204,17 +204,17 @@ In this Act, unless the context requires otherwise,—
 
 - **(b)** a person (including any trustees) acting for, or on behalf of,—
 
-  - **(i)** the collective group referred to in section 11(1)(a); or
+  - **(i)** the collective group referred to in section 11(1)﻿(a); or
 
-  - **(ii)** 1 or more of the whānau, hapū, or groups that together form the collective group referred to in section 11(1)(a); or
+  - **(ii)** 1 or more of the whānau, hapū, or groups that together form the collective group referred to in section 11(1)﻿(a); or
 
-  - **(iii)** 1 or more of the individuals referred to in section 11(1)(b)
+  - **(iii)** 1 or more of the individuals referred to in section 11(1)﻿(b)
 
 **reserve site** means the following sites:
 
 - **(a)** the Fort Galatea historic reserve area; and
 
-- **(b)** the Te Ana a Maru Rock Art site, on and from the date stated in section 69(3)(b)
+- **(b)** the Te Ana a Maru Rock Art site, on and from the date stated in section 69(3)﻿(b)
 
 **resource consent** has the meaning given to it in section 2(1) of the Resource Management Act 1991
 
@@ -272,9 +272,9 @@ In this Act, unless the context requires otherwise,—
 
 **taonga tūturu protocol**—
 
-- **(a)** means the protocol issued by the Minister for Arts, Culture and Heritage under section 34(1)(a); and
+- **(a)** means the protocol issued by the Minister for Arts, Culture and Heritage under section 34(1)﻿(a); and
 
-- **(b)** includes amendments to the protocol under section 34(1)(b)
+- **(b)** includes amendments to the protocol under section 34(1)﻿(b)
 
 **taonga tūturu protocol area** means the area subject to the taonga tūturu protocol as shown on the map attached to the protocol
 
@@ -311,4 +311,5 @@ In this Act, unless the context requires otherwise,—
 ## History
 
 - Section 10 *business day*: replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 10 *conservation document* paragraph (c): replaced, on 28 July 2014, by section 129(2) of the Te Urewera Act 2014 (2014 No 51).
 - Section 10 *Heritage New Zealand Pouhere Taonga*: inserted, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

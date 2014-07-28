@@ -8,13 +8,13 @@
 
   - **(b)** be no longer registered in the name of Tangiharuru, and instead be registered in the names of the trustees of Te Rūnanga o Ngāti Manawa.
 
-- **(3)** If the Registrar-General receives a notice under subsection (2)(a), the Registrar-General must comply with it by—
+- **(3)** If the Registrar-General receives a notice under subsection (2)﻿(a), the Registrar-General must comply with it by—
 
   - **(a)** registering the computer freehold register to the land in the name of Tangiharuru; and
 
   - **(b)** entering a notation on the computer freehold register to the land that the land is subject to this section.
 
-- **(4)** If the Registrar-General receives a notice under subsection (2)(b), the Registrar-General must comply with it by—
+- **(4)** If the Registrar-General receives a notice under subsection (2)﻿(b), the Registrar-General must comply with it by—
 
   - **(a)** registering the computer freehold register to the land in the names of the trustees of Te Rūnanga o Ngāti Manawa; and
 

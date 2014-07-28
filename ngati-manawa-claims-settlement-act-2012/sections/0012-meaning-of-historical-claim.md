@@ -52,6 +52,6 @@
 
 - **(4)** **Historical claim** does not include—
 
-  - **(a)** a claim that a member of Ngāti Manawa, or a whānau, hapū, or group referred to in section 11(1)(c), may have that is, or is founded on, a right arising as a result of being descended from an ancestor who is not a Ngāti Manawa ancestor; or
+  - **(a)** a claim that a member of Ngāti Manawa, or a whānau, hapū, or group referred to in section 11(1)﻿(c), may have that is, or is founded on, a right arising as a result of being descended from an ancestor who is not a Ngāti Manawa ancestor; or
 
   - **(b)** a claim that a representative entity for Ngāti Manawa may have to the extent to which the claim is, or is based on, a claim referred to in paragraph (a).

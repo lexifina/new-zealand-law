@@ -1,6 +1,6 @@
 # Section 22: Agreement on protection principles
 
-- **(1)** The trustees of Te Rūnanga o Ngāti Manawa and the Crown may agree on, and publicise, protection principles that are directed at the Minister of Conservation—
+- **(1)** The trustees of Te Rūnanga o Ngāti Manawa and the Crown may agree on, and publicise, protection principles that are directed at Te Urewera Board and the Minister of Conservation—
 
   - **(a)** avoiding harm to Ngāti Manawa values in relation to the area subject to Ahikāroa; or
 
@@ -13,3 +13,7 @@
   - **(a)** written agreement between the trustees of Te Rūnanga o Ngāti Manawa and the Crown; or
 
   - **(b)** the Minister of Conservation, after consulting with the trustees of Te Rūnanga o Ngāti Manawa, to give effect to a deed of settlement with another claimant group with an interest in the area subject to Ahikāroa.
+
+## History
+
+- Section 22(1): amended, on 28 July 2014, by section 129(2) of the Te Urewera Act 2014 (2014 No 51).

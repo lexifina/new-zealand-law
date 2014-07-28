@@ -10,4 +10,8 @@
 
   - **(d)** any action taken or intended to be taken under section 26.
 
-- **(2)** The Director-General may notify in the *Gazette* any action (including any action set out in paragraph 5 of Part 1 of the schedule of the deed of settlement) taken or intended to be taken under section 26 or 27.
+- **(2)** The Director-General or Te Urewera Board may notify in the *Gazette* any action (including any action set out in paragraph 5 of Part 1 of the schedule of the deed of settlement) taken or intended to be taken under section 26 or 27.
+
+## History
+
+- Section 25(2): amended, on 28 July 2014, by section 129(2) of the Te Urewera Act 2014 (2014 No 51).

@@ -20,7 +20,7 @@
 
     - **(ii)** Tangiharuru's unions with Takuate, Kuranui, Kuraroa, or Kuraiti; or
 
-    - **(iii)** a recognised tupuna or ancestor of a group referred to in subsection (1)(a)(ii); and
+    - **(iii)** a recognised tupuna or ancestor of a group referred to in subsection (1)﻿(a)﻿(ii); and
 
   - **(b)** exercised the customary rights predominantly in relation to the Ngāti Manawa area of interest at any time after 6 February 1840.
 
@@ -30,7 +30,7 @@
 
   - **(b)** rights in relation to use of land or other natural or physical resources.
 
-- **(4)** For the purpose of subsections (1)(a) and (2)(a), a person is descended from another person if descended from the other person by any 1 or more of the following:
+- **(4)** For the purpose of subsections (1)﻿(a) and (2)﻿(a), a person is descended from another person if descended from the other person by any 1 or more of the following:
 
   - **(a)** birth:
 

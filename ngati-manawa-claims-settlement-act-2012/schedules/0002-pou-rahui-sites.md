@@ -1,6 +1,6 @@
 # Schedule 2: Pou rāhui sites
 
-*Made under s 5(6)(b)*
+*Made under s 5(6)﻿(b)*
 
 | *Pōu rahui site* |  | *Location* |
 | --- | --- | --- |

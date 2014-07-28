@@ -50,16 +50,17 @@
 
 *Ahikāroa*
 
+- [Section 20AA: Interpretation and transitional provision](sections/0020aa-interpretation-and-transitional-provision.md)
 - [Section 20: Declaration and acknowledgement of Ahikāroa](sections/0020-declaration-and-acknowledgement-of-ahikaroa.md)
 - [Section 21: Purposes of Ahikāroa](sections/0021-purposes-of-ahikaroa.md)
 - [Section 22: Agreement on protection principles](sections/0022-agreement-on-protection-principles.md)
-- [Section 23: Duties of Conservation Authority and Conservation Boards towards Ahikāroa](sections/0023-duties-of-conservation-authority-and-conservation-boards-towards-ahika.md)
+- [Section 23: Duties towards Ahikāroa](sections/0023-duties-towards-ahikaroa.md)
 - [Section 24: Noting of Ahikāroa](sections/0024-noting-of-ahikaroa.md)
 - [Section 25: Notification in *Gazette*](sections/0025-notification-in-gazette.md)
 - [Section 26: Actions by Director-General](sections/0026-actions-by-director-general.md)
 - [Section 27: Amendment to conservation documents](sections/0027-amendment-to-conservation-documents.md)
 - [Section 28: Bylaws](sections/0028-bylaws.md)
-- [Section 29: Existing classification](sections/0029-existing-classification.md)
+- [Section 29: Purpose of Ahikāroa](sections/0029-purpose-of-ahikaroa.md)
 - [Section 30: Termination of Ahikāroa](sections/0030-termination-of-ahikaroa.md)
 - [Section 31: Exercise of powers, duties, and functions](sections/0031-exercise-of-powers-duties-and-functions.md)
 - [Section 32: Rights not affected](sections/0032-rights-not-affected.md)
