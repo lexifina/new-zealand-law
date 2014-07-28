@@ -14,7 +14,7 @@
 
   - **(f)** the Mount Cook National Park:
 
-  - **(g)** the Urewera National Park:
+  - **(g)**
 
   - **(h)** the Nelson Lakes National Park:
 
@@ -26,9 +26,10 @@
 
 - **(3)** By virtue of section 162 of the Ngāi Tahu Claims Settlement Act 1998, the Mount Cook National Park is now called the Aoraki/Mount Cook National Park.
 
-- **(4)** By virtue of Order in Council dated 3 April 2000 (*Gazette* 1 June 2000, p 1281), Urewera National Park is now called Te Urewera National Park.
+- **(4)**
 
 ## History
 
+- Section 6(1)(g): repealed, on 28 July 2014, by section 14 of the Te Urewera Act 2014 (2014 No 51).
 - Section 6(3): inserted, on 1 October 1998, by section 162(3) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
-- Section 6(4): inserted, on 27 September 2001, by section 3 of the National Parks Amendment Act 2001 (2001 No 73).
+- Section 6(4): repealed, on 28 July 2014, by section 14 of the Te Urewera Act 2014 (2014 No 51).

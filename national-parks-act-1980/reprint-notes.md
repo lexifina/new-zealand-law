@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Te Urewera Act 2014 (2014 No 51): section 14
+
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89):
@@ -49,8 +51,6 @@ Local Government Act 2002 (2002 No 84): section 262
 Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11): section 38(2)
 
 Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): section 28(1)
-
-National Parks Amendment Act 2001
 
 Forests (West Coast Accord) Act 2000 (2000 No 45): section 22
 
