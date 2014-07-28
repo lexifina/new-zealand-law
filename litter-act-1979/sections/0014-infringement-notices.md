@@ -8,7 +8,7 @@
 
   - **(b)** by sending it by post addressed to him at his last known place of residence or business.
 
-- **(3)** An infringement notice sent to a person by post pursuant to subsection (2)(b) shall be deemed to have been served on the person when it was so posted.
+- **(3)** An infringement notice sent to a person by post pursuant to subsection (2)﻿(b) shall be deemed to have been served on the person when it was so posted.
 
 - **(4)** Every infringement notice shall be in such form as the Governor-General may from time to time by Order in Council prescribe, and shall contain the following particulars:
 
@@ -40,7 +40,7 @@
 
 ## History
 
-- Section 14(2)(b): amended, on 1 November 1987, by section 17 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 14(2)﻿(b): amended, on 1 November 1987, by section 17 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 14(3): substituted, on 1 November 1987, by section 17 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 14(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 14(4): substituted: on 1 November 1987, by section 17 of the Summary Proceedings Amendment Act 1987 (1987 No 165).

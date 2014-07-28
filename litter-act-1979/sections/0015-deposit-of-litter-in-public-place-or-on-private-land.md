@@ -20,5 +20,5 @@
 - Section 15(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 15(1A): inserted, on 28 June 2006, by section 8(1) of the Litter Amendment Act 2006 (2006 No 24).
 - Section 15(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 15(2)(a): amended, on 28 June 2006, by section 8(2)(a) of the Litter Amendment Act 2006 (2006 No 24).
-- Section 15(2)(b): amended, on 28 June 2006, by section 8(2)(b) of the Litter Amendment Act 2006 (2006 No 24).
+- Section 15(2)﻿(a): amended, on 28 June 2006, by section 8(2)﻿(a) of the Litter Amendment Act 2006 (2006 No 24).
+- Section 15(2)﻿(b): amended, on 28 June 2006, by section 8(2)﻿(b) of the Litter Amendment Act 2006 (2006 No 24).

@@ -45,12 +45,12 @@
 - Section 10(1): amended, on 19 March 1990, by section 5(1) of the Litter Amendment Act 1990 (1990 No 9).
 - Section 10(3): amended, on 19 March 1990, by section 5(2) of the Litter Amendment Act 1990 (1990 No 9).
 - Section 10(7): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 10(10)(a): amended, on 28 June 2006, by section 5(1) of the Litter Amendment Act 2006 (2006 No 24).
-- Section 10(10)(b): amended, on 28 June 2006, by section 5(1) of the Litter Amendment Act 2006 (2006 No 24).
-- Section 10(10)(b): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 10(10)﻿(a): amended, on 28 June 2006, by section 5(1) of the Litter Amendment Act 2006 (2006 No 24).
+- Section 10(10)﻿(b): amended, on 28 June 2006, by section 5(1) of the Litter Amendment Act 2006 (2006 No 24).
+- Section 10(10)﻿(b): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 10(11): substituted, on 19 March 1990, by section 5(3) of the Litter Amendment Act 1990 (1990 No 9).
 - Section 10(11): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 10(11)(a): amended, on 28 June 2006, by section 5(2)(a) of the Litter Amendment Act 2006 (2006 No 24).
-- Section 10(11)(a): amended, on 28 June 2006, by section 5(2)(b) of the Litter Amendment Act 2006 (2006 No 24).
-- Section 10(11)(b): amended, on 28 June 2006, by section 5(2)(c) of the Litter Amendment Act 2006 (2006 No 24).
-- Section 10(11)(b): amended, on 28 June 2006, by section 5(2)(d) of the Litter Amendment Act 2006 (2006 No 24).
+- Section 10(11)﻿(a): amended, on 28 June 2006, by section 5(2)﻿(a) of the Litter Amendment Act 2006 (2006 No 24).
+- Section 10(11)﻿(a): amended, on 28 June 2006, by section 5(2)﻿(b) of the Litter Amendment Act 2006 (2006 No 24).
+- Section 10(11)﻿(b): amended, on 28 June 2006, by section 5(2)﻿(c) of the Litter Amendment Act 2006 (2006 No 24).
+- Section 10(11)﻿(b): amended, on 28 June 2006, by section 5(2)﻿(d) of the Litter Amendment Act 2006 (2006 No 24).

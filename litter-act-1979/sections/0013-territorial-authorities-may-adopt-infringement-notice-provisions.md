@@ -16,7 +16,7 @@
 
   - **(b)** be served with an infringement notice as provided in section 14.
 
-- **(6)** No infringement notice shall be issued by a Warden nor by any person deemed to be an Officer under section 6(1)(c), (d), (f), (h), or (j).
+- **(6)** No infringement notice shall be issued by a Warden nor by any person deemed to be an Officer under section 6(1)﻿(c), (d), (f), (h), or (j).
 
 ## History
 
@@ -24,4 +24,4 @@
 - Section 13(2A): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 13(3): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 13(4): amended, on 28 June 2006, by section 6 of the Litter Amendment Act 2006 (2006 No 24).
-- Section 13(5)(a): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 13(5)﻿(a): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

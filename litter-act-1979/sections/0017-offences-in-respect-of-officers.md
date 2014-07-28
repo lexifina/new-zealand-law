@@ -22,4 +22,4 @@
 
 - Section 17(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 17(1): amended, on 28 June 2006, by section 10(1) of the Litter Amendment Act 2006 (2006 No 24).
-- Section 17(1)(b): amended, on 28 June 2006, by section 10(2) of the Litter Amendment Act 2006 (2006 No 24).
+- Section 17(1)﻿(b): amended, on 28 June 2006, by section 10(2) of the Litter Amendment Act 2006 (2006 No 24).
