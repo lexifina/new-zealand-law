@@ -17,7 +17,7 @@
 - [Section 11: Additional beneficiaries of Tuhoe-Waikaremoana Maori Trust Board](sections/0011-additional-beneficiaries-of-tuhoe-waikaremoana-maori-trust-board.md)
 - [Section 12: Representation of new beneficiaries by members of Trust Boards](sections/0012-representation-of-new-beneficiaries-by-members-of-trust-boards.md)
 - [Section 13: Vesting in Maori Trust Boards of Lake Waikaremoana](sections/0013-vesting-in-maori-trust-boards-of-lake-waikaremoana.md)
-- [Section 14: Rent and other money to be paid to Maori Trust Boards](sections/0014-rent-and-other-money-to-be-paid-to-maori-trust-boards.md)
+- [Section 14: Rent and other money payable](sections/0014-rent-and-other-money-payable.md)
 
 ### Schedules
 
