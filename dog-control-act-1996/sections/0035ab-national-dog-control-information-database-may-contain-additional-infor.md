@@ -2,11 +2,11 @@
 
 - **(1)** The person or organisation responsible for the national dog control information database under section 35A may include in the database any information that a territorial authority—
 
-  - **(a)** holds under section 34(2)(i); and
+  - **(a)** holds under section 34(2)﻿(i); and
 
   - **(b)** chooses to provide to the person or organisation.
 
-- **(2)** Without limiting the information that the person or organisation reponsible for the database may include in the database under subsection (1), the person or organisation may include any information a territorial authority provides that relates to any of the following:
+- **(2)** Without limiting the information that the person or organisation responsible for the database may include in the database under subsection (1), the person or organisation may include any information a territorial authority provides that relates to any of the following:
 
   - **(a)** any dog identifier used by the territorial authority:
 

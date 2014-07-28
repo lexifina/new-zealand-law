@@ -16,4 +16,4 @@ The objects of this Act are—
 
 ## History
 
-- Section 4(a)(ii): amended, on 1 December 2003, by section 4 of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 4(a)﻿(ii): amended, on 1 December 2003, by section 4 of the Dog Control Amendment Act 2003 (2003 No 119).

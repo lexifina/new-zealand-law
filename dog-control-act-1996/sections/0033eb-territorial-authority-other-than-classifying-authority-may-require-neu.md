@@ -4,7 +4,7 @@
 
   - **(a)** a dog is classified by a territorial authority as a menacing dog under section 33A or 33C; and
 
-  - **(b)** the territorial authority does not require it to be neutered under section 33E(1)(b); and
+  - **(b)** the territorial authority does not require it to be neutered under section 33E(1)﻿(b); and
 
   - **(c)** the dog is later registered with any other territorial authority.
 
@@ -16,7 +16,7 @@
 
 - **(3)** The owner must produce the certificate to the territorial authority no later than 1 month after receiving the notice.
 
-- **(4)** If a certificate under subsection (2)(b) is produced to the territorial authority, the owner of the dog must produce to the territorial authority, no later than 1 month after the date specified in that certificate, a further certificate under subsection (2).
+- **(4)** If a certificate under subsection (2)﻿(b) is produced to the territorial authority, the owner of the dog must produce to the territorial authority, no later than 1 month after the date specified in that certificate, a further certificate under subsection (2).
 
 ## History
 

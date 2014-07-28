@@ -26,8 +26,8 @@
 
 ## History
 
-- Section 14(3)(a): substituted, on 28 June 2006, by section 7(1) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 14(3)(a): amended, on 1 October 2012, by section 232(1) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 14(3)﻿(a): substituted, on 28 June 2006, by section 7(1) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 14(3)﻿(a): amended, on 1 October 2012, by section 232(1) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 14(4): added, on 28 June 2006, by section 7(2) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 14(5): inserted, on 1 October 2012, by section 232(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 14(6): inserted, on 1 October 2012, by section 232(2) of the Search and Surveillance Act 2012 (2012 No 24).

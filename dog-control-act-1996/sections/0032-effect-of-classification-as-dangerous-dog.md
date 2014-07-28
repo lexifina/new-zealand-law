@@ -8,7 +8,7 @@
 
     - **(i)** muzzled in such a manner as to prevent the dog from biting but to allow it to breathe and drink without obstruction; and
 
-    - **(ii)** controlled on a leash (except when in a dog exercise area specified in a bylaw made under section 20(1)(d)); and
+    - **(ii)** controlled on a leash (except when in a dog exercise area specified in a bylaw made under section 20(1)﻿(d)); and
 
   - **(c)** must produce to the territorial authority, within 1 month after the receipt of notice of classification, a certificate issued by a veterinarian and certifying—
 
@@ -16,7 +16,7 @@
 
     - **(ii)** that for reasons that are specified in the certificate, the dog will not be in a fit condition to be neutered before a date specified in the certificate; and
 
-  - **(d)** must, if a certificate under paragraph (c)(ii) is produced to the territorial authority, produce to the territorial authority, within 1 month after the date specified in that certificate, a further certificate under paragraph (c)(i); and
+  - **(d)** must, if a certificate under paragraph (c)﻿(ii) is produced to the territorial authority, produce to the territorial authority, within 1 month after the date specified in that certificate, a further certificate under paragraph (c)﻿(i); and
 
   - **(e)** must, in respect of every registration year commencing after the date of receipt of the notice of classification, be liable for dog control fees for that dog at 150% of the level that would apply if the dog were not classified as a dangerous dog; and
 
@@ -39,8 +39,8 @@
 ## History
 
 - Section 32: substituted, on 1 December 2003, by section 19 of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 32(1)(c): amended, on 28 June 2006, by section 29(3) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 32(1)(d): amended, on 7 July 2004, by section 9(1) of the Dog Control Amendment Act 2004 (2004 No 61).
-- Section 32(1)(e): amended, on 7 July 2004, by section 9(2) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 32(1)﻿(c): amended, on 28 June 2006, by section 29(3) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 32(1)﻿(d): amended, on 7 July 2004, by section 9(1) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 32(1)﻿(e): amended, on 7 July 2004, by section 9(2) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 32(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 32(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

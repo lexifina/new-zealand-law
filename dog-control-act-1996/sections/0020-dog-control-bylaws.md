@@ -32,7 +32,9 @@
 
   - **(a)** a controlled dog area or open dog area under section 26ZS of the Conservation Act 1987; or
 
-  - **(b)** a national park constituted under the National Parks Act 1980.
+  - **(b)** a national park constituted under the National Parks Act 1980; or
+
+  - **(c)** Te Urewera, as defined by section 7 of the Te Urewera Act 2014.
 
 - **(4)** Bylaws authorised by this section shall be made in accordance with the Local Government Act 2002 and shall be deemed to have been made under that Act.
 
@@ -45,6 +47,8 @@
 ## History
 
 - Section 20(1): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 20(3)﻿(b): amended, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
+- Section 20(3)﻿(c): inserted, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
 - Section 20(4): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 20(5): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 20(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

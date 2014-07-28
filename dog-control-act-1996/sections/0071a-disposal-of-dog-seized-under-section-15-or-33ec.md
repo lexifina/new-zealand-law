@@ -1,6 +1,6 @@
 # Section 71A: Disposal of dog seized under section 15 or 33EC
 
-- **(1)** A territorial authority may sell, destroy, or otherwise dispose of a dog seized by a dog control officer or dog ranger under section 15(1)(c), in any manner it thinks fit,—
+- **(1)** A territorial authority may sell, destroy, or otherwise dispose of a dog seized by a dog control officer or dog ranger under section 15(1)﻿(c), in any manner it thinks fit,—
 
   - **(a)** if—
 
@@ -56,7 +56,7 @@
 
   - **(c)** if, despite making reasonable efforts, the territorial authority has not identified the owner of the dog and the dog has been in its custody for not less than 7 days.
 
-- **(3)** A notice under subsection (1)(b)(i) or subsection (2)(b)(i) must state that—
+- **(3)** A notice under subsection (1)﻿(b)﻿(i) or subsection (2)﻿(b)﻿(i) must state that—
 
   - **(a)** the owner's dog is in the custody of the territorial authority; and
 
@@ -68,13 +68,13 @@
 
   - **(b)** must apply the surplus in accordance with section 9.
 
-- **(5)** If the territorial authority has, under section 68(1)(b), set fees for the sustenance of impounded dogs, it may—
+- **(5)** If the territorial authority has, under section 68(1)﻿(b), set fees for the sustenance of impounded dogs, it may—
 
   - **(a)** apply those fees to the sustenance of a dog kept in custody under this section; and
 
   - **(b)** require the fees to be paid before the dog is returned under this section.
 
-- **(6)** Subsection (5) is subject to any order made by a court under section 71B(4)(b).
+- **(6)** Subsection (5) is subject to any order made by a court under section 71B(4)﻿(b).
 
 - **(7)** The disposal of a dog under this section does not cancel the liability of the former owner of the dog to pay any fees owing in relation to the dog under this Act.
 

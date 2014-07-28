@@ -2,7 +2,7 @@
 
 - **(1)** Except as provided in subsections (2) and (3), every person who owns a dog shall make an application to the territorial authority in whose district the dog is ordinarily kept to register the dog not later than the first day of every registration year.
 
-- **(1A)** Every person who owns a dog classified as a working dog under paragraph (b)(ii) of the definition of working dog in section 2 must identify the dog accordingly in the application to register the dog.
+- **(1A)** Every person who owns a dog classified as a working dog under paragraph (b)﻿(ii) of the definition of working dog in section 2 must identify the dog accordingly in the application to register the dog.
 
 - **(2)** Where a dog is of the age of 3 months or less, the application to register the dog shall be made before the dog attains the age of 3 months.
 

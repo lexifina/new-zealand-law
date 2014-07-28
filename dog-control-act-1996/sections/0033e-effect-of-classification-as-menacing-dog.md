@@ -10,7 +10,7 @@
 
     - **(ii)** that for reasons that are specified in the certificate, the dog will not be in a fit condition to be neutered before a date specified in the certificate; and
 
-  - **(c)** must, if a certificate under paragraph (b)(ii) is produced to the territorial authority, produce to the territorial authority, within 1 month after the date specified in that certificate, a further certificate under paragraph (b)(i).
+  - **(c)** must, if a certificate under paragraph (b)﻿(ii) is produced to the territorial authority, produce to the territorial authority, within 1 month after the date specified in that certificate, a further certificate under paragraph (b)﻿(i).
 
 - **(2)**
 
@@ -18,12 +18,12 @@
 
 - **(4)**
 
-- **(5)** Subsection (1)(a) does not apply in respect of any dog or class of dog that the territorial authority considers need not be muzzled in any specified circumstances (for example, at a dog show).
+- **(5)** Subsection (1)﻿(a) does not apply in respect of any dog or class of dog that the territorial authority considers need not be muzzled in any specified circumstances (for example, at a dog show).
 
 ## History
 
 - Section 33E: inserted, on 1 December 2003, by section 21 of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 33E(1)(b): amended, on 28 June 2006, by section 29(4) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 33E(1)﻿(b): amended, on 28 June 2006, by section 29(4) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 33E(2): repealed, on 28 June 2006, by section 29(5) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 33E(3): repealed, on 28 June 2006, by section 29(5) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 33E(4): repealed, on 28 June 2006, by section 29(5) of the Dog Control Amendment Act 2006 (2006 No 23).

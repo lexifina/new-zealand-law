@@ -39,8 +39,8 @@
 ## History
 
 - Section 66(1): amended, on 1 December 2003, by section 41(1) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 66(2)(c): amended, on 28 June 2006, by section 29(9) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 66(2)﻿(c): amended, on 28 June 2006, by section 29(9) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 66(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 66(4)(b): amended, on 7 July 2004, by section 23 of the Dog Control Amendment Act 2004 (2004 No 61).
-- Section 66(4)(h): amended, on 1 December 2003, by section 41(2) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 66(4)﻿(b): amended, on 7 July 2004, by section 23 of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 66(4)﻿(h): amended, on 1 December 2003, by section 41(2) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 66(6): added, on 1 December 2003, by section 41(3) of the Dog Control Amendment Act 2003 (2003 No 119).

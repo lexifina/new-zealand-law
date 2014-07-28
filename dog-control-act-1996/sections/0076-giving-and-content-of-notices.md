@@ -18,7 +18,7 @@
 
     - **(ii)** the rights of objection (if any) to the matters referred to in the notice; and
 
-    - **(iii)** the name and address of the dog control officer or other officer of the territorial authority to whom inquires in respect of the notice may be made; and
+    - **(iii)** the name and address of the dog control officer or other officer of the territorial authority to whom inquiries in respect of the notice may be made; and
 
     - **(iv)** if entry on land or premises is intended, the statutory authority for the entry; and
 

@@ -10,7 +10,7 @@
 
 - **(2)** Where any dog is classified as a dangerous dog under subsection (1), the territorial authority shall immediately give notice in the prescribed form of that classification to the owner.
 
-- **(3)** Where any dog is classified as a dangerous dog under subsection (1)(b), the owner may, within 14 days of the receipt of notice of that classification under subsection (2), object to the classification in writing to the territorial authority, and shall be entitled to be heard in support of his or her objection.
+- **(3)** Where any dog is classified as a dangerous dog under subsection (1)﻿(b), the owner may, within 14 days of the receipt of notice of that classification under subsection (2), object to the classification in writing to the territorial authority, and shall be entitled to be heard in support of his or her objection.
 
 - **(4)** In considering any objection under this section, the territorial authority shall have regard to—
 

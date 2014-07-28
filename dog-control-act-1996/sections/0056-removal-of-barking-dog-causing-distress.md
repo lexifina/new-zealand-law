@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 56(3)(a): replaced, on 1 October 2012, by section 233(1) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 56(3)﻿(a): replaced, on 1 October 2012, by section 233(1) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 56(3A): inserted, on 1 October 2012, by section 233(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 56(5): inserted, on 1 October 2012, by section 233(3) of the Search and Surveillance Act 2012 (2012 No 24).

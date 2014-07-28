@@ -46,15 +46,15 @@
 
     - **(ii)** in regulations made under section 78.
 
-- **(6)** A territorial authority that complies with section 34(6) is not required to answer any request made under subsection (2)(c).
+- **(6)** A territorial authority that complies with section 34(6) is not required to answer any request made under subsection (2)﻿(c).
   Instead the request must be treated as a request made to the territorial authority referred to in section 35A(2).
 
 ## History
 
 - Section 35(2): amended, on 7 July 2004, by section 14(1) of the Dog Control Amendment Act 2004 (2004 No 61).
-- Section 35(2)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 35(2)(e): amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
-- Section 35(2)(f): amended, on 28 June 2006, by section 29(6) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 35(5)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 35(5)(a): amended, on 1 January 2000, pursuant to section 198 of the Animal Welfare Act 1999 (1999 No 142).
+- Section 35(2)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 35(2)﻿(e): amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
+- Section 35(2)﻿(f): amended, on 28 June 2006, by section 29(6) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 35(5)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 35(5)﻿(a): amended, on 1 January 2000, pursuant to section 198 of the Animal Welfare Act 1999 (1999 No 142).
 - Section 35(6): added, on 7 July 2004, by section 14(2) of the Dog Control Amendment Act 2004 (2004 No 61).

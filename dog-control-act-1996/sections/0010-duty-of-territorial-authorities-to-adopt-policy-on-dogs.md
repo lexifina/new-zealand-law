@@ -2,13 +2,13 @@
 
 - **(1)** Every territorial authority must adopt, in accordance with the special consultative procedure set out in section 83 of the Local Government Act 2002, a policy in respect of dogs in the district of the territorial authority.
 
-- **(2)** For the purposes of subsection (1), the territorial authority must, under section 83(1)(e) of the Local Government Act 2002, give notice of the draft policy to every person who is, according to its register, the owner of a dog.
+- **(2)** For the purposes of subsection (1), the territorial authority must, under section 83(1)﻿(e) of the Local Government Act 2002, give notice of the draft policy to every person who is, according to its register, the owner of a dog.
 
 - **(3)** Every policy adopted under this section—
 
   - **(a)** shall specify the nature and application of any bylaws made or to be made under section 20; and
 
-  - **(b)** shall identify any public places in which dogs are to be prohibited, either generally or at specified times, pursuant to a bylaw made under section 20(1)(a); and
+  - **(b)** shall identify any public places in which dogs are to be prohibited, either generally or at specified times, pursuant to a bylaw made under section 20(1)﻿(a); and
 
   - **(c)** shall identify—
 
@@ -16,13 +16,13 @@
 
     - **(ii)** any areas or parts of the district,—
 
-    in which dogs (other than working dogs) in public places are to be required by a bylaw made under section 20(1)(b) to be controlled on a leash; and
+    in which dogs (other than working dogs) in public places are to be required by a bylaw made under section 20(1)﻿(b) to be controlled on a leash; and
 
   - **(d)** shall identify those areas or parts of the district in respect of which no public places or areas are to be identified under paragraph (b) or paragraph (c); and
 
-  - **(e)** shall identify any places within areas or parts of the district specified in paragraph (c)(ii) of this subsection that are to be designated by a bylaw under section 20(1)(d) as dog exercise areas in which dogs may be exercised at large; and
+  - **(e)** shall identify any places within areas or parts of the district specified in paragraph (c)﻿(ii) of this subsection that are to be designated by a bylaw under section 20(1)﻿(d) as dog exercise areas in which dogs may be exercised at large; and
 
-  - **(ea)** must state whether dogs classified by the territorial authority as menacing dogs under section 33A or 33C are required to be neutered under section 33E(1)(b) and,—
+  - **(ea)** must state whether dogs classified by the territorial authority as menacing dogs under section 33A or 33C are required to be neutered under section 33E(1)﻿(b) and,—
 
     - **(i)** if so, whether the requirement applies to all such dogs; and
 
@@ -64,7 +64,9 @@
 
     - **(i)** a controlled dog area or open dog area under section 26ZS of the Conservation Act 1987; or
 
-    - **(ii)** a national park constituted under the National Parks Act 1980; and
+    - **(ii)** a national park constituted under the National Parks Act 1980; or
+
+    - **(iii)** Te Urewera, as defined in section 7 of the Te Urewera Act 2014; and
 
   - **(b)** may contain such other information and advice in relation to dogs as the territorial authority thinks fit.
 
@@ -89,10 +91,12 @@
 - Section 10(1): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 10(2): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 10(2): amended, on 28 June 2006, by section 29(1) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 10(3)(ea): inserted, on 28 June 2006, by section 5(1) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 10(3)(eb): inserted, on 28 June 2006, by section 5(1) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 10(3)﻿(ea): inserted, on 28 June 2006, by section 5(1) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 10(3)﻿(eb): inserted, on 28 June 2006, by section 5(1) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 10(4): substituted, on 1 December 2003, by section 5(1) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 10(5)﻿(a)﻿(ii): amended, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
+- Section 10(5)﻿(a)﻿(iii): inserted, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
 - Section 10(6): substituted, on 1 December 2003, by section 5(2) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 10(6)(a): amended, on 28 June 2006, by section 29(2) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 10(6)﻿(a): amended, on 28 June 2006, by section 29(2) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 10(8A): inserted, on 1 December 2003, by section 5(3) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 10(10): added, on 28 June 2006, by section 5(3) of the Dog Control Amendment Act 2006 (2006 No 23).

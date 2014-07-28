@@ -14,7 +14,7 @@
 
   - **(b)** the territorial authority will instead classify the person as a probationary owner under section 21.
 
-- **(2)** For the purposes of subsection (1)(a), a person must be treated as having committed an infringement offence if—
+- **(2)** For the purposes of subsection (1)﻿(a), a person must be treated as having committed an infringement offence if—
 
   - **(a)** that person has been ordered to pay a fine and costs under section 375 of the Criminal Procedure Act 2011, or is deemed to have been so ordered under section 21(5) of the Summary Proceedings Act 1957; or
 
@@ -29,4 +29,4 @@
 - Section 25: substituted, on 1 December 2003, by section 14 of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 25(1): amended, on 7 July 2004, by section 7(1) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 25(1A): inserted, on 7 July 2004, by section 7(2) of the Dog Control Amendment Act 2004 (2004 No 61).
-- Section 25(2)(a): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 25(2)﻿(a): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

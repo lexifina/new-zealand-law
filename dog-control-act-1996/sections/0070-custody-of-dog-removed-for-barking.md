@@ -14,7 +14,7 @@
 
   - **(b)** that the owner has made arrangements for the dog to be kept on a property other than the property from which it was removed.
 
-- **(6)** Where the territorial authority has, under section 68(1)(b), set fees for the sustenance of impounded dogs, the territorial authority may apply those fees to the sustenance of any dog kept in custody under this section and may require the payment of those fees before any dog is returned under subsection (3) or subsection (5) or, unless the District Court orders otherwise, subsection (4).
+- **(6)** Where the territorial authority has, under section 68(1)﻿(b), set fees for the sustenance of impounded dogs, the territorial authority may apply those fees to the sustenance of any dog kept in custody under this section and may require the payment of those fees before any dog is returned under subsection (3) or subsection (5) or, unless the District Court orders otherwise, subsection (4).
 
 - **(7)** In any case where—
 

@@ -6,7 +6,7 @@
 
   - **(b)** any person appearing to be the occupier of any land or premises on which a dog for the time being is being kept.
 
-- **(1A)** If a person referred to in subsection (1)(a) or (b) claims not to be the owner of the dog, the person must state the name, address, and place of work of the owner of the dog (if known).
+- **(1A)** If a person referred to in subsection (1)﻿(a) or (b) claims not to be the owner of the dog, the person must state the name, address, and place of work of the owner of the dog (if known).
 
 - **(2)** Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who, without reasonable excuse, fails or refuses to comply with a lawful request under subsection (1), or wilfully provides false information in response to a request to provide the information.
 

@@ -8,13 +8,13 @@
 
   - **(c)** seize the dog and remove it from the land or premises.
 
-- **(2)** A dog may be seized and removed under subsection (1)(c) only if the dog control officer or dog ranger—
+- **(2)** A dog may be seized and removed under subsection (1)﻿(c) only if the dog control officer or dog ranger—
 
   - **(a)** is satisfied that the dog is without access to proper and sufficient food, water, or shelter; and
 
   - **(b)** has reasonable cause to suspect that (but for the food, water, or shelter supplied by the dog control officer or dog ranger) the dog will not be given access to proper and sufficient food, water, or shelter within the next 24 hours.
 
-- **(3)** If a dog is seized under subsection (1)(c), the dog control officer or dog ranger—
+- **(3)** If a dog is seized under subsection (1)﻿(c), the dog control officer or dog ranger—
 
   - **(a)** must give written notice in the prescribed form to the owner of the dog or, if the owner is not present, to the person for the time being appearing to be in charge of the land or premises; and
 
@@ -33,7 +33,7 @@
 ## History
 
 - Section 15: substituted, on 1 December 2003, by section 7 of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 15(3)(a): amended, on 7 July 2004, by section 3(1) of the Dog Control Amendment Act 2004 (2004 No 61).
-- Section 15(3)(b): substituted, on 28 June 2006, by section 8(1) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 15(3)﻿(a): amended, on 7 July 2004, by section 3(1) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 15(3)﻿(b): substituted, on 28 June 2006, by section 8(1) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 15(4): amended, on 7 July 2004, by section 3(2) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 15(6): repealed, on 28 June 2006, by section 8(2) of the Dog Control Amendment Act 2006 (2006 No 23).

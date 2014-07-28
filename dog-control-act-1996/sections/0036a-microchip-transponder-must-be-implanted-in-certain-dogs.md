@@ -10,7 +10,7 @@
 
 - **(2)** The owner of the dog must, for the purpose of providing permanent identification of the dog, arrange for the dog to be implanted with a functioning microchip transponder of the prescribed type and in the prescribed manner.
 
-- **(2A)** Subsection (2) does not apply to a dog as defined in paragraph (b)(ii) of the definition of working dog in section 2 registered as a working dog under section 46(1) and wearing a collar, label, or disc as provided in section 34(4)(b).
+- **(2A)** Subsection (2) does not apply to a dog as defined in paragraph (b)﻿(ii) of the definition of working dog in section 2 registered as a working dog under section 46(1) and wearing a collar, label, or disc as provided in section 34(4)﻿(b).
 
 - **(3)** Subsection (2) is complied with by the owner,—
 
@@ -26,9 +26,9 @@
 
       - **(B)** that, for the reasons that are specified in the certificate, the dog will not be in a fit condition to be implanted with a functioning microchip transponder of the prescribed type and in the prescribed location before a date specified in the certificate.
 
-- **(3A)** A certificate issued by a veterinarian under subsection (3)(b)(ii) must include the following information:
+- **(3A)** A certificate issued by a veterinarian under subsection (3)﻿(b)﻿(ii) must include the following information:
 
-  - **(a)** the unique identifier of the microchip transponder (if subsection (3)(b)(ii)(A) applies); and
+  - **(a)** the unique identifier of the microchip transponder (if subsection (3)﻿(b)﻿(ii)﻿(A) applies); and
 
   - **(b)** the name and sex of the dog; and
 
@@ -38,7 +38,7 @@
 
   - **(e)** the name, date of birth, and address of the owner of the dog.
 
-- **(4)** If a certificate under subsection (3)(b)(ii)(B) is produced to the territorial authority, the owner must produce to the territorial authority, within 1 month after the date specified in the certificate, a further certificate under subsection (3)(b)(ii).
+- **(4)** If a certificate under subsection (3)﻿(b)﻿(ii)﻿(B) is produced to the territorial authority, the owner must produce to the territorial authority, within 1 month after the date specified in the certificate, a further certificate under subsection (3)﻿(b)﻿(ii).
 
 - **(5)** The owner must comply with subsection (2)—
 
@@ -62,8 +62,8 @@
 - Section 36A(2A): inserted (with effect on 1 July 2006), on 28 June 2006, by section 17 of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 36A(3): substituted (with effect on 1 July 2006), on 7 July 2004, by section 17(1) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 36A(3A): inserted (with effect on 1 July 2006), on 7 July 2004, by section 17(1) of the Dog Control Amendment Act 2004 (2004 No 61).
-- Section 36A(4): amended (with effect on 1 July 2006), on 28 June 2006, by section 18(1)(a) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 36A(4): amended (with effect on 1 July 2006), on 28 June 2006, by section 18(1)(b) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 36A(4): amended (with effect on 1 July 2006), on 28 June 2006, by section 18(1)﻿(a) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 36A(4): amended (with effect on 1 July 2006), on 28 June 2006, by section 18(1)﻿(b) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 36A(5): substituted (with effect on 1 July 2006), on 7 July 2004, by section 17(2) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 36A(5A): inserted (with effect on 1 July 2006), on 7 July 2004, by section 17(2) of the Dog Control Amendment Act 2004 (2004 No 61).
 - Section 36A(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

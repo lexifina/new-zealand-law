@@ -22,9 +22,9 @@
 
 - **(4)** However,—
 
-  - **(a)** a person to whom subsection (3)(a) applies must not dispose of a dog other than in accordance with section 69A; and
+  - **(a)** a person to whom subsection (3)﻿(a) applies must not dispose of a dog other than in accordance with section 69A; and
 
-  - **(b)** a person to whom subsection (3)(b) or subsection (3)(c) applies must not dispose of a dog (other than by destroying it), unless the dog is first registered under this Act.
+  - **(b)** a person to whom subsection (3)﻿(b) or subsection (3)﻿(c) applies must not dispose of a dog (other than by destroying it), unless the dog is first registered under this Act.
 
 ## History
 

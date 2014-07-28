@@ -18,7 +18,7 @@
 
 - **(7)** Every person commits an offence and is liable on conviction to a fine not exceeding $1,500 who, having been served with a notice under this section,—
 
-  - **(a)** fails or neglects to comply with that notice (not being a notice that as been suspended under subsection (6)) within 7 days of its receipt by that person:
+  - **(a)** fails or neglects to comply with that notice (not being a notice that has been suspended under subsection (6)) within 7 days of its receipt by that person:
 
   - **(b)** fails or neglects to comply with any notice as modified or confirmed by a territorial authority under subsection (3) within the time specified by the territorial authority.
 

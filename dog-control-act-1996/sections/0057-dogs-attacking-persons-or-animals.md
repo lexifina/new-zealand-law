@@ -48,7 +48,7 @@
 
 - Section 57: substituted, on 1 December 2003, by section 35 of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 57(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 57(6)(b): amended, on 1 October 2012, by section 233(4) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 57(6)﻿(b): amended, on 1 October 2012, by section 233(4) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 57(6A): inserted, on 1 October 2012, by section 233(5) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 57(6B): inserted, on 1 October 2012, by section 233(5) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 57(7): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 57(7): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

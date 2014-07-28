@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 69(1): amended, on 28 June 2006, by section 29(10)(a) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 69(1): amended, on 28 June 2006, by section 29(10)(b) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 69(1): amended, on 28 June 2006, by section 29(10)﻿(a) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 69(1): amended, on 28 June 2006, by section 29(10)﻿(b) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 69(8): added, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).

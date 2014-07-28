@@ -50,7 +50,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** is a member of the parent or guardian's household living with and dependent on the parent or guardian;—
 
-but does not include any person who has seized or taken custody of the dog under this Act or the Animal Welfare Act 1999 or the National Parks Act 1980 or the Conservation Act 1987 or any order made under this Act or the Animal Welfare Act 1999
+but does not include any person who has seized or taken custody of the dog under this Act or the Animal Welfare Act 1999 or the National Parks Act 1980 or the Te Urewera Act 2014 or the Conservation Act 1987 or any order made under this Act or the Animal Welfare Act 1999
 
 **poultry** means any live bird (including a domestic fowl, a duck, a goose, a turkey, a guinea-fowl, a pheasant, an emu, an ostrich, a quail, or a pigeon) that is kept or raised for the purpose of sale or of producing eggs, hatching eggs, or poultry products or for the purpose of rearing on behalf of another person
 
@@ -78,7 +78,7 @@ but does not include any person who has seized or taken custody of the dog under
 
 - **(a)** means—
 
-  - **(i)** the Aviation Security Service established under section 72B(2)(ca) of the Civil Aviation Act 1990:
+  - **(i)** the Aviation Security Service established under section 72B(2)﻿(ca) of the Civil Aviation Act 1990:
 
   - **(ii)** the Department of Conservation:
 
@@ -96,7 +96,7 @@ but does not include any person who has seized or taken custody of the dog under
 
   - **(ix)** the New Zealand Police; and
 
-- **(b)** includes the Director of Civil Defence and Emergency Management
+- **(b)** includes the Director of Civil Defence Emergency Management
 
 **stock** means—
 
@@ -104,7 +104,7 @@ but does not include any person who has seized or taken custody of the dog under
 
 - **(b)** any deer, goat, tahr, rabbit, possum, or other animal that is kept within a fence or enclosure for domestic or farming purposes
 
-**territorial authority** has the same meaning as in the Local Government Act 2002; but, except for the purposes of section 7 of this Act, does not include any territorial authority that has united with any other territorial authority under clause 30(1)(b) of Schedule 7 of the Local Government Act 2002
+**territorial authority** has the same meaning as in the Local Government Act 2002; but, except for the purposes of section 7 of this Act, does not include any territorial authority that has united with any other territorial authority under clause 30(1)﻿(b) of Schedule 7 of the Local Government Act 2002
 
 **veterinarian** has the meaning given to it in section 4 of the Veterinarians Act 2005
 
@@ -126,11 +126,11 @@ but does not include any person who has seized or taken custody of the dog under
 
   - **(iva)** kept by the Department of Corrections or any officer or employee of that department solely or principally for the purposes of carrying out the functions, duties, and powers of that department; or
 
-  - **(ivb)** kept by the Aviation Security Service established under section 72B(2)(ca) of the Civil Aviation Act 1990, or any officer or employee of that service solely or principally for the purposes of carrying out the functions, duties, and powers of that service; or
+  - **(ivb)** kept by the Aviation Security Service established under section 72B(2)﻿(ca) of the Civil Aviation Act 1990, or any officer or employee of that service solely or principally for the purposes of carrying out the functions, duties, and powers of that service; or
 
   - **(ivc)** certified for use by the Director of Civil Defence Emergency Management for the purposes of carrying out the functions, duties, and powers conferred by the Civil Defence Emergency Management Act 2002; or
 
-  - **(v)** owned by a property guard as defined in section 9 of the Private Security Personnel and Private Investigators Act 2010 or a property guard employee as defined in section 17 of that Act, and kept solely or principally for the purpose of doing the things specified in section 9(1)(a) to (c) of that Act; or
+  - **(v)** owned by a property guard as defined in section 9 of the Private Security Personnel and Private Investigators Act 2010 or a property guard employee as defined in section 17 of that Act, and kept solely or principally for the purpose of doing the things specified in section 9(1)﻿(a) to (c) of that Act; or
 
   - **(vi)** declared by resolution of the territorial authority to be a working dog for the purposes of this Act, or any dog of a class so declared by the authority, being a dog owned by any class of persons specified in the resolution and kept solely or principally for the purposes specified in the resolution.
 
@@ -142,6 +142,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2 *guide dog*: repealed, on 28 June 2006, by section 4(1) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 *hearing ear dog*: repealed, on 28 June 2006, by section 4(1) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 *Minister*: inserted, on 1 December 2003, by section 3(1) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 *owner*: amended, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
 - Section 2 *owner*: amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
 - Section 2 *register*: inserted, on 28 June 2006, by section 4(2) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 *registration year*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
@@ -150,10 +151,10 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *veterinarian*: inserted, on 28 June 2006, by section 4(2) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 *working dog* paragraph (a): substituted, on 28 June 2006, by section 4(3) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 2 *working dog* paragraph (b)(i): amended, on 1 March 1998, pursuant to section 5(1)(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
-- Section 2 *working dog* paragraph (b)(i): amended, on 1 October 1996, pursuant to section 294(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2 *working dog* paragraph (b)(iv): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 2 *working dog* paragraph (b)(iva): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 2 *working dog* paragraph (b)(ivb): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 2 *working dog* paragraph (b)(ivc): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
-- Section 2 *working dog* paragraph (b)(v): substituted, on 1 April 2011, by section 121(1) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
+- Section 2 *working dog* paragraph (b)﻿(i): amended, on 1 March 1998, pursuant to section 5(1)﻿(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 2 *working dog* paragraph (b)﻿(i): amended, on 1 October 1996, pursuant to section 294(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2 *working dog* paragraph (b)﻿(iv): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 2 *working dog* paragraph (b)﻿(iva): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 *working dog* paragraph (b)﻿(ivb): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 *working dog* paragraph (b)﻿(ivc): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 *working dog* paragraph (b)﻿(v): substituted, on 1 April 2011, by section 121(1) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
