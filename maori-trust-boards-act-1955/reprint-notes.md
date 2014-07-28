@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tūhoe Claims Settlement Act 2014 (2014 No 50): section 107
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
 Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91): section 101
@@ -80,9 +82,5 @@ Social Security Act 1964 (1964 No 136): section 135(1)
 Maori Trust Boards Amendment Act 1962 (1962 No 47)
 
 Maori Purposes Act 1961 (1961 No 129): sections 19, 20(1)
-
-Maori Purposes Act 1959 (1959 No 90): section 34
-
-Maori Purposes Act 1958 (1958 No 41): section 9
 
 Maori Purposes Act 1957 (1957 No 81): section 14

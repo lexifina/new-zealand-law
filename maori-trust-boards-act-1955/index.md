@@ -46,7 +46,7 @@
 *Taranaki Maori Trust Board*
 
 - [Section 9: Taranaki Maori Trust Board](sections/0009-taranaki-maori-trust-board.md)
-- [Section 9A: Tuhoe-Waikaremoana Maori Trust Board constituted](sections/0009a-tuhoe-waikaremoana-maori-trust-board-constituted.md)
+- [Section 9A: Tuhoe-Waikaremoana Maori Trust Board constituted](sections/0009a-tuhoe-waikaremoana-maori-trust-board-constituted.md) *(repealed)*
 
 *Tuwharetoa Maori Trust Board*
 
