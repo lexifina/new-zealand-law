@@ -510,6 +510,8 @@ Te Reo Whakapuaki Irirangi (Māori Broadcasting Funding Agency)
 
 Te Taura Whiri I Te Reo Māori (Māori Language Commission)
 
+Te Urewera Board as defined in section 7 of the Te Urewera Act 2014
+
 Te Waka Toi
 
 Television New Zealand Limited
@@ -1059,6 +1061,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Te Taura Whiri I Te Reo Māori: inserted, on 20 June 1991, by section 2(6)(a) of the Maori Language Amendment Act 1991 (1991 No 40).
 
 > Schedule 1 Part 2 Te Taura Whiri I Te Reo Māori: amended, on 25 January 2005, by section 131(1) of the Crown Entities Act 2004 (2004 No 115).
+
+> Schedule 1 Part 2 Te Urewera Board: inserted, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
 
 > Schedule 1 Part 2 Te Waka Toi: inserted, on 1 July 1994, by section 34(1) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
 
