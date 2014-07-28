@@ -92,6 +92,8 @@ The New Zealand Police
 
 Tokelau Administration
 
+Te Urewera Board as defined in section 7 of the Te Urewera Act 2014
+
 Valuers Registration Board
 
 Waitangi National Trust Board
@@ -143,5 +145,7 @@ Winston Churchill Memorial Trust
 > Schedule 2 Survey Board of New Zealand: repealed, on 1 June 2002, by section 68(1) of the Cadastral Survey Act 2002 (2002 No 12).
 
 > Schedule 2 Treaty of Waitangi Fisheries Commission: repealed, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+
+> Schedule 2 Te Urewera Board: inserted, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
 
 > Schedule 2 West Coast Development Trust: inserted, on 21 March 2002, by clause 3 of the Public Audit (West Coast Development Trust) Order 2002 (SR 2002/17).

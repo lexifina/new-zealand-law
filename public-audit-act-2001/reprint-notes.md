@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Te Urewera Act 2014 (2014 No 51): section 138
+
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): section 27
