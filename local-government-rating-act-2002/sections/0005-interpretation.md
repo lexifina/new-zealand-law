@@ -34,7 +34,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** in relation to the first financial year to which a long-term plan relates, the funding impact statement included in the plan under clause 15 of Schedule 10 of the Local Government Act 2002; and
 
-- **(b)** in relation to any other year, means the funding impact statement included, under clause 20 of Schedule 10 of the Local Government Act 2002, in the annual plan adopted for that year under section 95 of that Act
+- **(b)** in relation to any other year, the funding impact statement included, under clause 20 of Schedule 10 of the Local Government Act 2002, in the annual plan adopted for that year under section 95 of that Act
 
 **general rate** means a rate set under section 13
 
@@ -110,6 +110,8 @@ In this Act, unless the context otherwise requires,—
 
 **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
 
+**Te Urewera Board** and **trustees** have the meanings given in section 7 of the Te Urewera Act 2014
+
 **uniform annual general charge** means a rate set under section 15.
 
 ## History
@@ -133,3 +135,4 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *special consultative procedure*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5 *structure*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 5 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5 *Te Urewera Board* and *trustees*: inserted, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).

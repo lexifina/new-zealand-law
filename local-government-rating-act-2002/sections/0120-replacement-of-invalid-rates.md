@@ -14,4 +14,4 @@
 
     - **(iii)** a relevant change in circumstances.
 
-- **(3)** A local authority must notify the Secretary of Local Government of a decision under subsection (2)(b) within 14 days after the decision is made.
+- **(3)** A local authority must notify the Secretary of Local Government of a decision under subsection (2)﻿(b) within 14 days after the decision is made.

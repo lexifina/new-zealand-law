@@ -18,9 +18,9 @@
 
   - **(h)** the relevant matters in Schedule 2 that are required to determine—
 
-    - **(i)** the category (if any) to which the rating unit belongs for the purposes of setting general rates differentially under section 13(2)(b):
+    - **(i)** the category (if any) to which the rating unit belongs for the purposes of setting general rates differentially under section 13(2)﻿(b):
 
-    - **(ii)** the category (if any) to which the unit belongs for the purposes of setting a targeted rate under section 16(3)(b) or (4)(b):
+    - **(ii)** the category (if any) to which the unit belongs for the purposes of setting a targeted rate under section 16(3)﻿(b) or (4)﻿(b):
 
   - **(i)** information on the factors used to calculate the amount of the liability of a rating unit in respect of each targeted rate:
 
@@ -66,5 +66,5 @@
 
 ## History
 
-- Section 45(1)(g): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 45(1)﻿(g): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 45(1A): inserted, on 28 June 2006, by section 9 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).

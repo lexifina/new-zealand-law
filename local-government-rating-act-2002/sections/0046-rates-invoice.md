@@ -38,4 +38,4 @@
 
   - **(b)** specify the rate covered by the invoice; and
 
-  - **(c)** if the invoice covers a rate set under section 43(1)(c), the invoice must specify the basis of that assessment and the period for which the assessment applies.
+  - **(c)** if the invoice covers a rate set under section 43(1)﻿(c), the invoice must specify the basis of that assessment and the period for which the assessment applies.

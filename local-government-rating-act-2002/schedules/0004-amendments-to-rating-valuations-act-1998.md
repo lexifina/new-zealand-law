@@ -98,7 +98,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Section 37(2)(b)
+### Section 37(2)﻿(b)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -126,6 +126,6 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Section 52(1)(f)
+### Section 52(1)﻿(f)
 
 *Amendment(s) incorporated in the Act(s).*

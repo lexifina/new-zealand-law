@@ -32,10 +32,10 @@
 
 - **(4)** For the purposes of subsection (2), it is sufficient evidence, unless the contrary is proved, that the person referred to in that subsection must be named in the rating information database and the district valuation roll if,—
 
-  - **(a)** in the case of a lease under subsection (2)(b)(iii)(A), the owner has provided a statutory declaration to the local authority that those provisions apply:
+  - **(a)** in the case of a lease under subsection (2)﻿(b)﻿(iii)﻿(A), the owner has provided a statutory declaration to the local authority that those provisions apply:
 
-  - **(b)** in the case of a lease under subsection (2)(b)(iii)(B), the owner has provided a certified copy of the certificate of title in relation to the unit that shows the lease has been registered.
+  - **(b)** in the case of a lease under subsection (2)﻿(b)﻿(iii)﻿(B), the owner has provided a certified copy of the certificate of title in relation to the unit that shows the lease has been registered.
 
-- **(5)** For the purposes of subsection (2)(b)(ii), a lease must be treated as remaining in force if the lessee has exercised a right to renew the lease on the same terms and conditions.
+- **(5)** For the purposes of subsection (2)﻿(b)﻿(ii), a lease must be treated as remaining in force if the lessee has exercised a right to renew the lease on the same terms and conditions.
 
 - **(6)** In this section, **lessee** includes a person to whom the lessee transfers or assigns the lessee’s interest in the lease.

@@ -1,6 +1,6 @@
 # Section 14: Categories of rateable land for setting general rate differentially
 
-For the purposes of section 13(2)(b), categories of rateable land are categories that—
+For the purposes of section 13(2)﻿(b), categories of rateable land are categories that—
 
 - **(a)** are identified in the local authority’s funding impact statement as categories for setting the general rate differentially; and
 

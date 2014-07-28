@@ -10,7 +10,7 @@
 
     - **(ii)** consequentially altered the information in relation to the rating unit in its rating information database for that year; and
 
-  - **(c)** the alteration in the database gives rise to a difference between the amount of rates that was originally assessed and the amount that would have been payable for that year if the information entered in the database had been the information referred to in paragraph (b)(ii).
+  - **(c)** the alteration in the database gives rise to a difference between the amount of rates that was originally assessed and the amount that would have been payable for that year if the information entered in the database had been the information referred to in paragraph (b)﻿(ii).
 
 - **(2)** An amended assessment must be issued—
 

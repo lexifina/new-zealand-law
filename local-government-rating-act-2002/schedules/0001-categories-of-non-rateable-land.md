@@ -98,9 +98,9 @@ Land owned or used by, and for the purposes of,—
 
 - **(c)** an institution under section 159(1) of the Education Act 1989.
 
-> Schedule 1 Part 1 clause 6(b)(iv): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+> Schedule 1 Part 1 clause 6(b)﻿(iv): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
 
-> Schedule 1 Part 1 clause 6(b)(vi): inserted, on 13 June 2013, by section 47 of the Education Amendment Act 2013 (2013 No 34).
+> Schedule 1 Part 1 clause 6(b)﻿(vi): inserted, on 13 June 2013, by section 47 of the Education Amendment Act 2013 (2013 No 34).
 
 ## *7*
 
@@ -208,9 +208,15 @@ Structures that are—
 
 - **(a)** fixed to, or under, or over any part of the common marine and coastal area; and
 
-- **(b)** owned, or deemed to be owned, by the Crown under section 18 or 19 of the Marine and Coastal Area (Takutai Moana) Act 2011.
+- **(b)** owned, or deemed to be owned, by the Crown under section 18 or 19 of the Marine and Coastal Area (Takutai Moana) Act 2011; or
+
+- **(c)** owned by the Crown, Te Urewera Board, or the trustees of Tūhoe Te Uru Taumatua under the Te Urewera Act 2014, but subject to note 2.
 
 > Schedule 1 Part 1 clause 25: added, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+> Schedule 1 Part 1 clause 25(b): amended, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
+
+> Schedule 1 Part 1 clause 25(c): inserted, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
 
 ### Notes:
 

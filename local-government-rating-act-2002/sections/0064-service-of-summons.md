@@ -14,7 +14,7 @@
 
   - **(b)** under the designation of the ratepayer of the land.
 
-- **(4)** Subsection (3)(b) does not apply unless the court is satisfied that—
+- **(4)** Subsection (3)﻿(b) does not apply unless the court is satisfied that—
 
   - **(a)** the ratepayer is unknown, absent, or cannot be found after due inquiry; and
 

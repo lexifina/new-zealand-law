@@ -14,7 +14,7 @@
 
   - **(b)** the local authority has given at least 14 days’ public notice of its intention to set the rate.
 
-- **(4)** Notice under subsection (3)(b) must include—
+- **(4)** Notice under subsection (3)﻿(b) must include—
 
   - **(a)** the information in relation to the rate that would otherwise have been required to be included in the local authority’s funding impact statement; and
 
@@ -24,10 +24,10 @@
 
 ## History
 
-- Section 23(2)(b): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 23(2)(b): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 23(2)﻿(b): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 23(2)﻿(b): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 23(3): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 23(3): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 23(3)(a): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 23(3)﻿(a): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 23(4): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 23(4)(b): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 23(4)﻿(b): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).

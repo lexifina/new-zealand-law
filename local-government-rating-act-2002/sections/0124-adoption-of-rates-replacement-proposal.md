@@ -6,7 +6,7 @@
 
   - **(b)** the rates to be replaced cease to have effect.
 
-- **(2)** Subsection (1)(b) does not affect—
+- **(2)** Subsection (1)﻿(b) does not affect—
 
   - **(a)** the lawfulness of the actions of the local authority in assessing rates before the adoption of the rates replacement proposal; or
 

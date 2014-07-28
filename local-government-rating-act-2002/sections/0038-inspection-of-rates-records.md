@@ -24,11 +24,11 @@
 
 - **(3)** For the purposes of this section, a local authority may request from a person, by any reasonable means that the local authority considers appropriate, confirmation that he or she—
 
-  - **(a)** falls within the class of people described in subsection (1)(d)(i); and
+  - **(a)** falls within the class of people described in subsection (1)﻿(d)﻿(i); and
 
-  - **(b)** reasonably requires the information in the rates record for the purposes of subsection (1)(d)(ii).
+  - **(b)** reasonably requires the information in the rates record for the purposes of subsection (1)﻿(d)﻿(ii).
 
 ## History
 
-- Section 38(1)(d): substituted, on 7 July 2004, by section 5(1) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 38(1)﻿(d): substituted, on 7 July 2004, by section 5(1) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
 - Section 38(3): added, on 7 July 2004, by section 5(2) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).

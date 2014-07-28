@@ -12,7 +12,7 @@
 
   - **(b)** if the liability from the lump sum contributions increases, deliver an invoice to the ratepayer for each rating unit in respect of which a contribution was made.
 
-- **(5)** Any invoice to which subsection (4)(b) applies must specify a due date for payment that is not less than 1 month after the date on which the invoice is delivered.
+- **(5)** Any invoice to which subsection (4)﻿(b) applies must specify a due date for payment that is not less than 1 month after the date on which the invoice is delivered.
 
 ## History
 

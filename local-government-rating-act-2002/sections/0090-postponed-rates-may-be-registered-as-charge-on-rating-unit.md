@@ -30,7 +30,7 @@
 
   - **(b)** identify the notice of charge to which it relates.
 
-- **(6)** For the purposes of subsection (3)(b)(ii), the land comprising a rating unit is sufficiently identified—
+- **(6)** For the purposes of subsection (3)﻿(b)﻿(ii), the land comprising a rating unit is sufficiently identified—
 
   - **(a)** in the case of land for which there is a certificate of title (as defined in section 5A of the Rating Valuations Act 1998) or an instrument (as defined in section 5C(7) of the Rating Valuations Act 1998), by reference to the certificate of title or instrument; and
 

@@ -10,13 +10,13 @@
 
   - **(c)** may be made only after a report that complies with section 26.
 
-- **(3)** Before making a recommendation under subsection (2)(b), the Minister must consult—
+- **(3)** Before making a recommendation under subsection (2)﻿(b), the Minister must consult—
 
   - **(a)** New Zealand Local Government Association Incorporated; and
 
   - **(b)** any other organisations that the Minister considers have a particular interest in the regulations.
 
-- **(4)** In this section and section 26 (except paragraph (c)(i)), **Minister** means the Minister responsible for the administration of this Act.
+- **(4)** In this section and section 26 (except paragraph (c)﻿(i)), **Minister** means the Minister responsible for the administration of this Act.
 
 ## History
 

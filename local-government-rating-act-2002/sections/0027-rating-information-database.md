@@ -18,9 +18,9 @@
 
   - **(b)** all information that relates to the unit that is required to—
 
-    - **(i)** determine the category (if any) to which the unit belongs for setting a general rate in accordance with section 13(2)(b); or
+    - **(i)** determine the category (if any) to which the unit belongs for setting a general rate in accordance with section 13(2)﻿(b); or
 
-    - **(ii)** determine the category (if any) to which the unit belongs for setting a targeted rate in accordance with section 16(3)(b) or (4)(b); or
+    - **(ii)** determine the category (if any) to which the unit belongs for setting a targeted rate in accordance with section 16(3)﻿(b) or (4)﻿(b); or
 
     - **(iii)** calculate the amount of liability for a targeted rate under section 18; and
 
@@ -28,7 +28,7 @@
 
 - **(5)** The information in subsection (4) may be recorded separately for different parts of a rating unit if separate records are necessary because of different rating treatment of each part resulting from:
 
-  - **(a)** the inclusion of different parts in different categories under subsection (4)(b)(i) or (ii):
+  - **(a)** the inclusion of different parts in different categories under subsection (4)﻿(b)﻿(i) or (ii):
 
   - **(b)** the application of Part 1 or Part 2 of Schedule 1 to one or more parts of the rating unit:
 
@@ -50,5 +50,5 @@
 
 ## History
 
-- Section 27(4)(b)(iii): amended, on 28 June 2006, by section 5 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
-- Section 27(4)(c): added, on 28 June 2006, by section 5 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 27(4)﻿(b)﻿(iii): amended, on 28 June 2006, by section 5 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 27(4)﻿(c): added, on 28 June 2006, by section 5 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).

@@ -23,4 +23,4 @@ A report complies with this section if—
 ## History
 
 - Section 26(b): amended, on 22 October 2003, by section 4(1) of the Local Government (Rating) Amendment Act 2003 (2003 No 83).
-- Section 26(c)(i): amended, on 22 October 2003, by section 4(2) of the Local Government (Rating) Amendment Act 2003 (2003 No 83).
+- Section 26(c)﻿(i): amended, on 22 October 2003, by section 4(2) of the Local Government (Rating) Amendment Act 2003 (2003 No 83).

@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 132(1)(a): amended, on 7 July 2004, by section 9 of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 132(1)﻿(a): amended, on 7 July 2004, by section 9 of the Local Government (Rating) Amendment Act 2004 (2004 No 66).

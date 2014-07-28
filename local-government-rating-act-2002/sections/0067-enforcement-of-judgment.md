@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 67(2)(a): amended, on 7 July 2004, by section 6 of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 67(2)﻿(a): amended, on 7 July 2004, by section 6 of the Local Government (Rating) Amendment Act 2004 (2004 No 66).

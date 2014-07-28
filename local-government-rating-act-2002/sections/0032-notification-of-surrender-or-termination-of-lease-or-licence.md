@@ -1,6 +1,6 @@
 # Section 32: Notification of surrender or termination of lease or licence
 
-- **(1)** The owner of a rating unit who has made a statutory declaration under section 11(4)(a), or provided a certified copy of the certificate of title under section 11(4)(b) must notify the local authority if—
+- **(1)** The owner of a rating unit who has made a statutory declaration under section 11(4)﻿(a), or provided a certified copy of the certificate of title under section 11(4)﻿(b) must notify the local authority if—
 
   - **(a)** the lease or licence in relation to which the declaration has been made, or certificate of title applies, has been surrendered or terminated; or
 

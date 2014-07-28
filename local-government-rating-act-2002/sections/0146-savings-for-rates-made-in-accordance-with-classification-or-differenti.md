@@ -8,9 +8,9 @@
 
 - **(2)** A local authority may set and assess a targeted rate for the purposes for which a rate described in subsection (1) is made, but the application of this Act to the targeted rate is modified as follows:
 
-  - **(a)** if subsection (1)(a) applies, as if each classification under the list were a category under section 17; or
+  - **(a)** if subsection (1)﻿(a) applies, as if each classification under the list were a category under section 17; or
 
-  - **(b)** if subsection (1)(b) applies, as if each type or group of property identified in the special order were a category under section 17.
+  - **(b)** if subsection (1)﻿(b) applies, as if each type or group of property identified in the special order were a category under section 17.
 
 - **(3)** A local authority must not, in any financial year, set and assess both—
 
