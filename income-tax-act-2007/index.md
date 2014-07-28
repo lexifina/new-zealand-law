@@ -609,6 +609,7 @@
 - [Section CW 38: Public authorities](sections/cw-0038-public-authorities.md)
 - [Section CW 39: Local authorities](sections/cw-0039-local-authorities.md)
 - [Section CW 40: Local and regional promotion bodies](sections/cw-0040-local-and-regional-promotion-bodies.md)
+- [Section CW 40B: Te Urewera Board](sections/cw-0040b-te-urewera-board.md)
 - [Section CW 41: Charities: non-business income](sections/cw-0041-charities-non-business-income.md)
 - [Section CW 42: Charities: business income](sections/cw-0042-charities-business-income.md)
 - [Section CW 42B: Community housing trusts and companies](sections/cw-0042b-community-housing-trusts-and-companies.md)

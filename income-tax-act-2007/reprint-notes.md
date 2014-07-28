@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Te Urewera Act 2014 (2014 No 51): section 40(6)
+
 Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39):
 Part 2
 
