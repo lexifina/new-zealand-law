@@ -81,3 +81,4 @@
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
 - [Schedule 3: Map to indicate Hauraki Gulf](schedules/0003-map-to-indicate-hauraki-gulf.md)
 - [Schedule 4: Description of HMNZS Tamaki Reserve](schedules/0004-description-of-hmnzs-tamaki-reserve.md)
+- [Schedule 5: Land included in Park to give effect to legislation settling historical Treaty of Waitangi claims](schedules/0005-land-included-in-park-to-give-effect-to-legislation-settling-historica.md)
