@@ -68,14 +68,31 @@
 
     - **(xv)** Wai 1825—Deborah Kapa and the descendants of Hetaraka Takapuna claim; and
 
-    - **(xvi)** Wai 2181—Ngā Uri o Maki-nui claim.
+    - **(xvi)** Wai 2181—Ngā Uri o Maki-nui claim; and
+
+  - **(c)** every claim to the following, to the extent that the claim relates to Ngāti Whātua o Kaipara or a representative entity and subsection (2) applies to the claim:
+
+    - **(i)** the maunga as defined in section 10 of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014; and
+
+    - **(ii)** the motu as defined in section 11(1) of that Act; and
+
+    - **(iii)** the Rangitoto Island properties as defined in section 8(1) of that Act; and
+
+    - **(iv)** Māngere Mountain as defined in section 8(1) of that Act; and
+
+    - **(v)** the Maungakiekie / One Tree Hill northern land as defined in section 8(1) of that Act.
 
 - **(4)** However, the historical claims do not include—
 
   - **(a)** any of the Te Uri o Hau historical claims, being claims settled by the Te Uri o Hau deed of settlement and the Te Uri o Hau Claims Settlement Act 2002; or
 
-  - **(b)** a claim that a member of Ngāti Whātua o Kaipara, or a whānau, hapū, or group referred to in section 12(1)(c), had or may have that is founded on a right arising by virtue of being descended from an ancestor who is not referred to in section 12(1)(a); or
+  - **(b)** a claim that a member of Ngāti Whātua o Kaipara, or a whānau, hapū, or group referred to in section 12(1)﻿(c), had or may have that is founded on a right arising by virtue of being descended from an ancestor who is not referred to in section 12(1)﻿(a); or
 
   - **(c)** a claim that a representative entity may have to the extent that the claim is, or is based on, a claim referred to in paragraph (a) or (b).
 
 - **(5)** A claim may be a historical claim whether or not the claim has arisen or been considered, researched, registered, notified, or made on or before the settlement date.
+
+## History
+
+- Section 13(3)﻿(b)﻿(xvi): amended, on 1 August 2014, by section 166(2) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+- Section 13(3)﻿(c): inserted, on 1 August 2014, by section 166(3) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).

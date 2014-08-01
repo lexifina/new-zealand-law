@@ -14,13 +14,13 @@
 
   - **(c)** that identifies the computer register that contains the land.
 
-- **(3)** A notice given under subsection (1)(a) must—
+- **(3)** A notice given under subsection (1)﻿(a) must—
 
   - **(a)** be given as early as practicable before the transfer or vesting; and
 
   - **(b)** specify the details of the transfer or vesting of the land that will result in the land ceasing to be RFR land.
 
-- **(4)** A notice given under subsection (1)(b) must—
+- **(4)** A notice given under subsection (1)﻿(b) must—
 
   - **(a)** be given as early as practicable after the land ceases to be RFR land; and
 

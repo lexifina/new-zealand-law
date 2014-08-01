@@ -1,6 +1,6 @@
 # Section 99: Restrictions on disposal of RFR land
 
-- **(1)** An RFR landowner must not dispose of RFR land to a person other than to the trustees or a governance entity referred to in subsection (3)(b) or (4)(b) (or the RFR land nominee of a governance entity) unless the land is disposed of—
+- **(1)** An RFR landowner must not dispose of RFR land to a person other than to the trustees or a governance entity referred to in subsection (3)﻿(b) or (4)﻿(b) (or the RFR land nominee of a governance entity) unless the land is disposed of—
 
   - **(a)** under any of sections 105 to 115; or
 
@@ -28,7 +28,7 @@
 
   - **(b)** has occurred at the date of the offer, to the trustees and the Marutūāhu governance entity.
 
-- **(5)** In every case where notice has been given under subsection (2)(a), (3), or (4), the offer must—
+- **(5)** In every case where notice has been given under subsection (2)﻿(a), (3), or (4), the offer must—
 
   - **(a)** have been made in accordance with section 100; and
 

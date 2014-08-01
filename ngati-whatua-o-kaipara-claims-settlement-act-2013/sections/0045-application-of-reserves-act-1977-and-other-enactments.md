@@ -12,7 +12,7 @@
 
 - **(3)** Subsection (1) does not prevent a change being made, in accordance with the Reserves Act 1977, to the classification of the Parakai Recreation Reserve.
 
-- **(4)** Subsection (2)(a) and (b) does not limit any Act other than the Reserves Act 1977.
+- **(4)** Subsection (2)﻿(a) and (b) does not limit any Act other than the Reserves Act 1977.
 
 - **(5)** The vesting of an undivided half share of the fee simple estate in the Parakai Recreation Reserve by section 43(2) does not—
 

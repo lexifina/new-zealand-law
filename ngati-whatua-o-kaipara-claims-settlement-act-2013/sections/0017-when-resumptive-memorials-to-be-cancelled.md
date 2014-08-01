@@ -8,9 +8,9 @@
 
 - **(2)** The chief executive of LINZ must issue the certificate as soon as is reasonably practicable—
 
-  - **(a)** after the settlement date for a class of property referred to in section 16(1)(a) to (c); and
+  - **(a)** after the settlement date for a class of property referred to in section 16(1)﻿(a) to (c); and
 
-  - **(b)** after the actual date of settlement of the property for a property referred to in section 16(1)(d) to (f).
+  - **(b)** after the actual date of settlement of the property for a property referred to in section 16(1)﻿(d) to (f).
 
 - **(3)** Each certificate must state that it is issued under this section.
 

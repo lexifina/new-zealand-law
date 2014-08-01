@@ -14,7 +14,7 @@
 
     - **(i)** a governance entity or its nominee (for example, under section 104); or
 
-    - **(ii)** any other person (including the Crown or a Crown body) under section 99(1)(c); or
+    - **(ii)** any other person (including the Crown or a Crown body) under section 99(1)﻿(c); or
 
   - **(b)** the fee simple estate in the land is transferred from the RFR landowner to, or vests in, a person other than the Crown or a Crown body—
 

@@ -62,7 +62,7 @@ In this subpart and Schedule 4, unless the context otherwise requires,—
 
 **Marutūāhu settlement legislation** means legislation that settles the historical claims of Marutūāhu
 
-**non-exclusive RFR land** has the meaning given in section 97(2)
+**non-exclusive RFR land** has the meaning given in section 97(1)
 
 **notice** means a notice given in writing under this subpart
 

@@ -1,6 +1,6 @@
 # Section 48: Transfer to other trustees
 
-- **(1)** Despite section 45(2)(c) (which prohibits transfer of the Parakai Recreation Reserve), the trustees may transfer their undivided one half share in the fee simple estate in the reserve to—
+- **(1)** Despite section 45(2)﻿(c) (which prohibits transfer of the Parakai Recreation Reserve), the trustees may transfer their undivided one half share in the fee simple estate in the reserve to—
 
   - **(a)** transferees who are trustees after—
 

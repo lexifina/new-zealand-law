@@ -86,7 +86,7 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** has the meaning given in section 5(1) of the Local Government Act 2002
 
-**member of Ngāti Whātua o Kaipara** means every individual referred to in section 12(1)(a)
+**member of Ngāti Whātua o Kaipara** means every individual referred to in section 12(1)﻿(a)
 
 **Ngā Maunga Whakahii o Kaipara Development Trust** means the trust of that name established for the benefit of Ngāti Whātua o Kaipara by the Ngā Maunga Whakahii o Kaipara Development trust deed dated 4 April 2011
 
@@ -114,9 +114,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** any person (including any trustee) acting for, or on behalf of,—
 
-  - **(i)** the collective group referred to in section 12(1)(a); or
+  - **(i)** the collective group referred to in section 12(1)﻿(a); or
 
-  - **(ii)** 1 or more of the whānau, hapū, or groups that together form the collective group referred to in section 12(1)(a); or
+  - **(ii)** 1 or more of the whānau, hapū, or groups that together form the collective group referred to in section 12(1)﻿(a); or
 
   - **(iii)** 1 or more members of Ngāti Whātua o Kaipara
 

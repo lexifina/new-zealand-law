@@ -10,4 +10,4 @@
 
   - **(b)** do not apply to a document entered into to give effect to the deed of settlement if the application of that rule or the provisions of that Act would otherwise make the document, or a right conferred by the document, invalid or ineffective.
 
-- **(2)** However, if either or both of the trusts named in subsection (1)(a) are, or become, a charitable trust, the application (if any) of the rule against perpetuities or any provision of the Perpetuities Act 1964 to that trust must be determined under the general law.
+- **(2)** However, if either or both of the trusts named in subsection (1)﻿(a) are, or become, a charitable trust, the application (if any) of the rule against perpetuities or any provision of the Perpetuities Act 1964 to that trust must be determined under the general law.

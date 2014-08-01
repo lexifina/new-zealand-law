@@ -35,7 +35,8 @@
 
 *Historical claims settled and jurisdiction of courts, etc, removed*
 
-- [Section 14: Settlement of historical claims final](sections/0014-settlement-of-historical-claims-final.md)
+- [Section 14: Settlement of section 13(2), (3)﻿(a), and (3)﻿(b) historical claims final](sections/0014-settlement-of-section-13-2-3-a-and-3-b-historical-claims-final.md)
+- [Section 14A: Settlement of section 13(3)﻿(c) historical claims](sections/0014a-settlement-of-section-13-3-c-historical-claims.md)
 
 *Amendment to Treaty of Waitangi Act 1975*
 

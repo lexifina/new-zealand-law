@@ -6,7 +6,7 @@
 
   - **(b)** the processes described in clause 17.4 of the Crown forestry licence (which relates to licence-splitting processes) have been completed.
 
-- **(2)** To the extent that the Crown has not completed the processes referred to in subsection (1)(b) before the ownership transfer date, it must continue those processes—
+- **(2)** To the extent that the Crown has not completed the processes referred to in subsection (1)﻿(b) before the ownership transfer date, it must continue those processes—
 
   - **(a)** on and after the ownership transfer date; and
 

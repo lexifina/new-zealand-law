@@ -1,6 +1,6 @@
 # Section 123: Removal of notations when land to be transferred or vested
 
-- **(1)** The chief executive of LINZ must, before registration of the transfer or vesting of land described in a notice given under section 120(1)(a), issue to the Registrar-General a certificate that—
+- **(1)** The chief executive of LINZ must, before registration of the transfer or vesting of land described in a notice given under section 120(1)﻿(a), issue to the Registrar-General a certificate that—
 
   - **(a)** specifies the legal description of the land; and
 
@@ -10,7 +10,7 @@
 
   - **(d)** states that it is issued under this section.
 
-- **(2)** The chief executive of LINZ must, as soon as is reasonably practicable after receiving a notice given under section 120(1)(b), issue to the Registrar-General a certificate that—
+- **(2)** The chief executive of LINZ must, as soon as is reasonably practicable after receiving a notice given under section 120(1)﻿(b), issue to the Registrar-General a certificate that—
 
   - **(a)** specifies the legal description of the land described in the notice; and
 

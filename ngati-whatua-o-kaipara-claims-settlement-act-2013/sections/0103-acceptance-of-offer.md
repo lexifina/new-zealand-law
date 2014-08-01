@@ -1,8 +1,8 @@
 # Section 103: Acceptance of offer
 
-- **(1)** The trustees may, by notice (the **acceptance notice**) to the RFR landowner that made the offer, accept an offer given by notice under section 99(2)(a), (3)(a), or (4)(a).
+- **(1)** The trustees may, by notice (the **acceptance notice**) to the RFR landowner that made the offer, accept an offer given by notice under section 99(2)﻿(a), (3)﻿(a), or (4)﻿(a).
 
-- **(2)** However, an acceptance notice may be given by only 1 of the governance entities to which the offer was made under section 99(3)(b) or (4)(b).
+- **(2)** However, an acceptance notice may be given by only 1 of the governance entities to which the offer was made under section 99(3)﻿(b) or (4)﻿(b).
 
 - **(3)** If the RFR landowner receives acceptance notices before the expiry date from both governance entities to which the offer was made, the RFR landowner must, not later than 10 working days after receiving the notices, give notice to both governance entities, advising that—
 

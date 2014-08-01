@@ -1,4 +1,6 @@
-# Section 14: Settlement of historical claims final
+# Section 14: Settlement of section 13(2), (3)﻿(a), and (3)﻿(b) historical claims final
+
+- **(1AA)** In this section, **historical claims** means the claims described in section 13(2), (3)﻿(a), and (3)﻿(b).
 
 - **(1)** The historical claims are settled.
 
@@ -17,3 +19,8 @@
   - **(d)** the redress provided under the deed of settlement or this Act.
 
 - **(5)** Subsection (4) does not exclude the jurisdiction of a court, tribunal, or other judicial body in respect of the interpretation or implementation of the deed of settlement or this Act.
+
+## History
+
+- Section 14 heading: amended, on 1 August 2014, by section 166(4) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+- Section 14(1AA): inserted, on 1 August 2014, by section 166(5) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).

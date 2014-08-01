@@ -4,7 +4,7 @@
 
 - **(2)** The fee simple estate in Atuanui Scenic Reserve vests in the trustees of the Tari Pupuritaonga Trust.
 
-- **(3)** Atuanui Scenic Reserve is declared a reserve and classified as a scenic reserve for the purpose specified in section 19(1)(a) of the Reserves Act 1977.
+- **(3)** Atuanui Scenic Reserve is declared a reserve and classified as a scenic reserve for the purpose specified in section 19(1)﻿(a) of the Reserves Act 1977.
 
 - **(4)** The reserve created by subsection (3) is named Atuanui Scenic Reserve.
 

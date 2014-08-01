@@ -24,4 +24,4 @@
 
   - **(f)** if the disposal is made under section 99(2), include a copy of any written contract for the disposal.
 
-- **(4)** The requirement under subsection (1)(b) and (c) to notify the TKaM governance entity and the Marutūāhu governance entity respectively applies only if, before the date of the notice, as the case may require, relevant approving settlement legislation has been enacted.
+- **(4)** The requirement under subsection (1)﻿(b) and (c) to notify the TKaM governance entity and the Marutūāhu governance entity respectively applies only if, before the date of the notice, as the case may require, relevant approving settlement legislation has been enacted.
