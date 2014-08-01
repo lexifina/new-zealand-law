@@ -16,9 +16,9 @@
 
   - **(b)** land that is required in connection with electricity works.
 
-- **(5)** A notice under subsection (4)(a) shall have effect only so long as the core assets concerned remain assets of the State enterprise.
+- **(5)** A notice under subsection (4)﻿(a) shall have effect only so long as the core assets concerned remain assets of the State enterprise.
 
-- **(6)** For the purposes of subsection (4)(a), the term **core assets** means—
+- **(6)** For the purposes of subsection (4)﻿(a), the term **core assets** means—
 
   - **(a)** any aqueduct, bridge, boom anchor, canal, control gate, dam, flume, headrace, penstock, power station, screen, spillway, switching gear, surge chamber, tailrace, transmission tower, tunnel, or weir, used by a State enterprise within the meaning of the State-Owned Enterprises Act 1986 for or in connection with the generation, transmission, or supply of electricity; or
 
@@ -29,6 +29,6 @@
 ## History
 
 - Section 24B: inserted, on 10 April 1990, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 24B(4)(a): amended, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
+- Section 24B(4)﻿(a): amended, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
 - Section 24B(5): amended, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
-- Section 24B(6)(a): amended, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
+- Section 24B(6)﻿(a): amended, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).

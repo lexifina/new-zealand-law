@@ -12,9 +12,9 @@
 
 - **(3)** In exercising powers other than advocacy or investigative powers, the Authority shall have regard to any views expressed in writing by the Minister and addressed to the Authority.
 
-- **(4)** Notwithstanding subsection (2)(b), the Authority shall not release its annual report for public information until it has been laid before the House of Representatives.
+- **(4)** Notwithstanding subsection (2)﻿(b), the Authority shall not release its annual report for public information until it has been laid before the House of Representatives.
 
-- **(5)** The power conferred by subsection (2)(c) shall include the right to appear before courts and tribunals in New Zealand and be heard on matters affecting or relating to the Authority's functions.
+- **(5)** The power conferred by subsection (2)﻿(c) shall include the right to appear before courts and tribunals in New Zealand and be heard on matters affecting or relating to the Authority's functions.
 
 ## History
 

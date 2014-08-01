@@ -8,11 +8,11 @@
 
   - **(c)** for reasons of public safety or emergency close any conservation area to public entry;—
 
-  and during the closure no person not authorised to do so by the Director-General shall remain on or enter the area.
+  and during the closure no person not authorised to do so by the Director-General shall remain in or enter the area.
 
 - **(2)** For so long as a conservation area is closed under subsection (1), the Director-General shall take all reasonable steps to ensure that members of the public are made aware of the closure and the reasons for it.
 
 ## History
 
-- Section 13(1)(a): substituted, on 10 April 1990, by section 7(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 13(1)(b): amended, on 10 April 1990, by section 7(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 13(1)﻿(a): substituted, on 10 April 1990, by section 7(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 13(1)﻿(b): amended, on 10 April 1990, by section 7(2) of the Conservation Law Reform Act 1990 (1990 No 31).

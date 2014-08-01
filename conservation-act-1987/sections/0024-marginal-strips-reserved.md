@@ -51,7 +51,7 @@
 ## History
 
 - Section 24: substituted, on 10 April 1990, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 24(1)(c): amended, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
+- Section 24(1)﻿(c): amended, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
 - Section 24(2A): inserted, on 13 March 1996, by section 9(1) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 24(5): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 24(7): amended, on 12 April 2001, by clause 4 of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).

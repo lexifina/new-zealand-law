@@ -160,7 +160,7 @@
 
     - **(iii)** any document purporting to be a lease (whether or not the document gives the lessee exclusive possession of the land concerned) and purporting to be issued under this Act before the commencement of section 2(2) of the Conservation Amendment Act 1996; but
 
-  - **(b)** does not include a licence referred to in paragraph (b)(ii) of the definition of the term licence;—
+  - **(b)** does not include a licence referred to in paragraph (b)﻿(ii) of the definition of the term licence;—
 
   and **lessee** has a corresponding meaning
 

@@ -37,6 +37,6 @@
 - Section 26R: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26R(2): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
 - Section 26R(3): substituted, on 13 March 1996, by section 18(1) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26R(4): amended, on 13 March 1996, by section 18(2)(a) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26R(5): amended, on 13 March 1996, by section 18(2)(a) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26R(6): amended, on 13 March 1996, by section 18(2)(b) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26R(4): amended, on 13 March 1996, by section 18(2)﻿(a) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26R(5): amended, on 13 March 1996, by section 18(2)﻿(a) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26R(6): amended, on 13 March 1996, by section 18(2)﻿(b) of the Conservation Amendment Act 1996 (1996 No 1).

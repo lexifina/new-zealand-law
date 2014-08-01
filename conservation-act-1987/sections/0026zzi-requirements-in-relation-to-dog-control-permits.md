@@ -1,6 +1,6 @@
 # Section 26ZZI: Requirements in relation to dog control permits
 
-- **(1)** The Director-General, in exercising his or her powers under subsection (1) or subsection (3)(b) of section 26ZZH shall have regard to the matters specified in sections 26ZV to 26ZX.
+- **(1)** The Director-General, in exercising his or her powers under subsection (1) or subsection (3)﻿(b) of section 26ZZH shall have regard to the matters specified in sections 26ZV to 26ZX.
 
 - **(2)** The Director-General shall not issue a dog control permit under section 26ZZH(1) unless he or she is satisfied—
 

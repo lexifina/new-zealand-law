@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52): section 163
+
 West Coast Wind-blown Timber (Conservation Lands) Act 2014 (2014 No 48): section 21
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
@@ -48,7 +50,7 @@ Conservation Amendment Act 2010
 
 Walking Access Act 2008 (2008 No 101): section 82
 
-Policing Act 2008 (2008 No 72): sections 116(a)(ii), 130(1)
+Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), 130(1)
 
 New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): section 38
 

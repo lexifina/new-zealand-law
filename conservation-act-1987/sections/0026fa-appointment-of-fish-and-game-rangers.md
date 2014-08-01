@@ -27,4 +27,4 @@
 ## History
 
 - Section 26FA: inserted, on 25 November 1994, by section 11(1) of the Conservation Amendment Act 1994 (1994 No 108).
-- Section 26FA(9): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 26FA(9): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

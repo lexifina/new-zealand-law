@@ -56,7 +56,7 @@
 
   - **(b)** may apply special conditions or confer special rights in relation to fishing by specified communities.
 
-- **(2A)** Notwithstanding anything in section 48(1)(k) or section 48A(1)(c) or (e), the Minister may by notice in the *Gazette*,—
+- **(2A)** Notwithstanding anything in section 48(1)﻿(k) or section 48A(1)﻿(c) or (e), the Minister may by notice in the *Gazette*,—
 
   - **(a)** fix the forms and classes of licences to fish for sports fish:
 
@@ -68,20 +68,20 @@
 
 - **(2B)** A notice in the *Gazette* made under subsection (2A) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-- **(3)** Subject to subsection (4), for the purpose of ensuring compliance with the requirements of any regulations made under subsection (1)(j), any person authorised in that behalf by the Controller and Auditor-General may, during the usual working hours of the Council, enter upon the premises of any Fish and Game Council and there inspect any books or papers belonging to or in the possession of the Council.
+- **(3)** Subject to subsection (4), for the purpose of ensuring compliance with the requirements of any regulations made under subsection (1)﻿(j), any person authorised in that behalf by the Controller and Auditor-General may, during the usual working hours of the Council, enter upon the premises of any Fish and Game Council and there inspect any books or papers belonging to or in the possession of the Council.
 
 - **(4)** Before entering any premises pursuant to subsection (3), a person referred to in that section shall produce evidence of his or her appointment, if requested to do so by the person appearing to be in charge of those premises.
 
 ## History
 
 - Section 48A: inserted, on 10 April 1990, by section 27 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 48A(1)(c): amended, on 13 March 1996, by section 36(1)(a) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 48A(1)(d): amended, on 13 March 1996, by section 36(1)(b) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 48A(1)(e): amended, on 13 March 1996, by section 36(1)(c) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 48A(1)(f): amended, on 13 March 1996, by section 36(1)(d) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 48A(1)(i): amended, on 13 March 1996, by section 36(1)(e) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 48A(1)(l): substituted, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
-- Section 48A(1)(l)(iv): substituted, on 25 November 1994, by section 23 of the Conservation Amendment Act 1994 (1994 No 108).
-- Section 48A(1)(q): substituted, on 13 March 1996, by section 36(2) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)﻿(c): amended, on 13 March 1996, by section 36(1)﻿(a) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)﻿(d): amended, on 13 March 1996, by section 36(1)﻿(b) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)﻿(e): amended, on 13 March 1996, by section 36(1)﻿(c) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)﻿(f): amended, on 13 March 1996, by section 36(1)﻿(d) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)﻿(i): amended, on 13 March 1996, by section 36(1)﻿(e) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 48A(1)﻿(l): substituted, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+- Section 48A(1)﻿(l)﻿(iv): substituted, on 25 November 1994, by section 23 of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 48A(1)﻿(q): substituted, on 13 March 1996, by section 36(2) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 48A(2A): inserted, on 2 September 1996, by section 2 of the Conservation Amendment Act (No 3) 1996 (1996 No 116).
 - Section 48A(2B): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

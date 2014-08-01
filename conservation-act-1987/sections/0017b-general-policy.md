@@ -60,9 +60,9 @@
 
   - **(b)** in any other case, the proposed amendment shall be dealt with under paragraphs (a) to (m) of subsection (3), which shall apply with any necessary modifications.
 
-- **(5)** All statements of general policy approved under this Act before the commencement of this section shall be deemed to have been approved under subsection (3)(m).
+- **(5)** All statements of general policy approved under this Act before the commencement of this section shall be deemed to have been approved under subsection (3)﻿(m).
 
 ## History
 
 - Section 17B: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 17B(3)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 17B(3)﻿(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

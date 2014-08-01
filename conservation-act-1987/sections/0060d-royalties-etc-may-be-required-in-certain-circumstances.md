@@ -31,6 +31,6 @@
 ## History
 
 - Section 60D: inserted, on 30 July 1988, by section 3 of the Conservation Amendment Act 1988 (1988 No 131).
-- Section 60D(1)(a): amended, on 1 July 1996, by section 41(a) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 60D(1)(a)(i): amended, on 25 November 1994, by section 24 of the Conservation Amendment Act 1994 (1994 No 108).
-- Section 60D(1)(b)(i): amended, on 1 July 1996, by section 41(b) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 60D(1)﻿(a): amended, on 1 July 1996, by section 41(a) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 60D(1)﻿(a)﻿(i): amended, on 25 November 1994, by section 24 of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 60D(1)﻿(b)﻿(i): amended, on 1 July 1996, by section 41(b) of the Conservation Amendment Act 1996 (1996 No 1).

@@ -38,12 +38,12 @@
 
 ## History
 
-- Section 40(1)(a): amended, on 10 April 1990, by section 23(1)(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 40(1)(b): amended, on 10 April 1990, by section 23(1)(b) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 40(1)(c): amended, on 10 April 1990, by section 23(1)(c) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(1)﻿(a): amended, on 10 April 1990, by section 23(1)﻿(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(1)﻿(b): amended, on 10 April 1990, by section 23(1)﻿(b) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(1)﻿(c): amended, on 10 April 1990, by section 23(1)﻿(c) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 40(4A): repealed, on 1 October 2012, by section 212(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 40(4B): repealed, on 1 October 2012, by section 212(2) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 40(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 40(5): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 40(5): amended, on 10 April 1990, by section 23(3) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 40(6): added, on 10 April 1990, by section 23(4) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 40(7): inserted, on 1 October 2012, by section 212(3) of the Search and Surveillance Act 2012 (2012 No 24).

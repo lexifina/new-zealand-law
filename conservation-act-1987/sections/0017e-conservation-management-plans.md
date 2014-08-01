@@ -6,7 +6,7 @@
 
 - **(3)** Where an area is not subject to a conservation management strategy, the Minister may require the preparation of a conservation management plan for that area after consultation with the Boards affected; and the Director-General shall prepare such a plan if so required by the Minister.
 
-- **(4)** Any conservation management plan may relate to any area or areas managed by the Department under the Wildlife Act 1953, the Marine Reserves Act 1971, the Reserves Act 1977, the Marine Mammals Protection Act 1978 Hauraki Gulf Marine Park Act 2000, or this Act.
+- **(4)** Any conservation management plan may relate to any area or areas managed by the Department under the Wildlife Act 1953, the Marine Reserves Act 1971, the Reserves Act 1977, the Marine Mammals Protection Act 1978, the Hauraki Gulf Marine Park Act 2000, or this Act.
 
 - **(5)** Nothing in any conservation management plan shall derogate from—
 
@@ -28,5 +28,5 @@
 
 - Section 17E: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 17E(4): amended, on 27 February 2000, by section 49 of the Hauraki Gulf Marine Park Act 2000 (2000 No 1).
-- Section 17E(5)(c): amended, on 25 November 1994, by section 6 of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 17E(5)﻿(c): amended, on 25 November 1994, by section 6 of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 17E(9): amended, on 1 July 1996, by section 5 of the Conservation Amendment Act 1996 (1996 No 1).

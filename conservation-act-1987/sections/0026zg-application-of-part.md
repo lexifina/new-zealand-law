@@ -20,6 +20,6 @@
 
 - Section 26ZG: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26ZG(2): amended, on 1 January 2005, by section 3(1) of the Conservation Amendment Act 2004 (2004 No 105).
-- Section 26ZG(2)(a): amended, on 13 March 1996, by section 23(2) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26ZG(2)(c): substituted, on 1 January 2005, by section 3(2) of the Conservation Amendment Act 2004 (2004 No 105).
+- Section 26ZG(2)﻿(a): amended, on 13 March 1996, by section 23(2) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26ZG(2)﻿(c): substituted, on 1 January 2005, by section 3(2) of the Conservation Amendment Act 2004 (2004 No 105).
 - Section 26ZG(3): added, on 1 January 2005, by section 3(3) of the Conservation Amendment Act 2004 (2004 No 105).

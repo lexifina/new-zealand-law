@@ -25,6 +25,6 @@ section 60B shall have effect as if the beneficiary had made the latter applicat
 ## History
 
 - Section 60C: inserted, on 30 July 1988, by section 3 of the Conservation Amendment Act 1988 (1988 No 131).
-- Section 60C(b)(i): amended, on 1 July 1996, by section 40 of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 60C(b)(iv): amended, on 1 July 1996, by section 40 of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 60C(c)(i): amended, on 1 July 1996, by section 40 of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 60C(b)﻿(i): amended, on 1 July 1996, by section 40 of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 60C(b)﻿(iv): amended, on 1 July 1996, by section 40 of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 60C(c)﻿(i): amended, on 1 July 1996, by section 40 of the Conservation Amendment Act 1996 (1996 No 1).

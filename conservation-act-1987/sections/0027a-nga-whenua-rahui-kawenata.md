@@ -40,5 +40,5 @@
 ## History
 
 - Section 27A: inserted, on 24 March 1993, by section 3 of the Conservation Amendment Act 1993 (1993 No 9).
-- Section 27A(1)(c): amended, on 25 October 2013, by section 4 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 27A(1)﻿(c): amended, on 25 October 2013, by section 4 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 27A(4): substituted, on 25 November 1994, by section 21 of the Conservation Amendment Act 1994 (1994 No 108).

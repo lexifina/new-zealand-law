@@ -8,11 +8,11 @@
 
   - **(b)** the Director-General shall notify the responsible department or agency whether or not he or she intends to investigate the proposal to ascertain whether or not it is appropriate to increase the width of any marginal strip that would be reserved from the sale or other disposition.
 
-- **(3)** If the Director-General fails to notify the responsible department or agency in accordance with subsection (2)(b), the department or agency may proceed with the sale or other disposition after the expiration of the period specified in that subsection and section 24 shall apply accordingly.
+- **(3)** If the Director-General fails to notify the responsible department or agency in accordance with subsection (2)﻿(b), the department or agency may proceed with the sale or other disposition after the expiration of the period specified in that subsection and section 24 shall apply accordingly.
 
-- **(4)** If the Director-General notifies the responsible department or agency in accordance with subsection (2)(b) that he or she intends to investigate the proposal,—
+- **(4)** If the Director-General notifies the responsible department or agency in accordance with subsection (2)﻿(b) that he or she intends to investigate the proposal,—
 
-  - **(a)** the prohibition contained in subsection (2)(a) shall be deemed to be extended by a further 20 working days; and
+  - **(a)** the prohibition contained in subsection (2)﻿(a) shall be deemed to be extended by a further 20 working days; and
 
   - **(b)** during that further period of 20 working days, the Minister shall advise the responsible department or agency whether or not he or she requires the reservation of a marginal strip having a width exceeding 20 metres, and, where the Minister requires the reservation of such a marginal strip, he or she shall also specify the width of the marginal strip to be reserved.
 

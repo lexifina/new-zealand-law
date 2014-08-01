@@ -2,7 +2,7 @@
 
 - **(1)** The Minister may from time to time appoint suitable persons to be managers of marginal strips.
 
-- **(2)** Subject to subsection (6)(c), the Minister may appoint one of the following persons to be the manager of any marginal strip:
+- **(2)** Subject to subsection (6)﻿(c), the Minister may appoint one of the following persons to be the manager of any marginal strip:
 
   - **(a)** the owner for the time being of the land adjoining that strip:
 

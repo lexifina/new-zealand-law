@@ -1,10 +1,10 @@
-# Section 17ZAAB: Concession may continue after process initiated under section 17ZG(2)(a)
+# Section 17ZAAB: Concession may continue after process initiated under section 17ZG(2)﻿(a)
 
 - **(1)** This section applies if—
 
   - **(a)** a concession is due to expire; and
 
-  - **(b)** the Minister has exercised a power under section 17ZG(2)(a) to initiate a process that relates to an application for a concession; and
+  - **(b)** the Minister has exercised a power under section 17ZG(2)﻿(a) to initiate a process that relates to an application for a concession; and
 
   - **(c)** an application by the concessionaire for a new concession for the same activity would be inconsistent with the process if the application were made when written notice is given under paragraph (d); and
 
@@ -24,7 +24,7 @@
 
 - **(4)** The concessionaire may continue to operate under the existing concession until—
 
-  - **(a)** the Minister has decided to grant or to decline to grant a concession for each application made in accordance with the process initiated under section 17ZG(2)(a); and
+  - **(a)** the Minister has decided to grant or to decline to grant a concession for each application made in accordance with the process initiated under section 17ZG(2)﻿(a); and
 
   - **(b)** each applicant's right to apply for reconsideration under section 17ZJ has been resolved as described in subsection (6), (8), (10), or (12).
 
@@ -40,7 +40,7 @@
 
     - **(ii)** the specified deadline is reached.
 
-- **(6)** The applicant's right to apply for reconsideration is resolved when 1 of the things described in subsection (5)(b)(i) and (ii) happens.
+- **(6)** The applicant's right to apply for reconsideration is resolved when 1 of the things described in subsection (5)﻿(b)﻿(i) and (ii) happens.
 
 - **(7)** Subsection (8) applies if—
 

@@ -8,7 +8,7 @@
 
   - **(b)** appoint committees of members and other suitable persons, and delegate to them functions and powers.
 
-- **(3)** The power conferred by subsection (2)(a) shall include the right to appear before courts and tribunals in New Zealand and be heard on matters affecting or relating to the Board's functions.
+- **(3)** The power conferred by subsection (2)﻿(a) shall include the right to appear before courts and tribunals in New Zealand and be heard on matters affecting or relating to the Board's functions.
 
 ## History
 

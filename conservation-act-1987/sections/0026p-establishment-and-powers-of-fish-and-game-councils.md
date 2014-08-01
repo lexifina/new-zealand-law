@@ -1,6 +1,6 @@
 # Section 26P: Establishment and powers of Fish and Game Councils
 
-- **(1)** There is hereby established for the purposes of the management, maintenance, and enhancement of sports fish and game a Fish and Game Council for each region defined by the Minister under section 26A(1)(c).
+- **(1)** There is hereby established for the purposes of the management, maintenance, and enhancement of sports fish and game a Fish and Game Council for each region defined by the Minister under section 26A(1)﻿(c).
 
 - **(2)** Each Fish and Game Council shall be a body corporate with perpetual succession and a common seal, and, except as provided in this Act, shall have—
 

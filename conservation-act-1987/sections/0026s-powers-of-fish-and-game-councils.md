@@ -20,7 +20,7 @@
 
   - **(d)** the land use shall comply with the provisions of this Act and any other Act, and any freshwater fisheries management plan or sports fish and game management plan for the region in which the land is situated.
 
-- **(4)** Subsection (3)(c) shall also apply to any land that is transferred to a Fish and Game Council under any other Act, as if that land had been acquired under this section.
+- **(4)** Subsection (3)﻿(c) shall also apply to any land that is transferred to a Fish and Game Council under any other Act, as if that land had been acquired under this section.
 
 - **(5)** All land held under this section shall be subject to this Act.
 

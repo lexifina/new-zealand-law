@@ -6,7 +6,7 @@
 
   - **(b)** a reserve classified pursuant to section 16 of the Reserves Act 1977; or
 
-  - **(c)** held under section 21(2)(a) of the Queen Elizabeth the Second National Trust Act 1977; or
+  - **(c)** held under section 21(2)﻿(a) of the Queen Elizabeth the Second National Trust Act 1977; or
 
   - **(d)** subject to an agreement under section 76 or section 77 of the Reserves Act 1977, section 22 of the Queen Elizabeth the Second National Trust Act 1977, or section 39 of the Heritage New Zealand Pouhere Taonga Act 2014,—
 
@@ -29,4 +29,4 @@
 ## History
 
 - Section 23(1): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 23(1)(d): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 23(1)﻿(d): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).

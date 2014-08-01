@@ -10,7 +10,7 @@
 
   - **(b)** to make recommendations to the Minister on any matters arising from the environmental, ecological, and social effects of the operation of the Monowai Power Scheme on Lake Monowai, its shoreline, and on the rivers flowing in and out of Lake Monowai, having particular regard to the effects of the operation on social values, conservation, recreation, tourism, and related activities and amenities:
 
-  - **(c)** to make to the Minister, and to the Minister responsible for the administration of the Manapouri – Te Anau Development Act 1963, recommendations on the operating guidelines for the levels of Lakes Manapouri and Te Anau, for the purposes of section 4A of that Act.
+  - **(c)** to make to the Minister, and to the Minister responsible for the administration of the Manapouri-Te Anau Development Act 1963, recommendations on the operating guidelines for the levels of Lakes Manapouri and Te Anau, for the purposes of section 4A of that Act.
 
 - **(3)** The Guardians shall in each year make a report to the Minister on their meetings and recommendations.
 

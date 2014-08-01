@@ -22,7 +22,7 @@
 
   - **(d)** the dog has caused injury to any person or to any protected wildlife or has killed any protected wildlife.
 
-- **(3)** Where a dog is at large in an open dog area and, a warranted officer or any other person, has good cause to suspect—
+- **(3)** Where a dog is at large in an open dog area and a warranted officer or any other person has good cause to suspect—
 
   - **(a)** that any condition imposed under section 26ZU(c) in relation to the open dog area is not being observed in relation to that dog; or
 

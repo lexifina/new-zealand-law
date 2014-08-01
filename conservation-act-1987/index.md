@@ -112,7 +112,7 @@
 - [Section 17Y: Rents, fees, and royalties](sections/0017y-rents-fees-and-royalties.md)
 - [Section 17Z: Term of concession](sections/0017z-term-of-concession.md)
 - [Section 17ZAA: Concession may continue after application for new concession](sections/0017zaa-concession-may-continue-after-application-for-new-concession.md)
-- [Section 17ZAAB: Concession may continue after process initiated under section 17ZG(2)(a)](sections/0017zaab-concession-may-continue-after-process-initiated-under-section-17zg-2-a.md)
+- [Section 17ZAAB: Concession may continue after process initiated under section 17ZG(2)﻿(a)](sections/0017zaab-concession-may-continue-after-process-initiated-under-section-17zg-2-a.md)
 - [Section 17ZA: Registration of easements](sections/0017za-registration-of-easements.md)
 - [Section 17ZB: Accounts](sections/0017zb-accounts.md)
 - [Section 17ZC: Changing conditions](sections/0017zc-changing-conditions.md)

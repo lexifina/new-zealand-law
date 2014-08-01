@@ -57,4 +57,4 @@
 ## History
 
 - Section 17K: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 17K(1)(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 17K(1)﻿(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

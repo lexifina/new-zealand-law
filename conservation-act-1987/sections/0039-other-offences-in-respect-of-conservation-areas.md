@@ -41,12 +41,12 @@
 ## History
 
 - Section 39(1): amended, on 1 July 1996, by section 34(1) of the Conservation Amendment act 1996 (1996 No 1).
-- Section 39(1)(b): amended, on 13 March 1996, by section 34(2)(a) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 39(1)(ba): replaced, on 25 October 2013, by section 5(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 39(1)(bb): inserted, on 25 October 2013, by section 5(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 39(1)(ca): inserted, on 1 July 1996, by section 34(4) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 39(1)(ga): substituted on 13 March 1996, by section 34(5) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 39(1)(h): amended, on 13 March 1996, by section 34(2)(b) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(1)﻿(b): amended, on 13 March 1996, by section 34(2)﻿(a) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(1)﻿(ba): replaced, on 25 October 2013, by section 5(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 39(1)﻿(bb): inserted, on 25 October 2013, by section 5(1) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 39(1)﻿(ca): inserted, on 1 July 1996, by section 34(4) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(1)﻿(ga): substituted on 13 March 1996, by section 34(5) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 39(1)﻿(h): amended, on 13 March 1996, by section 34(2)﻿(b) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(2): repealed, on 25 October 2013, by section 5(2) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 39(3): amended, on 13 March 1996, by section 34(6) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(4): added, on 10 April 1990, by section 22 of the Conservation Law Reform Act 1990 (1990 No 31).

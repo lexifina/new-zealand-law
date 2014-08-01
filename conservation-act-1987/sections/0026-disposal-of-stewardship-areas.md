@@ -28,11 +28,11 @@
 
 ## History
 
-- Section 26(1): amended, on 10 April 1990, by section 16(1)(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26(2): amended, on 10 April 1990, by section 16(1)(b) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26(3): amended, on 10 April 1990, by section 16(1)(c) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26(4): amended, on 10 April 1990, by section 16(1)(d) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26(5): amended, on 10 April 1990, by section 16(1)(e) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26(1): amended, on 10 April 1990, by section 16(1)﻿(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26(2): amended, on 10 April 1990, by section 16(1)﻿(b) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26(3): amended, on 10 April 1990, by section 16(1)﻿(c) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26(4): amended, on 10 April 1990, by section 16(1)﻿(d) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26(5): amended, on 10 April 1990, by section 16(1)﻿(e) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26(6): added, on 10 April 1990, by section 16(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26(7): added, on 10 April 1990, by section 16(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26(8): added, on 1 July 1996, by section 14 of the Conservation Amendment Act 1996 (1996 No 1).

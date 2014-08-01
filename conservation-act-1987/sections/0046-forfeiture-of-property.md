@@ -40,10 +40,10 @@
 - Section 46(2): repealed, on 1 October 2012, by section 212(4) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 46(3): repealed, on 1 October 2012, by section 212(4) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 46(4): repealed, on 1 October 2012, by section 212(4) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 46(5)(a): amended, on 10 April 1990, by section 26(1)(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 46(5)(b): amended, on 10 April 1990, by section 26(1)(b) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 46(6)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 46(6)(b)(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 46(5)﻿(a): amended, on 10 April 1990, by section 26(1)﻿(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 46(5)﻿(b): amended, on 10 April 1990, by section 26(1)﻿(b) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 46(6)﻿(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 46(6)﻿(b)﻿(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 46(7A): inserted, on 10 April 1990, by section 26(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 46(7A): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 46(7A)(b): amended, on 13 March 1996, by section 35 of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 46(7A)﻿(b): amended, on 13 March 1996, by section 35 of the Conservation Amendment Act 1996 (1996 No 1).

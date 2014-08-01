@@ -32,7 +32,7 @@
 
   - **(o)** providing for such matters as may be contemplated by or necessary for giving full effect to this Act and for its due administration.
 
-- **(2)** Any regulations made under subsection (1)(k) may—
+- **(2)** Any regulations made under subsection (1)﻿(k) may—
 
   - **(a)** specify the person by whom any fees or levies prescribed under this Act are payable:
 
@@ -49,6 +49,6 @@
 ## History
 
 - Section 48: substituted, on 10 April 1990, by section 27 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 48(1)(m): amended, on 15 November 2000, by section 5 of the Conservation Amendment Act 2000 (2000 No 56).
-- Section 48(1)(n): amended, on 25 October 2013, by section 8 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 48(1)﻿(m): amended, on 15 November 2000, by section 5 of the Conservation Amendment Act 2000 (2000 No 56).
+- Section 48(1)﻿(n): amended, on 25 October 2013, by section 8 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 48(2): amended, on 25 November 1994, by section 22 of the Conservation Amendment Act 1994 (1994 No 108).

@@ -18,7 +18,7 @@
 
   - **(g)** 4 persons appointed following public notice given in accordance with subsection (2).
 
-- **(2)** Every notice required by subsection (1)(g) shall—
+- **(2)** Every notice required by subsection (1)﻿(g) shall—
 
   - **(a)** state the number of appointments intended to be made to the Authority:
 
@@ -39,5 +39,5 @@
 ## History
 
 - Section 6D: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 6D(1)(ca): inserted, on 22 October 1998, by section 272(1) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
-- Section 6D(2)(d): substituted, on 7 May 1999, by section 2 of the Conservation Amendment Act 1999 (1999 No 30).
+- Section 6D(1)﻿(ca): inserted, on 22 October 1998, by section 272(1) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 6D(2)﻿(d): substituted, on 7 May 1999, by section 2 of the Conservation Amendment Act 1999 (1999 No 30).

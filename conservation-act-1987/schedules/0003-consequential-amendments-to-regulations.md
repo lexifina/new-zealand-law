@@ -74,7 +74,7 @@
 
 *Amendment(s) incorporated in the regulations*.
 
-### Wildlife Sanctuary (Aldermen Islands) Order 1965 (SR 1965/81)
+### Wildlife Sanctuary (Aldermen Islands) Order 1965 (SR 1965/181)
 
 *Amendment(s) incorporated in the order(s)*.
 
@@ -106,7 +106,7 @@
 
 *Amendment(s) incorporated in the order(s)*.
 
-### Wildlife Sanctuary/Sulphur Point, Lake Rotorua Order 1964 (SR 1964/201)
+### Wildlife Sanctuary, Sulphur Point, Lake Rotorua Order 1964 (SR 1964/201)
 
 *Amendment(s) incorporated in the order(s)*.
 
@@ -114,7 +114,7 @@
 
 *Amendment(s) incorporated in the order(s)*.
 
-### Wildlife Sanctuary (Trio Islands) Order 1965 (SR 1965/1985)
+### Wildlife Sanctuary (Trio Islands) Order 1965 (SR 1965/185)
 
 *Amendment(s) incorporated in the order(s)*.
 

@@ -4,7 +4,7 @@
 
 - **(2)** However, a person must not apply to the Minister for a concession if—
 
-  - **(a)** the Minister has exercised a power under section 17ZG(2)(a) to initiate a process that relates to such an application for a concession; and
+  - **(a)** the Minister has exercised a power under section 17ZG(2)﻿(a) to initiate a process that relates to such an application for a concession; and
 
   - **(b)** the application would be inconsistent with the process.
 

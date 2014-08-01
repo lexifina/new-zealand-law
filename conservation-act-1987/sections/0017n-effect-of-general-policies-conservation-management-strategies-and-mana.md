@@ -1,6 +1,6 @@
 # Section 17N: Effect of general policies, conservation management strategies, and management plans
 
-- **(1)** Every statement of general policy approved under section 17B(3)(m) or section 17C, every conservation management strategy, and every conservation management plan, freshwater fisheries management plan, and sports fish and game management plan shall have effect on and from the date on which it is approved, or on such later date as may be specified in that behalf in the statement or strategy or plan.
+- **(1)** Every statement of general policy approved under section 17B(3)﻿(m) or section 17C, every conservation management strategy, and every conservation management plan, freshwater fisheries management plan, and sports fish and game management plan shall have effect on and from the date on which it is approved, or on such later date as may be specified in that behalf in the statement or strategy or plan.
 
 - **(2)** No such statement or strategy or plan shall restrict or affect the exercise of any legal right or power by any person other than the Minister or the Director-General or any Fish and Game Council.
 

@@ -32,7 +32,7 @@
 
     - **(ii)** the specified deadline is reached.
 
-- **(5)** The concessionaire may continue to operate under the existing concession until 1 of the things described in subsection (4)(b)(i) and (ii) happens.
+- **(5)** The concessionaire may continue to operate under the existing concession until 1 of the things described in subsection (4)﻿(b)﻿(i) and (ii) happens.
 
 - **(6)** Subsection (7) applies if—
 

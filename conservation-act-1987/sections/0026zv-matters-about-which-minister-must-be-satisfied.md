@@ -2,7 +2,7 @@
 
 The Minister shall not publish a notice under section 26ZS in respect of any land unless the Minister is satisfied—
 
-- **(a)** that the declaration of that land as a controlled dog area or an open dog control area is consistent with—
+- **(a)** that the declaration of that land as a controlled dog area or an open dog area is consistent with—
 
   - **(i)** the purposes for which the land is held; and
 

@@ -27,5 +27,5 @@
 - Section 59(1): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
 - Section 59(3A): inserted, on 10 April 1990, by section 31(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 59(7): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
-- Section 59(9): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 59(9): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 59(9): amended, on 10 April 1990, by section 31(2) of the Conservation Law Reform Act 1990 (1990 No 31).

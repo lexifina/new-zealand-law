@@ -1,6 +1,6 @@
 # Section 17D: Conservation management strategies
 
-- **(1)** The purpose of a conservation management strategy is to implement general policies and establish objectives for the integrated management of natural and historic resources, including any species, managed by the Department under the Wildlife Act 1953, the Marine Reserves Act 1971, the Reserves Act 1977, the Wild Animal Control Act 1977, the Marine Mammals Protection Act 1978, the National Parks Act 1980 Hauraki Gulf Marine Park Act 2000, or this Act, or any of them, and for recreation, tourism, and other conservation purposes.
+- **(1)** The purpose of a conservation management strategy is to implement general policies and establish objectives for the integrated management of natural and historic resources, including any species, managed by the Department under the Wildlife Act 1953, the Marine Reserves Act 1971, the Reserves Act 1977, the Wild Animal Control Act 1977, the Marine Mammals Protection Act 1978, the National Parks Act 1980, the Hauraki Gulf Marine Park Act 2000, or this Act, or any of them, and for recreation, tourism, and other conservation purposes.
 
 - **(2)** Within 5 years after the commencement of this section, such conservation management strategies as may be necessary to establish such objectives for all areas managed by the Department shall be prepared by the Director-General for approval by the Conservation Authority in accordance with section 17F.
 

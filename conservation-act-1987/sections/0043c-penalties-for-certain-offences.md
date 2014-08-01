@@ -10,9 +10,9 @@
 
   - **(c)** section 30(6), which relates to the taking of plants from conservation areas:
 
-  - **(d)** section 38(4)(a), which relates to discharging weapons on, into, or over conservation areas:
+  - **(d)** section 38(4)﻿(a), which relates to discharging weapons on, into, or over conservation areas:
 
-  - **(e)** section 39(1)(b), (bb), (c), (ca), (d), (e), (f), (g), and (h), which relates to other offences in respect of conservation areas:
+  - **(e)** section 39(1)﻿(b), (bb), (c), (ca), (d), (e), (f), (g), and (h), which relates to other offences in respect of conservation areas:
 
   - **(f)** section 39(3), which relates to the disposal of contaminants:
 

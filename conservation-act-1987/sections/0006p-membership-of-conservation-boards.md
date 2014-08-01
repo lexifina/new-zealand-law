@@ -2,7 +2,7 @@
 
 - **(1)** Every Board shall consist of not more than 12 members.
 
-- **(2)** Except as provided in subsections (5), (6), (7), and (7A), the Minister shall appoint every member of a Board after giving public notice in accordance with subsection (4), and after consultation with the Conservation Authority, and having regard to—
+- **(2)** Except as provided in subsections (4A), (5), (6), (7), and (7A), the Minister shall appoint every member of a Board after giving public notice in accordance with subsection (4), and after consultation with the Conservation Authority, and having regard to—
 
   - **(a)** the particular features of land administered by the Department in the area of the Board's jurisdiction; and
 
@@ -23,6 +23,18 @@
     - **(i)** at least twice in a daily newspaper circulating in the area in which the Board will have jurisdiction; and
 
     - **(ii)** in such other communications media and on such occasions as the Minister may direct.
+
+- **(4A)** The Board whose area of jurisdiction includes that part of Auckland and the islands of the Hauraki Gulf / Tīkapa Moana within the Ngā Mana Whenua o Tāmaki Makaurau Collective RFR area (as that area is defined in section 117(1) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014) must comprise—
+
+  - **(a)** no more than 9 members appointed under subsection (2); and
+
+  - **(b)** 1 member appointed by the Minister on the recommendation of the Marutūāhu rōpū entity (as defined in section 8(1) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014); and
+
+  - **(c)** 1 member appointed by the Minister on the recommendation of the Ngāti Whātua rōpū entity (as defined in section 8(1) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014); and
+
+  - **(d)** 1 member appointed by the Minister on the recommendation of the Waiohua Tāmaki rōpū entity (as defined in section 8(1) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014).
+
+- **(4B)** Subsection (3) does not apply to the appointments made by the Minister to the Board whose jurisdiction is described in subsection (4A).
 
 - **(5)** The Board whose area of jurisdiction includes the Tongariro National Park shall consist of—
 
@@ -60,7 +72,7 @@
 
   - **(b)** the remaining persons appointed under subsection (2).
 
-- **(7D)** Subsections (2) and (4) do not apply in respect of persons to be appointed under subsections (7B)(a) and (7C)(a).
+- **(7D)** Subsections (2) and (4) do not apply in respect of persons to be appointed under subsections (7B)﻿(a) and (7C)﻿(a).
 
 - **(8)** The appointment of any person by the Minister to be a member of a Board shall be made by notice published in the *Gazette*, and shall take effect from the date of such notice or such later date as may be specified in the notice.
 
@@ -69,8 +81,11 @@
 ## History
 
 - Section 6P: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 6P(2): amended, on 1 August 2014, by section 163(2) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
 - Section 6P(2): amended, on 1 September 1996, pursuant to section 25(1) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
-- Section 6P(4)(d): substituted, on 7 May 1999, by section 4 of the Conservation Amendment Act 1999 (1999 No 30).
+- Section 6P(4)﻿(d): substituted, on 7 May 1999, by section 4 of the Conservation Amendment Act 1999 (1999 No 30).
+- Section 6P(4A): inserted, on 1 August 2014, by section 163(3) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+- Section 6P(4B): inserted, on 1 August 2014, by section 163(3) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
 - Section 6P(7A): inserted, on 1 September 1996, by section 25(2) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 - Section 6P(7B): inserted, on 22 October 1998, by section 273(1) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 6P(7C): inserted, on 22 October 1998, by section 273(1) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).

@@ -39,4 +39,4 @@
 ## History
 
 - Section 64B: inserted, on 10 April 1990, by section 34 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 64B(2)(b)(iv): substituted, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 64B(2)﻿(b)﻿(iv): substituted, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).

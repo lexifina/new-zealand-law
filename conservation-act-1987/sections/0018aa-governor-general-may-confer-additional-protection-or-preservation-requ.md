@@ -12,7 +12,7 @@
 
   - **(b)** give public notice of the intention to recommend the making of the order that includes the proposed name for the area.
 
-- **(3)** Section 49 applies, with the necessary modifications, to a notice given under subsection (2)(b).
+- **(3)** Section 49 applies, with the necessary modifications, to a notice given under subsection (2)﻿(b).
 
 - **(4)** A conservation area declared to be held for the purpose of a wilderness area, a sanctuary area, or both, under this section must be managed in a manner that is consistent with that purpose or those purposes (as the case may be).
 

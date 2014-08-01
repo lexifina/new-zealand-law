@@ -8,7 +8,7 @@
 
   - **(c)** place the dog in the custody of a territorial authority to be impounded under section 69 of the Dog Control Act 1996.
 
-- **(2)** Where a dog is held by the Director-General under subsection (1)(b), the following provisions shall apply:
+- **(2)** Where a dog is held by the Director-General under subsection (1)﻿(b), the following provisions shall apply:
 
   - **(a)** the Director-General may, in his or her discretion, return the dog to its owner subject to payment by the owner of any charges incurred, unless the Director-General, in his or her discretion, decides to waive or reduce the charges:
 
@@ -22,9 +22,9 @@
 
   - **(d)** the sale, destruction, or other disposal of a dog under these provisions shall not relieve any former owner of the dog of the liability to pay any fees incurred in respect of the dog's seizure, sustenance, and holding.
 
-- **(3)** Where a dog which is not registered under the Dog Control Act 1996 but which ought to be so registered is held by the Department under subsection (1)(b), no offence is committed against section 42 of that Act by the person holding the dog under subsection (1)(b).
+- **(3)** Where a dog which is not registered under the Dog Control Act 1996 but which ought to be so registered is held by the Department under subsection (1)﻿(b), no offence is committed against section 42 of that Act by the person holding the dog under subsection (1)﻿(b).
 
-- **(4)** Except as provided in subsection (1)(c), nothing in section 69 of the Dog Control Act 1996 affects or limits the provisions of this section.
+- **(4)** Except as provided in subsection (1)﻿(c), nothing in section 69 of the Dog Control Act 1996 affects or limits the provisions of this section.
 
 ## History
 

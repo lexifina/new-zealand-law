@@ -4,7 +4,7 @@
 
   - **(a)** a Transitional New Zealand Fish and Game Council; and
 
-  - **(b)** a Transitional Fish and Game Council for each region defined under section 26A(1)(c).
+  - **(b)** a Transitional Fish and Game Council for each region defined under section 26A(1)﻿(c).
 
 - **(2)** Each Transitional Fish and Game Council shall consist of not more than 12 members appointed by the Minister.
 

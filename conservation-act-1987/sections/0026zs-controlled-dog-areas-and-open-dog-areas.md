@@ -25,6 +25,6 @@
 ## History
 
 - Section 26ZS: inserted, on 2 May 1996, by section 3 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
-- Section 26ZS(1)(a): amended, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 26ZS(1)(ab): substituted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 26ZS(1)(e): repealed, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+- Section 26ZS(1)﻿(a): amended, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 26ZS(1)﻿(ab): substituted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 26ZS(1)﻿(e): repealed, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).

@@ -83,10 +83,10 @@
 ## History
 
 - Section 26Q: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26Q(1)(b)(iii): amended, on 13 March 1996, by section 17(1) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26Q(1)(d)(ii): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
-- Section 26Q(1)(f)(i): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
-- Section 26Q(1)(f)(ii): amended, on 13 March 1996, by section 17(2) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26Q(1)(f)(iii): added, on 13 March 1996, by section 17(2) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26Q(1)(g): added, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
-- Section 26Q(1)(h): added, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 26Q(1)﻿(b)﻿(iii): amended, on 13 March 1996, by section 17(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26Q(1)﻿(d)﻿(ii): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 26Q(1)﻿(f)﻿(i): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 26Q(1)﻿(f)﻿(ii): amended, on 13 March 1996, by section 17(2) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26Q(1)﻿(f)﻿(iii): added, on 13 March 1996, by section 17(2) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26Q(1)﻿(g): added, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 26Q(1)﻿(h): added, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
