@@ -60,7 +60,11 @@ The Riccarton Bush Trustees
 
 The selection body established under Schedule 2 of the Local Government (Auckland Council) Act 2009
 
+Tūpuna Maunga o Tāmaki Makaurau Authority (as established by section 106 of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014)
+
 The Wairarapa Cadet Training Farm Trust Board
+
+> Schedule 1 Part 2: amended, on 1 August 2014, by section 165(2) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
 
 > Schedule 1 Part 2: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
