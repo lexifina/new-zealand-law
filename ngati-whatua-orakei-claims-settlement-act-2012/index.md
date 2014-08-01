@@ -25,7 +25,8 @@
 
 *Settlement of historical claims*
 
-- [Section 13: Settlement of historical claims final](sections/0013-settlement-of-historical-claims-final.md)
+- [Section 13: Settlement of section 12(2) and (3)(a) to (c) historical claims final](sections/0013-settlement-of-section-12-2-and-3-a-to-c-historical-claims-final.md)
+- [Section 13A: Settlement of section 12(3)(d) historical claims](sections/0013a-settlement-of-section-12-3-d-historical-claims.md)
 - [Section 14: Amendment to Treaty of Waitangi Act 1975](sections/0014-amendment-to-treaty-of-waitangi-act-1975.md)
 
 *Protections no longer apply*

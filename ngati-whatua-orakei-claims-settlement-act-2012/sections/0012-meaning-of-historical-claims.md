@@ -64,7 +64,19 @@
 
     - **(i)** relates to the Ōrākei Block; and
 
-    - **(ii)** arises from, or relates to, acts or omissions by, or on behalf of, the Crown on or after 9 December 1991 and before 21 September 1992.
+    - **(ii)** arises from, or relates to, acts or omissions by, or on behalf of, the Crown on or after 9 December 1991 and before 21 September 1992; and
+
+  - **(d)** every claim to the following, to the extent that the claim relates to Ngāti Whātua Ōrākei or a representative entity and subsection (2) applies to the claim:
+
+    - **(i)** the maunga as defined in section 10 of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014; and
+
+    - **(ii)** the motu as defined in section 11(1) of that Act; and
+
+    - **(iii)** the Rangitoto Island properties as defined in section 8(1) of that Act; and
+
+    - **(iv)** Māngere Mountain as defined in section 8(1) of that Act; and
+
+    - **(v)** the Maungakiekie / One Tree Hill northern land as defined in section 8(1) of that Act.
 
 - **(4)** However, the historical claims do not include—
 
@@ -79,3 +91,8 @@
   - **(c)** a claim that a representative entity had or may have that is, or is founded on, a claim described in paragraph (a).
 
 - **(5)** A claim may be a historical claim whether or not the claim has arisen or been considered, researched, registered, notified, or made on or before the settlement date.
+
+## History
+
+- Section 12(3)(c)(ii): amended, on 1 August 2014, by section 167(2) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+- Section 12(3)(d): inserted, on 1 August 2014, by section 167(3) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
