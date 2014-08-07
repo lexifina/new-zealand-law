@@ -1,0 +1,11 @@
+# Section 160: Delegation of general manager's functions, duties, and powers under this Part
+
+- **(1)** The general manager may, either generally or particularly, delegate to the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 any of the general manager’s functions, duties, and powers under—
+
+  - **(a)** this Part; and
+
+  - **(b)** any provision in the Social Security Act 1964 or the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 that relates to the veteran's pension.
+
+- **(2)** Subsection (1) applies to any of the functions, duties, and powers that are the general manager's functions, duties, and powers in accordance with section 201.
+
+- **(3)** Sections 41 and 42 of the State Sector Act 1988 apply to a delegation under subsection (1) as if the delegation were made under section 41 of that Act.

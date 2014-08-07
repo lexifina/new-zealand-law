@@ -1,0 +1,39 @@
+# Section 170: Annual adjustment of rates of veteran's pension
+
+- **(1)** The rates of veteran's pension must be reviewed in accordance with this section before 1 April every year and, if the review concludes that any of the rates require adjustment under this section, the relevant rate or rates must be adjusted as at 1 April by regulations made under section 265.
+
+- **(2)** In this section,—
+
+  **average wage** means the average ordinary time weekly earnings (males and females combined) as determined by the last Quarterly Employment Survey of wages published by Statistics New Zealand before 1 March in each year (after the deduction of standard tax and the earner levy payable on those earnings)
+
+  **CPI** means the Consumers Price Index All Groups published by Statistics New Zealand
+
+  **earner levy** means the levy payable under section 219(1) of the Accident Compensation Act 2001
+
+  **standard tax** means the amount of tax, calculated on a weekly basis, that would be deductible in accordance with tax code M specified in section 24B of the Tax Administration Act 1994.
+
+- **(3)** Subject to subsections (5) and (6), the relationship rate, the single living alone rate, and the single sharing accommodation rate must be adjusted upwards to reflect any percentage movement upwards in the CPI between—
+
+  - **(a)** the CPI for the quarter that ends on 31 December 1 year before the immediately preceding 31 December; and
+
+  - **(b)** the CPI for the quarter that ends on the immediately preceding 31 December.
+
+- **(4)** The adjustments (by any percentage movements upwards in the CPI) required under subsection (3) as at 1 April in 2015, 2016, and 2017 must, despite subsections (2) and (3), be calculated using index numbers of the CPI, excluding cigarettes and other tobacco products, published by Statistics New Zealand.
+
+- **(5)** If the relationship rate, the single living alone rate, or the single sharing accommodation rate does not meet the relevant criteria described in subsection (6), the rate must be adjusted to meet the criteria.
+
+- **(6)** The criteria are—
+
+  - **(a)** the total amount payable to a veteran and the veteran's spouse or partner who are both eligible to receive a veteran's pension at the relationship rate (before any abatement under section 171 but after the deduction of standard tax) must not be less than 65% of the average wage or more than 72.5% of the average wage:
+
+  - **(b)** the single living alone rate (before any abatement under section 171 but after the deduction of standard tax) must be 65% of the total amount payable to a veteran and the veteran's spouse or partner who are both eligible to receive a veteran's pension paid at the relationship rate (before any abatement under section 171 but after the deduction of standard tax):
+
+  - **(c)** the single sharing accommodation rate (before any abatement under section 171 but after the deduction of standard tax) must be 60% of the total amount payable to a veteran and the veteran's spouse or partner who are both eligible to receive a veteran's pension paid at the relationship rate (before any abatement under section 171 but after the deduction of standard tax).
+
+- **(7)** Any regulations made in accordance with subsection (1)—
+
+  - **(a)** must preserve the proportional relationship of the relationship (partner not receiving superannuation or pension) rate (before any abatement under section 171, but after the deduction of standard tax) to the relationship rate, the single living alone rate, and the single sharing accommodation rate (as they were before the adjustment):
+
+  - **(b)** must not reduce any of the rates of veteran's pension:
+
+  - **(c)** come into force, or are to be treated as having come into force, on 1 April of the calendar year in which they are made, and apply to veterans' pensions payable on and after that date.

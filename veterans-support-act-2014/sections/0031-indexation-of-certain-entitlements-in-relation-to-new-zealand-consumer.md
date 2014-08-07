@@ -1,0 +1,47 @@
+# Section 31: Indexation of certain entitlements in relation to New Zealand Consumers Price Index
+
+- **(1)** VANZ must adjust the following in the manner specified in subsection (3):
+
+  - **(a)** the rates of disablement pension (section 56):
+
+  - **(b)** the rate of the surviving spouse or partner pension (section 66):
+
+  - **(c)** the rate of the children’s pension (section 72):
+
+  - **(d)** the rate of the dependant’s pension (section 76):
+
+  - **(e)** the rate of the children’s bursary (section 81):
+
+  - **(f)** the lump sum payment for permanent impairment (section 98):
+
+  - **(g)** the maximum amount for motor vehicle grants (section 148):
+
+  - **(h)** the amount of the retirement lump sum payment (section 151):
+
+  - **(i)** the asset threshold for non-exempt assets (section 151):
+
+  - **(j)** the maximum amount payable for funeral expenses for a veteran whose death is attributable to qualifying service (section 153):
+
+  - **(k)** the maximum amount payable for funeral expenses for a veteran whose death is not attributable to qualifying service (section 154):
+
+  - **(l)** the lump sum payment to a surviving spouse or partner of a veteran receiving the veteran’s pension (section 174):
+
+  - **(m)** the survivor’s grant (clause 53 of Schedule 2):
+
+  - **(n)** child care payments for children of deceased veterans (clause 64 of Schedule 2).
+
+- **(2)** VANZ may adjust in the manner specified in subsection (3) any costs, amounts, or limits on costs that are not required to be adjusted under section 30 or subsection (1) of this section.
+
+- **(3)** Any adjustments under subsection (1) or (2)—
+
+  - **(a)** must be made in accordance with a prescribed formula or prescribed formulas relating to any movement in the New Zealand Consumers Price Index or any group or subgroup within the Index; and
+
+  - **(b)** have effect from the prescribed date or dates; and
+
+  - **(c)** must be published by VANZ on an Internet site maintained by or on behalf of VANZ and published in any other manner that VANZ thinks appropriate to bring the adjustments to the attention of claimants and the general public.
+
+- **(4)** VANZ is not required to adjust any amount under subsection (1) if—
+
+  - **(a)** the prescribed formula specifies a minimum movement in the New Zealand Consumers Price Index or any group or subgroup within the Index; and
+
+  - **(b)** the movement in the New Zealand Consumers Price Index, group, or subgroup is less than the minimum movement specified.
