@@ -18,4 +18,4 @@ After section 7(2)(g), insert:
 
 In regulation 7, insert as subclause (2):
 
-- **(2)** Subclause (1) does not apply to seismic surveying within Te Rohe o Te Whānau Puha Whale Sanctuary established under section 12 of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014.
+- **(2)** Subclause (1) does not apply to seismic surveying within Te Rohe o Te Whānau Puha Whale Sanctuary established under section 11 of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014.
