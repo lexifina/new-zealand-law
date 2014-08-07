@@ -18,72 +18,70 @@
 
   - **(8)** section 56 (rates of disablement pension):
 
-  - **(9)** section 57 (asset assessment):
+  - **(9)** section 66 (rate of surviving spouse or partner pension):
 
-  - **(10)** section 66 (rate of surviving spouse or partner pension):
+  - **(10)** section 72 (rate of children's pension):
 
-  - **(11)** section 72 (rate of children's pension):
+  - **(11)** section 76 (rate of dependant's pension):
 
-  - **(12)** section 76 (rate of dependant's pension):
+  - **(12)** section 81 (rate of children's bursary):
 
-  - **(13)** section 81 (rate of children's bursary):
+  - **(13)** section 88 (transport costs associated with treatment):
 
-  - **(14)** section 88 (transport costs associated with treatment):
+  - **(14)** section 90 (vocational services and assistance for spouse or partner of veteran):
 
-  - **(15)** section 90 (vocational services and assistance for spouse or partner of veteran):
+  - **(15)** section 96 (election to receive lump sum payment):
 
-  - **(16)** section 96 (election to receive lump sum payment):
+  - **(16)** section 98 (lump sum payments):
 
-  - **(17)** section 98 (lump sum payments):
+  - **(17)** section 109 (cost of ancillary services related to treatment):
 
-  - **(18)** section 98 (asset assessment):
+  - **(18)** section 140 (limits on scope of independence programme):
 
-  - **(19)** section 109 (cost of ancillary services related to treatment):
+  - **(19)** section 144 (veterans' independence programme):
 
-  - **(20)** section 140 (limits on scope of independence programme):
+  - **(20)** section 145 (aids and appliances):
 
-  - **(21)** section 144 (veterans' independence programme):
+  - **(21)** section 148 (motor vehicle grants):
 
-  - **(22)** section 145 (aids and appliances):
+  - **(22)** section 150 (asset assessment):
 
-  - **(23)** section 148 (motor vehicle grants):
+  - **(23)** section 151 (retirement lump sum):
 
-  - **(24)** section 151 (retirement lump sum):
+  - **(24)** section 153 (funeral expenses if death due to qualifying service and maximum amount for transferring body):
 
-  - **(25)** section 153 (funeral expenses if death due to qualifying service and maximum amount for transferring body):
+  - **(25)** section 154 (funeral expenses if death not due to qualifying service):
 
-  - **(26)** section 154 (funeral expenses if death not due to qualifying service):
+  - **(26)** section 156 (provision of plaques and headstones):
 
-  - **(27)** section 156 (provision of plaques and headstones):
+  - **(27)** section 157 (provision of financial advice):
 
-  - **(28)** section 157 (provision of financial advice):
+  - **(28)** section 169 (rates of veteran's pension):
 
-  - **(29)** section 169 (rates of veteran's pension):
+  - **(29)** section 170 (annual adjustment of rates of veteran's pension):
 
-  - **(30)** section 170 (annual adjustment of rates of veteran's pension):
+  - **(30)** section 174 (lump sum payment on death):
 
-  - **(31)** section 174 (lump sum payment on death):
+  - **(31)** section 208 (payments to persons other than claimants):
 
-  - **(32)** section 208 (payments to persons other than claimants):
+  - **(32)** section 212 (fees and allowances of assessors):
 
-  - **(33)** section 212 (fees and allowances of assessors):
+  - **(33)** section 216 (procedure for reviews):
 
-  - **(34)** section 216 (procedure for reviews):
+  - **(34)** section 221 (conduct of medical assessments):
 
-  - **(35)** section 221 (conduct of medical assessments):
+  - **(35)** section 229 (procedure for appeals):
 
-  - **(36)** section 229 (procedure for appeals):
+  - **(36)** section 235 (reimbursement of costs and travelling expenses of appellant, witnesses, and other participants):
 
-  - **(37)** section 235 (reimbursement of costs and travelling expenses of appellant, witnesses, and other participants):
+  - **(37)** section 240 (procedure of appeal board):
 
-  - **(38)** section 240 (procedure of appeal board):
+  - **(38)** section 247 (procedure of advisory board):
 
-  - **(39)** section 247 (procedure of advisory board):
+  - **(39)** section 254 (procedure of advisory panel):
 
-  - **(40)** section 254 (procedure of advisory panel):
+  - **(40)** Schedule 1 (application, savings, and transitional provisions):
 
-  - **(41)** Schedule 1 (application, savings, and transitional provisions):
-
-  - **(42)** Schedule 2 (entitlements).
+  - **(41)** Schedule 2 (entitlements).
 
 - **(2)** The Governor-General may, by Order in Council, make regulations for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.

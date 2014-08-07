@@ -10,8 +10,6 @@
 
   - **(c)** weekly income compensation (subpart 4); and
 
-  - **(d)** retirement lump sum (subpart 5); and
+  - **(d)** entitlements for spouses, partners, children, and dependants of deceased veterans (subpart 5); and
 
-  - **(e)** entitlements for spouses, partners, children, and dependants of deceased veterans (subpart 5); and
-
-  - **(f)** children's bursaries (subpart 6).
+  - **(e)** children's bursaries (subpart 6).

@@ -10,6 +10,4 @@
 
   - **(c)** payments for permanent impairment (subpart 4); and
 
-  - **(d)** weekly compensation (subpart 5); and
-
-  - **(e)** retirement lump sums (subpart 5).
+  - **(d)** weekly compensation (subpart 5).

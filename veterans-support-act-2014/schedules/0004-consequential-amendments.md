@@ -60,7 +60,7 @@ In section 39D(b), replace War Pensions Act 1954, apart from a child's war pensi
 
 ### Section 61DA
 
-In section 61DA(a), after 2001, insert or clause 58 of Schedule 2 of the Veterans' Support Act 2014.
+In section 61DA(a), after 2001, insert or subpart 8 of Part 5 of the Veterans' Support Act 2014.
 
 In section 61DA(b), replace section 74A of the War Pensions Act 1954 with section 174 of the Veterans' Support Act 2014.
 
@@ -230,9 +230,9 @@ In section MC 6(a), replace a parent's allowance under section 32(2) of the War 
 
 In section MC 6(b)(iii), after a parent's allowance, insert or a children's pension.
 
-Replace section MD 8(a), with:
+Replace section MD 8(c), with:
 
-- **(a)** a parent's allowance continued by clause 3 of Schedule 1 of the Veterans' Support Act 2014 or a children's pension under section 72 or 75 of that Act; or
+- **(c)** a parent's allowance continued by clause 3 of Schedule 1 of the Veterans' Support Act 2014 or a children's pension under section 72 or 75 of that Act.
 
 .
 

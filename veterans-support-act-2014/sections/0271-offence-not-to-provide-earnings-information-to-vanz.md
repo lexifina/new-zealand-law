@@ -10,7 +10,7 @@
 
   - **(d)** a veteran's pension under—
 
-    - **(i)** section 162 or 163 if the pension is subject to abatement under section 171(1); or
+    - **(i)** section 161 if the pension is subject to abatement under section 171(1); or
 
     - **(ii)** section 164:
 

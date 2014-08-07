@@ -1,6 +1,6 @@
 # Section 171: Abatement of veteran's pension
 
-- **(1)** The amount payable to a veteran who is entitled to a veteran’s pension under section 162 at the relationship (partner not receiving superannuation or pension) rate or the relationship (partner not receiving superannuation or pension) legacy rate is subject to abatement in accordance with Income Test 3.
+- **(1)** The amount payable to a veteran who is entitled to a veteran’s pension under section 161 at the relationship (partner not receiving superannuation or pension) rate or the relationship (partner not receiving superannuation or pension) legacy rate is subject to abatement in accordance with Income Test 3.
 
 - **(2)** The amount payable to a veteran who is entitled to a veteran’s pension under section 164 is subject to abatement in accordance with—
 

@@ -62,7 +62,7 @@
 
   - **(f)** retirement lump sum (subpart 7); and
 
-  - **(g)** funeral grants (subpart 8).
+  - **(g)** funeral expenses (subpart 8).
 
 - **(10)** Part 6 provides an entitlement to a veteran's pension to certain veterans and their spouses and partners who have reached the New Zealand superannuation qualification age.
 

@@ -14,4 +14,4 @@
 
   - **(e)** motor vehicle grants (subpart 6); and
 
-  - **(f)** funeral grants (subpart 8).
+  - **(f)** funeral expenses (subpart 8).
