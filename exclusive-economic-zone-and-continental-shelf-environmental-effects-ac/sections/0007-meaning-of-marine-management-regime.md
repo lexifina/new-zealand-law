@@ -24,6 +24,8 @@
 
   - **(g)** Hauraki Gulf Marine Park Act 2000:
 
+  - **(ga)** Kaikōura (Te Tai o Marokura) Marine Management Act 2014:
+
   - **(h)** Marine and Coastal Area (Takutai Moana) Act 2011:
 
   - **(i)** Marine Mammals Protection Act 1978:
@@ -37,3 +39,7 @@
   - **(m)** Submarine Cables and Pipelines Protection Act 1996:
 
   - **(n)** Wildlife Act 1953.
+
+## History
+
+- Section 7(2)(ga): inserted, on 8 August 2014, by section 30 of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).

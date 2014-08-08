@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59): section 30
+
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
 Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013
