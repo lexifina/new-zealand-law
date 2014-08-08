@@ -82,7 +82,7 @@
 
   - **(b)** grant an exemption from or modify a restriction on keeping a person in custody or detention; or
 
-  - **(c)** grant an exemption from or modify a requirement or restriction imposed by the Bill of Rights 1688, the Constitution Act 1986, the Electoral Act 1993, the Judicature Amendment Act 1972, or the New Zealand Bill of Rights Act 1990; or
+  - **(c)** grant an exemption from or modify a requirement or restriction imposed by the Bill of Rights 1688, the Constitution Act 1986, the Electoral Act 1993, the Judicature Amendment Act 1972, the New Zealand Bill of Rights Act 1990, or the Parliamentary Privilege Act 2014; or
 
   - **(d)** contain any provision having the effect of amending this section or section 3, 6, 72 to 76, or 93.
 
@@ -92,3 +92,4 @@
 
 - Section 71(3)(h): amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 71(3)(s): replaced, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
+- Section 71(6)(c): amended, on 8 August 2014, by section 33 of the Parliamentary Privilege Act 2014 (2014 No 58).

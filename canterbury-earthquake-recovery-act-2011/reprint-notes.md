@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Parliamentary Privilege Act 2014 (2014 No 58): section 33
+
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
 Land Transport Management Amendment Act 2013 (2013 No 35): section 72
