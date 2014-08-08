@@ -10,6 +10,10 @@
 
   - **(d)** have access to the logs and records of the vessel, whether required to be carried and maintained by or under this Act or otherwise:
 
+  - **(da)** have access to any safety equipment and to any document concerning the manufacture or operation of the equipment:
+
+  - **(db)** have access to any person engaged or employed to do work on the vessel so that, if the observer so wishes, the observer may discuss with that person any matter concerning his or her engagement or employment on the vessel:
+
   - **(e)** receive and transmit messages and communicate with the shore and other vessels:
 
   - **(f)** take, measure, and retain samples or whole specimens of any fish, aquatic life, seaweed, or any seabird or protected species caught:
@@ -21,3 +25,8 @@
   - **(a)** fails to provide reasonable assistance to enable the observer to exercise powers under subsection (1); or
 
   - **(b)** hinders or prevents the observer exercising those powers.
+
+## History
+
+- Section 225(1)(da): inserted, on 8 August 2014, by section 12 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 225(1)(db): inserted, on 8 August 2014, by section 12 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).

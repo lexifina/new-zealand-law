@@ -90,6 +90,8 @@
 
   - **(g)** section 105(6) (using unregistered vessel for transporting fish):
 
+  - **(ga)** section 106A(10) (using vessel while consent to registration suspended):
+
   - **(h)** section 107(9) (failure to notify chief executive):
 
   - **(ha)** section 186A(8) or section 186B(7) (contravention, other than by individual for purposes other than sale, of notice closing area or prohibiting or restricting fishing methods):
@@ -153,6 +155,7 @@
 - Section 252(3)(o): added on 1 October 2001, by section 58(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(3)(p): added on 1 October 2001, by section 58(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(3)(q): added on 1 October 2001, by section 58(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 252(5)(ga): inserted, on 8 August 2014, by section 6 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 252(5)(h): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(5)(ha): inserted, on 1 October 2001, by section 21(2) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 252(5)(ha): amended, on 1 October 2004, by section 47(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

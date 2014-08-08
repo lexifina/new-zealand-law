@@ -260,6 +260,8 @@
 - [Section 104: Provisions relating to notified users of fishing vessels](sections/0104-provisions-relating-to-notified-users-of-fishing-vessels.md)
 - [Section 105: Fish carriers must be registered](sections/0105-fish-carriers-must-be-registered.md)
 - [Section 106: Further provisions relating to registration of vessels](sections/0106-further-provisions-relating-to-registration-of-vessels.md)
+- [Section 106A: Suspension of consent to registration](sections/0106a-suspension-of-consent-to-registration.md)
+- [Section 106B: Rights of review and appeal relating to suspension of consent to registration of vessel](sections/0106b-rights-of-review-and-appeal-relating-to-suspension-of-consent-to-regis.md)
 - [Section 107: Cancellation of registration of fishing vessel](sections/0107-cancellation-of-registration-of-fishing-vessel.md)
 - [Section 108: Application of this Part to tenders](sections/0108-application-of-this-part-to-tenders.md)
 - [Section 109: Presumption that fish on registered vessel caught in New Zealand](sections/0109-presumption-that-fish-on-registered-vessel-caught-in-new-zealand.md)
@@ -661,6 +663,7 @@
 - [Section 225: Powers of observers and obligations of persons on vessels carrying observers](sections/0225-powers-of-observers-and-obligations-of-persons-on-vessels-carrying-obs.md)
 - [Section 226: Food and accommodation to be provided for observers](sections/0226-food-and-accommodation-to-be-provided-for-observers.md)
 - [Section 227: Supervision by observers of transhipments, dumping of fish, and operation of conversion factors](sections/0227-supervision-by-observers-of-transhipments-dumping-of-fish-and-operatio.md)
+- [Section 227A: Installation and maintenance of equipment on vessels may be required](sections/0227a-installation-and-maintenance-of-equipment-on-vessels-may-be-required.md)
 
 ### Part 13: Offences and penalties
 

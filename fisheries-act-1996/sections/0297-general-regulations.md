@@ -34,7 +34,7 @@
 
   - **(c)** providing for the issue, refusal, renewal, suspension, revocation, surrender, or modification of licences to receive fish, aquatic life, or seaweed by the chief executive, and the imposing of conditions on such licences, whether by the chief executive or otherwise, for persons who wish to act as fish receivers and to purchase or otherwise acquire or be in possession, in prescribed circumstances, of fish, aquatic life, or seaweed taken for the purpose of sale:
 
-  - **(ca)** requiring the installation and maintenance of equipment to monitor fishing or transportation and the payment of any associated prescribed fees and charges:
+  - **(ca)** prescribing requirements or matters relating to the installation and maintenance of equipment (including electronic equipment) to observe fishing or transportation, and to the payment of any associated prescribed fees and charges:
 
   - **(d)** requiring, or authorising the chief executive to require,—
 
@@ -100,6 +100,16 @@
 
   - **(ma)** without limiting paragraph (m), prescribing fees and charges payable under this Act in respect of the functions of the chief executive in relation to aquaculture activities or proposed aquaculture activities in the coastal marine area:
 
+  - **(mb)** without limiting paragraph (m), prescribing fees and charges payable under this Act in respect of the functions of observers, including regulations—
+
+    - **(i)** authorising the chief executive to determine the amount payable in individual cases within the minimum and maximum amounts or rates prescribed in the regulations:
+
+    - **(ii)** prescribing different amounts or rates in respect of different areas or classes of vessels:
+
+    - **(iii)** specifying the period in respect of which fees and charges are payable, which period may begin when the observer is available to board the vessel concerned while it is waiting in port:
+
+    - **(iv)** specifying the method by which the amount payable in any case is to be determined:
+
   - **(n)** creating offences in respect of the contravention of, or non-compliance with, any regulations made under this Act; and providing for the imposition of fines not exceeding $100,000, including the imposition of different fines in respect of a first offence, a second offence, and subsequent offences:
 
   - **(na)** prescribing infringement offences against this Act (which offences may not be offences of taking or possession of fish by a commercial fisher):
@@ -153,13 +163,14 @@
 ## History
 
 - Section 297(1)(b): repealed, on 1 October 2004, by section 55(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 297(1)(ca): inserted, on 1 May 2001, by section 26(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 297(1)(ca): replaced, on 8 August 2014, by section 15(1) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 297(1)(ga): inserted, on 9 September 1999, by section 66(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(ha): inserted, on 1 October 2004, by section 55(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 297(1)(hb): inserted, on 1 October 2004, by section 55(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 297(1)(i)(iii): substituted, on 9 September 1999, by section 66(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(m): substituted, on 9 September 1999, by section 66(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(ma): inserted, on 1 October 2011, by section 25 of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 297(1)(mb): inserted, on 8 August 2014, by section 15(2) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 297(1)(na): inserted, on 9 September 1999, by section 66(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(nb): inserted, on 9 September 1999, by section 66(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(nb): amended, on 1 October 2004, by section 55(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
