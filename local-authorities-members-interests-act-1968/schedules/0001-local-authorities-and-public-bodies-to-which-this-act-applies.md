@@ -36,6 +36,8 @@
 |  |  |  |
 | Licensing Trusts |  | Sale of Liquor Act 1989 (1989 No 63) |
 |  |  |  |
+| Local boards |  | Local Government Act 2002 (2002 No 84) and Local Government (Auckland Council) Act 2009 (2009 No 32) |
+|  |  |  |
 | Nassella Tussock Boards |  | Noxious Plants Act 1978 (1978 No 15): Part 2 |
 |  |  |  |
 | Pest Destruction Boards |  | Agricultural Pests Destruction Act 1967 (1967 No 147) |
@@ -46,7 +48,7 @@
 |  |  |  |
 | Regional Arts Councils |  | The Queen Elizabeth the Second Arts Council of New Zealand Act 1974 (1974 No 67) |
 |  |  |  |
-| Regional councils |  | Local Government Act 2002 (2002 No 84) |
+| Regional councils |  | Local Government Act 2002 (2002 No 84) |
 |  |  |  |
 | Regional Employment and Access Councils |  | Access Training Scheme Act 1988 (1988 No 108) |
 |  |  |  |
@@ -62,6 +64,8 @@
 |  |  |  |
 | Town Councils |  | Local Government Act 1974 (1974 No 66) |
 |  |  |  |
+
+> Schedule 1 Part 1: amended, on 8 August 2014, by section 78 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 > Schedule 1 Part 1: amended, on 30 April 2014, by section 27 of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 

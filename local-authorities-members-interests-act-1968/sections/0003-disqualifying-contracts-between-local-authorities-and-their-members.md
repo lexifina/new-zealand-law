@@ -93,7 +93,7 @@
 
 ## History
 
-- Section 3(1): substituted, on 5 November 1982, by section 2(1) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
+- Section 3(1): substituted, on 5 November 1982, by section 2(1) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 - Section 3(2): substituted, on 26 October 1971, by section 3 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
 - Section 3(2)(a): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(2)(b): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -106,7 +106,7 @@
 - Section 3(2) proviso paragraph (ii): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(2) proviso paragraph (iii): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(2) proviso paragraph (iii): amended, on 8 November 1974, by section 2(2)(a) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
-- Section 3(2) proviso paragraph (iii): amended, on 8 November 1974, by section 2(2)(b) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
+- Section 3(2) proviso paragraph (iii): amended, on 8 November 1974, by section 2(2)(b) of the Local Authorities (Members' Interests) Amendment Act 1974 (1974 No 97).
 - Section 3(2A): inserted, on 26 October 1971, by section 3 of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
 - Section 3(2A): amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(2A) proviso: amended, on 13 October 2007, by section 4(2) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -118,7 +118,7 @@
 - Section 3(3)(ab): inserted (as paragraph (aa)), on 26 October 1971, by section 4(1) of the Local Authorities (Members' Interests) Amendment Act 1971 (1971 No 40).
 - Section 3(3)(ab): paragraph number substituted, on 5 November 1982, by section 3 of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 - Section 3(3)(ab): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
-- Section 3(3)(d)(iv): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
+- Section 3(3)(d)(iv): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
 - Section 3(3)(d)(vi): amended, on 1 April 1980, by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).
 - Section 3(3)(d)(vii): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Section 3(3)(e): repealed, on 5 November 1982, by section 4(1) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
