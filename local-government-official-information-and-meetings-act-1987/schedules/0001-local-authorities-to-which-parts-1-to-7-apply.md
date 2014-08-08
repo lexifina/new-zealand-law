@@ -16,11 +16,15 @@ Irrigation boards
 
 Licensing trusts
 
+Local boards within the meaning of the Local Government Act 2002
+
 Public reserves special boards, trusts, or trust boards
 
 Regional councils
 
 Territorial authorities within the meaning of the Local Government Act 2002
+
+> Schedule 1 Part 1: amended, on 8 August 2014, by section 78 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 > Schedule 1 Part 1: amended, on 1 October 2009, by section 165 of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 

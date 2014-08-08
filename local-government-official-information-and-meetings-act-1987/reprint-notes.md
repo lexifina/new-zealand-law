@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Government Act 2002 Amendment Act 2014 (2014 No 55): section 78
+
 Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52): section 165
 
 Building Amendment Act 2013 (2013 No 100): section 77
