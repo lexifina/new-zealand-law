@@ -14,7 +14,7 @@
 
 - **(3B)** Voters at a poll held under this section decide the proposal or proposals that are the subject of the poll by voting for one of the electoral systems named in the voting document or, as the case may require, expressing a preference in respect of each of the electoral systems named in the voting document.
 
-- **(4)** Every poll under this section that is held in conjunction with a triennial general election or held after that election but not later than 21 May in the year immediately before the year in which the next triennial general election is to be held determines whether the electoral system to be used for the next 2 triennial general elections of the local authority and its community boards (if any) and any associated election is to be—
+- **(4)** Every poll under this section that is held in conjunction with a triennial general election or held after that election but not later than 21 May in the year immediately before the year in which the next triennial general election is to be held determines whether the electoral system to be used for the next 2 triennial general elections of the local authority and its local boards or community boards (if any) and any associated election is to be—
 
   - **(a)** the electoral system used at the previous general election of the local authority; or
 
@@ -24,7 +24,7 @@
 
   - **(d)** the electoral system specified in any resolution of which the electoral officer has received notice under section 31(3).
 
-- **(5)** Every poll under this section that is held at some other time determines whether the electoral system to be used at the next but one triennial general election of the local authority and its community boards (if any) and any associated election is to be—
+- **(5)** Every poll under this section that is held at some other time determines whether the electoral system to be used at the next but one triennial general election of the local authority and its local boards or community boards (if any) and any associated election is to be—
 
   - **(a)** the electoral system used at the previous general election of the local authority; or
 
@@ -40,4 +40,6 @@
 - Section 33(3A): inserted, on 25 December 2002, by section 15(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 33(3B): inserted, on 25 December 2002, by section 15(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 33(4): substituted, on 25 December 2002, by section 15(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 33(4): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 33(5): added, on 25 December 2002, by section 15(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 33(5): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).

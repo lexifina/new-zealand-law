@@ -1,6 +1,6 @@
 # Section 29: Electors may demand poll
 
-- **(1)** A specified number of electors of a local authority may, at any time, demand that a poll be held on a proposal by those electors that a specified electoral system be used at the elections of the local authority and its community boards (if any).
+- **(1)** A specified number of electors of a local authority may, at any time, demand that a poll be held on a proposal by those electors that a specified electoral system be used at the elections of the local authority and its local boards or community boards (if any).
 
 - **(2)** This section is subject to section 32.
 
@@ -12,4 +12,5 @@
 
 ## History
 
+- Section 29(1): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 29(1): amended, on 25 December 2002, by section 11 of the Local Electoral Amendment Act 2002 (2002 No 85).

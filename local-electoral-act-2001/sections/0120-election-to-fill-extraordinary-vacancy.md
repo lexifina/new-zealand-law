@@ -6,7 +6,7 @@
 
   - **(b)** the election must be held not later than 82 days after the date on which the electoral officer receives notice of the vacancy, and the provisions of this Act and any regulations made under this Act apply accordingly and with any necessary modifications.
 
-- **(2)** If an election is to be held under subsection (1), an election must be held at the same time to fill every extraordinary vacancy on the local authority or community board—
+- **(2)** If an election is to be held under subsection (1), an election must be held at the same time to fill every extraordinary vacancy on the local authority or local board or community board—
 
   - **(a)** that is unfilled at the time the extraordinary vacancy occurred; or
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 120(1)(a): amended, on 25 December 2002, by section 41 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 120(2): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).

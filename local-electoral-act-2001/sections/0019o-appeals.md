@@ -1,6 +1,6 @@
 # Section 19O: Appeals
 
-- **(1)** Any person who or organisation (including a community board) that has made submissions on a resolution made under section 19H or section 19I or section 19J may lodge a written appeal against the decision of the territorial authority or regional council at the principal office of the territorial authority or regional council on or before the date specified in the public notice of that decision.
+- **(1)** Any person who or organisation (including a local board or community board) that has made submissions on a resolution made under section 19H or section 19I or section 19J may lodge a written appeal against the decision of the territorial authority or regional council at the principal office of the territorial authority or regional council on or before the date specified in the public notice of that decision.
 
 - **(2)** That date—
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 19O: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19O(1): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).

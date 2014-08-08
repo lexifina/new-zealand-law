@@ -2,7 +2,7 @@
 
 Regulations made under section 139(1)(f) may include (without limitation)—
 
-- **(a)** provision for different forms of electoral rolls for different classes of local government areas, including (without limitation) divided local government areas, and local government areas containing 1 or more communities:
+- **(a)** provision for different forms of electoral rolls for different classes of local government areas, including (without limitation) divided local government areas, and local government areas containing 1 or more local board areas or communities:
 
 - **(b)** requirements for residential electors or ratepayer electors, or any class of residential elector or ratepayer elector, to complete and deliver specified information (whether as a condition of enrolment or otherwise):
 
@@ -16,4 +16,5 @@ Regulations made under section 139(1)(f) may include (without limitation)—
 
 ## History
 
+- Section 142(a): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 142(c): amended, on 1 July 2012, by section 58(12) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

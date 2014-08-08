@@ -8,6 +8,8 @@ This Act applies to—
 
 - **(c)** every election of 1 or more members of a regional council; and
 
+- **(ca)** every election of 1 or more members of a local board; and
+
 - **(d)** every election of 1 or more members of a community board; and
 
 - **(e)** every election of 1 or more members of a licensing trust; and
@@ -21,3 +23,7 @@ This Act applies to—
 - **(i)** any other election conducted as a consequence of a direction under section 8; and
 
 - **(j)** any referendum deemed to be a poll by section 9.
+
+## History
+
+- Section 7(ca): inserted, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).

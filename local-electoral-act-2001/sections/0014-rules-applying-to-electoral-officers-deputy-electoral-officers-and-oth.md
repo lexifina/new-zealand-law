@@ -1,6 +1,6 @@
 # Section 14: Rules applying to electoral officers, deputy electoral officers, and other electoral officials
 
-- **(1)** An electoral officer, deputy electoral officer, or other electoral official is not subject to the directions of any local authority or community board in the exercise of powers or the carrying out of duties under this Act or regulations made under this Act.
+- **(1)** An electoral officer, deputy electoral officer, or other electoral official is not subject to the directions of any local authority, local board, or community board in the exercise of powers or the carrying out of duties under this Act or regulations made under this Act.
 
 - **(2)** An electoral officer, deputy electoral officer, or other electoral official must not exercise any powers or carry out any duties under this Act or any regulations made under this Act unless he or she has made a declaration containing the prescribed details and the declaration is current.
 
@@ -14,7 +14,7 @@
 
   - **(a)** a candidate in any election to be conducted; or
 
-  - **(b)** a member of any local authority or community board for whom an election or poll is to be conducted.
+  - **(b)** a member of any local authority, local board, or community board for whom an election or poll is to be conducted.
 
 - **(5)** The chief executive of a local authority (however described) must not be appointed or act as an electoral officer, deputy electoral officer, or other electoral official, unless the local authority concerned is satisfied that no other course of action is reasonably practicable in the circumstances.
 
@@ -22,4 +22,6 @@
 
 ## History
 
+- Section 14(1): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 14(4)(b): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 14(5): amended, on 25 December 2002, by section 5 of the Local Electoral Amendment Act 2002 (2002 No 85).

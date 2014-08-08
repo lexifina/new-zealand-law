@@ -32,7 +32,7 @@
 *Duties of electoral officers*
 
 - [Section 15: General duties of electoral officer](sections/0015-general-duties-of-electoral-officer.md)
-- [Section 16: Conduct of elections and polls for territorial authorities and community boards](sections/0016-conduct-of-elections-and-polls-for-territorial-authorities-and-communi.md)
+- [Section 16: Conduct of elections and polls for territorial authorities, local boards, and community boards](sections/0016-conduct-of-elections-and-polls-for-territorial-authorities-local-board.md)
 - [Section 17: Conduct of elections and polls for local authorities that are not territorial authorities](sections/0017-conduct-of-elections-and-polls-for-local-authorities-that-are-not-terr.md)
 - [Section 18: Conduct of election or poll in conjunction with other election or poll](sections/0018-conduct-of-election-or-poll-in-conjunction-with-other-election-or-poll.md)
 - [Section 19: Conduct of separate election or poll](sections/0019-conduct-of-separate-election-or-poll.md)
@@ -42,9 +42,11 @@
 - [Section 19AA: Duties of programmers](sections/0019aa-duties-of-programmers.md)
 - [Section 19AB: Duties of certifiers](sections/0019ab-duties-of-certifiers.md)
 
-### Part 1A: Representation arrangements for elections of territorial authorities, regional councils, and community boards
+### Part 1A: Representation arrangements for elections of territorial authorities, regional councils, local boards, and community boards
 
 > Part 1A: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+
+> Part 1A heading: amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 > Heading: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
 
@@ -55,6 +57,9 @@
 - [Section 19C: Basis of election of members of territorial authority](sections/0019c-basis-of-election-of-members-of-territorial-authority.md)
 - [Section 19D: Membership of regional councils](sections/0019d-membership-of-regional-councils.md)
 - [Section 19E: Basis of election of members of regional council](sections/0019e-basis-of-election-of-members-of-regional-council.md)
+- [Section 19EA: Membership of local boards](sections/0019ea-membership-of-local-boards.md)
+- [Section 19EB: Basis of election of chairperson of local board in certain circumstances](sections/0019eb-basis-of-election-of-chairperson-of-local-board-in-certain-circumstanc.md)
+- [Section 19EC: Basis of election of members of local board](sections/0019ec-basis-of-election-of-members-of-local-board.md)
 - [Section 19F: Membership of community boards](sections/0019f-membership-of-community-boards.md)
 - [Section 19G: Basis of election of members of community board](sections/0019g-basis-of-election-of-members-of-community-board.md)
 - [Section 19H: Review of representation arrangements for elections of territorial authorities](sections/0019h-review-of-representation-arrangements-for-elections-of-territorial-aut.md)
@@ -71,7 +76,7 @@
 - [Section 19Q: Obligation to forward appeals and objections to Commission](sections/0019q-obligation-to-forward-appeals-and-objections-to-commission.md)
 - [Section 19R: Commission to determine appeals and objections](sections/0019r-commission-to-determine-appeals-and-objections.md)
 - [Section 19S: Determination of Commission](sections/0019s-determination-of-commission.md)
-- [Section 19T: Requirement for effective representation and other factors in determination of membership and basis of election of territorial authorities](sections/0019t-requirement-for-effective-representation-and-other-factors-in-determin.md)
+- [Section 19T: Requirement for effective representation and other factors in determination of membership and basis of election of territorial authorities and local boards](sections/0019t-requirement-for-effective-representation-and-other-factors-in-determin.md)
 - [Section 19U: Requirement for effective representation and other factors in determination of membership and basis of election of regional council](sections/0019u-requirement-for-effective-representation-and-other-factors-in-determin.md)
 - [Section 19V: Requirement for fair representation and other factors in determination of membership for wards, constituencies, and subdivisions](sections/0019v-requirement-for-fair-representation-and-other-factors-in-determination.md)
 - [Section 19W: Factors in determination of matters in relation to community boards](sections/0019w-factors-in-determination-of-matters-in-relation-to-community-boards.md)
@@ -137,7 +142,7 @@
 
 - [Section 38: Compilation of electoral roll](sections/0038-compilation-of-electoral-roll.md)
 - [Section 39: Public notice of procedures for enrolment as ratepayer on electoral roll](sections/0039-public-notice-of-procedures-for-enrolment-as-ratepayer-on-electoral-ro.md)
-- [Section 40: No person to be enrolled more than once for local authority or community board](sections/0040-no-person-to-be-enrolled-more-than-once-for-local-authority-or-communi.md)
+- [Section 40: No person to be enrolled more than once for local authority or local board or community board](sections/0040-no-person-to-be-enrolled-more-than-once-for-local-authority-or-local-b.md)
 - [Section 41: Supply of information by Electoral Commission](sections/0041-supply-of-information-by-electoral-commission.md)
 - [Section 42: Roll to be available for public inspection](sections/0042-roll-to-be-available-for-public-inspection.md)
 - [Section 43: Inspection of rolls at meetings and hui](sections/0043-inspection-of-rolls-at-meetings-and-hui.md)
@@ -169,6 +174,7 @@
 - [Section 57A: Candidacy for more than 1 ward or constituency or subdivision prohibited](sections/0057a-candidacy-for-more-than-1-ward-or-constituency-or-subdivision-prohibit.md)
 - [Section 57B: Candidacy for ward and membership at large prohibited](sections/0057b-candidacy-for-ward-and-membership-at-large-prohibited.md)
 - [Section 58: Candidacy for both regional council and constituent authority prohibited](sections/0058-candidacy-for-both-regional-council-and-constituent-authority-prohibit.md)
+- [Section 58AA: Prohibition on candidacy for local board](sections/0058aa-prohibition-on-candidacy-for-local-board.md)
 - [Section 58A: Prohibition on candidacy for community board](sections/0058a-prohibition-on-candidacy-for-community-board.md)
 - [Section 59: Forfeiture of deposit and refund of deposit](sections/0059-forfeiture-of-deposit-and-refund-of-deposit.md)
 - [Section 60: Withdrawal, death, or incapacity of candidate before close of nominations](sections/0060-withdrawal-death-or-incapacity-of-candidate-before-close-of-nomination.md)
@@ -223,12 +229,12 @@
 - [Section 86: Declaration of result](sections/0086-declaration-of-result.md)
 - [Section 87: Death or incapacity of elected candidate before declaration of result of election](sections/0087-death-or-incapacity-of-elected-candidate-before-declaration-of-result.md)
 - [Section 88: What happens if same person elected as mayor and another member](sections/0088-what-happens-if-same-person-elected-as-mayor-and-another-member.md)
-- [Section 88A: What happens if same person elected to both territorial authority and community board](sections/0088a-what-happens-if-same-person-elected-to-both-territorial-authority-and.md)
+- [Section 88A: What happens if same person elected to both territorial authority and local board or community board](sections/0088a-what-happens-if-same-person-elected-to-both-territorial-authority-and.md)
 - [Section 88B: Amended declaration if election under First Past the Post electoral system](sections/0088b-amended-declaration-if-election-under-first-past-the-post-electoral-sy.md)
 - [Section 88C: Amended declaration if election under Single Transferable Voting electoral system](sections/0088c-amended-declaration-if-election-under-single-transferable-voting-elect.md)
 - [Section 88D: Application of provision relating to petition for inquiry](sections/0088d-application-of-provision-relating-to-petition-for-inquiry.md)
 - [Section 88E: What happens if no amended declaration can be made](sections/0088e-what-happens-if-no-amended-declaration-can-be-made.md)
-- [Section 88F: What happens if member of community board becomes member of territorial authority](sections/0088f-what-happens-if-member-of-community-board-becomes-member-of-territoria.md)
+- [Section 88F: What happens if member of local board or community board becomes member of territorial authority](sections/0088f-what-happens-if-member-of-local-board-or-community-board-becomes-membe.md)
 - [Section 89: Electoral records](sections/0089-electoral-records.md)
 
 ### Part 4: Disputed elections and polls
@@ -319,8 +325,8 @@
 
 *Filling of extraordinary vacancies*
 
-- [Section 117: Extraordinary vacancy in local authority or community board](sections/0117-extraordinary-vacancy-in-local-authority-or-community-board.md)
-- [Section 117A: Power to fill by appointment extraordinary vacancy in community board](sections/0117a-power-to-fill-by-appointment-extraordinary-vacancy-in-community-board.md)
+- [Section 117: Extraordinary vacancy in local authority or local board or community board](sections/0117-extraordinary-vacancy-in-local-authority-or-local-board-or-community-b.md)
+- [Section 117A: Power to fill by appointment extraordinary vacancy in local board or community board](sections/0117a-power-to-fill-by-appointment-extraordinary-vacancy-in-local-board-or-c.md)
 - [Section 118: Notice of intention to fill vacancy by appointment](sections/0118-notice-of-intention-to-fill-vacancy-by-appointment.md)
 - [Section 119: Notice of intention to leave vacancy unfilled](sections/0119-notice-of-intention-to-leave-vacancy-unfilled.md)
 - [Section 120: Election to fill extraordinary vacancy](sections/0120-election-to-fill-extraordinary-vacancy.md)

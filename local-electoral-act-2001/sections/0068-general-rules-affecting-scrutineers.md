@@ -8,7 +8,7 @@
 
   - **(a)** a candidate, in the case of an election; or
 
-  - **(b)** a member or employee of any local authority or community board for whom an election or poll is being conducted; or
+  - **(b)** a member or employee of any local authority or local board or community board for whom an election or poll is being conducted; or
 
   - **(c)** under the age of 18 years.
 
@@ -31,5 +31,6 @@
 ## History
 
 - Section 68(1): amended, on 25 December 2002, by section 26(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 68(3)(b): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 68(5): substituted, on 25 December 2002, by section 26(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 68(6): added, on 25 December 2002, by section 26(2) of the Local Electoral Amendment Act 2002 (2002 No 85).

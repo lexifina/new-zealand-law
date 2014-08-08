@@ -1,10 +1,10 @@
 # Section 19JA: Minor alterations to boundaries by territorial authority
 
-- **(1)** A territorial authority may, in accordance with this section, determine by resolution new proposed boundaries of wards, communities, or subdivisions of communities of the district of the territorial authority.
+- **(1)** A territorial authority may, in accordance with this section, determine by resolution new proposed boundaries of wards, communities, or subdivisions of local board areas or communities of the district of the territorial authority.
 
 - **(2)** The territorial authority must be satisfied that,—
 
-  - **(a)** since the existing boundaries of the wards, communities, or subdivisions of communities took effect as the basis for election at the last triennial general election, there have been changes at or near those boundaries to the boundaries of 1 or more allotments; and
+  - **(a)** since the existing boundaries of the wards, communities, or subdivisions of local board areas or communities took effect as the basis for election at the last triennial general election, there have been changes at or near those boundaries to the boundaries of 1 or more allotments; and
 
   - **(b)** the proposed boundaries of the wards, communities, or subdivisions constitute only minor alterations to the existing boundaries; and
 
@@ -16,7 +16,7 @@
 
 - **(3)** Every meeting at which the territorial authority deliberates on the proposals contained in the resolution must be open to the public, except as provided by Part 7 of the Local Government Official Information and Meetings Act 1987.
 
-- **(4)** The territorial authority must refer the resolution to the Commission, together with the information concerning the communities of interest and population of the district or community, and the proposed wards, communities, or subdivisions, that is held by the territorial authority and is necessary for the purposes of subsection (6).
+- **(4)** The territorial authority must refer the resolution to the Commission, together with the information concerning the communities of interest and population of the district or local board area or community, and the proposed wards, communities, or subdivisions, that is held by the territorial authority and is necessary for the purposes of subsection (6).
 
 - **(5)** However, the territorial authority must not refer the resolution and information to the Commission after 15 January in the year of a triennial general election.
 
@@ -45,3 +45,6 @@
 ## History
 
 - Section 19JA: inserted, on 29 June 2013, by section 8 of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19JA(1): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 19JA(2)(a): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 19JA(4): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).

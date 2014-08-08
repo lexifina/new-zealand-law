@@ -1,6 +1,6 @@
 # Section 19Y: When determinations take effect
 
-- **(1)** If there are no submissions on the proposal publicly notified under section 19M by a territorial authority or regional council, or if there are no appeals against, or objections to, a resolution publicly notified under section 19N(1) by a territorial authority or a regional council, the proposal or amended proposal, as the case may be, becomes the basis for election at the next triennial general election of the territorial authority or regional council or community board, and continues in effect until a subsequent determination under this Part comes into effect, and the territorial authority or regional council must give public notice accordingly of that basis for election.
+- **(1)** If there are no submissions on the proposal publicly notified under section 19M by a territorial authority or regional council, or if there are no appeals against, or objections to, a resolution publicly notified under section 19N(1) by a territorial authority or a regional council, the proposal or amended proposal, as the case may be, becomes the basis for election at the next triennial general election of the territorial authority or regional council or local board or community board, and continues in effect until a subsequent determination under this Part comes into effect, and the territorial authority or regional council must give public notice accordingly of that basis for election.
 
 - **(2)** As soon as practicable after the publication of a public notice under subsection (1), the territorial authority or regional council by which that notice was given must—
 
@@ -20,7 +20,7 @@
 
   - **(c)** if that notice was given by a regional council, send a copy of that notice to every territorial authority whose district or a part of whose district is within the region.
 
-- **(3)** If a territorial authority or a regional council has, under subsection (1), or the Commission has, under section 19S(1), given public notice of the basis of election for the next triennial general election for a territorial authority or regional council or community board, no such basis has effect unless—
+- **(3)** If a territorial authority or a regional council has, under subsection (1), or the Commission has, under section 19S(1), given public notice of the basis of election for the next triennial general election for a territorial authority or regional council or local board or community board, no such basis has effect unless—
 
   - **(a)** a description or plan of each ward or constituency or community or subdivision has been sent to the Surveyor-General; and
 
@@ -43,4 +43,6 @@
 ## History
 
 - Section 19Y: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19Y(1): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 19Y(2)(a)(iv): amended, on 29 June 2013, by section 14 of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19Y(3): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).

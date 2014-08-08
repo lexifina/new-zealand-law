@@ -1,6 +1,6 @@
 # Section 73A: Adjournment of electoral processes
 
-- **(1)** The Governor-General may, by Order in Council made in accordance with this section, specify a later date for 1 or more of the following in respect of a triennial general election of members of 1 or more local authorities and community boards:
+- **(1)** The Governor-General may, by Order in Council made in accordance with this section, specify a later date for 1 or more of the following in respect of a triennial general election of members of 1 or more local authorities, local boards, and community boards:
 
   - **(a)** the date by which, or dates during which, a certain qualification entitles an elector to be included on the electoral roll:
 
@@ -26,7 +26,7 @@
 
 - **(7)** Upon the commencement of an Order in Council made under this section,—
 
-  - **(a)** a date specified in the order has effect in relation to the triennial general election of members of the 1 or more local authorities and community boards to which the order applies; and
+  - **(a)** a date specified in the order has effect in relation to the triennial general election of members of the 1 or more local authorities, local boards, and community boards to which the order applies; and
 
   - **(b)** this Act and any regulations made under this Act apply to the election with any necessary modifications.
 
@@ -35,3 +35,5 @@
 ## History
 
 - Section 73A: inserted, on 29 June 2013, by section 24 of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 73A(1): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 73A(7)(a): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).

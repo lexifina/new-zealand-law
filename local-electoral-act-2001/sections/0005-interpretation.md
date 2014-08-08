@@ -34,7 +34,7 @@
 
   **district** means the district of a local authority; and includes a region
 
-  **election** means election to any office in, under, or in connection with any local authority, community board, or other body required by law to be filled by the election of the electors of any local government area
+  **election** means election to any office in, under, or in connection with any local authority, local board, community board, or other body required by law to be filled by the election of the electors of any local government area
 
   **elector** means any person entitled under any law for the time being in force to vote at an election or poll, as the case may be, held under this Act
 
@@ -62,7 +62,11 @@
 
   **general ward**, in relation to the district of a territorial authority, means every ward of the district that is not a Māori ward
 
-  **local authority** means a territorial authority or regional council; and also includes any other elected or partly-elected body (other than a community board) to which this Act, or any of its predecessors, is applied or has been made to apply by any other enactment
+  **local authority** means a territorial authority or regional council; and also includes any other elected or partly-elected body (other than a local board or a community board) to which this Act, or any of its predecessors, is applied or has been made to apply by any other enactment
+
+  **local board** has the same meaning as in section 5(1) of the Local Government Act 2002
+
+  **local board area** has the same meaning as in section 5(1) of the Local Government Act 2002
 
   **local government area** means the area comprised within the jurisdiction of a local authority; and includes a subdivision of that area
 
@@ -110,7 +114,7 @@
 
   **Single Transferable Voting** means the electoral system described generally in section 5B
 
-  **subdivision** means a ward of a district of a territorial authority, a constituency of a region, or any other division of a local government area for electoral purposes or for the purposes of any poll
+  **subdivision** means a ward of a district of a territorial authority, a constituency of a region, a subdivision of a local board area or community, or any other division of a local government area for electoral purposes or for the purposes of any poll
 
   **territorial authority** has the same meaning as in section 5(1) of the Local Government Act 2002; but does not include the Minister of the Crown who is responsible for the administration of that Act
 
@@ -161,12 +165,16 @@
 - Section 5(1) *constituency*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *counting program*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *district*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) ***election***: amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) *Electoral Commission*: inserted, on 1 July 2012, by section 58(3) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 5(1) *electoral system* paragraph (b): amended, on 25 December 2002, by section 4(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *First Past the Post*: inserted, on 7 July 2004, by section 3(1) of the Local Electoral Amendment Act 2004 (2004 No 62).
 - Section 5(1) *general constituency*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *general electoral population*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *general ward*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 5(1) ***local authority***: amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 5(1) ***local board***: inserted, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 5(1) ***local board area***: inserted, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) *Māori constituency*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *Māori electoral district*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 5(1) *Māori electoral population*: inserted, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
@@ -178,5 +186,6 @@
 - Section 5(1) *region*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) *Single Transferable Voting*: inserted, on 7 July 2004, by section 3(3) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 5(1) ***subdivision***: amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) *ward*: added, on 25 December 2002, by section 4(1) of the Local Electoral Amendment Act 2002 (2002 No 85).

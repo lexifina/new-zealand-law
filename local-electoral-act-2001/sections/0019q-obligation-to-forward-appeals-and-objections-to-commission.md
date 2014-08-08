@@ -10,8 +10,9 @@ If the territorial authority or regional council receives any appeal under secti
 
 - **(d)** every appeal and objection received by the territorial authority or regional council under section 19O or section 19P; and
 
-- **(e)** such information concerning the communities of interest and population of the district or region or community, or any proposed ward or constituency or subdivision, as is held by the territorial authority or regional council and is necessary for the purposes of section 19R.
+- **(e)** such information concerning the communities of interest and population of the district or region or local board area or community, or any proposed ward or constituency or subdivision, as is held by the territorial authority or regional council and is necessary for the purposes of section 19R.
 
 ## History
 
 - Section 19Q: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19Q(e): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
