@@ -1188,6 +1188,8 @@ Lake District Waterways Authority
 
 Licensing trusts
 
+Local boards within the meaning of the Local Government Act 2002
+
 Masterton Trust Lands Trust
 
 Museum of Transport and Technology Board
@@ -1307,6 +1309,8 @@ Wellington Regional Water Board
 > Schedule 1 Part 3 Lake District Waterways Authority: inserted, on 1 July 1991, by section 25(4) of the Local Government Amendment Act 1991 (1991 No 49).
 
 > Schedule 1 Part 3 Local authority trading enterprises under Part 34A of the Local Government Act 1974: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+
+> Schedule 1 Part 3 Local boards within the meaning of the Local Government Act 2002: inserted, on 8 August 2014, by section 78 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 > Schedule 1 Part 3 Marlborough Forestry Corporation: repealed, on 1 July 1996, by section 11(2) of the Marlborough Forestry Corporation Act Repeal Act 1996 (1996 No 2 (L)).
 

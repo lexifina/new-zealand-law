@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Government Act 2002 Amendment Act 2014 (2014 No 55): section 78
+
 Te Urewera Act 2014 (2014 No 51): section 138
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
