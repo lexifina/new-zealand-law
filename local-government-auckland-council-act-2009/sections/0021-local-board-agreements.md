@@ -6,7 +6,7 @@
 
   - **(a)** the local activities to be provided in the local board area:
 
-  - **(b)** the responsibilities, duties, or powers delegated to the local board by the governing body under section 31:
+  - **(b)** the responsibilities, duties, or powers delegated to the local board by the governing body under clause 36C of Schedule 7 of the Local Government Act 2002:
 
   - **(c)** the implementation or enforcement of bylaws made by the Council as a result of a proposal from the local board.
 
@@ -26,7 +26,7 @@
 
     - **(i)** any performance measures specified in a rule made under section 261B of the Local Government Act 2002 for each activity described in clause 2(2) of Schedule 10 of that Act; and
 
-    - **(ii)** the performance measures that the Auckland Council considers will enable the public to assess the level of service for major aspects of an activity for which performance measures have not been specified under paragraph (a); and
+    - **(ii)** the performance measures that the Auckland Council considers will enable the public to assess the level of service for major aspects of an activity for which performance measures have not been specified under subparagraph (i); and
 
     - **(iii)** the performance target or targets set by the Auckland Council for each performance measure; and
 
@@ -39,4 +39,6 @@
 ## History
 
 - Section 21: substituted, on 1 November 2010, by section 22 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 21(2)(b): amended, on 8 August 2014, by section 77 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 21(5): substituted, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 21(5)(a)(ii): amended, on 8 August 2014, by section 77 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).

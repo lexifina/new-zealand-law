@@ -30,17 +30,16 @@
 
   - **(d)** the funding amount allocated to each local board under subsection (4).
 
-- **(6)** For the purposes of adopting a funding policy under subsection (1), section 102 of the Local Government Act 2002 applies, with any necessary modifications, and as if the following paragraph were added to subsection (2) of that section:
+- **(6)** For the purposes of adopting a funding policy under subsection (1), section 102 of the Local Government Act 2002 applies with any necessary modifications.
 
-  - **(f)** a local board's funding policy.
-
-- **(6A)** If the Auckland Council amends its local board's funding policy under section 93(4) of the Local Government Act 2002, only a significant amendment to the policy is required to be audited in accordance with sections 84(4) and 94 of that Act.
+- **(6A)** If the Auckland Council amends its local board's funding policy under section 93(4) of the Local Government Act 2002, only a significant amendment to the policy is required to be audited in accordance with sections 93D(4) and 94(1) of that Act.
 
 - **(7)** The Auckland Council must adopt its first policy under this section no later than the date that the LTP for the period commencing 1 July 2012 is adopted.
 
 ## History
 
 - Section 19(1): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 19(6): substituted, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 19(6): replaced, on 8 August 2014, by section 77 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 19(6A): inserted, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 19(6A): amended, on 8 August 2014, by section 77 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 19(7): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).

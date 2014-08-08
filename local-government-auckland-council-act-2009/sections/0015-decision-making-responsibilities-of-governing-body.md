@@ -4,7 +4,11 @@
 
   - **(a)** the decision making of the Auckland Council in relation to any regulatory responsibility, duty, or power conferred on, or applying to, the Council under this Act or any other enactment (for example, the responsibilities, duties, or powers conferred on, or applying to, a local authority under the Resource Management Act 1991, the Health Act 1956, the Building Act 2004, and the Civil Defence Emergency Management Act 2002); and
 
-  - **(b)** the decision making of the Auckland Council in relation to the non-regulatory activities of the Auckland Council that are allocated to the governing body in accordance with section 17; and
+  - **(b)** the decision making of the Auckland Council in relation to—
+
+    - **(i)** transport networks and infrastructure; and
+
+    - **(ii)** any non-regulatory activities of the Auckland Council that are allocated to the governing body in accordance with section 17; and
 
   - **(c)** the decision making of the Auckland Council in relation to the establishment and maintenance of capacity to provide, or ensure the provision of, services and facilities (including local activities) by the Auckland Council; and
 
@@ -26,5 +30,6 @@
 
 ## History
 
+- Section 15(1)(b): replaced, on 8 August 2014, by section 77 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 15(1)(ca): inserted, on 1 November 2010, by section 16 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 15(1)(cb): repealed, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).

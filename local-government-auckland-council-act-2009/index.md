@@ -17,6 +17,8 @@
 
 > Heading: inserted, on 1 November 2010, by section 18 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
+> Heading: repealed, on 8 August 2014, by section 77 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
 > Heading: amended, on 1 November 2010, by section 26 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
 
@@ -37,7 +39,7 @@
 - [Section 11A: Indemnification and liability of local board members](sections/0011a-indemnification-and-liability-of-local-board-members.md)
 - [Section 12: Status of local boards](sections/0012-status-of-local-boards.md)
 - [Section 13: Functions, duties, and powers of local boards](sections/0013-functions-duties-and-powers-of-local-boards.md)
-- [Section 13A: Local boards may be subject of reorganisation proposal](sections/0013a-local-boards-may-be-subject-of-reorganisation-proposal.md)
+- [Section 13A: Local boards may be subject of reorganisation proposal](sections/0013a-local-boards-may-be-subject-of-reorganisation-proposal.md) *(repealed)*
 
 *Decision making*
 
@@ -48,9 +50,9 @@
 
 *Identification of local activities and allocation of funding*
 
-- [Section 18: Local activities must be identified in LTP and annual plan](sections/0018-local-activities-must-be-identified-in-ltp-and-annual-plan.md)
+- [Section 18: Local activities must be identified in LTP and annual plan](sections/0018-local-activities-must-be-identified-in-ltp-and-annual-plan.md) *(repealed)*
 - [Section 19: Local boards funding policy](sections/0019-local-boards-funding-policy.md)
-- [Section 19A: Estimated local board funding allocation must be included in LTP and annual plan](sections/0019a-estimated-local-board-funding-allocation-must-be-included-in-ltp-and-a.md)
+- [Section 19A: Estimated local board funding allocation must be included in LTP and annual plan](sections/0019a-estimated-local-board-funding-allocation-must-be-included-in-ltp-and-a.md) *(repealed)*
 
 *Local board plans and agreements*
 
@@ -61,21 +63,21 @@
 
 *Bylaws*
 
-- [Section 24: Local board may propose bylaw](sections/0024-local-board-may-propose-bylaw.md)
-- [Section 25: Local board must consult on proposed bylaw](sections/0025-local-board-must-consult-on-proposed-bylaw.md)
-- [Section 26: Local board may propose amendment to bylaw](sections/0026-local-board-may-propose-amendment-to-bylaw.md)
-- [Section 27: Local board may propose revocation of bylaw](sections/0027-local-board-may-propose-revocation-of-bylaw.md)
-- [Section 28: Joint bylaw proposals](sections/0028-joint-bylaw-proposals.md)
+- [Section 24: Local board may propose bylaw](sections/0024-local-board-may-propose-bylaw.md) *(repealed)*
+- [Section 25: Local board must consult on proposed bylaw](sections/0025-local-board-must-consult-on-proposed-bylaw.md) *(repealed)*
+- [Section 26: Local board may propose amendment to bylaw](sections/0026-local-board-may-propose-amendment-to-bylaw.md) *(repealed)*
+- [Section 27: Local board may propose revocation of bylaw](sections/0027-local-board-may-propose-revocation-of-bylaw.md) *(repealed)*
+- [Section 28: Joint bylaw proposals](sections/0028-joint-bylaw-proposals.md) *(repealed)*
 
 *Miscellaneous matters relating to local boards and their members*
 
 - [Section 29: Application of Schedule 7 of Local Government Act 2002 to local boards and their members](sections/0029-application-of-schedule-7-of-local-government-act-2002-to-local-boards.md)
-- [Section 30: Code of conduct](sections/0030-code-of-conduct.md)
-- [Section 31: Delegations to local boards from governing body](sections/0031-delegations-to-local-boards-from-governing-body.md)
-- [Section 31A: Delegations by local boards](sections/0031a-delegations-by-local-boards.md)
-- [Section 32: Chief executive responsible for certain matters in relation to local boards](sections/0032-chief-executive-responsible-for-certain-matters-in-relation-to-local-b.md)
-- [Section 32A: Powers of Minister in relation to local board](sections/0032a-powers-of-minister-in-relation-to-local-board.md)
-- [Section 32B: Application of certain Acts to local boards](sections/0032b-application-of-certain-acts-to-local-boards.md)
+- [Section 30: Code of conduct](sections/0030-code-of-conduct.md) *(repealed)*
+- [Section 31: Delegations to local boards from governing body](sections/0031-delegations-to-local-boards-from-governing-body.md) *(repealed)*
+- [Section 31A: Delegations by local boards](sections/0031a-delegations-by-local-boards.md) *(repealed)*
+- [Section 32: Chief executive responsible for certain matters in relation to local boards](sections/0032-chief-executive-responsible-for-certain-matters-in-relation-to-local-b.md) *(repealed)*
+- [Section 32A: Powers of Minister in relation to local board](sections/0032a-powers-of-minister-in-relation-to-local-board.md) *(repealed)*
+- [Section 32B: Application of certain Acts to local boards](sections/0032b-application-of-certain-acts-to-local-boards.md) *(repealed)*
 
 ### Part 3: Transitional arrangements
 

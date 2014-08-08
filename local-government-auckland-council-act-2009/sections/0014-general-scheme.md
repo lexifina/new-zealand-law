@@ -4,7 +4,7 @@
   These are the provisions of this Act that set out how the Auckland Council, in its capacity as a local authority, makes its decisions.
   This section is by way of explanation only and does not limit or affect the other provisions of this Act or any other enactment.
 
-- **(2)** Unlike other local authorities, both the governing body and the local boards are responsible and democratically accountable for the decision making of the Auckland Council.
+- **(2)** Both the governing body and the local boards are responsible and democratically accountable for the decision making of the Auckland Council.
   Whether responsibility for making any particular decision rests with the governing body or 1 or more or all of the local boards depends on the nature of the decision being made.
 
 - **(3)** Section 15 sets out the classes of decisions that the governing body must make.
@@ -19,4 +19,5 @@
 
 ## History
 
+- Section 14(2): amended, on 8 August 2014, by section 77 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 14(3): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
