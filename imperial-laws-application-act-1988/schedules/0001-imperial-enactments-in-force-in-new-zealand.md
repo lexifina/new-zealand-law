@@ -16,7 +16,7 @@
 
 (1627) 3 Cha 1, c 1—Petition of Right.
 
-(1688) 1 Will and Mar, Sess 2, c 2—Bill of Rights 1688: the Title and Preamble, section 1 [as amended by section 62 of the Juries Act 1825 (6 Geo 4, c 50)], and section 2.
+(1688) 1 Will and Mar, Sess 2, c 2—Bill of Rights 1688: the Title and Preamble, section 1 [the ninth article of which must be taken to have, in addition to any other operation, the effect specified in section 9 of the Parliamentary Privilege Act 2014, and as amended by section 62 of the Juries Act 1825 (6 Geo 4, c 50)], and section 2.
 
 (1700) 12 and 13 Will 3, c 2—Act of Settlement 1700: the Title and Preamble, section 1, section 2 [as amended by the Accession Declaration Act 1910 (10 Edw 7 and 1 Geo 5, c 29)], and section 3 [omitting all the words after the words the Church of England as by law established].
 
@@ -73,6 +73,8 @@
 (1852) 15 and 16 Vict, c 24—Wills Act Amendment Act 1852: sections 1, 3, and 4, for persons who die before 1 November 2007.
 
 *Items omitted*.
+
+> Schedule 1 Constitutional enactments: (1688) 1 Will and Mar, Sess 2, c 2—Bill of Rights 1688: amended, on 8 August 2014, by section 36 of the Parliamentary Privilege Act 2014 (2014 No 58).
 
 > Schedule 1 Enactments relating to habeas corpus: (1640) 16 Cha 1, c 10—Habeas Corpus Act 1640: section 6 repealed, on 26 May 2001, by section 22(2) of the Habeas Corpus Act 2001 (2001 No 31).
 
