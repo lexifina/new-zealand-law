@@ -18,7 +18,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Human Rights Commission Act 1977 (1977 No 49) (RS Vol 18, p 227)
+### Human Rights Commission Act 1977 (1977 No 49) (RS Vol 18, p 227)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -30,7 +30,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Ombudsmen Act 1975 (1975 No 9) (RS Vol 21, p 657)
+### Ombudsmen Act 1975 (1975 No 9) (RS Vol 21, p 657)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -42,14 +42,14 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Race Relations Act 1971 (1971 No 150) (RS Vol 14, p 479)
+### Race Relations Act 1971 (1971 No 150) (RS Vol 14, p 479)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Securities Act 1978 (1978 No 103) (RS Vol 15, p 533)
+### Securities Act 1978 (1978 No 103) (RS Vol 15, p 533)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Wanganui Computer Centre Act 1976 (1976 No 19)
+### Wanganui Computer Centre Act 1976 (1976 No 19)
 
 *Amendment(s) incorporated in the Act(s)*.

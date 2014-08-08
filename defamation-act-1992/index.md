@@ -31,7 +31,7 @@
 
 *Absolute privilege*
 
-- [Section 13: Absolute privilege in relation to Parliamentary proceedings](sections/0013-absolute-privilege-in-relation-to-parliamentary-proceedings.md)
+- [Section 13: Absolute privilege in relation to proceedings in Parliament](sections/0013-absolute-privilege-in-relation-to-proceedings-in-parliament.md)
 - [Section 14: Absolute privilege in relation to judicial proceedings and other legal matters](sections/0014-absolute-privilege-in-relation-to-judicial-proceedings-and-other-legal.md)
 - [Section 15: Other rules of law relating to absolute privilege not affected](sections/0015-other-rules-of-law-relating-to-absolute-privilege-not-affected.md)
 

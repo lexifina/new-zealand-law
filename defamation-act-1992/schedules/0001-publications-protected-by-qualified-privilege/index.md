@@ -10,7 +10,7 @@ In this Schedule, unless the context otherwise requires,—
 
 **local authority** means a local body or public body named or specified in Schedule 1 or Schedule 2 of the Local Government Official Information and Meetings Act 1987.
 
-> Schedule 1 Part 3 *court*: amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+> Schedule 1 Part 3 *court*: amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 
 *Made under ss 16, 17, 18, 19*
 
@@ -19,9 +19,9 @@ In this Schedule, unless the context otherwise requires,—
 
 ### Part 1: Publications not subject to restrictions in section 18
 
-- [Clause 1](0001.md)
-- [Clause 2](0002.md)
-- [Clause 3](0003.md)
+- [Clause 1](0001.md) *(repealed)*
+- [Clause 2](0002.md) *(repealed)*
+- [Clause 3](0003.md) *(repealed)*
 - [Clause 4](0004.md)
 - [Clause 5](0005.md)
 - [Clause 6](0006.md)
