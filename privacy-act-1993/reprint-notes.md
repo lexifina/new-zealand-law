@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Privacy (Information Sharing Agreement between Inland Revenue and Internal Affairs) Order 2014 (LI 2014/223): clause 14
+
 Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Order 2014 (LI 2014/184): clause 14
 
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): section 27
@@ -30,8 +32,6 @@ Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 
 Health and Safety in Employment Amendment Act 2013 (2013 No 95): section 26
 
 WorkSafe New Zealand Act 2013 (2013 No 94): section 22
-
-Privacy (Information Sharing Agreement Between Inland Revenue and Internal Affairs) Order 2013 (SR 2013/374): clause 14
 
 Inquiries Act 2013 (2013 No 60): section 39
 
