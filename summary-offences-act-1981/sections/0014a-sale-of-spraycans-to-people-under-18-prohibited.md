@@ -42,7 +42,7 @@
 
     - **(iii)** a driver licence issued under the Land Transport Act 1998; or
 
-    - **(iv)** a document of the kind described in section 2A(2)(d) of the Sale of Liquor Act 1989.
+    - **(iv)** a document of the kind described in section 2A(2)﻿(d) of the Sale of Liquor Act 1989.
 
 ## History
 

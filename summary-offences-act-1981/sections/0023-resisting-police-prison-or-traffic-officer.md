@@ -4,7 +4,7 @@ Every person is liable to imprisonment for a term not exceeding 3 months or a fi
 
 - **(a)** any constable or any authorised officer, or any prison officer, or any traffic officer, acting in the execution of his duty; or
 
-- **(b)** any other person acting in aid of any such constable, authorised officer, prison officer, or traffic officer.
+- **(b)** any other person acting in aid of any such constable, authorised officer, prison officer, or traffic officer; or
 
 - **(c)** any Police dog working under the control of a Police dog handler.
 

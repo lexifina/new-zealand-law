@@ -32,6 +32,7 @@
 - [Section 12: Acts endangering safety](sections/0012-acts-endangering-safety.md)
 - [Section 13: Things endangering safety](sections/0013-things-endangering-safety.md)
 - [Section 13A: Possession of knives](sections/0013a-possession-of-knives.md)
+- [Section 13B: Possession of high-power laser pointers](sections/0013b-possession-of-high-power-laser-pointers.md)
 - [Section 14: Possession of burglary tools](sections/0014-possession-of-burglary-tools.md)
 
 *Spraycans*
