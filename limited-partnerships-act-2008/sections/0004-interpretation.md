@@ -6,6 +6,10 @@ In this Act, unless the context requires otherwise,—
 
 **chief executive** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
+**company** has the meaning set out in section 2(1) of the Companies Act 1993
+
+**control interest** has the meaning set out in sections 78B to 78E
+
 **Court** means the High Court
 
 **document** means—
@@ -20,7 +24,13 @@ In this Act, unless the context requires otherwise,—
 
 - **(b)** information electronically recorded or stored, and information derived from that information
 
+**enforcement country** means a country, State, or territory outside New Zealand prescribed for the purposes of section 8(4)
+
+**FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
+
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+
+**overseas company** has the meaning set out in section 2(1) of the Companies Act 1993
 
 **overseas limited partnership** means a partnership formed or incorporated outside New Zealand with—
 
@@ -56,5 +66,10 @@ In this Act, unless the context requires otherwise,—
 
 ## History
 
+- Section 4 *company*: inserted, on 1 September 2014, by section 4 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 4 *control interest*: inserted, on 1 September 2014, by section 20 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 4 *Deputy Registrar*: repealed, on 25 February 2012, by section 4(1) of the Limited Partnerships Amendment Act 2012 (2012 No 12).
+- Section 4 *enforcement country*: inserted, on 1 September 2014, by section 4 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 4 *FMA*: inserted, on 1 September 2014, by section 4 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 4 *overseas company*: inserted, on 1 September 2014, by section 4 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 4 *Registrar*: replaced, on 25 February 2012, by section 4(2) of the Limited Partnerships Amendment Act 2012 (2012 No 12).

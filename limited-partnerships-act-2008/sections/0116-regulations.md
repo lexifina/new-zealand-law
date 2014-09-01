@@ -28,6 +28,21 @@
 
     - **(iv)** notice of consent of a new general partner to becoming a general partner:
 
+  - **(ga)** prescribing a country, State, or territory outside New Zealand as an enforcement country for the purposes of section 8(4) if the country, State, or territory has an agreement with New Zealand that allows for the recognition and enforcement there of New Zealand judgments imposing regulatory regime criminal fines:
+
+  - **(gb)** prescribing countries, States, or territories outside New Zealand for the purposes of section 19A(2)(g):
+
+  - **(gc)** prescribing countries, States, or territories outside New Zealand for the purposes of section 19A(2)(h):
+
+  - **(gd)** prescribing information required for the purposes of section 52(1)(d)(iii) and paragraphs (h) and (n) of Schedule 2:
+
   - **(h)** providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
 
 - **(2)** In subsection (1)(a) and (g), **prescribing the form** includes specifying the content, means of communication, or any other requirement of an application without necessarily specifying the use of a particular form.
+
+## History
+
+- Section 116(1)(ga): inserted, on 1 September 2014, by section 15 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 116(1)(gb): inserted, on 1 September 2014, by section 15 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 116(1)(gc): inserted, on 1 September 2014, by section 15 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 116(1)(gd): inserted, on 1 September 2014, by section 15 of the Limited Partnerships Amendment Act 2014 (2014 No 47).

@@ -6,7 +6,7 @@
 
   - **(b)** if it appears to the Registrar that any particulars have been incorrectly entered in a register, correct those particulars.
 
-- **(2)** Before the Registrar rectifies a register under subsection (1)(a), the Registrar must—
+- **(2)** Unless a rectification or correction relates solely to the individual who provided it, the Registrar, before rectifying a register under subsection (1)(a), must—
 
   - **(a)** give written notice to the limited partnership or overseas limited partnership that an application has been made to rectify the register in relation to that limited partnership or overseas limited partnership (including details of that application); and
 
@@ -23,3 +23,7 @@
 - **(3)** Any person may deliver to the Registrar, not later than the date specified in accordance with subsection (2)(b)(iv), a written objection to a proposed rectification of the register, and the Registrar must give a copy of the objection to the applicant.
 
 - **(4)** The Registrar must not rectify the register if the Registrar receives a written objection to the proposed rectification by the date specified unless the Registrar is satisfied that the objection has been withdrawn.
+
+## History
+
+- Section 61(2): amended, on 1 September 2014, by section 21 of the Limited Partnerships Amendment Act 2014 (2014 No 47).

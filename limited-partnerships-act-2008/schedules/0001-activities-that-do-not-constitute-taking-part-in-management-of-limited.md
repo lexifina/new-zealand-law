@@ -1,4 +1,4 @@
-# Schedule : Activities that do not constitute taking part in management of limited partnership
+# Schedule 1: Activities that do not constitute taking part in management of limited partnership
 
 *Made under s 31(3)*
 

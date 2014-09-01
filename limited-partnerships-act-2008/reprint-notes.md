@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Limited Partnerships Amendment Act 2014
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): sections 105–107
 
 Limited Partnerships Amendment Act 2012

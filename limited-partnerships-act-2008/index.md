@@ -19,6 +19,12 @@
 
 > Heading: inserted, on 1 April 2014, by section 107 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
+> Heading: inserted, on 1 September 2014, by section 25 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+
+> Heading: inserted, on 1 September 2014, by section 25 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+
+> Heading: inserted, on 1 September 2014, by section 30 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+
 
 *Nature of limited partnership*
 
@@ -42,6 +48,8 @@
 
 - [Section 18: Who may be partner](sections/0018-who-may-be-partner.md)
 - [Section 19: General partner](sections/0019-general-partner.md)
+- [Section 19A: Qualifications of general partners: natural persons](sections/0019a-qualifications-of-general-partners-natural-persons.md)
+- [Section 19B: Disqualified general partner still has duties or obligations under Act](sections/0019b-disqualified-general-partner-still-has-duties-or-obligations-under-act.md)
 - [Section 20: Limited partner](sections/0020-limited-partner.md)
 - [Section 21: When person becomes general partner](sections/0021-when-person-becomes-general-partner.md)
 - [Section 22: When person becomes limited partner](sections/0022-when-person-becomes-limited-partner.md)
@@ -112,7 +120,8 @@
 - [Section 60: General partners must send written consent of new general partner to Registrar](sections/0060-general-partners-must-send-written-consent-of-new-general-partner-to-r.md)
 - [Section 61: Rectification or correction of register](sections/0061-rectification-or-correction-of-register.md)
 - [Section 62: Powers of Court](sections/0062-powers-of-court.md)
-- [Section 63: Registrar may note inactivity on register](sections/0063-registrar-may-note-inactivity-on-register.md)
+- [Section 63: Registrar's powers to insert note of inactivity or note of warning on register](sections/0063-registrar-s-powers-to-insert-note-of-inactivity-or-note-of-warning-on.md)
+- [Section 63A: Registrar must remove note of warning](sections/0063a-registrar-must-remove-note-of-warning.md)
 - [Section 64: Searches of register](sections/0064-searches-of-register.md)
 - [Section 65: Search purposes](sections/0065-search-purposes.md)
 - [Section 66: When search breaches information privacy principle](sections/0066-when-search-breaches-information-privacy-principle.md)
@@ -147,9 +156,23 @@
 *Registrar’s powers of inspection*
 
 - [Section 78: Registrar’s powers of inspection](sections/0078-registrars-powers-of-inspection.md)
+
+*Registrar's powers to identify controllers of limited partnership*
+
+- [Section 78A: Purpose of sections 78B to 78H](sections/0078a-purpose-of-sections-78b-to-78h.md)
+- [Section 78B: Control interests in partnership interests (basic rule)](sections/0078b-control-interests-in-partnership-interests-basic-rule.md)
+- [Section 78C: Extension of basic rule to powers or controls exercisable through trust, agreement, etc](sections/0078c-extension-of-basic-rule-to-powers-or-controls-exercisable-through-trus.md)
+- [Section 78D: Extension of basic rule to interests held by other persons under control or acting jointly](sections/0078d-extension-of-basic-rule-to-interests-held-by-other-persons-under-contr.md)
+- [Section 78E: Situations not giving rise to control interests](sections/0078e-situations-not-giving-rise-to-control-interests.md)
+- [Section 78F: Registrar may require persons to disclose control interests and powers to get control interests](sections/0078f-registrar-may-require-persons-to-disclose-control-interests-and-powers.md)
+- [Section 78G: Registrar may require disclosure about controllers or delegates of general partners](sections/0078g-registrar-may-require-disclosure-about-controllers-or-delegates-of-gen.md)
+- [Section 78H: Registrar may specify deadlines, form, and verification for information required under section 78F or 78G](sections/0078h-registrar-may-specify-deadlines-form-and-verification-for-information.md)
+
+*Other matters relating to Registrar's powers*
+
 - [Section 79: Disclosure of information and reports](sections/0079-disclosure-of-information-and-reports.md)
 - [Section 80: Inspector’s report admissible in liquidation proceedings](sections/0080-inspectors-report-admissible-in-liquidation-proceedings.md)
-- [Section 81: Exercise of powers under section 78 not affected by appeal](sections/0081-exercise-of-powers-under-section-78-not-affected-by-appeal.md)
+- [Section 81: Exercise of powers under section 78, 78F, 78G, or 78H not affected by appeal](sections/0081-exercise-of-powers-under-section-78-78f-78g-or-78h-not-affected-by-app.md)
 
 *Derivative actions*
 
@@ -173,6 +196,7 @@
 - [Section 96: When Registrar must deregister limited partnership](sections/0096-when-registrar-must-deregister-limited-partnership.md)
 - [Section 97: Deregistration](sections/0097-deregistration.md)
 - [Section 98: Deregistration on application of partners](sections/0098-deregistration-on-application-of-partners.md)
+- [Section 98A: Deregistration by Registrar](sections/0098a-deregistration-by-registrar.md)
 - [Section 99: Other provisions of Companies Act 1993 apply to deregistration of limited partnership](sections/0099-other-provisions-of-companies-act-1993-apply-to-deregistration-of-limi.md)
 
 *Voluntary administration*
@@ -187,6 +211,16 @@
 *Registrar*
 
 - [Section 103: Appeals from Registrar’s decisions](sections/0103-appeals-from-registrars-decisions.md)
+
+*Prohibited and disqualified persons*
+
+- [Section 103A: Persons prohibited from managing limited partnerships](sections/0103a-persons-prohibited-from-managing-limited-partnerships.md)
+- [Section 103B: Court may disqualify general partners](sections/0103b-court-may-disqualify-general-partners.md)
+- [Section 103C: Liability for contravening section 103A or 103B](sections/0103c-liability-for-contravening-section-103a-or-103b.md)
+- [Section 103D: Registrar or FMA may prohibit persons from managing limited partnerships](sections/0103d-registrar-or-fma-may-prohibit-persons-from-managing-limited-partnershi.md)
+- [Section 103E: Additional power for Registrar or FMA to prohibit persons from being involved in management of limited partnerships](sections/0103e-additional-power-for-registrar-or-fma-to-prohibit-persons-from-being-i.md)
+- [Section 103F: Appeals from FMA's exercise of power under section 103D or 103E](sections/0103f-appeals-from-fma-s-exercise-of-power-under-section-103d-or-103e.md)
+- [Section 103G: Liability for contravening section 103D or 103E](sections/0103g-liability-for-contravening-section-103d-or-103e.md)
 
 ### Part 3: Overseas limited partnerships
 
@@ -215,4 +249,5 @@
 
 ### Schedules
 
-- [Schedule : Activities that do not constitute taking part in management of limited partnership](schedules/9999-activities-that-do-not-constitute-taking-part-in-management-of-limited.md)
+- [Schedule 1: Activities that do not constitute taking part in management of limited partnership](schedules/0001-activities-that-do-not-constitute-taking-part-in-management-of-limited.md)
+- [Schedule 2: Information to be contained in annual return](schedules/0002-information-to-be-contained-in-annual-return.md)

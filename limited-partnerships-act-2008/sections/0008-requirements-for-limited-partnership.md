@@ -4,4 +4,40 @@
 
 - **(2)** A person may not be both a general partner and a limited partner of the same limited partnership at the same time.
 
-- **(3)** Subject to subsection (1), a limited partnership may have any number of general partners and limited partners.
+- **(3)** Subject to subsections (1) and (4), a limited partnership may have any number of general partners and limited partners.
+
+- **(4)** Subject to subsection (5), a limited partnership must have 1 or more of the following:
+
+  - **(a)** a general partner who is a natural person who—
+
+    - **(i)** lives in New Zealand; or
+
+    - **(ii)** lives in an enforcement country and is a director of a company that is registered (except as the equivalent of an overseas company) in that enforcement country:
+
+  - **(b)** a general partner that is a limited partnership and that has 1 or more general partners who are natural persons who—
+
+    - **(i)** live in New Zealand; or
+
+    - **(ii)** live in an enforcement country and are directors of a company that is registered (except as the equivalent of an overseas company) in that enforcement country:
+
+  - **(c)** a general partner that is a partnership governed by the Partnership Act 1908 and that has 1 or more partners who are natural persons who—
+
+    - **(i)** live in New Zealand; or
+
+    - **(ii)** live in an enforcement country and are directors of a company that is registered (except as the equivalent of an overseas company) in that enforcement country:
+
+  - **(d)** a general partner that is a company:
+
+  - **(e)** a general partner that is an overseas company registered under the Companies Act 1993 and that has 1 or more directors who are natural persons who—
+
+    - **(i)** live in New Zealand; or
+
+    - **(ii)** live in an enforcement country and are directors of a company that is registered (except as the equivalent of an overseas company) in that enforcement country.
+
+- **(5)** Every natural person who is a general partner, or who is a director, partner, or general partner of a general partner, must be qualified under section 19A.
+
+## History
+
+- Section 8(3): amended, on 1 September 2014, by section 5(1) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 8(4): inserted, on 1 September 2014, by section 5(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 8(5): inserted, on 1 September 2014, by section 5(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
