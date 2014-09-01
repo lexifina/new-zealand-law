@@ -9,3 +9,7 @@
   - **(a)** 1 or more orders may be made bringing different provisions into force on different dates and for different purposes; and
 
   - **(b)** **provision** includes any item, or any part of an item, in Schedules 1 to 3.
+
+## History
+
+- Section 2(1): this Act (except for sections 8, 17, and 31) brought into force, on 1 September 2014, by the Limited Partnerships Amendment Act 2014 Commencement Order 2014 (LI 2014/251).

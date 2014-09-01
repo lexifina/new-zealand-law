@@ -10,6 +10,6 @@
 
     - **(i)** that a general partner complies with the requirements in section 8(4) of the principal Act; and
 
-    - **(ii)** the information required under section 52(1)(d)(i) to (iii) of the principal Act in relation to that general partner.
+    - **(ii)** the information required under section 52(1)﻿(d)﻿(i) to (iii) of the principal Act in relation to that general partner.
 
-- **(3)** If a limited partnership fails to comply with subsection (2), the limited partnership does not comply with section 8(4) of the principal Act (*see* section 98A(1)(a) of the principal Act).
+- **(3)** If a limited partnership fails to comply with subsection (2), the limited partnership does not comply with section 8(4) of the principal Act (*see* section 98A(1)﻿(a) of the principal Act).

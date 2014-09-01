@@ -22,7 +22,7 @@
 
 - **(4)** Section 78 is amended by inserting the following subsection after subsection (2):
 
-  - **(2A)** When exercising the powers described in subsection (2)(aaa), the Registrar may specify—
+  - **(2A)** When exercising the powers described in subsection (2)﻿(aaa), the Registrar may specify—
 
     - **(a)** a particular form in which the confirmation or correction must be provided; and
 

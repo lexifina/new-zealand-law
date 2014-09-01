@@ -70,4 +70,4 @@
 
 - **(3)** Section 79(2) and (3) are amended by inserting , or in relation to a disclosure under section 78F, 78G, or 78H, after section 78.
 
-- **(4)** Section 79(3)(a) is amended by omitting (1) or (2) and substituting (1), (1A), (1B), or (2).
+- **(4)** Section 79(3)﻿(a) is amended by omitting (1) or (2) and substituting (1), (1A), (1B), or (2).

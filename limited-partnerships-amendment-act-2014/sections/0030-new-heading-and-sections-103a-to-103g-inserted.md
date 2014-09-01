@@ -145,7 +145,7 @@ A person who acts as a general partner of a limited partnership in contravention
 
 ## 103E: Additional power for Registrar or FMA to prohibit persons from being involved in management of limited partnerships
 
-- **(1)** This section applies in relation to a limited partnership that has been deregistered on any of the grounds described in section 98A(1)(c), (d), (e), or (f).
+- **(1)** This section applies in relation to a limited partnership that has been deregistered on any of the grounds described in section 98A(1)﻿(c), (d), (e), or (f).
 
 - **(2)** The Registrar or the FMA may, by notice in writing given to a person, prohibit that person from being a general partner or promoter of a limited partnership, or being concerned in, or taking part (whether directly or indirectly) in the management of a limited partnership during such period not exceeding 10 years after the date of the notice as is specified in the notice.
   Every notice must be published in the *Gazette*.
