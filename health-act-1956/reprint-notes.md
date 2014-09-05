@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Infectious and Notifiable Diseases Order 2014
+
 Health Amendment Act 2013
 
 Infectious and Notifiable Diseases Order 2013

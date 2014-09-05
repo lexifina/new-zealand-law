@@ -140,9 +140,11 @@ Tetanus
 
 Verotoxin-producing or shiga toxin-producing *Escherichia coli*
 
-Viral heamorrhagic fevers
+Viral haemorrhagic fevers
 
 Yellow fever
+
+> Schedule 1 Part 1 Section B: amended, on 5 September 2014, by clause 3(2) of the Infectious and Notifiable Diseases Order 2014 (LI 2014/293).
 
 > Schedule 1 Part 1 Section B: amended, on 6 September 2013, by clause 3(2) of the Infectious and Notifiable Diseases Order 2013 (SR 2013/355).
 
@@ -244,23 +246,21 @@ Venereal granuloma
 
 ### Part 3: Quarantinable infectious diseases
 
-- **(1)** avian influenza (capable of being transmitted between human beings)
+> Schedule 1 Part 3: replaced, on 5 September 2014, by clause 3(3) of the Infectious and Notifiable Diseases Order 2014 (LI 2014/293).
 
-- **(2)** cholera
+Avian influenza (capable of being transmitted between human beings)
 
-- **(3)** plague
+Cholera
 
-- **(4)** yellow fever
+Middle East Respiratory Syndrome
 
-- **(5)** non-seasonal influenza (capable of being transmitted between human beings)
+Non-seasonal influenza (capable of being transmitted between human beings)
 
-- **(6)** Middle East Respiratory Syndrome
+Plague
 
-> Schedule 1 Part 3: inserted, on 19 December 2006, by section 4(3) of the Health Amendment Act 2006 (2006 No 86).
+Viral haemorrhagic fevers (capable of being transmitted between human beings)
 
-> Schedule 1 Part 3 item 6: inserted, on 6 September 2013, by clause 3(3) of the Infectious and Notifiable Diseases Order 2013 (SR 2013/355).
-
-> Schedule 1 Part 3 item 5: inserted, at 4 pm on 29 April 2009, by clause 3(b) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
+Yellow fever
 
 ## History
 
