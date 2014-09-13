@@ -8,4 +8,8 @@
 
 - **(4)** If new co-op requires separate storage, milk supplied to independent processors must be stored in milk vats that are separate from milk vats that store milk for supply to new co-op.
 
-- **(5)** This section does not apply to milk with a unique feature that is the subject of a right, privilege, or entitlement that is conferred, or acknowledged as valid, by or under the Patents Act 1953.
+- **(5)** This section does not apply to milk with a unique feature that is the subject of a right, privilege, or entitlement that is conferred, or acknowledged as valid, by or under the Patents Act 2013.
+
+## History
+
+- Section 108(5): amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
