@@ -9,7 +9,8 @@ This is a reprint of the Crown Proceedings Act 1950 that incorporates all the am
 ### 2: Legal status
 
 Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under section 17(1) of that Act.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3: Editorial and format changes
 
@@ -17,6 +18,8 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+Patents Act 2013 (2013 No 68): section 249
 
 State Sector Amendment Act 2013 (2013 No 49): section 62
 
@@ -87,8 +90,6 @@ Government Superannuation Fund Act 1956 (1956 No 47): section 99(1)
 Māori Trustee Act 1953 (1953 No 95): section 53(1)
 
 Designs Act 1953 (1953 No 65): section 52(1)
-
-Patents Act 1953 (1953 No 64): section 119(1)
 
 Administration Act 1952 (1952 No 56): section 79(1)
 
