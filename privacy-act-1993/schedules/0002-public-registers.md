@@ -42,7 +42,8 @@
 | Local Government (Rating) Act 2002 |  | Section 27 |
 | Marriage Act 1955 |  | Section 7 |
 | Motor Vehicle Sales Act 2003 |  | Sections 52 and 73 |
-| Patents Act 1953 |  | Sections 83 and 84 |
+| Patents Act 1953 |  | section 100 |
+| Patents Act 2013 |  | section 194 |
 | Personal Property Securities Act 1999 |  | Sections 139 and 171 to 174 |
 | Plumbers, Gasfitters, and Drainlayers Act 2006 |  | Section 70 |
 | Private Security Personnel and Private Investigators Act 2010 |  | Section 97 |
@@ -59,6 +60,8 @@
 | Trade Marks Act 2002 |  | Section 181 |
 | Veterinarians Act 2005 |  | Section 22 |
 | Wine Act 2003 |  | Sections 17, 47, and 82S |
+
+> Schedule 2 Part 1: amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
 
 > Schedule 2 Part 1: amended, on 30 April 2014, by section 27 of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 

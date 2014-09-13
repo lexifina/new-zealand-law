@@ -33,6 +33,8 @@ Health and Safety in Employment Amendment Act 2013 (2013 No 95): section 26
 
 WorkSafe New Zealand Act 2013 (2013 No 94): section 22
 
+Patents Act 2013 (2013 No 68): section 249
+
 Inquiries Act 2013 (2013 No 60): section 39
 
 Land Transport Management Amendment Act 2013 (2013 No 35): section 72
