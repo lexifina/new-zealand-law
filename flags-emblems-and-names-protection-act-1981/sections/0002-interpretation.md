@@ -30,7 +30,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(e)** the Commissioner of Designs under the Designs Act 1953:
 
-- **(f)** the Commissioner of Patents under the Patents Act 1953:
+- **(f)** the Commissioner of Patents under the Patents Act 2013:
 
 - **(g)** the Commissioner of Trade Marks under the Trade Marks Act 2002:
 
@@ -55,6 +55,7 @@ and also includes any other officer acting on behalf of any officer referred to 
 - Section 2 *Minister*: replaced, on 22 October 2003, by section 3(1) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
 - Section 2 *Ministry*: inserted, on 22 October 2003, by section 3(2) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
 - Section 2 *registering authority* paragraph (d): replaced, on 22 October 2003, by section 3(3) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
+- Section 2 *registering authority* paragraph (f): amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
 - Section 2 *registering authority* paragraph (g): amended, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).
 - Section 2 *registering authority* paragraph (h): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2 *registering authority* paragraph (k): replaced, on 22 October 2003, by section 3(3) of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).

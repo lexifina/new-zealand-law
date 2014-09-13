@@ -23,6 +23,8 @@ Flags, Emblems, and Names Protection Amendment Act 2013
 
 New Zealand International Convention Centre Act 2013 (2013 No 92): section 19
 
+Patents Act 2013 (2013 No 68): section 249
+
 Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118): section 46
 
 Geneva Conventions (Third Protocol—Red Crystal Emblem) Amendment Act 2012 (2012 No 96):
