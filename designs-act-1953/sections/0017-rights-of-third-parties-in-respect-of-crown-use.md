@@ -28,4 +28,4 @@
 
   and if, at any time before the amount of any such payment has been agreed upon between the government department and the registered proprietor, that person gives notice in writing of his interest to the department, any agreement as to the amount of that payment shall be of no effect unless it is made with his consent.
 
-- **(5)** In this paragraph **exclusive licence** means a licence from the registered proprietor which confers on the licensee, or on the licensee and persons authorized by him, to the exclusion of all other persons (including the registered proprietor), any right in respect of the registered design.
+- **(5)** In this section **exclusive licence** means a licence from the registered proprietor which confers on the licensee, or on the licensee and persons authorized by him, to the exclusion of all other persons (including the registered proprietor), any right in respect of the registered design.

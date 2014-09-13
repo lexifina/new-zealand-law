@@ -12,7 +12,7 @@
 
 - **(2)** An order under this section must contain, or be subject to, the provisions that are prescribed for the protection or compensation of persons who availed themselves, or took definite steps by way of contract or otherwise to avail themselves, of the design between the date when the application became abandoned and the date on which the request is published under section 41G.
 
-- **(3)** The Commissioner must publish in the *Journal* the making of an order under subsection (1) after that order is made.
+- **(3)** The Commissioner must publish in the Journal the making of an order under subsection (1) after that order is made.
 
 ## History
 

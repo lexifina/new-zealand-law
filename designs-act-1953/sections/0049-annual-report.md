@@ -1,3 +1,7 @@
 # Section 49: Annual report
 
-The Commissioner of Patents shall, in his annual report with respect to the operation of the Patents Act 1953, include a report with respect to the operation of this Act as if it formed part of or was included in that Act.
+*[repealed]*
+
+## History
+
+- Section 49: repealed, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).

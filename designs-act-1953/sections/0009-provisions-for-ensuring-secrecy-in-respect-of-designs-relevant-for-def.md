@@ -2,7 +2,7 @@
 
 - **(1)** Where, either before or after the commencement of this Act, an application for the registration of a design has been made, and it appears to the Commissioner that the design is one of a class notified to him by the Minister of Defence as relevant for defence purposes, or is in the opinion of the Commissioner likely to be valuable for defence purposes, he may give directions for prohibiting or restricting the publication of information with respect to the design, or the communication of such information to any person or class of persons specified in the directions.
 
-- **(2)** Regulations may be made under this Act for securing that the representation or specimen of a design in the case of which directions are given under this section shall not be open to inspection at the Patent Office during the continuance in force of the directions.
+- **(2)** Regulations may be made under this Act for securing that the representation or specimen of a design in the case of which directions are given under this section shall not be open to inspection by the public during the continuance in force of the directions.
 
 - **(3)** Where the Commissioner gives any such directions as aforesaid, he shall give notice of the application and of the directions to the Minister of Defence, and thereupon the following provisions shall have effect, that is to say:
 
@@ -21,3 +21,7 @@
   - **(b)** either no directions have been given under subsection (1) in relation to the application in New Zealand or all such directions have been revoked:
 
   provided that this subsection shall not apply in relation to a design for which an application for protection has first been filed in a country outside New Zealand by a person resident outside New Zealand.
+
+## History
+
+- Section 9(2): amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).

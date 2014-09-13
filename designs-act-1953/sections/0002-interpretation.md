@@ -20,7 +20,9 @@
 
   **government department** means any department or instrument of the Executive Government of New Zealand
 
-  ***Journal*** means the *Patent Office Journal* published under subsection (1) of section 112 of the Patents Act 1953
+  **Journal** means the journal published under section 206 of the Patents Act 2013
+
+  **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
   **prescribed** means prescribed by regulations made under this Act
 
@@ -54,4 +56,6 @@
 
 - Section 2(1) *convention country*: replaced, on 14 October 1999, by section 2(2) of the Designs Amendment Act 1999 (1999 No 120).
 - Section 2(1) *court*: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 2(1) *Journal*: replaced, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
+- Section 2(1) *Ministry*: inserted, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
 - Section 2(5): inserted, on 14 October 1999, by section 2(3) of the Designs Amendment Act 1999 (1999 No 120).

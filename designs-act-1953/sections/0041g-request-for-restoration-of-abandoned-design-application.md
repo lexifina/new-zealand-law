@@ -8,7 +8,7 @@
 
 - **(4)** The Commissioner must, after considering a request, give the person who made the request a reasonable opportunity to be heard if the Commissioner is not satisfied that the default or neglect on the part of the applicant that resulted in the application being abandoned under section 7(4) was unintentional.
 
-- **(5)** The Commissioner must publish the request in the *Journal* if the Commissioner is satisfied that the default or neglect on the part of the applicant that resulted in the application being abandoned under section 7(4) was unintentional.
+- **(5)** The Commissioner must publish the request in the Journal if the Commissioner is satisfied that the default or neglect on the part of the applicant that resulted in the application being abandoned under section 7(4) was unintentional.
 
 - **(6)** An appeal to the court may be made from any decision of the Commissioner under this section or sections 41H to 41J.
 

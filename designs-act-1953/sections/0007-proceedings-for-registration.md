@@ -1,6 +1,6 @@
 # Section 7: Proceedings for registration
 
-- **(1)** An application for the registration of a design shall be made in the prescribed form and shall be filed at the Patent Office in the prescribed manner.
+- **(1)** An application for the registration of a design shall be made in the prescribed form and shall be filed with the Commissioner in the prescribed manner.
 
 - **(2)** For the purpose of deciding whether a design is new or original the Commissioner may make such searches, if any, as he thinks fit.
 
@@ -13,3 +13,7 @@
   provided that no proceedings shall be taken in respect of any infringement committed before the date on which the certificate of registration of the design under this Act is issued.
 
 - **(6)** An appeal to the court shall lie from any decision of the Commissioner under subsection (3).
+
+## History
+
+- Section 7(1): amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).

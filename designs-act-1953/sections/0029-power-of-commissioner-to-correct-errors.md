@@ -1,6 +1,6 @@
 # Section 29: Power of Commissioner to correct errors
 
-- **(1)** Where a mistake exists in the register of designs or in any document issued under this Act by reason of any error or omission on the part of the Patent Office, the Commissioner may, in accordance with the provisions of this section, correct the mistake, and for that purpose may require the production of the document.
+- **(1)** Where a mistake exists in the register of designs or in any document issued under this Act by reason of any error or omission on the part of the Commissioner, the Commissioner may, in accordance with the provisions of this section, correct the mistake, and for that purpose may require the production of the document.
 
 - **(2)** Where the Commissioner proposes to make any such correction as aforesaid he shall give notice of the proposal to the persons who appear to him to be concerned, and shall give them an opportunity to be heard before making the correction.
 
@@ -10,3 +10,7 @@
 - **(4)** Within the prescribed time after any such advertisement as aforesaid, any person interested may give notice to the Commissioner of opposition to the request, and where any such notice of opposition is given the Commissioner shall give notice thereof to the person by whom the request was made, and shall give to him and to the opponent an opportunity to be heard before he decides the case.
 
 - **(5)** An appeal to the court shall lie from any decision of the Commissioner under this section.
+
+## History
+
+- Section 29(1): amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).

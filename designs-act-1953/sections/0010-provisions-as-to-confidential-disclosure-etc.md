@@ -10,7 +10,7 @@
 
 - **(2)** An application for the registration of a design shall not be refused and the registration of a design shall not be invalidated by reason only—
 
-  - **(a)** that a representation of the design, or any article to which the design has been applied, has been displayed, with the consent of the proprietor of the design, at an international or industrial exhibition declared as such by the Commissioner by notice in the *Journal*, whether the exhibition is held in New Zealand or elsewhere; or
+  - **(a)** that a representation of the design, or any article to which the design has been applied, has been displayed, with the consent of the proprietor of the design, at an international or industrial exhibition declared as such by the Commissioner by notice in the Journal, whether the exhibition is held in New Zealand or elsewhere; or
 
   - **(b)** that after any such display as aforesaid, and during the period of the exhibition, a representation of the design or any such article as aforesaid has been displayed by any person without the consent of the proprietor; or
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 10(2)(a): amended, on 2 September 1996, by section 2 of the Designs Amendment Act 1996 (1996 No 118).
-- Section 10(2)(a): amended, on 12 November 1980, by section 5(2) of the Shop Trading Hours Amendment Act 1980 (1980 No 36).
+- Section 10(2)﻿(a): amended, on 2 September 1996, by section 2 of the Designs Amendment Act 1996 (1996 No 118).
+- Section 10(2)﻿(a): amended, on 12 November 1980, by section 5(2) of the Shop Trading Hours Amendment Act 1980 (1980 No 36).
