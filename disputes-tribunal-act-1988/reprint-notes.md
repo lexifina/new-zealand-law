@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Disputes Tribunals Amendment Act 2013
 
+Patents Act 2013 (2013 No 68): section 249
+
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Disputes Tribunals Amendment Act 2011
