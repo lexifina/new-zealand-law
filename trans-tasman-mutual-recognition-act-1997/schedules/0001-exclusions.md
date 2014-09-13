@@ -56,7 +56,7 @@ Geographical Indications Act 1994
 
 Layout Designs Act 1994
 
-Patents Act 1953
+Patents Act 2013
 
 Plant Variety Rights Act 1987
 
@@ -93,6 +93,8 @@ Gaming Duties Act 1971
 Goods and Services Tax Act 1985
 
 Stamp and Cheque Duties Act 1971
+
+> Schedule 1: amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
 
 > Schedule 1: amended, on 16 September 2011, by section 29(2) of the Trade Marks Amendment Act 2011 (2011 No 71).
 
