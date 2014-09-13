@@ -9,7 +9,8 @@ This is a reprint of the Public Works Act 1981 that incorporates all the amendme
 ### 2: Legal status
 
 Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under section 17(1) of that Act.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3: Editorial and format changes
 
@@ -23,6 +24,8 @@ Auctioneers Act 2013 (2013 No 148): section 27
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
+
+Patents Act 2013 (2013 No 68): section 249
 
 Land Transport Management Amendment Act 2013 (2013 No 35): section 72
 
