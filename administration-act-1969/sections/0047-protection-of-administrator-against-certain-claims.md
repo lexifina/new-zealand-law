@@ -33,7 +33,7 @@
 ## History
 
 - Section 47(1): replaced, on 1 July 1992, by section 242(1) of the Child Support Act 1991 (1991 No 142).
-- Section 47(1)(ca): repealed, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 6 of the Administration Amendment Act 2001 (2001 No 6).
-- Section 47(1)(d): replaced, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 6 of the Administration Amendment Act 2001 (2001 No 6).
-- Section 47(1)(ea): inserted, on 17 November 2007, by section 17 of the Succession (Homicide) Act 2007 (2007 No 95).
+- Section 47(1)﻿(ca): repealed, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 6 of the Administration Amendment Act 2001 (2001 No 6).
+- Section 47(1)﻿(d): replaced, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 6 of the Administration Amendment Act 2001 (2001 No 6).
+- Section 47(1)﻿(ea): inserted, on 17 November 2007, by section 17 of the Succession (Homicide) Act 2007 (2007 No 95).
 - Section 47(5): inserted, on 17 November 2007, by section 17 of the Succession (Homicide) Act 2007 (2007 No 95).

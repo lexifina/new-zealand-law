@@ -21,5 +21,5 @@
 - Section 79(2): replaced, on 3 June 1998, by section 6 of the Administration Amendment Act 1998 (1998 No 24).
 - Section 79(2): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by section 10 of the Administration Amendment Act 2005 (2005 No 4).
 - Section 79(2): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 10 of the Administration Amendment Act 2001 (2001 No 6).
-- Section 79(2)(a): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by section 10 of the Administration Amendment Act 2005 (2005 No 4).
-- Section 79(2)(a): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 10 of the Administration Amendment Act 2001 (2001 No 6).
+- Section 79(2)﻿(a): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by section 10 of the Administration Amendment Act 2005 (2005 No 4).
+- Section 79(2)﻿(a): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 10 of the Administration Amendment Act 2001 (2001 No 6).

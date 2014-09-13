@@ -21,5 +21,6 @@
 ## History
 
 - Section 39(2): replaced, on 22 October 2003, by section 3 of the Administration Amendment Act 2003 (2003 No 58).
+- Section 39(2)﻿(b): 5.0% per year is the rate for the purposes of section 39(2)﻿(b), on 1 July 2011, by clause 4 of the Administration (Prescribed Rate of Interest) Order 2011 (SR 2011/174).
 - Section 39(2A): inserted, on 22 October 2003, by section 3 of the Administration Amendment Act 2003 (2003 No 58).
 - Section 39(2B): inserted, on 22 October 2003, by section 3 of the Administration Amendment Act 2003 (2003 No 58).

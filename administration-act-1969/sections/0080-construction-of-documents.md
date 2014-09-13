@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 80(1): amended, on 1 January 1980, by section 9(2)(a) of the Administration Amendment Act 1979 (1979 No 38).
-- Section 80(1): amended, on 1 January 1980, by section 9(2)(b) of the Administration Amendment Act 1979 (1979 No 38).
+- Section 80(1): amended, on 1 January 1980, by section 9(2)﻿(a) of the Administration Amendment Act 1979 (1979 No 38).
+- Section 80(1): amended, on 1 January 1980, by section 9(2)﻿(b) of the Administration Amendment Act 1979 (1979 No 38).

@@ -50,9 +50,9 @@
 
   - **(a)** the attorney is discharged or removed as administrator under section 21; or
 
-  - **(b)** the power of attorney ceases to have effect in accordance with section 106 (other than subsection (1)(b)) of the Protection of Personal and Property Rights Act 1988; or
+  - **(b)** the power of attorney ceases to have effect in accordance with section 106 (other than subsection (1)﻿(b)) of the Protection of Personal and Property Rights Act 1988; or
 
-  - **(c)** the attorney is removed as administrator, as specified in section 9B(3)(b) or section 9B(4).
+  - **(c)** the attorney is removed as administrator, as specified in section 9B(3)﻿(b) or section 9B(4).
 
 ## History
 

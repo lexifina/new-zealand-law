@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Companies Amendment Act 2013 (2013 No 111): section 14
 
+Patents Act 2013 (2013 No 68): section 249
+
 High Court Fees Regulations 2013 (SR 2013/226): regulation 5(1)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): section 30(1)

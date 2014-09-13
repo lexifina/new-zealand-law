@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 9(3)(b): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by section 4 of the Administration Amendment Act 2005 (2005 No 4).
+- Section 9(3)﻿(b): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by section 4 of the Administration Amendment Act 2005 (2005 No 4).

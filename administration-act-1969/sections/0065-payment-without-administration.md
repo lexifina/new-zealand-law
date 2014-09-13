@@ -49,10 +49,10 @@
 - Section 65(2): amended, on 3 June 1998, by section 4 of the Administration Amendment Act 1998 (1998 No 24).
 - Section 65(2): amended, on 1 April 1983, pursuant to section 122(8) of the Accident Compensation Act 1982 (1982 No 181).
 - Section 65(2): amended, on 6 August 1976, by section 11(3) of the Superannuation Schemes Act 1976 (1976 No 3).
-- Section 65(2)(a): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by section 6(1) of the Administration Amendment Act 2005 (2005 No 4).
-- Section 65(2)(aa): inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 7 of the Administration Amendment Act 2001 (2001 No 6).
-- Section 65(2)(d): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by section 6(2) of the Administration Amendment Act 2005 (2005 No 4).
-- Section 65(2)(e): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 65(2)﻿(a): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by section 6(1) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 65(2)﻿(aa): inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by section 7 of the Administration Amendment Act 2001 (2001 No 6).
+- Section 65(2)﻿(d): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by section 6(2) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 65(2)﻿(e): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
 - Section 65(3): amended, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 65(3): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 65(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

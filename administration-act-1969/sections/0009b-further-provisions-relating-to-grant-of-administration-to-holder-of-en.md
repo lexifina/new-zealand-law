@@ -4,17 +4,17 @@
 
   - **(a)** section 101:
 
-  - **(b)** section 102(2)(a):
+  - **(b)** section 102(2)﻿(a):
 
-  - **(c)** section 102(2)(c):
+  - **(c)** section 102(2)﻿(c):
 
-  - **(d)** section 102(2)(d):
+  - **(d)** section 102(2)﻿(d):
 
-  - **(e)** section 102(2)(e):
+  - **(e)** section 102(2)﻿(e):
 
-  - **(f)** section 102(2)(f):
+  - **(f)** section 102(2)﻿(f):
 
-  - **(g)** section 102(2)(g):
+  - **(g)** section 102(2)﻿(g):
 
   - **(h)** section 103:
 
@@ -41,4 +41,4 @@
 ## History
 
 - Section 9B: inserted, on 3 July 1998, by section 2 of the Administration Amendment Act (No 2) 1998 (1998 No 82).
-- Section 9B(4)(c): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 9B(4)﻿(c): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

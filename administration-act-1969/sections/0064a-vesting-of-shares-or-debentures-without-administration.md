@@ -19,5 +19,5 @@
 - Section 64A: inserted, on 1 July 1994, by section 2(1) of the Administration Amendment Act 1993 (1993 No 109).
 - Section 64A(1): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 64A(3): amended, on 3 June 1998, by section 3 of the Administration Amendment Act 1998 (1998 No 24).
-- Section 64A(3)(c): amended, on 24 May 1999, by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 64A(3)(d): repealed, on 24 May 1999, by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 64A(3)﻿(c): amended, on 24 May 1999, by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 64A(3)﻿(d): repealed, on 24 May 1999, by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
