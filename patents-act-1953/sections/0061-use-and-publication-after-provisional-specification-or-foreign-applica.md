@@ -1,5 +1,7 @@
 # Section 61: Use and publication after provisional specification or foreign application
 
-- **(1)** Where a complete specification is filed or proceeded with in pursuance of an application which was accompanied by a provisional specification or by a specification treated by virtue of a direction under subsection (4) of section 9 as a provisional specification, then, notwithstanding anything in this Act, the Commissioner shall not refuse to grant the patent, and the patent shall not be revoked or invalidated by reason only that any matter described in the provisional specification or in the specification treated as aforesaid as a provisional specification was used or published at any time after the date of filing of that specification.
+*[repealed]*
 
-- **(2)** Where a complete specification is filed in pursuance of a convention application, then, notwithstanding anything in this Act, the Commissioner shall not refuse to grant the patent, and the patent shall not be revoked or invalidated by reason only that any matter disclosed in any application for protection in a convention country upon which the convention application is founded was used or published at any time after the date of that application for protection.
+## History
+
+- Section 61: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

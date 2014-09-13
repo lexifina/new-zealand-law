@@ -1,6 +1,6 @@
 # Section 100: Registration of patent attorneys
 
-- **(1)** There shall be kept at the Patent Office a register of patent attorneys.
+- **(1)** There shall be kept at IPONZ a register of patent attorneys.
 
 - **(2)** The Commissioner may register as a patent attorney any person who,—
 
@@ -17,3 +17,7 @@
 - **(3)** Regulations made under this Act may provide for the appointment of a person or persons to conduct the examinations referred to in subsection (2).
 
 - **(4)** Every person who was registered as a patent agent under the Patents, Designs, and Trade Marks Act 1921–22 immediately before the commencement of this Act shall be deemed to be registered as a patent attorney under this Act.
+
+## History
+
+- Section 100(1): amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).

@@ -1,11 +1,7 @@
 # Section 119: Repeals and savings
 
-- **(1)** The enactments specified in Schedule 1 are hereby repealed.
+*[repealed]*
 
-- **(2)** The regulations specified in Schedule 2 are hereby revoked.
+## History
 
-- **(3)** Without limiting the provisions of the Acts Interpretation Act 1924, it is hereby declared that—
-
-  - **(a)** the repeal or revocation of any provision by this Act shall not affect any document made or any thing whatsoever done under the provision so repealed or revoked or under any corresponding former provision, and every such document or thing, so far as it is subsisting or in force at the time of the repeal or revocation and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act and as if that provision had been in force when the document was made or the thing was done:
-
-  - **(b)** the transitional provisions set out in Schedule 3 shall have effect for the purposes of the transition to the provisions of this Act from the law in force before the commencement of this Act.
+- Section 119: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

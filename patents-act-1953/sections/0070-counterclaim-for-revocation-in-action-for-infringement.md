@@ -1,3 +1,7 @@
 # Section 70: Counterclaim for revocation in action for infringement
 
-A defendant in an action for infringement of a patent may, without obtaining the consent of the Attorney-General under paragraph (b) of subsection (3) of section 41, apply in accordance with rules of court by way of counterclaim in the action for revocation of the patent.
+*[repealed]*
+
+## History
+
+- Section 70: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

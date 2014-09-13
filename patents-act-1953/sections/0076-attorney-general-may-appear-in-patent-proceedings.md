@@ -1,17 +1,7 @@
 # Section 76: Attorney-General may appear in patent proceedings
 
-- **(1)** The Attorney-General, if in his opinion the public interest is or may be involved, may do all or any of the following things:
+*[repealed]*
 
-  - **(a)** institute proceedings to test the validity of any patent:
+## History
 
-  - **(b)** join the plaintiff in an action brought under section 74:
-
-  - **(c)** apply for the revocation of a patent:
-
-  - **(d)** appear and be heard in any proceedings before the court or the Commissioner for the grant, extension, amendment, or revocation of a patent, or where the validity of a patent is in question, or for a licence under a patent, or for the endorsement of a patent with the words licences of right, or for a declaration of non-infringement, and take any steps which he considers desirable as if he were a party to the proceedings:
-
-  - **(e)** intervene in and take over the control and conduct of any proceedings in which he may appear and be heard as aforesaid on behalf and with the consent of a party thereto.
-
-- **(2)** In any proceedings before the court or the Commissioner (other than proceedings under section 16) any party who intends to question the validity of a patent shall give notice of that intention to the Solicitor-General at least 21 days before the hearing, and shall supply the Solicitor-General with a copy of such papers filed in the proceedings by himself and by any other party as the Solicitor-General requires.
-
-- **(3)** In any proceedings in which the Attorney-General appears in accordance with this section, costs may be awarded either to or against the Attorney-General.
+- Section 76: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

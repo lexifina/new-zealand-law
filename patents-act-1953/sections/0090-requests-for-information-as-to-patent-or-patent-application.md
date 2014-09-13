@@ -1,3 +1,7 @@
 # Section 90: Requests for information as to patent or patent application
 
-The Commissioner shall, on request made to him in the prescribed manner by any person and on payment of the prescribed fee, furnish the person making the request with such information relating to any patent or application for a patent as may be specified in the request, being information in respect of any such matters as may be prescribed.
+*[repealed]*
+
+## History
+
+- Section 90: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

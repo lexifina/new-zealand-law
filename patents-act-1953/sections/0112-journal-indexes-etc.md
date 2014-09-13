@@ -1,7 +1,7 @@
 # Section 112: *Journal*, indexes, etc
 
-- **(1)** The Commissioner shall issue periodically a journal to be called the *Patent Office Journal*, and, subject to the provisions of subsection (1) of section 91, shall publish therein all such particulars of applications for patents (whether filed before or after the commencement of this Act) as are prescribed by regulations made under this Act and all such other matters as are directed by this Act or otherwise by law to be published therein and such other matters and information as may appear to him to be useful or important to proprietors of patents registered or subsisting in New Zealand.
+*[repealed]*
 
-- **(2)** The Commissioner may prepare and publish in such form as he deems expedient indexes, specifications, abridgments of specifications, catalogues, and other works relating to inventions and patents as he thinks fit.
+## History
 
-- **(3)** The Commissioner may maintain and revise from time to time a classification by subject matter of specifications filed in New Zealand and open to public inspection and of such printed publications relating to patents published in New Zealand as may be necessary or useful for the purpose of determining with readiness and accuracy the novelty of inventions for which applications for patents are filed.
+- Section 112: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

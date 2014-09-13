@@ -1,11 +1,7 @@
 # Section 65: Disputes as to inventions made by employees
 
-- **(1)** Where a dispute arises between an employer and a person who is or was at the material time his employee as to the rights of the parties in respect of an invention made by the employee either alone or jointly with other employees or in respect of any patent granted or to be granted in respect thereof, the Commissioner may, upon application made to him in the prescribed manner by either of the parties, and after giving to each of them an opportunity to be heard, determine the matter in dispute, and may make such orders for giving effect to his decision as he considers expedient:
+*[repealed]*
 
-  provided that if it appears to the Commissioner upon any application under this section that the matter in dispute involves questions which would more properly be determined by the court, he may decline to deal therewith.
+## History
 
-- **(2)** In proceedings before the court between an employer and a person who is or was at the material time his employee, or upon application made to the Commissioner under subsection (1), the court or Commissioner may, unless satisfied that one or other of the parties is entitled, to the exclusion of the other, to the benefit of an invention made by the employee, by order provide for the apportionment between them of the benefit of the invention, and of any patent granted or to be granted in respect thereof, in such manner as the court or Commissioner considers just.
-
-- **(3)** A decision of the Commissioner under this section shall have the same effect as between the parties and persons claiming under them as a decision of the court.
-
-- **(4)** An appeal to the court shall lie from any decision of the Commissioner under this section.
+- Section 65: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

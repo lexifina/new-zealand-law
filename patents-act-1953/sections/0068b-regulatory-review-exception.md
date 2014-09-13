@@ -1,7 +1,7 @@
 # Section 68B: Regulatory review exception
 
-It is not an infringement of a patent for a person to make, use, exercise, or vend the invention concerned solely for uses reasonably related to the development and submission of information required under New Zealand law or the law of any other country that regulates the manufacture, construction, use, or sale of any product.
+*[repealed]*
 
 ## History
 
-- Section 68B: inserted, on 19 December 2002, by section 3 of the Patents Amendment Act 2002 (2002 No 72).
+- Section 68B: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

@@ -1,15 +1,7 @@
 # Section 75: Power of court to make declaration as to non-infringement
 
-- **(1)** A declaration that the use by any person of any process, or the making or use or sale by any person of any article, does not or would not constitute an infringement of a claim of a patent may be made by the court in proceedings between that person and the patentee or the holder of an exclusive licence under the patent, notwithstanding that no assertion to the contrary has been made by the patentee or licensee, if it is shown—
+*[repealed]*
 
-  - **(a)** that the plaintiff has applied in writing to the patentee or licensee for a written acknowledgment to the effect of the declaration claimed, and has furnished him with full particulars in writing of the process or article in question; and
+## History
 
-  - **(b)** that the plaintiff has undertaken to pay a reasonable sum for expenses of the patentee or licensee in obtaining advice in respect of the declaration sought; and
-
-  - **(c)** that the patentee or licensee has refused or neglected to give such an acknowledgment.
-
-- **(2)** The costs of all parties in proceedings for a declaration brought by virtue of this section shall be in the discretion of the court.
-
-- **(3)** The validity of a claim of the specification of a patent shall not be called in question in proceedings for a declaration brought by virtue of this section, and accordingly the making or refusal of such a declaration in the case of a patent shall not be deemed to imply that the patent is valid.
-
-- **(4)** Proceedings for a declaration may be brought by virtue of this section at any time after the date of the publication of the complete specification in pursuance of an application for a patent, and references in this section to the patentee shall be construed accordingly.
+- Section 75: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

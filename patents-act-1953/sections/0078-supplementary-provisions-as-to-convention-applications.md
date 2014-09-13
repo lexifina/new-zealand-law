@@ -1,11 +1,7 @@
 # Section 78: Supplementary provisions as to convention applications
 
-- **(1)** Where a person has applied for protection for an invention by an application which,—
+*[repealed]*
 
-  - **(a)** in accordance with the terms of a treaty subsisting between any 2 or more convention countries, is equivalent to an application duly made in any one of those convention countries; or
+## History
 
-  - **(b)** in accordance with the law of any convention country, is equivalent to an application duly made in that convention country,—
-
-  he shall be deemed for the purposes of this Act to have applied in that convention country.
-
-- **(2)** For the purpose of this Act, matter shall be deemed to have been disclosed in an application for protection in a convention country if it was claimed or disclosed (otherwise than by way of disclaimer or acknowledgment of prior art) in that application or in documents submitted by the applicant for protection in support of and at the same time as that application; but no account shall be taken of any disclosure effected by any such document unless a copy of the document is filed at the Patent Office with the convention application or within such period as may be prescribed after the filing of that application.
+- Section 78: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

@@ -1,7 +1,7 @@
 # Section 72: Proceedings for infringement by exclusive licensee
 
-- **(1)** Subject to the provisions of this section and of section 85, the holder of an exclusive licence under a patent shall have the like right as the patentee to take proceedings in respect of any infringement of the patent committed after the date of the licence, and in awarding damages or granting any other relief in any such proceedings, the court shall take into consideration any loss suffered or likely to be suffered by the exclusive licensee as such or, as the case may be, the profits earned by means of the infringement so far as it constitutes an infringement of the rights of the exclusive licensee as such.
+*[repealed]*
 
-- **(2)** In any proceedings taken by the holder of an exclusive licence by virtue of this section, the patentee shall, unless he is joined as plaintiff in the proceedings, be added as defendant:
+## History
 
-  provided that a patentee so added as defendant shall not be liable for any costs unless he defends the proceedings.
+- Section 72: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

@@ -1,7 +1,7 @@
 # Section 18: Supplementary provisions as to examination, etc
 
-- **(1)** The powers of the Commissioner under section 14 or section 16 may be exercised either before or after the complete specification has been accepted or a patent granted to the applicant, and references in those sections to the applicant shall accordingly be construed as including references to the patentee.
+*[repealed]*
 
-- **(2)** Where a complete specification is amended under the foregoing provisions of this Act before it has been accepted, the amended specification shall be examined and investigated in like manner as the original specification.
+## History
 
-- **(3)** The examination and investigations required by the foregoing provisions of this Act shall not be deemed to warrant the validity of any patent, and no liability shall be incurred by the Patent Office or any officer thereof by reason of or in connection with any such examination or investigation or any report or other proceedings consequent thereon.
+- Section 18: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

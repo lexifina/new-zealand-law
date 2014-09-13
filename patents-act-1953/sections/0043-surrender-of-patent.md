@@ -1,11 +1,7 @@
 # Section 43: Surrender of patent
 
-- **(1)** A patentee may at any time by notice given to the Commissioner offer to surrender his patent.
+*[repealed]*
 
-- **(2)** Where such an offer is made, the Commissioner shall advertise the offer in the prescribed manner; and within the prescribed period after such advertisement any person interested may give notice to the Commissioner of opposition to the surrender.
+## History
 
-- **(3)** Where any such notice of opposition is duly given, the Commissioner shall notify the patentee.
-
-- **(4)** If the Commissioner (after hearing the patentee and any opponent, if desirous of being heard) is satisfied that the patent may properly be surrendered, he may accept the offer and by order revoke the patent.
-
-- **(5)** An appeal to the court shall lie from any decision of the Commissioner under this section.
+- Section 43: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

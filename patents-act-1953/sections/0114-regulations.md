@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 114(2)(l): inserted, on 1 December 1992, by section 9 of the Patents Amendment Act 1992 (1992 No 81).
+- Section 114(2)﻿(l): inserted, on 1 December 1992, by section 9 of the Patents Amendment Act 1992 (1992 No 81).
 - Section 114(3): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

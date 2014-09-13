@@ -1,7 +1,7 @@
 # Section 26C: International filing date
 
-A Treaty application shall be deemed to have been filed in New Zealand on its international filing date.
+*[repealed]*
 
 ## History
 
-- Section 26C: inserted, on 1 December 1992, by section 7 of the Patents Amendment Act 1992 (1992 No 81).
+- Section 26C: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

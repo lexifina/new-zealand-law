@@ -1,3 +1,7 @@
 # Section 69: Order for account in action for infringement
 
-In an action for infringement of a patent the plaintiff shall be entitled, at his option, to an account of profits instead of damages.
+*[repealed]*
+
+## History
+
+- Section 69: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

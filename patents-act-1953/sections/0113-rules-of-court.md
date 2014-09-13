@@ -1,8 +1,7 @@
 # Section 113: Rules of court
 
-- **(1)** Rules regulating the practice and procedure of the court in proceedings under this Act may be made in accordance with the provisions of section 3 of the Judicature Amendment Act 1930.
-  Subject thereto, such proceedings shall be taken in accordance with the practice and procedure of the court in like cases.
+*[repealed]*
 
-- **(2)** Any such rules may make provision for the appointment of scientific advisers to assist the court in proceedings for infringement of patents and in proceedings under this Act and for regulating the functions and remuneration of those advisers.
+## History
 
-- **(3)** Any action for infringement of a patent shall be tried without a jury, unless the court otherwise directs.
+- Section 113: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

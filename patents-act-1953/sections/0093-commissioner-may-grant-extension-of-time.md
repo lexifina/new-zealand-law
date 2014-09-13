@@ -1,11 +1,7 @@
 # Section 93: Commissioner may grant extension of time
 
-- **(1)** Where by this Act anything is required to be done within a prescribed time, and by reason of delay in the Patent Office the thing is not so done, the Commissioner may extend the time for the doing of the thing.
+*[repealed]*
 
-- **(2)** Where, having regard to the procedure specified and the information required under sections 12 to 16 or any regulations under those sections, the Commissioner is satisfied that the circumstances warrant an extension or extensions of the period specified in subsection (1) of section 19, the Commissioner may extend the period prescribed therein for complying with any requirement imposed on the applicant by or under this Act; and the said subsection shall then be read as if the period so extended had been substituted for the period of 15 months therein mentioned.
+## History
 
-- **(3)** Where an extension of period has been allowed under subsection (2), the period so allowed shall be extended by the Commissioner to such further period, not exceeding 3 months, as may be specified in a notice given by the applicant to the Commissioner, if the notice is given and the prescribed fee is paid before the expiration of the further period so specified.
-
-- **(4)** No fees shall be payable in respect of any extension of time granted under subsection (1) or subsection (2).
-
-- **(5)** The powers conferred on the Commissioner by this section may be exercised notwithstanding that in any case the time limited may have expired.
+- Section 93: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

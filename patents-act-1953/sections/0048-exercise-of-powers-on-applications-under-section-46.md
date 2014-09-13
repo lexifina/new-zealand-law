@@ -1,7 +1,7 @@
 # Section 48: Exercise of powers on applications under section 46
 
-The powers of the court on an application under section 46 shall be exercised with a view to securing that the inventor or other person beneficially entitled to a patent shall receive reasonable remuneration having regard to the nature of the invention.
+*[repealed]*
 
 ## History
 
-- Section 48: replaced, on 1 January 1995, by section 9 of the Patents Amendment Act 1994 (1994 No 122).
+- Section 48: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

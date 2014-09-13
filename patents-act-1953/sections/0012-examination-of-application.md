@@ -1,27 +1,7 @@
 # Section 12: Examination of application
 
-- **(1)** Subject to section 26G, when the complete specification has been filed in respect of an application for a patent, the application and specification or specifications shall be referred by the Commissioner to an examiner.
-
-- **(2)** If the examiner reports that the application or any specification filed in pursuance thereof does not comply with the requirements of this Act or of any regulations made thereunder, or that there is lawful ground of objection to the grant of a patent in pursuance of the application, the Commissioner may either—
-
-  - **(a)** refuse to proceed with the application; or
-
-  - **(b)** require the application or any such specification as aforesaid to be amended before he proceeds with the application.
-
-- **(3)** At any time after an application has been filed under this Act and before acceptance of the complete specification, the Commissioner may, at the request of the applicant and upon payment of the prescribed fee, direct that the application shall be post-dated to such date as may be specified in the request:
-
-  provided that—
-
-  - **(a)** no application shall be post-dated under this subsection to a date later than 6 months from the date on which it was actually made or would, but for this subsection, be deemed to have been made; and
-
-  - **(b)** a convention application shall not be post-dated under this subsection to a date later than the last date on which, under the foregoing provisions of this Act, the application could have been made.
-
-- **(4)** Where an application or specification filed under this Act is amended before acceptance of the complete specification, the Commissioner may direct that the application or specification shall be post-dated to the date on which the amendment is first filed.
-
-- **(5)** Regulations made under this Act may make provision for securing that where, at any time after an application or specification has been filed under this Act and before acceptance of the complete specification, a fresh application or specification is filed in respect of any part of the subject matter of the first-mentioned application or specification, the Commissioner may on request direct that the fresh application or specification shall be ante-dated to a date not earlier than the date of filing of the first-mentioned application or specification.
-
-- **(6)** An appeal to the court shall lie from any decision of the Commissioner under subsection (2) or subsection (4).
+*[repealed]*
 
 ## History
 
-- Section 12(1): amended, on 1 December 1992, by section 4 of the Patents Amendment Act 1992 (1992 No 81).
+- Section 12: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

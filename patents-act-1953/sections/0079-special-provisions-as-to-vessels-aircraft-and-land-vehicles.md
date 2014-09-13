@@ -1,9 +1,7 @@
 # Section 79: Special provisions as to vessels, aircraft, and land vehicles
 
-Where a vessel or aircraft registered in a convention country, or a land vehicle owned by a person ordinarily resident in such a country, comes into New Zealand (including the territorial waters thereof) temporarily or accidentally only, the rights conferred by a patent for an invention shall not be deemed to be infringed by the use of the invention—
+*[repealed]*
 
-- **(a)** in the body of the vessel or in the machinery, tackle, apparatus, or other accessories thereof, so far as the invention is used on board the vessel and for its actual needs only; or
+## History
 
-- **(b)** in the construction or working of the aircraft or land vehicle or of the accessories thereof,—
-
-as the case may be.
+- Section 79: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

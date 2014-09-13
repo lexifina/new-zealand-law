@@ -1,5 +1,7 @@
 # Section 111: Declaration by person under disability
 
-- **(1)** If any person is incapable of making any declaration, or doing anything required or permitted by or under this Act because he is not of full age and capacity, the guardian, committee, or statutory administrator (if any) of the person subject to the disability, or (if there is none) any person appointed by any court possessing jurisdiction in respect of his property, may make that declaration, or a declaration as nearly corresponding thereto as circumstances permit, and do that thing in the name and on behalf of the person subject to the disability.
+*[repealed]*
 
-- **(2)** An appointment may be made by the court for the purposes of this section upon the application of any person acting on behalf of the person subject to the disability, or of any other person interested in the making of the declaration or the doing of the thing.
+## History
+
+- Section 111: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

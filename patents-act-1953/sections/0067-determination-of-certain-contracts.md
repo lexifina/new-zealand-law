@@ -1,5 +1,7 @@
 # Section 67: Determination of certain contracts
 
-- **(1)** Any contract for the sale or lease of a patented article or for licence to manufacture, use, or work a patented article or process, or relating to any such sale, lease, or licence, whether made before or after the commencement of this Act, may at any time after the patent or all the patents by which the article or process was protected at the time of the making of the contract has or have ceased to be in force, and notwithstanding anything to the contrary in the contract or in any other contract, be determined by either party on giving 3 months' notice in writing to the other party.
+*[repealed]*
 
-- **(2)** The provisions of this section shall be without prejudice to any right of determining a contract exercisable apart from this section.
+## History
+
+- Section 67: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).

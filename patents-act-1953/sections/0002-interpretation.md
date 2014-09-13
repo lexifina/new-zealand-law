@@ -32,7 +32,9 @@
 
   **invention** means any manner of new manufacture the subject of letters patent and grant of privilege within section 6 of the Statute of Monopolies and any new method or process of testing applicable to the improvement or control of manufacture; and includes an alleged invention
 
-  **Journal** means the *Patent Office Journal* published under subsection (1) of section 112
+  **IPONZ** means the Intellectual Property Office of New Zealand
+
+  **journal** means the journal published under section 206 of the Patents Act 2013
 
   **Minister** means the Minister of Commerce
 
@@ -66,7 +68,7 @@
 
   **Treaty application** means an international application—
 
-  - **(a)** which contains a request specifying New Zealand as a designated State under Article 4(1)(ii) of the Patent Cooperation Treaty; and
+  - **(a)** which contains a request specifying New Zealand as a designated State under Article 4(1)﻿(ii) of the Patent Cooperation Treaty; and
 
   - **(b)** which has been given an international filing date
 
@@ -103,6 +105,8 @@
 - Section 2(1) *international application*: inserted, on 1 December 1992, by section 2 of the Patents Amendment Act 1992 (1992 No 81).
 - Section 2(1) *International Bureau*: inserted, on 1 December 1992, by section 2 of the Patents Amendment Act 1992 (1992 No 81).
 - Section 2(1) *international filing date*: inserted, on 1 December 1992, by section 2 of the Patents Amendment Act 1992 (1992 No 81).
+- Section 2(1) *IPONZ*: inserted, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
+- Section 2(1) *journal*: replaced, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
 - Section 2(1) *Minister*: replaced, on 1 December 1988, by section 4(1) of the Trade and Industry Act Repeal Act 1988 (1988 No 156).
 - Section 2(1) *Patent Cooperation Treaty*: inserted, on 1 December 1992, by section 2 of the Patents Amendment Act 1992 (1992 No 81).
 - Section 2(1) *receiving Office*: inserted, on 1 December 1992, by section 2 of the Patents Amendment Act 1992 (1992 No 81).

@@ -1,7 +1,7 @@
 # Section 26H: Publication of Treaty applications
 
-The publication of a Treaty application, pursuant to Article 21 of the Patent Cooperation Treaty, shall confer no rights or privileges on the applicant under this Act, and shall have no effect other than to confer upon the application the status of a published document for the purpose of any investigation under this Act.
+*[repealed]*
 
 ## History
 
-- Section 26H: inserted, on 1 December 1992, by section 7 of the Patents Amendment Act 1992 (1992 No 81).
+- Section 26H: repealed, on 13 September 2014, by section 247(1) of the Patents Act 2013 (2013 No 68).
