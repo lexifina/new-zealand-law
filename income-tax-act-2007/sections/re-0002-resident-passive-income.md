@@ -103,7 +103,7 @@
 - **(8)** The RWT substitution payment is treated as an amount of resident passive income that is beneficiary income, with the same nature as the RPI beneficiary income.
   There is no liability or obligation to withhold RWT in relation to the RWT substitution payment.
 
-*Defined in this Act: amount, attributed repatriation, beneficiary, beneficiary income, building society, combined imputation and FDP ratio, Commissioner, company, dividend, excluded income, exempt income, exempt interest, friendly society, FDP ratio, group investment fund, group of companies, imputation ratio, interest, New Zealand, non-cash dividend, non-resident, non-resident passive income, pay, portfolio investment entity, replacement payment, resident passive income, RWT, RWT exemption certificate, RWT proxy, RWT substitution payment, share, share-lending arrangement, source in New Zealand, tax pooling account, taxable Maori authority distribution, trustee, unit trust, withdrawable share*
+*Defined in this Act: amount, attributed repatriation, beneficiary, beneficiary income, building society, combined imputation and FDP ratio, Commissioner, company, dividend, excluded income, exempt income, exempt interest, friendly society, FDP ratio, group investment fund, group of companies, imputation ratio, inflation-indexed instrument, interest, New Zealand, non-cash dividend, non-resident, non-resident passive income, pay, portfolio investment entity, replacement payment, resident passive income, RWT, RWT exemption certificate, RWT proxy, RWT substitution payment, share, share-lending arrangement, source in New Zealand, tax pooling account, taxable Maori authority distribution, trustee, unit trust, withdrawable share*
 
 ## History
 

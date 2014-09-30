@@ -115,7 +115,7 @@
 
     - **(iii)** the other general limitations still apply.
 
-*Defined in this Act: agreement for the sale and purchase of property or services, amount, assessable income, associated person, business, company, deduction, financial arrangement, financial arrangements rules, general limitation, general permission, group of companies, income year, limited-recourse arrangement, supplement, tax loss, tax year*
+*Defined in this Act: agreement for the sale and purchase of property or services, amount, arrangement, assessable income, associated person, business, company, deduction, financial arrangement, financial arrangements rules, general limitation, general permission, group of companies, income year, limited-recourse arrangement, supplement, tax loss, tax year*
 
 ## History
 

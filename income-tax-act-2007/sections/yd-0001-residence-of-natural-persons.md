@@ -46,9 +46,9 @@
 
 ### Treatment of non-resident seasonal workers
 
-- **(11)** Despite subsection (3), a non-resident seasonal worker is treated for the duration of their employment under the recognised seasonal employment scheme as a non-resident.
+- **(11)** Despite subsection (3), a non-resident seasonal worker is treated for the duration of their employment under the recognised seasonal employer (RSE) instructions as a non-resident.
 
-*Defined in this Act: company, New Zealand resident, non-resident seasonal worker, recognised seasonal employment scheme*
+*Defined in this Act: company, New Zealand resident, non-resident seasonal worker, recognised seasonal employer (RSE) instructions*
 
 ## History
 
@@ -58,6 +58,8 @@
 - Section YD 1(10): repealed (with effect on 1 April 2008), on 6 October 2009, by section 571(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YD 1(11) heading: added (with effect on 1 April 2009), on 6 October 2009, by section 571(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YD 1(11): added (with effect on 1 April 2009), on 6 October 2009, by section 571(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 1(11): amended, on 1 October 2014, by section 146(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YD 1 list of defined terms *non-resident seasonal worker*: added (with effect on 1 April 2009), on 6 October 2009, by section 571(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YD 1 list of defined terms *recognised seasonal employment scheme*: added (with effect on 1 April 2009), on 6 October 2009, by section 571(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YD 1 list of defined terms *recognised seasonal employer (RSE) instructions*: inserted, on 1 October 2014, by section 146(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YD 1 list of defined terms *recognised seasonal employment scheme*: repealed, on 1 October 2014, by section 146(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YD 1 list of defined terms *transitional resident*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 571(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -56,6 +56,6 @@
 - Section EY 15(2): amended (with effect on 1 July 2010), on 27 February 2014, by section 58(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 15(2) formula: replaced, on 27 February 2014, by section 58(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 15(3)(a): replaced, on 27 February 2014, by section 58(5) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EY 15(d): inserted, on 27 February 2014, by section 58(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 15(3)(d): inserted, on 27 February 2014, by section 58(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 15(4): amended, on 27 February 2014, by section 58(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 15(5): amended, on 1 July 2010 (applying for income years beginning on or after 1 July 2010), by section 32(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -496,6 +496,8 @@
 
 > Heading: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 14(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
+> Heading: repealed, on 1 April 2014 (applying for the 2014–15 and later income years), by section 14(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
 - [Section CU 1: Mineral miner's income](sections/cu-0001-mineral-miner-s-income.md)
 - [Section CU 2: Treatment of mining land](sections/cu-0002-treatment-of-mining-land.md)
 - [Section CU 3: Disposal of mineral mining assets](sections/cu-0003-disposal-of-mineral-mining-assets.md)
@@ -508,6 +510,29 @@
 - [Section CU 7: Some definitions](sections/cu-0007-some-definitions.md)
 - [Section CU 8: Meaning of listed industrial mineral](sections/cu-0008-meaning-of-listed-industrial-mineral.md)
 - [Section CU 9: Some definitions](sections/cu-0009-some-definitions.md)
+- [Section CU 10: Mining asset used to derive income other than income from mining](sections/cu-0010-mining-asset-used-to-derive-income-other-than-income-from-mining.md) *(repealed)*
+- [Section CU 11: Meaning of asset for sections CU 3 to CU 10](sections/cu-0011-meaning-of-asset-for-sections-cu-3-to-cu-10.md) *(repealed)*
+- [Section CU 12: Application of sections to resident mining operators](sections/cu-0012-application-of-sections-to-resident-mining-operators.md) *(repealed)*
+- [Section CU 13: Application of sections to non-resident mining operators](sections/cu-0013-application-of-sections-to-non-resident-mining-operators.md) *(repealed)*
+- [Section CU 14: Recovery of reinvestment profit on disposal of mining shares](sections/cu-0014-recovery-of-reinvestment-profit-on-disposal-of-mining-shares.md) *(repealed)*
+- [Section CU 15: Recovery of reinvestment profit not used for mining purposes](sections/cu-0015-recovery-of-reinvestment-profit-not-used-for-mining-purposes.md) *(repealed)*
+- [Section CU 16: Recovery of reinvestment profit on repayment of loans](sections/cu-0016-recovery-of-reinvestment-profit-on-repayment-of-loans.md) *(repealed)*
+- [Section CU 17: Repayment by mining company of amount written off](sections/cu-0017-repayment-by-mining-company-of-amount-written-off.md) *(repealed)*
+- [Section CU 18: Amount treated as repayment for purposes of section CU 17: excess](sections/cu-0018-amount-treated-as-repayment-for-purposes-of-section-cu-17-excess.md) *(repealed)*
+- [Section CU 19: Amount treated as repayment for purposes of section CU 17: net income](sections/cu-0019-amount-treated-as-repayment-for-purposes-of-section-cu-17-net-income.md) *(repealed)*
+- [Section CU 20: Mining company or mining holding company liquidated](sections/cu-0020-mining-company-or-mining-holding-company-liquidated.md) *(repealed)*
+
+*Definitions*
+
+- [Section CU 21: Meaning of income from mining](sections/cu-0021-meaning-of-income-from-mining.md) *(repealed)*
+- [Section CU 22: Meaning of mining company](sections/cu-0022-meaning-of-mining-company.md) *(repealed)*
+- [Section CU 23: Meaning of mining development expenditure](sections/cu-0023-meaning-of-mining-development-expenditure.md) *(repealed)*
+- [Section CU 24: Meaning of mining exploration expenditure](sections/cu-0024-meaning-of-mining-exploration-expenditure.md) *(repealed)*
+- [Section CU 25: Meaning of mining operations](sections/cu-0025-meaning-of-mining-operations.md) *(repealed)*
+- [Section CU 26: Meaning of mining venture](sections/cu-0026-meaning-of-mining-venture.md) *(repealed)*
+- [Section CU 27: Meaning of resident mining operator](sections/cu-0027-meaning-of-resident-mining-operator.md) *(repealed)*
+- [Section CU 28: Meaning of specified mineral](sections/cu-0028-meaning-of-specified-mineral.md) *(repealed)*
+- [Section CU 29: Other definitions](sections/cu-0029-other-definitions.md) *(repealed)*
 
 #### Subpart CV: Income specific to certain entities
 

@@ -24,6 +24,6 @@
 
 - Section EZ 32D: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 64(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EZ 32D(2)(a): amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 99(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EZ 32D(2)(b): amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 99(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EZ 32D(2)(b): amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 99(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EZ 32D(3) heading: amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 99(2)(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EZ 32D(3): amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 99(2)(b) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

@@ -40,7 +40,7 @@
 
     - **(ii)** the face value of the instrument, if there has been no interest payment before the current coupon payment.
 
-*Defined in this Act: amount, interest, money lent, pay*
+*Defined in this Act: amount, inflation-indexed instrument, interest, money lent, pay*
 
 ## History
 

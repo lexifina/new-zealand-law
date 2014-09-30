@@ -14,7 +14,7 @@
 
   - **(e)** after the tax loss is made available to company D,—
 
-    - **(i)** either company C or company  D, or both, leave the group; and
+    - **(i)** either company C or company D, or both, leave the group; and
 
     - **(ii)** at the date of the departure, company C is in liquidation, receivership, or does not satisfy the solvency test set out in section 4 of the Companies Act 1993; and
 

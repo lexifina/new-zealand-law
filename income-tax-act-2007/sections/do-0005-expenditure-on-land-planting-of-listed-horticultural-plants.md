@@ -64,4 +64,4 @@
 
 ## History
 
-- Section DO 5(4) formula: replaced (with effect on 1 April 2014 and applying for listed horticultural plants that are planted on land on or after the first day of the 2013–14 income year), on 30 June 2014, by section 60(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DO 5(4) formula: replaced (with effect on 1 April 2013 and applying for listed horticultural plants that are planted on land on or after the first day of the 2013–14 income year), on 30 June 2014, by section 60(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
