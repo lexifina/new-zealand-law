@@ -1,5 +1,7 @@
 # Schedule 7: Authority to enter private dwelling house, enclosed garden, or curtilage, or Maori reservation
 
+*[repealed]*
+
 *Made under s 200*
 
 ## History

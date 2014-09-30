@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Fisheries (Schedule 6) Order 2014
+
 Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)

@@ -6,7 +6,6 @@
 
 | *Stock* | *Minimum holding**(tonnes)* |
 | --- | --- |
-|  |  |
 | ANG11 | 4 |
 | ANG12 | 4 |
 | ANG13 | 4 |

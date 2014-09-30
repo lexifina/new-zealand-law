@@ -1007,7 +1007,7 @@
 - [Schedule 5: Species in respect of which any person may own no more than 45% of combined total allowable commercial catches for New Zealand fisheries waters](schedules/0005-species-in-respect-of-which-any-person-may-own-no-more-than-45-of-comb.md)
 - [Schedule 5A: Stocks to which sections 67A and 340A do not apply](schedules/0005a-stocks-to-which-sections-67a-and-340a-do-not-apply.md)
 - [Schedule 6: Stocks which may be returned to the sea or other waters in accordance with stated requirements](schedules/0006-stocks-which-may-be-returned-to-the-sea-or-other-waters-in-accordance.md)
-- [Schedule 7: Authority to enter private dwelling house, enclosed garden, or curtilage, or Maori reservation](schedules/0007-authority-to-enter-private-dwelling-house-enclosed-garden-or-curtilage.md)
+- [Schedule 7: Authority to enter private dwelling house, enclosed garden, or curtilage, or Maori reservation](schedules/0007-authority-to-enter-private-dwelling-house-enclosed-garden-or-curtilage.md) *(repealed)*
 - [Schedule 8: Minimum annual holdings of annual catch entitlement for specified stocks](schedules/0008-minimum-annual-holdings-of-annual-catch-entitlement-for-specified-stoc.md)
 - [Schedule 8A: Harvestable spat](schedules/0008a-harvestable-spat.md)
 - [Schedule 9: Quota allocations for jack mackerel, dredge oysters, and Northland scallops](schedules/0009-quota-allocations-for-jack-mackerel-dredge-oysters-and-northland-scall.md)
