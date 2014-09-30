@@ -827,7 +827,7 @@
 - [Section 351: Distribution of amounts paid in satisfaction of liability](sections/0351-distribution-of-amounts-paid-in-satisfaction-of-liability.md)
 - [Section 352: Liability of shipowners for damages for pollution damage only under this Act](sections/0352-liability-of-shipowners-for-damages-for-pollution-damage-only-under-th.md)
 - [Section 353: Restrictions on enforcement of claims against shipowners](sections/0353-restrictions-on-enforcement-of-claims-against-shipowners.md)
-- [Section 354: Ships owned by CLC State](sections/0354-ships-owned-by-clc-state.md)
+- [Section 354: Ships owned by Convention States](sections/0354-ships-owned-by-convention-states.md)
 
 *Liability for pollution from marine structures and operations*
 
@@ -846,6 +846,7 @@
 *Mandatory insurance for certain ships and offshore installations*
 
 - [Section 363: Certain ships to have certificates of insurance](sections/0363-certain-ships-to-have-certificates-of-insurance.md)
+- [Section 363A: Certain ships to have bunker oil certificates of insurance](sections/0363a-certain-ships-to-have-bunker-oil-certificates-of-insurance.md)
 - [Section 364: Regulated offshore installations to have certificates of insurance](sections/0364-regulated-offshore-installations-to-have-certificates-of-insurance.md) *(repealed)*
 - [Section 365: Production of certificate of insurance](sections/0365-production-of-certificate-of-insurance.md)
 - [Section 366: Rights of third parties against insurers of regulated oil tankers and regulated ships](sections/0366-rights-of-third-parties-against-insurers-of-regulated-oil-tankers-and.md)

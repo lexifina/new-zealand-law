@@ -42,7 +42,7 @@
 
   - **(a)** any permit issued by the Director under section 262:
 
-  - **(b)** any certificate of insurance issued, recognised, or accepted by the Director under section 363 or 385H:
+  - **(b)** any certificate of insurance issued, recognised, or accepted by the Director under section 363, 363A, or 385H:
 
   - **(c)** any permit, certificate, licence, or other document issued or recognised by the Director under section 270 or any permit, certificate, licence, or other document issued by another person and accepted by the Director under section 271
 
@@ -154,7 +154,7 @@
 
 - Section 222(1) *exclusive economic zone of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 222(1) *harbourmaster*: repealed, on 23 October 2013, by section 41(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 222(1) *marine protection document* paragraph (b): amended, on 23 October 2013, by section 41(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 222(1) *marine protection document* paragraph (b): amended, on 1 October 2014, by section 91 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 222(1) *oil*: amended, on 23 October 2013, by section 41(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 222(1) *region*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 222(1) *regional council* or *council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

@@ -2,6 +2,22 @@
 
 In this Part, unless the context otherwise requires,—
 
+**bunker oil** means—
+
+- **(a)** any hydrocarbon mineral oil used, or intended to be used, for the operation or propulsion of a ship; and
+
+- **(b)** any residues of that oil
+
+**Bunker Oil Convention**—
+
+- **(a)** means the International Convention on Civil Liability for Bunker Oil Pollution Damage done at London on 23 March 2001; and
+
+- **(b)** includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
+
+**Bunker Oil Convention ship** means a ship registered in, or (if unregistered) flying the flag of, a Bunker Oil Convention State
+
+**Bunker Oil Convention State** means any State that is a party to the Bunker Oil Convention
+
 **Civil Liability Convention** or **CLC** means the International Convention on Civil Liability for Oil Pollution Damage, 1969; and includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
 
 **CLC owner** means,—
@@ -24,9 +40,11 @@ if the ship is registered in, or (if unregistered) flying the flag of, a CLC Sta
 
 **harmful substance** means—
 
-- **(a)** any substance specified as a harmful substance for the purposes of section 225 by the marine protection rules; and
+- **(a)** any substance specified as a harmful substance for the purposes of section 225 by the marine protection rules:
 
-- **(b)** oil
+- **(b)** oil:
+
+- **(c)** bunker oil
 
 **insurance** means public liability insurance
 
@@ -66,9 +84,13 @@ if the ship is registered in, or (if unregistered) flying the flag of, a CLC Sta
 
 ## History
 
+- Section 342 *bunker oil*: inserted, on 1 October 2014, by section 92(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342 *Bunker Oil Convention*: inserted, on 1 October 2014, by section 92(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342 *Bunker Oil Convention ship*: inserted, on 1 October 2014, by section 92(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342 *Bunker Oil Convention State*: inserted, on 1 October 2014, by section 92(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 342 *Civil Liability Convention*: amended, on 23 October 2013, by section 54(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 342 *CLC ship*: substituted, on 25 June 1999, by section 3(1) of the Maritime Transport Amendment Act 1998 (1998 No 53).
-- Section 342 *harmful substance*: inserted, on 25 June 1999, by section 3(2) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 342 *harmful substance*: replaced, on 1 October 2014, by section 92(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 342 *oil*: substituted, on 25 June 1999, by section 3(3) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 342 *pollution damage*: substituted, on 25 June 1999, by section 3(4) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 342 *pollution damage*: amended, on 23 October 2013, by section 54(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).

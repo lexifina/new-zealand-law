@@ -8,7 +8,7 @@
 
 - **(4)** Nothing in this section shall prejudice any claim, or the enforcement of any claim, by any person against the owner of the ship in respect of pollution damage.
 
-- **(5)** In this section, **insurer** means any person providing insurance or other financial security for the owner’s liability for pollution damage to which a certificate of insurance referred to in section 363 relates.
+- **(5)** In this section, **insurer** means any person providing insurance or other financial security for the owner’s liability for pollution damage to which a certificate of insurance referred to in section 363 or 363A relates.
 
 ## History
 
@@ -17,3 +17,4 @@
 - Section 366(2): amended, on 23 October 2013, by section 60(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 366(4): amended, on 23 October 2013, by section 60(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 366(5): inserted, on 23 October 2013, by section 60(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 366(5): amended, on 1 October 2014, by section 96 of the Maritime Transport Amendment Act 2013 (2013 No 84).

@@ -10,7 +10,7 @@
 
   - **(b)** specifying the qualifications to be held by on-scene commanders, or any class of on-scene commander:
 
-  - **(c)** specifying the form and contents of the certificate to be issued by the Director under section 363 or 385H:
+  - **(c)** specifying the form and contents of the certificate to be issued by the Director under section 363, 363A, or 385H:
 
   - **(d)** specifying the manner in which any notice, notification, or instruction under this Act, or any regulation or marine protection rules made under this Act, may be given by the Director:
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 390(1)(c): amended, on 23 October 2013, by section 65(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 390(1)(c): amended, on 1 October 2014, by section 99 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 390(2): amended, on 23 October 2013, by section 65(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
