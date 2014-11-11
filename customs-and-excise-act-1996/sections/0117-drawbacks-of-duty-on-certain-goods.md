@@ -30,10 +30,11 @@
 
 - **(7)** Where under this section drawback is allowed to any person, the chief executive may, in his or her discretion, apply the whole or any part of the sum allowed towards the payment of any duty that is payable by that person.
 
-- **(8)** Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the Dumping and Countervailing Duties Act 1988.
+- **(8)** Except as the chief executive of the Ministry of Economic Development may permit, this section does not apply to duties imposed under the Dumping and Countervailing Duties Act 1988 or under the Trade (Safeguard Measures) Act 2014.
 
 - **(9)** This section does not apply to any goods that are, by regulations made under the Tariff Act 1988, declared to be goods to which this section does not apply.
 
 ## History
 
+- Section 117(8): amended, on 12 November 2014, by section 29(6) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 - Section 117(8): amended, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
