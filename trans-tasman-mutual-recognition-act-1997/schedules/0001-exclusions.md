@@ -28,7 +28,7 @@ Dumping and Countervailing Duties Act 1988
 
 Tariff Act 1988
 
-Temporary Safeguard Authorities Act 1987
+Trade (Safeguard Measures) Act 2014
 
 Any other provision of the law by or under which goods are prohibited from importation into New Zealand, or the importation of goods into New Zealand is restricted
 
@@ -93,6 +93,8 @@ Gaming Duties Act 1971
 Goods and Services Tax Act 1985
 
 Stamp and Cheque Duties Act 1971
+
+> Schedule 1: amended, on 12 November 2014, by section 31 of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 
 > Schedule 1: amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
 
