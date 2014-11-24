@@ -8,7 +8,7 @@ After section 5, insert:
 
 - **(2)** The duty under subsection (1) includes—
 
-  - **(a)** maintaining, complying with, monitoring compliance with, and enforcing the rules referred to in section 6(1)(f) to (ja) (which relate to the investigation and hearing of complaints and other matters, appeals, disciplinary matters, and the recognition of auditors); and
+  - **(a)** maintaining, complying with, monitoring compliance with, and enforcing the rules referred to in section 6(1)﻿(f) to (ja) (which relate to the investigation and hearing of complaints and other matters, appeals, disciplinary matters, and the recognition of auditors); and
 
   - **(b)** maintaining, monitoring members' compliance with, and enforcing professional and ethical standards, including the code of ethics required by section 7; and
 
