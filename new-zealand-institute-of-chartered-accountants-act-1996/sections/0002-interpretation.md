@@ -18,6 +18,8 @@ In this Act, unless the context otherwise requires,—
 
 **document** includes any book or paper
 
+**Executive Board** means the Executive Board of the Institute referred to in section 6(1)(e)
+
 **Institute** means the New Zealand Institute of Chartered Accountants constituted under this Act
 
 **member** means a person who, under the rules of the Institute, is a full member or provisional member of the Institute
@@ -30,8 +32,12 @@ In this Act, unless the context otherwise requires,—
 
 **rules** means the rules of the Institute delivered to the Registrar under section 6
 
-**Society** means the New Zealand Society of Accountants constituted under the New Zealand Society of Accountants Act 1958.
+**Society** means the New Zealand Society of Accountants constituted under the New Zealand Society of Accountants Act 1958
+
+**specified association** means the association of accountants that is declared to be the specified association under section 8A.
 
 ## History
 
+- Section 2 *Executive Board*: inserted, on 25 November 2014, by section 4 of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 - Section 2 *Institute*: amended, on 7 July 2010, by section 6 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 2 *specified association*: inserted, on 25 November 2014, by section 4 of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).

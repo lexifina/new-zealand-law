@@ -1,3 +1,7 @@
 # Section 23: Amendments to other Acts
 
-The enactments specified in Schedule 4 are hereby amended in the manner indicated in that schedule.
+*[repealed]*
+
+## History
+
+- Section 23: repealed, on 25 November 2014, by section 14 of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).

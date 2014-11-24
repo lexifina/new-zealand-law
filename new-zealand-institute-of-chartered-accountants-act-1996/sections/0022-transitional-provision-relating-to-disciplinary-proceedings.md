@@ -1,3 +1,7 @@
 # Section 22: Transitional provision relating to disciplinary proceedings
 
-The New Zealand Society of Accountants Act 1958 shall, notwithstanding its repeal by section 24, continue to apply in respect of any complaint made, and any disciplinary proceedings commenced, under that Act before the commencement of this Act.
+*[repealed]*
+
+## History
+
+- Section 22: repealed, on 25 November 2014, by section 14 of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).

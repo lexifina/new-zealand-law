@@ -8,7 +8,7 @@
 
   - **(c)** the summoning and holding of general meetings of the Institute, and the method of voting at those meetings; and
 
-  - **(d)** a President and 1 or more Vice Presidents of the Institute; and
+  - **(d)**
 
   - **(e)** an Executive Board of the Institute; and
 
@@ -28,4 +28,9 @@
 
 - **(3)** The Council must, no later than 14 days after the day on which this Act comes into force, deliver to the Registrar for registration a document described as, and which shall constitute, the rules of the Institute.
 
-- **(4)** The Council must, no later than 14 days after the passing of any amendment to the rules or replacing the rules, deliver to the Registrar for registration a copy of the amendment or the new rules.
+- **(4)** The Executive Board must, no later than 14 days after the passing of any amendment to the rules or replacing the rules, deliver to the Registrar for registration a copy of the amendment or the new rules.
+
+## History
+
+- Section 6(1)(d): repealed, on 25 November 2014, by section 8(1) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Section 6(4): amended, on 25 November 2014, by section 8(3) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
