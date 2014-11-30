@@ -19,15 +19,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Income Tax Act 2004 (2004 No 35): section YA 2
 
 Gambling Act 2003 (2003 No 51): section 374
-
-Finance Act (No 2) 1990 Amendment Act 1997
 
 Finance Act 1991 (1991 No 93): section 28
 

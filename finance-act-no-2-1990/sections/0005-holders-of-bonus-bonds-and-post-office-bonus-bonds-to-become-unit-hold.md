@@ -4,6 +4,10 @@
 
 - **(2)** On the appointed day all rights and interests existing under and by virtue of bonus bonds or Post Office bonus bonds shall cease.
 
-- **(3)** Every bonus bond or Post Office bonus bond, as the case may be, shall, on and after the appointed day, be deemed to be a certificate of interest for the purposes of section 13 of the Unit Trusts Act 1960.
+- **(3)**
 
 - **(4)** Nothing in this section limits or prevents the issue of units in an approved unit trust to persons other than persons previously holding bonus bonds or Post Office bonus bonds.
+
+## History
+
+- Section 5(3): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
