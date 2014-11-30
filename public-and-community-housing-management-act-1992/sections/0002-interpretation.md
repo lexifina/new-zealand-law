@@ -82,7 +82,7 @@
 
   - **(b)** all buildings, vehicles, plant, equipment, and machinery belonging to the Corporation, and any rights therein:
 
-  - **(c)** all securities within the meaning of the Securities Act 1978 belonging to the Corporation:
+  - **(c)** all financial products within the meaning of the Financial Markets Conduct Act 2013 belonging to the Corporation:
 
   - **(d)** all rights of any kind belonging to the Corporation, including rights under Acts, deeds, agreements, or licences, and all applications, objections, submissions, and appeals in respect of such rights:
 
@@ -120,7 +120,7 @@
 
   - **(a)** liabilities and obligations under any Act or agreement; and
 
-  - **(b)** deposits and other debt securities within the meaning of the Securities Act 1978; and
+  - **(b)** deposits and other debt securities within the meaning of the Financial Markets Conduct Act 2013; and
 
   - **(c)** contingent liabilities
 
@@ -215,11 +215,13 @@
 - Section 2(1) *company*: substituted, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2(1) ***contributions***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) *Corporation*: amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2(1) *Corporation assets* paragraph (c): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *HNZ*: inserted, on 28 November 2013, by section 4(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) *HNZ housing*: inserted, on 28 November 2013, by section 4(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***income-related purpose***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***income-related rent***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***joint Ministers***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) *liabilities* paragraph (b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) ***market rent***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***notification***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***partner***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
