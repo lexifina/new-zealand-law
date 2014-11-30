@@ -8,12 +8,13 @@
 
   - **(b)** a fair and reasonable amount to cover the costs, charges, expenses, and disbursements directly and indirectly incurred by him in carrying out his duties under the vesting order described in section 5 and his duties under this section.
 
-- **(3)** The Securities Act 1978 shall not apply in respect of the offer of any shares and debenture stock by the Māori Trustee under this section.
+- **(3)** The Financial Markets Conduct Act 2013 shall not apply in respect of the offer of any shares and debenture stock by the Māori Trustee under this section.
 
 ## History
 
 - Section 10 heading: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 10(1): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 10(2): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 10(3): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 10(3): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 10(3): amended, on 1 July 1994, by section 65 of the Companies Amendment Act 1993 (1993 No 108).
