@@ -8,7 +8,7 @@
 
   - **(c)** is an undischarged bankrupt; or
 
-  - **(d)** is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the Companies Act 1993, or the Securities Act 1978, or the Securities Markets Act 1988, or the Takeovers Act 1993; or
+  - **(d)** is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the Companies Act 1993, or the Financial Markets Conduct Act 2013, or the Takeovers Act 1993; or
 
   - **(da)**
 
@@ -50,6 +50,7 @@
 - Section 103(1)﻿(b): repealed, on 10 September 2008, by section 4(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 103(1)﻿(c): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 103(1)﻿(d): replaced, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 103(1)﻿(d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 103(1)﻿(da): repealed, on 17 May 2006, by section 14(1) of the Education Amendment Act 2006 (2006 No 19).
 - Section 103(1)﻿(db): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 103(1)﻿(dc): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

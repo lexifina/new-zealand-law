@@ -58,9 +58,9 @@
 
   - **(b)** includes entry into a contract for, or relating to,—
 
-    - **(i)** acquisition of securities or borrowing of money; or
+    - **(i)** acquisition of financial products (within the meaning of section 7 of the Financial Markets Conduct Act 2013) or borrowing of money; or
 
-    - **(ii)** a derivative transaction; or
+    - **(ii)**
 
     - **(iii)** the purchase, leasing, or sale of, or other dealings with, property; or
 
@@ -73,6 +73,10 @@
 - **(5)** For the avoidance of doubt, this section does not affect any person's remedies (for example, remedies in contract) under the general law.
 
 > Schedule 6 clause 1C: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+
+> Schedule 6 clause 1C(2) *natural person act* paragraph (b)﻿(i): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 6 clause 1C(2) *natural person act* paragraph (b)﻿(ii): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 1D: Acts that are not in best interests of board
 

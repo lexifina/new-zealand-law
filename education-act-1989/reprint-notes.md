@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): sections 23, 25, 26
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
 
 Crown Entities Amendment Act 2013 (2013 No 51): sections 42, 72

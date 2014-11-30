@@ -12,7 +12,7 @@
 
   - **(c)** all livestock, products from livestock, and crops:
 
-  - **(d)** all securities within the meaning of the Securities Act 1978:
+  - **(d)** all financial products within the meaning of the Financial Markets Conduct Act 2013:
 
   - **(e)** all rights of any kind, including rights under Acts, deeds, agreements, or licences, planning rights, water rights, and clean air licences, and all applications for and objections against applications for such rights:
 
@@ -28,7 +28,7 @@
 
   - **(a)** liabilities and obligations under any Act or agreement; and
 
-  - **(b)** deposits and other debt securities within the meaning of the Securities Act 1978; and
+  - **(b)** deposits and other debt securities within the meaning of the Financial Markets Conduct Act 2013; and
 
   - **(c)** contingent liabilities
 
@@ -53,3 +53,5 @@
 ## History
 
 - Section 216: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 216(1) *assets* paragraph (d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 216(1) *liabilities* paragraph (b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
