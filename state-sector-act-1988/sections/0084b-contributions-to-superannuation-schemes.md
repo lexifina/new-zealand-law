@@ -2,7 +2,7 @@
 
 An employer in the State services may contribute to a superannuation scheme for the purpose of providing retirement benefits to its officers or employees (or both) only if—
 
-- **(a)** the scheme is registered under the Superannuation Schemes Act 1989; and
+- **(a)**
 
 - **(b)** the scheme provides that the sum of all benefits (including any lump sum payments, annuities, and other benefits) payable from the scheme in respect of any member of the scheme will not exceed the sum of—
 
@@ -26,4 +26,4 @@ An employer in the State services may contribute to a superannuation scheme for 
 
 ## History
 
-- Section 84B: substituted, on 25 January 2005, by section 16(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 84B(a): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

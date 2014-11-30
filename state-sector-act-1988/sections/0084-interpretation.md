@@ -24,8 +24,9 @@ For the purposes of sections 84A and 84B,—
 
 - **(b)** any employer within the meaning of this section
 
-**superannuation scheme** or **scheme** has the same meaning as in the Superannuation Schemes Act 1989.
+**superannuation scheme** or **scheme** means any retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
 ## History
 
 - Section 84: substituted, on 25 January 2005, by section 16(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 84 *superannuation scheme* or *scheme*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
