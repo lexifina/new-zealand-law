@@ -6,7 +6,7 @@
 
   - **(b)** that, in the circumstances of the particular case, the defendant could not reasonably have been expected to ensure that the defendant complied with the provision.
 
-- **(2)** In determining, for the purposes of subsection (1)(a), whether or not a financial institution took all reasonable steps to comply with a provision of this Part, the court shall have regard to—
+- **(2)** In determining, for the purposes of subsection (1)﻿(a), whether or not a financial institution took all reasonable steps to comply with a provision of this Part, the court shall have regard to—
 
   - **(a)** the nature of the financial institution and the activities in which it engages; and
 

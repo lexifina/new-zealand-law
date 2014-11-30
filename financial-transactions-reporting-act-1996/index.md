@@ -107,7 +107,7 @@
 *Miscellaneous provision*
 
 - [Section 55: Non-compliance not excused by contractual obligations](sections/0055-non-compliance-not-excused-by-contractual-obligations.md)
-- [Section 55A: This Act subject to section 203 of KiwiSaver Act 2006](sections/0055a-this-act-subject-to-section-203-of-kiwisaver-act-2006.md)
+- [Section 55A: This Act subject to section 203 of KiwiSaver Act 2006](sections/0055a-this-act-subject-to-section-203-of-kiwisaver-act-2006.md) *(repealed)*
 
 *Regulations*
 

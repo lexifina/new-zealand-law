@@ -1,6 +1,6 @@
 # Schedule : Details to be included in suspicious transaction reports
 
-*Made under s 15(2)(b)*
+*Made under s 15(2)﻿(b)*
 
 - **(1)** The name, address, date of birth, and occupation (or, where appropriate, business or principal activity) of each person conducting the transaction (if known to the person making the report).
 

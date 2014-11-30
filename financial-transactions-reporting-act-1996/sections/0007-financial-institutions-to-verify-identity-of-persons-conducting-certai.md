@@ -18,7 +18,7 @@
 
   - **(b)** if those funds consisted of or included cash, that other financial institution would be required, under this Part, to verify the identity of the transactor.
 
-- **(3)** Without limiting any other factors that a financial institution may consider for the purpose of determining whether or not any transactions are or have been structured to avoid the application of subsection (1)(a), a financial institution shall consider, for that purpose, the following factors:
+- **(3)** Without limiting any other factors that a financial institution may consider for the purpose of determining whether or not any transactions are or have been structured to avoid the application of subsection (1)﻿(a), a financial institution shall consider, for that purpose, the following factors:
 
   - **(a)** the time frame within which the transactions are conducted:
 

@@ -18,10 +18,10 @@
 
     - **(i)** has face to face dealings in respect of the transaction with any of the parties to the transaction; and
 
-    - **(ii)** has formed a suspicion (of the kind referred to in section 15(1)(b)) about the transaction.
+    - **(ii)** has formed a suspicion (of the kind referred to in section 15(1)﻿(b)) about the transaction.
 
 - **(3)** Every financial institution shall retain the records kept by that financial institution, in accordance with this section, in relation to a transaction for a period of not less than 5 years after the completion of that transaction.
 
 ## History
 
-- Section 29(2)(f): added, on 3 June 1998, by section 7 of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
+- Section 29(2)﻿(f): added, on 3 June 1998, by section 7 of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).

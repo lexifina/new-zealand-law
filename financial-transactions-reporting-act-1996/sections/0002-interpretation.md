@@ -36,7 +36,7 @@
 
     - **(i)** a life insurance policy:
 
-    - **(ii)** membership of a superannuation scheme:
+    - **(ii)** membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme:
 
     - **(iii)** the provision, by a financial institution, of facilities for safe custody, including (without limitation) a safety deposit box
 
@@ -52,7 +52,7 @@
 
   - **(c)** in relation to a facility that is a life insurance policy, means any person who for the time being is the legal holder of that policy; and
 
-  - **(d)** in relation to a facility that consists of membership of a superannuation scheme, means any person who is a member of the scheme within the meaning of section 2(1) of the Superannuation Schemes Act 1989
+  - **(d)** if that facility consists of membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme, means the product holder of the managed investment product in the scheme (within the meanings of product holder and managed investment product in section 6(1) of the Financial Markets Conduct Act 2013)
 
   **financial institution** has the meaning given to it by section 3
 
@@ -61,6 +61,8 @@
   **incorporated law firm** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
   **industry organisation** means any organisation the purpose of which, or one of the purposes of which, is to represent the interests of any class or classes of financial institution
+
+  **KiwiSaver scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
@@ -98,19 +100,7 @@
 
   **search warrant** means a warrant issued under section 44
 
-  **superannuation scheme** means a superannuation scheme within the meaning of the Superannuation Schemes Act 1989; but does not include—
-
-  - **(a)** any superannuation scheme established principally for the purpose of providing retirement benefits to employees (within the meaning of that Act), where—
-
-    - **(i)** contributions to the scheme by employees are made only by way of deduction from the salary or wages of those employees; and
-
-    - **(ii)** the trust deed governing the scheme (or, as the case requires, the statute under which the scheme is constituted) does not permit a member to assign his or her interest in the scheme to any other person; or
-
-  - **(b)** any superannuation scheme—
-
-    - **(i)** that has no more than 7 members; and
-
-    - **(ii)** in respect of which no advertisement has been published inviting the public or any section of the public to become contributors to the scheme
+  **superannuation scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **suspicious transaction guideline** means any guideline for the time being in force pursuant to section 24
 
@@ -134,7 +124,9 @@
 
     - **(ii)** participation in gambling as defined in section 4(1) of the Gambling Act 2003:
 
-    - **(iii)** any transaction that is exempted from the provisions of this Act by or under regulations made under section 56.
+    - **(iii)** any transaction that is exempted from the provisions of this Act by or under regulations made under section 56
+
+  **workplace savings scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013.
 
 - **(2)** For the purposes of this Act, a person becomes a facility holder in relation to a facility when that person is first able to use the facility to conduct transactions.
 
@@ -146,8 +138,11 @@
 - Section 2(1) *control of the Customs*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *conveyancing practitioner*: inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) *Customs officer*: repealed, on 17 October 2009, by section 161(1) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 2(1) *facility* paragraph (b)﻿(ii): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) *facility holder* paragraph (d): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *incorporated conveyancing firm*: inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) *incorporated law firm*: inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) *KiwiSaver scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) *life insurance policy*: substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) *money laundering offence*: amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
@@ -155,4 +150,6 @@
 - Section 2(1) *real estate agent*: substituted, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
 - Section 2(1) *real estate transaction*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) *real estate transaction* paragraph (e): amended, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
-- Section 2(1) *transaction* paragraph (c)(ii): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 2(1) *superannuation scheme*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) *transaction* paragraph (c)﻿(ii): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 2(1) *workplace savings scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

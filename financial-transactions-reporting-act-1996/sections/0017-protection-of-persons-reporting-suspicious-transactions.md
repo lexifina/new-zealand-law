@@ -30,5 +30,5 @@
 
 - Section 17(1): substituted, on 3 June 1998, by section 3(1) of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
 - Section 17(1A): inserted, on 3 June 1998, by section 3(1) of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
-- Section 17(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 17(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 17(3): amended, on 3 June 1998, by section 3(2) of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).

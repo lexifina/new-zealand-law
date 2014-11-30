@@ -2,15 +2,15 @@
 
 - **(1)** Every financial institution commits an offence against this section who,—
 
-  - **(a)** in contravention of section 6(2)(a), permits a person to become a facility holder in relation to any facility (being a facility provided by that institution) without first having verified the identity of that person; or
+  - **(a)** in contravention of section 6(2)﻿(a), permits a person to become a facility holder in relation to any facility (being a facility provided by that institution) without first having verified the identity of that person; or
 
-  - **(b)** where a person becomes a facility holder in relation to any facility provided by that financial institution, fails, in contravention of section 6(2)(b), to verify the identity of that person as soon as practicable after that person becomes a facility holder in relation to that facility; or
+  - **(b)** where a person becomes a facility holder in relation to any facility provided by that financial institution, fails, in contravention of section 6(2)﻿(b), to verify the identity of that person as soon as practicable after that person becomes a facility holder in relation to that facility; or
 
-  - **(c)** in contravention of section 7(4)(a)(i), permits any person to conduct an occasional transaction through that financial institution, without first having verified the identity of that person, in any case where the amount of cash involved in the transaction exceeds the prescribed amount; or
+  - **(c)** in contravention of section 7(4)﻿(a)﻿(i), permits any person to conduct an occasional transaction through that financial institution, without first having verified the identity of that person, in any case where the amount of cash involved in the transaction exceeds the prescribed amount; or
 
-  - **(d)** where an occasional transaction is conducted by any person through that financial institution, in any case where the amount of cash involved in the transaction exceeds the prescribed amount, fails, in contravention of section 7(4)(a)(ii), to verify the identity of that person as soon as practicable after the transaction is conducted; or
+  - **(d)** where an occasional transaction is conducted by any person through that financial institution, in any case where the amount of cash involved in the transaction exceeds the prescribed amount, fails, in contravention of section 7(4)﻿(a)﻿(ii), to verify the identity of that person as soon as practicable after the transaction is conducted; or
 
-  - **(e)** where an occasional transaction is conducted by any person through that financial institution, fails, in contravention of section 7(4)(b), to verify the identity of that person as soon as practicable after the conditions specified in section 7(1)(b) are satisfied in respect of that transaction; or
+  - **(e)** where an occasional transaction is conducted by any person through that financial institution, fails, in contravention of section 7(4)﻿(b), to verify the identity of that person as soon as practicable after the conditions specified in section 7(1)﻿(b) are satisfied in respect of that transaction; or
 
   - **(f)** where—
 
@@ -76,5 +76,5 @@
 
 ## History
 
-- Section 13(1)(j)(ii)(B): amended, on 1 December 2009, by section 188 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 13(1)﻿(j)﻿(ii)﻿(B): amended, on 1 December 2009, by section 188 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 13(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

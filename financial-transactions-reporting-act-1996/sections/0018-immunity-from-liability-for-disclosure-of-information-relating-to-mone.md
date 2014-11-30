@@ -16,9 +16,9 @@ then, notwithstanding that the disclosure would otherwise constitute a breach of
 
 ## History
 
-- Section 18: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 18: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 18(a): amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 18(b): amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 18(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 18(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 18(c): amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 18(d): amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).

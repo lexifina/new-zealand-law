@@ -62,8 +62,8 @@
 
 ## History
 
-- Section 22(1)(b)(ia): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 22(1)(b)(ii): amended, on 1 December 2009, by section 192 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 22(1)﻿(b)﻿(ia): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 22(1)﻿(b)﻿(ii): amended, on 1 December 2009, by section 192 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 22(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 22(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 22(3): amended, on 3 June 1998, by section 5(1) of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).

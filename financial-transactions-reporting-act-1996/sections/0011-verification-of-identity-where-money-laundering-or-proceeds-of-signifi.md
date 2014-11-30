@@ -17,4 +17,4 @@
 ## History
 
 - Section 11 heading: amended, on 1 December 2009, by section 187(1) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-- Section 11(1)(b)(ii): amended, on 1 December 2009, by section 187(2) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 11(1)﻿(b)﻿(ii): amended, on 1 December 2009, by section 187(2) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).

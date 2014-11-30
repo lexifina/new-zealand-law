@@ -36,4 +36,4 @@
 
 ## History
 
-- Section 56(1)(b): amended, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 56(1)﻿(b): amended, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).

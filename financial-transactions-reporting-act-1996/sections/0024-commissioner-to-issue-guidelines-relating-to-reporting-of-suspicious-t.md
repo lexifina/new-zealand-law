@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 24(1)(a)(ia): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 24(1)(a)(ii): amended, on 1 December 2009, by section 193 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 24(1)﻿(a)﻿(ia): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 24(1)﻿(a)﻿(ii): amended, on 1 December 2009, by section 193 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).

@@ -23,7 +23,7 @@ Any information contained in a suspicious transaction report or supplied in conn
 ## History
 
 - Section 28: amended, on 3 June 1998, by section 6 of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
-- Section 28(b)(ii): amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 28(b)﻿(ii): amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 28(c): amended, on 1 December 2009, by section 194(1) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 28(d): substituted, on 1 December 2009, by section 194(2) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 28(da): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).

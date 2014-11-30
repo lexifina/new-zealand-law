@@ -18,7 +18,7 @@
 
   - **(h)**
 
-  - **(ha)** a manager of a KiwiSaver scheme other than a restricted scheme within the meaning of the KiwiSaver Act 2006:
+  - **(ha)**
 
   - **(i)**
 
@@ -44,17 +44,17 @@
 
 ## History
 
-- Section 3(1)(a): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 3(1)(b): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 3(1)(c): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 3(1)(d): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 3(1)(e): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 3(1)(f): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 3(1)(h): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 3(1)(ha): inserted, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 3(1)(i): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 3(1)(j): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
-- Section 3(1)(k): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 3(1)(l): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 3(1)(la): inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 3(1)﻿(a): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 3(1)﻿(b): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 3(1)﻿(c): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 3(1)﻿(d): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 3(1)﻿(e): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 3(1)﻿(f): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 3(1)﻿(h): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 3(1)﻿(ha): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 3(1)﻿(i): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 3(1)﻿(j): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
+- Section 3(1)﻿(k): repealed, on 30 June 2013, by section 162 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 3(1)﻿(l): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 3(1)﻿(la): inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 3(2): amended, on 1 April 2011, by section 121(1) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).

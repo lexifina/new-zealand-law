@@ -20,7 +20,7 @@
 
   - **(b)** contain the details specified in the Schedule; and
 
-  - **(c)** contain a statement of the grounds on which the financial institution holds the suspicion referred to in subsection (1)(b); and
+  - **(c)** contain a statement of the grounds on which the financial institution holds the suspicion referred to in subsection (1)﻿(b); and
 
   - **(ca)** be signed by a person authorised by the financial institution to sign suspicious transaction reports (except where the suspicious transaction report is forwarded by electronic mail or other similar means of communication); and
 
@@ -37,9 +37,9 @@
 ## History
 
 - Section 15(1): amended, on 18 October 2002, by section 77 of the Terrorism Suppression Act 2002 (2002 No 34).
-- Section 15(1)(b)(ia): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 15(1)(b)(ii): amended, on 1 December 2009, by section 189 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-- Section 15(2)(ca): inserted, on 3 June 1998, by section 2(1) of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
+- Section 15(1)﻿(b)﻿(ia): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 15(1)﻿(b)﻿(ii): amended, on 1 December 2009, by section 189 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 15(2)﻿(ca): inserted, on 3 June 1998, by section 2(1) of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
 - Section 15(3): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 15(3): amended, on 3 June 1998, by section 2(2) of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
 - Section 15(4): substituted, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
