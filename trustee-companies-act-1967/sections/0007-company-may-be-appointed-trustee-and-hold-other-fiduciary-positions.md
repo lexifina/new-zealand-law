@@ -30,13 +30,13 @@
 
   - **(l)** agent for the purpose of resealing in New Zealand any probate or letters of administration (within the meaning of Part 2 of the Administration Act 1969) granted outside New Zealand:
 
-  - **(m)** statutory supervisor (as defined in the Retirement Villages Act 2003) in respect of a retirement village covered by the trustee company's licence under the Securities Trustees and Statutory Supervisors Act 2011:
+  - **(m)** statutory supervisor (as defined in the Retirement Villages Act 2003) in respect of a retirement village covered by the trustee company's licence under the Financial Markets Supervisors Act 2011:
 
   - **(n)** arbitrator or umpire for the purposes of the Arbitration Act 1908 or pursuant to any submission to arbitration by parties to any dispute:
 
   - **(o)**
 
-  - **(p)** trustee or statutory supervisor (as defined in the Securities Trustees and Statutory Supervisors Act 2011) in respect of a security covered by the trustee company's licence under that Act:
+  - **(p)** supervisor (as defined in section 4(1) of the Financial Markets Supervisors Act 2011) in respect of a financial product or scheme the supervision of which is covered by the trustee company's licence under that Act:
 
   - **(q)** custodian trustee under section 50 of the Trustee Act 1956:
 
@@ -55,7 +55,8 @@
 - Section 7(2)(i): amended, on 1 October 1988, pursuant to section 113 of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
 - Section 7(2)(l): amended, on 1 January 1971, pursuant to section 84(1) of the Administration Act 1969 (1969 No 52).
 - Section 7(2)(m): replaced, on 1 October 2011, by section 76(2) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 7(2)(m): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(2)(o): repealed, on 1 July 2003, by section 266 of the Local Government Act 2002 (2002 No 84).
-- Section 7(2)(p): replaced, on 1 October 2011, by section 76(3) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 7(2)(p): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(2)(t): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 7(2)(u): replaced, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).

@@ -15,7 +15,10 @@
 
 - **(3)** On a withdrawal from a Group Investment Fund, interest shall be allowed, in accordance with paragraph (a) of section 30, to the day of the month as at which a determination is made nearest to the date of the withdrawal.
 
+- **(4)** In this section, **stock exchange** has the same meaning as in section 2(1) of the Companies Act 1993.
+
 ## History
 
 - Section 31: replaced, on 19 March 1990, by section 2 of the Trustee Companies Amendment Act 1990 (1990 No 16).
 - Section 31(1)(b): amended, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 31(4): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
