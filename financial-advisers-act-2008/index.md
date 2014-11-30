@@ -103,6 +103,7 @@
 - [Section 27: Disclosure must not be misleading, deceptive, or confusing](sections/0027-disclosure-must-not-be-misleading-deceptive-or-confusing.md)
 - [Section 28: Disclosure of additional information](sections/0028-disclosure-of-additional-information.md)
 - [Section 29: No compliance with disclosure obligations if disclosure out of date](sections/0029-no-compliance-with-disclosure-obligations-if-disclosure-out-of-date.md)
+- [Section 29A: Further prescribed information to be made available to clients of discretionary investment management service](sections/0029a-further-prescribed-information-to-be-made-available-to-clients-of-disc.md)
 - [Section 30: Advertisement advertising financial adviser services by authorised financial adviser must refer to disclosure statement](sections/0030-advertisement-advertising-financial-adviser-services-by-authorised-fin.md)
 - [Section 31: Disclosure by 2 or more financial advisers in joint disclosure statement](sections/0031-disclosure-by-2-or-more-financial-advisers-in-joint-disclosure-stateme.md)
 
@@ -120,13 +121,13 @@
 *Conduct obligations that apply to authorised financial advisers only*
 
 - [Section 37: Authorised financial adviser must comply with code](sections/0037-authorised-financial-adviser-must-comply-with-code.md)
-- [Section 38: Authorised financial adviser must not recommend acquisition of securities if offer for subscription illegal](sections/0038-authorised-financial-adviser-must-not-recommend-acquisition-of-securit.md)
-- [Section 39: Authorised financial adviser must pay client’s money into separate trust account](sections/0039-authorised-financial-adviser-must-pay-clients-money-into-separate-trus.md) *(repealed)*
-- [Section 40: Authorised financial adviser must account for client’s money or property](sections/0040-authorised-financial-adviser-must-account-for-clients-money-or-propert.md) *(repealed)*
-- [Section 41: Authorised financial adviser must keep records of client’s money and other property](sections/0041-authorised-financial-adviser-must-keep-records-of-clients-money-and-ot.md) *(repealed)*
-- [Section 42: Restrictions on use of client’s money or property](sections/0042-restrictions-on-use-of-clients-money-or-property.md) *(repealed)*
-- [Section 43: Protection of client’s money or property held on trust](sections/0043-protection-of-clients-money-or-property-held-on-trust.md) *(repealed)*
-- [Section 44: Meaning of received or held](sections/0044-meaning-of-received-or-held.md) *(repealed)*
+- [Section 38: Authorised financial adviser must not recommend acquisition of FMCA financial products if offer contravenes financial markets legislation](sections/0038-authorised-financial-adviser-must-not-recommend-acquisition-of-fmca-fi.md)
+- [Section 39: Duties when providing discretionary investment management service to retail clients](sections/0039-duties-when-providing-discretionary-investment-management-service-to-r.md)
+- [Section 40: Duty to comply with professional standard of care in providing discretionary investment management service to retail clients](sections/0040-duty-to-comply-with-professional-standard-of-care-in-providing-discret.md)
+- [Section 41: Need for client agreement with retail client for discretionary investment management services](sections/0041-need-for-client-agreement-with-retail-client-for-discretionary-investm.md)
+- [Section 42: Contents, form, and effect of client agreement](sections/0042-contents-form-and-effect-of-client-agreement.md)
+- [Section 43: Requirement for agreed investment authority with retail client](sections/0043-requirement-for-agreed-investment-authority-with-retail-client.md)
+- [Section 44: Custodial duties under discretionary investment management service provided to retail client](sections/0044-custodial-duties-under-discretionary-investment-management-service-pro.md)
 - [Section 45: Authorised financial adviser must comply with terms and conditions of his or her authorisation](sections/0045-authorised-financial-adviser-must-comply-with-terms-and-conditions-of.md)
 - [Section 45A: Authorised financial adviser may report breach of Act to FMA](sections/0045a-authorised-financial-adviser-may-report-breach-of-act-to-fma.md)
 
@@ -252,7 +253,7 @@
 - [Section 77L: Broker must not engage in misleading or deceptive conduct](sections/0077l-broker-must-not-engage-in-misleading-or-deceptive-conduct.md)
 - [Section 77M: Advertisement of broking services must not be misleading, deceptive, or confusing](sections/0077m-advertisement-of-broking-services-must-not-be-misleading-deceptive-or.md)
 - [Section 77N: Restriction on use of term sharebroker](sections/0077n-restriction-on-use-of-term-sharebroker.md) *(repealed)*
-- [Section 77O: Broker must not receive client money if offer for subscription illegal](sections/0077o-broker-must-not-receive-client-money-if-offer-for-subscription-illegal.md)
+- [Section 77O: Broker must not receive client money if offer contravenes financial markets legislation](sections/0077o-broker-must-not-receive-client-money-if-offer-contravenes-financial-ma.md)
 
 *Obligations for handling client money and client property*
 
@@ -380,7 +381,7 @@
 
 *Offences: Authorised financial advisers only*
 
-- [Section 121: Offence of recommending offer of securities when subscription illegal](sections/0121-offence-of-recommending-offer-of-securities-when-subscription-illegal.md)
+- [Section 121: Offence of recommending offer that contravenes financial markets legislation](sections/0121-offence-of-recommending-offer-that-contravenes-financial-markets-legis.md)
 - [Section 122: Offence of contravening requirement that authorised financial adviser pay client’s money into separate trust account](sections/0122-offence-of-contravening-requirement-that-authorised-financial-adviser.md) *(repealed)*
 - [Section 123: Offence of failing to account for client’s money or other property](sections/0123-offence-of-failing-to-account-for-clients-money-or-other-property.md) *(repealed)*
 - [Section 124: Offence in relation to records of client’s money or property](sections/0124-offence-in-relation-to-records-of-clients-money-or-property.md) *(repealed)*
@@ -401,7 +402,7 @@
 
 *Offences: Broking services only*
 
-- [Section 134B: Offence of receiving client money if offer for subscription illegal](sections/0134b-offence-of-receiving-client-money-if-offer-for-subscription-illegal.md)
+- [Section 134B: Offence of receiving client money if offer contravenes financial markets legislation](sections/0134b-offence-of-receiving-client-money-if-offer-contravenes-financial-marke.md)
 - [Section 134C: Offence of contravening requirement to pay client money into separate trust account and hold client property on trust](sections/0134c-offence-of-contravening-requirement-to-pay-client-money-into-separate.md)
 - [Section 134D: Offence of failing to account for client money and client property](sections/0134d-offence-of-failing-to-account-for-client-money-and-client-property.md)
 - [Section 134E: Offence in relation to records of client money and client property](sections/0134e-offence-in-relation-to-records-of-client-money-and-client-property.md)
@@ -418,15 +419,19 @@
 - [Section 136: Offence of false declaration, etc, in support of application for authorisation or grant of QFE status](sections/0136-offence-of-false-declaration-etc-in-support-of-application-for-authori.md)
 - [Section 137: Failure to comply with summons to attend disciplinary committee hearing](sections/0137-failure-to-comply-with-summons-to-attend-disciplinary-committee-hearin.md)
 
-#### Subpart 4: Injunctions, banning orders, and other remedies
+#### Subpart 4: Injunctions and other remedies
 
 > Subpart 4: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
-> Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+> Subpart 4 heading: amended, on 1 December 2014, by section 54 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
+> Heading: repealed, on 1 December 2014, by section 55 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
 > Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: amended, on 1 December 2014, by section 56(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
@@ -439,21 +444,21 @@
 
 - [Section 137A: Injunctions against contraventions](sections/0137a-injunctions-against-contraventions.md)
 - [Section 137B: Undertaking as to damages not required by FMA](sections/0137b-undertaking-as-to-damages-not-required-by-fma.md)
-- [Section 137C: When court may make banning order](sections/0137c-when-court-may-make-banning-order.md)
-- [Section 137D: Terms of banning orders](sections/0137d-terms-of-banning-orders.md)
-- [Section 137E: Offence of contravening banning order](sections/0137e-offence-of-contravening-banning-order.md)
+- [Section 137C: When court may make banning order](sections/0137c-when-court-may-make-banning-order.md) *(repealed)*
+- [Section 137D: Terms of banning orders](sections/0137d-terms-of-banning-orders.md) *(repealed)*
+- [Section 137E: Offence of contravening banning order](sections/0137e-offence-of-contravening-banning-order.md) *(repealed)*
 
 *Orders to preserve assets to satisfy claims*
 
-- [Section 137F: When High Court may prohibit payment or transfer of money, securities, or other property](sections/0137f-when-high-court-may-prohibit-payment-or-transfer-of-money-securities-o.md)
-- [Section 137G: What orders may be made](sections/0137g-what-orders-may-be-made.md)
-- [Section 137H: Interim orders](sections/0137h-interim-orders.md)
-- [Section 137I: Relationship with other law](sections/0137i-relationship-with-other-law.md)
-- [Section 137J: Offence of breaching orders](sections/0137j-offence-of-breaching-orders.md)
+- [Section 137F: When High Court may prohibit payment or transfer of money, securities, or other property](sections/0137f-when-high-court-may-prohibit-payment-or-transfer-of-money-securities-o.md) *(repealed)*
+- [Section 137G: What orders may be made](sections/0137g-what-orders-may-be-made.md) *(repealed)*
+- [Section 137H: Interim orders](sections/0137h-interim-orders.md) *(repealed)*
+- [Section 137I: Relationship with other law](sections/0137i-relationship-with-other-law.md) *(repealed)*
+- [Section 137J: Offence of breaching orders](sections/0137j-offence-of-breaching-orders.md) *(repealed)*
 
-*Pecuniary and compensatory orders for contravening wholesale certification requirement*
+*Pecuniary and compensatory orders for contravening wholesale certification requirement or conduct obligations related to discretionary investment management service*
 
-- [Section 137K: Pecuniary order for contravening wholesale certification requirement](sections/0137k-pecuniary-order-for-contravening-wholesale-certification-requirement.md)
+- [Section 137K: Pecuniary order for contravening wholesale certification requirement or conduct obligations related to discretionary investment management service](sections/0137k-pecuniary-order-for-contravening-wholesale-certification-requirement-o.md)
 - [Section 137L: Compensation for contravention of wholesale certification requirement](sections/0137l-compensation-for-contravention-of-wholesale-certification-requirement.md)
 
 *Temporary banning orders against financial adviser and broker*
@@ -508,7 +513,7 @@
 - [Section 148A: FMA may vary or revoke exemption](sections/0148a-fma-may-vary-or-revoke-exemption.md)
 - [Section 148B: Status of exemptions, variations, or revocations](sections/0148b-status-of-exemptions-variations-or-revocations.md)
 - [Section 149: FMA must notify reasons for exemption other than class exemption](sections/0149-fma-must-notify-reasons-for-exemption-other-than-class-exemption.md)
-- [Section 150: Commission may vary or revoke exemption](sections/0150-commission-may-vary-or-revoke-exemption.md) *(repealed)*
+- [Section 150: Implied provisions](sections/0150-implied-provisions.md)
 
 *Information sharing*
 

@@ -18,7 +18,10 @@
 
 - **(5)** Despite subsection (1), the code may provide for different minimum standards for individuals training to be authorised financial advisers.
 
+- **(6)** The code may specify that minimum standards apply to services provided by an authorised financial adviser even if the adviser is providing that service as, or on behalf of the business of, a DIMS licensee under the Financial Markets Conduct Act 2013.
+
 ## History
 
 - Section 86(4): added, on 1 July 2010, by section 26 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 86(5): added, on 1 July 2010, by section 26 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 86(6): inserted, on 1 December 2014, by section 48 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

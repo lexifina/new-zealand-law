@@ -8,8 +8,9 @@
 
 - **(4)** A notification (or variation or revocation of a notification) under this section is effective only in relation to services provided after it is given.
 
-- **(5)** This section does not apply if a person is a wholesale client by reason of being an eligible investor.
+- **(5)** This section does not apply if a person is a wholesale client by reason of being an eligible investor under section 5D.
 
 ## History
 
 - Section 5G: inserted, on 1 July 2010, by section 9 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5G(5): amended, on 1 December 2014, by section 16 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

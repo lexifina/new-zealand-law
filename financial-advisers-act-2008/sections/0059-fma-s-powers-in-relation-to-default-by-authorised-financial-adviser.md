@@ -30,6 +30,8 @@
 
 - **(5)** The FMA may publicly notify the action it takes under subsection (2) as it sees fit.
 
+- **(6)** The FMA may act under this section in respect of the authorisation in whole or in part.
+
 ## History
 
 - Section 59 heading: amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -40,3 +42,4 @@
 - Section 59(3): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 59(4): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 59(5): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 59(6): inserted, on 1 December 2014, by section 34 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

@@ -6,6 +6,8 @@
 
   - **(b)** the obligation to register under the FSP Act by virtue of providing financial adviser services or broking services.
 
+- **(1A)** To avoid doubt, an exemption may extend to exempt from compliance with any obligation under any provision that is implied into an agreement by the regulations.
+
 - **(2)** The FMA must be satisfied, before it grants an exemption (except as provided in subsection (3)), that—
 
   - **(a)** the costs of compliance with the relevant obligation—
@@ -31,6 +33,7 @@
 - Section 148: substituted, on 1 July 2010, by section 42 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 148 heading: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 148(1): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 148(1A): inserted, on 1 December 2014, by section 59 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 148(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 148(2)(b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 148(3): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

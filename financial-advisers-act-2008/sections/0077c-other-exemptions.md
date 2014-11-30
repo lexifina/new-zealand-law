@@ -12,7 +12,7 @@
 
   - **(c)** an operator of a designated settlement system under section 156N of the Reserve Bank of New Zealand Act 1989 providing a relevant service by the receipt, holding, payment, or transfer of money or property in accordance with the rules of that settlement system:
 
-  - **(d)** a person providing a relevant service in the course of carrying on the business of dealing in futures contracts within the scope of an authorisation under section 38(1)(a) of the Securities Markets Act 1988 or an approval under section 38(1)(b) of that Act:
+  - **(d)** a person providing a relevant service in the course of acting as a derivatives issuer under a licence under Part 6 of the Financial Markets Conduct Act 2013:
 
   - **(e)** an employer providing a relevant service to an employee in connection with a financial product made available through the person's workplace:
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 77C: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 77C(1)(d): replaced, on 1 December 2014, by section 36 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

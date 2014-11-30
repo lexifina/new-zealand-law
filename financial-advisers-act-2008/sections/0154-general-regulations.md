@@ -4,7 +4,7 @@
 
   - **(a)** exempting any person, service, document, information, or product or class of persons, services, documents, information, or products from all or any of the provisions of this Act or the regulations, and prescribing the terms and conditions (if any) of the exemption:
 
-  - **(b)** specifying the person that is the product provider in relation to a financial product other than a security, consumer credit contract, or contract of insurance:
+  - **(b)** specifying the person that is the product provider in relation to a financial product other than an FMCA financial product, consumer credit contract, or contract of insurance:
 
   - **(c)** specifying a product as a category 1 product:
 
@@ -87,6 +87,7 @@
 ## History
 
 - Section 154: substituted, on 1 July 2010, by section 46 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 154(1)(b): amended, on 1 December 2014, by section 61(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 154(1)(ga): inserted, on 1 April 2014, by section 61(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 154(1)(gb): inserted, on 1 April 2014, by section 61(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 154(1)(gc): inserted, on 1 April 2014, by section 61(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

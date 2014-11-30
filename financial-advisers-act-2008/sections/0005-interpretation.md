@@ -4,6 +4,8 @@ In this Act, unless the context otherwise requires,—
 
 **acting through** has the meaning set out in section 5I(2)
 
+**acquire** includes obtain by buying, subscribing, entering into the relevant legal relationship, or taking an assignment of
+
 **advertisement** means a form of communication that is to be, or has been, distributed to a person and—
 
 - **(a)** in relation to a financial adviser service,—
@@ -44,15 +46,25 @@ In this Act, unless the context otherwise requires,—
 
 **business** includes any profession, trade, or undertaking, whether or not carried on with the intention of making a profit
 
-**call building society share** or **call credit union share** means a share issued by a building society or credit union under which—
+**call building society share** means a share issued by a building society under which—
 
-- **(a)** the shareholder, in the case of a building society, or member, in the case of a credit union, has a right to demand repayment of the value of the share in full at any time; and
+- **(a)** the shareholder has a right to demand repayment of the value of the share in full at any time; and
 
-- **(b)** the building society or credit union has an obligation to repay the value of the share in full not later than 1 working day after the demand is made; and
+- **(b)** the building society has an obligation to repay the value of the share in full not later than 1 working day after the demand is made; and
 
 - **(c)** the rate of dividend or interest payable or any other benefit provided does not alter as a result of the demand being made; and
 
-- **(d)** no fee or other amount is payable as a result of the principal sum not having been held by the building society or credit union for a particular period of time
+- **(d)** no fee or other amount is payable as a result of the principal sum not having been held by the building society for a particular period of time
+
+**call credit union share** means a share referred to in section 107 of the Friendly Societies and Credit Unions Act 1982, and issued by a credit union, under which—
+
+- **(a)** the member has a right to demand repayment of the value of the share in full at any time; and
+
+- **(b)** the credit union has an obligation to repay the value of the share in full in accordance with section 107(4) of the Friendly Societies and Credit Unions Act 1982; and
+
+- **(c)** the rate of dividend or interest payable or any other benefit provided does not alter as a result of the demand being made; and
+
+- **(d)** no fee or other amount is payable as a result of the principal sum not having been held by the credit union for a particular period of time
 
 **call debt security** means a debt security under which—
 
@@ -64,19 +76,17 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** no fee or other amount is payable as a result of the principal sum not having been held by the issuer for a particular period of time
 
-**category 1 product** means any of the following products (other than a product that is a category 2 product):
+**category 1 product** means—
 
-- **(a)** a security; or
+- **(a)** an FMCA financial product (other than a product that is a category 2 product); or
 
-- **(b)** a land investment product (as defined in the regulations); or
+- **(b)** a DIMS facility (other than a facility that is a category 2 product); or
 
-- **(c)** a futures contract; or
+- **(c)** an investment-linked contract of insurance; or
 
-- **(d)** an investment-linked contract of insurance; or
+- **(d)** any other product specified by the regulations; or
 
-- **(e)** any other product specified by the regulations; or
-
-- **(f)** a renewal or variation of the terms or conditions of an existing category 1 product
+- **(e)** a renewal or variation of the terms or conditions of an existing category 1 product
 
 **category 2 product** means any of the following products:
 
@@ -100,6 +110,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(j)** a life insurance policy (within the meaning of section 2(1) of the Securities Act 1978) issued before 1 January 2009; or
 
+- **(ja)** a DIMS facility, if the investment authority covers only category 2 products; or
+
 - **(k)** any other product specified by the regulations; or
 
 - **(l)** a renewal or variation of the terms or conditions of any existing category 2 product
@@ -112,9 +124,9 @@ In this Act, unless the context otherwise requires,—
 
 **client** has the meaning set out in section 5A
 
-**client money** means money received from, or on account of, a client in relation to acquiring, holding, or disposing of a financial product
+**client money** has the meaning set out in section 77B
 
-**client property** means property received from, or on account of, a client in relation to acquiring, holding, or disposing of a financial product
+**client property** has the meaning set out in section 77B
 
 **code** means the code of professional conduct brought into force under section 94
 
@@ -133,6 +145,12 @@ In this Act, unless the context otherwise requires,—
 **credit union** has the meaning set out in section 2 of the Friendly Societies and Credit Unions Act 1982
 
 **Crown organisation** has the same meaning as in section 6 of the Lawyers and Conveyancers Act 2006
+
+**custodial service** has the meaning set out in section 77B
+
+**DIMS facility** means an agreement, arrangement, or understanding for the provision of a discretionary investment management service under an investment authority
+
+**DIMS licensee** has the same meaning as in section 392(3) of the Financial Markets Conduct Act 2013
 
 **director** means a director as defined in section 126 of the Companies Act 1993
 
@@ -186,15 +204,25 @@ In this Act, unless the context otherwise requires,—
 
 **financial adviser service** has the meaning set out in section 9
 
+**financial markets legislation** has the same meaning as in section 4 of the Financial Markets Authority Act 2011
+
 **financial product** means a category 1 product or a category 2 product
 
 **financial service** means a financial service as defined in section 5 of the FSP Act (but excluding financial services provided by a person to whom section 7(2) or (3) of that Act applies)
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-**FSP Act** means the Financial Service Providers (Registration and Dispute Resolution) Act 2008
+**FMCA financial product** means each of the following within the meaning of the Financial Markets Conduct Act 2013:
 
-**futures contract** has the same meaning as in section 37(1) of the Securities Markets Act 1988
+- **(a)** an equity security:
+
+- **(b)** a debt security:
+
+- **(c)** a managed investment product:
+
+- **(d)** a derivative
+
+**FSP Act** means the Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
 **general education system** has the same meaning as in section 120 of the Education Act 1989
 
@@ -202,17 +230,21 @@ In this Act, unless the context otherwise requires,—
 
 **individual** means a natural person
 
+**information** includes a document
+
+**investment authority** has the meaning set out in section 12(3)
+
 **investment-linked contract of insurance** has the meaning set out in the regulations
 
 **investment planning service** has the meaning set out in section 11
 
-**investment statement** has the same meaning as in section 38C of the Securities Act 1978
-
-**issuer** has the same meaning as in section 2(1) of the Securities Act 1978
+**issuer** has the same meaning as in section 11(1)(b) of the Financial Markets Conduct Act 2013
 
 **lawyer** has the same meaning as in section 6 of the Lawyers and Conveyancers Act 2006
 
 **lecturer** means a person who is employed by a university, polytechnic, or college of education to teach or instruct students of the university, polytechnic, or college of education
+
+**licensed market** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
 **licensed service** has the same meaning as in section 4 of the FSP Act
 
@@ -228,11 +260,15 @@ In this Act, unless the context otherwise requires,—
 
 **non-profit organisation** means any organisation, whether incorporated or not, that is carried on other than for the purposes of profit or gain to an owner, member, or shareholder
 
+**offeror** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+
 **on behalf of the business of another person** or **on behalf of another person's business** has the meaning set out in section 5I(1)
 
 **overseas regulator** means a body in another country with functions corresponding to those of the FMA under this Act
 
 **partner entity**, in relation to a QFE, means an entity that is part of the QFE
+
+**personalised DIMS** has the meaning set out in section 15
 
 **personalised service** has the meaning set out in section 15
 
@@ -242,19 +278,21 @@ In this Act, unless the context otherwise requires,—
 
 **principal officer** means a director or a person who occupies a position equivalent to that of a director (such as a trustee or partner)
 
+**product disclosure statement** or **PDS** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+
 **product provider** means—
 
-- **(a)** the issuer, in the case of a security:
+- **(a)** the issuer, in the case of an FMCA financial product:
 
 - **(b)** the creditor, in the case of a consumer credit contract (within the meaning of the Credit Contracts and Consumer Finance Act 2003):
 
 - **(c)** the insurer, in the case of a contract of insurance (other than an investment-linked contract of insurance):
 
+- **(ca)** the person to whom the investment authority is granted, in the case of a DIMS facility:
+
 - **(d)** the person specified by regulations, in any other case
 
-**promoter** has the same meaning as in section 2(1) of the Securities Act 1978
-
-**prospectus** has the same meaning as in section 2(1) of the Securities Act 1978
+**promoter** means, in relation to an FMCA financial product, a person who is instrumental in the formulation of a plan or programme pursuant to which the product is offered
 
 **QFE** or **qualifying financial entity** means an entity described in section 63(1)(a) or a number of partner entities described in section 63(1)(b)
 
@@ -286,37 +324,21 @@ In this Act, unless the context otherwise requires,—
 
 **registered bank** has the same meaning as in section 2(1) of the Reserve Bank of New Zealand Act 1989
 
-**registered exchange** has the same meaning as in section 2(1) of the Securities Markets Act 1988
-
 **registered legal executive** means a person who is a member of the New Zealand Institute of Legal Executives Incorporated and holds a current annual registration certificate issued by that body
 
 **registered valuer** has the same meaning as in section 2 of the Valuers Act 1948
 
 **Registrar** means the Registrar of Financial Service Providers
 
+**regulated offer** has the same meaning as in section 41 of the Financial Markets Conduct Act 2013
+
 **regulations** means regulations made under this Act
 
-**related body corporate** has the meaning set out in section 5B(2) of the Securities Markets Act 1988
+**related**, in relation to a body corporate, has the same meaning as in section 12(2) of the Financial Markets Conduct Act 2013
 
 **relevant service** has the meaning set out in section 14(3)
 
 **retail client** has the meaning set out in section 5B
-
-**security**—
-
-- **(a)** means—
-
-  - **(i)** any interest in, or right to participate in, any capital, assets, earnings, royalties, or other property of any person:
-
-  - **(ii)** any interest in, or right to be paid, money that is, or is to be, deposited with, lent to, or otherwise owing by any person (whether or not the interest or right is secured by a charge over any property); but
-
-- **(b)** does not include—
-
-  - **(i)** a security exempted from Part 2 of the Securities Act 1978 under any of paragraphs (b) to (h) of section 5(1) of that Act; or
-
-  - **(ii)** an investment-linked contract of insurance; or
-
-  - **(iii)** a life insurance policy (within the meaning of section 2(1) of the Securities Act 1978) issued before 1 January 2009
 
 **standard conditions** means standard terms and conditions for the time being approved by the FMA under section 147A or 147C and in force under section 147D
 
@@ -355,6 +377,7 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 5 *acting through*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *acquire*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *advertisement*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *approved dispute resolution scheme*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *approved dispute resolution scheme*: amended, on 1 July 2014, by section 47 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
@@ -368,55 +391,78 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *broker obligation*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *broking service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *building society*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *call building society share* or *call credit union share*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *call building society share*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *call building society share* or *call credit union share*: repealed, on 1 December 2014, by section 12(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *call credit union share*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *call debt security*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *category 1 product*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *category 1 product*: replaced, on 1 December 2014, by section 12(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *category 2 product*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *category 2 product* paragraph (ja): inserted, on 1 December 2014, by section 12(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *chartered accountant*: amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Section 5 *class of financial products*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *class service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *client*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *client money*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *client property*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *client money*: replaced, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *client property*: replaced, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *Commission*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 5 *Commissioner for Financial Advisers* or *Commissioner*: repealed, on 1 May 2011, by section 5 of the Financial Advisers Amendment Act 2011 (2011 No 9).
 - Section 5 *conduct obligation*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *controlling owner*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *conveyancing practitioner*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *credit union*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *custodial service*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *DIMS facility*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *DIMS licensee*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *disclosure obligation*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *discretionary investment management service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *entity*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *exempt provider*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *financial adviser service*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *financial markets legislation*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *financial planning service*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *financial service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 5 *FMCA financial product*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *futures contract*: repealed, on 1 December 2014, by section 12(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *incorporated law firm*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *information*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *investment authority*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *investment-linked contract of insurance*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *investment planning service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *investment statement*: repealed, on 1 December 2014, by section 12(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *investment transaction*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *issuer*: replaced, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *licensed market*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *life insurance policy*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *local authority*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *member of a QFE group*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *nominated representative*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *non-profit organisation*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *offeror*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *on behalf of the business of another person* or *on behalf of another person's business*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *overseas regulator*: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 5 *partner entity*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *personalised DIMS*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *personalised service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *product disclosure statement* or *PDS*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *product provider*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *promoter*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *product provider* paragraph (a): replaced, on 1 December 2014, by section 12(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *product provider* paragraph (ca): inserted, on 1 December 2014, by section 12(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *promoter*: replaced, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *prospectus*: repealed, on 1 December 2014, by section 12(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *QFE* or *qualifying financial entity*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *QFE adviser*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *QFE group*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *registered*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *registered exchange*: repealed, on 1 December 2014, by section 12(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *registered legal executive*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *related body corporate*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *regulated offer*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *related*: inserted, on 1 December 2014, by section 12(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *related body corporate*: repealed, on 1 December 2014, by section 12(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *related company*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *relevant service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *retail client*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 *security*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *security*: repealed, on 1 December 2014, by section 12(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *standard conditions*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *standard conditions*: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 5 *statutory officer*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).

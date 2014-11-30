@@ -10,6 +10,9 @@
 
   - **(c)** the type of financial adviser.
 
+- **(3)** This section does not apply to a service to the extent that section 40 (which relates to discretionary investment management services) applies to the service.
+
 ## History
 
 - Section 33: substituted, on 1 July 2010, by section 13 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 33(3): inserted, on 1 December 2014, by section 29 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

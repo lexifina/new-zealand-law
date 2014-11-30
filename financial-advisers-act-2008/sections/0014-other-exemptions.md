@@ -40,21 +40,23 @@
 
   - **(k)** an independent adviser providing a relevant service in the course of that person's functions under the Takeovers Code:
 
+  - **(ka)** a person providing a relevant service that is—
+
+    - **(i)** covered by a market services licence for discretionary investment management services under the Financial Markets Conduct Act 2013; or
+
+    - **(ii)** exempted, by section 389 (other than by section 389(2)(b)) of that Act or otherwise by or under that Act, from the licensing requirement under section 388(c) of that Act:
+
   - **(l)** an approved rating agency providing a relevant service in connection with a rating given or to be given by it:
 
-  - **(m)** any form of communication made by or on behalf of an issuer that is contained in, or given in connection with, an offer of securities that—
+  - **(m)** any form of communication made by or on behalf of an issuer or offeror to a person that is contained in, or given in connection with, an offer of FMCA financial products to that person that does not require disclosure under Part 3 of the Financial Markets Conduct Act 2013 because of any 1 or more of clauses 3 to 5 of Schedule 1 of that Act:
 
-    - **(i)** does not constitute an offer of securities to the public under section 3 of the Securities Act 1978; or
-
-    - **(ii)** is exempt from Part 2 (other than sections 38B and 58) of that Act under section 5(2CB) or 5(2CBA) of that Act:
-
-  - **(n)** a person providing a relevant service in the course of carrying on a business of dealing in futures contracts within the scope of an authorisation under section 38(1)(a) of the Securities Markets Act 1988 or an approval under section 38(1)(b) of that Act:
+  - **(n)**
 
 ### Documents required by law
 
   - **(o)** providing or making available to a person any of the following documents or information:
 
-    - **(i)** a prospectus, an investment statement, or an advertisement within the meaning of section 2A of the Securities Act 1978:
+    - **(i)** a product disclosure statement, a disclosure document under clause 26 of Schedule 1 of the Financial Markets Conduct Act 2013, information from a register entry (within the meaning of that Act), information under subpart 4 of Part 3 of that Act, or an advertisement referred to in section 89 of that Act:
 
     - **(ii)** a document or information that is required by law to be provided or made available (for example, an annual report of a company), whether directly or as a condition of carrying out any activity or as a condition of an exemption from any enactment:
 
@@ -70,8 +72,15 @@
 
 - **(2)** If subsection (1) applies to a person (**A**), it applies equally to any controlling owner, director, employee, agent, or other person acting in the course of, and for the purposes of, A's business to the same extent as it applies to A.
 
+- **(2A)** However, subsections (1)(ka) and (2) do not limit the application of the terms and conditions of authorisation or the code to an authorised financial adviser (*see* sections 55(2) and 86(6)).
+
 - **(3)** In this section, **relevant service** means a service that, but for subsection (1), would be a financial adviser service.
 
 ## History
 
 - Section 14: substituted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 14(1)(ka): inserted, on 1 December 2014, by section 18(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(1)(m): replaced, on 1 December 2014, by section 18(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(1)(n): repealed, on 1 December 2014, by section 18(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(1)(o)(i): replaced, on 1 December 2014, by section 18(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(2A): inserted, on 1 December 2014, by section 18(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
