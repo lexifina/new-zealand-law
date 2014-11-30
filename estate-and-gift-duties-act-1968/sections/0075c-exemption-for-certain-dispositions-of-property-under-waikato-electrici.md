@@ -11,4 +11,4 @@ shall not constitute a dutiable gift.
 ## History
 
 - Section 75C: inserted, on 28 March 1990, by section 3 of the Estate and Gift Duties Amendment Act 1990 (1990 No 25).
-- Section 75C(b): replaced, on 28  June 1990, by section 6 of the Waikato Electricity Authority Amendment Act 1990 (1990 No 5 (L)).
+- Section 75C(b): replaced, on 28 June 1990, by section 6 of the Waikato Electricity Authority Amendment Act 1990 (1990 No 5 (L)).

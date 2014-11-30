@@ -11,6 +11,6 @@ the election shall not constitute a dutiable gift.
 ## History
 
 - Section 74: replaced, on 13 March 1992, by section 2(1) of the Estate and Gift Duties Amendment Act 1992 (1992 No 3).
-- Section 74(a): amended, on 1 April 2007, by section 3(2) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8) .
+- Section 74(a): amended, on 1 April 2007, by section 3(2) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 - Section 74(a): amended, on 26 April 2005, by section 3(1) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
 - Section 74(b): amended, on 1 April 2007, by section 3(2) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).

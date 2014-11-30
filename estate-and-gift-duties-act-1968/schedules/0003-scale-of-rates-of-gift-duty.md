@@ -2,7 +2,7 @@
 
 *Made under s 62*
 
-| *Value of item b in section 62* | Rate |  |
+| *Value of item b in section 62* | *Rate* |  |
 | --- | --- | --- |
 |  | Note: **Excess** means excess of the value in complete dollars |  |
 | Not exceeding $27,000 | Nil |  |

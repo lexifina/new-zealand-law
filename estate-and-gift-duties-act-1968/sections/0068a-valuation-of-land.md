@@ -12,7 +12,7 @@
 
     - **(ii)** a special valuation of the capital value of the land, made by a registered valuer at the request of the Commissioner for the purpose of this Act, on the date that the value of the land is to be determined.
 
-- **(3)** If the value of land has been determined by the Commissioner in accordance with subsection (2)(b)(i), the donor may, no later than 1 month after the date on which the notice of the determination is given, or within such extended time as the Commissioner may allow, require the Commissioner to redetermine the value of the land in accordance with subsection (2)(b)(ii).
+- **(3)** If the value of land has been determined by the Commissioner in accordance with subsection (2)﻿(b)﻿(i), the donor may, no later than 1 month after the date on which the notice of the determination is given, or within such extended time as the Commissioner may allow, require the Commissioner to redetermine the value of the land in accordance with subsection (2)﻿(b)﻿(ii).
 
 - **(4)** If subsection (3) applies, the registered valuer's fee is recoverable by the Commissioner from the donor as a debt due to the Crown.
 

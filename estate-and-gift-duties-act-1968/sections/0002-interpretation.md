@@ -19,7 +19,11 @@
 
   - **(b)** any fund, plan, or scheme established for the purpose of providing superannuation benefits, or death benefits, or superannuation and death benefits, in respect of the employees of an employer or any class or classes of those employees:
 
-  - **(c)** any superannuation fund established for the benefit of contributors thereto otherwise than as employees of any employer, and registered under the Superannuation Schemes Act 1989:
+  - **(c)** any registered scheme within the meaning of section 6(1) of the Financial Markets Conduct Act 2013 that—
+
+    - **(i)** is a superannuation scheme, workplace savings scheme, or KiwiSaver scheme within the meaning of section 6(1) of the Financial Markets Conduct Act 2013; and
+
+    - **(ii)** is established for the benefit of contributors to the scheme otherwise than as employees of any employer
 
   - **(d)**
 
@@ -61,7 +65,7 @@
 
   - **(b)** any person to whom property passes under a gift to be held for the purpose of creating a charitable trust, or for the establishment of any society or institution exclusively for charitable purposes, or to aid any such trust, society, or institution; or
 
-  - **(c)** any trust, society, or institution which receives a gift—
+  - **(c)** any trust, society, or institution which receives a gift;—
 
   and includes a body corporate and, unless the context otherwise requires, the administrator of a deceased donee
 
@@ -99,7 +103,7 @@
 
   provided that where the consideration in money or money's worth is inadequate, the contract shall be deemed to be voluntary to the extent of that inadequacy only.
 
-- **(3)** For the purposes of this Act—
+- **(3)** For the purposes of this Act,—
 
   - **(a)** persons are connected by blood relationship if within the fourth degree of relationship:
 
@@ -120,8 +124,7 @@
 - Section 2(1) *foreign assets*: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by section 4 of the Estate Duty Repeal Act 1999 (1999 No 64).
 - Section 2(1) *general power of appointment*: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by section 4 of the Estate Duty Repeal Act 1999 (1999 No 64).
 - Section 2(1) *group superannuation scheme* paragraph (a): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Section 2(1) *group superannuation scheme* paragraph (c): amended, on 1 April 1990, by section 32(3) of the Superannuation Schemes Act 1989 (1989 No 10).
-- Section 2(1) *group superannuation scheme* paragraph (c): amended, on 22 March 1989, by section 31(1) of the Superannuation Schemes Act 1989 (1989 No 10).
+- Section 2(1) *group superannuation scheme* paragraph (c): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *group superannuation scheme* paragraph (d): repealed, on 6 August 1976, by section 11(3) of the Superannuation Schemes Act 1976 (1976 No 3).
 - Section 2(1) *infant child of the deceased*: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by section 4 of the Estate Duty Repeal Act 1999 (1999 No 64).
 - Section 2(1) *interest on gift duty*: inserted, on 26 July 1996, by section 2(1) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
@@ -148,5 +151,5 @@
 - Section 2(2) *predecessor*: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by section 4 of the Estate Duty Repeal Act 1999 (1999 No 64).
 - Section 2(2) *succession*: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by section 4 of the Estate Duty Repeal Act 1999 (1999 No 64).
 - Section 2(2) *successor*: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by section 4 of the Estate Duty Repeal Act 1999 (1999 No 64).
-- Section 2(3)(b): amended, on 1 April 2007, by section 3(2) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
-- Section 2(3)(b): amended, on 26 April 2005, by section 3(1) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 2(3)﻿(b): amended, on 1 April 2007, by section 3(2) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 2(3)﻿(b): amended, on 26 April 2005, by section 3(1) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).

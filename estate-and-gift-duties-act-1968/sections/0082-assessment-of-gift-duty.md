@@ -10,13 +10,13 @@
 
 - **(5)** If the Commissioner is of the opinion that no gift duty is payable, he or she shall give notice accordingly to the person to whom an assessment would be required to be given under subsection (4).
 
-- **(6)** The Commissioner may assess by way of composition the gift duty the Commissioner considers is proper in the circumstances if it is difficult, impracticable or would cause undue delay or expense to determine the exact amount of gift duty payable because of complex or uncertain facts, or any other cause.
+- **(6)** The Commissioner may assess by way of composition the gift duty the Commissioner considers is proper in the circumstances if it is difficult, impracticable, or would cause undue delay or expense to determine the exact amount of gift duty payable because of complex or uncertain facts, or any other cause.
 
 - **(6A)** The Commissioner may accept payment of the sum assessed by way of composition in full discharge of all claims for that duty.
 
 - **(6B)** A composition is not a good discharge from duty if it has been procured by fraud or by failure to disclose material facts.
 
-- **(7)** Except as provided by Part 8A of the Tax Administration Act 1994 (which applies in relation to challenges to assessments of tax)—
+- **(7)** Except as provided by Part 8A of the Tax Administration Act 1994 (which applies in relation to challenges to assessments of tax),—
 
   - **(a)** no assessment or amended assessment of gift duty, penalty on gift duty, or interest on gift duty shall be disputed in any court or in any proceedings (including proceedings before a Taxation Review Authority); and
 

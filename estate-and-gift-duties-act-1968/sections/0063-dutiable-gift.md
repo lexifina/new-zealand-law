@@ -6,7 +6,7 @@
 
   - **(b)** all the property, situated in New Zealand, comprised in any gift made by any donor to any donee, where the donor is domiciled out of New Zealand at the date of the gift, or is a body corporate incorporated out of New Zealand.
 
-- **(2)** For the purpose of subsection (1)(b), the situation of the classes of property referred to in this subsection is determined as follows:
+- **(2)** For the purpose of subsection (1)﻿(b), the situation of the classes of property referred to in this subsection is determined as follows:
 
   - **(a)** a seagoing ship, or a share or interest in such a ship, is treated as property situated in New Zealand if the ship is registered in New Zealand, and in other cases is treated as property situated outside New Zealand:
 

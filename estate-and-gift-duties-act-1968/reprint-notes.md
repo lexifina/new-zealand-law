@@ -25,6 +25,8 @@ Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): section 27
 
 Companies Amendment Act 2013 (2013 No 111): section 14
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): section 245
 
 Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): section 13
@@ -102,9 +104,7 @@ Estate and Gift Duties Amendment Act (No 2) 1989 (1989 No 153)
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)
 
-Superannuation Schemes Act 1989 (1989 No 10): sections 31(1), 32(3)
-
-Sport, Fitness, and Leisure Act 1987 (1987 No 13): section 40(1)(c)
+Sport, Fitness, and Leisure Act 1987 (1987 No 13): section 40(1)﻿(c)
 
 Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4): section 3
 

@@ -2,9 +2,7 @@
 
 Gift duty shall be charged and assessed on each dutiable gift in accordance with the following formula:
 
-| a | × c |
-| --- | --- |
-| b |  |
+> (a ÷ b) × c
 
 where—
 

@@ -2,9 +2,7 @@
 
 When the donor of a dutiable gift to which section 70 applies (in this section referred to as the original gift) subsequently makes a dutiable gift of the whole or any part of the benefit or advantage (as defined in that section) created or reserved on the making of the original gift, there shall be deducted from the gift duty otherwise payable in respect of that subsequent gift (so far as that gift duty extends) an amount calculated in accordance with the following formula:
 
-| a | × c |
-| --- | --- |
-| b |  |
+> (a ÷ b) × c
 
 where—
 

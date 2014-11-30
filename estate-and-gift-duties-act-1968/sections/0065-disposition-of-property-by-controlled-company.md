@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 65(2)(a): amended, on 1 April 2007, by section 3(2) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
-- Section 65(2)(b): amended, on 1 April 2007, by section 3(2) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 65(2)﻿(a): amended, on 1 April 2007, by section 3(2) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 65(2)﻿(b): amended, on 1 April 2007, by section 3(2) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).

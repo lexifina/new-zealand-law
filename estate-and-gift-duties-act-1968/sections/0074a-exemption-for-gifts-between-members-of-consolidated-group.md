@@ -1,6 +1,6 @@
 # Section 74A: Exemption for gifts between members of consolidated group
 
-No gift shall constitute a dutiable gift where the donor and the donee are at the time the gift is made members of the same consolidated group within the meaning of the consolidation rules of the Income Tax Act 2007.
+No gift shall constitute a dutiable gift where the donor and the donee are, at the time the gift is made, members of the same consolidated group within the meaning of the consolidation rules of the Income Tax Act 2007.
 
 ## History
 

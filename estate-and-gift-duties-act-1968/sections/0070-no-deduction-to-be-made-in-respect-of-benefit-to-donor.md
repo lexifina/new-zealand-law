@@ -1,6 +1,6 @@
 # Section 70: No deduction to be made in respect of benefit to donor
 
-- **(1)** For the purposes of this section—
+- **(1)** For the purposes of this section,—
 
   **ascertainable** means ascertainable as at the date of the disposition to the satisfaction of the Commissioner
 
