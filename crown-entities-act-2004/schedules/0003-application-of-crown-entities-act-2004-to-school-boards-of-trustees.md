@@ -22,8 +22,8 @@
 | Section 155, with the variation specified in section 87(4) of the Education Act 1989 |  | Statement of responsibility for financial statements |
 | Section 157 |  | Variation of reporting requirements of multi-parent subsidiaries |
 | Section 158 |  | Bank accounts |
-| Section 159 |  | Application of acquisition of securities, borrowing, guarantees, indemnities, and derivative transactions rules |
-| Sections 160 to 164 |  | Restrictions on acquisition of securities, borrowing, guarantees, indemnities, and derivative transactions |
+| Section 159 |  | Application of acquisition of financial products, borrowing, guarantees, indemnities, and derivatives rules |
+| Sections 160 to 164 |  | Restrictions on acquisition of financial products, borrowing, guarantees, indemnities, and derivatives |
 | Section 167 |  | Gifts |
 | Section 168(1) and (2), except that the reference to section 154 must be read as a reference to section 87(3) of the Education Act 1989 |  | Accounting records |
 | Section 173 |  | Regulations |
@@ -32,5 +32,7 @@
 | Section 179 |  | Public Bodies Contracts Act 1959 does not apply |
 | Section 180 |  | Local Authorities (Members' Interests) Act 1968 does not apply |
 | Sections 181, 188, 191, 193, 194, 195, 196, 197, 198, 199, 200 |  | Transitional and savings provisions and associated consequential amendments |
+
+> Schedule 3: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Schedule 3: amended, on 18 July 2013, by section 40 of the Crown Entities Amendment Act 2013 (2013 No 51).

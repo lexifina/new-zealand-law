@@ -7,7 +7,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 ### Part 1: Crown agents
 
-| *Name* |  | *Exemption from acquisition of securities, borrowing, guarantee, and derivative rules* |  | *Exemption from section 165 (net surplus payable to Crown)* |  |  |  |
+| *Name* |  | *Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules* |  | *Exemption from section 165 (net surplus payable to Crown)* |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
 | Accident Compensation Corporation |  |  |  |  |  |  |  |
@@ -38,6 +38,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Sport and Recreation New Zealand |  |  |  |  |  |  |  |
 | Tertiary Education Commission |  |  |  |  |  |  |  |
 | WorkSafe New Zealand |  |  |  |  |  |  |  |
+
+> Schedule 1 Part 1 table heading: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Schedule 1 Part 1 Callaghan Innovation: inserted, on 1 February 2013, by section 21 of the Callaghan Innovation Act 2012 (2012 No 94).
 
@@ -81,7 +83,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 ### Part 2: Autonomous Crown entities
 
-| *Name* |  | *Exemption from acquisition of securities, borrowing, guarantee, and derivative rules* |  | *Exemption from section 165 (net surplus payable to Crown)* |  |  |  |
+| *Name* |  | *Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules* |  | *Exemption from section 165 (net surplus payable to Crown)* |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
 | Arts Council of New Zealand Toi Aotearoa |  |  |  |  |  |  |  |
@@ -103,6 +105,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Te Taura Whiri I Te Reo Māori (Māori Language Commission) |  |  |  |  |  |  |  |
 | Testing Laboratory Registration Council |  |  |  |  |  |  |  |
 
+> Schedule 1 Part 2 table heading: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
 > Schedule 1 Part 2 Alcohol Advisory Council of New Zealand: repealed, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
 > Schedule 1 Part 2 Charities Commission: repealed, on 1 July 2012, by section 16(2) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
@@ -119,7 +123,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 ### Part 3: Independent Crown entities
 
-| *Name* |  | *Exemption from acquisition of securities, borrowing, guarantee, and derivative rules* |  | *Exemption from section 165 (net surplus payable to Crown)* |  |  |  |
+| *Name* |  | *Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules* |  | *Exemption from section 165 (net surplus payable to Crown)* |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
 | Broadcasting Standards Authority |  |  |  |  |  |  |  |
@@ -139,6 +143,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Privacy Commissioner |  |  |  |  |  |  |  |
 | Takeovers Panel |  |  |  |  |  |  |  |
 | Transport Accident Investigation Commission |  |  |  |  |  |  |  |
+
+> Schedule 1 Part 3 table heading: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Schedule 1 Part 3 Accounting Standards Review Board: repealed, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 

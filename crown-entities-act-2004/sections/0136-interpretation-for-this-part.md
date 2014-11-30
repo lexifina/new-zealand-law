@@ -22,17 +22,23 @@
 
   - **(c)** any entity that is its subsidiary for the purpose of any financial reporting standard that applies to the Crown entity under generally accepted accounting practice
 
-  **debt security** has the meaning set out in section 2 of the Securities Act 1978
+  **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-  **derivative transaction** means—
+  **derivative**—
 
-  - **(a)** a transaction that is a rate swap transaction, swap option, basis swap, forward rate transaction, interest rate option, foreign exchange transaction, cap transaction, floor transaction, collar transaction, currency swap transaction, cross-currency rate swap transaction, currency option, commodity swap, commodity option, equity or equity index swap, equity or equity index option, bond option, credit protection transaction, credit swap, credit default swap, credit default option, total return swap, credit spread transaction, forward purchase or sale of a security, or commodity or other financial instrument or interest (including an agreement or option that relates to any of these transactions); or
+  - **(a)** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013; and
 
-  - **(b)** a transaction that is similar to any transaction referred to in paragraph (a) that—
+  - **(b)** includes a foreign exchange transaction
 
-    - **(i)** is currently, or in the future becomes, recurrently entered into in the financial markets; and
+  **financial product** means any of the following:
 
-    - **(ii)** is a forward, swap, future, option, or other derivative on 1 or more rates, currencies, commodities, equity securities or other equity instruments, debt securities or other debt instruments, economic indices or measures of economic risk or value, environmental or climatic variable, or other benchmarks against which payments or deliveries are to be made
+  - **(a)** an equity security (within the meaning given in the Financial Markets Conduct Act 2013):
+
+  - **(b)** a debt security:
+
+  - **(c)** a managed investment product within the meaning of that Act (except a managed investment product in a superannuation scheme, a workplace savings scheme, or a KiwiSaver scheme):
+
+  - **(d)** a derivative
 
   **financial year** means,—
 
@@ -72,8 +78,6 @@
 
   - **(c)** that is not exempted for that financial year under section 149F
 
-  **security** has the meaning set out in section 2D of the Securities Act 1978 except that it does not include the things referred to in subsection (1)(d) to (f) of that section
-
   **working day** has the meaning set out in section 2(1) of the Public Finance Act 1989.
 
 - **(2)** Any term or expression that is defined in the Public Finance Act 1989 and used, but not defined, in this Part has the same meaning as in the Public Finance Act 1989.
@@ -81,7 +85,12 @@
 ## History
 
 - Section 136(1) *Crown entity group* paragraph (b): replaced, on 1 July 2014, by section 47(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 136(1) *debt security*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 136(1) *derivative*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 136(1) *derivative transaction*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 136(1) *financial product*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 136(1) *generally accepted accounting practice*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 136(1) *next Budget day*: inserted, on 1 July 2014, by section 47(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 136(1) *pre-Budget period*: inserted, on 1 July 2014, by section 47(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 136(1) *reportable class of outputs*: inserted, on 1 July 2014, by section 47(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 136(1) *security*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

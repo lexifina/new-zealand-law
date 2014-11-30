@@ -335,16 +335,18 @@
 
 #### Subpart 3: Other provisions for financial accountability
 
+> Heading: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
 
 *Bank accounts*
 
 - [Section 158: Bank accounts of Crown entities](sections/0158-bank-accounts-of-crown-entities.md)
 
-*Acquisition of securities, borrowing, guarantees, indemnities, and derivative transactions*
+*Acquisition of financial products, borrowing, guarantees, indemnities, and derivatives*
 
-- [Section 159: Application of acquisition of securities, borrowing, guarantees, indemnities, and derivative transactions rules](sections/0159-application-of-acquisition-of-securities-borrowing-guarantees-indemnit.md)
-- [Section 160: Further provision relating to acquisition of securities, borrowing, guarantees, indemnities, and derivative transactions rules](sections/0160-further-provision-relating-to-acquisition-of-securities-borrowing-guar.md)
-- [Section 161: Restrictions on acquisition of securities](sections/0161-restrictions-on-acquisition-of-securities.md)
+- [Section 159: Application of acquisition of financial products, borrowing, guarantees, indemnities, and derivatives rules](sections/0159-application-of-acquisition-of-financial-products-borrowing-guarantees.md)
+- [Section 160: Further provision relating to acquisition of financial products, borrowing, guarantees, indemnities, and derivatives rules](sections/0160-further-provision-relating-to-acquisition-of-financial-products-borrow.md)
+- [Section 161: Restrictions on acquisition of financial products](sections/0161-restrictions-on-acquisition-of-financial-products.md)
 - [Section 162: Restrictions on borrowing](sections/0162-restrictions-on-borrowing.md)
 - [Section 163: Restrictions on giving of guarantees and indemnities](sections/0163-restrictions-on-giving-of-guarantees-and-indemnities.md)
 - [Section 164: Restrictions on use of derivatives](sections/0164-restrictions-on-use-of-derivatives.md)
