@@ -40,7 +40,7 @@
 
 ## 10: Superannuation or retiring allowances
 
-- **(1)** For the purpose of providing a superannuation fund or retiring allowance for the Chairman of the Commission, sums by way of subsidy may from time to time be paid into any superannuation scheme that is registered under the Superannuation Schemes Act 1989.
+- **(1)** For the purpose of providing a superannuation fund or retiring allowance for the Chairman of the Commission, sums by way of subsidy may from time to time be paid into any retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
 - **(2)** Notwithstanding anything in this Act, any person who, immediately before becoming an officer or employee of the Commission or a member of the Commission, is a contributor to the Government Superannuation Fund under Part 2 of the Government Superannuation Fund Act 1956 shall be deemed for the purposes of that Act to be employed in the Government service so long as that person continues to be an officer or employee of the Commission or a member of the Commission; and that Act shall apply to that person in all respects as if that person's service as such an officer or employee or as such a member were Government service.
 
@@ -49,6 +49,8 @@
 - **(4)** For the purposes of applying the Government Superannuation Fund Act 1956, in accordance with subclause (2), to a person who is in the service of the Commission, whether as an officer or employee or as a member, and is a contributor to the Government Superannuation Fund, the term *controlling authority*, in relation to any such person, means the Commission.
 
 > Schedule 2 clause 10(1): substituted, on 1 July 1992, by section 4 of the Higher Salaries Commission Amendment Act (No 2) 1992 (1992 No 130).
+
+> Schedule 2 clause 10(1): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Schedule 2 clause 10(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
