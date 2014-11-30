@@ -35,6 +35,8 @@ Game Animal Council Act 2013 (2013 No 98): section 41(2)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): section 22
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013
 
 Psychoactive Substances Act 2013 (2013 No 53): section 110(1)
