@@ -22,7 +22,7 @@
 
 - **(2)** Despite anything in subsection (1), the Authority may appoint a new chief executive or general manager to commence on or after the commencement date.
 
-- **(3)** The transfer of information from the Electricity Commission to the Authority under subsection (1)(c) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+- **(3)** The transfer of information from the Electricity Commission to the Authority under subsection (1)﻿(c) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
 
 - **(4)** The dissolution of the Electricity Commission does not, by itself, affect any of the following matters:
 
@@ -32,7 +32,7 @@
 
   - **(c)** any other matter or thing arising out of the Electricity Commission’s performance or exercise, or purported performance or exercise, of its functions or powers under any enactment.
 
-- **(5)** Despite subsection (1)(a), it is a function of the Authority to perform any functions and exercise any powers of the Electricity Commission that are necessary or desirable for it to exercise or perform, on a temporary basis,—
+- **(5)** Despite subsection (1)﻿(a), it is a function of the Authority to perform any functions and exercise any powers of the Electricity Commission that are necessary or desirable for it to exercise or perform, on a temporary basis,—
 
   - **(a)** in order for it to comply with section 127; or
 

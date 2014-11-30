@@ -16,6 +16,6 @@
 
   - **(d)** any persons (or their representatives) that the Minister considers are likely to be substantially affected by the approval.
 
-- **(3)** A failure to consult with the persons referred to in subclause (2)(d) does not affect the validity of any approval of the scheme.
+- **(3)** A failure to consult with the persons referred to in subclause (2)﻿(d) does not affect the validity of any approval of the scheme.
 
 - **(4)** The Minister may approve a scheme if there is already another approved scheme, but in that case the approval does not take effect until the approval of the other scheme is withdrawn.

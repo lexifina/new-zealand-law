@@ -6,7 +6,7 @@
 
   - **(a)** state that the Minister intends to withdraw the scheme's approval; and
 
-  - **(b)** identify which of the grounds described in subclause (3) apply:
+  - **(b)** identify which of the grounds described in subclause (3) apply; and
 
   - **(c)** state why the Minister considers those grounds apply; and
 
@@ -46,4 +46,4 @@
 
 ## History
 
-- Schedule 4 clause 9(3)(ca): inserted, on 17 June 2014, by section 16 of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Schedule 4 clause 9(3)﻿(ca): inserted, on 17 June 2014, by section 16 of the Consumer Guarantees Amendment Act 2013 (2013 No 144).

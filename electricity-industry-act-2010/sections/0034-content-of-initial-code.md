@@ -18,7 +18,7 @@
 
   - **(c)** provisions to give effect to any exemptions granted under subpart 1 of Part 10 of the Electricity Governance Regulations 2003.
 
-- **(2)** The Code must include whatever changes to the text of the enactments referred to in subsection (1)(a) are necessary or reasonably required to ensure that the Code—
+- **(2)** The Code must include whatever changes to the text of the enactments referred to in subsection (1)﻿(a) are necessary or reasonably required to ensure that the Code—
 
   - **(a)** is consistent with this Act, the regulations, and any amendments made to other enactments by this Act; and
 

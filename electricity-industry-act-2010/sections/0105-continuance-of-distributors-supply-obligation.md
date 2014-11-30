@@ -16,9 +16,9 @@
 
 - **(4)** A distributor who is obliged under subsection (2) to supply line function services or electricity from an alternative source to a place commits an offence, and is liable on conviction to a fine not exceeding $10,000 and to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues, if the distributor,—
 
-  - **(a)** having been made aware that supply to the place has ceased in the circumstances described in section 106(2)(a), fails to resume supply as soon as is reasonable in the circumstances; or
+  - **(a)** having been made aware that supply to the place has ceased in the circumstances described in section 106(2)﻿(a), fails to resume supply as soon as is reasonable in the circumstances; or
 
-  - **(b)** knowingly ceases to supply line function services or electricity (as the case may be) to the place, other than in the circumstances described in section 106(2)(b) or (c).
+  - **(b)** knowingly ceases to supply line function services or electricity (as the case may be) to the place, other than in the circumstances described in section 106(2)﻿(b) or (c).
 
 - **(5)** In this section and sections 106 to 108,—
 

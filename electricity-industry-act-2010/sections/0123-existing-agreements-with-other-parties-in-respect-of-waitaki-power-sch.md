@@ -12,4 +12,4 @@
 
 - **(2)** No existing agreement is terminated only because Meridian no longer controls the entire Waitaki Power Scheme.
 
-- **(3)** However, a party to an existing agreement (other than Meridian or Genesis) may, by notice in writing to the Minister, Meridian, and Genesis, terminate the party's involvement in the agreement in accordance with section 124(2)(c) or (9).
+- **(3)** However, a party to an existing agreement (other than Meridian or Genesis) may, by notice in writing to the Minister, Meridian, and Genesis, terminate the party's involvement in the agreement in accordance with section 124(2)﻿(c) or (9).

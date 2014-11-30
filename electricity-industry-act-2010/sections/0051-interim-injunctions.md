@@ -8,7 +8,7 @@
 
 - **(2)** The court may grant the injunction if, in the opinion of the court, it is desirable to do so.
 
-- **(3)** Subsection (2) applies, in the case of an injunction under subsection (1)(a),—
+- **(3)** Subsection (2) applies, in the case of an injunction under subsection (1)﻿(a),—
 
   - **(a)** whether or not the participant has done, or omitted to do, that thing; and
 

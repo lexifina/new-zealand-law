@@ -2,15 +2,15 @@
 
 - **(1)** The Authority or an industry participant may appeal to the High Court against the following orders made by the Rulings Panel:
 
-  - **(a)** an order requiring a public warning or reprimand to be issued (section 54(1)(b)):
+  - **(a)** an order requiring a public warning or reprimand to be issued (section 54(1)﻿(b)):
 
-  - **(b)** a pecuniary penalty order, or the amount payable under a pecuniary penalty order (section 54(1)(d)):
+  - **(b)** a pecuniary penalty order, or the amount payable under a pecuniary penalty order (section 54(1)﻿(d)):
 
-  - **(c)** a compensation order, or the amount payable under a compensation order (section 54(1)(e)):
+  - **(c)** a compensation order, or the amount payable under a compensation order (section 54(1)﻿(e)):
 
-  - **(d)** a compliance order (section 54(1)(f)):
+  - **(d)** a compliance order (section 54(1)﻿(f)):
 
-  - **(e)** a costs order (section 54(1)(g)):
+  - **(e)** a costs order (section 54(1)﻿(g)):
 
   - **(f)** an order by the Rulings Panel, in relation to a particular kind of appeal or dispute, that is identified in the regulations or the Code as an order that may be appealed to the High Court under this section.
 

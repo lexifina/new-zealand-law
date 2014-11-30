@@ -68,7 +68,7 @@ Section 43E: repeal and substitute:
 
   - **(b)** is satisfied that the amendment or revocation is necessary or desirable in order to meet the purpose of the dispute resolution scheme.
 
-- **(6)** To avoid doubt, an individual exemption notice issued under subsection (3)(b) is not a regulation for any purpose.
+- **(6)** To avoid doubt, an individual exemption notice issued under subsection (3)﻿(b) is not a regulation for any purpose.
 
 - **(7)** The Ministry must include on its Internet site a list of all current class and individual exemptions.
 
@@ -82,7 +82,7 @@ Section 43E: repeal and substitute:
 
   - **(b)** comply with a binding settlement determined by the scheme in response to a complaint.
 
-- **(3)** If a District Court is satisfied that the terms of a binding settlement are manifestly unreasonable, the court's order under subsection (2)(b) may modify the terms of the binding settlement, provided that the modification results in a binding settlement that could have been made under the dispute resolution scheme.
+- **(3)** If a District Court is satisfied that the terms of a binding settlement are manifestly unreasonable, the court's order under subsection (2)﻿(b) may modify the terms of the binding settlement, provided that the modification results in a binding settlement that could have been made under the dispute resolution scheme.
 
 - **(4)** If an order requiring a member to comply with a binding settlement includes a requirement that the member pay an amount of money to a person, that order (or part of the order) may be enforced as if it were a judgment by a District Court for the payment of a sum of money.
 
@@ -132,7 +132,7 @@ Section 43ZZQ(2): omit “Electricity Commission” and substitute “Electricit
 
 ### Local Government Act 2002 (2002 No 84)
 
-Section 6(4)(a) of the Local Government Act 2002 (which defines what are not council-controlled organisations) is repealed and the following paragraph substituted:
+Section 6(4)﻿(a) of the Local Government Act 2002 (which defines what are not council-controlled organisations) is repealed and the following paragraph substituted:
 
 - **(a)** a body corporate that carries on an electricity business (whether or not that business is its principal or only business) or a trust that is constituted for purposes which include owning or controlling, directly or indirectly, all or part of an electricity company that carries on that business; or
 

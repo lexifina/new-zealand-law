@@ -22,4 +22,4 @@ In this subpart, unless the context otherwise requires,—
 
 - **(a)** immediately before the commencement date, is employed by the Electricity Commission; and
 
-- **(b)** is transferred to the Authority under section 134(1)(f).
+- **(b)** is transferred to the Authority under section 134(1)﻿(f).

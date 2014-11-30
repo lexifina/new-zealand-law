@@ -56,7 +56,7 @@ No account is to be taken, for the purpose of determining under Part 3 whether a
 
   - **(b)** the ordinary business of the person consists of, or includes, the lending of money, and that person has the involvement only as security given for a loan or guarantee of a loan entered into in the ordinary course of the business of that person or as a result of enforcing that security; or
 
-  - **(c)** that person has the involvement by reason only of acting for another person to acquire or dispose of a security on behalf of the other person in the ordinary course of business of a sharebroker and that person is a person authorised to undertake trading activities on a stock exchange; or
+  - **(c)** that person is authorised to undertake trading activities on a licensed market (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) and has the involvement by reason only of acting for another person to acquire or dispose of a financial product on behalf of the other person in the ordinary course of business of carrying out those trading activities; or
 
   - **(d)** that person—
 
@@ -76,19 +76,29 @@ No account is to be taken, for the purpose of determining under Part 3 whether a
 
   - **(h)** that person has the involvement only because the person is an adviser or industry service provider.
 
-- **(2)** For the purposes of subclause (1)(f), a trustee may be a bare trustee despite the fact that he or she is entitled as a trustee to be remunerated from the income or property of the trust.
+- **(2)** For the purposes of subclause (1)﻿(f), a trustee may be a bare trustee despite the fact that he or she is entitled as a trustee to be remunerated from the income or property of the trust.
+
+> Schedule 2 clause 4(1)﻿(c): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ### Interpretation of terms used in definition of “involved in”
 
 ## 5: Meaning of control rights
 
-- **(1)** For the purposes of this Act, a **control right** means a voting right attaching to a voting security.
+- **(1)** For the purposes of this Act, a **control right** means a voting right attaching to a voting product.
 
-- **(2)** A person has a control right if the person would have a relevant interest under sections 5 to 5B of the Securities Markets Act 1988, in the voting securities that confer that right,—
+- **(2)** A person has a control right if the person would have a relevant interest, under sections 235 to 238 of the Financial Markets Conduct Act 2013, in the voting products that confer that right,—
 
-  - **(a)** if **voting security**, in relation to a body, meant a security of the body that confers a right to vote at meetings of members (whether or not there is any restriction or limitation on the number of votes that may be cast by or on behalf of the holder of the security), and includes a security that, in accordance with the terms of the security, is convertible into a security of that kind; and
+  - **(a)** if voting product, in relation to a body, meant a financial product of the body that confers a right to vote at meetings of members (whether or not there is any restriction or limitation on the number of votes that may be cast by, or on behalf of, the holder of the financial product); and included a financial product that, in accordance with the terms of the financial product, is convertible into a financial product of that kind; and
 
-  - **(b)** if references in those sections to a number or percentage of voting securities were a reference to the number or percentage of the votes conferred by those securities.
+  - **(b)** if references in those sections to a number or percentage of voting products were references to the number or percentage of the votes conferred by those financial products.
+
+- **(3)** In subclause (2), **financial product** has the same meaning as in section 7 of the Financial Markets Conduct Act 2013.
+
+> Schedule 2 clause 5(1): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 2 clause 5(2): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 2 clause 5(3): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 6: Meaning of equity return rights
 
@@ -148,11 +158,11 @@ No account is to be taken, for the purpose of determining under Part 3 whether a
 
   - **(h)** a person that, under a trust or agreement (whether or not the person is a party to it), may at any time have any of the powers referred to in paragraphs (c) to (f).
 
-- **(2)** Where a person has material influence over a business under this clause, and another person has any of the powers or controls referred to in subclause (1)(c) to (h) in relation to the first person or the majority of its directors or managers, then that other person is deemed also to have material influence over the business, and so on.
+- **(2)** Where a person has material influence over a business under this clause, and another person has any of the powers or controls referred to in subclause (1)﻿(c) to (h) in relation to the first person or the majority of its directors or managers, then that other person is deemed also to have material influence over the business, and so on.
 
 - **(3)** A person is deemed to have material influence over a business if the person is 1 of 2 or more associates who, together, have material influence over the business.
 
-- **(4)** Subclause (3) does not apply to deem a person to have material influence over a business only because that person is, under clause 8(1)(b), an associate of another person, provided those associates act in accordance with the arm’s-length rules (with all necessary modifications) in respect of the business.
+- **(4)** Subclause (3) does not apply to deem a person to have material influence over a business only because that person is, under clause 8(1)﻿(b), an associate of another person, provided those associates act in accordance with the arm’s-length rules (with all necessary modifications) in respect of the business.
 
 - **(5)** To avoid doubt, a power to cast 1 of many votes at an election of trustees or councillors does not, of itself, constitute material influence.
 
@@ -164,7 +174,7 @@ No account is to be taken, for the purpose of determining under Part 3 whether a
 
     - **(i)** a director of that body corporate; or
 
-    - **(ii)** a related body corporate of that body corporate (within the meaning in section 5B(2) of the Securities Markets Act 1988); or
+    - **(ii)** a related body corporate of that body corporate (within the meaning in section 12(2) of the Financial Markets Conduct Act 2013); or
 
     - **(iii)** a director of a related body corporate of that body corporate (within that same meaning); or
 
@@ -186,7 +196,9 @@ No account is to be taken, for the purpose of determining under Part 3 whether a
 
   - **(h)** person A is a person who, in making a decision or exercising a power materially affecting a business, is accustomed, or under an obligation, or proposes, or is likely, to act in accordance with the directions, instructions, or wishes of person B.
 
-- **(2)** References in subclause (1)(e) to (h) to a company or business relate to a company or business in respect of which a connection with a business is relevant.
+- **(2)** References in subclause (1)﻿(e) to (h) to a company or business relate to a company or business in respect of which a connection with a business is relevant.
+
+> Schedule 2 clause 8(1)﻿(a)﻿(ii): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 9: Substance matters, not form, for purposes of determining level of involvement
 

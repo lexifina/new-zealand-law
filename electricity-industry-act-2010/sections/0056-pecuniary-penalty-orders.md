@@ -1,6 +1,6 @@
 # Section 56: Pecuniary penalty orders
 
-- **(1)** The Rulings Panel may make a pecuniary penalty order under section 54(1)(d) only on an application by the Authority.
+- **(1)** The Rulings Panel may make a pecuniary penalty order under section 54(1)﻿(d) only on an application by the Authority.
 
 - **(2)** In determining whether to make a pecuniary penalty order and, if so, the amount of the order, the Rulings Panel must consider the seriousness of the breach of the Code, having regard to the following:
 

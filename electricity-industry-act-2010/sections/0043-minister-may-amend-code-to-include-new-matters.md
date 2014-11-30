@@ -4,7 +4,7 @@
 
   - **(a)** the Minister considers that the Code's provisions for a new matter are not satisfactory; or
 
-  - **(b)** the Minister considers that, in light of the Authority's report given under section 42(1)(b), it is necessary or desirable for the Minister to amend the Code to include provisions for the matter in the Code.
+  - **(b)** the Minister considers that, in light of the Authority's report given under section 42(1)﻿(b), it is necessary or desirable for the Minister to amend the Code to include provisions for the matter in the Code.
 
 - **(2)** The Minister may amend the Code as if he or she were the Authority, and sections 37 to 40 apply accordingly.
 

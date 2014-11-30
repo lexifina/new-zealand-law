@@ -16,7 +16,7 @@
 
   - **(c)** an evaluation of alternative means of achieving the objectives of the proposed amendment.
 
-- **(3)** Despite subsection (1), the Authority need not comply with subsection (1)(b) or (c) if it is satisfied on reasonable grounds that—
+- **(3)** Despite subsection (1), the Authority need not comply with subsection (1)﻿(b) or (c) if it is satisfied on reasonable grounds that—
 
   - **(a)** the nature of the amendment is technical and non-controversial; or
 

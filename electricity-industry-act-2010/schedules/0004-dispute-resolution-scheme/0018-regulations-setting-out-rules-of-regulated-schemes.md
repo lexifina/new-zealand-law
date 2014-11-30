@@ -16,7 +16,7 @@
 
   - **(c)** any persons or their representatives that the Minister considers are likely to be substantially affected by the recommendation.
 
-- **(4)** However, a failure to consult with the persons referred to in subclause (3)(c) does not affect the validity of the regulations.
+- **(4)** However, a failure to consult with the persons referred to in subclause (3)﻿(c) does not affect the validity of the regulations.
 
 ## History
 

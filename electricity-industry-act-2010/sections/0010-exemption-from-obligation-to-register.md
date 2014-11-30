@@ -1,6 +1,6 @@
 # Section 10: Exemption from obligation to register
 
-- **(1)** Despite section 9(1)(a), an industry participant need not register if—
+- **(1)** Despite section 9(1)﻿(a), an industry participant need not register if—
 
   - **(a)** it is a member of a class of industry participants identified in regulations made under section 110 as a class of industry participants that is exempt from the obligation to register; or
 
@@ -26,6 +26,6 @@
 
     - **(ii)** the benefit of the amendment or revocation outweighs any disadvantage resulting from any increased administration and compliance costs.
 
-- **(4)** To avoid doubt, an individual exemption notice issued under subsection (1)(b) is not a regulation for any purpose.
+- **(4)** To avoid doubt, an individual exemption notice issued under subsection (1)﻿(b) is not a regulation for any purpose.
 
 - **(5)** The Authority must publicise a list of all current class and individual exemptions.

@@ -58,7 +58,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** provides a service or performs a role in the electricity industry that is recognised in the Code, including the people listed in section 7(2); but
 
-- **(b)** is not any of the industry participants identified in section 7(1)(a) to (h)
+- **(b)** is not any of the industry participants identified in section 7(1)﻿(a) to (h)
 
 **line function services** has the meaning given in section 2(1) of the Electricity Act 1992
 

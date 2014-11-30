@@ -14,7 +14,7 @@
 
   - **(a)** must be a qualified auditor (within the meaning of section 35 of the Financial Reporting Act 2013) and, in selecting an auditor, the beneficiaries may seek the advice of the Auditor-General:
 
-  - **(b)** must not be a trustee, a director, an employee, or an agent of the trust or of any distributor owned by the trust, or be otherwise disqualified from being an auditor under section 36(4)(b) and (d) of the Financial Reporting Act 2013.
+  - **(b)** must not be a trustee, a director, an employee, or an agent of the trust or of any distributor owned by the trust, or be otherwise disqualified from being an auditor under section 36(4)﻿(b) and (d) of the Financial Reporting Act 2013.
 
 - **(5)** *See* sections 37 to 39 of the Financial Reporting Act 2013 (which provide for the appointment of a partnership and access to information in relation to a customer trust or community trust).
 

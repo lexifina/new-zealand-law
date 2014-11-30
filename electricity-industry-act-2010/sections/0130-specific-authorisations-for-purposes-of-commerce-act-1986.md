@@ -10,8 +10,8 @@
 
     - **(i)** comply with a direction given under this subpart; or
 
-    - **(ii)** give effect to a contract entered into pursuant to a direction under section 117(2)(d); and
+    - **(ii)** give effect to a contract entered into pursuant to a direction under section 117(2)﻿(d); and
 
   - **(d)** anything done or omitted to be done by an industry participant for the purpose of developing and operating an active market for trading financial hedge contracts for electricity.
 
-- **(2)** Section 47 of the Commerce Act 1986 does not apply to any transfer of assets undertaken by a State generator pursuant to a direction given under section 117(2)(b) or (c).
+- **(2)** Section 47 of the Commerce Act 1986 does not apply to any transfer of assets undertaken by a State generator pursuant to a direction given under section 117(2)﻿(b) or (c).

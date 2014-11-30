@@ -4,7 +4,7 @@
 
   - **(a)** the Authority considers that it is necessary or desirable in the public interest that the proposed amendment be made urgently; and
 
-  - **(b)** along with the notice of the amendment that is published in the *Gazette* under section 38(3)(b), the Authority publishes a statement of the reasons why the urgent amendment is needed.
+  - **(b)** along with the notice of the amendment that is published in the *Gazette* under section 38(3)﻿(b), the Authority publishes a statement of the reasons why the urgent amendment is needed.
 
 - **(2)** Every amendment made under this section—
 

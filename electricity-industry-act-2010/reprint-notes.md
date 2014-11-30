@@ -25,6 +25,8 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): se
 
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): clause 4
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Electricity Industry Amendment Act 2012

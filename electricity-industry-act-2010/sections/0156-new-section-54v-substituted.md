@@ -26,9 +26,9 @@ Section 54V is repealed and the following heading and section are substituted:
 
   - **(b)** any provision of the Code, or decision made under it, that relates to or affects the pricing methodologies applicable to any other line owner:
 
-  - **(c)** any guidelines of which it receives advice under subsection (2)(c) that are likely to be relevant to the exercise of the powers or performance of the duties or functions of the Commission under this Part:
+  - **(c)** any guidelines of which it receives advice under subsection (2)﻿(c) that are likely to be relevant to the exercise of the powers or performance of the duties or functions of the Commission under this Part:
 
-  - **(d)** any directions of which it receives advice under subsection (2)(d):
+  - **(d)** any directions of which it receives advice under subsection (2)﻿(d):
 
   - **(e)** the levy payable by Transpower or any other line owner under section 128 of the Electricity Industry Act 2010:
 

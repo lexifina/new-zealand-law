@@ -8,6 +8,6 @@
 
 - **(2)** Each Authority must, at the time when the request is submitted, report to the Minister on the outcome of that consultation.
 
-- **(3)** The Ministry must consult in a like manner in respect of a levy to recover costs referred to in section 128(3)(g).
+- **(3)** The Ministry must consult in a like manner in respect of a levy to recover costs referred to in section 128(3)﻿(g).
 
 - **(4)** This section applies to requests in respect of the financial year beginning 1 July 2011 and later financial years.

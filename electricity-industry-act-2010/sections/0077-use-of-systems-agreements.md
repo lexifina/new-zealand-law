@@ -16,7 +16,7 @@
 
   - **(d)** the business publicises that use-of-systems agreement and provides it to the Authority.
 
-- **(2)** A use-of-systems agreement required by subsection (1)(a) must be entered into, in the case of a business to which the corporate separation rule does not apply, as if the distribution business and the connected retailer or connected generator were separate legal persons.
+- **(2)** A use-of-systems agreement required by subsection (1)﻿(a) must be entered into, in the case of a business to which the corporate separation rule does not apply, as if the distribution business and the connected retailer or connected generator were separate legal persons.
 
 - **(3)** In this section, unless the context otherwise requires,—
 

@@ -1,6 +1,6 @@
 # Section 151: Definition of consumer-owned
 
-- **(1)** Section 54D(1)(a) is amended by omitting section 3 of the Electricity Industry Reform Act 1998 and substituting clause 6 of Schedule 2 of the Electricity Industry Act 2010.
+- **(1)** Section 54D(1)﻿(a) is amended by omitting section 3 of the Electricity Industry Reform Act 1998 and substituting clause 6 of Schedule 2 of the Electricity Industry Act 2010.
 
 - **(2)** Section 54D(1) is amended by repealing paragraph (b) and substituting the following paragraph:
 
@@ -10,7 +10,7 @@
 
 - **(3)** Section 54D is amended by inserting the following subsections after subsection (2):
 
-  - **(2A)** The requirements in respect of elections for the purposes of subsection (1)(b) are as follows:
+  - **(2A)** The requirements in respect of elections for the purposes of subsection (1)﻿(b) are as follows:
 
     - **(a)** every trustee of the customer trust or community trust, or every member of the committee of shareholders of each customer co-operative, as the case may be, must have been elected solely by the persons who are consumers of the supplier; and
 

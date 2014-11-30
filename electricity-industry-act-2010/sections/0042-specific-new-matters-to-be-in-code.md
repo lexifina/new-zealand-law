@@ -22,7 +22,7 @@
 
   - **(g)** facilitating, or providing for, an active market for trading financial hedge contracts for electricity.
 
-- **(3)** A report provided under subsection (1)(b) must—
+- **(3)** A report provided under subsection (1)﻿(b) must—
 
   - **(a)** identify which new matters are not included in the Code; and
 
