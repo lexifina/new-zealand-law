@@ -23,15 +23,13 @@ Companies Amendment Act 2013 (2013 No 111): section 14
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
-Legislation Act 2012 (2012 No 119): section 77(3)
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
-Securities Markets Amendment Act 2009 (2009 No 54): section 23(1)
+Legislation Act 2012 (2012 No 119): section 77(3)
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Local Government Act 2002 (2002 No 84): section 262
-
-Securities Markets Amendment Act 2002 (2002 No 44): section 30
 
 Public Audit Act 2001 (2001 No 10): section 53
 

@@ -4,11 +4,11 @@
 
   **council-controlled organisation** means a council-controlled organisation within the meaning of the Local Government Act 2002
 
-  **debt security** has the same meaning as in the Securities Act 1978
+  **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
   **directorate**, in relation to any port company, means the board of directors of the port company
 
-  **equity security** has the same meaning as in the Securities Act 1978
+  **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
   **financial statements**, in relation to a port company, means—
 
@@ -81,8 +81,10 @@
 ## History
 
 - Section 2(1) *council-controlled organisation*: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) ***financial statements***: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 2(1) ***generally accepted accounting practice***: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) *debt security*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) *equity security*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) *financial statements*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *local authority trading enterprise*: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *port company*: substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(1) *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
