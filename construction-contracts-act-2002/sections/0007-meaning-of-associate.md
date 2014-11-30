@@ -6,7 +6,7 @@
 
     - **(i)** a director of that body corporate; or
 
-    - **(ii)** a related body corporate of that body corporate (within the meaning of section 5B(2) of the Securities Markets Act 1988); or
+    - **(ii)** a related body corporate of that body corporate (within the meaning of section 12(2) of the Financial Markets Conduct Act 2013); or
 
     - **(iii)** a director of a related body corporate of that body corporate (within that same meaning); or
 
@@ -36,7 +36,7 @@
 
   **business** means any undertaking that is carried on whether for gain or reward or not
 
-  **control right** means a voting right attaching to a voting security
+  **control right** means a voting right attaching to a voting product
 
   **director**, in relation to a body corporate, means a person occupying the position of director of the body corporate by whatever name called
 
@@ -58,16 +58,19 @@
 
   **person** includes the trustees of a trust acting in that capacity.
 
-- **(3)** For the purposes of this section, a person has a control right if the person would have a relevant interest, under sections 5 to 5B of the Securities Markets Act 1988, in the voting securities that confer that right,—
+- **(3)** For the purposes of this section, a person has a control right if the person would have a relevant interest, under sections 235 to 238 of the Financial Markets Conduct Act 2013, in the voting products that confer that right,—
 
-  - **(a)** if **voting security**, in relation to a body, meant a security of the body that confers a right to vote at meetings of members (whether or not there is any restriction or limitation on the number of votes that may be cast by, or on behalf of, the holder of the security); and includes a security that, in accordance with the terms of the security, is convertible into a security of that kind; and
+  - **(a)** if voting product, in relation to a body, meant a financial product of the body that confers a right to vote at meetings of members (whether or not there is any restriction or limitation on the number of votes that may be cast by, or on behalf of, the holder of the financial product); and included a financial product that, in accordance with the terms of the financial product, is convertible into a financial product of that kind; and
 
-  - **(b)** if references in those sections to a number or percentage of voting securities were a reference to the number or percentage of the votes conferred by those securities.
+  - **(b)** if references in those sections to a number or percentage of voting products were references to the number or percentage of the votes conferred by those financial products.
+
+- **(4)** In subsection (3), **financial product** has the same meaning as in section 7 of the Financial Markets Conduct Act 2013.
 
 ## History
 
-- Section 7(1)(a)(ii): amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 7(1)(a)(ii): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(1)(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 7(1)(c): repealed, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 7(3): amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Section 7(3)(b): amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 7(2) *control right*: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 7(3): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 7(4): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
