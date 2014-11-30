@@ -25,3 +25,9 @@
   - **(b)** he or she took all reasonable and proper steps to ensure that the company complied with the provision; or
 
   - **(c)** in the circumstances he or she could not reasonably have been expected to take steps to ensure that the company complied with the provision.
+
+- **(7)** In this section, **stock exchange** has the same meaning as in section 2(1) of the Companies Act 1993.
+
+## History
+
+- Section 69(7): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

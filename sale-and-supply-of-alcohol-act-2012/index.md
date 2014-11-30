@@ -324,9 +324,6 @@
 - [Section 210: Licensing authority may state case for opinion of High Court](sections/0210-licensing-authority-may-state-case-for-opinion-of-high-court.md)
 - [Section 211: Decisions to be given in writing](sections/0211-decisions-to-be-given-in-writing.md)
 
-#### Subpart
-
-
 #### Subpart 7: Management of licensed premises
 
 - [Section 212: Appointment of managers: on-licences, off-licences, and club licences](sections/0212-appointment-of-managers-on-licences-off-licences-and-club-licences.md)
@@ -637,9 +634,6 @@
 - [Section 394: Application of Trustee Act 1956](sections/0394-application-of-trustee-act-1956.md)
 - [Section 395: Application of Local Authorities (Members' Interests) Act 1968](sections/0395-application-of-local-authorities-members-interests-act-1968.md)
 - [Section 396: Application of Local Government Official Information and Meetings Act 1987](sections/0396-application-of-local-government-official-information-and-meetings-act.md)
-
-#### Subpart
-
 
 #### Subpart 3: Other matters
 

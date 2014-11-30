@@ -38,7 +38,7 @@ Regulation 4(b): revoke and substitute:
 
 Regulation 2(1): insert in its appropriate alphabetical order:
 
-**alcohol** has the meaning given by section 5 of the Sale and Supply of Alcohol Act 2012 as
+**alcohol** has the meaning given by section 5 of the Sale and Supply of Alcohol Act 2012
 
 .
 
