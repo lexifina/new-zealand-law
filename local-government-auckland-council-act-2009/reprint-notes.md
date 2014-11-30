@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): section 77
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Land Transport Management Amendment Act 2013 (2013 No 35): section 72
 
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): section 43
