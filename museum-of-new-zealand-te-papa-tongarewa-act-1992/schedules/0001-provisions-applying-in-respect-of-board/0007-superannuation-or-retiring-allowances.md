@@ -1,6 +1,6 @@
 # Clause 7: Superannuation or retiring allowances
 
-- **(1)** For the purpose of providing a superannuation fund or retiring allowances for any of its members, the Board may from time to time pay sums by way of subsidy or contribution into any superannuation scheme that is registered under the Superannuation Schemes Act 1989.
+- **(1)** For the purpose of providing a superannuation fund or retiring allowances for any of its members, the Board may from time to time pay sums by way of subsidy or contribution into any retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
 - **(2)** Notwithstanding anything in this Act, a person who, immediately before becoming an employee of the Board, is a contributor to the Government Superannuation Fund under Part 2 or Part 2A of the Government Superannuation Fund Act 1956 shall, for the purposes of that Act, be deemed to be employed in the Government service so long as that person continues to be an employee of the Board; and that Act shall apply to that person in all respects as if that person’s service as an employee of the Board is Government service.
 
@@ -10,4 +10,5 @@
 
 ## History
 
+- Schedule 1 clause 7(1): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 clause 7(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
