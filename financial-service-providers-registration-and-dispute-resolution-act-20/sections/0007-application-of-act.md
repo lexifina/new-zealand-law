@@ -10,7 +10,7 @@
 
   - **(c)** the Reserve Bank of New Zealand (and any subsidiaries):
 
-  - **(d)** the statutory entities listed in Schedule 1 of the Crown Entities Act 2004:
+  - **(d)** the statutory entities listed in Schedule 1 of the Crown Entities Act 2004 (other than Public Trust):
 
   - **(e)** a person engaged in terminating the business of a financial service provider after that provider has been deregistered:
 
@@ -22,7 +22,7 @@
 
   - **(i)** a nominated representative (within the meaning of the Financial Advisers Act 2008) while acting in that capacity:
 
-  - **(j)** an employer while providing services to enable employees of the employer to obtain rights or benefits under a registered superannuation scheme (as defined in section 2(1) of the Superannuation Schemes Act 1989) or a KiwiSaver scheme (as defined in section 4(1) of the KiwiSaver Act 2006), being a scheme in which that employer participates for the benefit of its employees:
+  - **(j)** an employer while providing services to enable employees of the employer to obtain rights or benefits under a retirement scheme (as defined in section 6(1) of the Financial Markets Conduct Act 2013), being a scheme in which that employer participates for the benefit of its employees:
 
   - **(k)** any person exempted, under regulations made under this Act or by or under any other enactment, from the application of this Act or from the requirement to register under this Act (to the extent of the relevant exemption).
 
@@ -33,4 +33,6 @@
 ## History
 
 - Section 7: replaced, on 1 July 2010, by section 9 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 7(2)(d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(2)(g): repealed, on 1 July 2014, by section 8 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 7(2)(j): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

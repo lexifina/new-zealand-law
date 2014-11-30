@@ -4,7 +4,7 @@
 
   - **(aa)** declaring a class of contract to be a contract of insurance for the purposes of this Act:
 
-  - **(a)** prescribing a financial service for the purposes of section 5(n):
+  - **(a)** prescribing a financial service for the purposes of section 5(1)(n):
 
   - **(ab)** exempting any service or person or class of service or persons from the application of this Act, and prescribing the terms and conditions (if any) of the exemption:
 
@@ -54,6 +54,7 @@
 
 - Section 44(1): amended, on 1 July 2010, by section 24(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 44(1)(aa): inserted, on 1 July 2010, by section 24(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 44(1)(a): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 44(1)(ab): inserted, on 1 July 2010, by section 24(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 44(1A): inserted, on 1 July 2010, by section 24(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 44(3): amended, on 1 July 2010, by section 24(5) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

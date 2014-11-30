@@ -6,7 +6,7 @@
 
   - **(a)** a person who is in the business of providing any financial service and receives the financial service in the course of that business:
 
-  - **(b)** a person whose principal business is the investment of money or who, in the course of and for the purposes of the person's business, habitually invests money:
+  - **(b)**
 
   - **(c)** an entity to which at least 1 of the following applied at the end of each of the last 2 completed accounting periods:
 
@@ -14,11 +14,15 @@
 
     - **(ii)** the turnover of the entity for the accounting period exceeded $1 million:
 
-  - **(d)** a related body corporate (within the meaning of section 5B(2) of the Securities Markets Act 1988) of an entity to which paragraph (c) applies:
+  - **(d)** a related body corporate (within the meaning of section 12(2) of the Financial Markets Conduct Act 2013) of an entity to which paragraph (c) applies:
 
-  - **(e)** a local authority, a Crown entity, a State enterprise, the Reserve Bank of New Zealand, and the National Provident Fund (and a company appointed under clause 3(1)(b) of Schedule 4 of the National Provident Fund Restructuring Act 1990):
+  - **(e)** a person who is a wholesale investor (within the meaning of clause 3(2) of Schedule 1 of the Financial Markets Conduct Act 2013, except that the relevant time for the purpose of applying that schedule under this paragraph must be treated as the time immediately before the service is received by the client):
 
-  - **(f)** a person who falls within 1 or more of the categories listed in section 3(2), 5(2CB), or 5(2CBA) of the Securities Act 1978 if the service relates to securities that may be offered to that person, or that have been subscribed for by that person, in a private offer of securities:
+  - **(f)** a person who is, in relation to an offer of financial products, a wholesale investor (within the meaning of clause 3 of Schedule 1 of the Financial Markets Conduct Act 2013), if the service relates to that offer or to financial products that have been acquired by that person under that offer:
+
+  - **(fa)** a person who is, in relation to an offer of financial products, a close business associate of the offeror (within the meaning of clause 4 of Schedule 1 of the Financial Markets Conduct Act 2013), if the service relates to that offer or to financial products that have been acquired by that person under that offer:
+
+  - **(fb)** a person who is, in relation to an offer of financial products, a relative of the offeror or of a director of the offeror (within the meaning of clause 5 of Schedule 1 of the Financial Markets Conduct Act 2013), if the service relates to that offer or to financial products that have been acquired by that person under that offer:
 
   - **(g)** an eligible investor under section 49A:
 
@@ -32,14 +36,15 @@
 
   - **(a)** includes a body corporate and an unincorporated body (including partners in a partnership, members of a joint venture, or the trustees of a trust) and the sole trustee of a trust acting in his, her, or its capacity as trustee of that trust; but
 
-  - **(b)** does not include an individual
-
-  **private offer of securities** means an offer of securities that—
-
-  - **(a)** does not constitute an offer of securities to the public under section 3 of the Securities Act 1978; or
-
-  - **(b)** is exempt from Part 2 (other than sections 38B and 58) of that Act under section 5(2CB) or 5(2CBA) of that Act.
+  - **(b)** does not include an individual.
 
 ## History
 
 - Section 49: replaced, on 1 July 2010, by section 27 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 49(2)(b): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(2)(d): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(2)(e): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(2)(f): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(2)(fa): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(2)(fb): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(4) *private offer of securities*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

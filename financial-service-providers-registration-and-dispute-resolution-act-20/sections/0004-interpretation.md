@@ -44,7 +44,7 @@ In this Act, unless the context otherwise requires,—
 
 **creditor** has the same meaning as in section 5 of the Credit Contracts and Consumer Finance Act 2003
 
-**director** has the meaning given by section 126 of the Companies Act 1993, but also includes, in relation to a body that is not a company, a person who occupies a position comparable to that of a director (such as a trustee or a partner)
+**director** has the meaning given by section 6(1) of the Financial Markets Conduct Act 2013
 
 **document** means—
 
@@ -151,6 +151,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *credit contract* paragraph (b)(ii): repealed, on 1 July 2014, by section 6(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *credit contract* paragraph (b)(iii): amended, on 1 July 2014, by section 6(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *creditor*: inserted, on 1 July 2014, by section 6(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 4 *director*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 *financial adviser service*: amended, on 1 July 2010, by section 7(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *FMA*: inserted, on 1 July 2014, by section 6(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *incorporated law firm*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

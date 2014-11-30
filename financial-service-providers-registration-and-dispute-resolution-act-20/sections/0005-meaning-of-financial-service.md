@@ -1,58 +1,69 @@
 # Section 5: Meaning of financial service
 
-In this Act, **financial service** means any of the following financial services:
+- **(1)** In this Act, **financial service** means any of the following financial services:
 
-- **(a)** a financial adviser service:
+  - **(a)** a financial adviser service:
 
-- **(ab)** a broking service (including a custodial service):
+  - **(ab)** a broking service (including a custodial service):
 
-- **(b)** acting as a deposit taker as defined in the Reserve Bank of New Zealand Act 1989:
+  - **(b)** acting as a deposit taker as defined in the Reserve Bank of New Zealand Act 1989:
 
-- **(c)** being a registered bank:
+  - **(c)** being a registered bank:
 
-- **(d)** keeping, investing, administering, or managing money, securities, or investment portfolios on behalf of other persons:
+  - **(d)** keeping, investing, administering, or managing money, securities, or investment portfolios on behalf of other persons:
 
-- **(e)** providing credit under a credit contract:
+  - **(e)** providing credit under a credit contract:
 
-- **(f)** operating a money or value transfer service:
+  - **(f)** operating a money or value transfer service:
 
-- **(g)** issuing and managing means of payment (for example, credit and debit cards, cheques, travellers’ cheques, money orders, bankers’ drafts, and electronic money):
+  - **(g)** issuing and managing means of payment (for example, credit and debit cards, cheques, travellers’ cheques, money orders, bankers’ drafts, and electronic money):
 
-- **(h)** giving financial guarantees:
+  - **(h)** giving financial guarantees:
 
-- **(i)** participating in an offer of securities to the public in either of the following capacities (within the meaning of those terms under section 2(1) of the Securities Act 1978):
+  - **(i)** participating in an FMC offer as the issuer or offeror of the financial products:
 
-  - **(i)** as an issuer of the securities:
+  - **(ia)** acting in any of the following capacities in respect of regulated products or financial products offered under an FMC offer:
 
-  - **(ii)** as a promoter:
+    - **(i)** as an issuer:
 
-- **(ia)** acting in any of the following capacities (within the meaning of those terms under section 2(1) of the Securities Act 1978) in respect of securities offered to the public:
+    - **(ii)** as a supervisor:
 
-  - **(i)** as a trustee:
+    - **(iii)** as an investment manager:
 
-  - **(ia)** as a statutory supervisor:
+  - **(ib)** a licensed market service:
 
-  - **(ii)** as a unit trustee:
+  - **(ic)** acting as a custodian in respect of a registered scheme or a discretionary investment management service provided by a DIMS licensee:
 
-  - **(iii)** as a superannuation trustee:
+  - **(id)** operating a financial product market:
 
-  - **(iv)** as a manager:
+  - **(j)** changing foreign currency:
 
-- **(j)** changing foreign currency:
+  - **(k)** trading financial products or foreign exchange on behalf of other persons:
 
-- **(k)** entering into derivative transactions, or trading in money market instruments, foreign exchange, interest rate and index instruments, transferable securities (including shares), and futures contracts on behalf of another person:
+  - **(l)** providing forward foreign exchange contracts:
 
-- **(l)** providing forward foreign exchange contracts:
+  - **(m)** acting as an insurer:
 
-- **(m)** acting as an insurer:
+  - **(n)** providing any other financial service that is prescribed for the purposes of New Zealand complying with the FATF Recommendations, other recommendations by FATF, or other similar international obligations that are consistent with the purpose of this Act.
 
-- **(n)** providing any other financial service that is prescribed for the purposes of New Zealand complying with the FATF Recommendations, other recommendations by FATF, or other similar international obligations that are consistent with the purpose of this Act.
+- **(2)** In this section, **custodian**, **DIMS licensee**, **discretionary investment management service**, **financial product**, **financial product market**, **investment manager**, **issuer**, **licensed market service**, **offeror**, **registered scheme**, **regulated products**, and **supervisor** have the same meanings as in section 6(1) of the Financial Markets Conduct Act 2013.
+
+- **(3)** In this section, **FMC offer** means any of the following kinds of offers:
+
+  - **(a)** a regulated offer within the meaning of section 41 of the Financial Markets Conduct Act 2013:
+
+  - **(b)** an offer of financial products referred to in clause 19 or 21 of Schedule 1 of that Act.
 
 ## History
 
-- Section 5(ab): inserted, on 1 July 2010, by section 8(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 5(ab): amended, on 1 April 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5(i): replaced, on 1 July 2010, by section 8(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 5(ia): inserted, on 1 July 2010, by section 8(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 5(ia)(ia): inserted, on 1 October 2011, by section 61(2) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
-- Section 5(m): replaced, on 1 July 2010, by section 8(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 5(1)(ab): inserted, on 1 July 2010, by section 8(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 5(1)(ab): amended, on 1 April 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)(i): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)(ia): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)(ib): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)(ic): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)(id): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)(k): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)(m): replaced, on 1 July 2010, by section 8(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 5(2): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(3): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

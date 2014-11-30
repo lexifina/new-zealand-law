@@ -10,9 +10,17 @@
 
   - **(a)** an undischarged bankrupt:
 
-  - **(b)** a person prohibited from being a director or promoter of, or concerned in the management of, an incorporated or unincorporated body under the Companies Act 1993, the Securities Act 1978, the Securities Markets Act 1988, or the Takeovers Act 1993:
+  - **(b)** a person prohibited from being a director or promoter of, or concerned in the management of, an incorporated or unincorporated body under the Companies Act 1993, the Financial Markets Conduct Act 2013, or the Takeovers Act 1993:
 
-  - **(c)** a person subject to a management banning order under the Securities Act 1978, the Securities Markets Act 1988, the Takeovers Act 1993, or subject to an order under section 108 of the Credit Contracts and Consumer Finance Act 2003:
+  - **(c)** a person subject to a management banning order under the Financial Markets Conduct Act 2013, the Takeovers Act 1993, or subject to an order under section 108 of the Credit Contracts and Consumer Finance Act 2003:
+
+  - **(ca)** a person who is prohibited from 1 or more of the following under an order made, or a notice given, under a law of a country, State, or territory outside New Zealand that is prescribed for the purposes of section 151(2)(eb) of the Companies Act 1993:
+
+    - **(i)** being a director of a body corporate incorporated outside New Zealand (an **overseas company**):
+
+    - **(ii)** being a promoter of an overseas company:
+
+    - **(iii)** being concerned in or taking part in the management of an overseas company:
 
   - **(d)** a person who has been convicted of an offence against section 11, 12, or 41 within the past 5 years:
 
@@ -28,5 +36,8 @@
 
 ## History
 
+- Section 14(2)(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(2)(c): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(2)(ca): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 14(2)(ea): inserted, on 1 July 2014, by section 13(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 14(2)(f): amended, on 1 July 2014, by section 13(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
