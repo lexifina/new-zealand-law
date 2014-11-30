@@ -20,7 +20,7 @@
 
   - **(i)** the provision, or transfer of ownership, of a life insurance contract or the provision of re-insurance in respect of any such contract:
 
-  - **(j)** the provision, or transfer of ownership, of an interest in a superannuation scheme, or the management of a superannuation scheme:
+  - **(j)** the provision, or transfer of ownership, of an interest in a retirement scheme, or the management of a retirement scheme:
 
   - **(k)** the provision or assignment of a futures contract through a defined market or at arm's length if—
 
@@ -32,7 +32,7 @@
 
   - **(kaa)** the provision of a financial option:
 
-  - **(ka)** the payment or collection of any amount of interest, principal, dividend, or other amount whatever in respect of any debt security, equity security, participatory security, credit contract, contract of life insurance, superannuation scheme, or futures contract:
+  - **(ka)** the payment or collection of any amount of interest, principal, dividend, or other amount whatever in respect of any debt security, equity security, participatory security, credit contract, contract of life insurance, retirement scheme, or futures contract:
 
   - **(l)** agreeing to do, or arranging, any of the activities specified in paragraphs (a) to (ka), other than advising thereon:
 
@@ -47,6 +47,16 @@
 - **(2)** For the purposes of this section—
 
   **cheque** means a cheque as defined in the Bills of Exchange Act 1908, an instrument specified in section 5(2) of the Cheques Act 1960, a postal note, a money order, a traveller's cheque, or any order or authorisation (whether in writing, by electronic means, or otherwise) to a financial institution to credit or debit any account
+
+  **contributory scheme**—
+
+  - **(a)** means any scheme or arrangement that, in substance and irrespective of the form of the scheme or arrangement, involves the investment of money where—
+
+    - **(i)** the investor acquires or may acquire an interest in or right in respect of property; and
+
+    - **(ii)** that interest or right will or may be, under the terms of investment, used or exercised in conjunction with any other interest in or right in respect of property acquired in similar circumstances, whether at the same time or not; but
+
+  - **(b)** does not include a scheme or arrangement described in paragraph (a) that has 5 or fewer investors, provided that neither the manager of the scheme nor any associated person of the manager is the manager of another such scheme or arrangement
 
   **credit contract** means a credit contract as defined in section 3 of the Credit Contracts Act 1981 immediately before the repeal of that Act
 
@@ -70,9 +80,9 @@
 
   **life insurance contract** means a contract lawfully entered into to the extent that it places a sum or sums at risk upon the contingency of the termination or continuance of human life, marriage, civil union or de facto relationship, or the birth of a child, but not to the extent that it provides for entitlements under Schedule 1, Part 4 of the Accident Compensation Act 2001 (which relates to entitlements arising from fatal injuries)
 
-  **participatory security** means any interest or right to participate in any capital, assets, earnings, or other property of any person where that interest or right forms part of a contributory scheme (as defined in section 2 of the Securities Act 1978); and includes an interest in a unit trust within the meaning of the Unit Trusts Act 1960; but does not include an equity security, a debt security, money, or a cheque
+  **participatory security** means any interest or right to participate in any capital, assets, earnings, or other property of any person where that interest or right forms part of a contributory scheme; and includes an interest in a unit trust (within the meaning of section YA 1 of the Income Tax Act 2007); but does not include an equity security, a debt security, money, or a cheque
 
-  **superannuation scheme** means a superannuation scheme as defined in the Superannuation Schemes Act 1989.
+  **retirement scheme** has the meaning given in section 6(1) of the Financial Markets Conduct Act 2013.
 
 - **(3)** Notwithstanding subsection (2), the terms **debt security**, **equity security**, and **participatory security** do not include any of the following:
 
@@ -82,7 +92,7 @@
 
   - **(c)** a share in the share capital of a flat-owning or office-owning company (as defined in section 121A of the Land Transfer Act 1952):
 
-  - **(d)** an interest in a superannuation scheme.
+  - **(d)** an interest in a retirement scheme.
 
 - **(3B)** Despite subsection (2), a person who is a party to an arrangement that is a credit contract but is not a credit contract under section 7 of the Credit Contracts and Consumer Finance Act 2003 may elect that the arrangement be treated under this section as not being a credit contract in relation to the person.
 
@@ -98,21 +108,27 @@
 
 ## History
 
+- Section 3(1)(j): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(1)(k): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 84(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 3(1)(kaa): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 84(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 3(1)(ka): inserted (with effect on 3 December 1985), on 8 August 1986, by section 3(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 3(1)(ka): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(1)(l): amended, on 18 December 2006, by section 212 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1)(l): amended (with effect on 3 December 1985), on 8 August 1986, by section 3(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 3(1)(m): added, on 18 December 2006, by section 212 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1)(n): added, on 18 December 2006, by section 212 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 3(2) *contributory scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(2) *credit contract*: substituted (with effect on 1 April 2005), on 3 April 2006, by section 284(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(2) *general accounting and record package services*: inserted, on 19 December 1989 (applying to supplies made on or after 19 December 1989), by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 3(2) *life insurance contract*: substituted, on 8 September 1999 (applying on and after 1 April 1999), by section 78(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 3(2) *life insurance contract*: amended (with effect on 1 April 2002), on 30 June 2014, by section 186 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(2) *life insurance contract*: amended, on 1 April 2007, by section 3(2) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
-- Section 3(2) *superannuation scheme*: substituted, on 1 August 1990, by section 2(3) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 3(2) *participatory security*: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 3(2) *retirement scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 3(2) *superannuation scheme*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(3)(b): repealed, on 3 April 2006 (applying for supplies of financial services that are made on or after 3 April 2006), by section 284(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(3)(c): amended (with effect on 1 July 1994), on 25 November 2003, by section 142 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 3(3)(d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(3B): inserted (with effect on 1 April 2005), on 3 April 2006, by section 284(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(3C): inserted (with effect on 1 April 2005), on 3 April 2006, by section 284(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(4): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 84(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

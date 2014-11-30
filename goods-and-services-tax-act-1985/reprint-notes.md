@@ -25,6 +25,8 @@ Fair Trading Amendment Act 2013 (2013 No 143): section 41(2)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): section 66
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): sections 120–146
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
