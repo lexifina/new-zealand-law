@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): section 82
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
 
 Personal Property Securities Amendment Act 2011
@@ -48,8 +50,6 @@ Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2
 Motor Vehicle Sales Act 2003 (2003 No 12): section 145
 
 Local Government Act 2002 (2002 No 84): section 262
-
-Securities Markets Amendment Act 2002 (2002 No 44): section 30
 
 Personal Property Securities Act Commencement Order 2002
 

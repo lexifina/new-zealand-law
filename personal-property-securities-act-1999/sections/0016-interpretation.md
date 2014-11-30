@@ -136,8 +136,6 @@
 
   - **(b)** includes advances, reasonable costs incurred, and expenditures made for the protection, maintenance, preservation, or repair of the collateral, or for the enforcement of the security interest
 
-  **futures contract** has the same meaning as in section 37 of the Securities Markets Act 1988
-
   **goods**—
 
   - **(a)** means tangible personal property; and
@@ -168,7 +166,7 @@
 
   - **(a)** means—
 
-    - **(i)** a writing (whether or not in the form of a security certificate) that is recognised in the place in which it is issued or dealt with as evidencing a futures contract, or a warrant or option or share, right to participate, or other interest in property or an enterprise, or that evidences an obligation of the issuer, and that, in the ordinary course of business, is transferred or withdrawn by—
+    - **(i)** a writing (whether or not in the form of a security certificate) that is recognised in the place in which it is issued or dealt with as evidencing a derivative (within the meaning of section 8 of the Financial Markets Conduct Act 2013), or a warrant or option or share, right to participate, or other interest in property or an enterprise, or that evidences an obligation of the issuer, and that, in the ordinary course of business, is transferred or withdrawn by—
 
       - **(A)** delivery with any necessary endorsement, assignment, or registration in the records of the issuer or agent of the issuer, or by compliance with restrictions on transfer or withdrawal; or
 
@@ -387,9 +385,10 @@
 - Section 16(1) *Court* or *court*: inserted, on 15 December 2005, by section 3 of the Personal Property Securities Amendment Act 2005 (2005 No 110).
 - Section 16(1) *dealer*: repealed, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 16(1) *emissions unit*: substituted, on 24 November 2009, by section 4 of the Personal Property Securities Amendment Act 2009 (2009 No 55).
-- Section 16(1) *futures contract*: amended, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 16(1) *futures contract*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 16(1) *greenhouse gas*: inserted, on 24 November 2009, by section 4(2) of the Personal Property Securities Amendment Act 2009 (2009 No 55).
 - Section 16(1) *investment security* paragraph (a): substituted, on 26 September 2008, by section 81(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 16(1) *investment security* paragraph (a)(i): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 16(1) *registered trader*: inserted, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 16(1) *related company*: inserted, on 15 April 2004, by section 5 of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Section 16(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
