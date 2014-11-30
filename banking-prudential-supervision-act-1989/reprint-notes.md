@@ -19,13 +19,15 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Companies Amendment Act 2013 (2013 No 111): section 14
+
 Non-bank Deposit Takers Act 2013 (2013 No 104): section 92(1)
 
 Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
-Companies Amendment Act 2013 (2013 No 111): section 14
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Reserve Bank of New Zealand Amendment Act 2013
 

@@ -12,7 +12,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - **(e)** providing for the delegation of any of the powers or functions of the Minister (including the power of delegation) or the Bank under any such regulations:
 
-- **(f)** providing for and regulating the issue, registration, transfer, control, and redemption of any securities issued by the Bank:
+- **(f)** providing for and regulating the issue, registration, transfer, control, and redemption of any financial products issued by the Bank:
 
 - **(fa)** prescribing information for the purposes of section 69(2A)(c):
 
@@ -28,4 +28,5 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ## History
 
+- Section 173(f): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 173(fa): inserted, on 4 September 2013, by section 5 of the Reserve Bank of New Zealand Amendment Act 2013 (2013 No 62).

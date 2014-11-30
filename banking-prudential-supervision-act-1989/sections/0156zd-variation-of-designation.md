@@ -1,6 +1,6 @@
 # Section 156ZD: Variation of designation
 
-The Governor-General may, by Order in Council, on the advice of both the Minister and the Minister responsible for the Securities Act 1978 given in accordance with a joint recommendation of the joint regulators, vary any designation made under section 156N—
+The Governor-General may, by Order in Council, on the advice of both the Minister and the Minister responsible for the Financial Markets Conduct Act 2013 given in accordance with a joint recommendation of the joint regulators, vary any designation made under section 156N—
 
 - **(a)** by amending any of the matters referred to in section 156N(2)(b) to (d) and (3)(b) to (d); or
 
@@ -13,3 +13,4 @@ The Governor-General may, by Order in Council, on the advice of both the Ministe
 ## History
 
 - Section 156ZD: replaced, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156ZD: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

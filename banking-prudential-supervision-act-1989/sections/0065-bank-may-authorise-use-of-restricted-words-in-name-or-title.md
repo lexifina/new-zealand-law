@@ -14,7 +14,7 @@
 
   - **(d)** an associated person of a registered bank:
 
-  - **(e)** a registered bank or an associated person of a registered bank that intends to use a name or title that includes a restricted word in respect of a unit trust of which the registered bank or the associated person is a trustee or manager within the meaning of the Unit Trusts Act 1960:
+  - **(e)** a registered bank or an associated person of a registered bank that intends to use a name or title that includes a restricted word in respect of a managed investment scheme of which the registered bank or the associated person is a supervisor or a manager within the meaning of section 6(1) of the Financial Markets Conduct Act 2013:
 
   - **(f)** a person that is not a financial institution.
 
@@ -53,3 +53,4 @@
 ## History
 
 - Section 65: replaced, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 65(1)(e): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

@@ -6,6 +6,8 @@
 
   **banking group** has the meaning given to it in the Orders in Council made under section 81
 
+  **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
+
   **Deputy Chief Executive** means, if 1 person is appointed under this Act as the Deputy Governor of the Bank, that person, and if 2 persons are appointed under this Act as Deputy Governors of the Bank, the Deputy Governor designated by the Board as the Deputy Chief Executive
 
   **Deputy Governor** means, if 1 person is appointed under this Act as the Deputy Governor of the Bank, that person, and if 2 persons are appointed under this Act as Deputy Governors, each of those persons
@@ -42,6 +44,8 @@
 
   - **(d)** a specified person or class of persons (including a body or bodies of persons, whether incorporated or not) who is or are declared by the Governor-General, by Order in Council, to be a financial institution or institutions for the purposes of this Act
 
+  **financial product** has the same meaning as in section 7 of the Financial Markets Conduct Act 2013
+
   **financial year** has the meaning given to it by section 157
 
   **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
@@ -56,7 +60,7 @@
 
   - **(d)** an obligation to make payment in the currency of a country other than New Zealand:
 
-  - **(e)** a security in respect of which any amount payable is payable in a country other than New Zealand or in a foreign currency
+  - **(e)** a debt security in respect of which any amount payable is payable in a country other than New Zealand or in a foreign currency
 
   **Governor** means the Governor of the Bank appointed under this Act
 
@@ -71,6 +75,8 @@
   - **(b)** in the case of an overseas person that is an unincorporated body, the country in which that body has its head office or principal place of business
 
   **licensed insurer** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010
+
+  **managed investment scheme** has the same meaning as in section 9 of the Financial Markets Conduct Act 2013
 
   **Minister** means the Treasurer, or other Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or particular provisions of this Act
 
@@ -152,8 +158,6 @@
 
     - **(ii)** a translation of those words into another language (whether or not the translation of those words is part of any other word)
 
-  **security** has the same meaning as in section 2 of the Securities Act 1978
-
   **settlement system** has the meaning set out in section 156M
 
   **significant influence**, in relation to a registered bank, means—
@@ -202,9 +206,9 @@
 
 - **(3)** For the purposes of section 77A, *transaction* includes the—
 
-  - **(a)** sale or transfer of property or securities; and
+  - **(a)** sale or transfer of property or financial products; and
 
-  - **(b)** issue or allotment of securities; and
+  - **(b)** issue or allotment of financial products; and
 
   - **(c)** entering into, or giving effect to a provision in, a contract or arrangement; and
 
@@ -220,18 +224,22 @@
 
 - Section 2(1) *banking group*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *clearing house*: repealed, on 24 November 2009, by section 4(1) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 2(1) *debt security*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *designated payment system*: repealed, on 24 November 2009, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *designated settlement system*: inserted, on 24 November 2009, by section 4(2) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *director*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *disclosure statement*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *financial institution* paragraph (a): replaced, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) *financial institution* paragraph (d): amended, on 1 November 2006, by section 4 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 2(1) *financial product*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *financial year*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2(1) *foreign exchange* paragraph (e): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *holding company*: replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) *home country supervisor*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *home jurisdiction*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *licensed insurer*: inserted, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 2(1) *managed investment scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *Minister*: replaced, on 25 June 1997, by section 2 of the Treasurer (Statutory References) Act 1997 (1997 No 20).
 - Section 2(1) *net income*: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) *New Zealand chief executive officer*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
@@ -247,6 +255,7 @@
 - Section 2(1) *payment system*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *qualifying interest*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *restricted word*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) *security*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *settlement system*: inserted, on 24 November 2009, by section 4(5) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 2(1) *significant influence*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *specified operator*: inserted, on 24 November 2009, by section 4(5) of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
@@ -259,4 +268,6 @@
 - Section 2(1) *voting security*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(2): replaced, on 21 August 2003, by section 3(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(3): inserted, on 21 August 2003, by section 3(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(3)(a): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(3)(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(4): inserted, on 21 August 2003, by section 3(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

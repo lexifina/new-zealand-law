@@ -20,7 +20,7 @@
 
   - **(i)**
 
-  - **(j)** is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the Companies Act 1993, or the Securities Act 1978, or the Securities Markets Act 1988, or the Takeovers Act 1993.
+  - **(j)** is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the Companies Act 1993, or the Financial Markets Conduct Act 2013, or the Takeovers Act 1993.
 
   - **(k)**
 
@@ -34,5 +34,6 @@
 - Section 46(1)(h): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 46(1)(i): repealed, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
 - Section 46(1)(j): replaced, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 46(1)(j): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 46(1)(j): amended, on 10 September 2008, by section 15(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 46(1)(k): repealed, on 10 September 2008, by section 15(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

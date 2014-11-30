@@ -1,6 +1,6 @@
 # Section 156N: Designation of settlement system
 
-- **(1)** The Governor-General may, by Order in Council, on the advice of both the Minister and the Minister responsible for the Securities Act 1978 given in accordance with a joint recommendation of the joint regulators, declare any settlement system to be a designated settlement system.
+- **(1)** The Governor-General may, by Order in Council, on the advice of both the Minister and the Minister responsible for the Financial Markets Conduct Act 2013 given in accordance with a joint recommendation of the joint regulators, declare any settlement system to be a designated settlement system.
 
 - **(2)** The order must specify—
 
@@ -35,5 +35,6 @@
 ## History
 
 - Section 156N: replaced, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156N(1): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 156N(5): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 156N(6)(a): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

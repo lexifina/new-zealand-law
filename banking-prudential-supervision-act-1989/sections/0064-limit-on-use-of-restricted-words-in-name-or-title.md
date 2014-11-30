@@ -18,7 +18,7 @@
 
   - **(d)** any person who is exempted under section 66 but only to the extent that the person is acting within the scope of that exemption.
 
-- **(3)** Despite subsection (2)(b), a registered bank must not use, without an authorisation from the Bank under section 65(1)(e), a name or title that includes a restricted word in respect of a unit trust of which the registered bank is a trustee or a manager within the meaning of the Unit Trusts Act 1960.
+- **(3)** Despite subsection (2)(b), a registered bank must not use, without an authorisation from the Bank under section 65(1)(e), a name or title that includes a restricted word in respect of a managed investment scheme of which the registered bank is a supervisor or a manager within the meaning of section 6(1) of the Financial Markets Conduct Act 2013.
 
 - **(4)** Subsection (2)(b) does not extend to a person carrying on any activity by means of, or through the agency of, a registered bank.
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 64: replaced, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 64(3): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

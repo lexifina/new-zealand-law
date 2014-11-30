@@ -14,7 +14,7 @@
 
   - **(f)** section 156L does not apply; and
 
-  - **(g)** the advice of the Minister responsible for the Securities Act 1978 is not required under section 156ZD or 156ZE; and
+  - **(g)** the advice of the Minister responsible for the Financial Markets Conduct Act 2013 is not required under section 156ZD or 156ZE; and
 
   - **(h)** this Part must be interpreted with all necessary modifications in order to give effect to this section.
 
@@ -38,4 +38,5 @@
 
 - Section 156P: replaced, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 156P(1)(e): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 156P(1)(g): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 156P(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

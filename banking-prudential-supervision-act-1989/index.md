@@ -60,7 +60,7 @@
 - [Section 32: Bank may provide settlement account services](sections/0032-bank-may-provide-settlement-account-services.md)
 - [Section 33: Policy advice](sections/0033-policy-advice.md)
 - [Section 34: Government banking business](sections/0034-government-banking-business.md)
-- [Section 35: Securities registry services](sections/0035-securities-registry-services.md)
+- [Section 35: Financial products registry services](sections/0035-financial-products-registry-services.md)
 - [Section 36: Bank may require financial institution to supply information](sections/0036-bank-may-require-financial-institution-to-supply-information.md)
 - [Section 37: Failure to supply information](sections/0037-failure-to-supply-information.md)
 - [Section 38: Requirement that information be audited](sections/0038-requirement-that-information-be-audited.md)
