@@ -21,14 +21,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
-Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): sections 62, 64, 65, 66(1), 67–69, 70(1), (4), and (6), 71
-
-Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): section 11
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): sections 63–72
 
 Search and Surveillance Act 2012 (2012 No 24): section 245
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Auditor Regulation Act 2011 (2011 No 21): section 82
-
-Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): section 60(2)

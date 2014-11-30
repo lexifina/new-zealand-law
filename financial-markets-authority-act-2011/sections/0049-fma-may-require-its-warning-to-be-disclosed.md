@@ -6,7 +6,7 @@
 
   - **(b)** ensure that every restricted communication of the kind that is specified in the order and that is distributed by or on behalf of the relevant person or any of those associated persons contains a copy of the warning in a prominent position or is accompanied by a copy of the warning:
 
-  - **(c)** ensure that any offer document of the kind that is specified in the order contains, or is amended to contain, a copy of the warning in a prominent position or is accompanied by a copy of the warning:
+  - **(c)** ensure that any disclosure document or other offer document of the kind that is specified in the order contains, or is amended to contain, a copy of the warning in a prominent position or is accompanied by a copy of the warning:
 
   - **(d)** ensure that any document of the kind that is specified in the order and that is required by any provision of the financial markets legislation to be given by the relevant person, or any of those associated persons, to another person contains, or is amended to contain, a copy of the warning in a prominent position or is accompanied by a copy of the warning.
 
@@ -44,7 +44,7 @@
 
     - **(i)** a person who is or has been a financial markets participant; or
 
-    - **(ii)** a person who is or has engaged in conduct that involves dealings in securities:
+    - **(ii)** a person who is or has engaged in conduct that involves dealings in financial products:
 
   - **(b)** **disclosure document**—
 
@@ -52,12 +52,15 @@
 
     - **(ii)** includes a register entry (within the meaning of that Act):
 
-  - **(c)** **offer document** means a document that contains or refers to an offer to acquire or dispose of securities:
+  - **(c)** **offer document** means a document that contains or refers to an offer to acquire or dispose of financial products:
 
   - **(d)** **offer**, **restricted communication**, **associated person**, and **distributed** have the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013.
 
 ## History
 
 - Section 49(1)(b): replaced, on 1 April 2014, by section 70(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(1)(c): amended, on 1 December 2014, by section 70(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(7)(a)(ii): amended, on 1 December 2014, by section 70(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 49(7)(b): replaced, on 1 April 2014, by section 70(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 49(7)(c): amended, on 1 December 2014, by section 70(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 49(7)(d): replaced, on 1 April 2014, by section 70(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

@@ -18,9 +18,9 @@
 
   - **(b)** the shareholders, members, and creditors of person A; and
 
-  - **(c)** if person A is an issuer, any security holders of securities issued by person A.
+  - **(c)** if person A is an issuer, any product holders of financial products issued by person A.
 
-- **(4)** In subsection (3)(c), **issuer** and **security holders** have the same meaning as in section 2(1) of the Securities Act 1978.
+- **(4)**
 
 - **(5)** The FMA must, when considering whether exercising a power under this section is in the public interest, have regard to—
 
@@ -39,3 +39,5 @@
 ## History
 
 - Section 34(2)(b): amended, on 1 April 2014, by section 66(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 34(3)(c): replaced, on 1 December 2014, by section 66(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 34(4): repealed, on 1 December 2014, by section 66(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

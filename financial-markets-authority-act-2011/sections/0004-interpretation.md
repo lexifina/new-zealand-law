@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **chairperson** means the chairperson of the board of the FMA
 
-**dealings in securities** has the same meaning as in section 2(1) of the Securities Markets Act 1988
+**dealing**, in relation to financial products, has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
 **document** has the same meaning as in section 4 of the Evidence Act 2006
 
@@ -28,17 +28,19 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes any of the following:
 
-  - **(i)** a person who participates in an offer of securities to the public as an issuer or a promoter (within the meaning of those terms in section 2(1) of the Securities Act 1978):
+  - **(i)** a person who participates in a regulated offer as an issuer or offeror:
 
-  - **(ii)** a person who acts, in respect of securities offered to the public, as a trustee, a unit trustee, a superannuation trustee, a statutory supervisor, a manager, an expert, or a qualified auditor (within the meaning of those terms in section 2(1) of the Securities Act 1978):
+  - **(ii)** a person who participates in an offer of financial products as an issuer or offeror and who is required to give a disclosure document under clause 26 of Schedule 1 of the Financial Markets Conduct Act 2013:
 
-  - **(iii)** a public issuer (within the meaning of section 2(1) of the Securities Markets Act 1988):
+  - **(iii)** a person who acts, in respect of regulated products, as a supervisor, a manager, an investment manager, an administration manager, a custodian, or a qualified auditor (within the meaning of those terms in section 6(1) of the Financial Markets Conduct Act 2013):
+
+  - **(iiia)** a listed issuer (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013):
 
   - **(iv)** an FMC reporting entity (within the meaning of section 451 of the Financial Markets Conduct Act 2013); and
 
 - **(c)** also includes any of the following:
 
-  - **(i)** a body corporate that is related to a person referred to in paragraph (a) or (b) (within the meaning of section 5B(2) of the Securities Markets Act 1988); or
+  - **(i)** a body corporate that is related to a person referred to in paragraph (a) or (b) (within the meaning of section 12(2) of the Financial Markets Conduct Act 2013); or
 
   - **(ii)** a director or senior manager of a person referred to in paragraph (a) or (b) (within the meaning of those terms in section 4 of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 but applied even if the person referred to in those paragraphs is not a financial service provider); or
 
@@ -46,9 +48,15 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** does not include any class or classes of persons declared by the Governor-General by Order in Council not to be financial markets participants
 
+**financial products** has the same meaning as in section 7 of the Financial Markets Conduct Act 2013
+
 **financial service** has the same meaning as in section 5 of the Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
 **FMA** means the Financial Markets Authority established by Part 2
+
+**involved in a contravention** has the same meaning as in section 533 of the Financial Markets Conduct Act 2013
+
+**issuer** has the same meaning as in section 11(1)(b) of the Financial Markets Conduct Act 2013
 
 **law enforcement or regulatory agency** means any of the following:
 
@@ -78,12 +86,33 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
+**offeror** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+
 **overseas regulator** means a body in another country that performs functions that correspond with, or are similar to, any of those conferred on the FMA
 
-**securities** has the same meaning as in section 2D of the Securities Act 1978.
+**product holder** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+
+**regulated offer** has the same meaning as in section 41(1) of the Financial Markets Conduct Act 2013
+
+**regulated product** has the same meaning as in section 41(2) of the Financial Markets Conduct Act 2013.
 
 ## History
 
+- Section 4 *dealing*: inserted, on 1 December 2014, by section 63(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 *dealings in securities*: repealed, on 1 December 2014, by section 63(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 *financial markets participant* paragraph (a): amended, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 4 *financial markets participant* paragraph (b)(i): replaced, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 *financial markets participant* paragraph (b)(ii): replaced, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 *financial markets participant* paragraph (b)(iii): replaced, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 *financial markets participant* paragraph (b)(iiia): inserted, on 1 December 2014, by section 63(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 *financial markets participant* paragraph (b)(iv): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 *financial markets participant* paragraph (c)(i): replaced, on 1 December 2014, by section 63(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 *financial products*: inserted, on 1 December 2014, by section 63(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 *involved in a contravention*: inserted, on 1 December 2014, by section 63(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 *issuer*: inserted, on 1 December 2014, by section 63(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4 *law enforcement or regulatory agency* paragraph (i): inserted, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
+- Section 4 *offeror*: inserted, on 1 December 2014, by section 63(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 *product holder*: inserted, on 1 December 2014, by section 63(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 *regulated offer*: inserted, on 1 December 2014, by section 63(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 *regulated product*: inserted, on 1 December 2014, by section 63(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4 *securities*: repealed, on 1 December 2014, by section 63(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
