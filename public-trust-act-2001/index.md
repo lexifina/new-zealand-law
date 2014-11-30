@@ -122,6 +122,7 @@
 - [Section 71: Management fees](sections/0071-management-fees.md)
 - [Section 72: Powers of Public Trust in respect of group investment funds](sections/0072-powers-of-public-trust-in-respect-of-group-investment-funds.md)
 - [Section 72B: Powers to adjust interest in trust property of fund that is portfolio investment entity](sections/0072b-powers-to-adjust-interest-in-trust-property-of-fund-that-is-portfolio.md)
+- [Section 72C: Public Trust may not make regulated offer of managed investment products in certain group investment funds](sections/0072c-public-trust-may-not-make-regulated-offer-of-managed-investment-produc.md)
 - [Section 73: Examination of group investment funds](sections/0073-examination-of-group-investment-funds.md)
 - [Section 74: Duties, etc, of Public Trust not affected by sections 63 to 73](sections/0074-duties-etc-of-public-trust-not-affected-by-sections-63-to-73.md)
 
@@ -218,6 +219,8 @@
 
 ### Part 9: Transfer of Public Trust undertaking
 
+> Heading: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
 - [Section 148: Interpretation](sections/0148-interpretation.md)
 - [Section 149: Vesting of existing undertaking](sections/0149-vesting-of-existing-undertaking.md)
 - [Section 150: Transfer of fiduciary rights and liabilities](sections/0150-transfer-of-fiduciary-rights-and-liabilities.md)
@@ -245,7 +248,7 @@
 
 *Application of Securities Act 1978*
 
-- [Section 166: Application of Securities Act 1978](sections/0166-application-of-securities-act-1978.md)
+- [Section 166: Application of Securities Act 1978](sections/0166-application-of-securities-act-1978.md) *(repealed)*
 
 *Amount of reserves to be paid to the Crown*
 
