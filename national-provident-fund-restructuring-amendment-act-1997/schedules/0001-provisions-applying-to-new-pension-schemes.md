@@ -16,9 +16,11 @@ A pension scheme is deemed to consist of a trust fund for the purposes of—
 
 - **(a)** The definition of *unclaimed money* in section 2 of the principal Act; and
 
-- **(b)** Sections 18, 31, 32, 51, and 64 of the principal Act; and
+- **(b)** Sections 18, 31, 32, 51, and 64 of the principal Act.
 
-- **(c)** Paragraph (h) of the definition of *unit trust* in section 2 of the Unit Trusts Act 1960.
+- **(c)**
+
+> Schedule 1 clause 3(c): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 4
 

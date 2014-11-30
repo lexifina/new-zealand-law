@@ -30,8 +30,12 @@
 
 - **(4)** In preparing a draft amalgamation proposal, the Board must ensure that, as far as practicable, the trust deed for the new scheme to be established as a result of the amalgamation proposal—
 
-  - **(a)** Has terms that are not materially and adversely different from the terms in the trust deeds for the existing schemes concerned in so far as those terms affect any member or beneficiary of those schemes; and
+  - **(a)** Has terms that are not materially and adversely different from the terms in the trust deeds for the existing schemes concerned in so far as those terms affect any member or beneficiary of those schemes.
 
-  - **(b)** Specifies the matters required to be specified by section 7 of the Superannuation Schemes Act 1989, as appropriate.
+  - **(b)**
 
 - **(5)** Subsection (4) is subject to subsection (3).
+
+## History
+
+- Section 20(4)﻿(b): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

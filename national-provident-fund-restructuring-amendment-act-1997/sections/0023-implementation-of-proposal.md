@@ -4,4 +4,4 @@
 
 - **(2)** Any documents executed, and all other arrangements made, for the purpose of implementing an amalgamation proposal, become effective as at the appointed day for that proposal.
 
-- **(3)** Any documents executed, and all other arrangements made, for the purpose of implementing an amendment to an amalgamation proposal become effective as at the day stated under section 22(4)(b).
+- **(3)** Any documents executed, and all other arrangements made, for the purpose of implementing an amendment to an amalgamation proposal become effective as at the day stated under section 22(4)﻿(b).

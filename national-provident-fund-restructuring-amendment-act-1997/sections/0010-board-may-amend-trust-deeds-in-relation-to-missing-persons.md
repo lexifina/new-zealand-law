@@ -16,7 +16,7 @@
 
 - **(3)** The expenses that may be deducted under an amendment to a trust deed made under this section are a reasonable amount to cover the costs incurred by the Board in endeavouring to locate the missing person, and confirming and satisfying the liability of the scheme to the person.
 
-- **(4)** For the purposes of subsection (1)(b)(i), and except as otherwise approved in writing by the Minister, a share in the scheme is to be calculated as—
+- **(4)** For the purposes of subsection (1)﻿(b)﻿(i), and except as otherwise approved in writing by the Minister, a share in the scheme is to be calculated as—
 
   - **(a)** The value of the liabilities (as determined by the appointed actuary) of the scheme to those persons:
 

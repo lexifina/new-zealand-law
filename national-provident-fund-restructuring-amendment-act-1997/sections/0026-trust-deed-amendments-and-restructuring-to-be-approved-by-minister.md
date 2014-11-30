@@ -20,6 +20,6 @@
 
   - **(c)** The Minister is satisfied that the requirements of the section or sections under which the amendment, deed, or proposal is being made have been complied with.
 
-- **(4)** The fair and equitable requirement in subsection (3)(a) and (b) is subject to the provisions of the relevant section or sections under which the amendment, deed, or proposal is made.
+- **(4)** The fair and equitable requirement in subsection (3)﻿(a) and (b) is subject to the provisions of the relevant section or sections under which the amendment, deed, or proposal is made.
 
 - **(5)** The Minister must not approve an amendment to an amalgamation proposal made after the appointed day unless the Minister is satisfied that the amendment is necessary for the purpose of correcting an error in the amalgamation proposal as approved under section 21 or is of a purely technical nature.
