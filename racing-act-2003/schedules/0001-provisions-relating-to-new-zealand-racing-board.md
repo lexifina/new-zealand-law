@@ -298,4 +298,6 @@ A delegation under clause 24(1)—
 
 ## 31: Superannuation or retiring allowances
 
-For the purpose of providing a superannuation fund or retiring allowances for its employees, the governing body may pay sums by way of a subsidy or a contribution into any superannuation scheme that is registered under the Superannuation Schemes Act 1989.
+For the purpose of providing a superannuation fund or retiring allowances for its employees, the governing body may pay sums by way of a subsidy or a contribution into any retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
+
+> Schedule 1 clause 31: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
