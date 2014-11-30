@@ -1,8 +1,8 @@
 # Section 113I: Preservation of rights of terminating shareholders
 
-- **(1)** Subject to subsection (3), and notwithstanding anything to the contrary contained in any scheme for conversion in relation to a society, every person who, immediately before the conversion date, was a holder of 1 or more shares in a society which becomes converted into a company pursuant to this Part, being a share or shares that was or were to terminate at the end of a given period or on the attainment of a specified result, shall be issued with debt or participatory securities of the company into which the society becomes converted corresponding in value to, and, subject to subsection (2), carrying the same rights and liabilities as, the shares of that class held by that person in the capital of the society.
+- **(1)** Subject to subsection (3), and notwithstanding anything to the contrary contained in any scheme for conversion in relation to a society, every person who, immediately before the conversion date, was a holder of 1 or more shares in a society which becomes converted into a company pursuant to this Part, being a share or shares that was or were to terminate at the end of a given period or on the attainment of a specified result, shall be issued with debt securities of the company into which the society becomes converted corresponding in value to, and, subject to subsection (2), carrying the same rights and liabilities as, the shares of that class held by that person in the capital of the society.
 
-- **(2)** No debt or participatory securities issued pursuant to subsection (1) shall confer on the holder of those securities—
+- **(2)** No debt securities issued pursuant to subsection (1) shall confer on the holder of those securities—
 
   - **(a)** any right to vote at any meeting of the company:
 
@@ -27,5 +27,7 @@
 ## History
 
 - Section 113I: inserted, on 1 September 1987, by section 26 of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 113I(2)(a): amended, on 1 July 1994, by section 6 of the Building Societies Amendment Act 1993 (1993 No 111).
-- Section 113I(2)(b): amended, on 1 July 1994, by section 6 of the Building Societies Amendment Act 1993 (1993 No 111).
+- Section 113I(1): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 113I(2): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 113I(2)﻿(a): amended, on 1 July 1994, by section 6 of the Building Societies Amendment Act 1993 (1993 No 111).
+- Section 113I(2)﻿(b): amended, on 1 July 1994, by section 6 of the Building Societies Amendment Act 1993 (1993 No 111).

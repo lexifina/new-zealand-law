@@ -4,4 +4,4 @@ Subject to section 113, every determination of a dispute by arbitrators, or by t
 
 ## History
 
-- Section 112: amended, on 27 November 1970, by section 8(2)(c) of the Building Societies Amendment Act 1970 (1970 No 117).
+- Section 112: amended, on 27 November 1970, by section 8(2)﻿(c) of the Building Societies Amendment Act 1970 (1970 No 117).

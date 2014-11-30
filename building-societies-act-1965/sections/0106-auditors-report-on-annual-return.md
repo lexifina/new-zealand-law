@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 106(3)(c): amended, on 1 April 2014, by section 12 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 106(3)﻿(c): amended, on 1 April 2014, by section 12 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

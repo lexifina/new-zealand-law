@@ -44,9 +44,9 @@
 
   - **(e)** the affixing of the seal was not witnessed by 2 persons; or
 
-  - **(f)** a person referred to in paragraph (c)(i) was not a director of the society; or
+  - **(f)** a person referred to in paragraph (c)﻿(i) was not a director of the society; or
 
-  - **(g)** a person referred to in paragraph (c)(ii) was not a director or secretary of the society, as the case may be.
+  - **(g)** a person referred to in paragraph (c)﻿(ii) was not a director or secretary of the society, as the case may be.
 
 ## History
 

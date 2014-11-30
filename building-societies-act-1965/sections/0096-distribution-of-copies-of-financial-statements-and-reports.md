@@ -8,7 +8,7 @@
 
 - **(2)** The directors of every society must ensure that a copy of the directors' report is sent to the Registrar for registration within the time frame referred to in subsection (1).
 
-- **(3)** Subsection (1)(b) is subject to the society's rules and to any conditions or requirements that may be prescribed.
+- **(3)** Subsection (1)﻿(b) is subject to the society's rules and to any conditions or requirements that may be prescribed.
 
 ## History
 

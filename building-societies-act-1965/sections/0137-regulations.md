@@ -30,11 +30,11 @@
 
 ## History
 
-- Section 137(1)(a): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 137(1)(aa): repealed, on 1 April 2014, by section 15(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 137(1)(ab): inserted, on 1 September 1987, by section 32 of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 137(1)(ac): replaced, on 1 April 2014, by section 15(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 137(1)(c): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 137(1)(ca): inserted, on 22 December 1980, by section 19 of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 137(1)﻿(a): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 137(1)﻿(aa): repealed, on 1 April 2014, by section 15(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 137(1)﻿(ab): inserted, on 1 September 1987, by section 32 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 137(1)﻿(ac): replaced, on 1 April 2014, by section 15(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 137(1)﻿(c): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 137(1)﻿(ca): inserted, on 22 December 1980, by section 19 of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 137(2): inserted, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
 - Section 137(3): inserted, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).

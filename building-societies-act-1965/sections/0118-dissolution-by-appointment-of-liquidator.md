@@ -29,5 +29,5 @@
 ## History
 
 - Section 118: replaced, on 1 July 1994, by section 8 of the Building Societies Amendment Act 1993 (1993 No 111).
-- Section 118(3)(c): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 118(3)﻿(c): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 118(5): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

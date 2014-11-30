@@ -94,23 +94,23 @@
 
 ## History
 
-- Section 17(1)(f): repealed, on 1 September 1987, by section 6(1) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(g): repealed, on 1 September 1987, by section 6(1) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(h): amended, on 1 September 1987, by section 38 of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(h): amended, on 22 December 1980, by section 4(1) of the Building Societies Amendment Act 1980 (1980 No 92).
-- Section 17(1)(j): repealed, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(k): repealed, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(ka): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(kb): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(kc): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(kd): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(ke): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 17(1)(p): amended, on 27 November 1970, by section 8(2)(a) of the Building Societies Amendment Act 1970 (1970 No 117).
-- Section 17(1)(t): inserted, on 22 December 1980, by section 4(2) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 17(1)﻿(f): repealed, on 1 September 1987, by section 6(1) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)﻿(g): repealed, on 1 September 1987, by section 6(1) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)﻿(h): amended, on 1 September 1987, by section 38 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)﻿(h): amended, on 22 December 1980, by section 4(1) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 17(1)﻿(j): repealed, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)﻿(k): repealed, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)﻿(ka): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)﻿(kb): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)﻿(kc): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)﻿(kd): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)﻿(ke): inserted, on 1 September 1987, by section 6(2) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(1)﻿(p): amended, on 27 November 1970, by section 8(2)﻿(a) of the Building Societies Amendment Act 1970 (1970 No 117).
+- Section 17(1)﻿(t): inserted, on 22 December 1980, by section 4(2) of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 17(5): replaced, on 22 December 1980, by section 4(3) of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 17(5): amended, on 1 September 1987, by section 38 of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 17(5A): inserted, on 22 December 1980, by section 4(3) of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 17(5B): inserted, on 22 December 1980, by section 4(3) of the Building Societies Amendment Act 1980 (1980 No 92).
-- Section 17(5B)(c): repealed, on 1 September 1987, by section 6(3) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 17(5B)﻿(c): repealed, on 1 September 1987, by section 6(3) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 17(6): repealed, on 22 December 1980, by section 4(4) of the Building Societies Amendment Act 1980 (1980 No 92).
 - Section 17(7): repealed, on 22 December 1980, by section 4(4) of the Building Societies Amendment Act 1980 (1980 No 92).

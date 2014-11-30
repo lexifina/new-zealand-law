@@ -6,7 +6,7 @@
 
   - **(b)** the limitation period in respect of any other offence against this Act ends on the date that is 2 years after the date on which evidence, sufficient in the opinion of the Registrar to justify a prosecution for the offence, comes to the Registrar's knowledge.
 
-- **(2)** Nothing in subsection (1)(b) authorises the filing of a charging document in respect of an offence at a time more than 3 years after the date on which the offence was committed.
+- **(2)** Nothing in subsection (1)﻿(b) authorises the filing of a charging document in respect of an offence at a time more than 3 years after the date on which the offence was committed.
 
 - **(3)** Subsection (1) is subject to subsection (2).
 

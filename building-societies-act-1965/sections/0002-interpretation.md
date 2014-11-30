@@ -18,7 +18,7 @@
 
   **court** means a District Court in any case where District Courts have jurisdiction under the District Courts Act 1947 in relation to this Act or to building societies; and in any other case means the High Court or a Judge thereof
 
-  **debt security** has the same meaning as in section 2 of the Securities Act 1978
+  **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
   **director** includes a member of a committee of management of a society, and any other person occupying the position of director, by whatever name called
 
@@ -59,8 +59,6 @@
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
   **officer**, in relation to a society, includes a director, manager, or secretary
-
-  **participatory security** has the same meaning as in section 2 of the Securities Act 1978
 
   **permanent society** has the meaning assigned to it by section 10
 
@@ -103,6 +101,7 @@
 - Section 2: replaced, on 1 September 1987, by section 2 of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 2(1) *applicable auditing and assurance standard*: inserted, on 1 April 2014, by section 5(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *appropriate District Registrar of Companies*: repealed, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 2(1) *debt security*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *financial statements*: inserted, on 1 April 2014, by section 5(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *financial year*: replaced, on 1 April 2014, by section 5(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -110,6 +109,7 @@
 - Section 2(1) *land*: replaced, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 2(1) *licensed auditor*: repealed, on 1 April 2014, by section 5(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *Minister*: replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 2(1) *participatory security*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *registered audit firm*: repealed, on 1 April 2014, by section 5(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *security*: amended, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 2(2): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

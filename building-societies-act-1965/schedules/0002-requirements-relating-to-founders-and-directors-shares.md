@@ -1,6 +1,6 @@
 # Schedule 2: Requirements relating to founders' and directors' shares
 
-*Made under ss 29(1), (4), 70(3)(a), 71(5)*
+*Made under ss 29(1), (4), 70(3)﻿(a), 71(5)*
 
 ## 1
 

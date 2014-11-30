@@ -20,7 +20,7 @@
 
 - **(6)** The Registrar shall give public notice of any cancellation or suspension, or any extension of a suspension, under this section and must register the cancellation, suspension, or extension of a suspension.
 
-- **(7)** Where under this section the registration of a society is cancelled, or is suspended for a period exceeding 6 months, the society may appeal to the High Court or a Judge thereof; and on any such appeal the court or Judge, if it or he or she thinks fit just to do so, may set aside the cancellation or suspension.
+- **(7)** Where under this section the registration of a society is cancelled, or is suspended for a period exceeding 6 months, the society may appeal to the High Court or a Judge thereof; and on any such appeal the court or Judge, if it or he or she thinks fit and just to do so, may set aside the cancellation or suspension.
 
 ## History
 

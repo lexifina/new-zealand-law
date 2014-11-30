@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 108(3): amended, on 27 November 1970, by section 8(2)(b) of the Building Societies Amendment Act 1970 (1970 No 117).
+- Section 108(3): amended, on 27 November 1970, by section 8(2)﻿(b) of the Building Societies Amendment Act 1970 (1970 No 117).

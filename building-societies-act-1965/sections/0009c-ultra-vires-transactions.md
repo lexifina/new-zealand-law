@@ -14,14 +14,14 @@
 
   - **(c)** in any application by the FMA to have the society put into liquidation.
 
-- **(3)** In any proceedings to which subsection (2)(a)(i) applies to prevent the doing of any act, or the conveyance or transfer of any property by or to the society pursuant to any contract to which the society is a party, the court may, on the application of any party to the contract (including the society), in addition to making any order restraining or preventing the society from performing the contract, make an order granting such relief as the court thinks just in respect of any loss or damage which may be sustained as a result of the society being prevented from performing the contract.
+- **(3)** In any proceedings to which subsection (2)﻿(a)﻿(i) applies to prevent the doing of any act, or the conveyance or transfer of any property by or to the society pursuant to any contract to which the society is a party, the court may, on the application of any party to the contract (including the society), in addition to making any order restraining or preventing the society from performing the contract, make an order granting such relief as the court thinks just in respect of any loss or damage which may be sustained as a result of the society being prevented from performing the contract.
 
 - **(4)** Nothing in subsection (3) shall authorise the granting of relief in respect of the loss of anticipated or future profits.
 
-- **(5)** Every proceeding to which subsection (2)(a) or subsection (2)(b) applies shall, notwithstanding anything to the contrary in the rules of the society or in sections 108 to 113, be heard and determined by the court and not by arbitration.
+- **(5)** Every proceeding to which subsection (2)﻿(a) or subsection (2)﻿(b) applies shall, notwithstanding anything to the contrary in the rules of the society or in sections 108 to 113, be heard and determined by the court and not by arbitration.
 
 ## History
 
 - Section 9C: inserted (with effect on 1 January 1966 and applying to any thing done by a society and any conveyance or transfer of any property to or by a society whether before or after this date, but not applying to or affecting any proceedings instituted or commenced before 1 September 1987), on 1 September 1987, by section 4(1) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 9C(2)(c): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 9C(2)(c): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9C(2)﻿(c): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 9C(2)﻿(c): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

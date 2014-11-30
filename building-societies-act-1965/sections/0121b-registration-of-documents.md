@@ -13,4 +13,4 @@
 ## History
 
 - Section 121B: inserted, on 20 September 2007, by section 6 of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 121B(1)(b): amended, on 1 April 2014, by section 13 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 121B(1)﻿(b): amended, on 1 April 2014, by section 13 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

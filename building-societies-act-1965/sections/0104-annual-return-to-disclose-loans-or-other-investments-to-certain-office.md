@@ -28,11 +28,11 @@
 
 - Section 104 heading: amended, on 1 September 1987, by section 38 of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 104(1): amended, on 1 September 1987, by section 38 of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 104(1)(b): amended, on 1 September 1987, by section 38 of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 104(1)(c): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 104(1)(c)(i): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 104(1)(c)(ii): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 104(1)(d): amended, on 1 September 1987, by section 38 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 104(1)﻿(b): amended, on 1 September 1987, by section 38 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 104(1)﻿(c): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 104(1)﻿(c)﻿(i): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 104(1)﻿(c)﻿(ii): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 104(1)﻿(d): amended, on 1 September 1987, by section 38 of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 104(2): repealed, on 1 September 1987, by section 23(1) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 104(4): amended, on 1 September 1987, by section 38 of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 104(5): amended, on 1 September 1987, by section 23(2) of the Building Societies Amendment Act 1987 (1987 No 175).

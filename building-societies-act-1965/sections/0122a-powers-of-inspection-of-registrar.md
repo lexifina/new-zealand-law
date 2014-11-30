@@ -42,8 +42,8 @@
 
 - Section 122A: inserted, on 1 September 1987, by section 29 of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 122A(2): amended, on 1 April 1995 (applying with respect to the tax on income derived in the 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 122A(4)(b): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 122A(5)(b): replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 122A(4)﻿(b): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 122A(5)﻿(b): replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 122A(6): replaced, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 122A(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 122A(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

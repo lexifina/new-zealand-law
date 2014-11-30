@@ -52,9 +52,9 @@
 
   - **(b)** a statutory declaration by a director of the company to the effect that the consideration provided is not less than the amount by which the shares have been paid up otherwise than in cash and describing the consideration for the issue of the shares (or, where the effect of the issue of the shares is to satisfy the whole or part of a liability of the company, for the liability) in sufficient detail to identify it and stating an estimate of its value and how that value was assessed.
 
-- **(8)** Notwithstanding anything contained in subsection (7)(a) of this section or section 87 of the Companies Act 1993, no company into which a society has become converted pursuant to this Part shall be required—
+- **(8)** Notwithstanding anything contained in subsection (7)﻿(a) of this section or section 87 of the Companies Act 1993, no company into which a society has become converted pursuant to this Part shall be required—
 
-  - **(a)** to show on the list required to be delivered to the Registrar of Companies by subsection (7)(a); or
+  - **(a)** to show on the list required to be delivered to the Registrar of Companies by subsection (7)﻿(a); or
 
   - **(b)** to enter in its share register—
 
