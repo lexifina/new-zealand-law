@@ -23,6 +23,8 @@ Companies Amendment Act 2013 (2013 No 111): section 14
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): section 43
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
