@@ -12,7 +12,7 @@
 
   - **(b)** all buildings, vehicles, plant, equipment, and machinery, and any rights therein:
 
-  - **(c)** all securities within the meaning of the Securities Act 1978:
+  - **(c)** all financial products within the meaning of the Financial Markets Conduct Act 2013:
 
   - **(d)** all rights of any kind, including rights under Acts and agreements, and all applications, objections, submissions, and appeals in respect of such rights:
 
@@ -72,7 +72,7 @@
 
   - **(a)** liabilities and obligations under any Act or agreement; and
 
-  - **(b)** debt securities within the meaning of the Securities Act 1978; and
+  - **(b)** debt securities within the meaning of the Financial Markets Conduct Act 2013; and
 
   - **(c)** contingent liabilities; and
 
@@ -142,6 +142,7 @@
 
 ## History
 
+- Section 2(1) *assets* paragraph (c): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *CHFA*: repealed, on 1 July 2012, by section 34 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 2(1) *Crown endowment*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) *Crown endowment land*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
@@ -150,6 +151,7 @@
 - Section 2(1) *Health Benefits Limited*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) *HPA*: inserted, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 2(1) *HQSC*: inserted, on 9 November 2010, by section 29(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 2(1) *liabilities* paragraph (b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *predecessor in title*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) *publicly-owned health and disability organisation*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) *publicly-owned health and disability organisation*: amended, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
