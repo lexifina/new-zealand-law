@@ -46,7 +46,7 @@
 
     - **(ii)** of which the principal financial benefit or effective control is directly or indirectly vested in the practitioner or any spouse or civil union partner or de facto partner or child or children of the practitioner:
 
-  - **(d)** any other incorporated or unincorporated body (other than a body that is a party to a listing agreement with a stock exchange)—
+  - **(d)** any other incorporated or unincorporated body (other than a listed issuer)—
 
     - **(i)** in relation to which the practitioner occupies a position comparable to that of a director within the meaning of the Companies Act 1993; or
 
@@ -60,7 +60,7 @@
 
   - **(b)** includes a company so registered in which the practitioner holds shares as a bare trustee, notwithstanding that he or she is entitled as a trustee to be remunerated out of the income or property of the trust; but
 
-  - **(c)** does not include a company so registered that is a party to a listing agreement with a stock exchange
+  - **(c)** does not include a company so registered that is a listed issuer
 
   **conveyance** means—
 
@@ -76,8 +76,13 @@
 
   - **(b)** any other assignment or settlement by deed.
 
+  **listed issuer** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013.
+
 ## History
 
 - Section 322(5)(c)(i): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 322(5)(d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 322(5)(d)(i): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 322(6)(a): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 322(6) *company* paragraph (a): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 322(6) *company* paragraph (c): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 322(6) *listed issuer*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

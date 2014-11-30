@@ -23,6 +23,8 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): se
 
 Companies Amendment Act 2013 (2013 No 111): section 14
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Lawyers and Conveyancers Amendment Act (No 2) 2012
