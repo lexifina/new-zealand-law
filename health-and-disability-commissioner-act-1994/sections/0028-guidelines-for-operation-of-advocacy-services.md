@@ -20,4 +20,4 @@
 
   - **(b)** for purchase by members of the public at a reasonable price.
 
-- **(7)** The notice of approval published in the *Gazette* pursuant to subsection (5)(a) shall show, in relation to the guidelines or the amendment to which it relates, a place at which copies of the guidelines or, as the case requires, the amendment are available for inspection free of charge and for purchase.
+- **(7)** The notice of approval published in the *Gazette* pursuant to subsection (5)﻿(a) shall show, in relation to the guidelines or the amendment to which it relates, a place at which copies of the guidelines or, as the case requires, the amendment are available for inspection free of charge and for purchase.

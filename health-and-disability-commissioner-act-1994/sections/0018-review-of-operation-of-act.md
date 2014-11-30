@@ -12,4 +12,4 @@
 
   - **(c)** report the Commissioner’s findings to the Minister.
 
-- **(2)** As soon as practicable after receiving a report from the Commissioner under subsection (1)(c), the Minister shall lay a copy of that report before the House of Representatives.
+- **(2)** As soon as practicable after receiving a report from the Commissioner under subsection (1)﻿(c), the Minister shall lay a copy of that report before the House of Representatives.

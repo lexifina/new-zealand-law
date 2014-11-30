@@ -10,7 +10,7 @@
 
     - **(ii)** that the complaint or matter has been resolved; or
 
-    - **(iii)** that the matter is not to be referred to the Director of Proceedings under section 45(2)(f); or
+    - **(iii)** that the matter is not to be referred to the Director of Proceedings under section 45(2)﻿(f); or
 
   - **(b)** the Director of Proceedings notifies the authority of his or her decision under section 49 not to institute disciplinary proceedings in relation to the matter.
 

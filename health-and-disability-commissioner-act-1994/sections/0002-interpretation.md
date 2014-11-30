@@ -16,7 +16,7 @@
 
   **Code of Health and Disability Services Consumers’ Rights** or **Code** means the Code of Health and Disability Services Consumers’ Rights for the time being prescribed by regulations made under section 74(1)
 
-  **Commissioner** means the Health and Disability Commissioner appointed in accordance with section 8 of this Act and section 28(1)(b) of the Crown Entities Act 2004
+  **Commissioner** means the Health and Disability Commissioner appointed in accordance with section 8 of this Act and section 28(1)﻿(b) of the Crown Entities Act 2004
 
   **Deputy Commissioner** means a Deputy Health and Disability Commissioner appointed under section 9
 
@@ -144,7 +144,7 @@
 - Section 2(1) *former health registration enactment*: inserted, on 18 September 2004, by section 3(4) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(1) *health care institution*: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) *health practitioner*: inserted, on 18 September 2004, by section 3(4) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
-- Section 2(1) *health practitioner* second paragraph (b)(iii): added, on 1 October 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *health practitioner* second paragraph (b)﻿(iii): added, on 1 October 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *health professional body*: repealed, on 18 September 2004, by section 3(3) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(1) *health registration enactment*: repealed, on 18 September 2004, by section 3(3) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(1) *health treatment*: inserted, on 1 November 2008, by section 90(2) of the Human Tissue Act 2008 (2008 No 28).

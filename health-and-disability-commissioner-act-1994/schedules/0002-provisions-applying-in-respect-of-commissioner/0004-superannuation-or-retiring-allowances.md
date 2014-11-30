@@ -1,6 +1,6 @@
 # Clause 4: Superannuation or retiring allowances
 
-- **(1)** For the purpose of providing superannuation or retiring allowances for the Commissioner, the Commissioner may, out of the funds of the Commissioner, make payments to or subsidise any superannuation scheme that is registered under the Superannuation Schemes Act 1989.
+- **(1)** For the purpose of providing superannuation or retiring allowances for the Commissioner, the Commissioner may, out of the funds of the Commissioner, make payments to or subsidise any retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
 - **(2)** Notwithstanding anything in this Act, any person who, immediately before being appointed as the Commissioner or, as the case may be, becoming an employee of the Commissioner, is a contributor to the Government Superannuation Fund under Part 2 or Part 2A of the Government Superannuation Fund Act 1956 shall be deemed to be, for the purposes of the Government Superannuation Fund Act 1956, employed in the Government service so long as that person continues to hold office as the Commissioner or, as the case may be, to be an employee of the Commissioner; and that Act shall apply to that person in all respects as if that person’s service as the Commissioner or, as the case may be, as such an employee were Government service.
 
@@ -12,6 +12,7 @@
 
 ## History
 
+- Schedule 2 clause 4(1): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 2 clause 4(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 2 clause 4(5): added, on 18 September 2004, by section 21(2) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Schedule 2 clause 4(5): amended, on 1 July 2012, by section 5(5) of the Mental Health Commission Amendment Act 2012 (2012 No 42).

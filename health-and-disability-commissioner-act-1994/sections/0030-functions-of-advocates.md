@@ -54,4 +54,4 @@ An advocate shall have the following functions:
 
 ## History
 
-- Section 30(i)(i): amended, on 18 September 2004, by section 8 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
+- Section 30(i)﻿(i): amended, on 18 September 2004, by section 8 of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).

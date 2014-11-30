@@ -8,7 +8,7 @@
 
   - **(b)** report the results of those endeavours to the Commissioner.
 
-- **(3)** Every report made under subsection (2)(b) must record—
+- **(3)** Every report made under subsection (2)﻿(b) must record—
 
   - **(a)** the terms of any agreement reached between the parties concerned; and
 
@@ -16,7 +16,7 @@
 
   - **(c)** any other matters that the advocate thinks fit.
 
-- **(4)** A copy of every report made under subsection (2)(b) must, on request, be made available by the Commissioner to each of the parties concerned.
+- **(4)** A copy of every report made under subsection (2)﻿(b) must, on request, be made available by the Commissioner to each of the parties concerned.
 
 ## History
 

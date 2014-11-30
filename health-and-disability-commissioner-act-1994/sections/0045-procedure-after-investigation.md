@@ -32,9 +32,9 @@
 
     - **(iii)** the institution of disciplinary proceedings.
 
-- **(3)** On referring 1 or more health care providers or disability services providers to the Director of Proceedings under subsection (2)(f), the Commissioner must advise the Director of Proceedings of any relevant factors of the kind specified in section 44(3).
+- **(3)** On referring 1 or more health care providers or disability services providers to the Director of Proceedings under subsection (2)﻿(f), the Commissioner must advise the Director of Proceedings of any relevant factors of the kind specified in section 44(3).
 
-- **(4)** Subsection (2)(f)(ii) does not apply if this section applies because of subsection (1)(b).
+- **(4)** Subsection (2)﻿(f)﻿(ii) does not apply if this section applies because of subsection (1)﻿(b).
 
 ## History
 

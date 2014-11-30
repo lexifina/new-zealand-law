@@ -10,7 +10,7 @@
 
     - **(ii)** the right of that person to submit to the Commissioner, within 15 working days of the date of the notice, a written response in relation to the complaint or, as the case may be, the subject matter of the investigation.
 
-- **(2)** The Commissioner may, at his or her discretion, extend the deadline of 15 working days set by a notice given under subsection (1)(b), and may do so before or after the deadline.
+- **(2)** The Commissioner may, at his or her discretion, extend the deadline of 15 working days set by a notice given under subsection (1)﻿(b), and may do so before or after the deadline.
 
 ## History
 

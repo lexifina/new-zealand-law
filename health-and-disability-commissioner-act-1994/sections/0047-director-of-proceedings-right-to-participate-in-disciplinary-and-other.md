@@ -1,6 +1,6 @@
 # Section 47: Director of Proceedings’ right to participate in disciplinary and other proceedings
 
-- **(1)** The Director of Proceedings may, after referral from the Commissioner under section 45(2)(f),—
+- **(1)** The Director of Proceedings may, after referral from the Commissioner under section 45(2)﻿(f),—
 
   - **(a)** provide assistance (whether financial or otherwise) to any complainant in any proceedings before any authority or tribunal:
 
@@ -16,7 +16,7 @@
 
   - **(d)** in the Director of Proceedings’ own right, take such proceedings as the Director of Proceedings thinks fit before any court or other tribunal in respect of any matter that in any way relates to or arises from any matter that was or is the subject matter of any investigation by the Commissioner under this Part.
 
-- **(2)** Where, pursuant to subsection (1)(c), the Director of Proceedings appears in any proceedings, the Director of Proceedings shall, unless those proceedings are by way of appeal, have the right—
+- **(2)** Where, pursuant to subsection (1)﻿(c), the Director of Proceedings appears in any proceedings, the Director of Proceedings shall, unless those proceedings are by way of appeal, have the right—
 
   - **(a)** to call evidence on any matter (including evidence in rebuttal) that should be taken into account in the proceedings:
 
@@ -24,7 +24,7 @@
 
   but shall have no greater rights than parties to the proceedings in respect of the calling of evidence or evidence in rebuttal, or in respect of the examination, cross-examination, and re-examination of witnesses.
 
-- **(3)** Where, pursuant to subsection (1)(c), the Director of Proceedings appears in any proceedings to which the Director of Proceedings is not a party, the court, tribunal, or other body before which those proceedings are conducted, where it has power to award costs to or against parties to the proceedings, may make such order as it thinks just—
+- **(3)** Where, pursuant to subsection (1)﻿(c), the Director of Proceedings appears in any proceedings to which the Director of Proceedings is not a party, the court, tribunal, or other body before which those proceedings are conducted, where it has power to award costs to or against parties to the proceedings, may make such order as it thinks just—
 
   - **(a)** as to the payment by any party to the proceedings of the costs incurred by the Director of Proceedings in so doing; or
 
@@ -39,6 +39,6 @@
 ## History
 
 - Section 47(1): amended, on 5 December 2013, by section 6 of the Health and Disability Commissioner Amendment Act 2013 (2013 No 120).
-- Section 47(1)(a): amended, on 18 September 2004, by section 11(a) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
-- Section 47(1)(b)(i): amended, on 18 September 2004, by section 11(b) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
-- Section 47(1)(b)(ii): amended, on 18 September 2004, by section 11(b) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
+- Section 47(1)﻿(a): amended, on 18 September 2004, by section 11(a) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
+- Section 47(1)﻿(b)﻿(i): amended, on 18 September 2004, by section 11(b) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
+- Section 47(1)﻿(b)﻿(ii): amended, on 18 September 2004, by section 11(b) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).

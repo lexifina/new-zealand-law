@@ -1,8 +1,8 @@
 # Section 44: Consultation required before matter referred to Director of Proceedings
 
-- **(1)** The Commissioner may not, under section 45(2)(f), refer 1 or more health care providers or disability services providers to the Director of Proceedings for a decision as to whether proceedings should be instituted or action taken in respect of a person unless the Commissioner has given that person an opportunity to comment on that proposed referral.
+- **(1)** The Commissioner may not, under section 45(2)﻿(f), refer 1 or more health care providers or disability services providers to the Director of Proceedings for a decision as to whether proceedings should be instituted or action taken in respect of a person unless the Commissioner has given that person an opportunity to comment on that proposed referral.
 
-- **(2)** The Commissioner must have regard to any relevant factors of the kind specified in subsection (3) when the Commissioner considers whether or not to refer, under section 45(2)(f) 1 or more health care providers or disability services providers to the Director of Proceedings for a decision as to whether proceedings should be instituted or any action taken.
+- **(2)** The Commissioner must have regard to any relevant factors of the kind specified in subsection (3) when the Commissioner considers whether or not to refer, under section 45(2)﻿(f), 1 or more health care providers or disability services providers to the Director of Proceedings for a decision as to whether proceedings should be instituted or any action taken.
 
 - **(3)** The kinds of factors referred to in subsection (2) are—
 

@@ -1,6 +1,6 @@
 # Section 67: Adverse comment
 
-The Commissioner shall not, in any report or recommendation made or published under any of sections 14, 45, and 46(2)(b) or its annual report under Part 4 of the Crown Entities Act 2004, make any comment that is adverse to any person unless—
+The Commissioner shall not, in any report or recommendation made or published under any of sections 14, 45, and 46(2)﻿(b) or its annual report under Part 4 of the Crown Entities Act 2004, make any comment that is adverse to any person unless—
 
 - **(a)** that person has been given a reasonable opportunity—
 
@@ -10,7 +10,7 @@ The Commissioner shall not, in any report or recommendation made or published un
 
 - **(b)** where that person so requires, there is included in or appended to the report or recommendation either—
 
-  - **(i)** the written statement referred to in paragraph (a)(ii); or
+  - **(i)** the written statement referred to in paragraph (a)﻿(ii); or
 
   - **(ii)** a fair and accurate summary of that statement,—
 
