@@ -12,7 +12,7 @@
 
     - **(ii)** the defendant took reasonable precautions and exercised due diligence to avoid the contravention.
 
-- **(2)** For the purposes of subsection (1)(b) and (c), **another person** does not include—
+- **(2)** For the purposes of subsection (1)﻿(b) and (c), **another person** does not include—
 
   - **(a)** a servant or agent of the defendant (other than a lawyer); or
 

@@ -8,7 +8,7 @@
 
     - **(i)** be complete, apart from personal information relating to particular residents or particular occupation right agreements; and
 
-    - **(ii)** disclose whether any holder of a security interest to whom section 12(1)(b) applies has refused to consent to the registration of the village and the effect of that refusal; and
+    - **(ii)** disclose whether any holder of a security interest to whom section 12(1)﻿(b) applies has refused to consent to the registration of the village and the effect of that refusal; and
 
   - **(b)** a full legal description of the part of the property, building, or premises comprising the retirement village, together with—
 
@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 10(3)(b): amended, on 15 December 2005, by section 3 of the Retirement Villages Amendment Act 2005 (2005 No 113).
+- Section 10(3)﻿(b): amended, on 15 December 2005, by section 3 of the Retirement Villages Amendment Act 2005 (2005 No 113).

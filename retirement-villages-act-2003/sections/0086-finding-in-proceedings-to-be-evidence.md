@@ -1,6 +1,6 @@
 # Section 86: Finding in proceedings to be evidence
 
-In any application for an order against a person under section 82, a finding of any fact made in proceedings for an injunction under section 80 or for an order under section 81 or for an offence under section 79 (being proceedings before the High Court or a District Court in which that person was found to have engaged in conduct of the kind referred to in section 82(1)(a) to (e)) is—
+In any application for an order against a person under section 82, a finding of any fact made in proceedings for an injunction under section 80 or for an order under section 81 or for an offence under section 79 (being proceedings before the High Court or a District Court in which that person was found to have engaged in conduct of the kind referred to in section 82(1)﻿(a) to (e)) is—
 
 - **(a)** prima facie evidence of that fact; and
 

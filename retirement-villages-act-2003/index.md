@@ -107,6 +107,7 @@
 - [Section 41: Exemption from requirement for statutory supervisor](sections/0041-exemption-from-requirement-for-statutory-supervisor.md)
 - [Section 42: Duties of statutory supervisor](sections/0042-duties-of-statutory-supervisor.md)
 - [Section 43: Powers of statutory supervisor](sections/0043-powers-of-statutory-supervisor.md)
+- [Section 43A: Court may make orders](sections/0043a-court-may-make-orders.md)
 - [Section 44: Public statement by statutory supervisor](sections/0044-public-statement-by-statutory-supervisor.md)
 - [Section 45: Liability for loss limited](sections/0045-liability-for-loss-limited.md)
 - [Section 46: Statutory supervisor may require information](sections/0046-statutory-supervisor-may-require-information.md)

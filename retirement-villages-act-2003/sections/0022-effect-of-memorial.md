@@ -30,8 +30,8 @@
 
     - **(iii)** has failed or refused to consent to the registration of the village.
 
-- **(5)** In subsection (4)(b), **specified right** means any right conferred by the security interest referred to in subsection (4)(b)(i) (being a right provided in that security interest as at 31 December 2002).
+- **(5)** In subsection (4)﻿(b), **specified right** means any right conferred by the security interest referred to in subsection (4)﻿(b)﻿(i) (being a right provided in that security interest as at 31 December 2002).
 
 ## History
 
-- Section 22(1)(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 22(1)﻿(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

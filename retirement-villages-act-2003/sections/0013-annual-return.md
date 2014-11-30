@@ -26,6 +26,6 @@
 
 ## History
 
-- Section 13(3)(b): replaced, on 1 April 2014, by section 114(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 13(3)(ba): inserted, on 1 April 2014, by section 114(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 13(3)(c)(i): replaced, on 1 April 2014, by section 114(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 13(3)﻿(b): replaced, on 1 April 2014, by section 114(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 13(3)﻿(ba): inserted, on 1 April 2014, by section 114(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 13(3)﻿(c)﻿(i): replaced, on 1 April 2014, by section 114(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

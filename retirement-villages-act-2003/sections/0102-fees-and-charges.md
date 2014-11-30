@@ -10,6 +10,6 @@
 
 - **(2)** The Registrar or the Registrar-General of Land may refuse to perform a function or exercise a power until the prescribed fee or amount is paid.
 
-- **(3)** Regulations made under section 101(1)(h) may authorise the Registrar or the Registrar-General of Land to waive, in whole or in part and on any conditions prescribed, payment of any amount referred to in subsection (1)(b).
+- **(3)** Regulations made under section 101(1)﻿(h) may authorise the Registrar or the Registrar-General of Land to waive, in whole or in part and on any conditions prescribed, payment of any amount referred to in subsection (1)﻿(b).
 
 - **(4)** Any fee or amount payable to the Registrar or the Registrar-General of Land is recoverable in any court of competent jurisdiction as a debt due to the Crown.

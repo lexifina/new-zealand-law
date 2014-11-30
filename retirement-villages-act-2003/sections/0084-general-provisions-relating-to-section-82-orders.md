@@ -2,7 +2,7 @@
 
 - **(1)** An application under section 82(1) may be made at any time within 3 years after the date on which the loss or damage, or the likelihood of loss or damage, was discovered or ought reasonably to have been discovered.
 
-- **(2)** An order made under section 82(3)(a) or (b) does not prevent proceedings being instituted or commenced under sections 79 to 86.
+- **(2)** An order made under section 82(3)﻿(a) or (b) does not prevent proceedings being instituted or commenced under sections 79 to 86.
 
 - **(3)** Nothing in section 82 or section 83 limits or affects the Illegal Contracts Act 1970.
 

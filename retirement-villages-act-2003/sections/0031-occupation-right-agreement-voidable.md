@@ -52,5 +52,5 @@
 
 ## History
 
-- Section 31(2)(a)(ii): repealed, on 15 December 2005, by section 5 of the Retirement Villages Amendment Act 2005 (2005 No 113).
-- Section 31(2)(a)(iii): repealed, on 15 December 2005, by section 5 of the Retirement Villages Amendment Act 2005 (2005 No 113).
+- Section 31(2)﻿(a)﻿(ii): repealed, on 15 December 2005, by section 5 of the Retirement Villages Amendment Act 2005 (2005 No 113).
+- Section 31(2)﻿(a)﻿(iii): repealed, on 15 December 2005, by section 5 of the Retirement Villages Amendment Act 2005 (2005 No 113).

@@ -20,9 +20,9 @@
 
   - **(a)** notifying the Registrar of any change to a registered document or to the information in a registered document that is not required to be notified under subsection (1):
 
-  - **(b)** complying with subsection (1)(a) or (b) or (d) by lodging with the Registrar an amended or new document in place of a registered document together with the appropriate prescribed form (if any).
+  - **(b)** complying with subsection (1)﻿(a) or (b) or (d) by lodging with the Registrar an amended or new document in place of a registered document together with the appropriate prescribed form (if any).
 
-- **(3)** If notice is given to the Registrar under subsection (1) or subsection (2)(a), the Registrar may—
+- **(3)** If notice is given to the Registrar under subsection (1) or subsection (2)﻿(a), the Registrar may—
 
   - **(a)** amend the registered document accordingly or add the document to the register; or
 

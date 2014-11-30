@@ -44,4 +44,4 @@
 
 ## History
 
-- Section 6(4)(a): amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).
+- Section 6(4)﻿(a): amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).

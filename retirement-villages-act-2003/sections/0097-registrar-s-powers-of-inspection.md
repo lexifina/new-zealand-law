@@ -32,6 +32,6 @@
 
 ## History
 
-- Section 97(1)(a)(i): amended, on 1 April 2014, by section 116 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 97(1)(a)(ii): amended, on 1 April 2014, by section 116 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 97(1)(a)(iii): amended, on 1 April 2014, by section 116 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 97(1)﻿(a)﻿(i): amended, on 1 April 2014, by section 116 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 97(1)﻿(a)﻿(ii): amended, on 1 April 2014, by section 116 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 97(1)﻿(a)﻿(iii): amended, on 1 April 2014, by section 116 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

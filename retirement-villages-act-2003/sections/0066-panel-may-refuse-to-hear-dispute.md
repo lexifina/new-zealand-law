@@ -10,7 +10,7 @@
 
 - **(2)** When the panel consults the parties on a proposal to exercise any of its powers under subsection (1), the panel must advise the parties of the effect and implications of the proposal.
 
-- **(3)** If the panel refuses to hear, or to continue to hear, a dispute under subsection (1)(b), the panel must refer the dispute to the nearest District Court for hearing.
+- **(3)** If the panel refuses to hear, or to continue to hear, a dispute under subsection (1)﻿(b), the panel must refer the dispute to the nearest District Court for hearing.
 
 - **(4)** A District Court to which a dispute is referred under subsection (3)—
 
@@ -20,7 +20,7 @@
 
 - **(5)** The panel at its discretion may award costs for the hearing to the point that the panel refuses to continue to hear the dispute, and must take into account the conduct of the parties.
 
-- **(6)** If the panel refuses to hear, or continue to hear, a dispute under subsection (1)(c), the operator must appoint another panel to hear the dispute.
+- **(6)** If the panel refuses to hear, or continue to hear, a dispute under subsection (1)﻿(c), the operator must appoint another panel to hear the dispute.
 
 - **(7)** Any person against whom costs are awarded under this section must pay them within 28 days of the decision to award them.
 

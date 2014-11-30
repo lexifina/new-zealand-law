@@ -20,7 +20,7 @@
 
   - **(d)** no offer of occupation may be made after the expiry of 12 months from the day on which this section comes into force unless the retirement village is registered under this Act.
 
-- **(2)** If the holder of a security interest to whom subsection (1)(b) applies fails or refuses to consent to the registration of a retirement village,—
+- **(2)** If the holder of a security interest to whom subsection (1)﻿(b) applies fails or refuses to consent to the registration of a retirement village,—
 
   - **(a)** the operator of the village must promptly notify the statutory supervisor of the village (if there is one), and every resident and intending resident, of that failure or refusal and its effect:
 

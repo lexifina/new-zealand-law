@@ -22,7 +22,7 @@
 
   - **(j)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** Without limiting the generality of subsection (1)(a), regulations may be made under that provision—
+- **(2)** Without limiting the generality of subsection (1)﻿(a), regulations may be made under that provision—
 
   - **(a)** prescribing the information, statements, certificates, documents, or other matters that must or must not be contained in, or endorsed on, or attached to, advertisements or disclosure statements, either generally or in respect of any specified class of advertisement or disclosure statement; or
 

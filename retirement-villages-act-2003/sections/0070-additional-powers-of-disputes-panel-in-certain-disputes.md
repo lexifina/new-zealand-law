@@ -14,7 +14,7 @@
 
     - **(ii)** in any other case, must pay the resident a sum fixed by the panel within a time fixed by the panel as if the operator had disposed of the residential unit.
 
-- **(2)** The panel must not make an order under subsection (1)(d) unless it has considered the alternative orders it could make and is satisfied that none is appropriate.
+- **(2)** The panel must not make an order under subsection (1)﻿(d) unless it has considered the alternative orders it could make and is satisfied that none is appropriate.
 
 - **(3)** The powers in subsection (1) are additional to the panel's powers under section 69.
 

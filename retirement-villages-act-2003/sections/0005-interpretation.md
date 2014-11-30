@@ -50,6 +50,8 @@ In this Act, unless the context otherwise requires,—
 
 **facilities**, in relation to a retirement village, means facilities of a shared or communal kind provided in the retirement village for the benefit of residents of the retirement village and includes recreational facilities and amenities
 
+**financial product** has the same meaning as in section 7 of the Financial Markets Conduct Act 2013
+
 **financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
 
 **former resident** means a person—
@@ -128,7 +130,7 @@ In this Act, unless the context otherwise requires,—
 
 **retirement village** has the meaning specified in section 6
 
-**security interest**, in relation to a retirement village, means an interest that a person (other than as an intending resident or resident of the retirement village or a person whose occupation right agreement has terminated) has in all or any part of the retirement village as a consequence of the person holding a debt security or participatory security (within the meaning of the Securities Act 1978) over that part of the retirement village
+**security interest**, in relation to a retirement village, means an interest that a person has in all or any part of the retirement village as a consequence of a mortgage (within the meaning of the Property Law Act 2007) over that part of the retirement village
 
 **services** means services provided at a retirement village of 1 or more of the following kinds:
 
@@ -162,8 +164,10 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *applicable auditing and assurance standard*: inserted, on 1 April 2014, by section 113 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5 *applicable financial reporting standard*: inserted, on 1 April 2014, by section 113 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5 *balance date*: inserted, on 1 April 2014, by section 113 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 5 *financial product*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *financial statements*: inserted, on 1 April 2014, by section 113 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5 *generally accepted accounting practice*: inserted, on 1 April 2014, by section 113 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5 *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 5 *qualified auditor*: inserted, on 1 April 2014, by section 113 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5 *resident* paragraph (c): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 5 *security interest*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
