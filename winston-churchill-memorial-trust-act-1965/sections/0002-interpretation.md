@@ -1,6 +1,6 @@
 # Section 2: Interpretation
 
-In this Act, unless the context otherwise requires—
+In this Act, unless the context otherwise requires,—
 
 **Board** means the Winston Churchill Memorial Trust Board established by this Act
 

@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 18(2)(ab): inserted, on 16 December 1988, by section 2 of the Winston Churchill Memorial Trust Amendment Act 1988 (1988 No 220).
+- Section 18(2)﻿(ab): inserted, on 16 December 1988, by section 2 of the Winston Churchill Memorial Trust Amendment Act 1988 (1988 No 220).

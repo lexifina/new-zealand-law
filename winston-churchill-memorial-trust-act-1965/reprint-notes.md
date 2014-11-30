@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Local Government Act 2002 (2002 No 84): section 262
 
 Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
