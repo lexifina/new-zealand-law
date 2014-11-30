@@ -12,7 +12,7 @@
 
   - **(c)** all livestock, products from livestock, and crops:
 
-  - **(d)** all securities within the meaning of the Securities Act 1978:
+  - **(d)** all financial products within the meaning of the Financial Markets Conduct Act 2013:
 
   - **(e)** all rights of any kind, including rights under Acts, deeds, agreements, or licences, and all applications, objections, submissions, and appeals in respect of such rights:
 
@@ -26,7 +26,7 @@
 
   - **(a)** liabilities and obligations under any Act or agreement; and
 
-  - **(b)** deposits and other debt securities within the meaning of the Securities Act 1978; and
+  - **(b)** deposits and other debt securities within the meaning of the Financial Markets Conduct Act 2013; and
 
   - **(c)** contingent liabilities
 
@@ -52,4 +52,6 @@
 
 ## History
 
+- Section 23(1) *assets* paragraph (d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 23(1) *Crown Research Institute*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23(1) *liabilities* paragraph (b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
