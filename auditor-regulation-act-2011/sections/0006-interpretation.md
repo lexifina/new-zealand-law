@@ -12,7 +12,7 @@
 
   **Auditor-General** has the same meaning as in section 4 of the Public Audit Act 2001
 
-  **director** has the same meaning as in section 2 of the Securities Act 1978
+  **director** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **disciplinary body**,—
 
@@ -131,6 +131,7 @@
 ## History
 
 - Section 6(1) *auditing and assurance standard*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *director*: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 6(1) *engagement partner*: amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *financial statements*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *FMC audit*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
