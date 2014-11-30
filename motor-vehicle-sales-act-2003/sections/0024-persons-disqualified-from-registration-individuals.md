@@ -30,7 +30,7 @@ An individual is disqualified from registration if he or she is—
 
 - **(h)** a person whose registration as a motor vehicle trader has been cancelled under section 42 within the preceding 5 years; or
 
-- **(i)** a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the Companies Act 1993, or the Securities Act 1978, or the Securities Markets Act 1988, or the Takeovers Act 1993; or
+- **(i)** a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the Companies Act 1993, or the Financial Markets Conduct Act 2013, or the Takeovers Act 1993; or
 
 - **(j)** a person who has been convicted of a crime involving dishonesty within the preceding 5 years; or
 
@@ -43,4 +43,5 @@ An individual is disqualified from registration if he or she is—
 ## History
 
 - Section 24(i): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 24(i): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 24(l): repealed, on 10 September 2008, by section 10(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

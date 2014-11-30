@@ -32,7 +32,7 @@
 
   - **(c)** a motor vehicle trader, or a person who has at any time within the previous 5 years been a motor vehicle trader, who—
 
-    - **(i)** is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the Companies Act 1993, or the Securities Act 1978, or the Securities Markets Act 1988, or the Takeovers Act 1993; or
+    - **(i)** is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the Companies Act 1993, or the Financial Markets Conduct Act 2013, or the Takeovers Act 1993; or
 
     - **(ii)** is convicted of a crime involving dishonesty; or
 
@@ -52,3 +52,4 @@
 - Section 68(1)(a)(vii): added, on 1 October 2010, by section 14(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 68(1)(c): amended, on 1 October 2010, by section 14(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 68(1)(c)(i): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 68(1)(c)(i): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
