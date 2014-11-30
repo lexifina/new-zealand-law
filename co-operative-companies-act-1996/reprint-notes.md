@@ -19,9 +19,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Companies Amendment Act 2013 (2013 No 111): section 14
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
-Companies Amendment Act 2013 (2013 No 111): section 14
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
@@ -30,8 +32,6 @@ Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69): section 12
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Companies Amendment Act (No 2) 2006 (2006 No 62): section 17
-
-Takeovers Amendment Act 2006 (2006 No 48): section 30(2)
 
 Co-operative Companies Amendment Act 2004
 

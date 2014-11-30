@@ -15,7 +15,7 @@
 
 ### Part 2: Co-operative companies
 
-> Heading: amended, on 15 April 2004, by section 3 of the Co-operative Companies Amendment Act 2004 (2004 No 25).
+> Heading: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 
 *Registration of co-operative companies*
@@ -50,10 +50,10 @@
 
 - [Section 28: Forfeiture of shares of untraceable shareholders](sections/0028-forfeiture-of-shares-of-untraceable-shareholders.md)
 
-*Application of Companies Act 1993 and Securities Act 1978*
+*Application of Companies Act 1993*
 
 - [Section 29: Modified application of Companies Act 1993](sections/0029-modified-application-of-companies-act-1993.md)
-- [Section 29A: Modification of application of Securities Act 1978](sections/0029a-modification-of-application-of-securities-act-1978.md)
+- [Section 29A: Modification of application of Securities Act 1978](sections/0029a-modification-of-application-of-securities-act-1978.md) *(repealed)*
 - [Section 30: Rebates to shareholders](sections/0030-rebates-to-shareholders.md)
 - [Section 31: Shares in lieu of rebates](sections/0031-shares-in-lieu-of-rebates.md)
 - [Section 32: Exemption from sections 209 to 209B of Companies Act 1993](sections/0032-exemption-from-sections-209-to-209b-of-companies-act-1993.md)

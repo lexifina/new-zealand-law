@@ -4,8 +4,12 @@
 
 - **(2)** Subject to subsection (1), the transfer of a share held by a company in itself shall not be subject to any provisions in this Act, the Companies Act 1993, or the company's constitution relating to the issue of shares, except to the extent the company's constitution expressly applies those provisions.
 
-- **(3)** A company shall not grant an option to acquire a share it holds in itself or enter into any obligations to transfer such a share where the company has received notice in writing of a takeover offer made under the takeovers code in force under the Takeovers Act 1993 or, in the case of a company that is a party to a listing agreement with a stock exchange, where the exchange makes a public release to the sharemarket that a takeover offer for more than 20% of the company's shares is to be made.
+- **(3)** A company must not grant an option to acquire a share it holds in itself or enter into any obligations to transfer such a share if—
+
+  - **(a)** the company has received notice in writing of a takeover offer made under the Takeovers Code in force under the Takeovers Act 1993; or
+
+  - **(b)** in the case of shares that are quoted on a stock exchange, the stock exchange makes a public release that a takeover offer for more than 20% of the quoted shares is to be made.
 
 ## History
 
-- Section 26(3): amended, on 25 October 2006, by section 30(2) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 26(3): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
