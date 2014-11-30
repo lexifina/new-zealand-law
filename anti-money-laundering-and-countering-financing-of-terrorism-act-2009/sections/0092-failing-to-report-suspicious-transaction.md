@@ -20,4 +20,4 @@ A reporting entity commits an offence if—
 
 ## History
 
-- Section 92(b)(iv): amended, on 12 December 2012, by section 6 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
+- Section 92(b)﻿(iv): amended, on 12 December 2012, by section 6 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).

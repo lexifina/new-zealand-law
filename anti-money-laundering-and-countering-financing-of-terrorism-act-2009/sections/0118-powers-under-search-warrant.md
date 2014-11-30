@@ -32,8 +32,8 @@
 
 ## History
 
-- Section 118(1)(a): repealed, on 30 June 2013, by section 201(6) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 118(1)(b): repealed, on 30 June 2013, by section 201(6) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 118(1)(c): amended, on 30 June 2013, by section 201(7) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 118(1)(e): repealed, on 30 June 2013, by section 201(6) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 118(1)﻿(a): repealed, on 30 June 2013, by section 201(6) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 118(1)﻿(b): repealed, on 30 June 2013, by section 201(6) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 118(1)﻿(c): amended, on 30 June 2013, by section 201(7) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 118(1)﻿(e): repealed, on 30 June 2013, by section 201(6) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 118(3): replaced, on 30 June 2013, by section 201(8) of the Search and Surveillance Act 2012 (2012 No 24).

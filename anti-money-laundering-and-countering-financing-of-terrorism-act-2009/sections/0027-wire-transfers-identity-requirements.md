@@ -18,9 +18,9 @@
 
   - **(d)** any information prescribed by regulations.
 
-- **(2)** However, if the wire transfer is a domestic wire transfer, a reporting entity that is an ordering institution may identify the originator by obtaining the originator's account number or other identifying information that may be prescribed and allows the transaction to be traced back to the originator if the reporting entity that is the ordering institution is able to provide the information specified in subsection (1)(a), (c), and (d) within 3 working days of a request being made by the beneficiary institution.
+- **(2)** However, if the wire transfer is a domestic wire transfer, a reporting entity that is an ordering institution may identify the originator by obtaining the originator's account number or other identifying information that may be prescribed and allows the transaction to be traced back to the originator if the reporting entity that is the ordering institution is able to provide the information specified in subsection (1)﻿(a), (c), and (d) within 3 working days of a request being made by the beneficiary institution.
 
-- **(3)** Regulations may be made under section 154(1)(c) exempting the reporting entity from the obligation to obtain some or all of the information set out in subsection (1) in relation to a specified transfer or transaction.
+- **(3)** Regulations may be made under section 154(1)﻿(c) exempting the reporting entity from the obligation to obtain some or all of the information set out in subsection (1) in relation to a specified transfer or transaction.
 
 - **(4)** The information obtained by the reporting entity (the ordering institution under subsection (1) or (2), as the case may be) must accompany the wire transfer.
 

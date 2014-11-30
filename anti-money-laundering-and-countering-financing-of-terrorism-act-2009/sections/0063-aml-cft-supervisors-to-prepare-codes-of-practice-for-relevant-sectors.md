@@ -16,7 +16,7 @@
 
   - **(c)** indicate the date by which the responsible Minister wishes the code of practice to be provided to him or her:
 
-  - **(d)** include details about the recommendation that the AML/CFT supervisor is required to provide under section 64(1)(a).
+  - **(d)** include details about the recommendation that the AML/CFT supervisor is required to provide under section 64(1)﻿(a).
 
 - **(4)** An AML/CFT supervisor must comply with a direction under subsection (1) as soon as practicable.
 

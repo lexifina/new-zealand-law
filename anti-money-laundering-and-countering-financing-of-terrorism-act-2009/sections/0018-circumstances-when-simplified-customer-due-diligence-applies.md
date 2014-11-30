@@ -10,7 +10,7 @@
 
 - **(2)** The following are customers for the purposes of subsection (1):
 
-  - **(a)** a company that is listed on an exchange registered under Part 2B of the Securities Markets Act 1988:
+  - **(a)** a listed issuer (within the meaning of the Financial Markets Conduct Act 2013) that is the issuer of quoted voting products (within the meaning of that Act):
 
   - **(b)** a government department named in Schedule 1 of the State Sector Act 1988:
 
@@ -32,4 +32,5 @@
 
 ## History
 
-- Section 18(1)(c): amended, on 5 December 2013, by section 6 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+- Section 18(1)﻿(c): amended, on 5 December 2013, by section 6 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+- Section 18(2)﻿(a): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

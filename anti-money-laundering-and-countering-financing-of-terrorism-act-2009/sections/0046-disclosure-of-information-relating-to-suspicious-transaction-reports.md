@@ -32,12 +32,12 @@
 
 - **(5)** A person to whom a function or power has been delegated under section 134 may disclose information to which this section applies only to the AML/CFT supervisor that made the delegation.
 
-- **(6)** A person (**person A**) referred to in subsection (2)(c) to whom disclosure of any information to which that subsection applies has been made must not disclose that information except to another person of the kind referred to in that subsection for the purpose of—
+- **(6)** A person (**person A**) referred to in subsection (2)﻿(c) to whom disclosure of any information to which that subsection applies has been made must not disclose that information except to another person of the kind referred to in that subsection for the purpose of—
 
   - **(a)** the performance of person A's duties; or
 
   - **(b)** obtaining legal advice or representation in relation to the matter.
 
-- **(7)** A person referred to in subsection (2)(d) to whom disclosure of any information to which that subsection applies has been made must not disclose that information except to a person of the kind referred to in that subsection for the purpose of giving legal advice or making representations in relation to the matter.
+- **(7)** A person referred to in subsection (2)﻿(d) to whom disclosure of any information to which that subsection applies has been made must not disclose that information except to a person of the kind referred to in that subsection for the purpose of giving legal advice or making representations in relation to the matter.
 
 - **(8)** Any other person who has information to which this section applies may only disclose that information to the Police for law enforcement purposes.

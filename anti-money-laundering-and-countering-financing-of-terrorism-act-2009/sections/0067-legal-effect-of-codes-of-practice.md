@@ -6,7 +6,7 @@
 
   - **(b)** complying with the obligation by some other equally effective means.
 
-- **(2)** However, a reporting entity may not rely on subsection (1)(b) as a defence to an act or omission on its part unless it has, by notice in writing given before the act or omission occurred, advised the AML/CFT supervisor that it has opted out of compliance with the code of practice and intends to satisfy its obligations by some other equally effective means.
+- **(2)** However, a reporting entity may not rely on subsection (1)﻿(b) as a defence to an act or omission on its part unless it has, by notice in writing given before the act or omission occurred, advised the AML/CFT supervisor that it has opted out of compliance with the code of practice and intends to satisfy its obligations by some other equally effective means.
 
 - **(3)** If a person is charged with an offence in respect of a failure to comply with any provision of this Act, a court must, in determining whether that person has failed to comply with the provision, have regard to any code of practice in force under section 64(6) at the time of the alleged failure relating to matters of the kind to which the provision relates.
 

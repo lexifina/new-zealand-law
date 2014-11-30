@@ -6,7 +6,7 @@
 
   - **(a)** ensure that the business relationship and the transactions relating to that business relationship are consistent with the reporting entity’s knowledge about the customer and the customer’s business and risk profile; and
 
-  - **(b)** identify any grounds for reporting a suspicious transaction under section 40(1)(b).
+  - **(b)** identify any grounds for reporting a suspicious transaction under section 40(1)﻿(b).
 
 - **(3)** When conducting ongoing customer due diligence and undertaking account monitoring, the reporting entity must have regard to—
 

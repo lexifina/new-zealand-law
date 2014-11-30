@@ -130,7 +130,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** a life insurance policy:
 
-  - **(ii)** membership of a superannuation scheme:
+  - **(ii)** membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme:
 
   - **(iii)** the provision, by a reporting entity, of facilities for safe custody, including (without limitation) a safety deposit box:
 
@@ -144,7 +144,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** if that facility is a life insurance policy, means any person who for the time being is the legal holder of that policy; or
 
-- **(c)** if that facility consists of membership of a superannuation scheme, means any person who is a member of the scheme within the meaning of member in section 2(1) of the Superannuation Schemes Act 1989
+- **(c)** if that facility consists of membership of a superannuation scheme, workplace savings scheme, or KiwiSaver scheme, means the product holder of the managed investment product in the scheme (within the meanings of product holder and managed investment product in section 6(1) of the Financial Markets Conduct Act 2013)
 
 **financial institution**—
 
@@ -204,11 +204,13 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** any overseas country's counterpart of any of the entities in paragraphs (a) to (c)
 
-**identity information** means information obtained under sections 15, 19, 23, and 27(1) and (2) and any other information relating to identity prescribed by sections 29(2)(g) and 30(b)
+**identity information** means information obtained under sections 15, 19, 23, and 27(1) and (2) and any other information relating to identity prescribed by sections 29(2)﻿(g) and 30(b)
 
 **individual** means a natural person, other than a deceased natural person
 
 **intermediary institution**, in relation to a wire transfer, is a person that participates in a transfer of funds that takes place through more than 1 institution but is not an ordering institution or a beneficiary institution
+
+**KiwiSaver scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
 **law enforcement purposes** means—
 
@@ -338,6 +340,8 @@ In this Act, unless the context otherwise requires,—
 
 **shell bank** has the meaning set out in section 39(2)
 
+**superannuation scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+
 **suspicious property report** has the same meaning as in section 4(1) of the Terrorism Suppression Act 2002
 
 **suspicious transaction report** means a report made under section 40
@@ -384,9 +388,16 @@ In this Act, unless the context otherwise requires,—
 
   - **(iii)** any other transfer or transaction or class of transfers or transactions declared by regulations not to be a wire transfer for the purposes of this Act.
 
+**workplace savings scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+
 ## History
 
-- Section 5 *designated business group* paragraph (d)(v): amended, on 12 December 2012, by section 4 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
-- Section 5 *financial institution* paragraph (a)(xii): substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5 *designated business group* paragraph (d)﻿(v): amended, on 12 December 2012, by section 4 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
+- Section 5 *facility* paragraph (b)﻿(ii): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *facility holder* paragraph (c): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *financial institution* paragraph (a)﻿(xii): substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 5 *government agency* paragraph (d): replaced, on 5 December 2013, by section 4 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+- Section 5 *KiwiSaver scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *life insurance policy*: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5 *superannuation scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5 *workplace savings scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

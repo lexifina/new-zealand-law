@@ -12,6 +12,6 @@
 
   - **(e)** such other persons as are invited from time to time by the chief executive in accordance with subsection (2).
 
-- **(2)** Any person invited under subsection (1)(e) must be employed in a government agency.
+- **(2)** Any person invited under subsection (1)﻿(e) must be employed in a government agency.
 
 - **(3)** The chair of the AML/CFT co-ordination committee is the chief executive.

@@ -26,12 +26,14 @@
 
   - **(j)** the Reserve Bank of New Zealand Act 1989:
 
-  - **(k)** the Securities Act 1978:
+  - **(k)** the Financial Markets Conduct Act 2013:
 
-  - **(l)** the Securities Markets Act 1988:
+  - **(l)**
 
   - **(m)** the Terrorism Suppression Act 2002.
 
 ## History
 
-- Section 140(2)(da): inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 140(2)﻿(da): inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 140(2)﻿(k): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 140(2)﻿(l): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

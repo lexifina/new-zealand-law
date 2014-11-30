@@ -6,7 +6,7 @@
 
   - **(b)** the AML/CFT supervisor has consulted the persons and organisations that the Minister thinks appropriate, having regard to the subject matter of the proposed code of practice.
 
-- **(2)** In consulting under subsection (1)(b), the AML/CFT supervisor must ensure that—
+- **(2)** In consulting under subsection (1)﻿(b), the AML/CFT supervisor must ensure that—
 
   - **(a)** a copy of the proposed code of practice or a summary of its contents, in hard copy or electronic format, is provided to the persons and organisations being consulted; and
 
@@ -36,4 +36,4 @@
 
 ## History
 
-- Section 64(6)(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 64(6)﻿(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

@@ -44,7 +44,7 @@
 
   - **(c)** made available in printed form for purchase on request by members of the public.
 
-- **(7)** A notification in the *Gazette* for the purpose of subsection (6)(b) does not have to incorporate the exemption.
+- **(7)** A notification in the *Gazette* for the purpose of subsection (6)﻿(b) does not have to incorporate the exemption.
 
 ## History
 

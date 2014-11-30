@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 16(1)(a): amended, on 5 December 2013, by section 5 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+- Section 16(1)﻿(a): amended, on 5 December 2013, by section 5 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).

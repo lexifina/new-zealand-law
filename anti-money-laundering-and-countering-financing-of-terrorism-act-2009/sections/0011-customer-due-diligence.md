@@ -8,7 +8,7 @@
 
   - **(c)** any person acting on behalf of a customer.
 
-- **(2)** For the purposes of subsection (1)(b), a customer who is an individual and who the reporting entity believes on reasonable grounds is not acting on behalf of another person is to be treated as if he or she were also the beneficial owner unless the reporting entity has reasonable grounds to suspect that that customer is not the beneficial owner.
+- **(2)** For the purposes of subsection (1)﻿(b), a customer who is an individual and who the reporting entity believes on reasonable grounds is not acting on behalf of another person is to be treated as if he or she were also the beneficial owner unless the reporting entity has reasonable grounds to suspect that that customer is not the beneficial owner.
 
 - **(3)** The type of customer due diligence that must be conducted by a reporting entity is,—
 

@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 28(1)(a): replaced, on 5 December 2013, by section 8 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+- Section 28(1)﻿(a): replaced, on 5 December 2013, by section 8 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).

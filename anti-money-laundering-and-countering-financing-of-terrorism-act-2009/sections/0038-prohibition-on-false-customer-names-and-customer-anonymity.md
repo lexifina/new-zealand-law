@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 38(2)(a): amended, on 12 December 2012, by section 5 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
+- Section 38(2)﻿(a): amended, on 12 December 2012, by section 5 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).

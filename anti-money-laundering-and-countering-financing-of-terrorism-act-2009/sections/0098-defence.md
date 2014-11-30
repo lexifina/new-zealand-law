@@ -6,7 +6,7 @@
 
   - **(b)** in the circumstances of the particular case, the defendant could not reasonably have been expected to ensure that the defendant complied with that Part.
 
-- **(2)** In determining, for the purposes of subsection (1)(a), whether or not a defendant took all reasonable steps to comply with Part 2, the court must have regard to—
+- **(2)** In determining, for the purposes of subsection (1)﻿(a), whether or not a defendant took all reasonable steps to comply with Part 2, the court must have regard to—
 
   - **(a)** the nature of the reporting entity and the activities in which it engages; and
 

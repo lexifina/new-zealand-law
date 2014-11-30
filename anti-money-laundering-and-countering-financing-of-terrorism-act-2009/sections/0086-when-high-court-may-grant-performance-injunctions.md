@@ -6,9 +6,9 @@
 
   - **(b)** it appears to the court that, if an injunction is not granted, it is likely that the person will refuse or fail to do that act or thing.
 
-- **(2)** Subsection (1)(a) applies whether or not it appears to the court that the person intends to refuse or fail again, or to continue to refuse or fail, to do that act or thing.
+- **(2)** Subsection (1)﻿(a) applies whether or not it appears to the court that the person intends to refuse or fail again, or to continue to refuse or fail, to do that act or thing.
 
-- **(3)** Subsection (1)(b) applies—
+- **(3)** Subsection (1)﻿(b) applies—
 
   - **(a)** whether or not the person has previously refused or failed to do that act or thing; or
 

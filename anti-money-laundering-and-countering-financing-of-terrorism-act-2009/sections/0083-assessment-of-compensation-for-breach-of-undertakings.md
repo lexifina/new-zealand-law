@@ -1,6 +1,6 @@
 # Section 83: Assessment of compensation for breach of undertakings
 
-For the purposes of section 82(2)(c), in determining whether another person (**person A**) has suffered loss or damage as a result of the breach, and in assessing the amount of compensation payable, the court may have regard to the following:
+For the purposes of section 82(2)﻿(c), in determining whether another person (**person A**) has suffered loss or damage as a result of the breach, and in assessing the amount of compensation payable, the court may have regard to the following:
 
 - **(a)** the extent to which any expenses incurred by person A are attributable to dealing with the breach:
 

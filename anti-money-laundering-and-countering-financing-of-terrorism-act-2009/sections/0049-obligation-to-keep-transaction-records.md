@@ -18,7 +18,7 @@
 
     - **(i)** has face-to-face dealings in respect of the transaction with any of the parties to the transaction; and
 
-    - **(ii)** has formed a suspicion (of the kind referred to in section 40(1)(b)) about the transaction:
+    - **(ii)** has formed a suspicion (of the kind referred to in section 40(1)﻿(b)) about the transaction:
 
   - **(g)** any other information prescribed by regulations.
 

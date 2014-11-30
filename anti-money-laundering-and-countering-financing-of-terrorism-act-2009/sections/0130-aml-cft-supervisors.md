@@ -4,9 +4,19 @@
 
   - **(a)** for registered banks, life insurers, and non-bank deposit takers, the Reserve Bank of New Zealand (**Reserve Bank**) is the relevant AML/CFT supervisor:
 
-  - **(b)** for issuers of securities, trustee companies, futures dealers, collective investment schemes, brokers, and financial advisers, the Financial Markets Authority is the relevant AML/CFT supervisor:
+  - **(b)** for persons referred to in subsection (1A) (other than banks, life insurers, and non-bank deposit takers), the Financial Markets Authority is the relevant AML/CFT supervisor:
 
   - **(c)** for casinos, non-deposit-taking lenders, money changers, and other reporting entities that are not covered by paragraph (a) or (b), the Department of Internal Affairs is the relevant AML/CFT supervisor.
+
+- **(1A)** For the purposes of subsection (1)﻿(b), the persons are any of the following:
+
+  - **(a)** persons registered, or required to be registered, under the Financial Service Providers (Registration and Dispute Resolution) Act 2008 by virtue of providing any of the services referred to in—
+
+    - **(i)** section 5(1)﻿(a), (ab), (d), or (i) to (id) of that Act; or
+
+    - **(ii)** section 5(1)﻿(k) of that Act (but only to the extent that it relates to the service of trading in financial products on behalf of other persons):
+
+  - **(b)** statutory supervisors within the meaning of section 5 of the Retirement Villages Act 2003.
 
 - **(2)** If the products or services provided by a particular reporting entity are covered by more than 1 AML/CFT supervisor,—
 
@@ -26,5 +36,6 @@
 
 ## History
 
-- Section 130(1)(a): amended, on 5 December 2013, by section 9 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
-- Section 130(1)(b): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 130(1)﻿(a): amended, on 5 December 2013, by section 9 of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
+- Section 130(1)﻿(b): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 130(1A): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
