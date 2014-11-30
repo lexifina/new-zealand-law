@@ -1,4 +1,4 @@
-# Schedule: Particulars to be included in statement by manager
+# Schedule : Particulars to be included in statement by manager
 
 *Made under s 7(1)*
 
