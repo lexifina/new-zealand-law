@@ -20,3 +20,5 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 ### 4: Amendments incorporated in this reprint
 
 Non-bank Deposit Takers Act 2013 (2013 No 104): section 92(2)
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150

@@ -18,9 +18,9 @@
 
 - [Section 7: Funding Agency not a non-bank deposit taker](sections/0007-funding-agency-not-a-non-bank-deposit-taker.md)
 
-*Application of Securities Act 1978*
+*Application of Financial Markets Conduct Act 2013*
 
-- [Section 8: Securities Act 1978 applies to Funding Agency as if it were local authority](sections/0008-securities-act-1978-applies-to-funding-agency-as-if-it-were-local-auth.md)
+- [Section 8: Financial Markets Conduct Act 2013 applies to Funding Agency as if it were local authority](sections/0008-financial-markets-conduct-act-2013-applies-to-funding-agency-as-if-it.md)
 
 *Application of Local Government Act 2002*
 
