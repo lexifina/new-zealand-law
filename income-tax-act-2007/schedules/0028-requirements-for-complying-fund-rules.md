@@ -6,9 +6,9 @@
 
 - **(1)** The first requirement is that the rules are the same, though modified as necessary, as the rules for KiwiSaver schemes set out in—
 
-  - **(a)** sections 101G and 196 of the KiwiSaver Act 2006; and
+  - **(a)** sections 101G and 127 of the KiwiSaver Act 2006; and
 
-  - **(b)** schedule 1, clauses 2, 4(1) to (4), 7, 9, and 17 of that Act.
+  - **(b)** schedule 1, clauses 2, 4(1) to (4), 4(6), 7, 9, and 17 of that Act.
 
 ### Withdrawals
 
@@ -73,6 +73,8 @@
 ### Continuation as member
 
 - **(9)** The eighth requirement is that the rules commit an employee to continue to be a member unless otherwise provided by clauses 1 to 8.
+
+> Schedule 28: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Schedule 28: amended, on 1 April 2013 (applying for the payments of salary or wages for pay periods beginning on or after that date), by section 166(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 

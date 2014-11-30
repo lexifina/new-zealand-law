@@ -878,7 +878,7 @@ Canterbury earthquake relief) for the purposes of that section
 
 - **(b)** do not detract from those requirements
 
-**complying superannuation fund** means a superannuation fund that is approved as a complying superannuation fund under section 35 of the Superannuation Schemes Act 1989
+**complying superannuation fund** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
 **complying trust** is defined in section HC 10 (Complying trusts)
 
@@ -1267,7 +1267,7 @@ GST) the sum of the following amounts, as applicable:
 
 **deferred military pay** is defined in section CW 24(2) (Deferred military pay for active service) for the purposes of that section
 
-**defined benefit fund** means a superannuation scheme, registered under the Superannuation Schemes Act 1989, that must comply with section 15(1)(a) of that Act
+**defined benefit fund** means a superannuation scheme or workplace savings scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) that operates on the principle of unallocated funding
 
 **dependent child**, for a child and a person,—
 
@@ -3126,7 +3126,7 @@ Canterbury earthquake relief) for the purposes of that section
 
 **KiwiSaver contributions** means a contribution required to be deducted under Part 3, subpart 1 of the KiwiSaver Act 2006
 
-**KiwiSaver scheme** means a KiwiSaver scheme, as defined in section 4 of the KiwiSaver Act 2006
+**KiwiSaver scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
 **Kyoto unit**
 
@@ -5057,7 +5057,7 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **public unit trust** means—
 
-- **(a)** a unit trust that offers securities to the public under the Securities Act 1978 and that has 100 or more unit holders, treating all associated persons as 1 person, who are—
+- **(a)** a unit trust in respect of which regulated offers are made under the Financial Markets Conduct Act 2013 and that has 100 or more unit holders, treating all associated persons as 1 person, who are—
 
   - **(i)** unit trust managers who hold units in the ordinary course of their activities in relation to the unit trust; or
 
@@ -5077,9 +5077,9 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
   - **(v)** a unit trust manager, trustee, or person nominated by the manager or the trustee who holds units in the ordinary course of management activities in relation to the unit trust:
 
-  - **(vi)** a person with an interest of 25% or less in the unit trust, treating all associated persons as 1 person, if the unit trust offers securities to the public under the Securities Act 1978:
+  - **(vi)** a person with an interest of 25% or less in the unit trust, treating all associated persons as 1 person, if regulated offers in respect of the unit trust are made under the Financial Markets Conduct Act 2013:
 
-  - **(vii)** a person with an interest of 25% or more in the unit trust, treating all associated persons as 1 person, if their interest is 25% or more because of unusual or temporary circumstances, such as the recent establishment or forthcoming termination of the unit trust, and if the unit trust would meet the requirements of any of paragraphs (a), (c), (d), and (e), and if the unit trust offers securities to the public under the Securities Act 1978; or
+  - **(vii)** a person with an interest of 25% or more in the unit trust, treating all associated persons as 1 person, if their interest is 25% or more because of unusual or temporary circumstances, such as the recent establishment or forthcoming termination of the unit trust, and if the unit trust would meet the requirements of any of paragraphs (a), (c), (d), and (e), and if regulated offers in respect of the unit trust are made under the Financial Markets Conduct Act 2013; or
 
 - **(c)** a unit trust that has less than 100 unit holders if it could reasonably be regarded as a widely-held investment vehicle for direct investment by members of the public despite its number of unit holders or investors; or
 
@@ -5273,17 +5273,7 @@ Canterbury earthquake relief) for the purposes of that section
 
 - **(bb)** in the definition of **look-through company**, means a person connected with another person by any of the means described in paragraph (a)(i) to (iv):
 
-- **(c)** for the purposes of the definition of **relative** in section 2 of the Securities Act 1978, means a person connected with another person by—
-
-  - **(i)** being within the fourth degree of blood relationship to the other:
-
-  - **(ii)** being in a marriage, civil union, or de facto relationship with the other:
-
-  - **(iii)** being in a marriage, civil union, or de facto relationship with a person who is within the fourth degree of blood relationship to the other:
-
-  - **(iv)** being adopted as a child of the other or as a child of a person who is within the third degree of relationship to the other:
-
-  - **(v)** being the trustee of a trust under which a relative of the other person has benefited or is eligible to benefit
+- **(c)**
 
 **relevant balance date** is defined in section GB 45 (Arrangements involving money not at risk) for the purposes of that section
 
@@ -6070,11 +6060,11 @@ PIE investments and retirement scheme contributions)
 
 - **(b)** does not include a benefit that may pass from the scheme to a person under the terms of the scheme
 
-**superannuation fund**—
+**superannuation fund** means—
 
-- **(a)** means a superannuation scheme registered under the Superannuation Schemes Act 1989 or a KiwiSaver scheme that is registered under the KiwiSaver Act 2006; and
+- **(a)** a retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013); and
 
-- **(b)** for a superannuation fund that is a trust, means the trustees of the fund
+- **(b)** for a retirement scheme that is a trust, the trustees of the retirement scheme
 
 **superannuation policy** is defined in section DZ 2(3) (Life insurers acquiring property before 1 April 1988) for the purposes of that section and section EZ 1 (Life insurers acquiring property before 1 April 1988)
 
@@ -6788,7 +6778,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *compensation*: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by section 7(3) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 *complying fund calculation period*: repealed, on 1 April 2009, by section 56(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *complying fund rules*: replaced, on 1 April 2012, by section 13(2) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
-- Section YA 1 *complying superannuation fund*: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section YA 1 *complying superannuation fund*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 *compulsory employer contribution*: inserted, on 1 April 2008, by section 135(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 *consideration* paragraph (aa): inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(28) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *consideration* paragraph (b)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 132(11) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -6829,6 +6819,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *deductible output tax*: inserted, on 1 April 2011, by section 132(9) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *deductible output tax* paragraph (a)(iii): amended (with effect on 1 April 2011), on 2 November 2012, by section 154(6) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *deductible output tax* paragraph (a)(iv): inserted (with effect on 1 April 2011), on 2 November 2012, by section 154(6) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 *defined benefit fund*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 *dependent child*: substituted, on 24 August 2010 (applying for the 2008–09 and later income years), by section 7(1) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
 - Section YA 1 *derivative instrument*: substituted (with effect on 30 June 2009), on 6 October 2009, by section 557(41) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *derived from New Zealand*: repealed, on 21 December 2010, by section 132(10) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -7049,6 +7040,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *jurisdictional income ratio*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(104) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *jurisdictional income ratio*: amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 130(8) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *KiwiSaver calculation period*: repealed, on 1 April 2009, by section 56(3) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section YA 1 *KiwiSaver scheme*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 *Kyoto unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 557(105) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *land investment company*: substituted (with effect on 1 April 2010), on 21 December 2010, (applying for the 2010–11 and later income years) by section 132(22) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *land investment company* paragraph (c): amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 130(9) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -7338,6 +7330,9 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *public authority* paragraph (b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *public authority* paragraph (d): amended, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 *public authority* paragraph (e): inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section YA 1 *public unit trust* paragraph (a): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section YA 1 *public unit trust* paragraph (b)(vi): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section YA 1 *public unit trust* paragraph (b)(vii): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 *qualifying electoral candidate*: inserted, on 16 December 2013, by section 66 of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section YA 1 *qualifying event*: repealed, on 6 October 2009, by section 557(173) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *quarterly FDR hedging ratio*: inserted, on 17 July 2013, by section 98(34) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -7369,7 +7364,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *relative* paragraph (a): amended, on 1 April 2010, by section 118(23)(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *relative* paragraph (b): amended, on 1 April 2010, by section 118(23)(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *relative* paragraph (bb): inserted, on 2 November 2012 (applying for income years beginning on or after the date on which the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 receives the Royal assent), by section 154(35) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section YA 1 *relative* paragraph (c): added, on 1 April 2010, by section 118(23)(c) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *relative* paragraph (c): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 *replacement ETS unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 557(181) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *replacement forest land emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 557(181) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *replacement forest land emissions unit* paragraph (a): substituted (with effect on 1 January 2009), on 7 September 2010, by section 117(22)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -7450,6 +7445,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *subsidy claim form* paragraph (b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *subsidy claim form* paragraph (f): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *substituting debenture*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(204) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *superannuation fund*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 *superannuation scheme* paragraph (a)(ii): repealed, on 1 April 2008, by section 135(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 *superannuation scheme* paragraph (a)(iv): amended, on 2 November 2012, by section 154(38) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *superannuation scheme* paragraph (a)(v): amended, on 1 April 2014, by section 127(53) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

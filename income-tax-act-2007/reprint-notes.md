@@ -39,6 +39,8 @@ Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91)
 
 Income Tax (Minimum Family Tax Credit) Order 2013 (SR 2013/438): clause 3
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52):
 Part 1, section 172
 

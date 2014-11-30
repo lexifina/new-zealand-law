@@ -28,7 +28,7 @@
 
     - **(iii)** to buy a home if the person does not own one:
 
-    - **(iv)** that the person would be permitted to make if the scheme were a KiwiSaver scheme under the KiwiSaver Act 2006:
+    - **(iv)** that the person would be permitted to make if the scheme were a KiwiSaver scheme:
 
     - **(v)** in circumstances set out in the distribution rules that have been approved under subsection (1)(c)(i):
 
@@ -40,3 +40,4 @@
 
 - Section RH 3: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RH 3(2)(b)(i): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section RH 3(2)(b)(iv): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

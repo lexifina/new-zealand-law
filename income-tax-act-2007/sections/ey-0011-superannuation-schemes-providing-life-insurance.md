@@ -10,7 +10,7 @@
 
 ### Fund must be registered
 
-- **(3)** At all times in the income year, the fund must be registered under the Superannuation Schemes Act 1989.
+- **(3)** At all times in the income year, the fund must be registered as a superannuation scheme or a workplace savings scheme on the register of managed investment schemes (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
 ### Trustee cannot be a life insurance company
 
@@ -68,9 +68,11 @@
 
   - **(b)** the fund ceases to comply with the subsections for an income year.
 
-### Objection under Superannuation Schemes Act
+### Objection against FMA decision
 
-- **(13)** A person dissatisfied with the FMA's decision may appeal against the decision under section 23 of the Superannuation Schemes Act 1989 and has no right of objection under the Tax Administration Act 1994.
+- **(13)** A person dissatisfied with the FMA's decision may appeal against the decision to the High Court and has no right of objection under the Tax Administration Act 1994.
+
+- **(13A)** A decision against which an appeal is lodged under subsection (13) continues in force unless the High Court orders otherwise.
 
 ### Meaning of related by employment
 
@@ -84,7 +86,7 @@
 
 ## History
 
-- Section EY 11(3): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(3): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section EY 11(5) heading: substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 57(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 11(5): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 57(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 11(7) heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 188(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -96,5 +98,7 @@
 - Section EY 11(11): amended (with effect on 1 April 2008), on 6 October 2009, by section 188(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(12) heading: amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section EY 11(12): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section EY 11(13): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(13) heading: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section EY 11(13): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section EY 11(13A): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section EY 11 list of defined terms *superannuation contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 188(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
