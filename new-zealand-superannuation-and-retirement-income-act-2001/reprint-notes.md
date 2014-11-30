@@ -25,9 +25,11 @@ Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): sect
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Crown Entities Amendment Act 2013 (2013 No 51): sections 42, 72
 
-Public Finance Amendment Act 2013 (2013 No 50): section 57
+Public Finance Amendment Act 2013 (2013 No 50): section 57
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): section 97
 
@@ -40,7 +42,7 @@ New Zealand Superannuation and Retirement Income Amendment Act 2012
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): section 209
 
-Financial Reporting Amendment Act 2011 (2011 No 22): section 12
+Financial Reporting Amendment Act 2011 (2011 No 22): section 12
 
 New Zealand Superannuation and Retirement Income Amendment Act (No 2) 2010
 
