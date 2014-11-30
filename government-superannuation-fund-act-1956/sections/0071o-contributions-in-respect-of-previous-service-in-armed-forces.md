@@ -19,4 +19,4 @@
 - Section 71O(1): amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).
 - Section 71O(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 71O(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 71O(4)(a): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 71O(4)﻿(a): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

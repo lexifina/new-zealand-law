@@ -10,7 +10,7 @@
 
 - **(3)** Every decision of the Authority under this section shall be final and conclusive.
 
-- **(4)** Where an election is made under this section the Authority may direct that arrears of contributions in respect of any period during which the concession or benefit has been enjoyed by the contributor (whether before or after the commencement of this Act), shall be paid by him, together with compound interest thereon computed with yearly rests at such rate as the Authority determines, within such time and in such manner as the Authority may in any case allow.
+- **(4)** Where an election is made under this section, the Authority may direct that arrears of contributions in respect of any period during which the concession or benefit has been enjoyed by the contributor (whether before or after the commencement of this Act) shall be paid by him, together with compound interest thereon computed with yearly rests at such rate as the Authority determines, within such time and in such manner as the Authority may in any case allow.
 
 - **(5)** So long as any person who makes an election under this section continues to be a contributor to the Fund and to enjoy the concession or benefit he shall not be permitted to discontinue his contributions in respect of the concession or benefit.
 

@@ -12,12 +12,12 @@
 
   - **(c)** the Fund can control directly or indirectly the composition of the board of the entity within the meaning of sections 7 and 8 of the Companies Act 1993 (which, for the purposes of this paragraph, are to be read with all necessary modifications).
 
-- **(4)** This section limits section 15B(5)(b), but does not limit section 15B(5)(a) or (c).
+- **(4)** This section limits section 15B(5)﻿(b), but does not limit section 15B(5)﻿(a) or (c).
 
 - **(5)** In this section, **Fund** means the Authority acting in respect of the Fund.
 
 ## History
 
 - Section 15K: inserted, on 2 October 2001, by section 7(1) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 15K(3)(b): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 15K(3)(b): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 15K(3)﻿(b): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 15K(3)﻿(b): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).

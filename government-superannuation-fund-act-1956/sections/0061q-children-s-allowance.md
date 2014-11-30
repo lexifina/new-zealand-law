@@ -32,7 +32,7 @@
 
 - Section 61Q: inserted, on 29 March 1985, by section 13 of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 61Q(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 61Q(2)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 61Q(2)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61Q(5): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 61Q(5): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61Q(6): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

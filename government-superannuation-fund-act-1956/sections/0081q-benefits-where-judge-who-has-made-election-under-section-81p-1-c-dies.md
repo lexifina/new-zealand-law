@@ -1,6 +1,6 @@
-# Section 81Q: Benefits where Judge who has made election under section 81P(1)(c) dies before becoming entitled to retiring allowance
+# Section 81Q: Benefits where Judge who has made election under section 81P(1)﻿(c) dies before becoming entitled to retiring allowance
 
-Where a Judge who has made an election under section 81P(1)(c) dies before becoming entitled to a retiring allowance, either because he or she has not made the further election provided for in that paragraph or because he or she dies before a date specified in such an election,—
+Where a Judge who has made an election under section 81P(1)﻿(c) dies before becoming entitled to a retiring allowance, either because he or she has not made the further election provided for in that paragraph or because he or she dies before a date specified in such an election,—
 
 - **(a)** if the Judge leaves a spouse or partner, sections 81L and 81O shall not apply, and there shall be paid to the spouse or partner, at the election of the spouse or partner,—
 

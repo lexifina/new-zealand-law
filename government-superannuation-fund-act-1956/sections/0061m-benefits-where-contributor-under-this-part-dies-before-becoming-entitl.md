@@ -6,7 +6,7 @@
 
     - **(i)** 1 year's salary of the contributor calculated at the rate of salary payable to the contributor when the contributor was last a contributor to the Fund; or
 
-    - **(ii)** a refund of the contributor's contributions to the Fund including interest, as if the contributor had ceased Government service on the date of the contributor's death and made an election under section 61S(1)(a)—
+    - **(ii)** a refund of the contributor's contributions to the Fund including interest, as if the contributor had ceased Government service on the date of the contributor's death and made an election under section 61S(1)﻿(a)—
 
     whichever is the greater, and the spouse or partner shall have no further claim against the Fund; or
 
@@ -25,8 +25,8 @@
 - Section 61M: inserted, on 29 March 1985, by section 13 of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 61M heading: amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 61M(1): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 61M(1)(a): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 61M(1)(b): replaced, on 1 April 1988, by section 8 of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 61M(1)﻿(a): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 61M(1)﻿(b): replaced, on 1 April 1988, by section 8 of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 61M(2): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 61M(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61M(3): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).

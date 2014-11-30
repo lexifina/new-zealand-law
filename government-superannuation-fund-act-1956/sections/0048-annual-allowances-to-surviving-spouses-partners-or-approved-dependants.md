@@ -64,14 +64,14 @@
 - Section 48(3): amended, on 26 April 2005, by section 7(4) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 48(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 48(3) proviso: amended, on 26 April 2005, by section 7(4) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 48(4)(b): amended, on 26 April 2005, by section 7(5) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 48(4)(c): amended, on 26 April 2005, by section 7(5) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(4)﻿(b): amended, on 26 April 2005, by section 7(5) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(4)﻿(c): amended, on 26 April 2005, by section 7(5) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 48(5): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 48(6): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 48(7): amended, on 26 April 2005, by section 7(6) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 48(8): amended, on 26 April 2005, by section 7(6) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 48(9)(a): amended, on 26 April 2005, by section 7(6) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 48(9)(c): amended, on 26 April 2005, by section 7(6) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(9)﻿(a): amended, on 26 April 2005, by section 7(6) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(9)﻿(c): amended, on 26 April 2005, by section 7(6) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 48(10): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 48(11) proviso: repealed, on 26 April 2005, by section 7(7) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 48(11A): inserted, on 26 April 2005, by section 7(8) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).

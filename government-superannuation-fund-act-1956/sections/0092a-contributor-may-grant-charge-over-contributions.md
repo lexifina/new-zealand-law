@@ -26,9 +26,9 @@
 
 - Section 92A: inserted, on 29 March 1985, by section 18(1) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 92A(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 92A(3)(b): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 92A(3)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 92A(3)(c): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 92A(3)(d): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 92A(3)﻿(b): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 92A(3)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 92A(3)﻿(c): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 92A(3)﻿(d): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 92A(6): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 92A(7): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

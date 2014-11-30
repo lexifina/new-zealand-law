@@ -4,5 +4,5 @@ The Minister shall ensure that the Appeals Board is provided with such secretari
 
 ## History
 
-- Schedule 3 clause 5 heading: amended, on 2 October 2001, by section 4(3)(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Schedule 3 clause 5: amended, on 2 October 2001, by section 4(3)(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 3 clause 5 heading: amended, on 2 October 2001, by section 4(3)﻿(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 3 clause 5: amended, on 2 October 2001, by section 4(3)﻿(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

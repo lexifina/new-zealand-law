@@ -52,9 +52,9 @@
 - Section 88T(2A): inserted, on 1 April 1990, by section 28 of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
 - Section 88T(2B): inserted, on 1 April 1990, by section 28 of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
 - Section 88T(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 88T(3)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 88T(3)(c): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 88T(3)(d): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 88T(3)(e): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 88T(3)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 88T(3)﻿(c): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 88T(3)﻿(d): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 88T(3)﻿(e): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 88T(5): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 88T(6): repealed, on 1 April 1988, by section 18(2) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).

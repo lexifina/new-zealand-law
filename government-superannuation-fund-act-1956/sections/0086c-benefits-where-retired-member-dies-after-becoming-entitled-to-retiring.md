@@ -32,11 +32,11 @@
 - Section 86C heading: amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 86C(1): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 86C(2): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 86C(2)(b)(i): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 86C(2)(b)(ii): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 86C(2)(b)(iii): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 86C(2)(b)(iv): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 86C(2)(b)(v): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 86C(2)﻿(b)﻿(i): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 86C(2)﻿(b)﻿(ii): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 86C(2)﻿(b)﻿(iii): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 86C(2)﻿(b)﻿(iv): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 86C(2)﻿(b)﻿(v): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 86C(3): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 86C(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 86C(4): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).

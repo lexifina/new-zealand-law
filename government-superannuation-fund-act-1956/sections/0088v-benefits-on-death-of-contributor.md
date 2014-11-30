@@ -4,7 +4,7 @@ Sections 61M, 61N, 61O, and 61Q shall apply in respect of contributors under thi
 
 - **(a)** the references in those sections to Government service included the prisons service:
 
-- **(b)** the reference in section 61N(1)(b) to section 61T(2) were a reference to section 88Z.
+- **(b)** the reference in section 61N(1)﻿(b) to section 61T(2) were a reference to section 88Z.
 
 ## History
 

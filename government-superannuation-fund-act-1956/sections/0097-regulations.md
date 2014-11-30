@@ -4,7 +4,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - **(a)**
 
-- **(b)** prescribing, for the purposes of all or any of sections 28(1)(b), 61R(1)(b), 71JA, 81OA, 86FA, and 88HA,—
+- **(b)** prescribing, for the purposes of all or any of sections 28(1)﻿(b), 61R(1)﻿(b), 71JA, 81OA, 86FA, and 88HA,—
 
   - **(i)** terms and conditions in relation to any election under any of those sections:
 

@@ -2,7 +2,7 @@
 
 - **(1)** Subject to the provisions of this section, for the purpose of computing the length of contributory service of any employee of the Cook Islands Public Service or the Niue Public Service or the Tokelau Public Service or of the Samoan Public Service, every complete continuous year of service in any of those Services shall be computed as 1 year and a half.
 
-- **(2)** The foregoing provisions of this section shall not apply with respect to any period served by any such employee on or after 1 April 1931, unless after his having served for not less than 9 years in the Cook Islands Public Service or the Niue Public Service or the Tokelau Public Service or the Samoan Public Service, or partly is one of those Services and partly in 1 or more of the other Services, the Authority directs that this section shall so apply.
+- **(2)** The foregoing provisions of this section shall not apply with respect to any period served by any such employee on or after 1 April 1931, unless after his having served for not less than 9 years in the Cook Islands Public Service or the Niue Public Service or the Tokelau Public Service or the Samoan Public Service, or partly in one of those Services and partly in 1 or more of the other Services, the Authority directs that this section shall so apply.
 
 - **(2A)** The foregoing provisions of this section shall not apply to any period served by any contributor as an employee of either the Cook Islands Public Service or the Niue Public Service or the Tokelau Public Service or the Samoan Public Service after 31 March 1960:
 
@@ -22,28 +22,28 @@
 ## History
 
 - Section 51(1): amended, on 9 December 1976, pursuant to section 3(8) of the Tokelau Amendment Act 1976 (1976 No 122).
-- Section 51(1): amended, on 1 January 1969, by section 16(1)(c) of the Tokelau Amendment Act 1967 (1967 No 38).
-- Section 51(1): amended, on 1 January 1967, by section 733(4)(d) of the Niue Act 1966 (1966 No 38).
-- Section 51(1): amended, on 1 January 1967, by section 733(4)(e) of the Niue Act 1966 (1966 No 38).
+- Section 51(1): amended, on 1 January 1969, by section 16(1)﻿(c) of the Tokelau Amendment Act 1967 (1967 No 38).
+- Section 51(1): amended, on 1 January 1967, by section 733(4)﻿(d) of the Niue Act 1966 (1966 No 38).
+- Section 51(1): amended, on 1 January 1967, by section 733(4)﻿(e) of the Niue Act 1966 (1966 No 38).
 - Section 51(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 51(2): amended, on 9 December 1976, pursuant to section 3(8) of the Tokelau Amendment Act 1976 (1976 No 122).
-- Section 51(2): amended, on 1 January 1969, by section 16(1)(c) of the Tokelau Amendment Act 1967 (1967 No 38).
-- Section 51(2): amended, on 1 January 1969, by section 16(1)(d) of the Tokelau Amendment Act 1967 (1967 No 38).
-- Section 51(2): amended, on 1 January 1967, by section 733(4)(d) of the Niue Act 1966 (1966 No 38).
+- Section 51(2): amended, on 1 January 1969, by section 16(1)﻿(c) of the Tokelau Amendment Act 1967 (1967 No 38).
+- Section 51(2): amended, on 1 January 1969, by section 16(1)﻿(d) of the Tokelau Amendment Act 1967 (1967 No 38).
+- Section 51(2): amended, on 1 January 1967, by section 733(4)﻿(d) of the Niue Act 1966 (1966 No 38).
 - Section 51(2): amended, on 4 October 1957, by section 4 of the Government Superannuation Fund Amendment Act 1957 (1957 No 16).
 - Section 51(2A): inserted, on 22 October 1959, by section 15 of the Government Superannuation Fund Amendment Act 1959 (1959 No 85).
 - Section 51(2A): amended, on 9 December 1976, pursuant to section 3(8) of the Tokelau Amendment Act 1976 (1976 No 122).
-- Section 51(2A): amended, on 1 January 1969, by section 16(1)(c) of the Tokelau Amendment Act 1967 (1967 No 38).
-- Section 51(2A): amended, on 1 January 1967, by section 733(4)(d) of the Niue Act 1966 (1966 No 38).
-- Section 51(2A): amended, on 1 January 1967, by section 733(4)(g) of the Niue Act 1966 (1966 No 38).
+- Section 51(2A): amended, on 1 January 1969, by section 16(1)﻿(c) of the Tokelau Amendment Act 1967 (1967 No 38).
+- Section 51(2A): amended, on 1 January 1967, by section 733(4)﻿(d) of the Niue Act 1966 (1966 No 38).
+- Section 51(2A): amended, on 1 January 1967, by section 733(4)﻿(g) of the Niue Act 1966 (1966 No 38).
 - Section 51(2B): inserted, on 22 October 1959, by section 15 of the Government Superannuation Fund Amendment Act 1959 (1959 No 85).
 - Section 51(2B): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 51(2B): amended, on 9 December 1976, pursuant to section 3(8) of the Tokelau Amendment Act 1976 (1976 No 122).
-- Section 51(2B): amended, on 1 January 1969, by section 16(1)(c) of the Tokelau Amendment Act 1967 (1967 No 38).
-- Section 51(2B): amended, on 1 January 1967, by section 733(4)(d) of the Niue Act 1966 (1966 No 38).
+- Section 51(2B): amended, on 1 January 1969, by section 16(1)﻿(c) of the Tokelau Amendment Act 1967 (1967 No 38).
+- Section 51(2B): amended, on 1 January 1967, by section 733(4)﻿(d) of the Niue Act 1966 (1966 No 38).
 - Section 51(3): amended, on 29 March 1985, by section 22(1) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 51(3): amended, on 9 December 1976, pursuant to section 3(8) of the Tokelau Amendment Act 1976 (1976 No 122).
-- Section 51(3): amended, on 1 January 1969, by section 16(1)(c) of the Tokelau Amendment Act 1967 (1967 No 38).
-- Section 51(3): amended, on 1 January 1967, by section 733(4)(d) of the Niue Act 1966 (1966 No 38).
-- Section 51(3): amended, on 14 December 1962, by section 12(3)(b) of the Government Superannuation Fund Amendment Act 1962 (1962 No 130).
+- Section 51(3): amended, on 1 January 1969, by section 16(1)﻿(c) of the Tokelau Amendment Act 1967 (1967 No 38).
+- Section 51(3): amended, on 1 January 1967, by section 733(4)﻿(d) of the Niue Act 1966 (1966 No 38).
+- Section 51(3): amended, on 14 December 1962, by section 12(3)﻿(b) of the Government Superannuation Fund Amendment Act 1962 (1962 No 130).
 - Section 51(4): inserted, on 1 December 1961, by section 6(2) of the Government Superannuation Fund Amendment Act 1961 (1961 No 111).

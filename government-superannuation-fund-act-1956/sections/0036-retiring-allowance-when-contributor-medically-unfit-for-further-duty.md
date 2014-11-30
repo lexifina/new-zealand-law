@@ -27,10 +27,10 @@
 - Section 36(1): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 36(2): replaced, on 22 October 1959, by section 10(1) of the Government Superannuation Fund Amendment Act 1959 (1959 No 85).
 - Section 36(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 36(2)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 36(2)(c): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 36(2)(d): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 36(2)(e): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 36(2)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 36(2)﻿(c): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 36(2)﻿(d): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 36(2)﻿(e): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 36(2A): inserted, on 22 October 1959, by section 10(1) of the Government Superannuation Fund Amendment Act 1959 (1959 No 85).
 - Section 36(2A): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 36(3): replaced, on 14 December 1962, by section 9 of the Government Superannuation Fund Amendment Act 1962 (1962 No 130).

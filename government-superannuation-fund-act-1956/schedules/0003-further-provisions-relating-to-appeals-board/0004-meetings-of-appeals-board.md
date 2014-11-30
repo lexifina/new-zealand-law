@@ -15,10 +15,10 @@
 
 ## History
 
-- Schedule 3 clause 4 heading: amended, on 2 October 2001, by section 4(3)(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Schedule 3 clause 4(1): amended, on 2 October 2001, by section 4(3)(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Schedule 3 clause 4(2): amended, on 2 October 2001, by section 4(3)(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Schedule 3 clause 4(3): amended, on 2 October 2001, by section 4(3)(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Schedule 3 clause 4(4): amended, on 2 October 2001, by section 4(3)(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Schedule 3 clause 4(5): amended, on 2 October 2001, by section 4(3)(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Schedule 3 clause 4(6): amended, on 2 October 2001, by section 4(3)(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 3 clause 4 heading: amended, on 2 October 2001, by section 4(3)﻿(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 3 clause 4(1): amended, on 2 October 2001, by section 4(3)﻿(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 3 clause 4(2): amended, on 2 October 2001, by section 4(3)﻿(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 3 clause 4(3): amended, on 2 October 2001, by section 4(3)﻿(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 3 clause 4(4): amended, on 2 October 2001, by section 4(3)﻿(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 3 clause 4(5): amended, on 2 October 2001, by section 4(3)﻿(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 3 clause 4(6): amended, on 2 October 2001, by section 4(3)﻿(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

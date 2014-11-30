@@ -2,7 +2,7 @@
 
 - **(1)** Every person who is or becomes a permanent member of the regular forces or a regular serviceman and is not a contributor to the Government Superannuation Fund shall become a contributor to that Fund on and after 1 April 1975 or the date of his becoming a permanent member or regular serviceman, whichever is the later:
 
-  provided also that any person to whom this subsection applies, being a person whose age at the date of enlistment was not less than 35 years and who is not a contributor to the Government Superannuation Fund, may, with the consent of the Chief of Defence Force, elect in accordance with subsection (1A) not to become a contributor to that Fund.
+  provided that any person to whom this subsection applies, being a person whose age at the date of enlistment was not less than 35 years and who is not a contributor to the Government Superannuation Fund, may, with the consent of the Chief of Defence Force, elect in accordance with subsection (1A) not to become a contributor to that Fund.
 
 - **(1A)** Every such election shall be made within 6 months after the person concerned has become a permanent member of the regular forces or a regular serviceman, or within 6 months after the commencement of this subsection, whichever is the later:
 

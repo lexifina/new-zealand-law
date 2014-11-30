@@ -26,5 +26,5 @@
 
 - Section 71E: inserted, on 25 December 1986, by section 15(1) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 - Section 71E(1): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 71E(2)(a): repealed, on 1 April 1991, by section 80 of the National Provident Fund Restructuring Act 1990 (1990 No 126).
+- Section 71E(2)﻿(a): repealed, on 1 April 1991, by section 80 of the National Provident Fund Restructuring Act 1990 (1990 No 126).
 - Section 71E(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

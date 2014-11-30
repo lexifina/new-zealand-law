@@ -103,7 +103,7 @@
 - [Section 19E: Discretionary powers of Authority](sections/0019e-discretionary-powers-of-authority.md)
 - [Section 19F: Statement of policies and exercise of discretionary powers](sections/0019f-statement-of-policies-and-exercise-of-discretionary-powers.md)
 - [Section 19G: Delegation of Superintendent's functions or powers](sections/0019g-delegation-of-superintendent-s-functions-or-powers.md) *(repealed)*
-- [Section 19H: Application of Superannuation Schemes Act 1989](sections/0019h-application-of-superannuation-schemes-act-1989.md)
+- [Section 19H: Application of Part 4 of Financial Markets Conduct Act 2013](sections/0019h-application-of-part-4-of-financial-markets-conduct-act-2013.md)
 - [Section 19I: Rights to information](sections/0019i-rights-to-information.md)
 
 ### Part 2: Government service superannuation
@@ -421,10 +421,10 @@
 *Benefits on ceasing service*
 
 - [Section 81P: Rights and benefits where Judge ceases judicial service](sections/0081p-rights-and-benefits-where-judge-ceases-judicial-service.md)
-- [Section 81Q: Benefits where Judge who has made election under section 81P(1)(c) dies before becoming entitled to retiring allowance](sections/0081q-benefits-where-judge-who-has-made-election-under-section-81p-1-c-dies.md)
+- [Section 81Q: Benefits where Judge who has made election under section 81P(1)﻿(c) dies before becoming entitled to retiring allowance](sections/0081q-benefits-where-judge-who-has-made-election-under-section-81p-1-c-dies.md)
 - [Section 81R: Benefits where Judge dies before making election under section 81P(1)](sections/0081r-benefits-where-judge-dies-before-making-election-under-section-81p-1.md)
 - [Section 81S: Calculation of transfer value](sections/0081s-calculation-of-transfer-value.md)
-- [Section 81T: Calculation of retiring allowance payable to Judge who has made election under section 81P(1)(c)](sections/0081t-calculation-of-retiring-allowance-payable-to-judge-who-has-made-electi.md)
+- [Section 81T: Calculation of retiring allowance payable to Judge who has made election under section 81P(1)﻿(c)](sections/0081t-calculation-of-retiring-allowance-payable-to-judge-who-has-made-electi.md)
 - [Section 81U: Determination of amount of refund](sections/0081u-determination-of-amount-of-refund.md)
 - [Section 81UA: Election by Solicitor-General to continue to contribute to Judges Superannuation Account after retirement from office](sections/0081ua-election-by-solicitor-general-to-continue-to-contribute-to-judges-supe.md)
 

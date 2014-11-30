@@ -1,6 +1,6 @@
-# Section 81T: Calculation of retiring allowance payable to Judge who has made election under section 81P(1)(c)
+# Section 81T: Calculation of retiring allowance payable to Judge who has made election under section 81P(1)﻿(c)
 
-For the purposes of determining the retiring allowance payable to a person who has made an election under section 81P(1)(c) to receive a retiring allowance, the retiring allowance shall be calculated under section 81I, except that—
+For the purposes of determining the retiring allowance payable to a person who has made an election under section 81P(1)﻿(c) to receive a retiring allowance, the retiring allowance shall be calculated under section 81I, except that—
 
 - **(a)** the Judge's salary at the date of retirement or resignation shall be determined as the salary at the date on which the judicial service ceased, increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter that immediately precedes the date upon which the retiring allowance is first to be paid exceeds the index number for the quarter immediately following the date on which the judicial service ceased:
 

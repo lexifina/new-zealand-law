@@ -23,13 +23,13 @@
 - Section 52B(1): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 52B(1): amended, on 1 January 1962, by section 59(1) of the Universities Act 1961 (1961 No 54).
 - Section 52B(1): amended, on 1 January 1962, pursuant to section 59(2) of the Universities Act 1961 (1961 No 54).
-- Section 52B(1): amended, on 25 October 1960, by section 3(1)(a) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
+- Section 52B(1): amended, on 25 October 1960, by section 3(1)﻿(a) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
 - Section 52B(2): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
-- Section 52B(2): amended, on 25 October 1960, by section 3(1)(b) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
-- Section 52B(2)(a): replaced, on 29 March 1985, by section 12(1) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
-- Section 52B(2)(b): replaced, on 29 March 1985, by section 12(1) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
+- Section 52B(2): amended, on 25 October 1960, by section 3(1)﻿(b) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
+- Section 52B(2)﻿(a): replaced, on 29 March 1985, by section 12(1) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
+- Section 52B(2)﻿(b): replaced, on 29 March 1985, by section 12(1) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 52B(3): amended, on 29 March 1985, by section 12(2) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 52B(3): amended, on 1 January 1962, pursuant to section 59(2) of the Universities Act 1961 (1961 No 54).
-- Section 52B(3): amended, on 25 October 1960, by section 3(1)(b) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
+- Section 52B(3): amended, on 25 October 1960, by section 3(1)﻿(b) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
 - Section 52B(4): inserted, on 25 October 1960, by section 3(2) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
-- Section 52B(4)(b): amended, on 1 November 1976, by section 36(1) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 52B(4)﻿(b): amended, on 1 November 1976, by section 36(1) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).

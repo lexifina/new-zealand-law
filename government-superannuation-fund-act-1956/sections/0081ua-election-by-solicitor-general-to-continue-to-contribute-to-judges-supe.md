@@ -32,15 +32,15 @@
 
   - **(b)** the amount by which those contributions are less than the amount certified by the Authority, after receiving advice from an actuary, as the total amount of contributions that would require to be so paid if the contributions provided the total cost of the benefits to which the Solicitor-General may become entitled under this Part or such lesser amount as the Authority may determine.
 
-- **(9)** Except with the consent of the Authority, no part of the amount paid by the Solicitor-General under subsection (8)(b) shall be deemed to form part of the Solicitor-General's contributions to the Judges Superannuation Account.
+- **(9)** Except with the consent of the Authority, no part of the amount paid by the Solicitor-General under subsection (8)﻿(b) shall be deemed to form part of the Solicitor-General's contributions to the Judges Superannuation Account.
 
 ## History
 
 - Section 81UA: inserted, on 14 October 1996, by clause 2 of the Judicial Superannuation Determination 1996 (SR 1996/320).
 - Section 81UA(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 81UA(4)(a): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 81UA(4)﻿(a): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 81UA(5): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 81UA(8): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 81UA(8)(b): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 81UA(8)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 81UA(8)﻿(b): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 81UA(8)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 81UA(9): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

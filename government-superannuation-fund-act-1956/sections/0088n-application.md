@@ -6,7 +6,7 @@
 
   - **(a)** any person who first becomes a member of the prisons service after 30 June 1992; or
 
-  - **(b)** any period of service as a member of the prisons service after 30 June 1992 by any person who rejoins the prisons service after that date (other than a person whose contributions in respect of his or her previous period of service as a member of the prisons service remained, as a result of an election made by that person under section 61S(1)(b) (as applied by section 88U(1)), in the Fund throughout the period between that person's 2 periods of service as a member of the prisons service).
+  - **(b)** any period of service as a member of the prisons service after 30 June 1992 by any person who rejoins the prisons service after that date (other than a person whose contributions in respect of his or her previous period of service as a member of the prisons service remained, as a result of an election made by that person under section 61S(1)﻿(b) (as applied by section 88U(1)), in the Fund throughout the period between that person's 2 periods of service as a member of the prisons service).
 
 - **(1B)** Nothing in subsection (1A) prevents any person who returns to service in the prisons service on or after 1 July 1992 from again electing to become a contributor to the Fund under this Part if—
 
@@ -16,7 +16,7 @@
 
     - **(i)** continued to contribute to the Fund in accordance with section 32 (as applied by section 88Z(2)); or
 
-    - **(ii)** as a result of an election made by that person under section 61R(1)(c) (as applied by section 88U(2)) allowed his or her contributions to remain in the Fund.
+    - **(ii)** as a result of an election made by that person under section 61R(1)﻿(c) (as applied by section 88U(2)) allowed his or her contributions to remain in the Fund.
 
 - **(2)** This Part shall not apply in respect of any person who has been a member of the prisons service but is not a member of the prisons service at the date of the person's retirement or death.
 

@@ -24,12 +24,12 @@
 ## History
 
 - Section 30: replaced (with effect on 1 April 1975), on 1 November 1976, by section 6 of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Section 30(1): amended (with effect on 1 March 1978), on 19 October 1978, by section 2(2)(a) of the Government Superannuation Fund Amendment Act 1978 (1978 No 95).
+- Section 30(1): amended (with effect on 1 March 1978), on 19 October 1978, by section 2(2)﻿(a) of the Government Superannuation Fund Amendment Act 1978 (1978 No 95).
 - Section 30(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 30(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 30(3): amended (with effect on 1 March 1978), on 19 October 1978, by section 2(2)(b) of the Government Superannuation Fund Amendment Act 1978 (1978 No 95).
+- Section 30(3): amended (with effect on 1 March 1978), on 19 October 1978, by section 2(2)﻿(b) of the Government Superannuation Fund Amendment Act 1978 (1978 No 95).
 - Section 30(4): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 30(4): amended (with effect on 1 March 1978), on 19 October 1978, by section 2(2)(c) of the Government Superannuation Fund Amendment Act 1978 (1978 No 95).
-- Section 30(5): amended (with effect on 1 March 1978), on 19 October 1978, by section 2(2)(b) of the Government Superannuation Fund Amendment Act 1978 (1978 No 95).
-- Section 30(6): amended (with effect on 1 March 1978), on 19 October 1978, by section 2(2)(b) of the Government Superannuation Fund Amendment Act 1978 (1978 No 95).
-- Section 30(6)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 30(4): amended (with effect on 1 March 1978), on 19 October 1978, by section 2(2)﻿(c) of the Government Superannuation Fund Amendment Act 1978 (1978 No 95).
+- Section 30(5): amended (with effect on 1 March 1978), on 19 October 1978, by section 2(2)﻿(b) of the Government Superannuation Fund Amendment Act 1978 (1978 No 95).
+- Section 30(6): amended (with effect on 1 March 1978), on 19 October 1978, by section 2(2)﻿(b) of the Government Superannuation Fund Amendment Act 1978 (1978 No 95).
+- Section 30(6)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

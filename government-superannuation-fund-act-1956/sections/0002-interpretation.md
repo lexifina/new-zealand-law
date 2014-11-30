@@ -90,7 +90,7 @@
 
   **liabilities** means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere)
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
   **member of the prisons service** means an employee of a department of State who occupies a position that carries custodial or supervisory responsibility over prisoners
 
@@ -148,7 +148,7 @@
 
 - Section 2(1) *actuary*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) *administration manager*: inserted, on 1 October 1995, by section 2(6) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Section 2(1) *Appeals Board*: inserted, on 2 October 2001, by section 4(3)(b) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 2(1) *Appeals Board*: inserted, on 2 October 2001, by section 4(3)﻿(b) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 2(1) *appointed member*: repealed, on 1 October 1995, by section 2(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 2(1) *beneficiary*: inserted, on 1 October 1995, by section 2(6) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 2(1) *benefit*: inserted, on 1 October 1995, by section 2(6) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
@@ -156,7 +156,7 @@
 - Section 2(1) *child*: inserted, on 29 March 1985, by section 2(1) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 2(1) *child*: amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 2(1) *contributory service*: replaced, on 1 April 1988, by section 5 of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
-- Section 2(1) *contributory service* paragraph (b)(ii): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 2(1) *contributory service* paragraph (b)﻿(ii): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 2(1) *controlling authority*: replaced, on 1 April 1988, by section 87 of the State Sector Act 1988 (1988 No 20).
 - Section 2(1) *controlling authority* paragraph (b): replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) *controlling authority* paragraph (c): repealed, on 19 December 1989, by section 31(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
@@ -179,7 +179,7 @@
 - Section 2(1) *Government service*: amended, on 1 April 1984, by section 65(1) of the Health Service Personnel Act 1983 (1983 No 135).
 - Section 2(1) *Government service*: amended, on 1 November 1976, by section 2(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 2(1) *Government service*: amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Section 2(1) *Government service*: amended, on 1 January 1967, by section 733(4)(a) of the Niue Act 1966 (1966 No 38).
+- Section 2(1) *Government service*: amended, on 1 January 1967, by section 733(4)﻿(a) of the Niue Act 1966 (1966 No 38).
 - Section 2(1) *Government service*: amended, on 1 January 1962, by section 3 of the Government Superannuation Fund Amendment Act 1961 (1961 No 111).
 - Section 2(1) *Government Superannuation Fund Authority* or *Authority*: inserted, on 2 October 2001, by section 4(1) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 2(1) *Government Superannuation Fund Authority board* or *board*: inserted, on 2 October 2001, by section 4(1) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

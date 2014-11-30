@@ -31,6 +31,6 @@
 - Section 61E: inserted, on 29 March 1985, by section 13 of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 61E(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61E(4): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 61E(4)(a): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 61E(4)(aa): inserted, on 25 December 1986, by section 11 of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Section 61E(4)﻿(a): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 61E(4)﻿(aa): inserted, on 25 December 1986, by section 11 of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 - Section 61E(5A): inserted, on 2 October 2001, by section 12 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

@@ -18,7 +18,7 @@
 
 - **(6)** The Authority may subscribe for, acquire, or hold any shares or other securities issued by a company if—
 
-  - **(a)** the company provides (or is to provide or has provided) to the Authority any services of a kind referred to in section 19(1)(a) to (c) (whether or not the company also provides services to other persons); and
+  - **(a)** the company provides (or is to provide or has provided) to the Authority any services of a kind referred to in section 19(1)﻿(a) to (c) (whether or not the company also provides services to other persons); and
 
   - **(b)** every shareholder of the company is a company or other body corporate; and
 
@@ -35,5 +35,5 @@
 - Section 15B(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 15B(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 15B(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 15B(5)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15B(5)﻿(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 15B(8): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -4,9 +4,9 @@
 
   - **(a)** elect to receive a refund of the contributor's contributions to the Fund (less any amounts already received by the contributor from the Fund) increased, in respect of contributions paid in respect of any period after 1 May 1985 under any Part of this Act other than Part 2, Part 3, or Part 6 by 0.25% for every month beginning on or after 1 May 1985 during which the person was a contributor under any Part of this Act other than Part 2, Part 3, or Part 6:
 
-  - **(b)** if the contributor has not attained the age of 50 years, make an election that section 61R(1)(c) shall apply in respect of the contributor and the contributor's contributions:
+  - **(b)** if the contributor has not attained the age of 50 years, make an election that section 61R(1)﻿(c) shall apply in respect of the contributor and the contributor's contributions:
 
-  - **(c)** if the contributor has not less than 10 years' contributory service, elect to have the transfer value of the contributor's contributions as determined in accordance with subsection (6), paid to any superannuation scheme nominated by the contributor that is approved by the Authority and is registered under the Superannuation Schemes Act 1989:
+  - **(c)** if the contributor has not less than 10 years' contributory service, elect to have the transfer value of the contributor's contributions as determined in accordance with subsection (6), paid to any retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) that is nominated by the contributor and approved by the Authority:
 
   - **(d)** if the contributor has not less than 10 years' contributory service, elect, not more than 6 months after the date of the contributor's ceasing to be in Government service or such extended period as the Authority may allow, to leave the contributor's contributions in the Fund on the basis that the contributor may make a further election not sooner than 3 months before the contributor attains the age of 50 years to receive a retiring allowance which shall commence to be payable to the contributor on such date as the contributor may elect being a date on or after the day on which the contributor attains the age of 50 years and shall continue to be payable to the contributor during any period when the contributor is not contributing to the Fund.
 
@@ -14,7 +14,7 @@
 
 - **(3)** Every election under subsection (1) shall be in writing delivered to the Authority, and shall be irrevocable once any payment has been accepted from the Fund pursuant to the election.
 
-- **(4)** Where a contributor who has made an election under subsection (1)(d) dies before becoming entitled to a retiring allowance either because the contributor has not made the further election provided for in that paragraph or because the contributor dies before a date specified in such an election,—
+- **(4)** Where a contributor who has made an election under subsection (1)﻿(d) dies before becoming entitled to a retiring allowance either because the contributor has not made the further election provided for in that paragraph or because the contributor dies before a date specified in such an election,—
 
   - **(a)** sections 61M and 61Q shall not apply and, if the contributor leaves a spouse or partner, there shall be paid out of the Fund to the spouse or partner, at the election of the spouse or partner,—
 
@@ -26,17 +26,17 @@
 
   - **(b)** sections 61O and 61Q shall not apply and, if the contributor dies without leaving a spouse or partner, there shall be paid out of the Fund to the contributor's personal representatives in trust for the persons entitled to receive them under the contributor's will or under the Acts relating to the distribution of intestate estates, as the case may be, the contributor's contributions to the Fund increased in respect of contributions paid in respect of any period after 1 May 1985 under this Part by 0.25% for every month beginning on or after 1 May 1985 between the date on which the contributor became a contributor under this Part and the date of the contributor's death.
 
-- **(5)** Where any contributor who is entitled to make an election under paragraph (a) or paragraph (b) or paragraph (c) of subsection (1) or an initial election under paragraph (d) of that subsection dies before making such an election, there shall be paid out of the Fund to the contributor's personal representatives in trust for the persons entitled to receive them under the contributor's will or the Acts relating to the distribution of intestate estates, as the case may be, the contributor's contributions, including interest, as if the contributor had made an election under subsection (1)(a) on the date of the contributor's death, and no person shall have any claim on the Fund for any allowance or annuity arising from the contributor's contributions to the Fund.
+- **(5)** Where any contributor who is entitled to make an election under paragraph (a) or paragraph (b) or paragraph (c) of subsection (1) or an initial election under paragraph (d) of that subsection dies before making such an election, there shall be paid out of the Fund to the contributor's personal representatives in trust for the persons entitled to receive them under the contributor's will or the Acts relating to the distribution of intestate estates, as the case may be, the contributor's contributions, including interest, as if the contributor had made an election under subsection (1)﻿(a) on the date of the contributor's death, and no person shall have any claim on the Fund for any allowance or annuity arising from the contributor's contributions to the Fund.
 
-- **(6)** For the purposes of subsection (1)(c), the transfer value of a contributor's contributions shall be—
+- **(6)** For the purposes of subsection (1)﻿(c), the transfer value of a contributor's contributions shall be—
 
-  - **(a)** the amount of the refund that the contributor would be entitled to receive if the contributor made an election under subsection (1)(a), increased by 10% of that amount for every complete year of the contributor's contributory service in excess of 10 years' contributory service, and an appropriate portion of 10% for any part year of such contributory service; or
+  - **(a)** the amount of the refund that the contributor would be entitled to receive if the contributor made an election under subsection (1)﻿(a), increased by 10% of that amount for every complete year of the contributor's contributory service in excess of 10 years' contributory service, and an appropriate portion of 10% for any part year of such contributory service; or
 
-  - **(b)** twice the amount of the refund that the contributor would be entitled to receive if the contributor had made an election under subsection (1)(a)—
+  - **(b)** twice the amount of the refund that the contributor would be entitled to receive if the contributor had made an election under subsection (1)﻿(a)—
 
   whichever is the lesser, and the amount that would be included in any refund of contributions payable to the contributor by virtue of section 35(1) of the Government Superannuation Fund Amendment Act 1976.
 
-- **(7)** For the purposes of determining the retiring allowance payable to a person who has made an election under subsection (1)(d) to receive a retiring allowance, the retiring allowance shall be calculated under section 61L as if the person was entitled to a retiring allowance under section 61I(4), except that—
+- **(7)** For the purposes of determining the retiring allowance payable to a person who has made an election under subsection (1)﻿(d) to receive a retiring allowance, the retiring allowance shall be calculated under section 61L as if the person was entitled to a retiring allowance under section 61I(4), except that—
 
   - **(a)** the contributor's final average earnings shall be determined under section 61L as if the date on which the contributor ceased Government service was the date of the contributor's retirement:
 
@@ -49,18 +49,16 @@
 ## History
 
 - Section 61S: inserted, on 29 March 1985, by section 13 of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
-- Section 61S(1)(a): replaced, on 25 December 1986, by section 13 of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
-- Section 61S(1)(b): amended, on 1 July 1991, by section 9(5) of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
-- Section 61S(1)(c): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 61S(1)(c): amended, on 1 April 1990, by section 32(3) of the Superannuation Schemes Act 1989 (1989 No 10).
-- Section 61S(1)(c): amended, on 22 March 1989, by section 31(1) of the Superannuation Schemes Act 1989 (1989 No 10).
-- Section 61S(1)(d): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 61S(1)(d): amended, on 1 April 1988, by section 11(1) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 61S(1)﻿(a): replaced, on 25 December 1986, by section 13 of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Section 61S(1)﻿(b): amended, on 1 July 1991, by section 9(5) of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
+- Section 61S(1)﻿(c): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 61S(1)﻿(d): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 61S(1)﻿(d): amended, on 1 April 1988, by section 11(1) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 61S(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 61S(4)(a): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 61S(4)(a): amended, on 26 April 2005, by section 4(3) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 61S(4)(a)(ii): amended, on 1 April 1988, by section 11(2) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
-- Section 61S(4)(b): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 61S(4)﻿(a): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 61S(4)﻿(a): amended, on 26 April 2005, by section 4(3) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 61S(4)﻿(a)﻿(ii): amended, on 1 April 1988, by section 11(2) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 61S(4)﻿(b): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 61S(7): amended, on 1 April 1988, by section 11(3) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
-- Section 61S(7)(c): replaced, on 1 April 1988, by section 11(4) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
-- Section 61S(7)(c): amended, on 1 April 1990, by section 13(5) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
+- Section 61S(7)﻿(c): replaced, on 1 April 1988, by section 11(4) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 61S(7)﻿(c): amended, on 1 April 1990, by section 13(5) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).

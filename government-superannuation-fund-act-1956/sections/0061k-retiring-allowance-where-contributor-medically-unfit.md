@@ -20,16 +20,16 @@
 
 - **(5)** Any decision of the Authority under subsection (2) to suspend, reduce, or cancel a retiring allowance shall be disregarded for the purposes of sections 61N, 61O, and 61Q.
 
-- **(6)** This section shall apply to all persons who have elected that section 61R(1)(c) shall apply in respect of them and their contributions as if they were contributors.
+- **(6)** This section shall apply to all persons who have elected that section 61R(1)﻿(c) shall apply in respect of them and their contributions as if they were contributors.
 
 ## History
 
 - Section 61K: inserted, on 29 March 1985, by section 13 of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 61K(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 61K(2)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 61K(2)(c): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 61K(2)(d): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 61K(2)(e): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 61K(2)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 61K(2)﻿(c): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 61K(2)﻿(d): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 61K(2)﻿(e): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61K(4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 61K(4): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61K(5): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

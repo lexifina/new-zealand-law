@@ -21,6 +21,6 @@
 ## History
 
 - Section 88B: inserted, on 29 March 1985, by section 2 of the Government Superannuation Fund Amendment Act (No 2) 1985 (1985 No 63).
-- Section 88B(2)(a): replaced, on 1 January 2002, by section 63(2) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 88B(2)﻿(a): replaced, on 1 January 2002, by section 63(2) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 88B(4): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 88B(4)(a): replaced, on 1 January 2002, by section 63(2) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 88B(4)﻿(a): replaced, on 1 January 2002, by section 63(2) of the Human Rights Amendment Act 2001 (2001 No 96).

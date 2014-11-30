@@ -32,4 +32,4 @@
 
 - Section 63B: inserted (with effect on 1 April 1975), on 1 November 1976, by section 21 of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 63B(4): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 63B(6)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 63B(6)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

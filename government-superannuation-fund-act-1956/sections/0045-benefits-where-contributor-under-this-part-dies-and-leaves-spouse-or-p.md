@@ -52,15 +52,15 @@
 
   - **(a)** section 45(5) and (6) (before they were repealed by section 4 of the Government Superannuation Fund Amendment Act 2003):
 
-  - **(b)** the first proviso to section 79(1)(a) (before it was repealed by section 3 of the Government Superannuation Fund Amendment Act 1989) providing that, if the spouse marries or remarries after becoming entitled to an annuity, the annuity is not payable while the spouse is married:
+  - **(b)** the first proviso to section 79(1)﻿(a) (before it was repealed by section 3 of the Government Superannuation Fund Amendment Act 1989) providing that, if the spouse marries or remarries after becoming entitled to an annuity, the annuity is not payable while the spouse is married:
 
-  - **(c)** the proviso appearing at the end of section 87(1)(a) (before it was repealed by section 2 of the Government Superannuation Fund Amendment Act 1987) providing that, if the spouse marries or remarries after becoming entitled to an annuity, the annuity is not payable while the spouse is married.
+  - **(c)** the proviso appearing at the end of section 87(1)﻿(a) (before it was repealed by section 2 of the Government Superannuation Fund Amendment Act 1987) providing that, if the spouse marries or remarries after becoming entitled to an annuity, the annuity is not payable while the spouse is married.
 
 - **(7)** No person shall be entitled to receive more than 1 annuity under this section.
 
 - **(8)** This section shall apply in respect of every contributor under this Part, whether the contributor died before the date of the commencement of the Government Superannuation Fund Amendment Act 1985 or dies after that date, but shall not apply in respect of any period before that date.
 
-- **(9)** Where any person has received any payment under the first proviso to section 45(1)(a)(ii) or the first proviso to section 46(1)(a)(ii) (as repealed by section 11 of the Government Superannuation Fund Amendment Act 1985), that person shall be deemed to have made an election and received a payment under subsection (3)(b).
+- **(9)** Where any person has received any payment under the first proviso to section 45(1)﻿(a)﻿(ii) or the first proviso to section 46(1)﻿(a)﻿(ii) (as repealed by section 11 of the Government Superannuation Fund Amendment Act 1985), that person shall be deemed to have made an election and received a payment under subsection (3)﻿(b).
 
 - **(10)** Nothing in this section shall apply in respect of any spouse of a contributor who died before 1 November 1976, unless that spouse was the wife or husband of the contributor at the date of the contributor's death.
 
@@ -69,15 +69,15 @@
 - Section 45: replaced, on 29 March 1985, by section 11 of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 45 heading: amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 45(1): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 45(1)(a)(ii): amended, on 26 April 2005, by section 6(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 45(1)﻿(a)﻿(ii): amended, on 26 April 2005, by section 6(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 45(2): replaced, on 26 April 2005, by section 6(2) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 45(3): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 45(3)(a): amended, on 1 April 1988, by section 7 of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
-- Section 45(3)(a)(i): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 45(3)(a)(ii): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 45(3)(a)(iii): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 45(3)(a)(iv): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 45(3)(a)(v): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 45(3)﻿(a): amended, on 1 April 1988, by section 7 of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 45(3)﻿(a)﻿(i): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 45(3)﻿(a)﻿(ii): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 45(3)﻿(a)﻿(iii): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 45(3)﻿(a)﻿(iv): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 45(3)﻿(a)﻿(v): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 45(4): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 45(4): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 45(5): replaced, on 11 March 2003, by section 4 of the Government Superannuation Fund Amendment Act 2003 (2003 No 2).

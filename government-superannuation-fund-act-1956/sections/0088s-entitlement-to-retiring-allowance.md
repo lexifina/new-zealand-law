@@ -6,9 +6,9 @@
 
 - **(3)** This section also applies to all contributors under this Part—
 
-  - **(a)** who have made an election under section 61S(1)(d) (as applied by section 88Z) to receive a retiring allowance; or
+  - **(a)** who have made an election under section 61S(1)﻿(d) (as applied by section 88Z) to receive a retiring allowance; or
 
-  - **(b)** who have made an initial election under section 61S(1)(d) and who die before making the further election provided for in that paragraph or before the date specified in that further election.
+  - **(b)** who have made an initial election under section 61S(1)﻿(d) and who die before making the further election provided for in that paragraph or before the date specified in that further election.
 
 - **(4)** This section also applies to all contributors under this Part—
 
@@ -23,4 +23,4 @@
 ## History
 
 - Section 88S: inserted, on 25 December 1986, by section 23 of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
-- Section 88S(4)(d): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 88S(4)﻿(d): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).

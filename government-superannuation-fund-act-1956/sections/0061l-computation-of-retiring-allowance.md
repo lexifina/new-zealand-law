@@ -94,7 +94,7 @@
 
   but shall not in any event exceed the earnings of the contributor during the 12 months immediately before the day on which the last interruption to the contributor's contributory service commenced, increased to an annual basis in any case where the contributor did not pay contributions in respect of the whole of that period; and further increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter which immediately precedes the date upon which the retiring allowance is first to be paid exceeds the index number for the quarter immediately following the date on which contributions were last paid.
 
-- **(9)** Where a contributor's contributory service is less than 5 years, the formula in subsection (6)(a) shall apply as if the expression ÷ 5 were omitted and the expression × a/b were substituted; and in any such case a shall be 365 and b shall be the number of days of the contributor's contributory service.
+- **(9)** Where a contributor's contributory service is less than 5 years, the formula in subsection (6)﻿(a) shall apply as if the expression ÷ 5 were omitted and the expression × a/b were substituted; and in any such case a shall be 365 and b shall be the number of days of the contributor's contributory service.
 
 ## History
 
@@ -107,6 +107,6 @@
 - Section 61L(4): replaced, on 2 October 2001, by section 13 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61L(5): repealed, on 1 April 1988, by section 12(2) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 61L(6) *appropriate percentage*: repealed, on 1 April 1990, by section 13(3) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
-- Section 61L(7)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 61L(8)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 61L(7)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 61L(8)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61L(9): inserted, on 25 December 1986, by section 12(3) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).

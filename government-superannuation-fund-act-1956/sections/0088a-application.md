@@ -6,7 +6,7 @@
 
   - **(a)** any person who first becomes a member of the Police after 30 June 1992; or
 
-  - **(b)** any period of service as a member of the Police after 30 June 1992 by any person who rejoins the Police after that date (other than a person whose contributions in respect of his or her previous period of service as a member of the Police remained, as a result of an election made by that person under section 61S(1)(b) (as applied by section 88H(1)), in the Fund throughout the period between that person's 2 periods of service as a member of the Police).
+  - **(b)** any period of service as a member of the Police after 30 June 1992 by any person who rejoins the Police after that date (other than a person whose contributions in respect of his or her previous period of service as a member of the Police remained, as a result of an election made by that person under section 61S(1)﻿(b) (as applied by section 88H(1)), in the Fund throughout the period between that person's 2 periods of service as a member of the Police).
 
 - **(1B)** Nothing in subsection (1A) prevents any person who returns to service as a member of the Police on or after 1 July 1992 from again electing to become a contributor to the Fund under this Part if—
 

@@ -4,7 +4,7 @@
 
   - **(a)** elect to receive a refund of his or her contributions to the Judges Superannuation Account (less any amounts already received by the Judge from that Account) increased, in respect of contributions paid in respect of any period after 1 May 1985 under this Part or Part 4, by 0.25% for every month beginning on or after 1 May 1985 during which the Judge was a contributor under this Part or Part 4:
 
-  - **(b)** if the Judge has not less than 10 years' judicial service, elect to have the transfer value of his or her contributions (as determined in accordance with section 81S) paid to any superannuation scheme nominated by him or her that is approved by the Authority and is approved under the Superannuation Schemes Act 1976 and classified under that Act as an employee pension superannuation scheme or a personal pension superannuation scheme or is registered under the Superannuation Schemes Act 1989:
+  - **(b)** if the Judge has not less than 10 years' judicial service, elect to have the transfer value of his or her contributions (as determined in accordance with section 81S) paid to any retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) that is nominated by him or her and approved by the Authority:
 
   - **(c)** if the Judge has not less than 10 years' judicial service, elect, not more than 6 months after the date of ceasing judicial service or such extended period as the Authority may allow, to leave his or her contributions in the Judges Superannuation Account on the basis that—
 
@@ -19,6 +19,6 @@
 ## History
 
 - Section 81P: inserted (with effect on 1 April 1988), on 8 May 1989, by section 4 of the Government Superannuation Fund Amendment Act 1989 (1989 No 23).
-- Section 81P(1)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 81P(1)(c): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 81P(1)﻿(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 81P(1)﻿(c): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 81P(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

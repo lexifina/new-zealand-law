@@ -2,7 +2,7 @@
 
 - **(1)** Subject to the provisions of this Part, where any contributing member has served as a member of any of Her Majesty's forces for any period or periods before the commencement of his contributory service as a permanent member of the regular forces or regular serviceman, he may elect to contribute to the Fund in respect of the whole or any part of that period or those periods of previous service.
 
-- **(2)** Every election under this section shall be made within 6 months after the contributing member has become a permanent member of the regular forces or regular serviceman, or with the consent of the Authority, at any time thereafter.
+- **(2)** Every election under this section shall be made within 6 months after the contributing member has become a permanent member of the regular forces or regular serviceman or, with the consent of the Authority, at any time thereafter.
 
 - **(3)** No election shall be made under this section so as to enable any contributing member—
 
@@ -24,7 +24,7 @@
 - Section 65(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 65(2): amended, on 1 November 1976, by section 23 of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 65(3) proviso: amended, on 1 November 1976, by section 23 of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Section 65(3)(a) proviso: inserted, on 22 October 1959, by section 20 of the Government Superannuation Fund Amendment Act 1959 (1959 No 85).
-- Section 65(3)(a) proviso: amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 65(3)(c): amended, on 1 November 1976, by section 23 of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 65(3)﻿(a) proviso: inserted, on 22 October 1959, by section 20 of the Government Superannuation Fund Amendment Act 1959 (1959 No 85).
+- Section 65(3)﻿(a) proviso: amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 65(3)﻿(c): amended, on 1 November 1976, by section 23 of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 65(4): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

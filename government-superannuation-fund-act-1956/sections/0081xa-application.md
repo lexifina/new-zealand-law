@@ -11,7 +11,7 @@
 ## History
 
 - Section 81XA: inserted, on 1 July 1992, by section 13 of the Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).
-- Section 81XA(1)(a): amended, on 20 May 2004, by section 6(2) of the Judicature Amendment Act 2004 (2004 No 45).
-- Section 81XA(1)(b): amended, on 20 May 2004, by section 6(2) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 81XA(1)﻿(a): amended, on 20 May 2004, by section 6(2) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 81XA(1)﻿(b): amended, on 20 May 2004, by section 6(2) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 81XA(2): inserted, on 1 October 1995, by section 30 of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 81XA(2): amended, on 20 May 2004, by section 6(2) of the Judicature Amendment Act 2004 (2004 No 45).

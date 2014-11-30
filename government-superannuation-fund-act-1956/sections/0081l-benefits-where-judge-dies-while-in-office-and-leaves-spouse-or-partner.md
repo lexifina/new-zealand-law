@@ -6,7 +6,7 @@
 
     - **(i)** 1 year's salary of the Judge calculated at the rate of salary payable to him or her when he or she was last a contributor to the Judges Superannuation Account; or
 
-    - **(ii)** a refund of the Judge's contributions to the Judges Superannuation Account including interest, as if he or she had ceased judicial service on the date of his or her death and made an election under section 81P(1)(a)—
+    - **(ii)** a refund of the Judge's contributions to the Judges Superannuation Account including interest, as if he or she had ceased judicial service on the date of his or her death and made an election under section 81P(1)﻿(a)—
 
     whichever is the greater, and the spouse or partner shall have no further claim against the Judges Superannuation Account; or
 
@@ -18,9 +18,9 @@
 
 - **(2)** Where a Judge dies while in office after making an election under section 91 and leaves a spouse or partner,—
 
-  - **(a)** subsection (1)(a) shall not apply; and
+  - **(a)** subsection (1)﻿(a) shall not apply; and
 
-  - **(b)** any lump sum payable under subsection (1)(b)(i) shall be reduced by such amount as the Judge elected to receive under section 91.
+  - **(b)** any lump sum payable under subsection (1)﻿(b)﻿(i) shall be reduced by such amount as the Judge elected to receive under section 91.
 
 - **(3)** Every election under subsection (1) shall be made in writing delivered to the Authority, and shall not be capable of revocation or variation after the first payment from the Judges Superannuation Account in accordance with the election is accepted by the spouse or partner.
 
@@ -33,7 +33,7 @@
 - Section 81L: inserted (with effect on 1 April 1988), on 8 May 1989, by section 4 of the Government Superannuation Fund Amendment Act 1989 (1989 No 23).
 - Section 81L heading: amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 81L(1): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 81L(1)(a): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 81L(1)﻿(a): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 81L(2): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 81L(3): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 81L(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

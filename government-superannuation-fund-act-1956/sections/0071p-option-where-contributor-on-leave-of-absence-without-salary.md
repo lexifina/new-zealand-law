@@ -26,17 +26,17 @@
 
   - **(f)** if the contributor dies during the period of leave of absence and does not leave a spouse or partner, sections 61O and 61Q shall not apply and there shall be paid out of the Fund to the contributor's personal representatives in trust for the persons entitled to receive them under the contributor's will or under the Acts relating to the distribution of intestate estates, as the case may be, the contributor's contributions to the Fund increased in respect of contributions paid in respect of any period of contributory service under Part 3 or this Part by 0.25% for every month between the date of commencement of the contributor's contributory service and the date of the contributor's death.
 
-- **(3)** Any period of discounted contributory service referred to in subsection (2)(d) shall be deemed to precede immediately the date on which the person again became a contributor to the Fund.
+- **(3)** Any period of discounted contributory service referred to in subsection (2)﻿(d) shall be deemed to precede immediately the date on which the person again became a contributor to the Fund.
 
 - **(4)** Nothing in this section shall apply in respect of any period of leave of absence without salary of less than 29 days duration.
 
 ## History
 
 - Section 71P: inserted, on 25 December 1986, by section 15(1) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
-- Section 71P(2)(d)(i): amended, on 9 June 1995, by section 19(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Section 71P(2)(d)(ii): amended, on 9 June 1995, by section 19(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Section 71P(2)(e): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 71P(2)(e): amended, on 26 April 2005, by section 4(3) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 71P(2)(e)(i): amended, on 1 April 1988, by section 15(1) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
-- Section 71P(2)(f): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 71P(2)﻿(d)﻿(i): amended, on 9 June 1995, by section 19(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 71P(2)﻿(d)﻿(ii): amended, on 9 June 1995, by section 19(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 71P(2)﻿(e): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 71P(2)﻿(e): amended, on 26 April 2005, by section 4(3) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 71P(2)﻿(e)﻿(i): amended, on 1 April 1988, by section 15(1) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 71P(2)﻿(f): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 71P(4): amended, on 1 April 1988, by section 15(2) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).

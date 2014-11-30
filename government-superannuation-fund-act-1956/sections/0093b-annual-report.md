@@ -34,9 +34,9 @@
 
 - Section 93B: inserted, on 1 October 1995, by section 16 of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 93B(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 93B(1)(b): repealed, on 2 October 2001, by section 17(1) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 93B(1)﻿(b): repealed, on 2 October 2001, by section 17(1) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 93B(1A): inserted, on 2 October 2001, by section 17(2) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 93B(1A)(a): amended, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
-- Section 93B(1A)(b): amended, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 93B(1A)﻿(a): amended, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 93B(1A)﻿(b): amended, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 93B(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 93B(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

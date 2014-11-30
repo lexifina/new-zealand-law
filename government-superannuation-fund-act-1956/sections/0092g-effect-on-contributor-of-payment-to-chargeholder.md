@@ -14,4 +14,4 @@
 
 - Section 92G: inserted, on 29 March 1985, by section 18(1) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 92G(2): replaced, on 1 April 1988, by section 20 of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
-- Section 92G(2)(a): amended (with effect on 1 April 1988), on 8 May 1989, by section 5(1) of the Government Superannuation Fund Amendment Act 1989 (1989 No 23).
+- Section 92G(2)﻿(a): amended (with effect on 1 April 1988), on 8 May 1989, by section 5(1) of the Government Superannuation Fund Amendment Act 1989 (1989 No 23).

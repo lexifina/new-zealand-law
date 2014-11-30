@@ -1,6 +1,6 @@
 # Schedule 2: Enactments repealed
 
-*Made under s 99*
+*Made under s 99(1)*
 
 ### Crown Proceedings Act 1950 (1950 No 54)
 

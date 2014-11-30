@@ -47,10 +47,10 @@
 ## History
 
 - Section 86E: inserted (with effect on 1 April 1987), on 29 October 1987, by section 2 of the Government Superannuation Fund Amendment Act 1987 (1987 No 187).
-- Section 86E(1)(b)(ii): amended, on 8 May 1992, by section 9 of the Government Superannuation Fund Amendment Act 1992 (1992 No 40).
+- Section 86E(1)﻿(b)﻿(ii): amended, on 8 May 1992, by section 9 of the Government Superannuation Fund Amendment Act 1992 (1992 No 40).
 - Section 86E(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 86E(3)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 86E(3)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 86E(6): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 86E(6)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 86E(6)(c): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 86E(6)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 86E(6)﻿(c): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 86E(7): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

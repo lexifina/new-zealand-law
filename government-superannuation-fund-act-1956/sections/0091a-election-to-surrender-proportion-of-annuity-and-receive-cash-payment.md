@@ -24,12 +24,12 @@
 - Section 91A(1): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 91A(2): replaced, on 25 December 1986, by section 27(1) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 - Section 91A(2): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 91A(2)(a): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 91A(2)(a): amended, on 1 April 1990, by section 30(1) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
-- Section 91A(2)(a): amended (with effect on 1 April 1988), on 8 May 1989, by section 5(1) of the Government Superannuation Fund Amendment Act 1989 (1989 No 23).
-- Section 91A(2)(b): amended (with effect on 1 April 1990), on 25 February 2009, by section 5(2) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
-- Section 91A(2)(b): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 91A(2)(b): amended (with effect on 1 April 1987), on 29 October 1987, by section 4(1) of the Government Superannuation Fund Amendment Act 1987 (1987 No 187).
+- Section 91A(2)﻿(a): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 91A(2)﻿(a): amended, on 1 April 1990, by section 30(1) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
+- Section 91A(2)﻿(a): amended (with effect on 1 April 1988), on 8 May 1989, by section 5(1) of the Government Superannuation Fund Amendment Act 1989 (1989 No 23).
+- Section 91A(2)﻿(b): amended (with effect on 1 April 1990), on 25 February 2009, by section 5(2) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
+- Section 91A(2)﻿(b): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 91A(2)﻿(b): amended (with effect on 1 April 1987), on 29 October 1987, by section 4(1) of the Government Superannuation Fund Amendment Act 1987 (1987 No 187).
 - Section 91A(2A): repealed (without coming into force, with effect on 1 April 1987), on 29 October 1987, by section 4(2) of the Government Superannuation Fund Amendment Act 1987 (1987 No 187).
 - Section 91A(3): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 91A(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

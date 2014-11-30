@@ -24,7 +24,7 @@
 
 - **(5)** Except as provided in subsection (6), no person shall have the right to revoke or amend any election under this section or to make any further election.
 
-- **(6)** Where a person has made an election under subsection (2)(b), that person shall be entitled to make 1 further election to increase the proportion of the annual retiring allowance surrendered by that person under subsection (2)(b) before that person has accepted any instalment of that person's annual retiring allowance.
+- **(6)** Where a person has made an election under subsection (2)﻿(b), that person shall be entitled to make 1 further election to increase the proportion of the annual retiring allowance surrendered by that person under subsection (2)﻿(b) before that person has accepted any instalment of that person's annual retiring allowance.
 
 - **(7)** No election or combination of elections under this section shall entitle any person to surrender more than one-quarter of that person's annual retiring allowance under this Part.
 
@@ -36,10 +36,10 @@
 
 - Section 84AA: inserted (with effect on 1 April 1987), on 29 October 1987, by section 2 of the Government Superannuation Fund Amendment Act 1987 (1987 No 187).
 - Section 84AA heading: amended, on 8 May 1992, by section 4 of the Government Superannuation Fund Amendment Act 1992 (1992 No 40).
-- Section 84AA(1)(b): amended, on 8 May 1992, by section 4(a) of the Government Superannuation Fund Amendment Act 1992 (1992 No 40).
-- Section 84AA(1)(c): amended, on 8 May 1992, by section 4(b) of the Government Superannuation Fund Amendment Act 1992 (1992 No 40).
-- Section 84AA(2)(b): amended, on 8 May 1992, by section 4(c) of the Government Superannuation Fund Amendment Act 1992 (1992 No 40).
-- Section 84AA(2)(b): amended, on 1 April 1990, by section 24 of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
+- Section 84AA(1)﻿(b): amended, on 8 May 1992, by section 4(a) of the Government Superannuation Fund Amendment Act 1992 (1992 No 40).
+- Section 84AA(1)﻿(c): amended, on 8 May 1992, by section 4(b) of the Government Superannuation Fund Amendment Act 1992 (1992 No 40).
+- Section 84AA(2)﻿(b): amended, on 8 May 1992, by section 4(c) of the Government Superannuation Fund Amendment Act 1992 (1992 No 40).
+- Section 84AA(2)﻿(b): amended, on 1 April 1990, by section 24 of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
 - Section 84AA(3): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 84AA(3)(a): amended, on 1 July 1992, by section 15 of the Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).
+- Section 84AA(3)﻿(a): amended, on 1 July 1992, by section 15 of the Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).
 - Section 84AA(4): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

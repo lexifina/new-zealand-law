@@ -1,6 +1,6 @@
 # Section 38: Computation of retiring allowances on average salary for last 5 years of service
 
-- **(1)** For the purpose of computing the retiring allowance to be granted to a contributor his annual salary shall be deemed to be the average rate of salary on the basis of which he contributed to the Fund during the 5 years immediately preceding his retirement, or, if the length of his contributory service is less than 5 years, then during his contributory service:
+- **(1)** For the purpose of computing the retiring allowance to be granted to a contributor, his annual salary shall be deemed to be the average rate of salary on the basis of which he contributed to the Fund during the 5 years immediately preceding his retirement, or, if the length of his contributory service is less than 5 years, then during his contributory service:
 
   provided that where by reason of age or infirmity the contributor's salary has been reduced (whether by reason of his transfer or appointment to another position or otherwise), his retiring allowance shall be computed on the average rate of salary on the basis of which he contributed to the Fund during the 5 years immediately preceding that reduction or transfer, or the 5 years immediately preceding his retirement, whichever of those average rates is the higher:
 

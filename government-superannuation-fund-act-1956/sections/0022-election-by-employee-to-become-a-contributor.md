@@ -25,8 +25,8 @@
 - Section 22(1) first proviso: amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 22(1) first proviso: amended, on 22 October 1959, by section 5(1) of the Government Superannuation Fund Amendment Act 1959 (1959 No 85).
 - Section 22(1) second proviso: amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 22(1) second proviso: amended, on 14 December 1962, by section 4(1)(a) of the Government Superannuation Fund Amendment Act 1962 (1962 No 130).
-- Section 22(1) second proviso: amended, on 14 December 1962, by section 4(1)(b) of the Government Superannuation Fund Amendment Act 1962 (1962 No 130).
+- Section 22(1) second proviso: amended, on 14 December 1962, by section 4(1)﻿(a) of the Government Superannuation Fund Amendment Act 1962 (1962 No 130).
+- Section 22(1) second proviso: amended, on 14 December 1962, by section 4(1)﻿(b) of the Government Superannuation Fund Amendment Act 1962 (1962 No 130).
 - Section 22(1A): inserted, on 29 March 1985, by section 4 of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 22(2): inserted, on 14 December 1962, by section 4(2) of the Government Superannuation Fund Amendment Act 1962 (1962 No 130).
 - Section 22(2): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).

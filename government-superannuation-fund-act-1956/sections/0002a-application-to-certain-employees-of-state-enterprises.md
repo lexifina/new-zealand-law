@@ -29,4 +29,4 @@
 ## History
 
 - Section 2A: replaced, on 1 August 1990, by section 3 of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
-- Section 2A(2)(c): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2A(2)﻿(c): replaced, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

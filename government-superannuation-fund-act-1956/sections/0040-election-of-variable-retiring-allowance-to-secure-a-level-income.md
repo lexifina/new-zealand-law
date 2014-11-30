@@ -25,7 +25,7 @@
 
 - **(10)** Where an election is cancelled, future payments of the retiring allowance shall, subject to any further election under this section, be paid at the rate at which they would have been payable if the election had not been made, with an adjustment calculated on actuarial principles in respect of the variation in the amount of the retiring allowance while the election was in force.
 
-- **(11)** The Authority's consent under subsection (7)(b) or subsection (8) or subsection (9) may be subject to such terms and conditions as the Authority may determine.
+- **(11)** The Authority's consent under subsection (7)﻿(b) or subsection (8) or subsection (9) may be subject to such terms and conditions as the Authority may determine.
 
 ## History
 
@@ -34,7 +34,7 @@
 - Section 40(4): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 40(6): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 40(7): replaced, on 1 July 1992, by section 5 of the Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).
-- Section 40(7)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 40(7)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 40(8): replaced, on 1 July 1992, by section 5 of the Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).
 - Section 40(8): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 40(9): replaced, on 1 July 1992, by section 5 of the Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).

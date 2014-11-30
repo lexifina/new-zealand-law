@@ -39,7 +39,7 @@
 - Section 92B: inserted, on 29 March 1985, by section 18(1) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 92B(1): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 92B(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 92B(2)(c): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 92B(2)(c): amended, on 25 December 1986, by section 30 of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Section 92B(2)﻿(c): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 92B(2)﻿(c): amended, on 25 December 1986, by section 30 of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 - Section 92B(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 92B(5): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

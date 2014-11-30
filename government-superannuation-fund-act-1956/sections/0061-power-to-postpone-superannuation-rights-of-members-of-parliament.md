@@ -24,11 +24,11 @@
 
 ## History
 
-- Section 61(1): amended, on 25 October 1960, by section 2(1)(a) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
+- Section 61(1): amended, on 25 October 1960, by section 2(1)﻿(a) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
 - Section 61(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 61(3): amended, on 25 October 1960, by section 2(1)(b) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
-- Section 61(3): amended, on 25 October 1960, by section 2(1)(c) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
-- Section 61(3): amended, on 25 October 1960, by section 2(1)(d) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
+- Section 61(3): amended, on 25 October 1960, by section 2(1)﻿(b) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
+- Section 61(3): amended, on 25 October 1960, by section 2(1)﻿(c) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
+- Section 61(3): amended, on 25 October 1960, by section 2(1)﻿(d) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
 - Section 61(6): inserted, on 22 October 1959, by section 19 of the Government Superannuation Fund Amendment Act 1959 (1959 No 85).
 - Section 61(6): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61(7): inserted, on 25 October 1960, by section 2(2) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).

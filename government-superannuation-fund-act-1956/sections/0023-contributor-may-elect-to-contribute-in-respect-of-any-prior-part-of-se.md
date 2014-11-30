@@ -10,7 +10,7 @@
 
   - **(b)** no person who is employed otherwise than on a full-time basis shall elect to contribute to the Fund in respect of any part of that period, whether or not his service was on a full-time basis during that part of that period.
 
-- **(2)** For the purposes of this section employment in the Post Office as a message-boy for any period in excess of 2 years shall be deemed to be service in the Government service.
+- **(2)** For the purposes of this section, employment in the Post Office as a message-boy for any period in excess of 2 years shall be deemed to be service in the Government service.
 
 - **(3)** Subject to the consent of the Authority in each case, employment as a probationer under section 78 of the Education Act 1914 for any period before 9 November 1920 (being the date of the passing of section 19 of the Education Amendment Act 1920) shall, to the extent to which the Authority determines in each case, be deemed for the purposes of this section to be service in the Government service.
 

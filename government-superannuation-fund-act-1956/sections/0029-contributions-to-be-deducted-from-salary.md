@@ -44,14 +44,14 @@
 
 ## History
 
-- Section 29(1)(a): replaced (with effect on 15 June 1969), on 18 September 1969, by section 2(1) of the Government Superannuation Fund Amendment Act 1969 (1969 No 38).
-- Section 29(1)(a): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Section 29(1)(b): replaced (with effect on 15 June 1969), on 18 September 1969, by section 2(1) of the Government Superannuation Fund Amendment Act 1969 (1969 No 38).
-- Section 29(1)(b): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Section 29(1)(c): repealed (with effect on 15 June 1969), on 18 September 1969, by section 2(1) of the Government Superannuation Fund Amendment Act 1969 (1969 No 38).
-- Section 29(1)(d): repealed (with effect on 15 June 1969), on 18 September 1969, by section 2(1) of the Government Superannuation Fund Amendment Act 1969 (1969 No 38).
-- Section 29(1)(e): repealed (with effect on 15 June 1969), on 18 September 1969, by section 2(1) of the Government Superannuation Fund Amendment Act 1969 (1969 No 38).
-- Section 29(1)(f): repealed (with effect on 15 June 1969), on 18 September 1969, by section 2(1) of the Government Superannuation Fund Amendment Act 1969 (1969 No 38).
+- Section 29(1)﻿(a): replaced (with effect on 15 June 1969), on 18 September 1969, by section 2(1) of the Government Superannuation Fund Amendment Act 1969 (1969 No 38).
+- Section 29(1)﻿(a): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 29(1)﻿(b): replaced (with effect on 15 June 1969), on 18 September 1969, by section 2(1) of the Government Superannuation Fund Amendment Act 1969 (1969 No 38).
+- Section 29(1)﻿(b): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 29(1)﻿(c): repealed (with effect on 15 June 1969), on 18 September 1969, by section 2(1) of the Government Superannuation Fund Amendment Act 1969 (1969 No 38).
+- Section 29(1)﻿(d): repealed (with effect on 15 June 1969), on 18 September 1969, by section 2(1) of the Government Superannuation Fund Amendment Act 1969 (1969 No 38).
+- Section 29(1)﻿(e): repealed (with effect on 15 June 1969), on 18 September 1969, by section 2(1) of the Government Superannuation Fund Amendment Act 1969 (1969 No 38).
+- Section 29(1)﻿(f): repealed (with effect on 15 June 1969), on 18 September 1969, by section 2(1) of the Government Superannuation Fund Amendment Act 1969 (1969 No 38).
 - Section 29(3): inserted, on 1 April 1961, by section 7(1) of the Government Superannuation Fund Amendment Act 1959 (1959 No 85).
 - Section 29(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 29(3): amended, on 14 December 1962, by section 27(2) of the Government Superannuation Fund Amendment Act 1962 (1962 No 130).

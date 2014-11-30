@@ -8,7 +8,7 @@
 
 - **(2)** For the purposes of determining the amount of any refund of contributions payable to any contributor under subsection (1), the amount of the refund shall include any amount payable to the contributor under section 35(1) of the Government Superannuation Fund Amendment Act 1976.
 
-- **(3)** Where any contributor is entitled to receive a payment under subsection (1) and the contributor has not less than 10 years contributory service, the contributor may elect to decline the payment and to have the transfer value of the contributor's contributions (as determined in accordance with subsection (5)) paid to any superannuation scheme nominated by the contributor that is approved by the Authority and is registered under the Superannuation Schemes Act 1989.
+- **(3)** Where any contributor is entitled to receive a payment under subsection (1) and the contributor has not less than 10 years contributory service, the contributor may elect to decline the payment and to have the transfer value of the contributor's contributions (as determined in accordance with subsection (5)) paid to any retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) that is nominated by the contributor and approved by the Authority.
 
 - **(4)** Any election under subsection (3) may be revoked, but shall be irrevocable once any payment has been accepted from the Fund pursuant to that election.
 
@@ -47,13 +47,11 @@
 ## History
 
 - Section 71K: inserted, on 25 December 1986, by section 15(1) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
-- Section 71K(1)(b): amended, on 2 October 2001, by section 15 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 71K(1)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 71K(1)(b): amended, on 1 July 1992, by section 10 of the Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).
-- Section 71K(1)(b): amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).
-- Section 71K(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 71K(3): amended, on 1 April 1990, by section 32(3) of the Superannuation Schemes Act 1989 (1989 No 10).
-- Section 71K(3): amended, on 22 March 1989, by section 31(1) of the Superannuation Schemes Act 1989 (1989 No 10).
+- Section 71K(1)﻿(b): amended, on 2 October 2001, by section 15 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 71K(1)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 71K(1)﻿(b): amended, on 1 July 1992, by section 10 of the Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).
+- Section 71K(1)﻿(b): amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).
+- Section 71K(3): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 71K(6): inserted, on 1 April 1988, by section 14 of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 71K(7): inserted, on 1 April 1988, by section 14 of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 71K(8): inserted, on 1 April 1988, by section 14 of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).

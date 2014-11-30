@@ -116,20 +116,20 @@
 - Section 35(1C): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 35(1D): inserted, on 1 April 1990, by section 11(1) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
 - Section 35(1E): inserted, on 1 April 1990, by section 11(1) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
-- Section 35(3)(c): amended, on 1 April 1982, pursuant to section 120(4) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
-- Section 35(3)(c): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Section 35(3)(c): amended, on 24 November 1967, by section 4(4) of the Government Superannuation Fund Amendment Act 1967 (1967 No 141).
-- Section 35(3)(c): amended, on 4 December 1964, by section 5 of the Government Superannuation Fund Amendment Act 1964 (1964 No 125).
-- Section 35(3)(d): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 35(3)(e): amended, on 1 April 1982, pursuant to section 120(4) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
-- Section 35(3)(f): amended, on 1 November 1976, by section 7(1)(a) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Section 35(3)(f)(iii): amended, on 25 October 1963, by section 4(1) of the Government Superannuation Fund Amendment Act 1963 (1963 No 126).
-- Section 35(3)(f)(iv): inserted, on 25 October 1963, by section 4(2) of the Government Superannuation Fund Amendment Act 1963 (1963 No 126).
-- Section 35(3)(g): inserted, on 1 November 1976, by section 7(2) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 35(3)﻿(c): amended, on 1 April 1982, pursuant to section 120(4) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
+- Section 35(3)﻿(c): amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 35(3)﻿(c): amended, on 24 November 1967, by section 4(4) of the Government Superannuation Fund Amendment Act 1967 (1967 No 141).
+- Section 35(3)﻿(c): amended, on 4 December 1964, by section 5 of the Government Superannuation Fund Amendment Act 1964 (1964 No 125).
+- Section 35(3)﻿(d): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 35(3)﻿(e): amended, on 1 April 1982, pursuant to section 120(4) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
+- Section 35(3)﻿(f): amended, on 1 November 1976, by section 7(1)﻿(a) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 35(3)﻿(f)﻿(iii): amended, on 25 October 1963, by section 4(1) of the Government Superannuation Fund Amendment Act 1963 (1963 No 126).
+- Section 35(3)﻿(f)﻿(iv): inserted, on 25 October 1963, by section 4(2) of the Government Superannuation Fund Amendment Act 1963 (1963 No 126).
+- Section 35(3)﻿(g): inserted, on 1 November 1976, by section 7(2) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 35(5): amended, on 4 December 1964, by section 3(2) of the Government Superannuation Fund Amendment Act 1964 (1964 No 125).
-- Section 35(5)(b)(ii): amended, on 25 October 1963, by section 4(3) of the Government Superannuation Fund Amendment Act 1963 (1963 No 126).
+- Section 35(5)﻿(b)﻿(ii): amended, on 25 October 1963, by section 4(3) of the Government Superannuation Fund Amendment Act 1963 (1963 No 126).
 - Section 35(5A): inserted, on 24 November 1967, by section 5 of the Government Superannuation Fund Amendment Act 1967 (1967 No 141).
 - Section 35(6): amended, on 1 April 1990, by section 11(2) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
 - Section 35(7): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 35(7): amended, on 1 November 1976, by section 7(1)(b) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 35(7): amended, on 1 November 1976, by section 7(1)﻿(b) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 35(8): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

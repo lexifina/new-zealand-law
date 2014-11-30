@@ -6,9 +6,9 @@
 
 - **(3)** This section also applies to all contributors under this Part—
 
-  - **(a)** who have made an election under section 61S(1)(d) to receive a retiring allowance; or
+  - **(a)** who have made an election under section 61S(1)﻿(d) to receive a retiring allowance; or
 
-  - **(b)** who have made an initial election under section 61S(1)(d) and who die before making the further election provided for in that paragraph or before the date specified in that further election.
+  - **(b)** who have made an initial election under section 61S(1)﻿(d) and who die before making the further election provided for in that paragraph or before the date specified in that further election.
 
 - **(4)** This section also applies to all contributors under this Part—
 

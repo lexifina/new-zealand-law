@@ -12,7 +12,7 @@
 
   - **(b)** section 25 shall be read subject to the provisions of section 66 as if service for the purposes of the National Provident Fund Act 1950 were service in the Government service:
 
-  - **(c)** section 33 shall not apply in the case of any reduction of a contributor's salary by reason of his ceasing to hold any rank higher than his substantive rank but in the case of every such reversion at any time after 3 September 1939, the contributor shall receive a refund, without interest, of the amount of his contributions to the Fund in respect of the excess of his salary over the salary for the rank to which he reverts (except in respect of any period before the said date), and the amount of that excess shall not be deemed to form part of his salary for the purposes of this Act:
+  - **(c)** section 33 shall not apply in the case of any reduction of a contributor's salary by reason of his ceasing to hold any rank higher than his substantive rank but, in the case of every such reversion at any time after 3 September 1939, the contributor shall receive a refund, without interest, of the amount of his contributions to the Fund in respect of the excess of his salary over the salary for the rank to which he reverts (except in respect of any period before the said date), and the amount of that excess shall not be deemed to form part of his salary for the purposes of this Act:
 
   - **(d)** subsections (3) and (4) of section 42 shall not apply in the case of a contributor who retires only because his services are no longer required at the expiration of the period of his engagement unless the length of his contributory service as a permanent member is 12 years or more:
 
@@ -24,7 +24,7 @@
 - Section 63(1): amended, on 1 November 1976, by section 19 of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 63(2): amended, on 1 November 1976, by section 19 of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 63(3): amended, on 1 November 1976, by section 19 of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Section 63(3)(a): amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).
-- Section 63(3)(d): amended, on 24 November 1967, by section 7 of the Government Superannuation Fund Amendment Act 1967 (1967 No 141).
-- Section 63(3)(d) proviso: inserted (with effect on 24 November 1967), on 21 November 1973, by section 2(1) of the Government Superannuation Fund Amendment Act 1973 (1973 No 94).
-- Section 63(3)(d) proviso: amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Section 63(3)﻿(a): amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).
+- Section 63(3)﻿(d): amended, on 24 November 1967, by section 7 of the Government Superannuation Fund Amendment Act 1967 (1967 No 141).
+- Section 63(3)﻿(d) proviso: inserted (with effect on 24 November 1967), on 21 November 1973, by section 2(1) of the Government Superannuation Fund Amendment Act 1973 (1973 No 94).
+- Section 63(3)﻿(d) proviso: amended, on 1 November 1976, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).

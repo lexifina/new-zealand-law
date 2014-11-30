@@ -11,7 +11,7 @@
 
     - **(ii)** a deferred lump sum,—
 
-    in accordance with those regulations:
+    in accordance with those regulations; or
 
   - **(c)** if the contributor will not have attained the age of 50 years on the expiration of that period, elects to leave the contributor's contributions in the Fund, subject to the right to elect to take a refund under subsection (5).
 
@@ -21,11 +21,11 @@
 
 - **(4)** The contributor ceases to be a contributor to the Fund on the expiration of the day on which the notice is received by the Authority and, if the contributor elected to take a refund, that refund must be paid pursuant to the election as soon as practicable after that.
 
-- **(4A)** Notwithstanding anything to the contrary in this Act, nothing in this Part shall apply in respect of any period of Government service after the effective date of an election under subsection (1)(b).
+- **(4A)** Notwithstanding anything to the contrary in this Act, nothing in this Part shall apply in respect of any period of Government service after the effective date of an election under subsection (1)﻿(b).
 
-- **(5)** Any person who has made an election under subsection (1)(c) may at any time elect to have paid to the person the amount left by the person in the Fund, which shall be paid to the person without interest, except to the extent that the person qualifies under section 61S to have interest paid on part or all of that amount by reason of the person's having ceased Government service.
+- **(5)** Any person who has made an election under subsection (1)﻿(c) may at any time elect to have paid to the person the amount left by the person in the Fund, which shall be paid to the person without interest, except to the extent that the person qualifies under section 61S to have interest paid on part or all of that amount by reason of the person's having ceased Government service.
 
-- **(6)** In any case where a person has left contributions in the Fund under subsection (1)(c) and has not elected to take a refund under subsection (5)—
+- **(6)** In any case where a person has left contributions in the Fund under subsection (1)﻿(c) and has not elected to take a refund under subsection (5)—
 
   - **(a)** if, at the time when the person attains the age of 50 years, the person has not again become a contributor to the Fund, the amount so left by the person in the Fund shall be refunded to the person without interest except to the extent that the person qualifies under section 61S to have interest paid on all or part of that amount by reason of the person's having ceased Government service:
 
@@ -65,20 +65,20 @@
 - Section 61R(1): replaced, on 1 July 1991, by section 9(1) of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
 - Section 61R(1): amended, on 2 October 2001, by section 14(1) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61R(1): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 61R(1)(b): replaced, on 1 October 1995, by section 11(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 61R(1)﻿(b): replaced, on 1 October 1995, by section 11(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 61R(2): repealed, on 1 October 1995, by section 11(2) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 61R(3): repealed, on 2 October 2001, by section 14(2) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61R(4): replaced, on 2 October 2001, by section 14(2) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 61R(4A): inserted, on 1 October 1995, by section 30 of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 61R(5): replaced, on 1 July 1991, by section 9(1) of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
 - Section 61R(6): amended, on 1 July 1991, by section 9(4) of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
-- Section 61R(6)(a): amended, on 1 April 1991, by section 80 of the National Provident Fund Restructuring Act 1990 (1990 No 126).
-- Section 61R(6)(b)(i): amended, on 9 June 1995, by section 19(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Section 61R(6)(b)(ii): amended, on 9 June 1995, by section 19(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Section 61R(8)(a): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 61R(8)(a): amended, on 26 April 2005, by section 4(3) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Section 61R(8)(a)(ii): amended, on 1 April 1988, by section 10(1) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
-- Section 61R(8)(b): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 61R(6)﻿(a): amended, on 1 April 1991, by section 80 of the National Provident Fund Restructuring Act 1990 (1990 No 126).
+- Section 61R(6)﻿(b)﻿(i): amended, on 9 June 1995, by section 19(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 61R(6)﻿(b)﻿(ii): amended, on 9 June 1995, by section 19(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 61R(8)﻿(a): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 61R(8)﻿(a): amended, on 26 April 2005, by section 4(3) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 61R(8)﻿(a)﻿(ii): amended, on 1 April 1988, by section 10(1) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 61R(8)﻿(b): amended, on 26 April 2005, by section 4(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 61R(9): amended, on 1 April 1988, by section 10(2) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
-- Section 61R(9)(c): replaced, on 1 April 1988, by section 10(3) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
-- Section 61R(9)(c): amended, on 1 April 1990, by section 13(4) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
+- Section 61R(9)﻿(c): replaced, on 1 April 1988, by section 10(3) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Section 61R(9)﻿(c): amended, on 1 April 1990, by section 13(4) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).

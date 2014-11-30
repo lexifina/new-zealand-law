@@ -6,7 +6,7 @@
 
 - **(3)** For the purposes of applying the Government Superannuation Fund Act 1956 in accordance with subclause (1), **controlling authority**, in relation to that employee, means the board.
 
-- **(4)** In this section, references to the board include references to a company referred to in section 15B(5)(a) or (c).
+- **(4)** In this clause, references to the board include references to a company referred to in section 15B(5)﻿(a) or (c).
 
 ## History
 

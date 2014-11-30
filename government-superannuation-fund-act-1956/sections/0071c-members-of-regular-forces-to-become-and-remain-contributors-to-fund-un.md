@@ -33,13 +33,13 @@
 ## History
 
 - Section 71C: inserted, on 25 December 1986, by section 15(1) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
-- Section 71C(2)(a): repealed, on 1 April 1991, by section 80 of the National Provident Fund Restructuring Act 1990 (1990 No 126).
-- Section 71C(2)(b)(iii): amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).
-- Section 71C(2)(c)(iii): amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).
-- Section 71C(2)(d): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 71C(2)(d): amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).
-- Section 71C(2)(e): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 71C(2)(e): amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).
+- Section 71C(2)﻿(a): repealed, on 1 April 1991, by section 80 of the National Provident Fund Restructuring Act 1990 (1990 No 126).
+- Section 71C(2)﻿(b)﻿(iii): amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).
+- Section 71C(2)﻿(c)﻿(iii): amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).
+- Section 71C(2)﻿(d): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 71C(2)﻿(d): amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).
+- Section 71C(2)﻿(e): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 71C(2)﻿(e): amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).
 - Section 71C(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 71C(3): amended, on 1 April 1990, pursuant to section 102(5) of the Defence Act 1990 (1990 No 28).
 - Section 71C(4): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

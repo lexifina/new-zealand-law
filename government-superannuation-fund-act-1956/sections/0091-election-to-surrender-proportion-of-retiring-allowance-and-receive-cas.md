@@ -4,7 +4,7 @@
 
   - **(a)** in the case of a contributor to the Fund under Part 2A, Part 4, Part 5A, Part 6A, or Part 6B, 12 times the amount by which the annual retiring allowance is reduced by the surrender:
 
-  - **(b)** in the case of any other contributor (not being a contributor to whom section 71M of this Act or section 14 of the Government Superannuation Amendment Act 1970 applies or a person to whom an annual retiring allowance is payable under Part 6), 10.8 times the amount by which the annual retiring allowance is reduced by the surrender.
+  - **(b)** in the case of any other contributor (not being a contributor to whom section 71M of this Act or section 14 of the Government Superannuation Fund Amendment Act 1970 applies or a person to whom an annual retiring allowance is payable under Part 6), 10.8 times the amount by which the annual retiring allowance is reduced by the surrender.
 
 - **(2)** For the purposes of subsection (1) a contributor shall be deemed to be entitled to a retiring allowance under this Act in any case where he would have been so entitled if he had retired on the date of his election.
 
@@ -14,7 +14,7 @@
 
 - **(5)** Subject to subsection (6), any contributor who has made an election under subsection (1) may make a further election within 3 months before he ceases duty in the Government service (whether or not he will remain in the Government service on leave after ceasing duty), to thereupon receive not more than half the amount that he would be entitled to receive if he had been entitled to a retiring allowance when he made the election under subsection (1).
 
-- **(6)** Where the Authority has determined under section 36(2) or the second or third proviso to section 68(4) or the first proviso to section 69(1) to defer the commencement of the payment of a retiring allowance to a contributor or a contributor has made an election under section 61S(1)(d) or section 81P(1)(c), that contributor shall not be entitled to make any election under subsection (5).
+- **(6)** Where the Authority has determined under section 36(2) or the second or third proviso to section 68(4) or the first proviso to section 69(1) to defer the commencement of the payment of a retiring allowance to a contributor or a contributor has made an election under section 61S(1)﻿(d) or section 81P(1)﻿(c), that contributor shall not be entitled to make any election under subsection (5).
 
 - **(7)** Where any amount is paid to any contributor under subsection (5), interest shall be payable on that amount by the contributor at such rate as the Authority may determine for the period between the date on which the contributor receives that amount and the date on which he becomes entitled to his retiring allowance or the date of his death, whichever is the earlier.
 
@@ -44,9 +44,9 @@
 
 - Section 91: replaced, on 1 January 1981, by section 5 of the Government Superannuation Fund Amendment Act 1980 (1980 No 163).
 - Section 91(1): replaced (with effect on 1 April 1987), on 29 October 1987, by section 3 of the Government Superannuation Fund Amendment Act 1987 (1987 No 187).
-- Section 91(1)(a): amended, on 1 April 1990, by section 29(1) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
-- Section 91(1)(a): amended (with effect on 1 April 1988), on 8 May 1989, by section 5(1) of the Government Superannuation Fund Amendment Act 1989 (1989 No 23).
-- Section 91(1)(b): amended, on 1 April 1990, by section 29(2) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
+- Section 91(1)﻿(a): amended, on 1 April 1990, by section 29(1) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
+- Section 91(1)﻿(a): amended (with effect on 1 April 1988), on 8 May 1989, by section 5(1) of the Government Superannuation Fund Amendment Act 1989 (1989 No 23).
+- Section 91(1)﻿(b): amended, on 1 April 1990, by section 29(2) of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
 - Section 91(6): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 91(6): amended (with effect on 1 April 1988), on 8 May 1989, by section 5(1) of the Government Superannuation Fund Amendment Act 1989 (1989 No 23).
 - Section 91(6): amended, on 25 December 1986, by section 26(2) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).

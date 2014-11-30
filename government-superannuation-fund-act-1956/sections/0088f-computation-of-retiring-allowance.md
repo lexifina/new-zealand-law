@@ -52,7 +52,7 @@
 
 - **(4)** Any suspension, reduction, or cancellation of a retiring allowance under subsection (3) shall cease when the contributor attains the age of 55 years.
 
-- **(5)** For the purposes of subsection (3)(b), a contributor shall be considered to be medically unfit for further duty if, on the certificate of at least 2 medical practitioners approved by the Authority, it is established to the satisfaction of the Authority that, by reason of physical or mental disability, the contributor is and is likely to remain substantially unable to perform any duties which the Commissioner and the Authority consider are suitable and reasonable for the contributor.
+- **(5)** For the purposes of subsection (3)﻿(b), a contributor shall be considered to be medically unfit for further duty if, on the certificate of at least 2 medical practitioners approved by the Authority, it is established to the satisfaction of the Authority that, by reason of physical or mental disability, the contributor is and is likely to remain substantially unable to perform any duties which the Commissioner and the Authority consider are suitable and reasonable for the contributor.
 
 - **(6)** Any decision of the Authority under subsection (3) to suspend, reduce, or cancel a retiring allowance shall be disregarded for the purposes of sections 61N, 61O, and 61Q (as applied by section 88I).
 
@@ -64,17 +64,17 @@
 
 - Section 88F: inserted, on 29 March 1985, by section 2 of the Government Superannuation Fund Amendment Act (No 2) 1985 (1985 No 63).
 - Section 88F(1): replaced, on 1 April 1990, by section 27 of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
-- Section 88F(1)(a): replaced, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 88F(1)(b): replaced, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 88F(1)(c): inserted, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 88F(1)﻿(a): replaced, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 88F(1)﻿(b): replaced, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 88F(1)﻿(c): inserted, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 88F(2): replaced, on 1 April 1990, by section 27 of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
 - Section 88F(2A): inserted, on 1 April 1990, by section 27 of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
 - Section 88F(2B): inserted, on 1 April 1990, by section 27 of the Government Superannuation Fund Amendment Act 1990 (1990 No 30).
 - Section 88F(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 88F(3)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 88F(3)(c): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 88F(3)(d): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 88F(3)(e): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 88F(3)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 88F(3)﻿(c): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 88F(3)﻿(d): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 88F(3)﻿(e): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 88F(5): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 88F(5): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 88F(6): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

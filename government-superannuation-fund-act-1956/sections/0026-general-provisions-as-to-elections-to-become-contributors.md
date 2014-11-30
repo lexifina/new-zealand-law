@@ -25,7 +25,7 @@
 ## History
 
 - Section 26(1) proviso: replaced (with effect on 1 April 1975), on 1 November 1976, by section 5 of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Section 26(1) proviso paragraph (b): amended, on 2 October 2001, by section 4(3)(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 26(1) proviso paragraph (b): amended, on 2 October 2001, by section 4(3)﻿(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 26(4): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 26(5): replaced, on 1 April 1961, by section 6(1) of the Government Superannuation Fund Amendment Act 1959 (1959 No 85).
 - Section 26(5): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

@@ -27,7 +27,7 @@
 ## History
 
 - Section 60A: inserted (with effect on 1 April 1975), on 1 November 1976, by section 10 of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Section 60A(3)(a): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 60A(3)(a): amended, on 1 April 1991, by section 80 of the National Provident Fund Restructuring Act 1990 (1990 No 126).
-- Section 60A(3)(b)(i): amended, on 9 June 1995, by section 19(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Section 60A(3)(b)(ii): amended, on 9 June 1995, by section 19(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 60A(3)﻿(a): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 60A(3)﻿(a): amended, on 1 April 1991, by section 80 of the National Provident Fund Restructuring Act 1990 (1990 No 126).
+- Section 60A(3)﻿(b)﻿(i): amended, on 9 June 1995, by section 19(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 60A(3)﻿(b)﻿(ii): amended, on 9 June 1995, by section 19(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).

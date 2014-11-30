@@ -6,7 +6,7 @@
 
   - **(a)** applies to any child to whom section 47(1) (before it was amended by section 5 of the Government Superannuation Fund Amendment Act 2003) or section 47(2) applied immediately before 1 July 2002:
 
-  - **(b)** applies to any child to whom section 79(3) (before it was repealed by section 3 of the Government Superannuation Fund Amendment Act 1989) or section 87(1)(d) (before it was repealed by section 2 of the Government Superannuation Fund Amendment Act 1987) applied immediately before 1 July 2002:
+  - **(b)** applies to any child to whom section 79(3) (before it was repealed by section 3 of the Government Superannuation Fund Amendment Act 1989) or section 87(1)﻿(d) (before it was repealed by section 2 of the Government Superannuation Fund Amendment Act 1987) applied immediately before 1 July 2002:
 
   - **(c)** does not affect the entitlement of any child to be paid a children's allowance before 1 July 2002.
 
@@ -28,7 +28,7 @@
 - Section 47(1): replaced, on 11 March 2003, by section 5 of the Government Superannuation Fund Amendment Act 2003 (2003 No 2).
 - Section 47(1A): inserted, on 11 March 2003, by section 5 of the Government Superannuation Fund Amendment Act 2003 (2003 No 2).
 - Section 47(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 47(2)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 47(2)﻿(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 47(3): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 47(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 47(4): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

@@ -4,7 +4,7 @@
 
 - **(2)** Every such election shall be irrevocable.
 
-- **(3)** Where any such election is made, the Judge shall be entitled to receive the refund of contributions without interest unless interest is payable under section 61S(1)(a) (as applied by section 74IA), and no sum shall be payable under this Part in the event of his death.
+- **(3)** Where any such election is made, the Judge shall be entitled to receive the refund of contributions without interest unless interest is payable under section 61S(1)﻿(a) (as applied by section 74IA), and no sum shall be payable under this Part in the event of his death.
 
 ## History
 

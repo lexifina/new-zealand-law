@@ -25,6 +25,8 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): se
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): section 66
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Crown Entities Amendment Act 2013 (2013 No 51): section 72
 
 Public Finance Amendment Act 2013 (2013 No 50): section 57
@@ -83,7 +85,7 @@ Government Superannuation Fund Amendment Act 1997
 
 Judicial Superannuation Determination 1996
 
-Department of Justice (Restructuring) Act 1995 (1995 No 39): sections 3(1)(c), 10(3)
+Department of Justice (Restructuring) Act 1995 (1995 No 39): sections 3(1)﻿(c), 10(3)
 
 Government Superannuation Fund Amendment Act 1995
 
@@ -116,8 +118,6 @@ State Sector Amendment Act (No 2) 1989 (1989 No 136): section 31(1)
 Public Finance Act 1989 (1989 No 44): sections 83(7), 86(1)
 
 Government Superannuation Fund Amendment Act 1989 (1989 No 23)
-
-Superannuation Schemes Act 1989 (1989 No 10): sections 31(1), 32(3)
 
 State Sector Act 1988 (1988 No 20): sections 87, 90(a)
 
@@ -161,7 +161,7 @@ Government Superannuation Fund Amendment Act 1969
 
 Government Superannuation Fund Amendment Act 1967 (1967 No 141)
 
-Tokelau Amendment Act 1967 (1967 No 38): section 16(1)(c), (d)
+Tokelau Amendment Act 1967 (1967 No 38): section 16(1)﻿(c), (d)
 
 Niue Act 1966 (1966 No 38): section 733(4)
 

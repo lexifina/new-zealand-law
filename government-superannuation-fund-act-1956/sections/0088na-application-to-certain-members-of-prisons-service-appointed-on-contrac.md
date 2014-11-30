@@ -17,5 +17,5 @@
 ## History
 
 - Section 88NA: inserted, on 1 August 1990, by section 10 of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
-- Section 88NA(1)(a): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 88NA(1)﻿(a): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 88NA(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
