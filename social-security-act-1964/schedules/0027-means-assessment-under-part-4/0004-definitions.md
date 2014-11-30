@@ -22,11 +22,11 @@ For the purpose of a means assessment as to assets conducted under section 146,�
 
 - **(e)** a lump sum paid to the person under Schedule 1 of the Accident Compensation Act 2001, or a lump sum payment of an independence allowance under Part 13 of the Accident Insurance Act 1998 or Part 4 of Schedule 1 of that Act; but this exemption applies only in the first 12 months after the payment is made:
 
-- **(ea)** any contributions to, or any member's interest in, any KiwiSaver scheme that is registered under the KiwiSaver Act 2006, except the following:
+- **(ea)** any contributions to, or any member's interest in, any KiwiSaver scheme that is registered under subpart 2 of Part 4 of the Financial Markets Conduct Act 2013, except the following:
 
   - **(i)** money withdrawn from such a scheme:
 
-  - **(ii)** money that the member is entitled to withdraw from the scheme under clause 4(3) of the KiwiSaver scheme rules under that Act:
+  - **(ii)** money that the member is entitled to withdraw from the scheme under clause 4(3) of the KiwiSaver scheme rules under the KiwiSaver Act 2006:
 
   - **(iii)** money that the member has applied to withdraw and that would be a permitted withdrawal under those rules:
 
@@ -38,3 +38,5 @@ For the purpose of a means assessment as to assets conducted under section 146,�
 - Schedule 27 Part 2 clause 4 *assets* paragraph (c): repealed, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 Part 2 clause 4 *exempt assets* paragraph (e): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 27 Part 2 clause 4 *exempt assets* paragraph (ea): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Schedule 27 clause 4 *exempt assets* paragraph (ea): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 27 clause 4 *exempt assets* paragraph (ea)(ii): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

@@ -31,6 +31,8 @@ Companies Amendment Act 2013 (2013 No 111): section 14
 
 Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97): section 25
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): section 161
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9

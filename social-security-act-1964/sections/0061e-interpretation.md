@@ -32,11 +32,11 @@
 
     - **(ii)** money invested in securities, bonds, or debentures, or advanced on mortgage:
 
-    - **(iia)** money withdrawn from a KiwiSaver scheme registered under the KiwiSaver Act 2006:
+    - **(iia)** money withdrawn from a KiwiSaver scheme registered under subpart 2 of Part 4 of the Financial Markets Conduct Act 2013:
 
     - **(iii)** money invested in shares in a partnership or limited liability company or other incorporated or unincorporated body; but
 
-  - **(ab)** does not include any contributions to, or any member's interest in, any KiwiSaver scheme that is registered under the KiwiSaver Act 2006; and
+  - **(ab)** does not include any contributions to, or any member's interest in, any KiwiSaver scheme that is registered under subpart 2 of Part 4 of the Financial Markets Conduct Act 2013; and
 
   - **(b)** does not include any specified item or amount of cash assets, or cash assets of a specified kind, that is declared not to be cash assets for the purposes of this Act by regulations made under section 132
 
@@ -115,7 +115,9 @@
 - Section 61E(1) *cash assets*: replaced, on 26 September 2002, by section 12 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 61E(1) *cash assets* paragraph (a)(i): replaced, on 15 April 2005, by section 4(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 61E(1) *cash assets* paragraph (a)(iia): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Section 61E(1) *cash assets* paragraph (a)(iia): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 61E(1) *cash assets* paragraph (ab): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Section 61E(1) *cash assets* paragraph (ab): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 61E(1) *deferred payment disposition*: replaced, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 61E(1) *mortgage security* paragraph (b): amended, on 1 July 1994, pursuant to section 3 of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 61E(1) *owner* paragraph (ba): inserted, on 1 July 2005, by section 4(3) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
