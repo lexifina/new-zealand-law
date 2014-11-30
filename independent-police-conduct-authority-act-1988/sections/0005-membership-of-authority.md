@@ -2,7 +2,7 @@
 
 - **(1)** The Authority consists of up to 5 members appointed by the Governor-General on the recommendation of the House of Representatives.
 
-- **(2)** Subsection (1) applies despite section 28(1)(b) of the Crown Entities Act 2004.
+- **(2)** Subsection (1) applies despite section 28(1)﻿(b) of the Crown Entities Act 2004.
 
 ## History
 

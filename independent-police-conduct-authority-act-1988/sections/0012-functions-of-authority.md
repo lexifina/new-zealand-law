@@ -14,13 +14,13 @@
 
 - **(2)** In the course of taking action in respect of any complaint the Authority may investigate any apparent misconduct or neglect of duty by a Police employee, or any Police practice, policy, or procedure, which appears to the Authority to relate to the complaint, notwithstanding that the complaint itself does not refer to that misconduct, neglect, practice, policy, or procedure.
 
-- **(2A)** The Authority may receive complaints relating to a matter specified in subsection (1)(a) that occurred before, on, or after 1 April 1989.
+- **(2A)** The Authority may receive complaints relating to a matter specified in subsection (1)﻿(a) that occurred before, on, or after 1 April 1989.
 
 - **(3)** Nothing in subsection (1) shall authorise the Authority to investigate any matter relating to the terms and conditions of service of any person as a Police employee.
 
 ## History
 
-- Section 12(1)(a)(i): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 12(1)﻿(a)﻿(i): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 12(2): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 12(2A): inserted, on 29 November 2007, by section 13 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 12(3): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

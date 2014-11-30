@@ -12,7 +12,7 @@
 
   - **(b)** where it considers it appropriate, transmit to the Attorney-General for tabling in the House of Representatives such report on the matter as it thinks fit.
 
-- **(3)** The Attorney-General shall, as soon as practicable after receiving a report under subsection (2)(b), lay the report before the House of Representatives.
+- **(3)** The Attorney-General shall, as soon as practicable after receiving a report under subsection (2)﻿(b), lay the report before the House of Representatives.
 
 ## History
 

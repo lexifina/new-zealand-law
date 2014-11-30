@@ -32,8 +32,8 @@
 
 ## History
 
-- Section 33(1)(a): substituted, on 29 November 2007, by section 23 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
-- Section 33(1)(b): substituted, on 29 November 2007, by section 23 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 33(1)﻿(a): substituted, on 29 November 2007, by section 23 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 33(1)﻿(b): substituted, on 29 November 2007, by section 23 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 33(4): amended, on 1 February 1993, by section 56(1) of the Defamation Act 1992 (1992 No 105).
 - Section 33(5): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 33(6): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
