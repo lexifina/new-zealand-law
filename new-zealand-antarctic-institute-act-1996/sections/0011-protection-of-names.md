@@ -8,7 +8,7 @@
 
   - **(c)** New Zealand Antarctic Programme:
 
-  - **(d)** any other name that so resembles any name listed in paragraphs (a) to (c), as to be likely to mislead any person.
+  - **(d)** any other name that so resembles any name listed in paragraphs (a) to (c) as to be likely to mislead any person.
 
 - **(2)** No person other than the Institute and the Board shall, either alone or with any other person or persons,—
 

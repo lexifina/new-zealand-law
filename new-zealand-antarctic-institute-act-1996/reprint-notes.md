@@ -19,7 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Crown Entities Amendment Act 2013 (2013 No 51): section 72
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
+Crown Entities Amendment Act 2013 (2013 No 51): section 72
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 

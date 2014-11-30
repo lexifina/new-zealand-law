@@ -1,6 +1,6 @@
 # Section 12: Transfer of Crown assets and liabilities relating to New Zealand Antarctic Programme
 
-- **(1)** Notwithstanding any Act, rule of law, or agreement, the Minister may, on behalf of the Crown—
+- **(1)** Notwithstanding any Act, rule of law, or agreement, the Minister may, on behalf of the Crown,—
 
   - **(a)** transfer to the Institute assets and liabilities of the Crown:
 
