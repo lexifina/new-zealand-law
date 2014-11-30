@@ -6,7 +6,7 @@
 
   - **(aa)** in the case of a person who is apparently younger than 20, the person has undergone a breath screening test under section 68 and it appears to the officer that the breath of the person who underwent the test contains alcohol; or
 
-  - **(ab)** in the case of any other person, the person has undergone a breath screening test under section 68 and it appears to the officer that the proportion of alcohol in the breath of the person who underwent the test exceeds 400 micrograms of alcohol per litre of breath; or
+  - **(ab)** in the case of any other person, the person has undergone a breath screening test under section 68 and it appears to the officer that the proportion of alcohol in the breath of the person who underwent the test exceeds 250 micrograms of alcohol per litre of breath; or
 
   - **(b)**
 
@@ -30,6 +30,16 @@
 
   an enforcement officer may require the person to undergo without delay at that place an evidential breath test (whether or not the person has already undergone a breath screening test).
 
+- **(4A)** An enforcement officer who requires a person to undergo an evidential breath test under subsection (4) must, without delay, advise the person—
+
+  - **(a)** that if the person fails or refuses to undergo the evidential breath test, the person will be required to permit the taking of a blood specimen under section 72(1)(a); and
+
+  - **(b)** that if the result of a blood test indicates the presence of alcohol in the person’s blood the person may be issued with an infringement offence notice or charged with an offence, depending on the proportion of alcohol; and
+
+  - **(c)** of the infringement fee payable for a breach of section 56(2B); and
+
+  - **(d)** that the person may be liable to pay a blood test fee and associated medical costs, whether or not the result of the blood test establishes that the person has committed an offence against this Act.
+
 - **(5)** A person must—
 
   - **(a)** accompany the officer to a place when required to do so under this section:
@@ -48,4 +58,6 @@
 - Section 69(1)(a): substituted, on 7 August 2011, by section 32(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 69(1)(aa): inserted, on 7 August 2011, by section 32(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 69(1)(ab): inserted, on 7 August 2011, by section 32(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 69(1)(ab): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 69(1)(b): repealed, on 7 August 2011, by section 32(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 69(4A): inserted, on 1 December 2014, by section 9 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).

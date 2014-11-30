@@ -8,11 +8,11 @@
 
 - **(2)** A blood, breath, saliva, urine, perspiration, or eye vapour specimen taken under this section must be labelled that it was taken for statistical or research purposes, and evidence as to the proportion of alcohol or of a drug found in that specimen is not admissible in any civil or criminal proceedings in any court or in proceedings before a person acting judicially.
 
-- **(2A)** A constable or Police employee may, for research purposes, examine a breath specimen taken under section 68 or a blood specimen taken under section 72 or 73 to determine the alcohol level of any driver involved in a serious injury or fatal accident who the constable or Police employee believes has been drinking.
+- **(2A)**
 
-- **(2B)** If the breath screening test of the breath specimen examined under subsection (2A) produces a result between 250 micrograms and 400 micrograms of alcohol per litre of breath (both measures inclusive), the constable or Police employee (as the case may be) must forward the result and the relevant crash report to the Secretary.
+- **(2B)**
 
-- **(2C)** If the blood test of the blood specimen examined under subsection (2A) produces a result between 50 milligrams of alcohol per 100 millilitres of blood and 80 milligrams of alcohol per 100 millilitres of blood (both measures inclusive), the enforcement officer must forward the result and the relevant crash report to the Secretary.
+- **(2C)**
 
 - **(3)** Subsections (5) and (6) of section 73 apply to every blood, breath, saliva, urine, perspiration, or eye vapour specimen taken under this section as if the specimen had been taken under that section.
 
@@ -22,7 +22,7 @@
 
 - Section 209(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 209(2): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).
-- Section 209(2A): inserted, on 7 August 2011, by section 91 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 209(2B): inserted, on 7 August 2011, by section 91 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 209(2C): inserted, on 7 August 2011, by section 91 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 209(2A): repealed, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 209(2B): repealed, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 209(2C): repealed, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 209(4): added, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).

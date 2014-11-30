@@ -2,7 +2,17 @@
 
 - **(1)** A person commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person's breath, as ascertained by an evidential breath test subsequently undergone by the person under section 69, exceeds 400 micrograms of alcohol per litre of breath.
 
+- **(1A)** A person commits an infringement offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person's breath, as ascertained by an evidential breath test subsequently undergone by the person under section 69, exceeds 250 micrograms of alcohol per litre of breath but does not exceed 400 micrograms of alcohol per litre of breath.
+
 - **(2)** A person commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section 72 or section 73, exceeds 80 milligrams of alcohol per 100 millilitres of blood.
+
+- **(2A)** A person commits an infringement offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section 72(1)(b) to (e) or 73, exceeds 50 milligrams of alcohol per 100 millilitres of blood but does not exceed 80 milligrams of alcohol per 100 millilitres of blood.
+
+- **(2B)** A person commits an infringement offence if—
+
+  - **(a)** the person fails or refuses to undergo an evidential breath test after having been required to do so under section 69; and
+
+  - **(b)** analysis of a blood specimen subsequently taken from the person under section 72(1)(a) indicates that the person drove or attempted to drive a motor vehicle on a road while the proportion of alcohol in the person's blood exceeded 50 milligrams of alcohol per 100 millilitres of blood but did not exceed 80 milligrams of alcohol per 100 millilitres of blood.
 
 - **(3)** If a person is convicted of a first or second offence against subsection (1) or subsection (2),—
 
@@ -24,5 +34,8 @@
 
 ## History
 
+- Section 56(1A): inserted, on 1 December 2014, by section 5(1) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 56(2A): inserted, on 1 December 2014, by section 5(2) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 56(2B): inserted, on 1 December 2014, by section 5(2) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 56(4): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 56(4A): inserted, on 16 January 2006, by section 31(3) of the Land Transport Amendment Act 2005 (2005 No 77).

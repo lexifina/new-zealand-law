@@ -464,7 +464,7 @@
 
   - **(b)** in the case of a person who is apparently younger than 20, that the breath of the person who underwent the test contains alcohol; or
 
-  - **(c)** in the case of any other person, that the proportion of alcohol in the breath of the person who underwent the test exceeds 400 micrograms of alcohol per litre of breath
+  - **(c)** in the case of any other person, that the proportion of alcohol in the breath of the person who underwent the test exceeds 250 micrograms of alcohol per litre of breath
 
   **premises**, in sections 130 and 131, includes a vehicle, rail vehicle, carriage, box, or receptacle; but does not include a dwelling or Maori reservation constituted by or under the Maori Affairs Act 1953 or Part 17 of Te Ture Whenua Maori Act 1993
 
@@ -968,6 +968,7 @@
 - Section 2(1) *performance agreement*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *permanent speed limit*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *positive*: inserted, on 7 August 2011, by section 4(9) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *positive* paragraph (c): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 2(1) *positive evidential breath test*: repealed, on 7 August 2011, by section 4(9) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *premises*: amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *prescription medicine*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).

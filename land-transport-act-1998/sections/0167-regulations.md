@@ -90,7 +90,7 @@
 
     - **(i)** an offence against any of sections 35(1), 36(1), 38(1), and 39(1) (which relate to reckless or dangerous driving, careless or inconsiderate driving causing injury or death, and failing to stop after an accident):
 
-    - **(ii)** an offence against any of sections 56(1), 56(2), 57A, 58(1), 60(1), 61(1), 61(2), 62(1), and 62(1B) (which relate to offences involving alcohol or drugs):
+    - **(ii)** an offence against any of sections 56, 57, 57A, 58(1), 60(1), 61(1), 61(2), 62(1), and 62(1B) (which relate to offences involving alcohol or drugs):
 
     - **(iii)** an offence against section 33(1) (which relates to applying for or obtaining a driver licence while disqualified from doing so):
 
@@ -110,6 +110,7 @@
 - Section 167(1)(mb): inserted, on 1 October 2007, by section 78(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(mc): inserted, on 1 November 2009, by section 25 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(1)(mc): amended, on 1 November 2009, by section 34 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 167(2)(a)(ii): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 167(2)(a)(ii): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(2)(a)(ii): amended, on 1 November 2009, by section 39(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 167(2)(a)(iv): amended, on 10 May 2011, by section 87(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

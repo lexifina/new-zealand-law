@@ -2,6 +2,8 @@
 
 - **(1)** It is a defence to proceedings for an offence against section 60 (which relates to failing or refusing to supply a blood specimen) if the court is satisfied, on the evidence of a medical practitioner, that the taking of a blood specimen from the defendant would have been prejudicial to the defendant's health.
 
+- **(1AA)** Subsection (1) is subject to section 60(3B) and (3C).
+
 - **(1A)** It is a defence to proceedings for an offence against section 57A(1) or 62(1B) if the court is satisfied that the person has consumed the relevant qualifying drug—
 
   - **(a)** in accordance with—
@@ -28,7 +30,7 @@
 
     - **(ii)** in the case of a person who holds an alcohol interlock licence or a zero alcohol licence, the person's breath did not contain alcohol; or
 
-    - **(iii)** in any other case, the proportion of alcohol in the person’s breath did not exceed 400 micrograms of alcohol per litre of breath; or
+    - **(iii)** in any other case, the proportion of alcohol in the person’s breath did not exceed 250 micrograms of alcohol per litre of breath; or
 
   - **(b)** any evidence given in respect of the results of a blood test indicates that,—
 
@@ -36,7 +38,7 @@
 
     - **(ii)** in the case of a person who holds an alcohol interlock licence or a zero alcohol licence, the person's blood did not contain alcohol; or
 
-    - **(iii)** in any other case, the proportion of alcohol in the person’s blood did not exceed 80 milligrams of alcohol per 100 millilitres of blood.
+    - **(iii)** in any other case, the proportion of alcohol in the person’s blood did not exceed 50 milligrams of alcohol per 100 millilitres of blood.
 
 - **(3A)** It is no defence to proceedings for an offence against section 60 (which relates to failing or refusing to supply a blood specimen) that—
 
@@ -59,11 +61,14 @@
 ## History
 
 - Section 64(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 64(1AA): inserted, on 1 December 2014, by section 7 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 64(1A): inserted, on 1 November 2009, by section 13 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 64(1A): amended, on 1 November 2009, by section 15(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 64(1A)(a)(ii): amended, on 1 November 2009, by section 15(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 64(1B): inserted, on 1 November 2009, by section 13 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 64(2): amended, on 29 December 2001, by section 5(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 64(3): substituted, on 7 August 2011, by section 28 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 64(3)(a)(iii): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 64(3)(b)(iii): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 64(3A): inserted, on 22 June 2005, by section 35 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 64(4)(a): amended, on 29 December 2001, by section 5(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).

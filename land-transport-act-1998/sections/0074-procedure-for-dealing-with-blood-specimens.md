@@ -36,7 +36,9 @@
 
     - **(ii)** if the defendant is arrested under a warrant under section 34 of the Criminal Procedure Act 2011 in respect of any such offence, the date on which the defendant is so arrested; or
 
-    - **(iii)** in any case to which subparagraph (i) or subparagraph (ii) does not apply, the date on which the defendant is first charged in court with any such offence; and
+    - **(iia)** in the case of an infringement offence, the date on which the defendant is served with an infringement notice in respect of the infringement offence; or
+
+    - **(iii)** in any case to which subparagraph (i), (ii), or (iia) does not apply, the date on which the defendant is first charged in court with any such offence; and
 
   - **(b)** state the full name and address and the occupation of the person and the date of the alleged offence; and
 
@@ -57,4 +59,6 @@
 - Section 74(5)(b)(ii): substituted, on 5 November 2011, by section 35(7) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(6): amended, on 5 November 2011, by section 35(8) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(7)(a)(ii): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 74(7)(a)(iia): inserted, on 1 December 2014, by section 12 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 74(7)(a)(iii): replaced, on 1 December 2014, by section 12 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 74(8): amended, on 5 November 2011, by section 35(9) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

@@ -24,6 +24,14 @@
 
 - **(3A)** Subsection (3)(b) does not apply if an order is made under section 65.
 
+- **(3B)** Subsection (3C) applies to a person who—
+
+  - **(a)** is required to permit a blood specimen to be taken under section 72(1)(a), (b), or (e); and
+
+  - **(b)** when required, on a previous occasion, to permit a blood specimen to be taken under section 72(1)(a), (b), or (e), was medically or physically unable to provide a blood specimen.
+
+- **(3C)** A person described in subsection (3B) who is medically or physically unable to provide a blood specimen is presumed, in the absence of proof to the contrary, to have refused to permit a blood specimen to be taken.
+
 - **(4)** For the purposes of this section, a conviction for an offence against a provision of the Transport Act 1962 corresponding to an offence specified in subsection (3) is to be treated as a conviction for an offence specified in that subsection.
 
 - **(5)** The imposition of a mandatory disqualification under this section is subject to section 81.
@@ -37,3 +45,5 @@
 - Section 60(1)(d): added, on 1 November 2009, by section 10(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 60(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 60(3A): inserted, on 16 January 2006, by section 33(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 60(3B): inserted, on 1 December 2014, by section 6 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 60(3C): inserted, on 1 December 2014, by section 6 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
