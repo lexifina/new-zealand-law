@@ -6,4 +6,8 @@
 
   - **(b)** opting in (whether as an employee who becomes liable for automatic deduction of contributions from his or her salary or wages or otherwise).
 
-- **(2)** This subpart also provides for employers to be exempt employers, with the effect that the automatic enrolment rules will not apply to their employees when they start new employment.
+- **(2)** Subpart 4 of Part 4 also provides for employers to be exempt employers, with the effect that the automatic enrolment rules will not apply to their employees when they start new employment.
+
+## History
+
+- Section 9(2): amended, on 1 December 2014, by section 78 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

@@ -1,5 +1,7 @@
 # Section 166: This subpart overrides provisions to contrary in trust deed
 
-- **(1)** The provisions of this subpart override contrary provisions in the trust deed of a KiwiSaver scheme.
+*[repealed]*
 
-- **(2)** This section is subject to section 169(5).
+## History
+
+- Section 166: repealed, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

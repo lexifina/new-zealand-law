@@ -23,7 +23,7 @@ KiwiSaver (Vulnerable Children) Amendment Act 2014
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): section 140
 
-Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): sections 91, 101(3), (6), (7), 105, 107
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): sections 74–109
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): section 147
 
@@ -31,38 +31,30 @@ Legislation Act 2012 (2012 No 119): section 77(3)
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): sections 228–238
 
-Criminal Procedure Act 2011 (2011 No 81): section 413
-
 Student Loan Scheme Act 2011 (2011 No 62): section 223
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): sections 210, 211
-
-Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): section 15
-
-Auditor Regulation Act 2011 (2011 No 21): section 82
-
-Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): section 62
 
 KiwiSaver Amendment Act 2011
 
 Financial Markets Authority Act 2011 (2011 No 5): sections 82, 85(1)
 
-Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): sections 172–180
+Taxation (GST and Remedial Matters) Act 2010 (2010 No 130):
+Part 5
 
-Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): sections 176–189
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109):
+Part 4
 
 Immigration Act 2009 (2009 No 51): section 406(1)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34):
 Part 4
 
-Taxation (Budget Tax Measures) Act 2009 (2009 No 14): sections 5–6
+Taxation (Budget Tax Measures) Act 2009 (2009 No 14): section 5
 
 Employment Relations Amendment Act 2008 (2008 No 106): section 10
 
 Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 43–46, 48, 50
-
-Financial Advisers Act 2008 (2008 No 91): section 162
 
 Policing Act 2008 (2008 No 72): section 116(a)(vii)
 
@@ -72,10 +64,10 @@ Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 
 
 Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 27–62, 63(2), (3), 64–103
 
-Income Tax Act 2007 (2007 No 97): sections ZA 1(1), ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
-Taxation (KiwiSaver and Company Tax Rate) Amendment Act 2007 (2007 No 19): sections 58–63, 65–68, 69(2), (3)
+Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): sections 58–60, 62, 63, 65, 69(3)
 
-Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 221–227
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 222–225, 226(a), (c), 227
 
 KiwiSaver Act Commencement Order 2006

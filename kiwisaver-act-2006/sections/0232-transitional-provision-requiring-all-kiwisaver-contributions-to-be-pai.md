@@ -1,9 +1,7 @@
 # Section 232: Transitional provision requiring all KiwiSaver contributions to be paid to Commissioner in first 3 months
 
-- **(1)** Every person who wishes to pay an amount of contribution in the first 3 months must pay it to the Commissioner.
+*[repealed]*
 
-- **(2)** No provider may accept payment of any amount of contribution in the first 3 months.
+## History
 
-- **(3)** Subparts 2 and 3 of Part 3 apply to the amount of contribution.
-
-- **(4)** **First 3 months** means the 3 months starting on the date of commencement of the automatic enrolment rules.
+- Section 232: repealed, on 1 December 2014, by section 102 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

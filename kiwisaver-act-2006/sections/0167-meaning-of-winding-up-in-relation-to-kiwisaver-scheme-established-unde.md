@@ -1,7 +1,7 @@
 # Section 167: Meaning of winding up in relation to KiwiSaver scheme established under umbrella trust
 
-In this subpart, **winding up**, in relation to a KiwiSaver scheme that is established as a KiwiSaver scheme under an umbrella trust,—
+*[repealed]*
 
-- **(a)** means the winding up of the KiwiSaver scheme; and
+## History
 
-- **(b)** does not relate to the registered superannuation scheme.
+- Section 167: repealed, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

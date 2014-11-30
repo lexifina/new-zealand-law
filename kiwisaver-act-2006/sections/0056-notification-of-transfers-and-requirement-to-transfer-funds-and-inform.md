@@ -46,9 +46,9 @@
 
 - **(6)** The circumstances are that—
 
-  - **(a)** the trustees (in the case of a restricted KiwiSaver scheme) have, or the manager (in the case of any other KiwiSaver scheme) has, under section 119D, notified members of the old scheme of a proposal to transfer all of the members of the old scheme to another scheme; or
+  - **(a)** members have been notified of a proposal to transfer all of the members of the old scheme to another scheme under section 180 of the Financial Markets Conduct Act 2013; or
 
-  - **(b)** the trustees have, under section 173, lodged a copy of a winding-up order or resolution with the FMA (in the case of a restricted KiwiSaver scheme) or notified the manager of a winding-up order or resolution (in the case of any other KiwiSaver scheme).
+  - **(b)** a copy of a winding-up order or resolution of the old scheme has been given to the FMA under section 212 of that Act.
 
 ## History
 
@@ -58,4 +58,4 @@
 - Section 56(3)(c)(v): repealed, on 19 December 2007, by section 45 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 56(3)(c)(vi): added, on 1 July 2007, by section 63 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 56(5): added, on 1 May 2011, by section 8 of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 56(6): added, on 1 May 2011, by section 8 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 56(6): replaced, on 1 December 2014, by section 86 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

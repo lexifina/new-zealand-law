@@ -8,9 +8,9 @@
 
     - **(i)** the employer did not supply the employee with an information pack within 7 days of the employee starting new employment with the employer; or
 
-    - **(ii)** the Commissioner did not send an investment statement under section 50(3)(c); or
+    - **(ii)** the Commissioner did not send the product disclosure statement under section 50(3)(c); or
 
-    - **(iii)** the employer did not supply an investment statement under section 43 (if an employer’s choice of KiwiSaver scheme is effective); or
+    - **(iii)** the employer did not supply the product disclosure statement under section 43 (if an employer’s choice of KiwiSaver scheme is effective); or
 
     - **(iv)** events outside the control of the employee meant that the opt-out notice could not be given within the time limit and, in the opinion of the Commissioner, it is reasonable that a late opt-out notice be accepted; or
 
@@ -22,6 +22,8 @@
 
 ## History
 
+- Section 18(1)(b)(ii): amended, on 1 December 2014, by section 79 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 18(1)(b)(iii): amended, on 1 December 2014, by section 79 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 18(1)(b)(iv): amended (with effect on 1 July 2007), on 19 December 2007, by section 35(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 18(1)(b)(v): added (with effect on 1 July 2007), on 19 December 2007, by section 35(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 18(2): amended (with effect on 1 July 2007), on 19 December 2007, by section 35(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

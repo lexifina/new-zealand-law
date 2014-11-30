@@ -1,13 +1,7 @@
 # Section 233: Transitional provision: pre-1 July 2007 securities law documentation
 
-- **(1)** This section applies to the following documents:
-
-  - **(a)** a prospectus that is registered under the Securities Act 1978 before 1 July 2007:
-
-  - **(b)** an investment statement under the Securities Act 1978 that is dated before 1 July 2007.
-
-- **(2)** A document to which this section applies is as valid and effectual as it would have been if the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 had not been enacted and as if the relevant KiwiSaver scheme or complying superannuation fund had not changed as a result.
+*[repealed]*
 
 ## History
 
-- Section 233: added, on 1 July 2007, by section 68 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 233: repealed, on 1 December 2014, by section 102 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

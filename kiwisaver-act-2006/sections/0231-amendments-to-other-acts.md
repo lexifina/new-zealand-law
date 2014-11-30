@@ -1,3 +1,7 @@
 # Section 231: Amendments to other Acts
 
-The enactments specified in Schedule 3 are amended in the manner shown in that schedule.
+*[repealed]*
+
+## History
+
+- Section 231: repealed, on 1 December 2014, by section 102 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

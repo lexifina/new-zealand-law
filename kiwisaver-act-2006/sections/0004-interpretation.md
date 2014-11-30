@@ -8,11 +8,7 @@
 
   - **(b)** the person’s last known electronic address, if the person consents to notices under this Act being given to the person’s electronic address
 
-  **administration manager**,—
-
-  - **(a)** in relation to a restricted KiwiSaver scheme, means a person to whom the trustees have contracted some or all of the administration of the scheme; and
-
-  - **(b)** in relation to any other KiwiSaver scheme, means a person to whom the manager has contracted some or all of the administration of the scheme
+  **administration manager** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **Australian complying superannuation scheme** means an entity that is a complying superannuation fund for the purposes of Part 5, Division 2 of the Superannuation Industry (Supervision) Act 1993 (Aust) and that is regulated by the Australian Prudential Regulation Authority
 
@@ -22,7 +18,7 @@
 
   **Commissioner** means the Commissioner of Inland Revenue as defined in section 3(1) of the Tax Administration Act 1994
 
-  **complying superannuation fund** has the same meaning as in section YA 1 of the Income Tax Act 2007
+  **complying superannuation fund** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **contribution** means any contribution to a KiwiSaver scheme, including an employer contribution and a Crown contribution
 
@@ -48,17 +44,17 @@
 
   **deduction rate** means the rate at which deductions must be made under section 66 or 66A, as the case may be
 
-  **default investment product**, in relation to a default KiwiSaver scheme, means the investment product specified as the default investment product of the scheme under an instrument of appointment to which section 177 applies
+  **default investment product**, in relation to a default KiwiSaver scheme, means the investment product specified as the default investment product of the scheme under an instrument of appointment to which section 132 applies
 
-  **default KiwiSaver provider** means a manager that is appointed under section 177 as the provider of a default investment product of a default KiwiSaver scheme
+  **default KiwiSaver provider** means a manager that is appointed under section 132 as the provider of a default investment product of a default KiwiSaver scheme
 
-  **default KiwiSaver scheme** means a scheme specified as the default KiwiSaver scheme under an instrument of appointment to which section 177 applies
+  **default KiwiSaver scheme** means a scheme specified as the default KiwiSaver scheme under an instrument of appointment to which section 132 applies
 
   **defined benefit scheme member** means an employee in relation to whom the employer pays, credits, or provides for amounts (**defined benefit contributions**), and—
 
-  - **(a)** the defined benefit contributions are employer’s superannuation contributions made to, or amounts credited from within, a registered superannuation scheme (the **contributions scheme**) to fund the agreed benefits for the employee, and—
+  - **(a)** the defined benefit contributions are employer’s superannuation contributions made to, or amounts credited from within, a superannuation scheme (the **contributions scheme**) to fund the agreed benefits for the employee, and—
 
-    - **(i)** the contributions scheme was registered before 17 May 2007, or the contributions scheme is one (a **succeeding scheme**) for which there is, due to all relevant members transferring to the succeeding scheme by virtue of section 9BAA of the Superannuation Schemes Act 1989, a prior registered superannuation scheme (a **prior scheme**) and that prior scheme or another prior scheme for the contributions scheme were registered before 17 May 2007; and
+    - **(i)** the contributions scheme was registered before 17 May 2007, or the contributions scheme is one (a **succeeding scheme**) for which there is, due to all relevant members transferring to the succeeding scheme by virtue of section 9BAA of the Superannuation Schemes Act 1989, section 119G of this Act, or section 179(2)(b) of the Financial Markets Conduct Act 2013, a prior registered superannuation scheme (a **prior scheme**) and that prior scheme or another prior scheme for the contributions scheme were registered before 17 May 2007; and
 
     - **(ii)** the employer provided access to eligible employees to the contributions scheme or a prior scheme for the contributions scheme before 17 May 2007; and
 
@@ -74,9 +70,7 @@
 
   - **(c)** the employer is required to make the defined benefit contribution by statute, trust deed, or under an employment contract (including a collective agreement)
 
-  **defined contribution scheme** means a scheme in which contributions are allocated to members on an individual basis
-
-  **department** means the department of State that, with the authority of the Prime Minister, is responsible for the administration of Part 4 and Schedules 1 and 2
+  **department** means the department of State that, with the authority of the Prime Minister, is responsible for the administration of Part 4 and Schedule 1
 
   **employee** means a natural person who receives, or is entitled to receive, salary or wages
 
@@ -116,7 +110,11 @@
 
   **ESCT rules** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **exempt employer** means an employer who has been approved under section 30 as an exempt employer
+  **exempt employer** means an employer—
+
+  - **(a)** who was approved as an exempt employer under section 30 (before its repeal), or who has been approved to succeed to exempt employer status under section 152; and
+
+  - **(b)** whose approval has not been revoked
 
   **fee**—
 
@@ -132,9 +130,7 @@
 
   - **(c)** includes any other fee or charge prescribed to be a fee for the purposes of this Act; but
 
-  - **(d)** does not include a fee referred to in section 200 or charged under regulations made under section 228(c) except in the context of those provisions
-
-  **fee subsidy** means a Crown subsidy for fees that are payable by a member or a class of members of a KiwiSaver scheme as prescribed under section 228(n) or (o)
+  - **(d)** does not include a fee referred to in section 67 of the Financial Markets Authority Act 2011 or charged under regulations made under section 228(1)(a) except in the context of those provisions
 
   **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
@@ -146,75 +142,45 @@
 
   **inactive account**, in relation to a member of a KiwiSaver scheme, means a member’s account in respect of which no contribution has been received for at least 2 years
 
-  **independent trustee**, in relation to a restricted KiwiSaver scheme, means—
-
-  - **(a)** a trustee, including a corporate trustee that is not a trustee corporation, that—
-
-    - **(i)** is not a promoter of the scheme; and
-
-    - **(ii)** is not a related company of a corporate trustee that is an investment manager, promoter, or another trustee of the scheme; and
-
-    - **(iii)**
-
-    - **(iv)** is not a director of, employee of, or shareholder in, any of the persons referred to in subparagraphs (i) to (iii); and
-
-    - **(v)** is not a member of the scheme; and
-
-    - **(vi)** is not a representative in any capacity of an organisation (such as a trade union) that represents the interests of 1 or more members of the scheme; and
-
-    - **(vii)** is not a representative in any capacity of an organisation that represents the interests of 1 or more employer contributors to the scheme; and
-
-    - **(viii)** in the case of a corporate trustee, has no director that would fail to meet any of the requirements described in subparagraphs (i) to (vii) if that person were a trustee; or
-
-  - **(b)** a trustee corporation that has a director that would meet any of the requirements described in paragraph (a)(i) to (vii) if that person were a trustee
-
   **information pack** means an information pack that is supplied by the Commissioner under section 40 and contains the matters required by section 41
 
-  **investment manager**,—
-
-  - **(a)** in relation to a restricted KiwiSaver scheme, means a person to whom the trustees have contracted the investment of some or all of the funds of the scheme; and
-
-  - **(b)** in relation to any other KiwiSaver scheme, means a person to whom the manager has contracted the investment of some or all of the funds of the scheme
-
-  **investment statement**, in relation to a KiwiSaver scheme, has the meaning given to it by section 38C of the Securities Act 1978
+  **investment manager** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **KiwiSaver deduction notice** means a notice given by an employee to his or her employer under section 22 or 34 that requires deductions of contributions to be made from his or her salary or wages
 
-  **KiwiSaver scheme** means a scheme that is registered in the KiwiSaver schemes register but does not include a scheme that is included in the register only under section 161
+  **KiwiSaver scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-  **KiwiSaver scheme rules** means the provisions implied in the trust deed of a KiwiSaver scheme under section 126 and Schedule 1
+  **KiwiSaver scheme rules** means the provisions implied in the trust deed of a KiwiSaver scheme under section 116 and Schedule 1
 
-  **KiwiSaver schemes register** means the register established under section 156
+  **managed investment scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-  **manager** means the person designated or appointed under the trust deed as manager of a KiwiSaver scheme other than a restricted scheme
+  **manager** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **member**, in relation to a scheme, means a natural person who has been admitted to membership of the scheme and who is, or may become, entitled to benefits under the scheme
 
   **member’s account**, in relation to a member of a KiwiSaver scheme, includes any account held by that member in the KiwiSaver scheme
 
-  **member’s accumulation**, in relation to a member of a KiwiSaver scheme or a member of a registered superannuation scheme, means the net value of the total of—
+  **member's accumulation**, in relation to a member of a scheme, means the net value of the total of—
 
   - **(a)** the member’s contributions; and
 
-  - **(ab)** an amount that was transferred from an Australian complying superannuation scheme and contributed to a KiwiSaver scheme; and
-
   - **(b)** any vested employer contributions in respect of the member; and
 
-  - **(c)** any fee subsidies paid in respect of the member; and
+  - **(c)** any fee subsidies paid in respect of the member under regulations made under section 228(1)(n) or (o) before the revocation of those regulations; and
 
   - **(d)** the Crown contribution paid in respect of the member
 
-  **member’s interest**, in relation to a member of a KiwiSaver scheme or a member of a registered superannuation scheme, means the net value of the total of—
+  **member's interest**, in relation to a member of a scheme, means the net value of the total of—
 
   - **(a)** the member’s accumulation; and
 
   - **(b)** any unvested employer contributions
 
-  **Minister** means—
+  **Minister**, in Part 4, sections 228 and 230, and Schedule 1,—
 
-  - **(a)** the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of Part 4 and Schedules 1 and 2; or
+  - **(a)** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of Part 4 and Schedule 1; and
 
-  - **(b)** for the purposes of sections 177 to 182, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for making an appointment under section 177 (or, if more than 1 Minister is authorised to act jointly, the Ministers who are jointly responsible for making an appointment under section 177)
+  - **(b)** includes, for the purposes of subpart 2 of Part 4 (and any regulations made under section 228 or 230 for the purposes of a matter dealt with in that subpart), any Ministers of the Crown who are jointly responsible for making an appointment under section 132 (if more than 1 Minister is authorised to act jointly)
 
   **net value** means,—
 
@@ -227,10 +193,6 @@
   **New Zealand resident** means a person resident in New Zealand under section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007
 
   **New Zealand superannuation qualification age** means the age specified in section 7(1) of the New Zealand Superannuation and Retirement Income Act 2001, irrespective of whether or not the particular person qualifies for New Zealand superannuation at that or any other age
-
-  **nominated person**, in relation to trustees, means a person nominated by the trustees and eligible to act as a nominated person under section 116H
-
-  **nominee**, in relation to a nominated person, means a person appointed by the nominated person and eligible to act as a nominee under section 116I
 
   **non-deduction notice** means a notice described in section 112B
 
@@ -256,19 +218,19 @@
 
   **private domestic worker** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **promoter** has the same meaning as in the Securities Act 1978
+  **product disclosure statement** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **provider** has the meaning given by section 5
 
   **provisionally allocated** means provisionally allocated to a KiwiSaver scheme under section 50
 
-  **registered superannuation scheme** means a superannuation scheme registered under the Superannuation Schemes Act 1989
-
-  **related company** has the same meaning as in the Companies Act 1993
+  **register of managed investment schemes** means the register of managed investment schemes kept under Schedule 2 of the Financial Markets Conduct Act 2013
 
   **remittance certificate** means a PAYE payment form as defined in section YA 1 of the Income Tax Act 2007
 
-  **restricted KiwiSaver scheme** or **restricted scheme** means a KiwiSaver scheme identified as a restricted scheme on the KiwiSaver schemes register
+  **restricted scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+
+  **retirement scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **salary or wages**, in relation to any person, means salary or wages as defined in section RD 5(1)(a) to (c) of the Income Tax Act 2007 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
 
@@ -298,29 +260,17 @@
 
     - **(ii)** the amount is a **redundancy payment** for the purposes of the Income Tax Act 2007
 
+  **scheme** means any type or form of managed investment scheme
+
+  **superannuation scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+
+  **supervisor** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+
   **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **trust deed**, in relation to a KiwiSaver scheme or a registered superannuation scheme,—
+  **trust deed**, in relation to a scheme, means the governing document of the scheme within the meaning of section 6(1) of the Financial Markets Conduct Act 2013
 
-  - **(a)** means the trust deed that sets out the trusts governing the scheme, as amended from time to time; and
-
-  - **(b)** includes a participation agreement and any other document that, under the terms of the relevant trust deed, forms part of or determines a term of the trust deed
-
-  **trustee corporation** —
-
-  - **(a)** means the Public Trust or the Maori Trustee or any corporation authorised by any Act of the Parliament of New Zealand to administer the estates of deceased persons and other trust estates; and
-
-  - **(b)** includes any wholly-owned subsidiary of the trustee corporation that is guaranteed by the trustee corporation
-
-  **trustees**,—
-
-  - **(a)** in relation to a restricted KiwiSaver scheme, means the independent trustee referred to in section 116A and any other trustee who is designated or appointed as trustee of the scheme under the trust deed or the successor of that person; and
-
-  - **(b)** in relation to any other KiwiSaver scheme, means the person who is designated or appointed as trustee of the scheme under the trust deed or the successor of that person; and
-
-  - **(c)** in relation to any other superannuation scheme, has the same meaning as in section 2(1) of the Superannuation Schemes Act 1989
-
-  **umbrella trust**, in relation to a KiwiSaver scheme, or a registered superannuation scheme, means an umbrella trust of the type referred to in section 148 as in force immediately before its repeal by section 35 of the KiwiSaver Amendment Act 2011.
+  **workplace savings scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013.
 
 - **(2)** References in a provision to a period **after the Commissioner receives the first contribution** in respect of a person are references to the expiry of the relevant number of days or months after the date on which the first amount of contribution is received, or treated as received, by the Commissioner for the person in the current context of the provision, ignoring any earlier contribution received in a prior context (for example, a prior automatic enrolment and opt out of the person).
 
@@ -330,18 +280,24 @@
 
 ## History
 
-- Section 4(1) *administration manager*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *administration manager*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *Australian complying superannuation scheme*: inserted, on 1 July 2013, by section 176(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 4(1) *benefit*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) *complying superannuation fund*: inserted, on 1 July 2007, by section 221 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 4(1) *complying superannuation fund*: amended, on 1 April 2008, pursuant to section ZA 1(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *complying superannuation fund*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *Crown contribution*: substituted, on 1 July 2007, by section 58 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 4(1) *Crown contribution* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 715(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) *Crown contribution* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 715(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) *CYPFA guardian*: inserted, on 1 July 2014, by section 4(2) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 4(1) *deduction rate*: substituted, on 1 April 2008, by section 27(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *default investment product*: amended, on 1 December 2014, by section 75(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *default KiwiSaver provider*: amended, on 1 December 2014, by section 75(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *default KiwiSaver provider*: amended, on 1 May 2011, by section 4(1) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *default KiwiSaver scheme*: amended, on 1 December 2014, by section 75(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *defined benefit scheme member*: inserted, on 1 April 2008, by section 27(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *defined benefit scheme member* paragraph (a): amended, on 1 December 2014, by section 75(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *defined benefit scheme member* paragraph (a)(i): amended, on 1 December 2014, by section 75(7) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *defined contribution scheme*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *department*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *employer*: substituted (with effect on 1 July 2007), on 19 December 2007, by section 27(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employer* paragraph (b): amended, on 1 April 2008, by section 27(5)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employer* paragraph (c): amended, on 1 April 2008, by section 27(5)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -350,31 +306,41 @@
 - Section 4(1) *employer’s superannuation contribution*: inserted, on 1 April 2008, by section 27(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employment*: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *ESCT rules*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *exempt employer*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *fee* paragraph (d): amended, on 1 December 2014, by section 75(8) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *fee subsidy*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 4(1) *Government Actuary*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 4(1) *guardian*: inserted, on 7 September 2010, by section 176(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 4(1) *guardian*: amended, on 1 July 2014, by section 4(1) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
-- Section 4(1) *independent trustee*: amended, on 1 May 2011, by section 4(2) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) *independent trustee* paragraph (a)(i): amended, on 19 December 2007, by section 27(8)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *independent trustee* paragraph (a)(ii): substituted, on 19 December 2007, by section 27(8)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *independent trustee* paragraph (a)(iii): repealed, on 19 December 2007, by section 27(8)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *independent trustee* paragraph (a)(viii): amended, on 19 December 2007, by section 27(8)(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *independent trustee* paragraph (b): amended (with effect on 1 July 2007), on 19 December 2007, by section 27(8)(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *investment manager*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) *KiwiSaver scheme*: amended, on 1 May 2011, by section 4(3) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) *KiwiSaver scheme*: amended, on 1 April 2008, by section 27(9) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *manager*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) *member's accumulation* paragraph (ab): inserted, on 1 July 2013, by section 176(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 4(1) *independent trustee*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *investment manager*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *investment statement*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *KiwiSaver scheme*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *KiwiSaver scheme rules*: amended, on 1 December 2014, by section 75(9) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *KiwiSaver schemes register*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *managed investment scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *manager*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *member's accumulation*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *member's interest*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *Minister*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *New Zealand resident*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) *nominated person*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) *nominee*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *nominated person*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *nominee*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *non-deduction notice*: inserted (with effect on 1 July 2012), on 2 November 2012, by section 228 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 4(1) *pay period*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *PAYE period*: substituted (with effect on 1 April 2009), on 6 October 2009, by section 715(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) *PAYE rules*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *private domestic worker*: substituted, on 1 April 2008, by section 27(12) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *product disclosure statement*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *promoter*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *register of managed investment schemes*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *registered superannuation scheme*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *related company*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *remittance certificate*: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) *restricted KiwiSaver scheme* or *restricted scheme*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *restricted KiwiSaver scheme* or *restricted scheme*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *restricted scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *retirement scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *salary or wages*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *salary or wages* paragraph (a): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *salary or wages* paragraph (a)(i): amended (with effect on 5 January 2010), on 17 July 2013, by section 147(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -384,9 +350,14 @@
 - Section 4(1) *salary or wages* paragraph (a)(v)(B): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4(1) *salary or wages* paragraph (b): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *salary or wages* paragraph (b)(ii): amended (with effect on 1 April 2013), on 17 July 2013, by section 147(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 4(1) *scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *SSCWT rules*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *superannuation scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *supervisor*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *tax file number*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) *trust deed*: substituted, on 1 May 2011, by section 4(4) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) *trustees*: substituted, on 1 May 2011, by section 4(5) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 4(1) *umbrella trust*: amended, on 1 May 2011, by section 4(6) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *trust deed*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *trustee corporation*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *trustees*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *umbrella trust*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *workplace savings scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(2): substituted, on 1 April 2008, by section 27(14) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

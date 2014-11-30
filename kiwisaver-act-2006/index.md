@@ -23,6 +23,8 @@
 
 > Heading: amended, on 7 September 2010, by section 177(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
+> Heading: repealed, on 1 December 2014, by section 80 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
 - [Section 9: Outline of how people become members of overall KiwiSaver scheme](sections/0009-outline-of-how-people-become-members-of-overall-kiwisaver-scheme.md)
 
 *Automatic enrolment rules*
@@ -48,15 +50,15 @@
 
 *Exempt employers*
 
-- [Section 24: Purpose of being exempt employer](sections/0024-purpose-of-being-exempt-employer.md)
-- [Section 25: Eligibility to be exempt employer](sections/0025-eligibility-to-be-exempt-employer.md)
-- [Section 26: How 4% minimum amount may be calculated for exempt employer defined contribution schemes](sections/0026-how-4-minimum-amount-may-be-calculated-for-exempt-employer-defined-con.md)
-- [Section 27: Eligibility of employers who provide access to more than 1 scheme](sections/0027-eligibility-of-employers-who-provide-access-to-more-than-1-scheme.md)
-- [Section 28: Eligibility of employers who have schemes established under master trusts](sections/0028-eligibility-of-employers-who-have-schemes-established-under-master-tru.md)
-- [Section 29: How to apply to be exempt employer](sections/0029-how-to-apply-to-be-exempt-employer.md)
-- [Section 30: How applications to be exempt employer must be dealt with](sections/0030-how-applications-to-be-exempt-employer-must-be-dealt-with.md)
-- [Section 31: Revocation of exempt employer approval](sections/0031-revocation-of-exempt-employer-approval.md)
-- [Section 32: FMA must give notice to Commissioner of exempt employers](sections/0032-fma-must-give-notice-to-commissioner-of-exempt-employers.md)
+- [Section 24: Purpose of being exempt employer](sections/0024-purpose-of-being-exempt-employer.md) *(repealed)*
+- [Section 25: Eligibility to be exempt employer](sections/0025-eligibility-to-be-exempt-employer.md) *(repealed)*
+- [Section 26: How 4% minimum amount may be calculated for exempt employer defined contribution schemes](sections/0026-how-4-minimum-amount-may-be-calculated-for-exempt-employer-defined-con.md) *(repealed)*
+- [Section 27: Eligibility of employers who provide access to more than 1 scheme](sections/0027-eligibility-of-employers-who-provide-access-to-more-than-1-scheme.md) *(repealed)*
+- [Section 28: Eligibility of employers who have schemes established under master trusts](sections/0028-eligibility-of-employers-who-have-schemes-established-under-master-tru.md) *(repealed)*
+- [Section 29: How to apply to be exempt employer](sections/0029-how-to-apply-to-be-exempt-employer.md) *(repealed)*
+- [Section 30: How applications to be exempt employer must be dealt with](sections/0030-how-applications-to-be-exempt-employer-must-be-dealt-with.md) *(repealed)*
+- [Section 31: Revocation of exempt employer approval](sections/0031-revocation-of-exempt-employer-approval.md) *(repealed)*
+- [Section 32: FMA must give notice to Commissioner of exempt employers](sections/0032-fma-must-give-notice-to-commissioner-of-exempt-employers.md) *(repealed)*
 
 *Opting in*
 
@@ -76,7 +78,7 @@
 - [Section 40: Commissioner must supply information pack](sections/0040-commissioner-must-supply-information-pack.md)
 - [Section 41: What information pack must contain](sections/0041-what-information-pack-must-contain.md)
 - [Section 42: Employer must supply information pack to certain employees](sections/0042-employer-must-supply-information-pack-to-certain-employees.md)
-- [Section 43: Employer must also supply investment statement for employer’s chosen KiwiSaver scheme (if any)](sections/0043-employer-must-also-supply-investment-statement-for-employers-chosen-ki.md)
+- [Section 43: Employer must also supply product disclosure statement for employer’s chosen KiwiSaver scheme (if any)](sections/0043-employer-must-also-supply-product-disclosure-statement-for-employers-c.md)
 
 #### Subpart 2: Allocation of people to KiwiSaver schemes
 
@@ -95,7 +97,7 @@
 
 *Default KiwiSaver schemes*
 
-- [Section 50: Commissioner provisionally allocates certain people to default KiwiSaver schemes and sends investment statement](sections/0050-commissioner-provisionally-allocates-certain-people-to-default-kiwisav.md)
+- [Section 50: Commissioner provisionally allocates certain people to default KiwiSaver schemes and sends product disclosure statement](sections/0050-commissioner-provisionally-allocates-certain-people-to-default-kiwisav.md)
 - [Section 51: Completion of allocation to default KiwiSaver scheme if person does not choose his or her own KiwiSaver scheme](sections/0051-completion-of-allocation-to-default-kiwisaver-scheme-if-person-does-no.md)
 - [Section 52: Effect of completion of allocation](sections/0052-effect-of-completion-of-allocation.md)
 
@@ -204,7 +206,7 @@
 
 > Subpart 3A: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Heading: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Heading: repealed, on 1 December 2014, by section 90 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 - [Section 101A: General](sections/0101a-general.md)
 - [Section 101B: Compulsory contributions must be paid on top of gross salary or wages except to extent that parties otherwise agree after 13 December 2007](sections/0101b-compulsory-contributions-must-be-paid-on-top-of-gross-salary-or-wages.md)
@@ -218,9 +220,9 @@
 
 *Complying superannuation funds*
 
-- [Section 101H: Failure to pay: provider notice](sections/0101h-failure-to-pay-provider-notice.md)
-- [Section 101I: Failure to pay: FMA's duties](sections/0101i-failure-to-pay-fma-s-duties.md)
-- [Section 101J: Failure to pay: Commissioner](sections/0101j-failure-to-pay-commissioner.md)
+- [Section 101H: Failure to pay: provider notice](sections/0101h-failure-to-pay-provider-notice.md) *(repealed)*
+- [Section 101I: Failure to pay: FMA's duties](sections/0101i-failure-to-pay-fma-s-duties.md) *(repealed)*
+- [Section 101J: Failure to pay: Commissioner](sections/0101j-failure-to-pay-commissioner.md) *(repealed)*
 - [Section 101K: Recovered amounts](sections/0101k-recovered-amounts.md)
 
 #### Subpart 4: Contributions holiday
@@ -249,224 +251,212 @@
 - [Section 113: Refund of initial contributions](sections/0113-refund-of-initial-contributions.md)
 - [Section 114: Refunds if employee loses, etc, contributions holiday notice](sections/0114-refunds-if-employee-loses-etc-contributions-holiday-notice.md)
 
-### Part 4: KiwiSaver schemes
+### Part 4: Additional governance provisions
+
+> Part 4: replaced, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+- [Section 115: Overview of Part](sections/0115-overview-of-part.md)
+
+#### Subpart 1: Implied terms and other regulation of schemes
+
+> Subpart 1: replaced, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Heading: inserted, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Heading: inserted, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Heading: inserted, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Heading: inserted, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Heading: inserted, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 
-#### Subpart 1: Preliminary provisions
+*KiwiSaver scheme rules*
 
-- [Section 115: Interpretation](sections/0115-interpretation.md)
+- [Section 116: KiwiSaver scheme rules are implied in trust deeds establishing KiwiSaver scheme](sections/0116-kiwisaver-scheme-rules-are-implied-in-trust-deeds-establishing-kiwisav.md)
+- [Section 116A: Requirements for restricted KiwiSaver schemes](sections/0116a-requirements-for-restricted-kiwisaver-schemes.md) *(repealed)*
+- [Section 116B: Requirements for managers of KiwiSaver schemes](sections/0116b-requirements-for-managers-of-kiwisaver-schemes.md) *(repealed)*
+- [Section 116C: Duty of manager with respect to money received](sections/0116c-duty-of-manager-with-respect-to-money-received.md) *(repealed)*
+- [Section 116D: Requirements for trustees of KiwiSaver schemes other than restricted schemes](sections/0116d-requirements-for-trustees-of-kiwisaver-schemes-other-than-restricted-s.md) *(repealed)*
+- [Section 116E: Removal of trustees of KiwiSaver schemes other than restricted schemes](sections/0116e-removal-of-trustees-of-kiwisaver-schemes-other-than-restricted-schemes.md) *(repealed)*
+- [Section 116F: Manager and trustee must be independent](sections/0116f-manager-and-trustee-must-be-independent.md) *(repealed)*
+- [Section 116G: Investments and property of KiwiSaver schemes](sections/0116g-investments-and-property-of-kiwisaver-schemes.md) *(repealed)*
+- [Section 116H: Nomination of person](sections/0116h-nomination-of-person.md) *(repealed)*
+- [Section 116I: Appointment of nominee by nominated person](sections/0116i-appointment-of-nominee-by-nominated-person.md) *(repealed)*
+- [Section 116J: Trust deed or other instrument must not exempt trustees, managers, or investment managers from liability](sections/0116j-trust-deed-or-other-instrument-must-not-exempt-trustees-managers-or-in.md) *(repealed)*
+- [Section 116K: Trustees of KiwiSaver schemes other than restricted schemes may apply to High Court for order relating to scheme](sections/0116k-trustees-of-kiwisaver-schemes-other-than-restricted-schemes-may-apply.md) *(repealed)*
 
-#### Subpart 2: Main features of KiwiSaver schemes
+*Provisions about unreasonable fees that apply to both KiwiSaver schemes and complying superannuation funds*
 
-> Heading: repealed, on 1 May 2011, by section 14 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- [Section 117: Duty to give notice to FMA about fee increases](sections/0117-duty-to-give-notice-to-fma-about-fee-increases.md)
+- [Section 117A: Restrictions on transactions](sections/0117a-restrictions-on-transactions.md) *(repealed)*
+- [Section 118: Exercise of functions by FMA about unreasonable fees](sections/0118-exercise-of-functions-by-fma-about-unreasonable-fees.md)
+- [Section 119: Powers of High Court in relation to unreasonable fees](sections/0119-powers-of-high-court-in-relation-to-unreasonable-fees.md)
+- [Section 119A: Implied provision as to amendments reducing accrued benefits, etc](sections/0119a-implied-provision-as-to-amendments-reducing-accrued-benefits-etc.md) *(repealed)*
+- [Section 119B: Application of sections 119C to 119I](sections/0119b-application-of-sections-119c-to-119i.md) *(repealed)*
+- [Section 119C: Implied provision as to transfer of members, etc](sections/0119c-implied-provision-as-to-transfer-of-members-etc.md) *(repealed)*
+- [Section 119D: Procedural requirements in case of certain transfers](sections/0119d-procedural-requirements-in-case-of-certain-transfers.md) *(repealed)*
+- [Section 119E: When requirements of section 119D not met](sections/0119e-when-requirements-of-section-119d-not-met.md) *(repealed)*
+- [Section 119F: Information required in case of transfer under section 119D](sections/0119f-information-required-in-case-of-transfer-under-section-119d.md) *(repealed)*
+- [Section 119G: When FMA may approve section 119D transfers without consent of members](sections/0119g-when-fma-may-approve-section-119d-transfers-without-consent-of-members.md) *(repealed)*
+- [Section 119H: How approval under section 119G may be granted](sections/0119h-how-approval-under-section-119g-may-be-granted.md) *(repealed)*
+- [Section 119I: FMA may exempt trustees and managers from requirement to obtain written consent of members](sections/0119i-fma-may-exempt-trustees-and-managers-from-requirement-to-obtain-writte.md) *(repealed)*
+- [Section 119J: Application and enforcement of implied provisions](sections/0119j-application-and-enforcement-of-implied-provisions.md) *(repealed)*
+- [Section 119K: Prospective members' rights to information](sections/0119k-prospective-members-rights-to-information.md) *(repealed)*
+- [Section 119L: Members' rights to information](sections/0119l-members-rights-to-information.md) *(repealed)*
 
-> Heading: inserted, on 1 May 2011, by section 16 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+*Other implied terms*
 
-> Heading: inserted, on 1 May 2011, by section 16 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- [Section 120: Terms relating to backdated validation implied into trust deeds of KiwiSaver schemes](sections/0120-terms-relating-to-backdated-validation-implied-into-trust-deeds-of-kiw.md)
+- [Section 121: Terms relating to members’ tax credits implied into trust deeds of KiwiSaver schemes and complying superannuation funds](sections/0121-terms-relating-to-members-tax-credits-implied-into-trust-deeds-of-kiwi.md)
+- [Section 122: Terms relating to compulsory employer contributions implied into trust deeds of KiwiSaver schemes and complying superannuation funds](sections/0122-terms-relating-to-compulsory-employer-contributions-implied-into-trust.md)
+- [Section 123: Terms relating to lump sum payments by complying superannuation funds](sections/0123-terms-relating-to-lump-sum-payments-by-complying-superannuation-funds.md)
 
-> Heading: inserted, on 1 May 2011, by section 16 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+*Other regulation of schemes*
 
-> Heading: inserted, on 1 May 2011, by section 17 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- [Section 124: Requirement for annual return](sections/0124-requirement-for-annual-return.md)
+- [Section 125: Unclaimed money held in KiwiSaver scheme](sections/0125-unclaimed-money-held-in-kiwisaver-scheme.md)
+- [Section 125A: Requirement for annual personalised statement of contributions and accumulations for members](sections/0125a-requirement-for-annual-personalised-statement-of-contributions-and-acc.md) *(repealed)*
+- [Section 126: Restrictions on transactions for scheme with fewer than 20 members](sections/0126-restrictions-on-transactions-for-scheme-with-fewer-than-20-members.md)
+- [Section 127: Member’s interest in KiwiSaver scheme not assignable](sections/0127-members-interest-in-kiwisaver-scheme-not-assignable.md)
+- [Section 128: Application of Financial Transactions Reporting Act 1996 to default allocation of members to KiwiSaver schemes](sections/0128-application-of-financial-transactions-reporting-act-1996-to-default-al.md)
+- [Section 128A: Terms relating to members’ tax credits implied into trust deed](sections/0128a-terms-relating-to-members-tax-credits-implied-into-trust-deed.md) *(repealed)*
+- [Section 128B: Terms relating to back-dated validation implied into trust deed](sections/0128b-terms-relating-to-back-dated-validation-implied-into-trust-deed.md) *(repealed)*
+- [Section 128C: Terms relating to lump sum payments by complying superannuation funds](sections/0128c-terms-relating-to-lump-sum-payments-by-complying-superannuation-funds.md) *(repealed)*
+- [Section 128D: Terms relating to compulsory employer contributions implied into trust deed](sections/0128d-terms-relating-to-compulsory-employer-contributions-implied-into-trust.md) *(repealed)*
+- [Section 128E: Provisions implied in trust deeds by regulations](sections/0128e-provisions-implied-in-trust-deeds-by-regulations.md) *(repealed)*
+- [Section 129: Product disclosure statements must contain responsible investment statement](sections/0129-product-disclosure-statements-must-contain-responsible-investment-stat.md)
+- [Section 129A: Implied provision as to alterations to scheme](sections/0129a-implied-provision-as-to-alterations-to-scheme.md) *(repealed)*
+- [Section 129B: Implied provision as to reversion of scheme assets to employer](sections/0129b-implied-provision-as-to-reversion-of-scheme-assets-to-employer.md) *(repealed)*
 
-> Heading: inserted, on 1 May 2011, by section 29 of the KiwiSaver Amendment Act 2011 (2011 No  8).
+*Interface with securities law*
 
-- [Section 116: Schemes eligible to be KiwiSaver scheme](sections/0116-schemes-eligible-to-be-kiwisaver-scheme.md)
-- [Section 116A: Requirements for restricted KiwiSaver schemes](sections/0116a-requirements-for-restricted-kiwisaver-schemes.md)
-- [Section 116B: Requirements for managers of KiwiSaver schemes](sections/0116b-requirements-for-managers-of-kiwisaver-schemes.md)
-- [Section 116C: Duty of manager with respect to money received](sections/0116c-duty-of-manager-with-respect-to-money-received.md)
-- [Section 116D: Requirements for trustees of KiwiSaver schemes other than restricted schemes](sections/0116d-requirements-for-trustees-of-kiwisaver-schemes-other-than-restricted-s.md)
-- [Section 116E: Removal of trustees of KiwiSaver schemes other than restricted schemes](sections/0116e-removal-of-trustees-of-kiwisaver-schemes-other-than-restricted-schemes.md)
-- [Section 116F: Manager and trustee must be independent](sections/0116f-manager-and-trustee-must-be-independent.md)
-- [Section 116G: Investments and property of KiwiSaver schemes](sections/0116g-investments-and-property-of-kiwisaver-schemes.md)
-- [Section 116H: Nomination of person](sections/0116h-nomination-of-person.md)
-- [Section 116I: Appointment of nominee by nominated person](sections/0116i-appointment-of-nominee-by-nominated-person.md)
-- [Section 116J: Trust deed or other instrument must not exempt trustees, managers, or investment managers from liability](sections/0116j-trust-deed-or-other-instrument-must-not-exempt-trustees-managers-or-in.md)
-- [Section 116K: Trustees of KiwiSaver schemes other than restricted schemes may apply to High Court for order relating to scheme](sections/0116k-trustees-of-kiwisaver-schemes-other-than-restricted-schemes-may-apply.md)
-- [Section 117: Additional duty of independent trustees](sections/0117-additional-duty-of-independent-trustees.md)
-- [Section 117A: Restrictions on transactions](sections/0117a-restrictions-on-transactions.md)
+- [Section 130: Application of Financial Markets Conduct Act 2013](sections/0130-application-of-financial-markets-conduct-act-2013.md)
+- [Section 131: Certain sections of Financial Markets Conduct Act 2013 modified in relation to KiwiSaver scheme](sections/0131-certain-sections-of-financial-markets-conduct-act-2013-modified-in-rel.md)
 
-*Application of Superannuation Schemes Act 1989 to KiwiSaver scheme*
+#### Subpart 2: Default KiwiSaver schemes
 
-- [Section 118: KiwiSaver scheme must be treated as registered superannuation scheme for most purposes](sections/0118-kiwisaver-scheme-must-be-treated-as-registered-superannuation-scheme-f.md)
+> Subpart 2: replaced, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-*Trust deeds*
+- [Section 132: Appointment of default providers](sections/0132-appointment-of-default-providers.md)
+- [Section 133: Provisions of instrument of appointment to prevail over provisions of trust deed](sections/0133-provisions-of-instrument-of-appointment-to-prevail-over-provisions-of.md)
+- [Section 134: Effect of appointment under section 132](sections/0134-effect-of-appointment-under-section-132.md)
+- [Section 135: Appointment must be notified](sections/0135-appointment-must-be-notified.md)
+- [Section 136: Power of High Court to act in respect of terms and conditions of appointment as default KiwiSaver scheme and regulations relating to default KiwiSaver schemes](sections/0136-power-of-high-court-to-act-in-respect-of-terms-and-conditions-of-appoi.md)
+- [Section 137: Revocations, etc, of instruments of appointment](sections/0137-revocations-etc-of-instruments-of-appointment.md)
+- [Section 138: Duration of obligations as default provider after terminating event](sections/0138-duration-of-obligations-as-default-provider-after-terminating-event.md)
 
-- [Section 119: Content of trust deeds](sections/0119-content-of-trust-deeds.md)
-- [Section 119A: Implied provision as to amendments reducing accrued benefits, etc](sections/0119a-implied-provision-as-to-amendments-reducing-accrued-benefits-etc.md)
-- [Section 119B: Application of sections 119C to 119I](sections/0119b-application-of-sections-119c-to-119i.md)
-- [Section 119C: Implied provision as to transfer of members, etc](sections/0119c-implied-provision-as-to-transfer-of-members-etc.md)
-- [Section 119D: Procedural requirements in case of certain transfers](sections/0119d-procedural-requirements-in-case-of-certain-transfers.md)
-- [Section 119E: When requirements of section 119D not met](sections/0119e-when-requirements-of-section-119d-not-met.md)
-- [Section 119F: Information required in case of transfer under section 119D](sections/0119f-information-required-in-case-of-transfer-under-section-119d.md)
-- [Section 119G: When FMA may approve section 119D transfers without consent of members](sections/0119g-when-fma-may-approve-section-119d-transfers-without-consent-of-members.md)
-- [Section 119H: How approval under section 119G may be granted](sections/0119h-how-approval-under-section-119g-may-be-granted.md)
-- [Section 119I: FMA may exempt trustees and managers from requirement to obtain written consent of members](sections/0119i-fma-may-exempt-trustees-and-managers-from-requirement-to-obtain-writte.md)
-- [Section 119J: Application and enforcement of implied provisions](sections/0119j-application-and-enforcement-of-implied-provisions.md)
+#### Subpart 3: Complying superannuation funds
 
-*Prospective members' rights to information*
+> Subpart 3: replaced, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-- [Section 119K: Prospective members' rights to information](sections/0119k-prospective-members-rights-to-information.md)
+- [Section 139: Outline of subpart](sections/0139-outline-of-subpart.md)
+- [Section 140: Failure to pay: provider notice](sections/0140-failure-to-pay-provider-notice.md)
+- [Section 141: Failure to pay: FMA's duties](sections/0141-failure-to-pay-fma-s-duties.md)
+- [Section 142: Failure to pay: Commissioner](sections/0142-failure-to-pay-commissioner.md)
+- [Section 143: Recovered amounts](sections/0143-recovered-amounts.md)
+- [Section 144: Reduction of scheme insurance upon transfer out of complying superannuation fund](sections/0144-reduction-of-scheme-insurance-upon-transfer-out-of-complying-superannu.md)
+- [Section 145: Revocation of approval of complying superannuation funds](sections/0145-revocation-of-approval-of-complying-superannuation-funds.md)
 
-*Members' rights to information*
+#### Subpart 4: Exempt employers
 
-- [Section 119L: Members' rights to information](sections/0119l-members-rights-to-information.md)
-- [Section 120: Application of sections 8 to 11 of Superannuation Schemes Act 1989](sections/0120-application-of-sections-8-to-11-of-superannuation-schemes-act-1989.md) *(repealed)*
-- [Section 121: Further modifications to application of sections 8 to 11 of Superannuation Schemes Act 1989](sections/0121-further-modifications-to-application-of-sections-8-to-11-of-superannua.md) *(repealed)*
-- [Section 122: Application of other provisions of Superannuation Schemes Act 1989](sections/0122-application-of-other-provisions-of-superannuation-schemes-act-1989.md) *(repealed)*
+> Subpart 4: replaced, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-*Annual reports, returns, and statements*
+- [Section 146: Effect of being exempt employer and outline of subpart](sections/0146-effect-of-being-exempt-employer-and-outline-of-subpart.md)
+- [Section 147: Eligibility to continue to be exempt employer](sections/0147-eligibility-to-continue-to-be-exempt-employer.md)
+- [Section 148: How 4% minimum amount may be calculated for exempt employer defined contribution schemes](sections/0148-how-4-minimum-amount-may-be-calculated-for-exempt-employer-defined-con.md)
+- [Section 149: Exempt employers who provide access to more than 1 scheme](sections/0149-exempt-employers-who-provide-access-to-more-than-1-scheme.md)
+- [Section 150: Exempt employers who have schemes established under master trusts](sections/0150-exempt-employers-who-have-schemes-established-under-master-trusts.md)
+- [Section 151: Employers may apply to succeed to former employer's exempt employer status](sections/0151-employers-may-apply-to-succeed-to-former-employer-s-exempt-employer-st.md)
+- [Section 152: How applications to succeed to former employer's exempt employer status must be dealt with](sections/0152-how-applications-to-succeed-to-former-employer-s-exempt-employer-statu.md)
+- [Section 153: Revocation of exempt employer approval](sections/0153-revocation-of-exempt-employer-approval.md)
+- [Section 154: FMA must give notice to Commissioner of exempt employers](sections/0154-fma-must-give-notice-to-commissioner-of-exempt-employers.md)
+- [Section 155: Register of exempt employers](sections/0155-register-of-exempt-employers.md)
 
-- [Section 123: Requirement for annual report](sections/0123-requirement-for-annual-report.md)
-- [Section 124: Annual report in case of KiwiSaver scheme established under umbrella trust](sections/0124-annual-report-in-case-of-kiwisaver-scheme-established-under-umbrella-t.md)
-- [Section 125: Requirement for annual return](sections/0125-requirement-for-annual-return.md)
-- [Section 125A: Requirement for annual personalised statement of contributions and accumulations for members](sections/0125a-requirement-for-annual-personalised-statement-of-contributions-and-acc.md)
+#### Subpart 5: Miscellaneous
 
-*Other implied provisions*
+> Subpart 5: replaced, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-- [Section 126: KiwiSaver scheme rules are implied in trust deeds establishing KiwiSaver scheme](sections/0126-kiwisaver-scheme-rules-are-implied-in-trust-deeds-establishing-kiwisav.md)
-- [Section 127: Exercise of functions by FMA relating to clause 2 of KiwiSaver scheme rules](sections/0127-exercise-of-functions-by-fma-relating-to-clause-2-of-kiwisaver-scheme.md)
-- [Section 128: Participation agreements executed before registration](sections/0128-participation-agreements-executed-before-registration.md) *(repealed)*
-- [Section 128A: Terms relating to members’ tax credits implied into trust deed](sections/0128a-terms-relating-to-members-tax-credits-implied-into-trust-deed.md)
-- [Section 128B: Terms relating to back-dated validation implied into trust deed](sections/0128b-terms-relating-to-back-dated-validation-implied-into-trust-deed.md)
-- [Section 128C: Terms relating to lump sum payments by complying superannuation funds](sections/0128c-terms-relating-to-lump-sum-payments-by-complying-superannuation-funds.md)
-- [Section 128D: Terms relating to compulsory employer contributions implied into trust deed](sections/0128d-terms-relating-to-compulsory-employer-contributions-implied-into-trust.md)
-- [Section 128E: Provisions implied in trust deeds by regulations](sections/0128e-provisions-implied-in-trust-deeds-by-regulations.md)
-
-*Amending trust deed in relation to KiwiSaver scheme*
-
-- [Section 129: Amendment of trust deed or participation agreement governing KiwiSaver scheme](sections/0129-amendment-of-trust-deed-or-participation-agreement-governing-kiwisaver.md)
-- [Section 129A: Implied provision as to alterations to scheme](sections/0129a-implied-provision-as-to-alterations-to-scheme.md)
-
-*Reversion of scheme assets to employer*
-
-- [Section 129B: Implied provision as to reversion of scheme assets to employer](sections/0129b-implied-provision-as-to-reversion-of-scheme-assets-to-employer.md)
-- [Section 130: Consent to reversion of assets to employer](sections/0130-consent-to-reversion-of-assets-to-employer.md)
-
-#### Subpart 3: Registration of KiwiSaver schemes
-
-> Heading: repealed, on 1 May 2011, by section 35 of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-> Heading: repealed, on 1 May 2011, by section 35 of the KiwiSaver Amendment Act 2011 (2011 No 8).
-
-
-*Application to register new scheme as KiwiSaver scheme*
-
-- [Section 131: Applications for registration of scheme governed by trust deed](sections/0131-applications-for-registration-of-scheme-governed-by-trust-deed.md)
-- [Section 132: Application for registration of scheme constituted under Act of Parliament](sections/0132-application-for-registration-of-scheme-constituted-under-act-of-parlia.md) *(repealed)*
-- [Section 133: Matters required to be specified in application](sections/0133-matters-required-to-be-specified-in-application.md)
-- [Section 134: Registration of scheme](sections/0134-registration-of-scheme.md)
-
-*Conversion of registered superannuation scheme*
-
-- [Section 135: Trustees may submit proposal to convert superannuation scheme](sections/0135-trustees-may-submit-proposal-to-convert-superannuation-scheme.md) *(repealed)*
-- [Section 136: Form of proposal](sections/0136-form-of-proposal.md) *(repealed)*
-- [Section 137: FMA must provisionally register scheme as KiwiSaver scheme if satisfied of certain matters](sections/0137-fma-must-provisionally-register-scheme-as-kiwisaver-scheme-if-satisfie.md) *(repealed)*
-- [Section 138: Trustees must provide evidence of consents, and information, to Commissioner](sections/0138-trustees-must-provide-evidence-of-consents-and-information-to-commissi.md) *(repealed)*
-- [Section 139: Exceptions to requirements under section 138](sections/0139-exceptions-to-requirements-under-section-138.md) *(repealed)*
-- [Section 140: Process for obtaining consents and evidence to be provided to FMA](sections/0140-process-for-obtaining-consents-and-evidence-to-be-provided-to-fma.md) *(repealed)*
-- [Section 141: FMA must register scheme as KiwiSaver scheme if certain conditions met](sections/0141-fma-must-register-scheme-as-kiwisaver-scheme-if-certain-conditions-met.md) *(repealed)*
-- [Section 142: Date of registration and conversion](sections/0142-date-of-registration-and-conversion.md) *(repealed)*
-- [Section 143: Trust deed must be treated as having been amended in accordance with registration proposal](sections/0143-trust-deed-must-be-treated-as-having-been-amended-in-accordance-with-r.md) *(repealed)*
-- [Section 144: Effect of conversion of registered superannuation scheme to KiwiSaver scheme](sections/0144-effect-of-conversion-of-registered-superannuation-scheme-to-kiwisaver.md) *(repealed)*
-- [Section 145: Status of contracts and other instruments](sections/0145-status-of-contracts-and-other-instruments.md) *(repealed)*
-- [Section 146: References to scheme in existing instruments](sections/0146-references-to-scheme-in-existing-instruments.md) *(repealed)*
-- [Section 147: Continuation of legal and other proceedings](sections/0147-continuation-of-legal-and-other-proceedings.md) *(repealed)*
-
-*Establishment of KiwiSaver scheme under umbrella trust that also governs registered superannuation scheme*
-
-- [Section 148: Trustees may submit proposal to establish KiwiSaver scheme under umbrella trust that also governs registered superannuation scheme](sections/0148-trustees-may-submit-proposal-to-establish-kiwisaver-scheme-under-umbre.md) *(repealed)*
-- [Section 149: Form of proposal](sections/0149-form-of-proposal.md) *(repealed)*
-- [Section 150: FMA must register KiwiSaver scheme if satisfied of certain matters](sections/0150-fma-must-register-kiwisaver-scheme-if-satisfied-of-certain-matters.md) *(repealed)*
-- [Section 151: Date of registration](sections/0151-date-of-registration.md) *(repealed)*
-- [Section 152: Trust deed must be treated as having been amended in accordance with registration proposal](sections/0152-trust-deed-must-be-treated-as-having-been-amended-in-accordance-with-r.md) *(repealed)*
-- [Section 153: Effect of registration of KiwiSaver scheme under section 150](sections/0153-effect-of-registration-of-kiwisaver-scheme-under-section-150.md) *(repealed)*
-- [Section 154: Advice of right of election must be included in annual report provided under Superannuation Schemes Act 1989](sections/0154-advice-of-right-of-election-must-be-included-in-annual-report-provided.md) *(repealed)*
-- [Section 155: Right of election of members of registered superannuation scheme](sections/0155-right-of-election-of-members-of-registered-superannuation-scheme.md) *(repealed)*
-
-#### Subpart 4: KiwiSaver schemes register
-
-- [Section 156: Register of KiwiSaver schemes](sections/0156-register-of-kiwisaver-schemes.md)
-- [Section 157: Operation of register](sections/0157-operation-of-register.md)
-- [Section 158: Purpose of register](sections/0158-purpose-of-register.md)
-- [Section 159: FMA is Registrar of register](sections/0159-fma-is-registrar-of-register.md)
-- [Section 160: Contents of register in relation to KiwiSaver schemes](sections/0160-contents-of-register-in-relation-to-kiwisaver-schemes.md)
-- [Section 161: Additional contents of register](sections/0161-additional-contents-of-register.md)
-- [Section 162: FMA may refuse access to or suspend operation of register, or omit or remove, or restrict public access to, information and documents in register](sections/0162-fma-may-refuse-access-to-or-suspend-operation-of-register-or-omit-or-r.md)
-- [Section 163: Amendments to register](sections/0163-amendments-to-register.md)
-- [Section 164: Duty to notify changes to FMA](sections/0164-duty-to-notify-changes-to-fma.md)
-- [Section 165: Form of notice under section 164](sections/0165-form-of-notice-under-section-164.md)
-
-#### Subpart 5: Cancellation of registration and winding up
-
-
-*Cancellation of registration and winding up of KiwiSaver schemes*
-
-- [Section 166: This subpart overrides provisions to contrary in trust deed](sections/0166-this-subpart-overrides-provisions-to-contrary-in-trust-deed.md)
-- [Section 167: Meaning of winding up in relation to KiwiSaver scheme established under umbrella trust](sections/0167-meaning-of-winding-up-in-relation-to-kiwisaver-scheme-established-unde.md)
-- [Section 168: Cancellation of registration and order to wind up KiwiSaver scheme](sections/0168-cancellation-of-registration-and-order-to-wind-up-kiwisaver-scheme.md)
-- [Section 168A: Scheme may cease to be restricted scheme](sections/0168a-scheme-may-cease-to-be-restricted-scheme.md)
-- [Section 169: Powers of FMA in event of scheme operating in contravention of this Act, etc](sections/0169-powers-of-fma-in-event-of-scheme-operating-in-contravention-of-this-ac.md)
-- [Section 170: FMA must remove scheme from register on cancellation of registration](sections/0170-fma-must-remove-scheme-from-register-on-cancellation-of-registration.md)
-- [Section 171: Implied terms continue to be implied on cancellation of registration](sections/0171-implied-terms-continue-to-be-implied-on-cancellation-of-registration.md)
-- [Section 172: Receiver or liquidator to designate or appoint independent trustee if required](sections/0172-receiver-or-liquidator-to-designate-or-appoint-independent-trustee-if.md)
-
-*Winding up*
-
-- [Section 173: Initial steps in winding up of KiwiSaver scheme](sections/0173-initial-steps-in-winding-up-of-kiwisaver-scheme.md)
-- [Section 174: Winding up report](sections/0174-winding-up-report.md)
-- [Section 174A: Registration deemed to be cancelled when assets distributed](sections/0174a-registration-deemed-to-be-cancelled-when-assets-distributed.md)
-- [Section 175: Time for doing certain things may be extended](sections/0175-time-for-doing-certain-things-may-be-extended.md)
-- [Section 176: Member’s right to information](sections/0176-members-right-to-information.md)
+- [Section 156: Right of appeal against certain decisions of FMA](sections/0156-right-of-appeal-against-certain-decisions-of-fma.md)
+- [Section 157: Sharing of information and documents with Commissioner for purpose of administering KiwiSaver schemes](sections/0157-sharing-of-information-and-documents-with-commissioner-for-purpose-of.md)
+- [Section 158: Conditions that may be imposed on providing information, documents, or evidence to Commissioner](sections/0158-conditions-that-may-be-imposed-on-providing-information-documents-or-e.md)
+- [Section 159: Annual report by FMA](sections/0159-annual-report-by-fma.md)
+- [Section 160: Offence to supply false or misleading information, etc](sections/0160-offence-to-supply-false-or-misleading-information-etc.md)
+- [Section 161: No Crown guarantee of KiwiSaver schemes or products](sections/0161-no-crown-guarantee-of-kiwisaver-schemes-or-products.md)
+- [Section 162: Factual description of, or transmission of information about, KiwiSaver scheme not financial adviser service](sections/0162-factual-description-of-or-transmission-of-information-about-kiwisaver.md)
+- [Section 163: Amendments to register](sections/0163-amendments-to-register.md) *(repealed)*
+- [Section 164: Duty to notify changes to FMA](sections/0164-duty-to-notify-changes-to-fma.md) *(repealed)*
+- [Section 165: Form of notice under section 164](sections/0165-form-of-notice-under-section-164.md) *(repealed)*
+- [Section 166: This subpart overrides provisions to contrary in trust deed](sections/0166-this-subpart-overrides-provisions-to-contrary-in-trust-deed.md) *(repealed)*
+- [Section 167: Meaning of winding up in relation to KiwiSaver scheme established under umbrella trust](sections/0167-meaning-of-winding-up-in-relation-to-kiwisaver-scheme-established-unde.md) *(repealed)*
+- [Section 168: Cancellation of registration and order to wind up KiwiSaver scheme](sections/0168-cancellation-of-registration-and-order-to-wind-up-kiwisaver-scheme.md) *(repealed)*
+- [Section 168A: Scheme may cease to be restricted scheme](sections/0168a-scheme-may-cease-to-be-restricted-scheme.md) *(repealed)*
+- [Section 169: Powers of FMA in event of scheme operating in contravention of this Act, etc](sections/0169-powers-of-fma-in-event-of-scheme-operating-in-contravention-of-this-ac.md) *(repealed)*
+- [Section 170: FMA must remove scheme from register on cancellation of registration](sections/0170-fma-must-remove-scheme-from-register-on-cancellation-of-registration.md) *(repealed)*
+- [Section 171: Implied terms continue to be implied on cancellation of registration](sections/0171-implied-terms-continue-to-be-implied-on-cancellation-of-registration.md) *(repealed)*
+- [Section 172: Receiver or liquidator to designate or appoint independent trustee if required](sections/0172-receiver-or-liquidator-to-designate-or-appoint-independent-trustee-if.md) *(repealed)*
+- [Section 173: Initial steps in winding up of KiwiSaver scheme](sections/0173-initial-steps-in-winding-up-of-kiwisaver-scheme.md) *(repealed)*
+- [Section 174: Winding up report](sections/0174-winding-up-report.md) *(repealed)*
+- [Section 174A: Registration deemed to be cancelled when assets distributed](sections/0174a-registration-deemed-to-be-cancelled-when-assets-distributed.md) *(repealed)*
+- [Section 175: Time for doing certain things may be extended](sections/0175-time-for-doing-certain-things-may-be-extended.md) *(repealed)*
+- [Section 176: Member’s right to information](sections/0176-members-right-to-information.md) *(repealed)*
 
 #### Subpart 6: Default KiwiSaver schemes
 
-- [Section 177: Appointment of default providers](sections/0177-appointment-of-default-providers.md)
-- [Section 178: Provisions of instrument of appointment to prevail over provisions of trust deed](sections/0178-provisions-of-instrument-of-appointment-to-prevail-over-provisions-of.md)
-- [Section 179: Effect of appointment under section 177](sections/0179-effect-of-appointment-under-section-177.md)
-- [Section 180: Appointment must be notified to FMA and Commissioner](sections/0180-appointment-must-be-notified-to-fma-and-commissioner.md)
-- [Section 181: Availability of instrument of appointment](sections/0181-availability-of-instrument-of-appointment.md)
-- [Section 182: Minister not required to appoint maximum number of persons](sections/0182-minister-not-required-to-appoint-maximum-number-of-persons.md)
-- [Section 183: Power of High Court to act in respect of terms and conditions of appointment as default KiwiSaver scheme and regulations relating to default KiwiSaver schemes](sections/0183-power-of-high-court-to-act-in-respect-of-terms-and-conditions-of-appoi.md)
-- [Section 184: Revocations, etc, of instruments of appointment](sections/0184-revocations-etc-of-instruments-of-appointment.md)
-- [Section 185: Duration of obligations as default provider after terminating event](sections/0185-duration-of-obligations-as-default-provider-after-terminating-event.md)
+> Subpart 6: repealed, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+- [Section 177: Appointment of default providers](sections/0177-appointment-of-default-providers.md) *(repealed)*
+- [Section 178: Provisions of instrument of appointment to prevail over provisions of trust deed](sections/0178-provisions-of-instrument-of-appointment-to-prevail-over-provisions-of.md) *(repealed)*
+- [Section 179: Effect of appointment under section 177](sections/0179-effect-of-appointment-under-section-177.md) *(repealed)*
+- [Section 180: Appointment must be notified to FMA and Commissioner](sections/0180-appointment-must-be-notified-to-fma-and-commissioner.md) *(repealed)*
+- [Section 181: Availability of instrument of appointment](sections/0181-availability-of-instrument-of-appointment.md) *(repealed)*
+- [Section 182: Minister not required to appoint maximum number of persons](sections/0182-minister-not-required-to-appoint-maximum-number-of-persons.md) *(repealed)*
+- [Section 183: Power of High Court to act in respect of terms and conditions of appointment as default KiwiSaver scheme and regulations relating to default KiwiSaver schemes](sections/0183-power-of-high-court-to-act-in-respect-of-terms-and-conditions-of-appoi.md) *(repealed)*
+- [Section 184: Revocations, etc, of instruments of appointment](sections/0184-revocations-etc-of-instruments-of-appointment.md) *(repealed)*
+- [Section 185: Duration of obligations as default provider after terminating event](sections/0185-duration-of-obligations-as-default-provider-after-terminating-event.md) *(repealed)*
 
 #### Subpart 7: Miscellaneous
 
-- [Section 186: Right of appeal against certain decisions of FMA](sections/0186-right-of-appeal-against-certain-decisions-of-fma.md)
+> Subpart 7: repealed, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+- [Section 186: Right of appeal against certain decisions of FMA](sections/0186-right-of-appeal-against-certain-decisions-of-fma.md) *(repealed)*
 - [Section 187: Power of Government Actuary to delegate](sections/0187-power-of-government-actuary-to-delegate.md) *(repealed)*
-- [Section 188: Sharing of information and documents with Commissioner for purpose of administering KiwiSaver schemes](sections/0188-sharing-of-information-and-documents-with-commissioner-for-purpose-of.md)
-- [Section 189: Conditions that may be imposed on providing information, documents, or evidence to Commissioner](sections/0189-conditions-that-may-be-imposed-on-providing-information-documents-or-e.md)
-- [Section 189B: Duty to give notice to FMA about fee increases](sections/0189b-duty-to-give-notice-to-fma-about-fee-increases.md)
-- [Section 189C: Powers of High Court in relation to unreasonable fees](sections/0189c-powers-of-high-court-in-relation-to-unreasonable-fees.md)
+- [Section 188: Sharing of information and documents with Commissioner for purpose of administering KiwiSaver schemes](sections/0188-sharing-of-information-and-documents-with-commissioner-for-purpose-of.md) *(repealed)*
+- [Section 189: Conditions that may be imposed on providing information, documents, or evidence to Commissioner](sections/0189-conditions-that-may-be-imposed-on-providing-information-documents-or-e.md) *(repealed)*
+- [Section 189B: Duty to give notice to FMA about fee increases](sections/0189b-duty-to-give-notice-to-fma-about-fee-increases.md) *(repealed)*
+- [Section 189C: Powers of High Court in relation to unreasonable fees](sections/0189c-powers-of-high-court-in-relation-to-unreasonable-fees.md) *(repealed)*
 - [Section 190: Secrecy](sections/0190-secrecy.md) *(repealed)*
-- [Section 191: Duty of certain persons to disclose information to FMA](sections/0191-duty-of-certain-persons-to-disclose-information-to-fma.md)
-- [Section 192: Protection of administration managers, investment managers, and auditors](sections/0192-protection-of-administration-managers-investment-managers-and-auditors.md)
+- [Section 191: Duty of certain persons to disclose information to FMA](sections/0191-duty-of-certain-persons-to-disclose-information-to-fma.md) *(repealed)*
+- [Section 192: Protection of administration managers, investment managers, and auditors](sections/0192-protection-of-administration-managers-investment-managers-and-auditors.md) *(repealed)*
 - [Section 193: Personal liability](sections/0193-personal-liability.md) *(repealed)*
-- [Section 194: Annual report by FMA](sections/0194-annual-report-by-fma.md)
-- [Section 195: Unclaimed money held by trustees of KiwiSaver scheme](sections/0195-unclaimed-money-held-by-trustees-of-kiwisaver-scheme.md)
-- [Section 196: Member’s interest in KiwiSaver scheme not assignable](sections/0196-members-interest-in-kiwisaver-scheme-not-assignable.md)
-- [Section 197: Offence to fail to provide information under this Part](sections/0197-offence-to-fail-to-provide-information-under-this-part.md)
-- [Section 198: Other offences under this Part](sections/0198-other-offences-under-this-part.md)
-- [Section 199: Criminal penalties for offences under this Part](sections/0199-criminal-penalties-for-offences-under-this-part.md)
-- [Section 200: FMA may decline to take action if fees not paid](sections/0200-fma-may-decline-to-take-action-if-fees-not-paid.md)
-- [Section 201: Trustees not in breach of obligations, etc](sections/0201-trustees-not-in-breach-of-obligations-etc.md)
-- [Section 202: Application of section 13G of Trustee Act 1956 if power of investment exercised in relation to member allocated to scheme under sections 50 to 52](sections/0202-application-of-section-13g-of-trustee-act-1956-if-power-of-investment.md)
-- [Section 203: General application of Financial Transactions Reporting Act 1996](sections/0203-general-application-of-financial-transactions-reporting-act-1996.md)
-- [Section 204: Application of Financial Transactions Reporting Act 1996 to default allocation of members to KiwiSaver schemes](sections/0204-application-of-financial-transactions-reporting-act-1996-to-default-al.md)
+- [Section 194: Annual report by FMA](sections/0194-annual-report-by-fma.md) *(repealed)*
+- [Section 195: Unclaimed money held by trustees of KiwiSaver scheme](sections/0195-unclaimed-money-held-by-trustees-of-kiwisaver-scheme.md) *(repealed)*
+- [Section 196: Member’s interest in KiwiSaver scheme not assignable](sections/0196-members-interest-in-kiwisaver-scheme-not-assignable.md) *(repealed)*
+- [Section 197: Offence to fail to provide information under this Part](sections/0197-offence-to-fail-to-provide-information-under-this-part.md) *(repealed)*
+- [Section 198: Other offences under this Part](sections/0198-other-offences-under-this-part.md) *(repealed)*
+- [Section 199: Criminal penalties for offences under this Part](sections/0199-criminal-penalties-for-offences-under-this-part.md) *(repealed)*
+- [Section 200: FMA may decline to take action if fees not paid](sections/0200-fma-may-decline-to-take-action-if-fees-not-paid.md) *(repealed)*
+- [Section 201: Trustees not in breach of obligations, etc](sections/0201-trustees-not-in-breach-of-obligations-etc.md) *(repealed)*
+- [Section 202: Application of section 13G of Trustee Act 1956 if power of investment exercised in relation to member allocated to scheme under sections 50 to 52](sections/0202-application-of-section-13g-of-trustee-act-1956-if-power-of-investment.md) *(repealed)*
+- [Section 203: General application of Financial Transactions Reporting Act 1996](sections/0203-general-application-of-financial-transactions-reporting-act-1996.md) *(repealed)*
+- [Section 204: Application of Financial Transactions Reporting Act 1996 to default allocation of members to KiwiSaver schemes](sections/0204-application-of-financial-transactions-reporting-act-1996-to-default-al.md) *(repealed)*
 
 ### Part 5: General provisions
 
-- [Section 205: No Crown guarantee of KiwiSaver schemes or products](sections/0205-no-crown-guarantee-of-kiwisaver-schemes-or-products.md)
-- [Section 205A: Investment statements must contain responsible investment statement](sections/0205a-investment-statements-must-contain-responsible-investment-statement.md)
-- [Section 206: Factual description of, or transmission of information about, KiwiSaver scheme not financial adviser service](sections/0206-factual-description-of-or-transmission-of-information-about-kiwisaver.md)
+> Heading: repealed, on 1 December 2014, by section 94 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+- [Section 205: No Crown guarantee of KiwiSaver schemes or products](sections/0205-no-crown-guarantee-of-kiwisaver-schemes-or-products.md) *(repealed)*
+- [Section 205A: Investment statements must contain responsible investment statement](sections/0205a-investment-statements-must-contain-responsible-investment-statement.md) *(repealed)*
+- [Section 206: Factual description of, or transmission of information about, KiwiSaver scheme not financial adviser service](sections/0206-factual-description-of-or-transmission-of-information-about-kiwisaver.md) *(repealed)*
 - [Section 207: Unique identifiers](sections/0207-unique-identifiers.md)
 - [Section 208: Information held by Commissioner in respect of person who has opted out or who should not have been allocated to overall KiwiSaver scheme](sections/0208-information-held-by-commissioner-in-respect-of-person-who-has-opted-ou.md)
 
 *Interface with securities law*
 
-- [Section 209: Application of Securities Act 1978](sections/0209-application-of-securities-act-1978.md)
-- [Section 210: Certain sections of Securities Act 1978 modified in relation to KiwiSaver scheme](sections/0210-certain-sections-of-securities-act-1978-modified-in-relation-to-kiwisa.md)
-- [Section 211: Duty of Commissioner under section 50 modified in certain cases in which section 210 applies](sections/0211-duty-of-commissioner-under-section-50-modified-in-certain-cases-in-whi.md)
+- [Section 209: Application of Securities Act 1978](sections/0209-application-of-securities-act-1978.md) *(repealed)*
+- [Section 210: Certain sections of Securities Act 1978 modified in relation to KiwiSaver scheme](sections/0210-certain-sections-of-securities-act-1978-modified-in-relation-to-kiwisa.md) *(repealed)*
+- [Section 211: Duty of Commissioner under section 50 modified in certain cases in which section 131 applies](sections/0211-duty-of-commissioner-under-section-50-modified-in-certain-cases-in-whi.md)
 
 *Disputes under Parts 2 and 3*
 
@@ -484,7 +474,7 @@
 - [Section 217: Giving of notices by and to Commissioner](sections/0217-giving-of-notices-by-and-to-commissioner.md)
 - [Section 218: Giving of notices to other persons](sections/0218-giving-of-notices-to-other-persons.md)
 - [Section 219: Consent to electronic transactions](sections/0219-consent-to-electronic-transactions.md)
-- [Section 220: Special rules about giving of investment statements](sections/0220-special-rules-about-giving-of-investment-statements.md)
+- [Section 220: Special rules about giving of product disclosure statements](sections/0220-special-rules-about-giving-of-product-disclosure-statements.md)
 - [Section 220B: Information sharing](sections/0220b-information-sharing.md)
 
 *Miscellaneous provisions*
@@ -493,25 +483,25 @@
 - [Section 222: Role of Commissioner under this Act](sections/0222-role-of-commissioner-under-this-act.md)
 - [Section 223: Use of information by Commissioner obtained under this Act and other Inland Revenue Acts](sections/0223-use-of-information-by-commissioner-obtained-under-this-act-and-other-i.md)
 - [Section 224: Administration of Act](sections/0224-administration-of-act.md)
-- [Section 225: Fee subsidies](sections/0225-fee-subsidies.md)
+- [Section 225: Fee subsidies](sections/0225-fee-subsidies.md) *(repealed)*
 - [Section 226: Crown contribution: kick-start contributions](sections/0226-crown-contribution-kick-start-contributions.md)
-- [Section 227: Status of Crown contribution and fee subsidy for tax purposes](sections/0227-status-of-crown-contribution-and-fee-subsidy-for-tax-purposes.md)
+- [Section 227: Status of Crown contribution for tax purposes](sections/0227-status-of-crown-contribution-for-tax-purposes.md)
 - [Section 228: Regulations](sections/0228-regulations.md)
 - [Section 229: Regulations relating to mortgage diversion facility](sections/0229-regulations-relating-to-mortgage-diversion-facility.md)
 - [Section 230: Regulations relating to default KiwiSaver providers](sections/0230-regulations-relating-to-default-kiwisaver-providers.md)
 - [Section 230A: Regulations relating to compulsory employer contributions](sections/0230a-regulations-relating-to-compulsory-employer-contributions.md)
-- [Section 231: Amendments to other Acts](sections/0231-amendments-to-other-acts.md)
-- [Section 232: Transitional provision requiring all KiwiSaver contributions to be paid to Commissioner in first 3 months](sections/0232-transitional-provision-requiring-all-kiwisaver-contributions-to-be-pai.md)
-- [Section 233: Transitional provision: pre-1 July 2007 securities law documentation](sections/0233-transitional-provision-pre-1-july-2007-securities-law-documentation.md)
-- [Section 234: Protection from non-compliance: Taxation (KiwiSaver) Act 2007](sections/0234-protection-from-non-compliance-taxation-kiwisaver-act-2007.md)
-- [Section 235: Protection from non-compliance: Taxation (Urgent Measures and Annual Rates) Act 2008](sections/0235-protection-from-non-compliance-taxation-urgent-measures-and-annual-rat.md)
-- [Section 236: Protection from non-compliance: Taxation (Budget Tax Measures) Act 2009](sections/0236-protection-from-non-compliance-taxation-budget-tax-measures-act-2009.md)
-- [Section 237: Protection from non-compliance: Taxation (Annual Rates and Budget Measures) Act 2011](sections/0237-protection-from-non-compliance-taxation-annual-rates-and-budget-measur.md)
+- [Section 231: Amendments to other Acts](sections/0231-amendments-to-other-acts.md) *(repealed)*
+- [Section 232: Transitional provision requiring all KiwiSaver contributions to be paid to Commissioner in first 3 months](sections/0232-transitional-provision-requiring-all-kiwisaver-contributions-to-be-pai.md) *(repealed)*
+- [Section 233: Transitional provision: pre-1 July 2007 securities law documentation](sections/0233-transitional-provision-pre-1-july-2007-securities-law-documentation.md) *(repealed)*
+- [Section 234: Protection from non-compliance: Taxation (KiwiSaver) Act 2007](sections/0234-protection-from-non-compliance-taxation-kiwisaver-act-2007.md) *(repealed)*
+- [Section 235: Protection from non-compliance: Taxation (Urgent Measures and Annual Rates) Act 2008](sections/0235-protection-from-non-compliance-taxation-urgent-measures-and-annual-rat.md) *(repealed)*
+- [Section 236: Protection from non-compliance: Taxation (Budget Tax Measures) Act 2009](sections/0236-protection-from-non-compliance-taxation-budget-tax-measures-act-2009.md) *(repealed)*
+- [Section 237: Protection from non-compliance: Taxation (Annual Rates and Budget Measures) Act 2011](sections/0237-protection-from-non-compliance-taxation-annual-rates-and-budget-measur.md) *(repealed)*
 - [Section 238: Protection from non-compliance: Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012](sections/0238-protection-from-non-compliance-taxation-annual-rates-returns-filing-an.md)
 
 ### Schedules
 
 - [Schedule 1: KiwiSaver scheme rules](schedules/0001-kiwisaver-scheme-rules.md)
-- [Schedule 2: Matters to be specified in application for registration or registration proposal](schedules/0002-matters-to-be-specified-in-application-for-registration-or-registratio.md)
-- [Schedule 3: Amendments to other Acts](schedules/0003-amendments-to-other-acts.md)
+- [Schedule 2: Matters to be specified in application for registration or registration proposal](schedules/0002-matters-to-be-specified-in-application-for-registration-or-registratio.md) *(repealed)*
+- [Schedule 3: Amendments to other Acts](schedules/0003-amendments-to-other-acts.md) *(repealed)*
 - [Schedule 4: Transitional rates for employers and employees](schedules/0004-transitional-rates-for-employers-and-employees.md) *(repealed)*

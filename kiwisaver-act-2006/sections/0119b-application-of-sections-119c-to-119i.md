@@ -1,7 +1,7 @@
 # Section 119B: Application of sections 119C to 119I
 
-Sections 119C to 119I apply to transfers or proposed transfers between KiwiSaver schemes, other than transfers to which subpart 3 of Part 2 applies.
+*[repealed]*
 
 ## History
 
-- Section 119B: inserted, on 1 May 2011, by section 16 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 119B: repealed, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

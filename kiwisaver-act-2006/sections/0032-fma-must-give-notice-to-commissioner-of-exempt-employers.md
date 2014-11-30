@@ -1,8 +1,7 @@
 # Section 32: FMA must give notice to Commissioner of exempt employers
 
-The FMA must give notice to the Commissioner as soon as practicable after an employer is approved under section 30 or an approval is revoked under section 31.
+*[repealed]*
 
 ## History
 
-- Section 32 heading: amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 32: amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 32: repealed, on 1 December 2014, by section 80 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

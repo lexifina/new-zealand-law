@@ -1,13 +1,7 @@
 # Section 128E: Provisions implied in trust deeds by regulations
 
-A provision implied in a trust deed by regulations made under section 228(1)(bb)—
-
-- **(a)** does not apply to the extent that it is inconsistent with provisions implied in the trust deed by this Act; but
-
-- **(b)** applies despite anything else to the contrary in the trust deed; and
-
-- **(c)** is enforceable by the trustees, the manager, or any member of the scheme, unless the regulations provide otherwise.
+*[repealed]*
 
 ## History
 
-- Section 128E: inserted, on 1 May 2011, by section 27 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 128E: repealed, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

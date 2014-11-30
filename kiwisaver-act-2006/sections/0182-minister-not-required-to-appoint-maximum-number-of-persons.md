@@ -1,3 +1,7 @@
 # Section 182: Minister not required to appoint maximum number of persons
 
-Nothing in section 177 or regulations made under section 228(h) requires the Minister to appoint the maximum number of persons prescribed by regulations made under section 228(h).
+*[repealed]*
+
+## History
+
+- Section 182: repealed, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

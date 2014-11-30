@@ -1,70 +1,32 @@
 # Schedule 1: KiwiSaver scheme rules
 
-*Made under ss 4, 126*
+*Made under ss 4, 116*
 
 ## 1: Application
 
-- **(1)** The KiwiSaver scheme rules in clauses 1A to 1D apply to KiwiSaver schemes other than restricted schemes.
+The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
-- **(2)** The KiwiSaver scheme rules in clauses 1E to 17 apply to all KiwiSaver schemes.
-
-> Schedule 1 clause 1: substituted, on 1 May 2011, by section 54(1) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 1: replaced, on 1 December 2014, by section 103(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ### Rules applying to KiwiSaver schemes other than restricted schemes
 
-> Heading: inserted, on 1 May 2011, by section 54(1) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Heading: repealed, on 1 December 2014, pursuant to section 103(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 1A: Trustee's duties
 
-The trustee, in exercising its powers and performing its duties as the trustee, must—
-
-- **(a)** act in the best interests of the members of the scheme; and
-
-- **(b)** exercise the care, diligence, and skill that a prudent person engaged in the profession or business of acting as a trustee would exercise in acting as the trustee of a KiwiSaver scheme other than a restricted scheme.
-
-> Schedule 1 clause 1A: inserted, on 1 May 2011, by section 54(1) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 1A: repealed, on 1 December 2014, by section 103(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 1B: Manager's duties
 
-- **(1)** The manager, in exercising its powers and performing its duties as the manager, must—
-
-  - **(a)** act in the best interests of the members of the scheme; and
-
-  - **(b)** exercise the care, diligence, and skill that a prudent person engaged in the profession or business of acting as a manager would exercise in managing the affairs of others, unless the manager is exercising a power of investment, in which case clause 1E(2) applies.
-
-- **(2)** The manager must use the manager's best endeavours and skill to ensure that the affairs of the scheme are conducted in a proper and efficient manner.
-
-> Schedule 1 clause 1B: inserted, on 1 May 2011, by section 54(1) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 1B: repealed, on 1 December 2014, by section 103(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 1C: Scheme investments and property
 
-- **(1)** The trustee must comply with every direction of the manager relating to the acquisition or disposal of scheme investments and property, unless subclause (2) applies.
-
-- **(2)** The trustee must refuse to act on a direction of the manager relating to the acquisition or disposal of scheme investments or property if the trustee considers that the proposed acquisition or disposal—
-
-  - **(a)** would be in breach of the trust deed or an enactment; or
-
-  - **(b)** would be manifestly not in the best interests of the members of the scheme.
-
-- **(3)** If the trustee refuses to act on a direction of the manager, the trustee must notify the manager and the FMA in writing of the trustee's reasons for refusing to do so.
-
-> Schedule 1 clause 1C: inserted, on 1 May 2011, by section 54(1) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 1C: repealed, on 1 December 2014, by section 103(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 1D: Manager to provide information to trustee
 
-If requested by the trustee, the manager must—
-
-- **(a)** make available to the trustee all documents and records relating to the scheme that are held by the manager, an administration manager, or an investment manager of the scheme:
-
-- **(b)** provide the trustee with any information required by the trustee about—
-
-  - **(i)** the scheme:
-
-  - **(ii)** the affairs of the manager:
-
-  - **(iii)** the property of the manager (whether acquired before or after the date of the manager's appointment).
-
-> Schedule 1 clause 1D: inserted, on 1 May 2011, by section 54(1) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 1D: repealed, on 1 December 2014, by section 103(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ### Rules applying to all KiwiSaver schemes
 
@@ -72,45 +34,49 @@ If requested by the trustee, the manager must—
 
 ## 1E: Investment of scheme money
 
-- **(1)** All money belonging to a KiwiSaver scheme and available for investment must be invested in accordance with the provisions of the Trustee Act 1956 as to the investment of trust funds.
-
-- **(2)** The trustees (in the case of a restricted scheme), the manager (in the case of any other KiwiSaver scheme), and the investment managers (if any) of a scheme must, in exercising a power of investment, exercise the care, diligence, and skill required of a trustee by section 13B or 13C of the Trustee Act 1956.
-
-- **(3)** Subclause (2) applies despite anything to the contrary in section 13D(1) of the Trustee Act 1956.
-
-> Schedule 1 clause 1E: inserted, on 1 May 2011, by section 54(1) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 1E: repealed, on 1 December 2014, by section 103(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 2: Fees must not be unreasonable
 
 - **(1)** The following persons must not charge a fee that is unreasonable:
 
-  - **(a)** the trustees of the scheme:
+  - **(a)** the manager of the scheme:
 
-  - **(ab)** the manager of the scheme:
+  - **(b)** the supervisor of the scheme:
 
-  - **(b)** the administration manager of the scheme:
+  - **(c)** the administration manager of the scheme:
 
-  - **(c)** the investment manager of the scheme:
-
-  - **(d)** the promoter of the scheme:
+  - **(d)** the investment manager of the scheme:
 
   - **(e)** any other person who charges a fee for services in relation to the provision of a KiwiSaver scheme.
 
-- **(2)**
+- **(2)** For the purposes of subclause (1), all fees charged by the manager, supervisor, administration manager, or investment manager of a related underlying fund, and by any other person who charges a fee for services in relation to the provision of a related underlying fund, must be treated as being included in the fee charged by the manager of the KiwiSaver scheme.
 
-- **(3)**
+- **(3)** In this clause,—
 
-- **(4)**
+  **associated person** has the same meaning as in section 12 of the Financial Markets Conduct Act 2013
+
+  **fund** means a defined pool of assets that are held for the benefit of a group of investors and that are managed together under a single investment mandate
+
+  **related underlying fund** means, in relation to a KiwiSaver scheme,—
+
+  - **(a)** an underlying fund that is managed by the manager of the KiwiSaver scheme (*A*) or by an associated person of A; and
+
+  - **(b)** if a fund of the KiwiSaver scheme is managed as a whole by a person other than A, an underlying fund that is managed by that person or that person's associated persons
+
+  **underlying fund** means, in relation to a KiwiSaver scheme or a fund of that KiwiSaver scheme (**KiwiSaver fund**), a fund in which the KiwiSaver fund, or any part of that KiwiSaver fund, is invested, whether directly or indirectly through a number of layers of funds.
+
+- **(4)** For the purposes of this clause, the terms **manager**, **supervisor**, **administration manager**, and **investment manager** apply in relation to an underlying fund as if it were a scheme.
 
 - **(5)**
 
-> Schedule 1 clause 2(1)(ab): inserted, on 1 May 2011, by section 54(2) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 2(1): replaced, on 1 December 2014, by section 104 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-> Schedule 1 clause 2(2): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 2(2): replaced, on 1 December 2014, by section 104 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-> Schedule 1 clause 2(3): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 2(3): replaced, on 1 December 2014, by section 104 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-> Schedule 1 clause 2(4): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 2(4): replaced, on 1 December 2014, by section 104 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Schedule 1 clause 2(5): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -172,37 +138,65 @@ If requested by the trustee, the manager must—
 
 > Schedule 1 clause 4(6)(c): inserted, on 14 September 2013, by section 105(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
+## 4A: No external financial advantages from funds
+
+- **(1)** The manager must ensure that the entire value, benefit, or other return derived in respect of the member's accumulation is credited to the member's accumulation and is not received as an external financial advantage.
+
+- **(2)** In this clause, an **external financial advantage**—
+
+  - **(a)** means any direct or indirect financial advantage payable to or derived by the member or any associated person of the member; and
+
+  - **(b)** includes the value of a reduction or an avoidance of a financial liability (such as a financial advantage obtained by using any part of the member's accumulation to offset, or to reduce the interest payable on, a loan); but
+
+  - **(c)** to avoid doubt, excludes permitted withdrawals.
+
+- **(3)** This clause does not prevent minor financial advantages that are incidental or secondary to a KiwiSaver scheme membership from being provided to or in respect of a member, including such advantages in the form of—
+
+  - **(a)** an inducement or incentive or other form of reward to contribute to, or be a member of, the scheme; or
+
+  - **(b)** a reduction or rebate of the fees or commission payable to a financial adviser, or for financial adviser services, that takes into account the member's accumulation; or
+
+  - **(c)** rewards such as discounts on fees payable in respect of non-KiwiSaver services or products.
+
+- **(4)** In this clause, **associated person** has the same meaning as in section 12 of the Financial Markets Conduct Act 2013.
+
+> Schedule 1 clause 4A: inserted, on 1 December 2014, by section 106 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
 ## 4B: Amounts from Australian complying superannuation schemes
 
-A member may withdraw the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount), if the member is 60 years or more and the member's retirement (as that term is defined in regulation 6.01(7) of the Superannuation Industry (Supervision) Regulations 1994 (Aust), with necessary modification for KiwiSaver scheme trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme)) is taken to have occurred.
+A member may withdraw the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount), if the member is 60 years or more and the member's retirement (as that term is defined in regulation 6.01(7) of the Superannuation Industry (Supervision) Regulations 1994 (Aust), with necessary modification for KiwiSaver scheme manager) is taken to have occurred.
 
 > Schedule 1 clause 4B: inserted, on 1 July 2013, by section 189(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
-## 5: Trustees and managers must pay permitted withdrawal as lump sum
+> Schedule 1 clause 4B: amended, on 1 December 2014, by section 108(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-- **(1)** The trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) must, at the member’s request, pay a permitted withdrawal as a lump sum.
+## 5: Manager must pay permitted withdrawal as lump sum
+
+- **(1)** The manager must, at the member’s request, pay a permitted withdrawal as a lump sum.
 
 - **(2)** Nothing in subclause (1) prevents a member purchasing annuities or a pension from all or part of the member’s accumulation or member’s interest that is withdrawn by that member.
 
-> Schedule 1 clause 5 heading: amended, on 1 May 2011, by section 54(3) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 5 heading: amended, on 1 December 2014, by section 108(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-> Schedule 1 clause 5(1): amended, on 1 May 2011, by section 54(4) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 5(1): amended, on 1 December 2014, by section 108(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-## 6: Trustees and managers may reasonably require evidence to establish right to make permitted withdrawal
+## 6: Manager may reasonably require evidence to establish right to make permitted withdrawal
 
-A trustee (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) may reasonably require a member who applies to make a permitted withdrawal to provide evidence of the facts necessary to establish the member’s right to make the withdrawal.
+A manager may reasonably require a member who applies to make a permitted withdrawal to provide evidence of the facts necessary to establish the member’s right to make the withdrawal.
 
-> Schedule 1 clause 6 heading: amended, on 1 May 2011, by section 54(5) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 6 heading: amended, on 1 December 2014, by section 108(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-> Schedule 1 clause 6: amended, on 1 May 2011, by section 54(6) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 6: amended, on 1 December 2014, by section 108(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 7: Release of funds required under other enactments
 
-- **(1)** The trustees of a restricted KiwiSaver scheme and the manager of any other KiwiSaver scheme must comply with the provisions of any enactment that requires them to release funds from the KiwiSaver scheme in accordance with that enactment.
+- **(1)** The manager must comply with the provisions of any enactment that requires the manager to release funds from the KiwiSaver scheme in accordance with that enactment.
 
 - **(2)** A requirement to release funds from the KiwiSaver scheme under any enactment includes a requirement by order of any court under any enactment (including an order made under section 31 of the Property (Relationships) Act 1976).
 
-> Schedule 1 clause 7(1): amended, on 1 May 2011, by section 54(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 7(1): amended, on 1 December 2014, by section 108(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 7(1): amended, on 1 December 2014, by section 108(7) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 8: Withdrawal for purpose of purchase of first home
 
@@ -254,13 +248,13 @@ A trustee (in the case of a restricted KiwiSaver scheme) or the manager (in the 
 
   - **(a)** any withdrawal made under that provision must be paid to a practitioner (within the meaning of section 6 of the Lawyers and Conveyancers Act 2006) acting on behalf of the member; and
 
-  - **(b)** the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) may require from that practitioner, before payment of the withdrawal,—
+  - **(b)** the manager may require from that practitioner, before payment of the withdrawal,—
 
     - **(i)** a copy of an agreement for the sale and purchase of the estate in land showing the member as purchaser; and
 
-    - **(ii)** an undertaking that the agreement is unconditional at the time the trustees or the manager (as the case may be) make the request; and
+    - **(ii)** an undertaking that the agreement is unconditional at the time the manager makes the request; and
 
-    - **(iii)** an undertaking that the funds will be paid to the vendor as part of the purchase price or, if the settlement is not completed by the due date or any extended date, repaid to the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) on account of the member.
+    - **(iii)** an undertaking that the funds will be paid to the vendor as part of the purchase price or, if the settlement is not completed by the due date or any extended date, repaid to the manager on account of the member.
 
 - **(8)** This clause is subject to the terms of any participation agreement that restricts or prevents the withdrawal of employer vested contributions that are not compulsory employer contributions in relation to the member.
 
@@ -278,17 +272,17 @@ A trustee (in the case of a restricted KiwiSaver scheme) or the manager (in the 
 
 > Schedule 1 clause 8(7)(b): amended, on 14 September 2013, by section 107(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-> Schedule 1 clause 8(7)(b): amended, on 1 May 2011, by section 54(8) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 8(7)(b): amended, on 1 December 2014, by section 108(8) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-> Schedule 1 clause 8(7)(b)(ii): amended, on 1 May 2011, by section 54(9) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 8(7)(b)(ii): amended, on 1 December 2014, by section 108(9) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-> Schedule 1 clause 8(7)(b)(iii): amended, on 1 May 2011, by section 54(10) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 8(7)(b)(iii): amended, on 1 December 2014, by section 108(10) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Schedule 1 clause 8(8): amended, on 1 April 2008, by section 102(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 9: Withdrawal on death
 
-If a member dies, the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme) must,––
+If a member dies, the manager must,––
 
 - **(a)** on application by the member's personal representative, pay to that person an amount that is equal to the value of the member's accumulation at the date on which the application is accepted as part of the member's estate; or
 
@@ -296,19 +290,27 @@ If a member dies, the trustees (in the case of a restricted KiwiSaver scheme) or
 
 > Schedule 1 clause 9: substituted (with effect on 1 July 2007), on 6 October 2009, by section 733(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 1 clause 9: amended, on 1 May 2011, by section 54(11) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 9: amended, on 1 December 2014, by section 108(11) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 10: Withdrawal in cases of significant financial hardship
 
-- **(1)** If the trustees are reasonably satisfied that a member is suffering or is likely to suffer from significant financial hardship, the member may, on application to the trustees in accordance with clause 13, make a significant financial hardship withdrawal in accordance with this clause.
+- **(1)** If the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme) is reasonably satisfied that a member is suffering or is likely to suffer from significant financial hardship, the member may, on application to that manager or supervisor in accordance with clause 13, make a significant financial hardship withdrawal in accordance with this clause.
 
-- **(2)** The amount of that significant financial hardship withdrawal may, subject to the trustees’ approval under subclause (3), be up to the value of the member’s accumulation less the amount of the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution) on the date of withdrawal.
+- **(2)** The amount of that significant financial hardship withdrawal may, subject to the manager’s approval (in the case of a restricted KiwiSaver scheme) or the supervisor’s approval (in the case of any other KiwiSaver scheme) under subclause (3), be up to the value of the member’s accumulation less the amount of the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution) on the date of withdrawal.
 
-- **(3)** The trustees—
+- **(3)** The manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme)—
 
   - **(a)** must be reasonably satisfied that reasonable alternative sources of funding have been explored and have been exhausted; and
 
-  - **(b)** may direct that the amount withdrawn be limited to a specified amount that, in the trustees’ opinion, is required to alleviate the particular hardship.
+  - **(b)** may direct that the amount withdrawn be limited to a specified amount that, in the opinion of the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme), is required to alleviate the particular hardship.
+
+> Schedule 1 clause 10(1): replaced, on 1 December 2014, by section 108(12) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 10(2): amended, on 1 December 2014, by section 108(13) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 10(3): amended, on 1 December 2014, by section 108(14) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 10(3)(b): amended, on 1 December 2014, by section 108(15) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 11: Meaning of significant financial hardship
 
@@ -332,7 +334,7 @@ If a member dies, the trustees (in the case of a restricted KiwiSaver scheme) or
 
 ## 12: Withdrawal in cases of serious illness
 
-- **(1)** In addition to a withdrawal on the grounds of serious illness under clause 11(1)(g), if the trustees are reasonably satisfied that a member is suffering from serious illness, the member may, on application to the trustees in accordance with clause 13, make a serious illness withdrawal in accordance with this clause.
+- **(1)** In addition to a withdrawal on the grounds of serious illness under clause 11(1)(g), if the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme) is reasonably satisfied that a member is suffering from serious illness, the member may, on application to the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme) in accordance with clause 13, make a serious illness withdrawal in accordance with this clause.
 
 - **(2)** The amount of that serious illness withdrawal may be up to the value of the member’s accumulation.
 
@@ -342,83 +344,109 @@ If a member dies, the trustees (in the case of a restricted KiwiSaver scheme) or
 
   - **(b)** that poses a serious and imminent risk of death.
 
+> Schedule 1 clause 12(1): amended, on 1 December 2014, by section 108(16) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 12(1): amended, on 1 December 2014, by section 108(17) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
 > Schedule 1 clause 12(2): amended, on 19 December 2007, by section 102(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 > Schedule 1 clause 12(3)(a): amended, on 19 December 2007, by section 102(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 13: Application for withdrawal for significant financial hardship or serious illness
 
-- **(1)** The application for a withdrawal under clause 10 or 12 must be in the form required by the trustees.
+- **(1)** The application for a withdrawal under clause 10 or 12 must be in the form required by the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme).
 
 - **(1B)** The application for a withdrawal under clause 10 must include a completed statutory declaration in respect of the member’s assets and liabilities.
 
-- **(2)** The trustees—
+- **(2)** The manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme)—
 
   - **(a)** may require that any medical matter asserted in support of the application for withdrawal be verified by medical evidence:
 
   - **(b)** may require that any other documents, things, or information produced in support of the application be verified by oath, statutory declaration, or otherwise.
 
+> Schedule 1 clause 13(1): amended, on 1 December 2014, by section 108(18) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
 > Schedule 1 clause 13(1): amended, on 19 December 2007, by section 102(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 > Schedule 1 clause 13(1B): inserted, on 19 December 2007, by section 102(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
+> Schedule 1 clause 13(2): amended, on 1 December 2014, by section 108(19) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
 ## 14: Withdrawal or transfer to foreign scheme in cases of permanent emigration
 
-- **(1)** Subject to clause 14B, a member may, on application to the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme), and no earlier than 1 year after the member's permanent emigration from New Zealand, withdraw an amount equal to the member's accumulation, at the time of the withdrawal, less the total of the following 2 amounts:
+- **(1)** Subject to clause 14B, a member may, on application to the manager, and no earlier than 1 year after the member's permanent emigration from New Zealand, withdraw an amount equal to the member's accumulation, at the time of the withdrawal, less the total of the following 2 amounts:
 
   - **(a)** the amount of the Crown contribution arising from a tax credit under section MK 1 of the Income Tax Act 2007 (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution):
 
   - **(b)** the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount).
 
-- **(2)** Subject to clause 14B, a member may, on application to the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme), at any time after the member's permanent emigration from New Zealand, have the trustees or the manager (as the case may be) transfer to a foreign superannuation scheme authorised for that purpose under regulations made under section 228 the member's accumulation, less the total of the following 2 amounts:
+- **(2)** Subject to clause 14B, a member may, on application to the manager, at any time after the member's permanent emigration from New Zealand, have the manager transfer to a foreign superannuation scheme authorised for that purpose under regulations made under section 228 the member's accumulation, less the total of the following 2 amounts:
 
   - **(a)** the amount of the Crown contribution arising from a tax credit under section MK 1 of the Income Tax Act 2007 (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution):
 
   - **(b)** the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount).
 
-- **(3)** An application under subclause (1) or (2) must be in the form required by the trustees or manager (as the case may be) and must include—
+- **(3)** An application under subclause (1) or (2) must be in the form required by the manager and must include—
 
   - **(a)** a completed statutory declaration in respect of the member to the effect that the member has permanently emigrated from New Zealand; and
 
-  - **(b)** proof to the satisfaction of the trustees or manager (as the case may be)—
+  - **(b)** proof to the satisfaction of the manager—
 
     - **(i)** of the member’s departure from New Zealand (for example, evidence of confirmed travel arrangements, passport evidence, and evidence of any necessary visas); and
 
     - **(ii)** that the member has resided at an overseas address at some time during the year following the member’s departure from New Zealand.
 
-- **(4)** The trustees or manager (as the case may be) may require that any other documents, things, or information produced in an application under subclause (1) or (2) be verified by oath, statutory declaration, or otherwise.
+- **(4)** The manager may require that any other documents, things, or information produced in an application under subclause (1) or (2) be verified by oath, statutory declaration, or otherwise.
 
 > Schedule 1 clause 14(1): replaced, on 1 July 2013, by section 189(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
+> Schedule 1 clause 14(1): amended, on 1 December 2014, by section 108(20) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
 > Schedule 1 clause 14(2): replaced, on 1 July 2013, by section 189(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
-> Schedule 1 clause 14(3): amended, on 1 May 2011, by section 54(12)(b) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 14(2): amended, on 1 December 2014, by section 108(21) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-> Schedule 1 clause 14(3)(b): amended, on 1 May 2011, by section 54(12)(b) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 14(2): amended, on 1 December 2014, by section 108(22) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-> Schedule 1 clause 14(4): amended, on 1 May 2011, by section 54(12)(b) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+> Schedule 1 clause 14(3): amended, on 1 December 2014, by section 108(23) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 14(3)(b): amended, on 1 December 2014, by section 108(24) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 14(4): amended, on 1 December 2014, by section 108(25) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 14B: Exceptions to clause 14 for Australian permanent emigration
 
-- **(1)** For a KiwiSaver scheme (but not for a complying superannuation fund) a member may not withdraw any amount, or have the trustees or the manager (as the case may be) transfer any amount, after the member's permanent emigration to Australia, except as provided by this clause.
+- **(1)** For a KiwiSaver scheme (but not for a complying superannuation fund) a member may not withdraw any amount, or have the manager transfer any amount, after the member's permanent emigration to Australia, except as provided by this clause.
 
-- **(2)** At any time after the member's permanent emigration to Australia, a member may, on application to the trustees (in the case of a restricted KiwiSaver scheme) or the manager (in the case of any other KiwiSaver scheme), have the trustees or the manager (as the case may be) transfer the member's accumulation to an Australian complying superannuation scheme.
+- **(2)** At any time after the member's permanent emigration to Australia, a member may, on application to the manager, have the manager transfer the member's accumulation to an Australian complying superannuation scheme.
 
-- **(3)** As soon as practicable after receiving a satisfactory application, the trustees or the manager (as the case may be) must transfer the whole of the member's accumulation to the relevant Australian complying superannuation scheme and provide that scheme with any necessary information it reasonably requires.
+- **(3)** As soon as practicable after receiving a satisfactory application, the manager must transfer the whole of the member's accumulation to the relevant Australian complying superannuation scheme and provide that scheme with any necessary information it reasonably requires.
 
-- **(4)** An application under subclause (2) must be in the form required by the trustees or the manager (as the case may be) and must include––
+- **(4)** An application under subclause (2) must be in the form required by the manager and must include––
 
   - **(a)** a completed statutory declaration in respect of the member to the effect that the member has permanently emigrated to Australia; and
 
-  - **(b)** proof to the satisfaction of the trustees or the manager (as the case may be)––
+  - **(b)** proof to the satisfaction of the manager––
 
     - **(i)** of the member's departure from New Zealand (*see*, for examples of proof: clause 14(3)(b)(i)); and
 
     - **(ii)** that the member has resided at an Australian address at some time following the member's departure from New Zealand.
 
-- **(5)** The trustees or the manager (as the case may be) may require that any other documents, things, or information produced in an application under subclause (2) be verified by oath, statutory declaration, or otherwise.
+- **(5)** The manager may require that any other documents, things, or information produced in an application under subclause (2) be verified by oath, statutory declaration, or otherwise.
 
 > Schedule 1 clause 14B: inserted, on 1 July 2013, by section 189(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+> Schedule 1 clause 14B(1): amended, on 1 December 2014, by section 108(26) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 14B(2): amended, on 1 December 2014, by section 108(27) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 14B(3): amended, on 1 December 2014, by section 108(28) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 14B(4): amended, on 1 December 2014, by section 108(29) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 14B(4)(b): amended, on 1 December 2014, by section 108(30) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 14B(5): amended, on 1 December 2014, by section 108(31) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 14C: Withdrawal to meet tax liability on foreign superannuation withdrawal
 
@@ -464,11 +492,15 @@ A employee member may, at any time, take a contributions holiday in accordance w
 
 ## 16: Transfer of members
 
-- **(1)** A member may, at any time during that person’s membership of a KiwiSaver scheme, on application to the trustees, apply to have the trustees transfer the member’s accumulation to another KiwiSaver scheme.
+- **(1)** A member may, at any time during that person’s membership of a KiwiSaver scheme, on application to the manager, apply to have the manager transfer the member’s accumulation to another KiwiSaver scheme.
 
-- **(2)** On application by a member, the trustees must, if the other KiwiSaver scheme indicates it will accept that person as a member, transfer the member’s accumulation to the other KiwiSaver scheme in accordance with subpart 3 of Part 2.
+- **(2)** On application by a member, the manager must, if the other KiwiSaver scheme indicates it will accept that person as a member, transfer the member’s accumulation to the other KiwiSaver scheme in accordance with subpart 3 of Part 2.
 
 - **(3)** A member may, at any time during that person’s membership of a KiwiSaver scheme, be transferred to another KiwiSaver scheme in the circumstances provided for in, and in accordance with, this Act.
+
+> Schedule 1 clause 16(1): amended, on 1 December 2014, by section 108(32) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 clause 16(2): amended, on 1 December 2014, by section 108(33) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 17: Crown contributions: tax credits
 
@@ -493,3 +525,7 @@ Despite rules 4 to 14C, the amount of the Crown contribution arising from a tax 
 > Schedule 1 clause 17(b): amended, on 1 May 2011, by section 54(14) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 
 > Schedule 1 clause 17(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+## History
+
+- Schedule 1 heading: amended, on 1 December 2014, by section 103(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

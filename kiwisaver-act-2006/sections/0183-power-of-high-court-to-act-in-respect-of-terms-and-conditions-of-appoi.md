@@ -1,28 +1,7 @@
 # Section 183: Power of High Court to act in respect of terms and conditions of appointment as default KiwiSaver scheme and regulations relating to default KiwiSaver schemes
 
-- **(1)** This section applies if, on the application of the Crown, it appears to the High Court that the manager of a default KiwiSaver scheme appointed under section 177 intends to engage, or is engaging, or has engaged, in conduct that constitutes, or would constitute,—
-
-  - **(a)** a breach of the terms and conditions of the instrument of appointment referred to in section 177; or
-
-  - **(b)** a breach of regulations made under section 230.
-
-- **(2)** If this section applies, the High Court may make any orders on any terms and conditions that it thinks appropriate, including, without limitation,—
-
-  - **(a)** an order to restrain the trustee or the manager of the scheme, or both, from engaging in conduct that constitutes, or would constitute, the breach:
-
-  - **(b)** an order to require the trustee or the manager of the scheme, or both,—
-
-    - **(i)** to do a particular act or thing:
-
-    - **(ii)** to comply with the conditions of the instrument of appointment:
-
-  - **(c)** an interim order.
-
-- **(3)** In any proceeding under this section, the Crown, on the order of the High Court, may obtain discovery and administer interrogatories.
-
-- **(4)** The High Court may at any time rescind or vary an order made under this section.
+*[repealed]*
 
 ## History
 
-- Section 183(1): amended, on 1 May 2011, by section 48(1) of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 183(2): substituted, on 1 May 2011, by section 48(2) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 183: repealed, on 1 December 2014, by section 92 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
