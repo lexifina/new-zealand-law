@@ -10,7 +10,7 @@
 
   - **(a)** whether the applicant's ownership, and its incorporation and ownership structure, is appropriate having regard to the size and nature of the applicant's business or proposed business, or any part of the business or proposed business:
 
-  - **(b)** whether the applicant will be able to comply, on an ongoing basis, with all relevant requirements of the Securities Act 1978, the Anti-Money Laundering and Countering Financing of Terrorism Act 2009, and any relevant regulations made under those Acts:
+  - **(b)** whether the applicant will be able to comply, on an ongoing basis, with all relevant requirements of the Financial Markets Conduct Act 2013, the Securities Act 1978, the Anti-Money Laundering and Countering Financing of Terrorism Act 2009, and any relevant regulations made under those Acts:
 
   - **(c)** whether any other activities or businesses carried on, or proposed to be carried on, by the applicant are compatible with the business of being an NBDT:
 
@@ -27,3 +27,7 @@
   - **(e)** any other matters identified in regulations as matters to which the Bank must have regard.
 
 - **(3)** Subsection (1) does not limit the grounds on which the Bank may otherwise refuse to grant a licence.
+
+## History
+
+- Section 14(2)(b): amended, on 1 December 2014, by section 97.

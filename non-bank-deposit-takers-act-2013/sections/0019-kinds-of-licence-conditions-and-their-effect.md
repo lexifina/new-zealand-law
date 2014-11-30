@@ -14,6 +14,12 @@
 
   - **(f)** in the case of an NBDT that has not commenced operating as an NBDT, when, or the time within which, it must commence operating as an NBDT:
 
+  - **(fa)** in a case where subpart 1 of Part 4 of the Financial Markets Conduct Act 2013 would not otherwise apply in relation to debt securities issued or to be issued by an NBDT, requirements relating to compliance with that subpart (in whole or in part and with any modifications or variations specified in the conditions), including requirements to have a trustee and a trust deed for the debt securities:
+
   - **(g)** any other matters prescribed by regulations.
 
 - **(2)** The Bank may not impose a licence condition that operates, or has the same effect, as an exemption granted under section 70.
+
+## History
+
+- Section 19(1)(fa): inserted, on 1 December 2014, by section 98.

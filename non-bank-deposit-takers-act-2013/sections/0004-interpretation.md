@@ -22,7 +22,7 @@
 
   **debt security** means—
 
-  - **(a)** a debt security within the meaning given in section 2(1) of the Securities Act 1978; or
+  - **(a)** a debt security within the meaning given in section 8 of the Financial Markets Conduct Act 2013; or
 
   - **(b)** any other security declared by regulations to be a debt security for the purposes of this Act
 
@@ -88,6 +88,14 @@
 
   **NBDT** means a non-bank deposit taker, and is defined in section 5
 
+  **NBDT regulated offer**—
+
+  - **(a)** means a regulated offer within the meaning of section 41 of the Financial Markets Conduct Act 2013; and
+
+  - **(b)** includes an offer of debt securities that would be a regulated offer within the meaning of that section if clause 3(2)(b) and (3)(a) of Schedule 1 of that Act were not in force; and
+
+  - **(c)** includes an offer of debt securities to the public in New Zealand to which the Securities Act 1978 applied before its repeal or to which that Act applies or applied under Schedule 4 of the Financial Markets Conduct Act 2013
+
   **overseas person** means—
 
   - **(a)** a body corporate incorporated outside New Zealand; or
@@ -136,9 +144,27 @@
 
   **suitability notice** is a notice, in relation to a director or senior officer, or proposed director or senior officer, of an NBDT or proposed NBDT, that is supplied to the Bank and meets the requirements of section 15
 
-  **trust deed**, in relation to an NBDT, means a trust deed (as defined in the Securities Act 1978) that is required, by that Act or pursuant to an exemption granted under it, in relation to debt securities (as defined in this Act) offered to the public in New Zealand by or on behalf of the NBDT
+  **trust deed**, in relation to an NBDT, means a trust deed that is required, by or under any of the following, in relation to debt securities (as defined in this Act) offered by or on behalf of the NBDT:
 
-  **trustee**, in relation to an NBDT, means a trustee (as defined in the Securities Act 1978) that is required, by that Act or pursuant to an exemption granted under it, in relation to debt securities (as defined in this Act) offered to the public in New Zealand by or on behalf of the NBDT
+  - **(a)** subpart 1 of Part 4 of the Financial Markets Conduct Act 2013 or an exemption granted under that Act:
+
+  - **(b)** a condition under section 19(1)(fa):
+
+  - **(c)** the Securities Act 1978 or an exemption granted under that Act
+
+  **trustee**, in relation to an NBDT,—
+
+  - **(a)** means a licensed supervisor (within the meaning of the Financial Markets Conduct Act 2013) who is designated or appointed, by or under any of the following, as the trustee for any debt security offered by or on behalf of the NBDT:
+
+    - **(i)** a trust deed:
+
+    - **(ii)** an exemption granted under the Financial Markets Conduct Act 2013:
+
+    - **(iii)** the Financial Markets Supervisors Act 2011:
+
+    - **(iv)** a condition under section 19(1)(fa):
+
+  - **(b)** includes a trustee (as defined in the Securities Act 1978) that is required, by or under that Act or an exemption granted under it, in relation to any debt security offered by or on behalf of the NBDT
 
   **voting right**, in relation to any body,—
 
@@ -159,3 +185,10 @@
   - **(c)** does not include a right to vote that is exercisable only for a special, immaterial, or remote matter that is inconsequential to the control of the body.
 
 - **(2)** In this Act, **offer of debt securities to the public** must be construed in a manner consistent with the construction and use of **offer of securities to the public** as set out in section 3 of the Securities Act 1978, but with the modification that references to securities must be taken as being references to debt securities as defined in this Act.
+
+## History
+
+- Section 4(1) *debt security* paragraph (a): amended, on 1 December 2014, by section 95(1).
+- Section 4(1) *NBDT regulated offer*: inserted, on 1 December 2014, by section 95(3).
+- Section 4(1) *trust deed*: replaced, on 1 December 2014, by section 95(3).
+- Section 4(1) *trustee*: replaced, on 1 December 2014, by section 95(3).

@@ -8,7 +8,7 @@
 
     - **(ii)** the director has failed, or is failing, or is likely to fail, to comply with this Act or the regulations:
 
-    - **(iii)** the circumstances of the NBDT or any associated person, or the manner in which its affairs are being conducted, are prejudicial to the solvency of the NBDT or its ability to comply with this Act, the regulations, the Securities Act 1978, or regulations made under that Act; or
+    - **(iii)** the circumstances of the NBDT or any associated person, or the manner in which its affairs are being conducted, are prejudicial to the solvency of the NBDT or its ability to comply with this Act, the regulations, the Financial Markets Conduct Act 2013, regulations made under that Act, the Securities Act 1978, or regulations made under that Act; or
 
   - **(b)** a suitability notice given in respect of the director was false or misleading in a material respect; or
 
@@ -34,7 +34,7 @@
 
   - **(b)** the director has failed, or is failing, or is likely to fail, to comply with this Act or the regulations:
 
-  - **(c)** the circumstances of the associated person, or the manner in which its affairs are being conducted, are prejudicial to the solvency of the NBDT or its ability to comply with this Act, the regulations, the Securities Act 1978, or regulations made under that Act.
+  - **(c)** the circumstances of the associated person, or the manner in which its affairs are being conducted, are prejudicial to the solvency of the NBDT or its ability to comply with this Act, the regulations, the Financial Markets Conduct Act 2013, regulations made under that Act, the Securities Act 1978, or regulations made under that Act.
 
 - **(4)** The Bank may, by notice to a person, appoint the person as an additional director of an associated person if—
 
@@ -49,3 +49,8 @@
 - **(5)** Subsections (1) to (4) do not apply in respect of a director of an overseas person.
 
 - **(6)** This section has effect despite any enactment, rule of law, or the terms of the governing document of the NBDT or associated person.
+
+## History
+
+- Section 60(1)(a)(iii): amended, on 1 December 2014, by section 101.
+- Section 60(3)(c): amended, on 1 December 2014, by section 101.

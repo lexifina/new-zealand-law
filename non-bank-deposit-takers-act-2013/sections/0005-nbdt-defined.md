@@ -4,7 +4,7 @@
 
   - **(a)** a person that—
 
-    - **(i)** offers debt securities to the public in New Zealand; and
+    - **(i)** makes an NBDT regulated offer of debt securities; and
 
     - **(ii)** carries on the business of borrowing and lending money, or providing financial services, or both:
 
@@ -14,7 +14,7 @@
 
     - **(i)** is, or has been at any time since this section came into force, an NBDT; and
 
-    - **(ii)** has debt securities that were issued to the public in New Zealand and that remain unpaid:
+    - **(ii)** has debt securities that remain unpaid and that were offered under an NBDT regulated offer:
 
   - **(d)** a person that—
 
@@ -30,8 +30,14 @@
 
   - **(c)** the Crown (as defined in the Public Finance Act 1989):
 
-  - **(d)** an entity that is in receivership (provided that no debt securities are being offered to the public in New Zealand by, or on behalf of, the entity):
+  - **(d)** an entity that is in receivership (provided that no debt securities are being offered under an NBDT regulated offer by, or on behalf of, the entity):
 
   - **(e)** an entity that is in liquidation (whether under Part 16 of the Companies Act 1993 or under any other enactment):
 
   - **(f)** a person, or a member of a class of persons, declared by regulations made under section 73(1)(d) not to be an NBDT for the purposes of this Act.
+
+## History
+
+- Section 5(1)(a)(i): replaced, on 1 December 2014, by section 96(1).
+- Section 5(1)(c)(ii): replaced, on 1 December 2014, by section 96(2).
+- Section 5(2)(d): amended, on 1 December 2014, by section 96(3).

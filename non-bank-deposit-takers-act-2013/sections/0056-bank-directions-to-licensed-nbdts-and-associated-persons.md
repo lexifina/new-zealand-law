@@ -8,6 +8,8 @@
 
     - **(i)** this Act or the regulations; or
 
+    - **(ia)** the Financial Markets Conduct Act 2013 or regulations made under that Act; or
+
     - **(ii)** the Securities Act 1978 or regulations made under that Act; or
 
     - **(iii)** any condition of the NBDT's licence:
@@ -45,3 +47,7 @@
   - **(f)** carry on its business, or any part of its business, in accordance with the direction:
 
   - **(g)** replace its auditor with an auditor approved by the Bank (in which case the associated person has the power to give effect to the direction despite any enactment, rule of law, or the governing document of the associated person).
+
+## History
+
+- Section 56(1)(b)(ia): inserted, on 1 December 2014, by section 100.
