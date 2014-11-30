@@ -8,7 +8,7 @@
 
   - **(b)** for the purpose of paragraph (a), the requirements of sections 109C and 109D with all necessary modifications have been satisfied.
 
-- **(3)** When an order is made under subsection (2), the fund that for the purposes of making the order satisfied the requirements of section 109D(1)(b) is for the purpose of this Act and any enactment amended by this Act the new co-op fund.
+- **(3)** When an order is made under subsection (2), the fund that for the purposes of making the order satisfied the requirements of section 109D(1)﻿(b) is for the purpose of this Act and any enactment amended by this Act the new co-op fund.
 
 - **(4)** In this section, **specified date** means the date specified in the order made under section 109G.
 

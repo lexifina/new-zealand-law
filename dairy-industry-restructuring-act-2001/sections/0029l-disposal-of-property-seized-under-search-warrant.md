@@ -13,8 +13,8 @@ Subpart 6 of Part 4 of the Search and Surveillance Act 2012 applies to any prope
 ## History
 
 - Section 29L: inserted, on 15 December 2007, by section 14 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
-- Section 29L: amended, on 1 October 2012, by section 230(6)(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 29L: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 29L(a): repealed, on 1 October 2012, by section 230(6)(b) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 29L(b): repealed, on 1 October 2012, by section 230(6)(b) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 29L(c): repealed, on 1 October 2012, by section 230(6)(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 29L: amended, on 1 October 2012, by section 230(6)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 29L: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 29L(a): repealed, on 1 October 2012, by section 230(6)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 29L(b): repealed, on 1 October 2012, by section 230(6)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 29L(c): repealed, on 1 October 2012, by section 230(6)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).

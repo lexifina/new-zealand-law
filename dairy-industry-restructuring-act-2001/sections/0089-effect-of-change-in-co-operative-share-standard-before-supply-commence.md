@@ -4,7 +4,7 @@
 
   - **(a)** a new entrant or shareholding farmer to whom section 88 applies commences supply of milk in a season later than the season immediately following the season in which the application was made; and
 
-  - **(b)** the new entrant or shareholding farmer does not make an election under section 88(2)(a); and
+  - **(b)** the new entrant or shareholding farmer does not make an election under section 88(2)﻿(a); and
 
   - **(c)** the co-operative share standard published by new co-op at the beginning of the application period immediately before the first season for the supply of milk to which the application relates is different from the co-operative share standard published by new co-op at the beginning of the application period in which the application was made.
 
@@ -20,7 +20,7 @@
 
 - Section 89: this section does not apply on and from 30 November 2012 because of section 109A and the Dairy Industry Restructuring (Trading Among Farmers) Order 2012 (SR 2012/345).
 - Section 89 heading: amended, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 89(1)(c): amended, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 89(1)﻿(c): amended, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 89(2): amended, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 89(2)(b): amended, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 89(2)(c): amended, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 89(2)﻿(b): amended, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 89(2)﻿(c): amended, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

@@ -30,13 +30,13 @@
 
   - **(j)** requiring LIC to pay a levy to the Minister in each financial year.
 
-- **(2)** A levy order under subsection (1)(j) must specify the amount of the levy or the way the levy must be calculated.
+- **(2)** A levy order under subsection (1)﻿(j) must specify the amount of the levy or the way the levy must be calculated.
 
 - **(3)** The Minister must calculate the amount of the levy so as to ensure that the costs of the panel (net of any application fees) are met fully from the levy.
 
 - **(4)** LIC must pay any levy required by regulations made under this section.
 
-- **(5)** The Minister must consult with LIC before making a recommendation under subsection (1)(j).
+- **(5)** The Minister must consult with LIC before making a recommendation under subsection (1)﻿(j).
 
 - **(6)** The Minister may—
 

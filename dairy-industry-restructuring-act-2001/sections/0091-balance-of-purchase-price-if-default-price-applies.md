@@ -1,6 +1,6 @@
 # Section 91: Balance of purchase price if default price applies
 
-- **(1)** This section regulates the timing of payment of the balance of the purchase price by a new entrant or a shareholding farmer who is committed under section 88(2)(b) to pay the default price.
+- **(1)** This section regulates the timing of payment of the balance of the purchase price by a new entrant or a shareholding farmer who is committed under section 88(2)﻿(b) to pay the default price.
 
 - **(2)** New co-op must not require a new entrant or a shareholding farmer to pay the balance (or part of it) of the purchase price for the co-operative shares before 1 June in the first season for the supply of milk to which the application relates.
 

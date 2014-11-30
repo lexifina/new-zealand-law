@@ -2,9 +2,9 @@
 
 - **(1)** At any time while the specified subpart 5 provisions do not apply, the chief executive may give new co-op a notice that complies with subsection (2) requiring new co-op to verify in writing, with documentary proof, that—
 
-  - **(a)** co-operative shares continue to be listed on a registered market that provides for the shares to be traded by shareholding farmers:
+  - **(a)** co-operative shares continue to be quoted on a licensed market that provides for the shares to be traded by shareholding farmers:
 
-  - **(b)** new co-op fund securities continue to be listed on a registered market that provides for the securities to be traded by the public:
+  - **(b)** new co-op fund securities continue to be quoted on a licensed market that provides for the securities to be traded by the public:
 
   - **(c)** the new co-op fund has not been wound up:
 
@@ -29,4 +29,6 @@
 ## History
 
 - Section 109J: inserted, on 27 July 2012, by section 7 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 109J(1)﻿(a): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 109J(1)﻿(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 109J(4): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).

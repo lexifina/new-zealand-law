@@ -83,12 +83,12 @@
 ## History
 
 - Section 115 heading: amended, on 27 July 2012, by section 8(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 115(1)(a): substituted, on 9 April 2010, by section 4(1) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
-- Section 115(1)(b): substituted, on 9 April 2010, by section 4(1) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
-- Section 115(1)(ba): inserted, on 9 April 2010, by section 4(1) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
-- Section 115(1)(bb): inserted, on 9 April 2010, by section 4(1) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
-- Section 115(1)(bc): inserted, on 9 April 2010, by section 4(1) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
-- Section 115(1)(c): amended, on 9 April 2010, by section 4(2) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
-- Section 115(1)(d): amended, on 9 April 2010, by section 4(3) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
-- Section 115(1)(f): replaced, on 27 July 2012, by section 8(2) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 115(1)﻿(a): substituted, on 9 April 2010, by section 4(1) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+- Section 115(1)﻿(b): substituted, on 9 April 2010, by section 4(1) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+- Section 115(1)﻿(ba): inserted, on 9 April 2010, by section 4(1) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+- Section 115(1)﻿(bb): inserted, on 9 April 2010, by section 4(1) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+- Section 115(1)﻿(bc): inserted, on 9 April 2010, by section 4(1) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+- Section 115(1)﻿(c): amended, on 9 April 2010, by section 4(2) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+- Section 115(1)﻿(d): amended, on 9 April 2010, by section 4(3) of the Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010 (2010 No 11).
+- Section 115(1)﻿(f): replaced, on 27 July 2012, by section 8(2) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 115(2A): inserted, on 27 July 2012, by section 8(3) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

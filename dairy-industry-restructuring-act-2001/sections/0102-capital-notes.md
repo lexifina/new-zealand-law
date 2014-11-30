@@ -6,14 +6,11 @@
 
 - **(3)** New co-op may not issue capital notes under section 101 if,—
 
-  - **(a)** during the month immediately before the capital notes are to be issued, capital notes that are the same as the capital notes to be issued were not traded through a registered exchange’s securities market (within the meaning of section 2(1) of the Securities Markets Act 1988); or
+  - **(a)** during the month immediately before the capital notes are to be issued, capital notes of the same class as the capital notes to be issued have not been traded on a licensed market; or
 
-  - **(b)** capital notes that are the same as the capital notes to be issued have not been listed continuously on that registered exchange’s securities market for 6 months or more.
+  - **(b)** capital notes of the same class as the capital notes to be issued have not been quoted continuously on the licensed market for 6 months or more.
 
 ## History
 
 - Section 102: this section does not apply on and from 30 November 2012 because of section 109A and the Dairy Industry Restructuring (Trading Among Farmers) Order 2012 (SR 2012/345).
-- Section 102(3)(a): amended, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 102(3)(a): amended, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Section 102(3)(b): amended, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 102(3)(b): amended, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 102(3): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

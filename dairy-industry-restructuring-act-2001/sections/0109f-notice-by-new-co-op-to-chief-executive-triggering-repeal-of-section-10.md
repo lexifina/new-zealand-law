@@ -2,9 +2,9 @@
 
 - **(1)** New co-op must without delay give written notice to the chief executive if—
 
-  - **(a)** co-operative shares are no longer able to be traded on a registered market by shareholding farmers (other than in the case of a temporary halt in, or suspension of, trading in the shares); or
+  - **(a)** co-operative shares are no longer able to be traded on a licensed market by shareholding farmers (other than in the case of a temporary halt in, or suspension of, trading in the shares); or
 
-  - **(b)** new co-op fund securities have ceased to be listed on a registered market that provides for the securities to be traded by the public; or
+  - **(b)** new co-op fund securities have ceased to be quoted on a licensed market that provides for the securities to be traded by the public; or
 
   - **(c)** the new co-op fund has been wound up; or
 
@@ -23,4 +23,6 @@
 ## History
 
 - Section 109F: inserted, on 27 July 2012, by section 7 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 109F(1)﻿(a): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 109F(1)﻿(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 109F(3): amended, on 4 October 2013, by regulation 3(1) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).

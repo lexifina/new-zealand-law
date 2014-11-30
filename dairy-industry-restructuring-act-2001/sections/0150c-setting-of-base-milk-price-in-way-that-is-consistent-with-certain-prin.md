@@ -14,7 +14,7 @@
 
   - **(c)** new co-op collects all milk that it processes from the farms on which the milk is produced.
 
-- **(2)** For the purposes of subsection (1)(a) and (b)(ii), the portfolio of commodities must be determined having regard to the following:
+- **(2)** For the purposes of subsection (1)﻿(a) and (b)﻿(ii), the portfolio of commodities must be determined having regard to the following:
 
   - **(a)** in respect of the commodities included in the portfolio,—
 

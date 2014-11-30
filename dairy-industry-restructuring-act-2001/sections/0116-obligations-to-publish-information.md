@@ -26,9 +26,10 @@
 
   - **(c)** prescribe the form of statutory declaration and who must provide it under section 117(4).
 
-- **(2)** Disclosure of information required by regulations made under subsection (1) is not an offer nor an advertisement under the Securities Act 1978.
+- **(2)** Nothing in Part 3 of the Financial Markets Conduct Act 2013 applies to the disclosure of information required by regulations made under subsection (1).
 
 ## History
 
-- Section 116(1)(a)(ii): repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 116(1)(a)(iii): repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 116(1)﻿(a)﻿(ii): repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 116(1)﻿(a)﻿(iii): repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 116(2): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

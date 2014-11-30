@@ -46,5 +46,5 @@
 
 ## History
 
-- Section 134(4)(a)(ii): amended, on 27 July 2012, by section 10(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 134(4)(a)(v): inserted, on 27 July 2012, by section 10(2) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 134(4)﻿(a)﻿(ii): amended, on 27 July 2012, by section 10(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 134(4)﻿(a)﻿(v): inserted, on 27 July 2012, by section 10(2) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

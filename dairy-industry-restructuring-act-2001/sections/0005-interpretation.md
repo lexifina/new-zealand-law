@@ -124,7 +124,7 @@
 
   - **(b)** the appointment of a liquidator or interim liquidator under Part 16 of the Companies Act 1993; or
 
-  - **(c)** removal from the register of companies kept pursuant to section 360(1)(a) of the Companies Act 1993; or
+  - **(c)** removal from the register of companies kept pursuant to section 360(1)﻿(a) of the Companies Act 1993; or
 
   - **(d)** the appointment of a statutory manager under Part 3 of the Corporations (Investigation and Management) Act 1989
 
@@ -138,11 +138,11 @@
 
   - **(c)** the European Communities—
 
-    - **(i)** as described in section 25(2)(a), a licence for the period beginning on 1 January 2008 and ending on 31 December 2008 for the quantities described in that section; and
+    - **(i)** as described in section 25(2)﻿(a), a licence for the period beginning on 1 January 2008 and ending on 31 December 2008 for the quantities described in that section; and
 
-    - **(ii)** as described in section 25(2)(b), a licence for the period beginning on 1 January 2009 and ending on 31 December 2009 for the quantities described in that section; and
+    - **(ii)** as described in section 25(2)﻿(b), a licence for the period beginning on 1 January 2009 and ending on 31 December 2009 for the quantities described in that section; and
 
-    - **(iii)** as described in section 25(2)(c), a licence for the period beginning on 1 January 2010 and ending on 31 December 2010 for the quantities described in that section
+    - **(iii)** as described in section 25(2)﻿(c), a licence for the period beginning on 1 January 2010 and ending on 31 December 2010 for the quantities described in that section
 
   **interim period** means the period for which an interim licence is valid
 
@@ -152,11 +152,11 @@
 
   **LIC board** means the board of directors of LIC
 
-  **listed** has the same meaning as in section 2(1) of the Securities Markets Act 1988
+  **licensed market** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **marae** includes the area of land on which all buildings such as wharenui (meeting houses), wharekai (dining rooms), ablution blocks, and any other associated buildings are situated
 
-  **market maker in co-operative shares** means a person who is continuously active in making bids and offers on co-operative shares on the registered market on which those shares are listed during the periods that the registered market is in operation
+  **market maker in co-operative shares** means a person who is continuously active in making bids and offers on co-operative shares on the licensed market on which those shares are quoted during the periods that the licensed market is in operation
 
   **milk price manual** means the manual that must be maintained by new co-op under section 150F
 
@@ -170,9 +170,9 @@
 
   **new co-op amalgamation** means the amalgamation that occurs if The New Zealand Co-operative Dairy Company Limited, Kiwi Co-operative Dairies Limited, and Fonterra Co-operative Group Limited amalgamate under Part 13 of the Companies Act 1993
 
-  **new co-op fund** means the fund referred to in section 109D(1)(b)
+  **new co-op fund** means the fund referred to in section 109D(1)﻿(b)
 
-  **new co-op fund securities** means the securities referred to in section 109D(1)(b)(i)
+  **new co-op fund securities** means the securities referred to in section 109D(1)﻿(b)﻿(i)
 
   **new entrant** means a dairy farmer who is not a shareholding farmer who applies to become a shareholding farmer under section 73
 
@@ -204,7 +204,7 @@
 
   - **(b)** Japan, a period of 12 months beginning on 1 April and ending on 31 March in the following year
 
-  **registered market** has the same meaning as in section 2(1) of the Securities Markets Act 1988
+  **quoted** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **relative**, in relation to any person, means—
 
@@ -222,7 +222,7 @@
 
   - **(g)** a parent, step-parent, brother, or sister, including a stepbrother or stepsister, of that person's spouse, civil union partner, or de facto partner
 
-  **relevant interest** has the same meaning as in section 2(1) of the Securities Markets Act 1988
+  **relevant interest** has the same meaning as in sections 235 to 238 of the Financial Markets Conduct Act 2013
 
   **season** means a period of 12 months beginning on 1 June in a year and ending on 31 May in the following year
 
@@ -238,7 +238,7 @@
 
   **tariff quota** includes trade restrictions with similar effect to a tariff quota
 
-  **trade** has the same meaning as in section 2(1) of the Securities Markets Act 1988, and for the avoidance of doubt includes exchange
+  **trade** has the same meaning as in section 241(3) of the Financial Markets Conduct Act 2013, and for the avoidance of doubt includes exchange
 
   **transacting shareholder** has the meaning given by section 4 of the Co-operative Companies Act 1996
 
@@ -248,7 +248,7 @@
 
   - **(a)** they are both bodies corporate and they consist substantially of the same members or shareholders or are under the control of the same persons; or
 
-  - **(b)** either of them has the power, directly or indirectly, to exercise, or control the exercise of, the rights to vote attached to 25% or more of the voting securities of the other; or
+  - **(b)** either of them has the power, directly or indirectly, to exercise, or control the exercise of, the rights to vote attached to 25% or more of the voting products (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013) of the other; or
 
   - **(c)** one is a director of the other; or
 
@@ -272,9 +272,10 @@
 - Section 5(1) *initial licence*: amended, on 15 December 2007, by section 4(5) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *interim licence*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *interim period*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
-- Section 5(1) *listed*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 5(1) *market maker in co-operative shares*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) *licensed market*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) *listed*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *marae*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *market maker in co-operative shares*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *milk price manual*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *milksolids*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *Ministry*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
@@ -286,9 +287,11 @@
 - Section 5(1) *peak notes*: repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 5(1) *person eligible to hold an export licence*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
 - Section 5(1) *publicly available*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 5(1) *registered market*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) *quoted*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1) *registered market*: repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *relative*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 5(1) *relevant interest*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) *relevant interest*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *specified subpart 5 provisions*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 5(1) *trade*: inserted, on 27 July 2012, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 5(1) *trade*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) *quota year*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(2)﻿(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

@@ -14,7 +14,7 @@
 
 - **(2)** The terms of reference must, in addition to any other matters that the Minister considers appropriate,—
 
-  - **(a)** specify the date by which the report must be completed, which must be a date within 365 days after the date of a request made under subsection (1)(a); and
+  - **(a)** specify the date by which the report must be completed, which must be a date within 365 days after the date of a request made under subsection (1)﻿(a); and
 
   - **(b)** specify the scope of the report, having regard to—
 
@@ -42,7 +42,7 @@
 
   - **(b)** in the case of both islands meeting their market share thresholds under section 147 (including the case in which the other island meets its market threshold after notice is given in respect of an island under subsection (3) but before the Order in Council is made), that this subpart (except section 134) and subpart 5A cease to apply to both islands.
 
-- **(5)** If the Governor-General makes an Order in Council under subsection (4)(a) and the Minister subsequently certifies that the other island has also met its market share threshold under section 147, the Governor-General must, by Order in Council, declare that this subpart (except section 134) and subpart 5A cease to apply to both islands.
+- **(5)** If the Governor-General makes an Order in Council under subsection (4)﻿(a) and the Minister subsequently certifies that the other island has also met its market share threshold under section 147, the Governor-General must, by Order in Council, declare that this subpart (except section 134) and subpart 5A cease to apply to both islands.
 
 - **(6)** An Order in Council made under subsection (4) or (5)—
 
@@ -62,7 +62,7 @@
 
   - **(c)** the report and its contents are not binding on the Crown:
 
-  - **(d)** if, in relation to subsection (4)(b) or (5), the other island meets its market share threshold at any time after the Minister requests a report under subsection (1), a new report in relation to the other island is not required:
+  - **(d)** if, in relation to subsection (4)﻿(b) or (5), the other island meets its market share threshold at any time after the Minister requests a report under subsection (1), a new report in relation to the other island is not required:
 
   - **(e)** nothing in this section is intended to—
 
@@ -76,9 +76,9 @@
 
 - Section 148: substituted, on 18 May 2011, by section 5 of the Dairy Industry Restructuring (New Sunset Provisions) Amendment Act 2011 (2011 No 20).
 - Section 148 heading: amended, on 27 July 2012, by section 12(1) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 148(4)(a): amended, on 27 July 2012, by section 12(2) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 148(4)(a): amended, on 27 July 2012, by section 12(3) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 148(4)(b): amended, on 27 July 2012, by section 12(4) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 148(4)﻿(a): amended, on 27 July 2012, by section 12(2) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 148(4)﻿(a): amended, on 27 July 2012, by section 12(3) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 148(4)﻿(b): amended, on 27 July 2012, by section 12(4) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 148(5): amended, on 27 July 2012, by section 12(5) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 148(6)(a): amended, on 27 July 2012, by section 12(6) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
-- Section 148(6)(c): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 148(6)﻿(a): amended, on 27 July 2012, by section 12(6) of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 148(6)﻿(c): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

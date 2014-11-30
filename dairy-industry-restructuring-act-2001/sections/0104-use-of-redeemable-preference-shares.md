@@ -6,7 +6,7 @@
 
   - **(b)** new co-op’s board considers and certifies that paying cash and issuing capital notes that exceed the 5% threshold described in paragraph (a) would materially and adversely affect new co-op’s ability to implement its business plan.
 
-- **(2)** If this section applies, new co-op may satisfy that part of the total value of equities surrendered that exceeds the 5% threshold referred to in subsection (1)(a) by—
+- **(2)** If this section applies, new co-op may satisfy that part of the total value of equities surrendered that exceeds the 5% threshold referred to in subsection (1)﻿(a) by—
 
   - **(a)** payment in cash; or
 
@@ -18,7 +18,7 @@
 
 - **(3)** However, new co-op may satisfy all or part of any surrender amount that falls within the total value of equities covered by subsection (2) by issuing supply redemption rights if the withdrawing shareholding farmer requests new co-op to do so.
 
-- **(4)** In subsection (1)(a), **equities** means co-operative shares and supply redemption rights in new co-op.
+- **(4)** In subsection (1)﻿(a), **equities** means co-operative shares and supply redemption rights in new co-op.
 
 ## History
 

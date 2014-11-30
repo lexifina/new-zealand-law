@@ -15,7 +15,7 @@
 ## History
 
 - Section 29I: inserted, on 15 December 2007, by section 14 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
-- Section 29I(1): amended, on 1 October 2012, by section 230(3)(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 29I(1): amended, on 1 October 2012, by section 230(3)(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 29I(1): amended, on 1 October 2012, by section 230(3)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 29I(1): amended, on 1 October 2012, by section 230(3)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 29I(2): replaced, on 1 October 2012, by section 230(4) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 29I(3): replaced, on 1 October 2012, by section 230(4) of the Search and Surveillance Act 2012 (2012 No 24).

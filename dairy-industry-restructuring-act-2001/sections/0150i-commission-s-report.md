@@ -6,7 +6,7 @@
 
   - **(a)** have regard to the information provided to it by new co-op under section 150L or under the procedure agreed under section 150K; and
 
-  - **(b)** have regard to any submission made by new co-op under section 150M(2)(a) or under the procedure agreed under section 150K; and
+  - **(b)** have regard to any submission made by new co-op under section 150M(2)﻿(a) or under the procedure agreed under section 150K; and
 
   - **(c)** give reasons for its conclusions.
 

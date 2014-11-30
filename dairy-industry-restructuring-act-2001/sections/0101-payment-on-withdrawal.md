@@ -12,7 +12,7 @@
 
 - **(3)** However, new co-op may satisfy all or part of the surrender amount referred to in subsection (1) by issuing supply redemption rights, if the withdrawing shareholding farmer referred to in subsection (1) requests new co-op to do so.
 
-- **(4)** New co-op may satisfy the surrender amount under subsection (2)(b) or (c) by issuing capital notes itself or by procuring a wholly-owned subsidiary to issue them.
+- **(4)** New co-op may satisfy the surrender amount under subsection (2)﻿(b) or (c) by issuing capital notes itself or by procuring a wholly-owned subsidiary to issue them.
 
 ## History
 

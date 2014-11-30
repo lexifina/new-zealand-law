@@ -10,7 +10,7 @@
 
 - **(5)** Sections 106 to 109 regulate the supply of milk to new co-op.
 
-- **(5A)** Sections 109A to 109J provide for the disapplication of specified provisions in this subpart (being provisions that relate to the requirement for new co-op to issue and accept the surrender of co-operative shares) if there is in place a regime for trading co–operative shares on a registered market and there is established a fund (the new co-op fund) the securities of which are listed on a registered market.
+- **(5A)** Sections 109A to 109J provide for the disapplication of specified provisions in this subpart (being provisions that relate to the requirement for new co-op to issue and accept the surrender of co-operative shares) if there is in place a regime for trading co-operative shares on a licensed market and there is established a fund (the new co-op fund) the securities of which are quoted on a licensed market.
 
 - **(5B)** Sections 109K to 109M regulate the conduct of new co-op in relation to the trading of co-operative shares and the functioning of the new co-op fund.
 
@@ -35,5 +35,6 @@
 ## History
 
 - Section 72(5A): inserted, on 27 July 2012, by section 5 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 72(5A): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 72(5B): inserted, on 27 July 2012, by section 5 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
 - Section 72(6): repealed, on 27 July 2012, by section 18 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).

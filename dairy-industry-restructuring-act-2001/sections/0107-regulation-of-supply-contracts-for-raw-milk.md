@@ -14,4 +14,4 @@
 
     - **(ii)** on expiry or termination, end all the supplier’s obligations to supply milk to new co-op.
 
-- **(4)** A requirement in a supply contract that the supplier give new co-op up to 3 months’ notice to terminate the contract is not a penalty under subsection (3)(b)(i).
+- **(4)** A requirement in a supply contract that the supplier give new co-op up to 3 months’ notice to terminate the contract is not a penalty under subsection (3)﻿(b)﻿(i).

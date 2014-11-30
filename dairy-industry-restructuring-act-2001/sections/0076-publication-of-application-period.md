@@ -8,6 +8,6 @@
 
 - **(2)** New co-op must publish details of an application period before the application period begins.
 
-- **(3)** New co-op must publish the details under subsection (1)(a) as soon as practicable after those details are determined by new co-op.
+- **(3)** New co-op must publish the details under subsection (1)﻿(a) as soon as practicable after those details are determined by new co-op.
 
-- **(4)** Publication under subsection (1)(b) must be continuous throughout the application period.
+- **(4)** Publication under subsection (1)﻿(b) must be continuous throughout the application period.

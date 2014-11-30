@@ -6,11 +6,11 @@
 
   - **(a)** the Minister must, as soon as practicable and in consultation with the Minister of Commerce,—
 
-    - **(i)** request a report under section 148(1)(a); and
+    - **(i)** request a report under section 148(1)﻿(a); and
 
-    - **(ii)** comply with section 148(1)(b) and (c), (2), and (3); and
+    - **(ii)** comply with section 148(1)﻿(b) and (c), (2), and (3); and
 
-  - **(b)** section 148(8)(a) to (c) and (e) apply in respect of the report referred to in paragraph (a).
+  - **(b)** section 148(8)﻿(a) to (c) and (e) apply in respect of the report referred to in paragraph (a).
 
 ## History
 

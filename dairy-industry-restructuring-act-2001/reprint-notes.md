@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Patents Act 2013 (2013 No 68): section 249
 
 Legislation Act 2012 (2012 No 119): section 77(3)
@@ -37,9 +39,7 @@ Dairy Industry Restructuring (New Sunset Provisions) Amendment Act 2011
 
 Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010
 
-Securities Markets Amendment Act 2009 (2009 No 54): section 23(1)
-
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Dairy Industry Restructuring Amendment Act 2007
 
@@ -52,7 +52,5 @@ Crown Entities Act 2004 (2004 No 115): section 200
 Income Tax Act 2004 (2004 No 35): section YA 2
 
 Supreme Court Act 2003 (2003 No 53): section 48(2)
-
-Securities Markets Amendment Act 2002 (2002 No 44): section 30
 
 Dairy Industry Restructuring Act 2001 (2001 No 51): section 109A

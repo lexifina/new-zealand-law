@@ -10,19 +10,19 @@
 
 - **(2)** New co-op must,—
 
-  - **(a)** if subsection (1)(a) applies, make publicly available—
+  - **(a)** if subsection (1)﻿(a) applies, make publicly available—
 
     - **(i)** the recommendation of the panel; and
 
     - **(ii)** new co-op's reasons for not implementing that recommendation:
 
-  - **(b)** if subsection (1)(b) applies, make publicly available—
+  - **(b)** if subsection (1)﻿(b) applies, make publicly available—
 
     - **(i)** the recommendation of the panel; and
 
     - **(ii)** new co-op's reasons for amending the milk price manual contrary to that recommendation:
 
-  - **(c)** if subsection (1)(c) applies, make publicly available a statement of new co-op's reasons for amending the milk price manual without having received a recommendation by the panel for the amendment.
+  - **(c)** if subsection (1)﻿(c) applies, make publicly available a statement of new co-op's reasons for amending the milk price manual without having received a recommendation by the panel for the amendment.
 
 - **(3)** If new co-op contravenes subsection (2), it commits an offence and is liable on conviction to a fine not exceeding $200,000 and a fine of $10,000 for each day that the offence continues.
 

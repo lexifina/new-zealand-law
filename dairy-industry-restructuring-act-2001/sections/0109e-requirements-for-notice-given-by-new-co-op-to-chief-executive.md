@@ -1,6 +1,6 @@
 # Section 109E: Requirements for notice given by new co-op to chief executive
 
-For the purposes of section 109D(1)(c), the notice given by new co-op to the chief executive must—
+For the purposes of section 109D(1)﻿(c), the notice given by new co-op to the chief executive must—
 
 - **(a)** be in writing; and
 

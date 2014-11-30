@@ -4,7 +4,7 @@
 
   - **(a)** the financial assistance is given in relation to the establishment and operation of—
 
-    - **(i)** the registered market on which co-operative shares are able to be traded by shareholding farmers; or
+    - **(i)** the licensed market on which co-operative shares are able to be traded by shareholding farmers; or
 
     - **(ii)** the new co-op fund; and
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section 161D: inserted, on 27 July 2012, by section 16 of the Dairy Industry Restructuring Amendment Act 2012 (2012 No 51).
+- Section 161D(1)﻿(a)﻿(i): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

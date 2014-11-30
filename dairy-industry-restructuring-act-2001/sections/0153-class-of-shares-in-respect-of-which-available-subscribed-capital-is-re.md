@@ -6,7 +6,7 @@
 
   - **(b)** under section 152(b) is further deemed to be received in respect of the classes of shares of new co-op issued on or before the relevant 1 June in the proportions nominated by new co-op.
 
-- **(2)** A class of shares referred to in subsection (1)(a) or (b) may, for the purposes of that subsection, be substituted if necessary by any class of shares that may reasonably be regarded as the successor to all or part of the original class.
+- **(2)** A class of shares referred to in subsection (1)﻿(a) or (b) may, for the purposes of that subsection, be substituted if necessary by any class of shares that may reasonably be regarded as the successor to all or part of the original class.
 
 - **(3)** Subsections (1) and (2) apply if new co-op nominates the proportions by notice in writing to the Commissioner of Inland Revenue within 30 days after the date on which the consideration is deemed to be received.
 

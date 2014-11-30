@@ -6,4 +6,4 @@
 
 - **(3)** New co-op must comply with a request under subsection (2) within 20 working days of receiving the request or within a longer period allowed by the Commission.
 
-- **(4)** Information, statements, or reports supplied to the Commission under this section must be verified by statutory declaration in the form, and by the persons, prescribed by regulations made under section 116(1)(c).
+- **(4)** Information, statements, or reports supplied to the Commission under this section must be verified by statutory declaration in the form, and by the persons, prescribed by regulations made under section 116(1)﻿(c).
