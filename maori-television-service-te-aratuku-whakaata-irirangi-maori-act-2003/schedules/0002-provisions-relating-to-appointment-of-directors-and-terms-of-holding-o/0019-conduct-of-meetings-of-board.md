@@ -8,6 +8,6 @@
 
   - **(b)** in any other case, the directors present must elect one of their number to be the chairperson for the meeting.
 
-- **(3)** The person acting under subclause (2)(a), or the person elected under subclause (2)(b), has and may exercise all the powers, duties, and functions of the chairperson for the purposes of the meeting.
+- **(3)** The person acting under subclause (2)﻿(a), or the person elected under subclause (2)﻿(b), has and may exercise all the powers, duties, and functions of the chairperson for the purposes of the meeting.
 
 - **(4)** The chairperson of the board may permit directors to participate in meetings, or in a particular meeting, by any means of communication that allows the directors reasonably to engage in the proceedings of the meeting.

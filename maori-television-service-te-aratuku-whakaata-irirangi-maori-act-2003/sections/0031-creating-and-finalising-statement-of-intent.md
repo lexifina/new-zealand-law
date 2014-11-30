@@ -10,7 +10,7 @@
 
   - **(b)** provide a second draft to the responsible Ministers and the chairperson of Te Pūtahi Paoho.
 
-- **(4)** When the responsible Ministers, the chairperson of Te Pūtahi Paoho, and the board have agreed on the text of the draft statement of intent in the course of the process under this clause,—
+- **(4)** When the responsible Ministers, the chairperson of Te Pūtahi Paoho, and the board have agreed on the text of the draft statement of intent in the course of the process under this section,—
 
   - **(a)** the responsible Ministers and chairperson of Te Pūtahi Paoho must sign and date the agreed statement of intent; and
 

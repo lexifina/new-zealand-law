@@ -22,7 +22,7 @@
 
   - **(b)** may include any other person that the board thinks fit.
 
-- **(3)** The board may delegate the authority of the chairperson to a deputy chairperson for the purpose of clause 19(2)(b).
+- **(3)** The board may delegate the authority of the chairperson to a deputy chairperson for the purpose of clause 19(2)﻿(b).
 
 - **(4)** The board must not delegate—
 
@@ -41,4 +41,4 @@
 ## History
 
 - Schedule 2 clause 26(1): replaced, on 28 November 2013, by section 29(1) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
-- Schedule 2 clause 26(4)(da): inserted, on 28 November 2013, by section 29(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 26(4)﻿(da): inserted, on 28 November 2013, by section 29(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).

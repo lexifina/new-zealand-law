@@ -8,7 +8,7 @@
 
   - **(c)** the responsible Ministers have agreed to the grant.
 
-- **(2)** When the manager grants a spectrum licence, the manager must, in accordance with section 49(1)(g) of the Radiocommunications Act 1989, specify that the licence may only be transferred to another person with the consent of the manager.
+- **(2)** When the manager grants a spectrum licence, the manager must, in accordance with section 49(1)﻿(g) of the Radiocommunications Act 1989, specify that the licence may only be transferred to another person with the consent of the manager.
 
 - **(3)** The manager must not consent to the transfer of a spectrum licence to a person other than the Service unless—
 
@@ -26,7 +26,7 @@
 
   - **(c)** the responsible Ministers have agreed to the transfer.
 
-- **(5)** In giving consent under subsection (1)(c), (3)(c), or (4)(c), the responsible Ministers may impose any conditions as they see fit.
+- **(5)** In giving consent under subsection (1)﻿(c), (3)﻿(c), or (4)﻿(c), the responsible Ministers may impose any conditions as they see fit.
 
 ## History
 

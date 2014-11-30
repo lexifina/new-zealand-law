@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** the Secretary for Radiocommunications has filed a notice of transfer under the Radiocommunications Act 1989 directing the Registrar or Deputy Registrar of Radio Frequencies to transfer the rights referred to in section 24B(1)(a); and
+  - **(a)** the Secretary for Radiocommunications has filed a notice of transfer under the Radiocommunications Act 1989 directing the Registrar or Deputy Registrar of Radio Frequencies to transfer the rights referred to in section 24B(1)﻿(a); and
 
   - **(b)** those rights consist of successive records of management rights.
 

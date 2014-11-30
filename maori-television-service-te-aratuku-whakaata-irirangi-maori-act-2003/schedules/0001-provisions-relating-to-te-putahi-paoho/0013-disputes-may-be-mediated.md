@@ -12,7 +12,7 @@
 
   - **(d)** finalisation of a statement of intent under section 31:
 
-  - **(e)** directing amendments to a statement of intent under section 34(1)(a).
+  - **(e)** directing amendments to a statement of intent under section 34(1)﻿(a).
 
 - **(3)** In the event of a dispute, either party may give notice that it wishes to submit the dispute to mediation.
 

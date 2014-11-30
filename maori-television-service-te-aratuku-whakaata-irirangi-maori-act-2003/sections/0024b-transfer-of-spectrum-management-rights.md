@@ -10,7 +10,7 @@
 
 - **(3)** The responsible Ministers must consult the Minister responsible for the administration of the Radiocommunications Act 1989 before—
 
-  - **(a)** executing the deed under subsection (1)(b); or
+  - **(a)** executing the deed under subsection (1)﻿(b); or
 
   - **(b)** modifying the deed under subsection (2).
 

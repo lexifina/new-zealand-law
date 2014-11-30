@@ -8,7 +8,7 @@ In this subpart, unless the context otherwise requires,—
 
 **spectrum licence** means a licence granted under section 48(1) of the Radiocommunications Act 1989 in relation to any part of the range of frequencies covered by the spectrum management rights
 
-**spectrum management rights** means the management rights transferred under section 24B(1)(a).
+**spectrum management rights** means the management rights transferred under section 24B(1)﻿(a).
 
 ## History
 

@@ -34,4 +34,4 @@
 
 ## History
 
-- Schedule 2 clause 4(4)(a)(i): amended, on 28 November 2013, by section 19 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 4(4)﻿(a)﻿(i): amended, on 28 November 2013, by section 19 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).

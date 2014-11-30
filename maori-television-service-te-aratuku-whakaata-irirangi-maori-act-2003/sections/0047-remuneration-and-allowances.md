@@ -6,4 +6,4 @@
 
   - **(b)** payment of reimbursing allowances or actual and reasonable expenses incurred in undertaking his or her duties as a director of the governing body of the subsidiary.
 
-- **(2)** The remuneration and other benefits referred to in subsection (1)(a) must be determined before the Service forms or acquires shares in a subsidiary.
+- **(2)** The remuneration and other benefits referred to in subsection (1)﻿(a) must be determined before the Service forms or acquires shares in a subsidiary.

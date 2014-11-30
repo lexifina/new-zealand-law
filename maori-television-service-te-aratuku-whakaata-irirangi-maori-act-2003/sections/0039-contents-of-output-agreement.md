@@ -20,7 +20,7 @@
 
 - **(4)** The output agreement must be consistent with the functions of the Service.
 
-- **(5)** The amount specified under subsection (2)(d) must be—
+- **(5)** The amount specified under subsection (2)﻿(d) must be—
 
   - **(a)** determined in consultation with the chairperson of Te Pūtahi Paoho; and
 

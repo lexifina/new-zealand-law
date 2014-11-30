@@ -6,9 +6,9 @@
 
   - **(b)** ask the President of the Arbitrators' and Mediators' Institute of New Zealand Incorporated to appoint a mediator.
 
-- **(2)** If subclause (1)(b) applies, the President of the Arbitrators' and Mediators' Institute of New Zealand Incorporated must, as soon as practicable, appoint a mediator.
+- **(2)** If subclause (1)﻿(b) applies, the President of the Arbitrators' and Mediators' Institute of New Zealand Incorporated must, as soon as practicable, appoint a mediator.
 
-- **(3)** The person appointed under subclause (1)(a) or subclause (2) must, as soon as reasonably practicable, convene a mediation conference with the parties.
+- **(3)** The person appointed under subclause (1)﻿(a) or subclause (2) must, as soon as reasonably practicable, convene a mediation conference with the parties.
 
 - **(4)** The mediator's appointment ends if—
 

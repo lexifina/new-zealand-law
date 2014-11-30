@@ -23,6 +23,8 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): se
 
 Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Securities Amendment Act 2006 (2006 No 46): section 25

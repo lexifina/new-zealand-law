@@ -62,9 +62,9 @@
 
 ## History
 
-- Section 29(1)(g): amended, on 28 November 2013, by section 11(1) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
-- Section 29(1)(k): replaced, on 28 November 2013, by section 11(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
-- Section 29(1)(l): inserted, on 28 November 2013, by section 11(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
-- Section 29(1)(m): inserted, on 28 November 2013, by section 11(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
-- Section 29(1)(n): inserted, on 28 November 2013, by section 11(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
-- Section 29(2)(b)(iiia): inserted, on 28 November 2013, by section 11(3) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 29(1)﻿(g): amended, on 28 November 2013, by section 11(1) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 29(1)﻿(k): replaced, on 28 November 2013, by section 11(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 29(1)﻿(l): inserted, on 28 November 2013, by section 11(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 29(1)﻿(m): inserted, on 28 November 2013, by section 11(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 29(1)﻿(n): inserted, on 28 November 2013, by section 11(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 29(2)﻿(b)﻿(iiia): inserted, on 28 November 2013, by section 11(3) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).

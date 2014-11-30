@@ -10,7 +10,7 @@
 
   - **(b)** ensure that the interest is entered in the interests register.
 
-- **(2)** The chairperson of the board must ensure that an interests register is established and maintained for the purpose of subclause (1)(b).
+- **(2)** The chairperson of the board must ensure that an interests register is established and maintained for the purpose of subclause (1)﻿(b).
 
 ## History
 

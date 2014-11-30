@@ -24,7 +24,7 @@ In this Act, unless the context otherwise requires,—
 
 **output agreement** means the accountability document, the purpose of which is stated in section 37
 
-**prime time** means the times of broadcasting identified by the Service (and included in the statement of intent in accordance with section 29(1)(g)), as having the largest number of viewers for its particular target audiences
+**prime time** means the times of broadcasting identified by the Service (and included in the statement of intent in accordance with section 29(1)﻿(g)), as having the largest number of viewers for its particular target audiences
 
 **related entity** means an entity referred to in section 45
 

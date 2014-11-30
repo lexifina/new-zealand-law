@@ -26,7 +26,7 @@
 
     - **(viii)** the director has failed to disclose, without reasonable excuse, as soon as possible after the relevant facts become known to the director, an interest in a matter being considered or about to be considered by the board.
 
-- **(3)** Despite subclause (2), a director of the Service or of a subsidiary must not be removed for a reason relating to the matters set out in section 10(1)(a) to (d).
+- **(3)** Despite subclause (2), a director of the Service or of a subsidiary must not be removed for a reason relating to the matters set out in section 10(1)﻿(a) to (d).
 
 - **(4)** Before removing a director from office, the responsible Ministers or Te Pūtahi Paoho, as the case may be, must give the director a reasonable opportunity to make submissions or be heard on the proposal to remove him or her.
 

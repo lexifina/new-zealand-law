@@ -46,9 +46,9 @@
 
 ## History
 
-- Section 41(2)(h): replaced, on 28 November 2013, by section 12 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
-- Section 41(2)(i): inserted, on 28 November 2013, by section 12 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
-- Section 41(2)(j): inserted, on 28 November 2013, by section 12 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
-- Section 41(2)(k): inserted, on 28 November 2013, by section 12 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
-- Section 41(2)(l): inserted, on 28 November 2013, by section 12 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
-- Section 41(2)(m): inserted, on 28 November 2013, by section 12 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 41(2)﻿(h): replaced, on 28 November 2013, by section 12 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 41(2)﻿(i): inserted, on 28 November 2013, by section 12 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 41(2)﻿(j): inserted, on 28 November 2013, by section 12 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 41(2)﻿(k): inserted, on 28 November 2013, by section 12 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 41(2)﻿(l): inserted, on 28 November 2013, by section 12 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 41(2)﻿(m): inserted, on 28 November 2013, by section 12 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).

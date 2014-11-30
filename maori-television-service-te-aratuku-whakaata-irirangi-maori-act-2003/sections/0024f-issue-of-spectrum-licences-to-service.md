@@ -1,6 +1,6 @@
 # Section 24F: Issue of spectrum licences to Service
 
-- **(1)** As soon as practicable after the transfer of spectrum management rights under section 24B(1)(a), the Service must—
+- **(1)** As soon as practicable after the transfer of spectrum management rights under section 24B(1)﻿(a), the Service must—
 
   - **(a)** request that the manager issue 1 or more spectrum licences to the Service; or
 

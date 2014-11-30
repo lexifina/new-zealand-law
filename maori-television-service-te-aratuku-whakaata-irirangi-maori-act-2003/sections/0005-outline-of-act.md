@@ -57,5 +57,5 @@
 ## History
 
 - Section 5(3): amended, on 28 November 2013, by section 5(1) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
-- Section 5(3)(b): amended, on 28 November 2013, by section 5(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
-- Section 5(3)(ba): inserted, on 28 November 2013, by section 5(3) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 5(3)﻿(b): amended, on 28 November 2013, by section 5(2) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 5(3)﻿(ba): inserted, on 28 November 2013, by section 5(3) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).

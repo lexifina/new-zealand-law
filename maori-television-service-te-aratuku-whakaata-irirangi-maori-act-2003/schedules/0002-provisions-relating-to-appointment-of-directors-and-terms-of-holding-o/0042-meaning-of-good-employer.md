@@ -24,8 +24,8 @@
 
   - **(h)** recognition of the employment requirements of persons with disabilities.
 
-- **(2)** For the purposes of the Act an **equal employment opportunities programme** is a programme aimed at identifying and eliminating all aspects of policies, procedures and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
+- **(2)** For the purposes of the Act, an **equal employment opportunities programme** is a programme aimed at identifying and eliminating all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
 
 ## History
 
-- Schedule 2 clause 42(1)(g): amended, on 28 November 2013, by section 33 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 42(1)﻿(g): amended, on 28 November 2013, by section 33 of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).

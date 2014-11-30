@@ -26,4 +26,4 @@
 
   - **(b)** may require any information from the Service relating to its operation and activities that is relevant to that review.
 
-- **(3)** Clause 29 of Schedule 2 applies to a requirement under subsection (2)(b).
+- **(3)** Clause 29 of Schedule 2 applies to a requirement under subsection (2)﻿(b).
