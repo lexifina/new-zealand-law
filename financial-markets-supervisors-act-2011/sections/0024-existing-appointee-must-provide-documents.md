@@ -1,4 +1,4 @@
-# Section 24: Expiry of licence: existing appointee must provide documents
+# Section 24: Existing appointee must provide documents
 
 - **(1)** The FMA appointee may, by giving notice in writing to the existing appointee, require the existing appointee to provide the FMA appointee, at the existing appointee's expense, with all documents held by, or in the control of, the existing appointee that relate to the functions of the position to which the FMA appointee has been appointed.
 
@@ -12,15 +12,19 @@
 
   - **(c)** must specify a reasonable time within which the documents must be provided.
 
-- **(4)** A person who, without reasonable excuse, fails to comply with a notice under this section commits an offence and is liable on conviction to a fine not exceeding $100,000.
+- **(4)** An existing appointee or an FMA appointee to whom a notice is given under subsection (1) or (2) must comply with the notice.
 
 - **(5)** A document provided pursuant to a notice under this section may be used only for the purpose of performing the functions of the position referred to in subsection (1) or (2).
 
-- **(6)** A person who, without reasonable excuse, uses a document provided pursuant to a notice under this section other than for the purpose of performing the functions of the position to which the FMA appointee or new appointee has been appointed commits an offence and is liable on conviction to a fine not exceeding $100,000.
+- **(6)** A contravention of subsection (4) or (5) may give rise to a pecuniary penalty under section 41.
 
 - **(7)** In this section,—
 
-  **existing appointee** has the meaning given in section 22(1)(a) or 23(1)(a)
+  **existing appointee**—
+
+  - **(a)** has the meaning given in section 22(1)(a) or 23(1)(a); and
+
+  - **(b)** includes, in relation to an FMA appointee who is appointed in the circumstances referred to in section 22(1)(c), the person who held the position of supervisor of the debt security, registered scheme, or retirement village before the FMA appointee was appointed
 
   **FMA appointee** has the meaning given in section 22(2)(b)
 
@@ -28,5 +32,7 @@
 
 ## History
 
-- Section 24(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 24(6): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 24 heading: amended, on 1 December 2014, by section 133(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 24(4): replaced, on 1 December 2014, by section 133(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 24(6): replaced, on 1 December 2014, by section 133(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 24(7) *existing appointee*: replaced, on 1 December 2014, by section 133(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

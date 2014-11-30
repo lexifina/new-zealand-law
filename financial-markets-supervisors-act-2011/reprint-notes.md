@@ -1,10 +1,10 @@
-# Securities Trustees and Statutory Supervisors Act 2011: reprint notes
+# Financial Markets Supervisors Act 2011: reprint notes
 
 ### Reprints notes
 
 ### 1: General
 
-This is a reprint of the Securities Trustees and Statutory Supervisors Act 2011 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Financial Markets Supervisors Act 2011 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2: Legal status
 
@@ -19,10 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34): section 47
-
 Non-bank Deposit Takers Act 2013 (2013 No 104): section 92(2)
 
-Legislation Act 2012 (2012 No 119): section 77(3)
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): sections 111–147
 
-Criminal Procedure Act 2011 (2011 No 81): section 413
+Legislation Act 2012 (2012 No 119): section 77(3)

@@ -1,7 +1,7 @@
 # Section 46: Trustee or statutory supervisor must report breach or possible breach of issuer obligation
 
-If a trustee or statutory supervisor has reasonable grounds to believe that a supervised issuer has breached, may have breached, or is likely to breach an issuer obligation in a material respect, the trustee or supervisor must, as soon as practicable,—
+*[repealed]*
 
-- **(a)** report the breach or possible breach to the FMA; and
+## History
 
-- **(b)** advise the FMA of the steps (if any) that the trustee or supervisor intends to take in light of the breach or possible breach and the date by which the steps are to be taken.
+- Section 46: repealed, on 1 December 2014, by section 144 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

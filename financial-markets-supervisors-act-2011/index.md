@@ -1,4 +1,4 @@
-# Securities Trustees and Statutory Supervisors Act 2011
+# Financial Markets Supervisors Act 2011
 
 - Act 2011 No 10
 
@@ -13,22 +13,28 @@
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Act binds the Crown](sections/0005-act-binds-the-crown.md)
 
-### Part 2: Regulation of trustees and statutory supervisors
+### Part 2: Regulation of supervisors
+
+> Part 2 heading: amended, on 1 December 2014, by section 114 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 
-#### Subpart 1: Licensing of trustees and statutory supervisors
+#### Subpart 1: Licensing of supervisors
+
+> Subpart 1 heading: amended, on 1 December 2014, by section 115 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Heading: amended, on 1 December 2014, by section 128 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 
 *Requirement to be licensed, etc*
 
-- [Section 6: Trustee or statutory supervisor must be licensed](sections/0006-trustee-or-statutory-supervisor-must-be-licensed.md)
+- [Section 6: Supervisor must be licensed](sections/0006-supervisor-must-be-licensed.md)
 - [Section 7: Licensee must comply with conditions imposed on licence](sections/0007-licensee-must-comply-with-conditions-imposed-on-licence.md)
-- [Section 8: Requirement to be licensed: offences](sections/0008-requirement-to-be-licensed-offences.md)
+- [Section 8: Prohibition on holding out](sections/0008-prohibition-on-holding-out.md)
 - [Section 9: Requirement to be licensed: exception for certain FMA appointees](sections/0009-requirement-to-be-licensed-exception-for-certain-fma-appointees.md)
 
 *Licences: general*
 
-- [Section 10: FMA may license trustee, etc](sections/0010-fma-may-license-trustee-etc.md)
+- [Section 10: FMA may license supervisors](sections/0010-fma-may-license-supervisors.md)
 - [Section 11: FMA may impose conditions on licence](sections/0011-fma-may-impose-conditions-on-licence.md)
 - [Section 12: Duration of licence](sections/0012-duration-of-licence.md)
 - [Section 13: Information to be stated in licence](sections/0013-information-to-be-stated-in-licence.md)
@@ -42,15 +48,17 @@
 - [Section 18: Notice, consultation, and submissions concerning decision under section 16(1)](sections/0018-notice-consultation-and-submissions-concerning-decision-under-section.md)
 - [Section 19: Appeal to High Court against FMA's decision on application](sections/0019-appeal-to-high-court-against-fma-s-decision-on-application.md)
 
-*Expiry of licences*
+*Expiry of licences and temporary appointment powers for expiries and other vacancies*
 
 - [Section 20: Effect of expiry of licence](sections/0020-effect-of-expiry-of-licence.md)
 - [Section 21: Licensee must apply for new licence or notify issuer or operator before licence expires](sections/0021-licensee-must-apply-for-new-licence-or-notify-issuer-or-operator-befor.md)
-- [Section 22: Rejection of application for new licence: FMA may replace existing appointee](sections/0022-rejection-of-application-for-new-licence-fma-may-replace-existing-appo.md)
-- [Section 23: Expiry of licence: issuer or operator may replace existing appointee or FMA appointee](sections/0023-expiry-of-licence-issuer-or-operator-may-replace-existing-appointee-or.md)
-- [Section 24: Expiry of licence: existing appointee must provide documents](sections/0024-expiry-of-licence-existing-appointee-must-provide-documents.md)
+- [Section 22: FMA may make temporary appointment](sections/0022-fma-may-make-temporary-appointment.md)
+- [Section 23: Issuer or operator may replace existing appointee or FMA appointee](sections/0023-issuer-or-operator-may-replace-existing-appointee-or-fma-appointee.md)
+- [Section 24: Existing appointee must provide documents](sections/0024-existing-appointee-must-provide-documents.md)
 
 #### Subpart 2: Monitoring and enforcement
+
+> Heading: inserted, on 1 December 2014, by section 141 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 
 *Reports and investigations*
@@ -81,6 +89,10 @@
 - [Section 39: Notice requiring documents: existing appointee, etc, must provide documents](sections/0039-notice-requiring-documents-existing-appointee-etc-must-provide-documen.md)
 - [Section 40: Appeal to High Court against removal notice, etc](sections/0040-appeal-to-high-court-against-removal-notice-etc.md)
 
+*FMA appointee's powers and duties*
+
+- [Section 40A: FMA appointee has powers and duties of supervisor](sections/0040a-fma-appointee-has-powers-and-duties-of-supervisor.md)
+
 *Pecuniary penalty and compensation orders*
 
 - [Section 41: Pecuniary penalty orders](sections/0041-pecuniary-penalty-orders.md)
@@ -89,19 +101,25 @@
 
 ### Part 3: FMA's functions in relation to issuers and operators
 
+> Part 3: repealed, on 1 December 2014, by section 144 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Heading: repealed, on 1 December 2014, by section 144 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Heading: repealed, on 1 December 2014, by section 144 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
 
 *Duties of trustees and statutory supervisors to FMA in relation to issuers*
 
-- [Section 44: Application of Part 3 to statutory supervisors of retirement villages](sections/0044-application-of-part-3-to-statutory-supervisors-of-retirement-villages.md)
-- [Section 45: FMA may require trustee or statutory supervisor to attest as to issuer's compliance with issuer obligations](sections/0045-fma-may-require-trustee-or-statutory-supervisor-to-attest-as-to-issuer.md)
-- [Section 46: Trustee or statutory supervisor must report breach or possible breach of issuer obligation](sections/0046-trustee-or-statutory-supervisor-must-report-breach-or-possible-breach.md)
-- [Section 47: Trustee or statutory supervisor must disclose information to FMA in certain circumstances](sections/0047-trustee-or-statutory-supervisor-must-disclose-information-to-fma-in-ce.md)
-- [Section 48: Protection for trustee or statutory supervisor in respect of disclosure](sections/0048-protection-for-trustee-or-statutory-supervisor-in-respect-of-disclosur.md)
+- [Section 44: Application of Part 3 to statutory supervisors of retirement villages](sections/0044-application-of-part-3-to-statutory-supervisors-of-retirement-villages.md) *(repealed)*
+- [Section 45: FMA may require trustee or statutory supervisor to attest as to issuer's compliance with issuer obligations](sections/0045-fma-may-require-trustee-or-statutory-supervisor-to-attest-as-to-issuer.md) *(repealed)*
+- [Section 46: Trustee or statutory supervisor must report breach or possible breach of issuer obligation](sections/0046-trustee-or-statutory-supervisor-must-report-breach-or-possible-breach.md) *(repealed)*
+- [Section 47: Trustee or statutory supervisor must disclose information to FMA in certain circumstances](sections/0047-trustee-or-statutory-supervisor-must-disclose-information-to-fma-in-ce.md) *(repealed)*
+- [Section 48: Protection for trustee or statutory supervisor in respect of disclosure](sections/0048-protection-for-trustee-or-statutory-supervisor-in-respect-of-disclosur.md) *(repealed)*
 
 *FMA's powers in relation to issuers*
 
-- [Section 49: FMA may give direction to trustee or statutory supervisor to avoid material prejudice](sections/0049-fma-may-give-direction-to-trustee-or-statutory-supervisor-to-avoid-mat.md)
-- [Section 50: FMA may apply to High Court for orders relating to securities](sections/0050-fma-may-apply-to-high-court-for-orders-relating-to-securities.md)
+- [Section 49: FMA may give direction to trustee or statutory supervisor to avoid material prejudice](sections/0049-fma-may-give-direction-to-trustee-or-statutory-supervisor-to-avoid-mat.md) *(repealed)*
+- [Section 50: FMA may apply to High Court for orders relating to securities](sections/0050-fma-may-apply-to-high-court-for-orders-relating-to-securities.md) *(repealed)*
 
 ### Part 4: Miscellaneous and amendments to other Acts
 
@@ -112,7 +130,7 @@
 *Directions*
 
 - [Section 51: FMA may vary or cancel direction](sections/0051-fma-may-vary-or-cancel-direction.md)
-- [Section 52: Protection for trustee, etc, who complies with FMA's direction](sections/0052-protection-for-trustee-etc-who-complies-with-fma-s-direction.md)
+- [Section 52: Protection for supervisor who complies with FMA's direction](sections/0052-protection-for-supervisor-who-complies-with-fma-s-direction.md)
 
 *Regulations*
 

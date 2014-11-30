@@ -16,7 +16,9 @@
 
     - **(ii)** fails to comply with an action plan by the date specified in the plan; or
 
-    - **(iii)** fails to comply with a direction of the FMA under section 29, 36, or 49 by the date specified in the direction; or
+    - **(iii)** fails to comply with a direction of the FMA under section 29 or 36 by the date specified in the direction; or
+
+    - **(iiia)** fails to comply with a direction of the FMA under section 205 of the Financial Markets Conduct Act 2013 by the date specified in the direction; or
 
     - **(iv)** is in administration, receivership, or liquidation, or is subject to statutory management, or enters any other process (whether in New Zealand or another country) under which the assets and affairs of the licensee are administered, or the assets of the licensee are realised, for the benefit of creditors of the licensee.
 
@@ -30,7 +32,7 @@
 
   - **(b)** an opportunity to make written submissions and to be heard on the matter within that notice period.
 
-- **(3)** Subject to subsection (4), the FMA must exercise the power to vary a licence so that (after the licence is varied) the FMA is satisfied that, having regard to any conditions imposed on the licence, the licensee is capable of effectively performing the functions of a trustee or statutory supervisor in respect of securities, or of a statutory supervisor in respect of retirement villages, covered by the licence.
+- **(3)** Subject to subsection (4), the FMA must exercise the power to vary a licence so that (after the licence is varied) the FMA is satisfied that, having regard to any conditions imposed on the licence, the licensee is capable of effectively performing the functions of a supervisor in respect of debt securities or registered schemes, or of a statutory supervisor in respect of retirement villages, covered by the licence.
 
 - **(4)** The FMA may not vary a licence so that the licence ceases to cover a supervised interest.
 
@@ -43,3 +45,9 @@
   - **(c)** the date on which the variation takes effect; and
 
   - **(d)** any matters that the FMA wishes the licensee to consider for the purposes of section 26(2).
+
+## History
+
+- Section 30(1)(c)(iii): amended, on 1 December 2014, by section 134(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 30(1)(c)(iiia): inserted, on 1 December 2014, by section 134(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 30(3): amended, on 1 December 2014, by section 134(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

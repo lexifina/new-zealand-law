@@ -2,6 +2,8 @@
 
 - **(1)** The Governor-General may, by Order in Council, on the recommendation of the Minister, make regulations for the following purposes:
 
+  - **(aa)** prescribing conditions that licences are subject to, including (without limitation) providing for conditions that require a licensee to accept an appointment as an FMA appointee under section 22 or 37:
+
   - **(a)** prescribing the matters that the FMA must consider in satisfying itself that every director and senior manager of the applicant is of good character for the purposes of section 16(2)(b), including the methods of assessment and things to be taken into, or left out of, account in making an assessment:
 
   - **(b)** prescribing matters that the FMA must assess under section 16(3)(i):
@@ -15,3 +17,7 @@
   - **(f)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 - **(2)** Before making a recommendation under subsection (1), the Minister must consult the FMA.
+
+## History
+
+- Section 53(1)(aa): inserted, on 1 December 2014, by section 147 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

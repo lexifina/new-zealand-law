@@ -10,21 +10,23 @@
 
   - **(a)** must be given no later than 6 months after the date of the appointment of the person who gives the notice or, in the case of a notice under subsection (3), within 6 months after the existing appointee's reinstatement:
 
-  - **(b)** ceases to be effective if the person who gives the notice ceases to be the trustee or statutory supervisor in respect of the affected security or the statutory supervisor in respect of the affected retirement village:
+  - **(b)** ceases to be effective if the person who gives the notice ceases to be the supervisor in respect of the affected debt security or scheme or the statutory supervisor in respect of the affected retirement village:
 
   - **(c)** must specify a reasonable time within which the documents must be provided.
 
-- **(5)** A person who, without reasonable excuse, fails to comply with a notice under this section commits an offence and is liable on conviction to a fine not exceeding $100,000.
+- **(5)** An existing appointee, an FMA appointee, or a new appointee to whom a notice is given under any of subsections (1) to (3) must comply with the notice.
 
 - **(6)** A document provided pursuant to a notice under this section may be used only for the purpose of—
 
-  - **(a)** performing the functions of the trustee or statutory supervisor in respect of the affected security; or
+  - **(a)** performing the functions of the supervisor in respect of the affected debt security or scheme; or
 
   - **(b)** performing the functions of the statutory supervisor in respect of the affected retirement village.
 
-- **(7)** A person who, without reasonable excuse, uses a document provided pursuant to a notice under this section other than for a purpose referred to in subsection (6) commits an offence and is liable on conviction to a fine not exceeding $100,000.
+- **(7)** A contravention of subsection (5) or (6) may give rise to a pecuniary penalty under section 41.
 
 ## History
 
-- Section 39(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 39(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 39(4)(b): amended, on 1 December 2014, by section 140(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 39(5): replaced, on 1 December 2014, by section 140(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 39(6)(a): amended, on 1 December 2014, by section 140(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 39(7): replaced, on 1 December 2014, by section 140(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
