@@ -1,6 +1,6 @@
 # Section 2: Application of principal Act to superannuation schemes providing benefits on account of marital status
 
-- **(1)** Notwithstanding any rule of law, nothing in section 22 or section 44 or section 70 of the principal Act shall prevent, or be taken ever to have prevented, the provisions of a superannuation scheme, or the trustees of the scheme, from providing, on the death of a member of the scheme, a benefit for either—
+- **(1)** Notwithstanding any rule of law, nothing in section 22 or section 44 or section 70 of the principal Act shall prevent, or be taken ever to have prevented, the provisions of a superannuation scheme, or the trustees, the supervisor, or the manager of the scheme, from providing, on the death of a member of the scheme, a benefit for either—
 
   - **(a)** The spouse of that member; or
 
@@ -14,9 +14,9 @@
 
 - **(4)** Nothing in section 153(1) of the principal Act limits or affects this section.
 
-- **(5)** Nothing in this section applies to the provision of benefits under a superannuation scheme or by the trustees of a scheme in respect of any person who, at any time on or after the 1st day of January 1996, becomes a member of the scheme unless,—
+- **(5)** Nothing in this section applies to the provision of benefits under a superannuation scheme or by the trustees, the supervisor, or the manager of a scheme in respect of any person who, at any time on or after the 1st day of January 1996, becomes a member of the scheme unless,—
 
-  - **(a)** Immediately before becoming a member, that person was a member of another superannuation scheme that provides or provided, or the trustees of which provide or provided, benefits of a kind referred to in paragraph (a) or paragraph (b) of subsection (1) of this section; and
+  - **(a)** Immediately before becoming a member, that person was a member of another superannuation scheme that provides or provided, or the trustees, the supervisor, or the manager of which provide or provided, benefits of a kind referred to in paragraph (a) or paragraph (b) of subsection (1) of this section; and
 
   - **(b)** That person became a member of the first-mentioned scheme as a result of a requirement, or the exercise of a right, to leave that other scheme by reason of any merger, takeover, or restructuring of, or reorganisation of the business of, that person's employer.
 
@@ -24,4 +24,7 @@
 
 ## History
 
+- Section 2(1): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Subsection (1)(b) was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(5): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(5)(a): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
