@@ -162,7 +162,7 @@
 
   - **(r)** communicating to the FMA the following information, provided that the Commissioner considers it not undesirable to disclose the information and the information is reasonably necessary to enable the FMA to perform its duties or functions or exercise its powers:
 
-    - **(i)** individual or aggregate information relating to a member of a KiwiSaver scheme or a complying superannuation fund (as those terms are defined in section 4(1) of the KiwiSaver Act 2006):
+    - **(i)** individual or aggregate information relating to a member of a KiwiSaver scheme or a complying superannuation fund (as those terms are defined in section 6(1) of the Financial Markets Conduct Act 2013):
 
     - **(ii)** individual or aggregate information relating to a KiwiSaver scheme or a complying superannuation fund:
 
@@ -256,6 +256,7 @@
 - Section 81(4)﻿(p): replaced, on 6 October 2009, by section 638(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)﻿(q): inserted, on 21 June 2005, by section 133 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 81(4)﻿(r): replaced, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 81(4)﻿(r)﻿(i): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 81(4)﻿(s): inserted, on 26 September 2006, by section 51(2) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 81(4)﻿(s): amended, on 1 October 2008, pursuant to section 116(a)﻿(iii) of the Policing Act 2008 (2008 No 72).
 - Section 81(4)﻿(s)﻿(ii): amended (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
