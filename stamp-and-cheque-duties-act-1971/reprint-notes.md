@@ -23,6 +23,8 @@ Cheque Duty Repeal Act 2014 (2014 No 29): sections 3(1), 5(2), (3)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): section 66
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): sections 149, 150
 
 Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): section 149

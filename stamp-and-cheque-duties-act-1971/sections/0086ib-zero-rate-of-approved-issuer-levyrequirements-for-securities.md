@@ -6,7 +6,7 @@
 
   - **(b)** the issue of the security—
 
-    - **(i)** was an offer to the public for the purposes of the Securities Act 1978; and
+    - **(i)** was under a regulated offer for the purposes of the Financial Markets Conduct Act 2013, an offer referred to in clause 19 of Schedule 1 of that Act, or an offer to the public for the purposes of the Securities Act 1978; and
 
     - **(ii)** was not a private placement; and
 
@@ -16,7 +16,7 @@
 
   - **(e)** the security—
 
-    - **(i)** is listed on an exchange registered under the Securities Markets Act 1988:
+    - **(i)** is quoted on a licensed market (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013):
 
     - **(ii)** is one of a number of securities meeting the requirements of subsection (2) that are traded in a market bringing together buyers and sellers of such securities.
 
@@ -39,3 +39,5 @@
 ## History
 
 - Section 86IB: inserted, on 7 May 2012, by section 149 of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 86IB(1)(b)(i): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 86IB(1)(e)(i): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
