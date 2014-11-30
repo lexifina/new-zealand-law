@@ -42,9 +42,9 @@ In this Act, unless the context otherwise requires,—
 
 **charge** includes a fee or due and also includes rent payable under any lease
 
-**debt security** has the same meaning as in section 2(1) of the Securities Act 1978
+**debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
-**equity security** has the same meaning as in section 2(1) of the Securities Act 1978
+**equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
 **identified airport activities** means any 1 or more of the following, as the case may be:
 
@@ -93,8 +93,8 @@ but does not include the provision of any space for retail activities
 - Section 2 *airport company*: replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2 *airport company*: amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2 *charge*: inserted, on 26 November 1998, by section 2 of the Airport Authorities Amendment Act 1997 (1997 No 90).
-- Section 2 *debt security*: inserted, on 18 December 1986, by section 2 of the Airport Authorities Amendment Act 1986 (1986 No 128).
-- Section 2 *equity security*: inserted, on 18 December 1986, by section 2 of the Airport Authorities Amendment Act 1986 (1986 No 128).
+- Section 2 *debt security*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2 *equity security*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2 *identified airport activities*: inserted, on 26 November 1998, by section 2 of the Airport Authorities Amendment Act 1997 (1997 No 90).
 - Section 2 *lease*: inserted, on 26 November 1998, by section 2 of the Airport Authorities Amendment Act 1997 (1997 No 90).
 - Section 2 *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
