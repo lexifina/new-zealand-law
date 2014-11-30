@@ -33,6 +33,8 @@ Health and Safety in Employment Amendment Act 2013 (2013 No 95): section 26
 
 WorkSafe New Zealand Act 2013 (2013 No 94): section 22
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Patents Act 2013 (2013 No 68): section 249
 
 Inquiries Act 2013 (2013 No 60): section 39
@@ -68,8 +70,6 @@ Electoral (Administration) Amendment Act 2011 (2011 No 57): section 59(2)
 Privacy Amendment Act 2011
 
 Auditor Regulation Act 2011 (2011 No 21): section 82
-
-Financial Markets Authority Act 2011 (2011 No 5): section 82
 
 Legal Services Act 2011 (2011 No 4): section 144
 
@@ -236,8 +236,6 @@ Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): 
 Sale of Liquor Amendment Act 1999 (1999 No 92): section 125
 
 Land Transport Act 1998 (1998 No 110): section 215(1)
-
-Privacy (Second Schedule) Order 1998
 
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): section 11
 

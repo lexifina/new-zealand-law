@@ -23,6 +23,7 @@
 | Electoral Act 1993 |  | Sections 100, 101, 103, 104, 105, 106, 107, 108, 109, 204V, 205R, 206Q, 206ZH, 209E, and 210F |
 | Electoral Referendum Act 2010 |  | Sections 50 and 65 |
 | Electricity Act 1992 |  | Section 124 |
+| Financial Markets Conduct Act 2013 |  | Section 215 and clauses 1 and 4 of Schedule 2 |
 | Financial Service Providers (Registration and Dispute Resolution) Act 2008 |  | Section 24 |
 | Fisheries Act 1996 |  | Sections 98 and 124 |
 | Friendly Societies and Credit Unions Act 1982 |  | Sections 5, 40, and 130 |
@@ -53,13 +54,13 @@
 | Registered Architects Act 2005 |  | Sections 18 to 23 |
 | Sale of Liquor Act 1989 |  | Sections 220 and 221 |
 | Secondhand Dealers and Pawnbrokers Act 2004 |  | Section 78 |
-| Securities Act 1978 |  | Section 43N |
-| Securities Act 1978 |  | Section 51 |
 | Social Workers Registration Act 2003 |  | Part 7 |
 | Te Ture Whenua Maori Act 1993 |  | Section 263 |
 | Trade Marks Act 2002 |  | Section 181 |
 | Veterinarians Act 2005 |  | Section 22 |
 | Wine Act 2003 |  | Sections 17, 47, and 82S |
+
+> Schedule 2 Part 1: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Schedule 2 Part 1: amended, on 13 September 2014, by section 249 of the Patents Act 2013 (2013 No 68).
 
@@ -76,8 +77,6 @@
 > Schedule 2 Part 1: amended, on 31 August 2012, by section 21 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 
 > Schedule 2 Part 1: amended, on 1 July 2012, by section 82 of the Auditor Regulation Act 2011 (2011 No 21).
-
-> Schedule 2 Part 1: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 
 > Schedule 2 Part 1: amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 
@@ -154,8 +153,6 @@
 > Schedule 2 Part 1: amended, on 1 September 1999, by section 125 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 > Schedule 2 Part 1: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
-
-> Schedule 2 Part 1: amended, on 19 November 1998, by clause 2(4) of the Privacy (Second Schedule) Order 1998 (SR 1998/327).
 
 > Schedule 2 Part 1: amended, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
 
