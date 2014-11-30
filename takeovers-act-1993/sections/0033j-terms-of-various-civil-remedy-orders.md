@@ -2,21 +2,21 @@
 
 A civil remedy order under section 33I may—
 
-- **(a)** restrain the exercise of rights attaching to securities or declare an exercise of those rights to be void and of no effect:
+- **(a)** restrain the exercise of rights attaching to financial products or declare an exercise of those rights to be void and of no effect:
 
-- **(b)** restrain the issue or allotment of securities or restrain any distribution due in relation to securities:
+- **(b)** restrain the issue or allotment of financial products or restrain any distribution due in relation to financial products:
 
-- **(c)** restrain the acquisition or disposal of securities or of interests in or rights relating to them or restrain the registration of any transfer or transmission of securities:
+- **(c)** restrain the acquisition or disposal of financial products or of interests in or rights relating to them or restrain the registration of any transfer or transmission of financial products:
 
-- **(d)** direct the disposal of securities or of interests in or rights relating to them (including the person or class of persons to which they must, or must not, be disposed of) and direct the payment of the proceeds of any disposal:
+- **(d)** direct the disposal of financial products or of interests in or rights relating to them (including the person or class of persons to which they must, or must not, be disposed of) and direct the payment of the proceeds of any disposal:
 
-- **(e)** require securities to be forfeited and require the public issuer to cancel the forfeited securities:
+- **(e)** require financial products to be forfeited and require the issuer to cancel the forfeited financial products:
 
-- **(f)** cancel an agreement for the acquisition or disposal of securities or interests in or rights relating to them:
+- **(f)** cancel an agreement for the acquisition or disposal of financial products or interests in or rights relating to them:
 
-- **(g)** vest securities or interests in or rights relating to them in a trustee for sale on the terms and conditions the court thinks fit:
+- **(g)** vest financial products or interests in or rights relating to them in a trustee for sale on the terms and conditions the court thinks fit:
 
-- **(h)** declare an agreement for the acquisition of securities or interests in or rights relating to them to be voidable at the option of the person from whom the securities or interests or rights were acquired:
+- **(h)** declare an agreement for the acquisition of financial products or interests in or rights relating to them to be voidable at the option of the person from whom the financial products or interests or rights were acquired:
 
 - **(i)** if a contract is entered into in contravention of the takeovers code, or a contract contains a provision which, if given effect to, would contravene the takeovers code,—
 
@@ -37,3 +37,11 @@ A civil remedy order under section 33I may—
 ## History
 
 - Section 33J: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 33J(a): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 33J(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 33J(c): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 33J(d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 33J(e): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 33J(f): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 33J(g): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 33J(h): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

@@ -28,6 +28,7 @@
 - [Section 15: Powers](sections/0015-powers.md) *(repealed)*
 - [Section 15A: Sharing of information and documents with FMA](sections/0015a-sharing-of-information-and-documents-with-fma.md)
 - [Section 15B: Sharing of information and documents with Commerce Commission](sections/0015b-sharing-of-information-and-documents-with-commerce-commission.md)
+- [Section 15C: Sharing of information and documents with licensed market operators](sections/0015c-sharing-of-information-and-documents-with-licensed-market-operators.md)
 - [Section 16: Annual reports](sections/0016-annual-reports.md) *(repealed)*
 - [Section 17: Annual fee in respect of funding of Panel](sections/0017-annual-fee-in-respect-of-funding-of-panel.md)
 - [Section 17A: Panel deemed to be public authority](sections/0017a-panel-deemed-to-be-public-authority.md) *(repealed)*
@@ -199,7 +200,7 @@
 - [Section 39: Orders directing disposal of securities](sections/0039-orders-directing-disposal-of-securities.md) *(repealed)*
 - [Section 40: Revocation, variation, and suspension of orders](sections/0040-revocation-variation-and-suspension-of-orders.md) *(repealed)*
 - [Section 41: Court may excuse contravention](sections/0041-court-may-excuse-contravention.md)
-- [Section 42: Court may require person to give evidence or produce documents relating to interests in securities](sections/0042-court-may-require-person-to-give-evidence-or-produce-documents-relatin.md)
+- [Section 42: Court may require person to give evidence or produce documents relating to interests in financial products](sections/0042-court-may-require-person-to-give-evidence-or-produce-documents-relatin.md)
 - [Section 43: More than 1 civil remedy order may be made for same conduct](sections/0043-more-than-1-civil-remedy-order-may-be-made-for-same-conduct.md)
 - [Section 43A: Only 1 pecuniary penalty order may be made for same conduct](sections/0043a-only-1-pecuniary-penalty-order-may-be-made-for-same-conduct.md)
 - [Section 43B: Standard of proof for civil remedies](sections/0043b-standard-of-proof-for-civil-remedies.md)
@@ -246,7 +247,7 @@
 
 *Orders to preserve assets to satisfy claims*
 
-- [Section 44L: When court may prohibit payment or transfer of money, securities, or other property](sections/0044l-when-court-may-prohibit-payment-or-transfer-of-money-securities-or-oth.md)
+- [Section 44L: When court may prohibit payment or transfer of money, financial products, or other property](sections/0044l-when-court-may-prohibit-payment-or-transfer-of-money-financial-product.md)
 - [Section 44M: What orders may be made](sections/0044m-what-orders-may-be-made.md)
 - [Section 44N: Interim orders](sections/0044n-interim-orders.md)
 - [Section 44O: Relationship with other law](sections/0044o-relationship-with-other-law.md)

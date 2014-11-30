@@ -10,7 +10,7 @@ If the Panel applies for a pecuniary penalty order against a person under this A
 
   - **(i)** materially prejudices the interests of offerees, the code company, the offeror or acquirer, competing offerors, or any other person involved in or affected by a transaction or event that is or will be regulated by the takeovers code, or that is incidental or preliminary to a transaction or event of that kind; or
 
-  - **(ii)** is likely to materially damage the integrity or reputation of any of New Zealand's securities markets; or
+  - **(ii)** is likely to materially damage the integrity or reputation of any of New Zealand's financial markets; or
 
   - **(iii)** is otherwise serious.
 
@@ -18,3 +18,4 @@ If the Panel applies for a pecuniary penalty order against a person under this A
 
 - Section 33M: inserted, on 25 October 2006, by section 16 of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 33M(c)(i): amended, on 7 July 2010, by section 14 of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 33M(c)(ii): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

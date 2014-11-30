@@ -4,15 +4,15 @@
 
   - **(a)** the Panel:
 
-  - **(b)** if the code company's securities are, or were at any material time, quoted on a registered exchange's securities market, that registered exchange:
+  - **(b)** if the code company's financial products are, or were at any material time, quoted on a licensed market, the licensed market operator:
 
   - **(c)** the code company concerned:
 
-  - **(d)** a member or security holder of the code company concerned:
+  - **(d)** a member or financial product holder of the code company concerned:
 
-  - **(e)** a person who was a member or security holder of the code company concerned at the time that the conduct to which the application relates occurred:
+  - **(e)** a person who was a member or financial product holder of the code company concerned at the time that the conduct to which the application relates occurred:
 
-  - **(f)** a person who, at any time within the period of 6 months before the making of the application, has made an offer or offers to acquire securities in the code company in accordance with the takeovers code:
+  - **(f)** a person who, at any time within the period of 6 months before the making of the application, has made an offer or offers to acquire financial products in the code company in accordance with the takeovers code:
 
   - **(g)** with the leave of the court, any other person.
 
@@ -24,15 +24,15 @@
 
 - **(3)** Where a request is made to the Panel to hold a meeting under section 32(1) and the Panel does not, within 14 days after receiving the request, make a determination under section 32(3), the following persons may make an application to the court under section 33F, 33I, or 33K—
 
-  - **(a)** if the code company's securities are, or were at any material time, quoted on a registered exchange's securities market, that registered exchange:
+  - **(a)** if the code company's financial products are, or were at any material time, quoted on a licensed market, the licensed market operator:
 
   - **(b)** the code company concerned:
 
-  - **(c)** a member or security holder of the code company concerned:
+  - **(c)** a member or financial product holder of the code company concerned:
 
-  - **(d)** a person who was a member or security holder of the code company concerned at the time that the conduct to which the application relates occurred:
+  - **(d)** a person who was a member or financial product holder of the code company concerned at the time that the conduct to which the application relates occurred:
 
-  - **(e)** a person who, at any time within the period of 6 months before the making of the application, has made an offer or offers to acquire securities in the code company in accordance with the takeovers code:
+  - **(e)** a person who, at any time within the period of 6 months before the making of the application, has made an offer or offers to acquire financial products in the code company in accordance with the takeovers code:
 
   - **(f)** with the leave of the court, any other person.
 
@@ -41,19 +41,21 @@
 ## History
 
 - Section 35(1): amended, on 25 October 2006, by section 17(1) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 35(1)(b): amended, on 7 July 2010, by section 16(1) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 35(1)(b): amended, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 35(1)(b): amended, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 35(1)(b): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 35(1)(c): amended, on 7 July 2010, by section 16(2) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 35(1)(d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 35(1)(d): amended, on 7 July 2010, by section 16(2) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 35(1)(e): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 35(1)(e): amended, on 7 July 2010, by section 16(2) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 35(1)(f): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 35(1)(f): amended, on 7 July 2010, by section 16(2) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 35(3): amended, on 25 October 2006, by section 17(2) of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 35(3)(a): amended, on 7 July 2010, by section 16(3) of the Takeovers Amendment Act 2010 (2010 No 88).
-- Section 35(3)(a): amended, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 35(3)(a): amended, on 1 December 2002, by section 30 of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 35(3)(a): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 35(3)(b): amended, on 7 July 2010, by section 16(2) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 35(3)(c): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 35(3)(c): amended, on 7 July 2010, by section 16(2) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 35(3)(d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 35(3)(d): amended, on 7 July 2010, by section 16(2) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 35(3)(e): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 35(3)(e): amended, on 7 July 2010, by section 16(2) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 35(4): replaced, on 25 October 2006, by section 17(3) of the Takeovers Amendment Act 2006 (2006 No 48).

@@ -6,7 +6,7 @@ The court may, on application by any person referred to in section 35(1)(a) to (
 
 - **(b)** A has, while a director of an incorporated or unincorporated body,—
 
-  - **(i)** persistently contravened this Act, the Companies Act 1993, the Securities Markets Act 1988, the Securities Act 1978, the Securities Trustees and Statutory Supervisors Act 2011, or the takeovers code; or
+  - **(i)** persistently contravened this Act, the Companies Act 1993, the Financial Markets Conduct Act 2013, the Financial Markets Supervisors Act 2011, or the takeovers code; or
 
   - **(ii)** if the incorporated or unincorporated body has so contravened, persistently failed to take all reasonable steps to obtain compliance with those Acts or the code; or
 
@@ -15,4 +15,4 @@ The court may, on application by any person referred to in section 35(1)(a) to (
 ## History
 
 - Section 44F: inserted, on 25 October 2006, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
-- Section 44F(b)(i): amended, on 1 October 2011, by section 75 of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 44F(b)(i): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

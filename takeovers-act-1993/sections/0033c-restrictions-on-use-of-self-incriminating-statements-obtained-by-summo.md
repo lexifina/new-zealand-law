@@ -6,7 +6,7 @@
 
     - **(i)** criminal proceedings against that person; or
 
-    - **(ii)** proceedings under this Act, the Securities Act 1978, or the Securities Markets Act 1988 for a pecuniary penalty order against that person; but
+    - **(ii)** proceedings under this Act or the Financial Markets Conduct Act 2013 for a pecuniary penalty order against that person; but
 
   - **(b)** is admissible against that person in any proceeding in respect of the falsity of the person's testimony, for example, in a prosecution for perjury or for an offence under section 44(1).
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 33C: replaced, on 25 October 2006, by section 14 of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 33C(1)(a)(ii): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

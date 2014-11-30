@@ -29,8 +29,6 @@ Takeovers Amendment Act 2012
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): section 75
-
 Financial Markets Authority Act 2011 (2011 No 5): section 82
 
 Takeovers Amendment Act 2010
@@ -38,8 +36,6 @@ Takeovers Amendment Act 2010
 Financial Advisers Amendment Act 2010 (2010 No 40): section 50
 
 Securities Markets Amendment Act 2009 (2009 No 54): section 23(1)
-
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Takeovers Amendment Act 2006
 
