@@ -20,4 +20,4 @@
 
   - **(b)** an independent actuary's report on the scheme obtained by the Bank that contains the matters required by the High Court and any other matters that the Bank thinks fit.
 
-- **(4)** The licensed insurer is liable to pay to the Bank the costs incurred by the Bank in obtaining the actuary's report under subsection (3)(b) (and the amount payable is recoverable as a debt due to the Bank in any court of competent jurisdiction).
+- **(4)** The licensed insurer is liable to pay to the Bank the costs incurred by the Bank in obtaining the actuary's report under subsection (3)﻿(b) (and the amount payable is recoverable as a debt due to the Bank in any court of competent jurisdiction).

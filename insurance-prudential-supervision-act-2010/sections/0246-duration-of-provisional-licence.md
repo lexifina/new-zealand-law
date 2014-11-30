@@ -40,7 +40,7 @@
 
     - **(v)** for any other reason, it is no longer appropriate for the provisional licence to remain in force.
 
-- **(3)** Subsection (2)(c) does not limit subsection (2)(a) or (b).
+- **(3)** Subsection (2)﻿(c) does not limit subsection (2)﻿(a) or (b).
 
 - **(4)** In this section, an entity is subject to an **insolvency proceeding or process** if any of the following apply:
 
@@ -62,7 +62,7 @@
 
 - Section 246(1A): inserted, on 4 September 2013, by section 16(1) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 - Section 246(1B): inserted, on 4 September 2013, by section 16(1) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
-- Section 246(2)(b): replaced, on 4 September 2013, by section 16(2) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
-- Section 246(2)(c): inserted, on 4 September 2013, by section 16(2) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 246(2)﻿(b): replaced, on 4 September 2013, by section 16(2) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 246(2)﻿(c): inserted, on 4 September 2013, by section 16(2) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 - Section 246(3): inserted, on 4 September 2013, by section 16(3) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 - Section 246(4): inserted, on 4 September 2013, by section 16(3) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).

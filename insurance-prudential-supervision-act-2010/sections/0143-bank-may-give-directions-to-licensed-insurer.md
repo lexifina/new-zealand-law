@@ -8,11 +8,11 @@
 
   - **(c)** the insurer, or a director or relevant officer of the insurer, has failed, is failing, or is likely to fail to comply with any direction, condition, or other requirement imposed by or under this Act or the regulations:
 
-  - **(d)** the governance structure of the insurer has changed, since its licence was issued, in a manner that significantly reduces the extent to which it is appropriate (having regard to the matters specified in section 19(1)(i)):
+  - **(d)** the governance structure of the insurer has changed, since its licence was issued, in a manner that significantly reduces the extent to which it is appropriate (having regard to the matters specified in section 19(1)﻿(i)):
 
   - **(e)** the insurer is an overseas insurer and an overseas supervisor has taken, or is taking, regulatory action against the insurer (whether or not that action has been completed):
 
-  - **(f)** the insurer is an overseas insurer and the law, requirements, or supervision referred to in section 19(1)(j) has changed, since its licence was issued, in a manner that significantly reduces the extent to which that law, those requirements, or that supervision is appropriate (having regard to the matters specified in that paragraph).
+  - **(f)** the insurer is an overseas insurer and the law, requirements, or supervision referred to in section 19(1)﻿(j) has changed, since its licence was issued, in a manner that significantly reduces the extent to which that law, those requirements, or that supervision is appropriate (having regard to the matters specified in that paragraph).
 
 - **(2)** The Bank must, before giving a direction under subsection (1) to a licensed insurer, consider whether, in the circumstances, it would be more appropriate to give a direction to the insurer to prepare a recovery plan under subpart 1.
 

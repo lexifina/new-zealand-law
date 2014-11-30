@@ -14,9 +14,9 @@
 
   - **(f)** the applicant holds and has the ability to maintain a minimum amount of capital that is specified in an applicable solvency standard; and
 
-  - **(g)** the applicant has complied with section 18(1)(a) and (b) and the fit and proper policy that is provided is satisfactory; and
+  - **(g)** the applicant has complied with section 18(1)﻿(a) and (b) and the fit and proper policy that is provided is satisfactory; and
 
-  - **(h)** the applicant has complied with section 18(1)(c) and the risk management programme that is provided is satisfactory; and
+  - **(h)** the applicant has complied with section 18(1)﻿(c) and the risk management programme that is provided is satisfactory; and
 
   - **(i)** the applicant's incorporation and ownership structure, ownership, governance structure, and financial strength are appropriate, having regard to the size and nature of the applicant's business or proposed business, including—
 
@@ -40,9 +40,9 @@
 
   - **(m)** the applicant complies with any other prescribed requirements.
 
-- **(2)** For the purposes of subsection (1)(c) and (d), the Bank must, in the case of an applicant that is an overseas person, have regard to any overseas policyholder preference.
+- **(2)** For the purposes of subsection (1)﻿(c) and (d), the Bank must, in the case of an applicant that is an overseas person, have regard to any overseas policyholder preference.
 
-- **(3)** For the purposes of subsection (1)(j)(i), the matters are—
+- **(3)** For the purposes of subsection (1)﻿(j)﻿(i), the matters are—
 
   - **(a)** the licensing, registration, or authorisation of insurers; and
 
@@ -58,6 +58,6 @@
 
   - **(g)** the disqualification of persons to be or to act as directors or relevant officers of an insurer.
 
-- **(4)** The law and regulatory requirements referred to in subsection (1)(j)(i), and the nature and extent of the prudential supervision referred to in subsection (1)(j)(ii), must be treated as being appropriate for the purposes of those provisions if the applicant's home jurisdiction is a prescribed jurisdiction for the purposes of this subsection.
+- **(4)** The law and regulatory requirements referred to in subsection (1)﻿(j)﻿(i), and the nature and extent of the prudential supervision referred to in subsection (1)﻿(j)﻿(ii), must be treated as being appropriate for the purposes of those provisions if the applicant's home jurisdiction is a prescribed jurisdiction for the purposes of this subsection.
 
-- **(5)** If an applicant is not required under the Financial Service Providers (Registration and Dispute Resolution) Act 2008 to be registered under that Act, the applicant is still required to comply with section 13(a) of that Act for the purposes of subsection (1)(k).
+- **(5)** If an applicant is not required under the Financial Service Providers (Registration and Dispute Resolution) Act 2008 to be registered under that Act, the applicant is still required to comply with section 13(a) of that Act for the purposes of subsection (1)﻿(k).

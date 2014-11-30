@@ -30,7 +30,7 @@
 
   - **(f)** the subject of a declaration under section 9.
 
-- **(3)** The criteria that an incorporated society or other association of persons must satisfy for the purposes of subsection (2)(e) are that—
+- **(3)** The criteria that an incorporated society or other association of persons must satisfy for the purposes of subsection (2)﻿(e) are that—
 
   - **(a)** the primary purpose or purposes of the society or association relate to a particular profession, trade, or occupation; and
 

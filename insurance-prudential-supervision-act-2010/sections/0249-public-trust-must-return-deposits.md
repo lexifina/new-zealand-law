@@ -8,7 +8,7 @@
 
   - **(c)** the date that is 3 years after the date on which this Act receives the Royal assent.
 
-- **(2)** The Bank must give a notice for the purposes of subsection (1)(a) in respect of a depositor if the depositor has been issued with a licence under Part 2 or section 205.
+- **(2)** The Bank must give a notice for the purposes of subsection (1)﻿(a) in respect of a depositor if the depositor has been issued with a licence under Part 2 or section 205.
 
 - **(3)** If, before a deposit is returned under this section, the depositor is put into liquidation in New Zealand,—
 

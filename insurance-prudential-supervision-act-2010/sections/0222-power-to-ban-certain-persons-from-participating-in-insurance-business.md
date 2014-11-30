@@ -8,7 +8,7 @@
 
   - **(c)** is a director of a licensed insurer, being an insurer that has persistently or seriously failed to comply with any direction, condition, or other requirement imposed by or under this Act or the regulations, and the person has persistently failed to take reasonable steps to prevent or stop that failure; or
 
-  - **(d)** is prohibited from participating in an insurance business in 1 or more of the ways specified in subsection (2)(a) to (g) under an order made, or a notice given, under a law of a country, State, or territory outside New Zealand.
+  - **(d)** is prohibited from participating in an insurance business in 1 or more of the ways specified in subsection (2)﻿(a) to (g) under an order made, or a notice given, under a law of a country, State, or territory outside New Zealand.
 
 - **(2)** The order is an order banning a person from being or doing 1 or more of the following:
 

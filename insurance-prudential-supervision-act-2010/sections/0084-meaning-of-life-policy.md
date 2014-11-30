@@ -34,7 +34,7 @@
 
 - **(4)** A contract of insurance is not a life policy if it is of a class declared by the regulations not to be life policies.
 
-- **(5)** In subsection (1)(e), **investment account contract** means a contract that—
+- **(5)** In subsection (1)﻿(e), **investment account contract** means a contract that—
 
   - **(a)** provides for benefits to be paid—
 

@@ -18,4 +18,4 @@
 
   - **(b)** with the leave of the High Court, any other person who appears to the court to have a sufficient interest in the application.
 
-- **(3)** In respect of a proceeding or intended proceeding under section 164, the High Court may, on an application by the liquidator, the deed administrator, or the Bank, or on its own initiative, appoint persons for the purposes of subsection (1)(c) to (e).
+- **(3)** In respect of a proceeding or intended proceeding under section 164, the High Court may, on an application by the liquidator, the deed administrator, or the Bank, or on its own initiative, appoint persons for the purposes of subsection (1)﻿(c) to (e).

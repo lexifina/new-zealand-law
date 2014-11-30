@@ -23,6 +23,8 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 132): se
 
 Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103): section 12
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Insurance (Prudential Supervision) Amendment Act 2013
 
 Legislation Act 2012 (2012 No 119): section 77(3)

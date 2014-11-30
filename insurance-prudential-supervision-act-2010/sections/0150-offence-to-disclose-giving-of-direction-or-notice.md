@@ -14,13 +14,13 @@
 
     - **(ii)** to any person who has a proper interest in knowing that the direction or notice has been given.
 
-- **(3)** For the purposes of subsection (2)(b) and (c),—
+- **(3)** For the purposes of subsection (2)﻿(b) and (c),—
 
   - **(a)** the Bank's consent must not be unreasonably withheld; and
 
   - **(b)** in considering whether to give its consent, the Bank must take into account the time that has elapsed since the direction or notice was given.
 
-- **(4)** Nothing in subsection (1) applies to the disclosure or publication of the fact that a direction has been given requiring the actions set out in section 144(1)(f) or 146(c) for the purpose of giving effect to that direction.
+- **(4)** Nothing in subsection (1) applies to the disclosure or publication of the fact that a direction has been given requiring the actions set out in section 144(1)﻿(f) or 146(c) for the purpose of giving effect to that direction.
 
 - **(5)** Every person who commits an offence under this section is liable on conviction,—
 

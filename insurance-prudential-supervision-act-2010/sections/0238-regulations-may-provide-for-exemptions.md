@@ -4,7 +4,7 @@
 
   - **(a)** exempting a class of specified persons that have an annual gross premium income (as determined in the manner specified in the regulations) that is less than a specified amount from compliance with—
 
-    - **(i)** section 19(1)(d) or (f); or
+    - **(i)** section 19(1)﻿(d) or (f); or
 
     - **(ii)** section 60; or
 
@@ -16,11 +16,11 @@
 
     - **(i)** an FMC reporting entity for the purposes of the Financial Markets Conduct Act 2013 by virtue of section 451(h) of that Act:
 
-    - **(ii)** an issuer for the purposes of the Financial Reporting Act 1993 by virtue of section 4(1)(da) of that Act:
+    - **(ii)** an issuer for the purposes of the Financial Reporting Act 1993 by virtue of section 4(1)﻿(da) of that Act:
 
   - **(c)** prescribing terms and conditions that an exemption under paragraph (a) or (b) is subject to.
 
-- **(2)** If the terms and conditions of an exemption under subsection (1)(a) or (b) that are prescribed under subsection (1)(c) are not complied with by a person, the exemption does not apply to the person.
+- **(2)** If the terms and conditions of an exemption under subsection (1)﻿(a) or (b) that are prescribed under subsection (1)﻿(c) are not complied with by a person, the exemption does not apply to the person.
 
 - **(3)** For the purposes of subsection (1),—
 
@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 238(1)(b): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 238(1)﻿(b): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

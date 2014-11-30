@@ -18,6 +18,6 @@
 
   - **(c)** in the case of a director, the Registrar of Companies.
 
-- **(3)** A notice given under subsection (2)(c) is sufficient compliance with section 159 of the Companies Act 1993.
+- **(3)** A notice given under subsection (2)﻿(c) is sufficient compliance with section 159 of the Companies Act 1993.
 
 - **(4)** A notice given under this section may be amended, revoked, or replaced in the same way as it may be given.

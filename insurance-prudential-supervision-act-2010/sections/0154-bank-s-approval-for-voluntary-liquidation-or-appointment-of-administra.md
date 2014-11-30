@@ -1,8 +1,8 @@
 # Section 154: Bank's approval for voluntary liquidation or appointment of administrator by company
 
-- **(1)** A liquidator may not be appointed under section 241(2)(a) or (b) of the Companies Act 1993 for a licensed insurer unless—
+- **(1)** A liquidator may not be appointed under section 241(2)﻿(a) or (b) of the Companies Act 1993 for a licensed insurer unless—
 
-  - **(a)** a copy of the draft special resolution that is proposed for the purposes of section 241(2)(a) of that Act is given to the Bank or the Bank is notified of the occurrence of the event referred to in section 241(2)(b) of that Act (as the case may be) before the appointment is made; and
+  - **(a)** a copy of the draft special resolution that is proposed for the purposes of section 241(2)﻿(a) of that Act is given to the Bank or the Bank is notified of the occurrence of the event referred to in section 241(2)﻿(b) of that Act (as the case may be) before the appointment is made; and
 
   - **(b)** the Bank has given its written approval to the appointment.
 

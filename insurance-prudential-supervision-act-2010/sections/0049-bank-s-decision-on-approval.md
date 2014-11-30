@@ -14,7 +14,7 @@
 
 - **(3)** The approval may be subject to any of the following conditions:
 
-  - **(a)** conditions that relate to any of the matters referred to in section 20 (which relates to carrying on business in a prudent manner), including any matters prescribed by regulations made for the purposes of section 20(2)(g):
+  - **(a)** conditions that relate to any of the matters referred to in section 20 (which relates to carrying on business in a prudent manner), including any matters prescribed by regulations made for the purposes of section 20(2)﻿(g):
 
   - **(b)** a condition that requires a specified amount or proportion of the transferee's or amalgamated entity's insurance business to relate to New Zealand policyholders (whether that amount or proportion is defined in terms of premium revenue, amount of insurance liability, a combination of premium revenue and amount of insurance liability, or in any other way):
 

@@ -16,7 +16,7 @@
 
 - **(3)** If a licensed insurer acquires a subsidiary after it has been declared to be subject to statutory management under subsection (1), the subsidiary is not subject to statutory management unless a further Order in Council is made declaring the subsidiary to be subject to statutory management.
 
-- **(4)** Subsections (1)(b) and (2) are subject to section 139J(4) of the Reserve Bank of New Zealand Act 1989.
+- **(4)** Subsections (1)﻿(b) and (2) are subject to section 139J(4) of the Reserve Bank of New Zealand Act 1989.
 
 ## History
 

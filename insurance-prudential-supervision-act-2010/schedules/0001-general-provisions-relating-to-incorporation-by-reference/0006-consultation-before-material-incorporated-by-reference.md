@@ -24,6 +24,6 @@
 
 ## History
 
-- Schedule 1 clause 6(1)(a): amended, on 4 September 2013, by section 17(3) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
-- Schedule 1 clause 6(1)(b): amended, on 4 September 2013, by section 17(3) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Schedule 1 clause 6(1)﻿(a): amended, on 4 September 2013, by section 17(3) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Schedule 1 clause 6(1)﻿(b): amended, on 4 September 2013, by section 17(3) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 - Schedule 1 clause 6(3): amended, on 4 September 2013, by section 17(3) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).

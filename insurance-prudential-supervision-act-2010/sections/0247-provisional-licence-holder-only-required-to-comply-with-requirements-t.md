@@ -10,7 +10,7 @@
 
   - **(c)** subpart 3 of Part 2 (which relates to statutory funds).
 
-- **(3)** If an insurer becomes, or will become, an issuer under section 4(1)(da) of the Financial Reporting Act 1993 as a result of a provisional licence being issued to the insurer,—
+- **(3)** If an insurer becomes, or will become, an issuer under section 4(1)﻿(da) of the Financial Reporting Act 1993 as a result of a provisional licence being issued to the insurer,—
 
   - **(a)** the conditions of the licence may specify the accounting periods or interim accounting periods in respect of which the insurer must be treated as being an issuer under that Act (being periods that commence on or after the date that the licence is issued); and
 

@@ -24,7 +24,7 @@
 
   **specified meeting**—
 
-  - **(a)** means a meeting convened, called, or summoned under any of the provisions of section 239T, subparts 6 to 8 of Part 15A, and sections 239ADF, 243, 244, 258(2)(b) and (d), 314, and 315 of the Companies Act 1993; and
+  - **(a)** means a meeting convened, called, or summoned under any of the provisions of section 239T, subparts 6 to 8 of Part 15A, and sections 239ADF, 243, 244, 258(2)﻿(b) and (d), 314, and 315 of the Companies Act 1993; and
 
   - **(b)** includes—
 

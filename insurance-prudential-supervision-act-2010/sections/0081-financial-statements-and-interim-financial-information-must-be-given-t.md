@@ -26,7 +26,7 @@
 
   - **(b)** be audited if required by the regulations.
 
-- **(4)** If subsection (3)(a)(i) applies, the interim financial information must be interim financial statements prepared in respect of—
+- **(4)** If subsection (3)﻿(a)﻿(i) applies, the interim financial information must be interim financial statements prepared in respect of—
 
   - **(a)** the insurer if the insurer, at the end of the half-period, has no subsidiaries; or
 
@@ -34,7 +34,7 @@
 
 - **(4A)**
 
-- **(5)** This section is subject to any exemption under section 238(1)(a)(iii) in respect of any provision of this section.
+- **(5)** This section is subject to any exemption under section 238(1)﻿(a)﻿(iii) in respect of any provision of this section.
 
 - **(6)** A licensed insurer commits an offence if it fails to comply with this section and is liable, on conviction, to a fine not exceeding $100,000.
 
@@ -43,7 +43,7 @@
 - Section 81 heading: amended, on 4 September 2013, by section 11(1) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 - Section 81(1): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 81(2): replaced, on 4 September 2013, by section 11(2) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
-- Section 81(2)(b)(ii): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 81(2)﻿(b)﻿(ii): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 81(3): replaced, on 4 September 2013, by section 11(2) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 - Section 81(4): replaced, on 4 September 2013, by section 11(2) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 - Section 81(4A): repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

@@ -26,7 +26,7 @@
 
   - **(e)** be appropriate to the operations of the licensed insurer, having regard to the factors relevant to the risks referred to in paragraph (b) (for example, the size of the licensed insurer, its corporate structure (including its relationship with associated persons), its funding structure, the market sector in which it operates, and its business strategy).
 
-- **(3)** The Bank may issue, in the manner that the Governor thinks fit, guidelines relating to the risk categories referred to in subsection (2)(b) that must be covered by the risk management programme (being guidelines that do not have the force of law).
+- **(3)** The Bank may issue, in the manner that the Governor thinks fit, guidelines relating to the risk categories referred to in subsection (2)﻿(b) that must be covered by the risk management programme (being guidelines that do not have the force of law).
 
 - **(4)** A licensed insurer must obtain the Bank's approval before its risk management programme is amended in a material way.
 

@@ -18,7 +18,7 @@
 
     - **(ii)** the business of the insurer is conducted in a prudent manner:
 
-    - **(iii)** the insurer comes back into compliance, or remains compliant with, any direction, condition, or other requirement referred to in subsection (1)(c); and
+    - **(iii)** the insurer comes back into compliance, or remains compliant with, any direction, condition, or other requirement referred to in subsection (1)﻿(c); and
 
   - **(c)** set out an appropriate timetable for taking those actions to ensure that those actions are taken as soon as practicable; and
 
@@ -30,7 +30,7 @@
 
   - **(g)** be approved by the licensed insurer's governing body within the time specified by the Bank in the direction.
 
-- **(3)** The Bank may, in the direction, require the recovery plan to specify a final date (being a date that is satisfactory to the Bank) by which all of the actions referred to in subsection (2)(b) must have been taken and the outcomes in subsection (2)(b)(i), (ii), or (iii) achieved.
+- **(3)** The Bank may, in the direction, require the recovery plan to specify a final date (being a date that is satisfactory to the Bank) by which all of the actions referred to in subsection (2)﻿(b) must have been taken and the outcomes in subsection (2)﻿(b)﻿(i), (ii), or (iii) achieved.
 
 - **(4)** The Bank may, in the direction, require the licensed insurer to obtain assistance in the preparation of the recovery plan from a person specified by the Bank.
 

@@ -4,7 +4,7 @@
 
 - **(2)** A licence may be subject to any of the following conditions:
 
-  - **(a)** conditions that relate to any of the matters referred to in section 20 (which relates to carrying on business in a prudent manner), including any matters prescribed by regulations made for the purposes of section 20(2)(g):
+  - **(a)** conditions that relate to any of the matters referred to in section 20 (which relates to carrying on business in a prudent manner), including any matters prescribed by regulations made for the purposes of section 20(2)﻿(g):
 
   - **(b)** conditions that require a licensed insurer to maintain a solvency margin in accordance with an applicable solvency standard (including requiring the insurer to maintain a minimum amount of capital in accordance with the standard):
 
@@ -30,9 +30,9 @@
 
   - **(h)** any other prescribed conditions or conditions that relate to prescribed matters.
 
-- **(3)** Subsection (2)(c) does not limit subsection (2)(b).
+- **(3)** Subsection (2)﻿(c) does not limit subsection (2)﻿(b).
 
-- **(4)** A condition under subsection (2)(b) or (c) may—
+- **(4)** A condition under subsection (2)﻿(b) or (c) may—
 
   - **(a)** specify the amount of the solvency margin; or
 
@@ -40,4 +40,4 @@
 
 ## History
 
-- Section 21(2)(f): replaced, on 4 September 2013, by section 4 of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 21(2)﻿(f): replaced, on 4 September 2013, by section 4 of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).

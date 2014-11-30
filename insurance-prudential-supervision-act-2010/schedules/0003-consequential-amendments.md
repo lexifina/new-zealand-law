@@ -36,11 +36,11 @@ Section 41: repeal and substitute:
 
   - **(b)** the Insurance (Prudential Supervision) Act 2010.
 
-Section 46(1)(b): insert or of a licensed insurer after section 157C.
+Section 46(1)﻿(b): insert or of a licensed insurer after section 157C.
 
-Section 49(2)(h)(iii): insert or a licensed insurer after section 157C.
+Section 49(2)﻿(h)﻿(iii): insert or a licensed insurer after section 157C.
 
-Section 50(2)(d)(iii): insert or a licensed insurer after section 157C.
+Section 50(2)﻿(d)﻿(iii): insert or a licensed insurer after section 157C.
 
 Section 51(5): repeal and substitute:
 
@@ -58,19 +58,19 @@ Section 51(9): repeal and substitute:
 
   - **(b)** the Insurance (Prudential Supervision) Act 2010.
 
-Section 53(3)(f)(iii): insert or a licensed insurer after section 157C.
+Section 53(3)﻿(f)﻿(iii): insert or a licensed insurer after section 157C.
 
 Section 58(b): insert or a licensed insurer after bank.
 
 Section 68A: insert or the Insurance (Prudential Supervision) Act 2010 after this Part.
 
-Section 162AB(1)(a) and (b): insert and under the Insurance (Prudential Supervision) Act 2010 after 5D.
+Section 162AB(1)﻿(a) and (b): insert and under the Insurance (Prudential Supervision) Act 2010 after 5D.
 
 ### Part 2: Amendments to other Acts
 
 ### Accident Compensation Act 2001 (2001 No 49)
 
-Section 123(2)(b)(ii): repeal.
+Section 123(2)﻿(b)﻿(ii): repeal.
 
 ### Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35)
 
@@ -80,7 +80,7 @@ Section 5: insert in its appropriate alphabetical order:
 
 .
 
-Paragraph (a)(xii) of the definition of **financial institution** in section 5: repeal and substitute:
+Paragraph (a)﻿(xii) of the definition of **financial institution** in section 5: repeal and substitute:
 
 - **(xii)** issuing, or undertaking liability under, life insurance policies as an insurer:
 
@@ -114,7 +114,7 @@ Section 239L: add:
 
 - **(3)** In the case of a licensed insurer, the Court may appoint an administrator on the application of the Reserve Bank of New Zealand or a person referred to in subsection (1) if—
 
-  - **(a)** subsection (2)(a) or (b) apply; or
+  - **(a)** subsection (2)﻿(a) or (b) apply; or
 
   - **(b)** the insurer is failing to maintain a solvency margin (within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010).
 
@@ -124,7 +124,7 @@ New section 240A: insert after section 240:
 
 If a licensed insurer may be put into liquidation under or in accordance with this Part, this Part applies in respect of the insurer subject to subpart 3 of Part 4 of the Insurance (Prudential Supervision) Act 2010.
 
-Section 241(2)(c): add:
+Section 241(2)﻿(c): add:
 
 - **(vii)** in the case of a licensed insurer, the Reserve Bank of New Zealand; or
 
@@ -160,7 +160,7 @@ Section 332(b): add ; or and also the following subparagraph:
 
 - **(x)** enters into a contract of insurance as an insurer with a New Zealand policyholder (within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010).
 
-Section 373(2)(ma): repeal and substitute:
+Section 373(2)﻿(ma): repeal and substitute:
 
 - **(ma)** section 258A(5) (which relates to the duty of liquidators to report suspected offences):
 
@@ -206,7 +206,7 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 Section 4(1): insert after paragraph (d):
 
-- **(da)** every licensed insurer (other than a Lloyd's underwriter within the meaning of the Insurance (Prudential Supervision) Act 2010 or an insurer that is included in a class of insurers that is the subject of an exemption under section 238(1)(b) of that Act):
+- **(da)** every licensed insurer (other than a Lloyd's underwriter within the meaning of the Insurance (Prudential Supervision) Act 2010 or an insurer that is included in a class of insurers that is the subject of an exemption under section 238(1)﻿(b) of that Act):
 
 .
 
@@ -226,7 +226,7 @@ Definition of **life insurance policy** in section 2(1): repeal and substitute:
 
 .
 
-Section 3(1)(b): repeal and substitute:
+Section 3(1)﻿(b): repeal and substitute:
 
 - **(b)** an insurer that issues, or is liable under, life insurance policies:
 
@@ -260,7 +260,7 @@ Section 77: add as subsection (2):
 
 ### Insolvency (Cross-border) Act 2006 (2006 No 57)
 
-Paragraph (h)(i) of article 2 of Schedule 1: repeal and substitute:
+Paragraph (h)﻿(i) of article 2 of Schedule 1: repeal and substitute:
 
 - **(i)** a statutory manager appointed under subpart 4 of Part 4 of the Insurance (Prudential Supervision) Act 2010; or
 
@@ -319,7 +319,7 @@ Item relating to the Life Insurance Act 1908 in Part 2 of Schedule 1: repeal.
 
 ### Overseas Investment Regulations 2005 (SR 2005/220)
 
-Regulation 33(1)(k)(ii): revoke and substitute:
+Regulation 33(1)﻿(k)﻿(ii): revoke and substitute:
 
 - **(ii)** the investment is of funds held in the overseas person's—
 

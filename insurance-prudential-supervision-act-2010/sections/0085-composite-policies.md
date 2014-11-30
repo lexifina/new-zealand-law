@@ -26,6 +26,6 @@
 
   **insurance product line** means all contracts of insurance entered into by an insurer that have the same, or substantially the same, terms and conditions
 
-  **life insurance** means insurance of the kind described in section 84(1)(a) to (f)
+  **life insurance** means insurance of the kind described in section 84(1)﻿(a) to (f)
 
   **non-life insurance** means insurance that is not life insurance.

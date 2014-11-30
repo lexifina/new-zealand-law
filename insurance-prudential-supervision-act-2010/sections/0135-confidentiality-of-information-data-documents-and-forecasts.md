@@ -26,7 +26,7 @@
 
   - **(f)** the publication or disclosure of the information, data, document, or forecast is with the consent of the person to whom that material relates or of the person to whom that material is confidential.
 
-- **(3)** The Bank must not publish or disclose information, data, a document, or a forecast under subsection (2)(d) or (e) unless the Bank is satisfied that appropriate provision exists to protect the confidentiality of that material.
+- **(3)** The Bank must not publish or disclose information, data, a document, or a forecast under subsection (2)﻿(d) or (e) unless the Bank is satisfied that appropriate provision exists to protect the confidentiality of that material.
 
 - **(4)** An officer or employee of the Bank or an investigator must not publish or disclose any information, data, document, or forecast to which this section applies except for the purposes of, or in connection with, the performance or exercise of any function or power conferred by this Act or any other enactment.
 

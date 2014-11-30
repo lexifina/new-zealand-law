@@ -58,6 +58,16 @@
 
   **deed of company arrangement** has the same meaning as in section 239B of the Companies Act 1993
 
+  **derivative transaction** means—
+
+  - **(a)** a transaction that is a rate swap transaction, swap option, basis swap, forward rate transaction, interest rate option, foreign exchange transaction, cap transaction, floor transaction, collar transaction, currency swap transaction, cross-currency rate swap transaction, currency option, commodity swap, commodity option, equity or equity index swap, equity or equity index option, bond option, credit protection transaction, credit swap, credit default swap, credit default option, total return swap, credit spread transaction, forward purchase or sale of a security, or commodity or other financial instrument or interest (including an agreement or option that relates to any of these transactions); or
+
+  - **(b)** a transaction that is similar to any transaction referred to in paragraph (a) that—
+
+    - **(i)** is currently, or in the future becomes, recurrently entered into in the financial markets; and
+
+    - **(ii)** is a forward, swap, future, option, or other derivative on 1 or more rates, currencies, commodities, equity securities or other equity instruments, debt securities or other debt instruments, economic indices or measures of economic risk or value, environmental or climatic variables, or other benchmarks against which payments or deliveries are to be made
+
   **direction** means any direction given by the Bank under this Act or the regulations
 
   **director** means—
@@ -68,7 +78,7 @@
 
   **document** has the same meaning as in section 4(1) of the Evidence Act 2006
 
-  **failing to maintain a solvency margin**, in relation to an insurer, means that the insurer is failing to comply with a condition of its licence imposed under section 21(2)(b) or (c)
+  **failing to maintain a solvency margin**, in relation to an insurer, means that the insurer is failing to comply with a condition of its licence imposed under section 21(2)﻿(b) or (c)
 
   **financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
 
@@ -114,7 +124,7 @@
 
   **insurer** means a person by whom or on whose behalf the risk or part of the risk to which a contract of insurance relates is accepted
 
-  **investigator** means a person appointed under section 130(2)(b)
+  **investigator** means a person appointed under section 130(2)﻿(b)
 
   **licence**—
 
@@ -294,6 +304,7 @@
 
 ## History
 
+- Section 6(1) *derivative transaction*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 6(1) *financial statements*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *group financial statements*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

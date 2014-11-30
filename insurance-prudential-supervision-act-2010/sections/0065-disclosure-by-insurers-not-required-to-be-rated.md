@@ -1,6 +1,6 @@
 # Section 65: Disclosure by insurers not required to be rated
 
-- **(1)** A licensed insurer that does not have a current financial strength rating as a result of section 60(2)(a) must, before entering into a contract of insurance or renewing a contract of insurance with a New Zealand policyholder, disclose in writing to the policyholder—
+- **(1)** A licensed insurer that does not have a current financial strength rating as a result of section 60(2)﻿(a) must, before entering into a contract of insurance or renewing a contract of insurance with a New Zealand policyholder, disclose in writing to the policyholder—
 
   - **(a)** that the insurer is not required to have a current financial strength rating; and
 

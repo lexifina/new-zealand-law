@@ -20,11 +20,11 @@
 
 - **(2)** In the absence of proof to the contrary, a notice, document, or notification sent to a person in accordance with—
 
-  - **(a)** subsection (1)(a)(ii) must be treated as having been given or provided to the person when it would have been delivered in the ordinary course of post; and, in proving the delivery, it is sufficient to prove that the letter was properly addressed and posted:
+  - **(a)** subsection (1)﻿(a)﻿(ii) must be treated as having been given or provided to the person when it would have been delivered in the ordinary course of post; and, in proving the delivery, it is sufficient to prove that the letter was properly addressed and posted:
 
-  - **(b)** subsection (1)(a)(iii) must be treated as having been given or provided to the person on the second working day after the day on which it is sent.
+  - **(b)** subsection (1)﻿(a)﻿(iii) must be treated as having been given or provided to the person on the second working day after the day on which it is sent.
 
-- **(3)** Section 392 of the Companies Act 1993 applies for the purposes of subsection (1)(b) to (d).
+- **(3)** Section 392 of the Companies Act 1993 applies for the purposes of subsection (1)﻿(b) to (d).
 
 - **(4)** If a person is absent from New Zealand, a notice, document, or notification given to the person's agent in New Zealand in accordance with subsection (1) must be treated as having been given or provided to the person.
 

@@ -2,7 +2,7 @@
 
 - **(1)** Subsection (2) applies when the Bank is—
 
-  - **(a)** considering, for the purposes of section 19(1)(b), the ability of an applicant to carry on its business or proposed business in a prudent manner; or
+  - **(a)** considering, for the purposes of section 19(1)﻿(b), the ability of an applicant to carry on its business or proposed business in a prudent manner; or
 
   - **(b)** considering what conditions should be imposed under section 21 relating to the applicant carrying on its business or proposed business in a prudent manner; or
 

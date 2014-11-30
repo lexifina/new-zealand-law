@@ -44,6 +44,6 @@
 
 ## History
 
-- Section 232(2)(ba): inserted, on 4 September 2013, by section 13 of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 232(2)﻿(ba): inserted, on 4 September 2013, by section 13 of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
 - Section 232(8): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 232(9): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

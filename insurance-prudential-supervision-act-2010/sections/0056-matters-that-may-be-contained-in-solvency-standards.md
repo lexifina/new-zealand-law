@@ -2,7 +2,7 @@
 
 A solvency standard may prescribe 1 or more of the following matters:
 
-- **(a)** for the purposes of sections 19(1)(f) and 21(2)(b) and (c),—
+- **(a)** for the purposes of sections 19(1)﻿(f) and 21(2)﻿(b) and (c),—
 
   - **(i)** the minimum amount of capital that an insurer must hold and maintain:
 

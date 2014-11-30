@@ -4,8 +4,8 @@ The provisions of any enactment or agreement requiring any consent, licence, per
 
 - **(a)** the sale or other disposition of the whole or any part of the business undertaking of a licensed insurer under section 50(1) of the Corporations (Investigation and Management) Act 1989 (as applied by section 180):
 
-- **(b)** the sale or other disposition under section 50(2)(e) of that Act (as applied by section 180) of—
+- **(b)** the sale or other disposition under section 50(2)﻿(e) of that Act (as applied by section 180) of—
 
-  - **(i)** any of the shares of a body corporate formed and registered under section 50(2)(a) of that Act; or
+  - **(i)** any of the shares of a body corporate formed and registered under section 50(2)﻿(a) of that Act; or
 
   - **(ii)** the whole or any part of the business undertaking of that body corporate.

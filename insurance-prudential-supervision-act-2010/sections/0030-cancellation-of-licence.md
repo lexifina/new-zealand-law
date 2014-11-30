@@ -12,7 +12,7 @@
 
     - **(iv)** there has been a failure to comply with section 26, 27, or 28(2) in respect of the licensed insurer (whether the failure is by a person referred to in section 26(2) or the insurer):
 
-    - **(v)** the Bank has given a notice under section 28(3) that, if a proposed transaction takes effect or the corporate form is changed, it would no longer be satisfied of 1 or more of the matters in section 19(1)(a) to (m), and (whether before or after that notice is given) the proposed transaction takes effect or the corporate form is changed:
+    - **(v)** the Bank has given a notice under section 28(3) that, if a proposed transaction takes effect or the corporate form is changed, it would no longer be satisfied of 1 or more of the matters in section 19(1)﻿(a) to (m), and (whether before or after that notice is given) the proposed transaction takes effect or the corporate form is changed:
 
     - **(vi)** the licensed insurer has been deregistered under section 18 of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 and has not been reregistered under that Act (whether under section 22 of that Act or otherwise) within the 3-month period from the date of deregistration:
 
@@ -24,7 +24,7 @@
 
   - **(b)** the licensed insurer has no liabilities under any contracts of insurance in respect of insurance business carried on by it in New Zealand.
 
-- **(2)** The Bank must not, in the case of subsection (1)(a)(ii) to (vi), cancel a licence unless—
+- **(2)** The Bank must not, in the case of subsection (1)﻿(a)﻿(ii) to (vi), cancel a licence unless—
 
   - **(a)** the Bank sends notice of the Bank's intention to cancel the licence to the insurer; and
 
@@ -38,7 +38,7 @@
 
   - **(a)** public notice of the cancellation; and
 
-  - **(b)** in the case of a cancellation under subsection (1)(a)(i) to (vi), written notice of the cancellation to the insurer.
+  - **(b)** in the case of a cancellation under subsection (1)﻿(a)﻿(i) to (vi), written notice of the cancellation to the insurer.
 
 - **(4)** In this section, **public notice** means that the notice is published—
 

@@ -12,15 +12,15 @@
 
   - **(d)** a life insurer must not invest assets of a statutory fund, or keep assets of a statutory fund invested, in a subsidiary of the life insurer if the investment, or the retention of the investment, as the case requires, is prohibited by the regulations.
 
-- **(3)** The Bank's approval under subsection (2)(c) may be given—
+- **(3)** The Bank's approval under subsection (2)﻿(c) may be given—
 
   - **(a)** when the licence is issued to the life insurer or at any other time; and
 
   - **(b)** in relation to a particular investment or investments of a particular class.
 
-- **(4)** Nothing in subsection (2)(c) or (d) prevents a life insurer investing assets of a statutory fund, or keeping assets of a statutory fund invested, in ordinary voting shares of public issuers that are associated persons of the life insurer (whether or not they are subsidiaries) if the value of the assets of the fund so invested does not exceed a prescribed percentage of the value of all assets of the fund.
+- **(4)** Nothing in subsection (2)﻿(c) or (d) prevents a life insurer investing assets of a statutory fund, or keeping assets of a statutory fund invested, in ordinary voting shares of public issuers that are associated persons of the life insurer (whether or not they are subsidiaries) if the value of the assets of the fund so invested does not exceed a prescribed percentage of the value of all assets of the fund.
 
-- **(5)** A transaction is not ineffective merely because it involves a contravention of subsection (2)(c) or (d).
+- **(5)** A transaction is not ineffective merely because it involves a contravention of subsection (2)﻿(c) or (d).
 
 - **(6)** Nothing in this section—
 
@@ -36,6 +36,10 @@
 
 - **(8)** In this section, **public issuer** means a person who is a party to a listing agreement with, or whose securities are otherwise quoted on,—
 
-  - **(a)** a registered exchange (within the meaning of section 2(1) of the Securities Markets Act 1988); or
+  - **(a)** a licensed market (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013); or
 
-  - **(b)** a stock exchange in an overseas jurisdiction.
+  - **(b)** a securities market that is authorised to operate in an overseas jurisdiction in accordance with the laws of that jurisdiction.
+
+## History
+
+- Section 99(8): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

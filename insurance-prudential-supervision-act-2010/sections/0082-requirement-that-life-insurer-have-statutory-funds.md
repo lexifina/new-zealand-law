@@ -8,4 +8,4 @@
 
   - **(b)** relates solely to the life insurance business of the life insurer or a particular part of that business.
 
-- **(3)** This subpart does not apply to a life insurer that is included in a class of insurers that is the subject of an exemption under section 238(1)(a)(iv).
+- **(3)** This subpart does not apply to a life insurer that is included in a class of insurers that is the subject of an exemption under section 238(1)﻿(a)﻿(iv).

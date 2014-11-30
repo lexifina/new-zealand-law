@@ -32,7 +32,7 @@
 
   - **(c)** the life insurer is being liquidated or wound up when the application is made.
 
-- **(5)** Subsection (4)(b)(i) does not apply if the transferring fund is to be wound up.
+- **(5)** Subsection (4)﻿(b)﻿(i) does not apply if the transferring fund is to be wound up.
 
 - **(6)** In this section,—
 

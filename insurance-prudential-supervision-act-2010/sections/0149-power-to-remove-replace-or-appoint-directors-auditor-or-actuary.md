@@ -26,7 +26,7 @@
 
   - **(b)** give notice in writing of the exercise of that power to the licensed insurer or associated person.
 
-- **(4)** A notice given under subsection (3)(a)(ii) is sufficient compliance with section 159 of the Companies Act 1993 as long as, in the case of an appointment, the notice is accompanied by the form of consent and certificate required under section 152 of that Act.
+- **(4)** A notice given under subsection (3)﻿(a)﻿(ii) is sufficient compliance with section 159 of the Companies Act 1993 as long as, in the case of an appointment, the notice is accompanied by the form of consent and certificate required under section 152 of that Act.
 
 - **(5)** This section does not apply in respect of a director of an overseas person.
 

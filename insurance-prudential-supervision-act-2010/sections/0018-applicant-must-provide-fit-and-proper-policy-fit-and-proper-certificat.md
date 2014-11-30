@@ -14,4 +14,4 @@
 
   - **(c)** a copy of a risk management programme that complies with section 73.
 
-- **(2)** For the purposes of subsection (1)(b), the person that the insurer intends to appoint as the appointed actuary must be treated as being a relevant officer.
+- **(2)** For the purposes of subsection (1)﻿(b), the person that the insurer intends to appoint as the appointed actuary must be treated as being a relevant officer.

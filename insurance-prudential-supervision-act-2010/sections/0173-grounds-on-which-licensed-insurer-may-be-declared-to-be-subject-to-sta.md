@@ -2,7 +2,7 @@
 
 - **(1)** The Bank may make a recommendation under section 170 in respect of a licensed insurer only if it is satisfied on reasonable grounds that—
 
-  - **(a)** 1 or more of the circumstances specified in section 143(1)(a) to (f) apply and the failure of the insurer may cause significant damage to the financial system or the economy of New Zealand (or both); or
+  - **(a)** 1 or more of the circumstances specified in section 143(1)﻿(a) to (f) apply and the failure of the insurer may cause significant damage to the financial system or the economy of New Zealand (or both); or
 
   - **(b)** the insurer is, or may be, operating fraudulently or recklessly, and that it is desirable that the insurer be declared to be subject to statutory management for the purpose of—
 

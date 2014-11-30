@@ -4,15 +4,15 @@
 
   - **(a)** declaring a class or classes of transactions or matters to be transactions or matters that are not by way of insurance for the purposes of this Act:
 
-  - **(b)** declaring a public entity to be an entity to which section 8(2)(d) applies:
+  - **(b)** declaring a public entity to be an entity to which section 8(2)﻿(d) applies:
 
   - **(c)** prescribing additional requirements for a person to be entitled to be issued with a licence:
 
   - **(d)** prescribing countries, states, or territories as jurisdictions for the purposes of sections 19(4), 38(3), and 119(3):
 
-  - **(e)** prescribing additional matters for the purposes of section 20(2)(g):
+  - **(e)** prescribing additional matters for the purposes of section 20(2)﻿(g):
 
-  - **(f)** prescribing conditions or matters that conditions may relate to for the purposes of section 21(2)(h) or 49(3)(d):
+  - **(f)** prescribing conditions or matters that conditions may relate to for the purposes of section 21(2)﻿(h) or 49(3)﻿(d):
 
   - **(g)** prescribing for the purposes of sections 34(4) and 202(2) requirements that fit and proper policies must comply with, including requirements relating to—
 
@@ -48,7 +48,7 @@
 
   - **(q)** prescribing restrictions and requirements for the purposes of section 98:
 
-  - **(r)** prescribing circumstances for the purposes of section 99(2)(c), prohibiting investments, or the retention of investments, for the purposes of section 99(2)(d), and prescribing a percentage for the purposes of section 99(4):
+  - **(r)** prescribing circumstances for the purposes of section 99(2)﻿(c), prohibiting investments, or the retention of investments, for the purposes of section 99(2)﻿(d), and prescribing a percentage for the purposes of section 99(4):
 
   - **(s)** prescribing matters for the purposes of sections 112 to 115, including prescribing—
 
@@ -82,13 +82,13 @@
 
 - **(2)** Regulations made under this section or any other provision of this Act may prescribe different matters in respect of different classes of persons.
 
-- **(3)** Regulations made under subsection (1)(w) may provide that, subject to the conditions that are specified in the regulations, during a specified transitional period,—
+- **(3)** Regulations made under subsection (1)﻿(w) may provide that, subject to the conditions that are specified in the regulations, during a specified transitional period,—
 
   - **(a)** specified provisions of this Act (including definitions) do not apply:
 
   - **(b)** specified provisions repealed or amended or revoked by this Act continue to apply.
 
-- **(4)** All regulations made under subsection (1)(w) that are still in force on the day that is 3 years after the commencement of this section expire on the close of that day.
+- **(4)** All regulations made under subsection (1)﻿(w) that are still in force on the day that is 3 years after the commencement of this section expire on the close of that day.
 
 - **(5)** The Bank may refuse to perform a function or exercise a power until a prescribed fee is paid.
 
@@ -98,5 +98,5 @@
 
 ## History
 
-- Section 237(1)(j): amended, on 4 September 2013, by section 14(1) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
-- Section 237(1)(v): amended, on 4 September 2013, by section 14(2) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 237(1)﻿(j): amended, on 4 September 2013, by section 14(1) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).
+- Section 237(1)﻿(v): amended, on 4 September 2013, by section 14(2) of the Insurance (Prudential Supervision) Amendment Act 2013 (2013 No 61).

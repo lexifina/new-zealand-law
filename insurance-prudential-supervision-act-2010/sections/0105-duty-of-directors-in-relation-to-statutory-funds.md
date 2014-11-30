@@ -22,7 +22,7 @@
 
   - **(b)** with the written approval of the Bank, by the policyholder of a life policy referable to the statutory fund involved.
 
-- **(8)** An approval under subsection (7)(b) may be given subject to conditions relating to the persons, or the number of persons, who may join in the action as plaintiffs.
+- **(8)** An approval under subsection (7)﻿(b) may be given subject to conditions relating to the persons, or the number of persons, who may join in the action as plaintiffs.
 
 - **(9)** A person cannot be ordered to pay an amount under this section and under section 107 in respect of the same act or omission of a life insurer.
 

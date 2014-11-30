@@ -26,19 +26,19 @@
 
   - **(c)** if, after the application of assets according to paragraphs (a) and (b), any assets of the primary fund remain, those assets are to be applied in the manner that the High Court directs.
 
-- **(5)** If, for the purposes of subsection (4)(a), the assets are insufficient to discharge all of the policy liabilities of the life insurer referable to the primary fund, the assets are to be applied in discharge of those policy liabilities in the manner that the High Court directs.
+- **(5)** If, for the purposes of subsection (4)﻿(a), the assets are insufficient to discharge all of the policy liabilities of the life insurer referable to the primary fund, the assets are to be applied in discharge of those policy liabilities in the manner that the High Court directs.
 
-- **(6)** If, for the purposes of subsection (4)(b), the assets are insufficient to discharge all of the other liabilities that are referable to the business of the primary fund, the assets are to be applied in discharge of those liabilities in the manner that the High Court directs.
+- **(6)** If, for the purposes of subsection (4)﻿(b), the assets are insufficient to discharge all of the other liabilities that are referable to the business of the primary fund, the assets are to be applied in discharge of those liabilities in the manner that the High Court directs.
 
-- **(7)** Directions given for the purpose of subsection (4)(c), (5), or (6) are to be the directions that the High Court considers equitable, having regard to,—
+- **(7)** Directions given for the purpose of subsection (4)﻿(c), (5), or (6) are to be the directions that the High Court considers equitable, having regard to,—
 
-  - **(a)** in the case of subsection (4)(c),—
+  - **(a)** in the case of subsection (4)﻿(c),—
 
     - **(i)** the interests of the policyholders of life policies referable to the primary fund; and
 
     - **(ii)** the interests of the policyholders of life policies referable to statutory funds of the life insurer other than the primary fund; and
 
-    - **(iii)** the interests of creditors of the life insurer whose debts have not been discharged by the application of assets according to subsection (4)(b); and
+    - **(iii)** the interests of creditors of the life insurer whose debts have not been discharged by the application of assets according to subsection (4)﻿(b); and
 
     - **(iv)** the interests of shareholders or members of the life insurer:
 
@@ -46,7 +46,7 @@
 
   - **(c)** in the case of subsection (6), the interests of creditors in respect of the other liabilities that are referable to the business of the primary fund.
 
-- **(8)** The reference in subsection (7)(a)(iii) to creditors of a life insurer is not limited to creditors to whom amounts are due in relation to the business of a statutory fund, but includes all creditors of a life insurer, whatever the nature of the liabilities involved.
+- **(8)** The reference in subsection (7)﻿(a)﻿(iii) to creditors of a life insurer is not limited to creditors to whom amounts are due in relation to the business of a statutory fund, but includes all creditors of a life insurer, whatever the nature of the liabilities involved.
 
 - **(9)** If a liability of the life insurer is referable to 2 or more statutory funds or is referable in part to a statutory fund but is also related to business, other than life insurance business, carried on by the insurer, the liquidator may apportion the liability so as to determine the part of the liability that is to be borne by each of the statutory funds or by the statutory fund, as the case may be.
 
