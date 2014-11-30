@@ -2,7 +2,7 @@
 
 - **(1)** All property belonging to a credit union shall vest in the trustees for the time being of the credit union for the use and benefit of its members, and of all persons claiming through the members according to the rules of the credit union.
 
-- **(1A)** However, regardless of the rules of a credit union, if a trustee has been appointed in respect of a security under section 33(2)(a) of the Securities Act 1978, then that trustee may exercise any rights it has under that Act in respect of the property of the credit union.
+- **(1A)** However, regardless of the rules of a credit union, if a supervisor has been appointed in respect of a debt security for the purposes of subpart 1 of Part 4 of the Financial Markets Conduct Act 2013, then that supervisor may exercise any rights it has under that Act in respect of the property of the credit union.
 
 - **(2)** Upon the death, resignation, or removal of a trustee of a credit union the property vested in that trustee shall, without conveyance, transfer, or assignment, vest (subject to the same trusts) in the succeeding trustees of that credit union, either solely or together with any surviving or continuing trustees, and until the appointment of succeeding trustees pursuant to section 28(2) (as applied by section 104), in the surviving or continuing trustees only, or in the executors or administrators of the last surviving or continuing trustee.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 112(1A): inserted, on 15 April 2004, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+- Section 112(1A): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

@@ -12,12 +12,9 @@
 
 - **(4)** In the event of a credit union incurring losses that exceed its retained earnings and reserves, the value of the credit union securities must be written down accordingly.
 
-- **(5)** To avoid doubt,—
-
-  - **(a)** an offer of securities under subsection (1) is an offer to the public and subject to the provisions of the Securities Act 1978:
-
-  - **(b)** credit union securities do not include shares under section 107.
+- **(5)** To avoid doubt, credit union securities do not include shares under section 107.
 
 ## History
 
 - Section 107A: inserted, on 31 August 2012, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 107A(5): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

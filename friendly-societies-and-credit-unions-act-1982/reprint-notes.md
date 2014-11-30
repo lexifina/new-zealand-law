@@ -23,6 +23,8 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): se
 
 Companies Amendment Act 2013 (2013 No 111): section 14
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Friendly Societies and Credit Unions Amendment Act 2012
 
 Criminal Procedure Act 2011 (2011 No 81): section 413

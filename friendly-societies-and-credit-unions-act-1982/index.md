@@ -182,7 +182,7 @@
 - [Section 107A: Credit union may offer credit union securities](sections/0107a-credit-union-may-offer-credit-union-securities.md)
 - [Section 108: General prohibition on taking deposits](sections/0108-general-prohibition-on-taking-deposits.md) *(repealed)*
 - [Section 109: Power of credit union to borrow money](sections/0109-power-of-credit-union-to-borrow-money.md)
-- [Section 109A: Power of credit union to appoint trustee for debt securities](sections/0109a-power-of-credit-union-to-appoint-trustee-for-debt-securities.md)
+- [Section 109A: Power of credit union to appoint supervisor for debt securities](sections/0109a-power-of-credit-union-to-appoint-supervisor-for-debt-securities.md)
 - [Section 110: Credit union may make loans to members](sections/0110-credit-union-may-make-loans-to-members.md)
 - [Section 111: Minister may fix maximum amount of loans to members](sections/0111-minister-may-fix-maximum-amount-of-loans-to-members.md) *(repealed)*
 - [Section 112: Credit union property to vest in trustees](sections/0112-credit-union-property-to-vest-in-trustees.md)

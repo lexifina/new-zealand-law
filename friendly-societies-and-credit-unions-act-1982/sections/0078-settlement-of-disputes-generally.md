@@ -8,9 +8,9 @@
 
 - **(2)** Subject to this Act, every dispute between—
 
-  - **(a)** a member , or person claiming through a member (unless that member or person is a trustee appointed under section 33(2)(a) of the Securities Act 1978) or under the rules of a registered society or branch, and the society or branch or an officer thereof; or
+  - **(a)** a member, or a person claiming through a member (unless that member or person is a supervisor appointed for the purposes of subpart 1 of Part 4 of the Financial Markets Conduct Act 2013) or under the rules of a registered society or branch, and the society or branch or an officer of the society or branch; or
 
-  - **(b)** any person aggrieved who has ceased to be a member of a registered society or branch, or any person claiming through such person aggrieved (unless that person aggrieved or other person claiming through that person is a trustee appointed under section 33(2)(a) of the Securities Act 1978), and the society or branch or an officer thereof; or
+  - **(b)** any person aggrieved who has ceased to be a member of a registered society or branch, or any person claiming through such person aggrieved (unless that person aggrieved or other person claiming through that person is a supervisor appointed for the purposes of subpart 1 of Part 4 of the Financial Markets Conduct Act 2013), and the society or branch or an officer of the society or branch; or
 
   - **(c)** any registered branch of any society or branch and the society or branch of which it is a branch; or
 
@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 78(2)(a): amended, on 15 April 2004, by section 3(1) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
-- Section 78(2)(b): amended, on 15 April 2004, by section 3(2) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+- Section 78(2)(a): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 78(2)(b): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
