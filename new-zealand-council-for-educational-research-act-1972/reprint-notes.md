@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 125
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 12
 
 New Zealand Council for Educational Research Amendment Act 2001
