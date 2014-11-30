@@ -14,7 +14,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** salary, wages, and other payments, whether in the form of bonuses or otherwise, in return for services; and
 
-- **(b)** benefits and other emoluments (whether in money or not) in return for services.
+- **(b)** benefits and other emoluments (whether in money or not) in return for services
+
+**retirement scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013.
 
 ## History
 
@@ -26,3 +28,4 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *junior dental officer*: repealed, on 1 April 1988, by section 2(1) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
 - Section 2 *remuneration*: replaced, on 1 April 1988, by section 2(2) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
 - Section 2 *resident medical officer*: repealed, on 1 April 1988, by section 2(1) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
+- Section 2 *retirement scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
