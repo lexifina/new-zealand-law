@@ -23,6 +23,8 @@ Companies Amendment Act 2013 (2013 No 111): section 14
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Electoral (Administration) Amendment Act 2011 (2011 No 57): section 56
@@ -39,7 +41,7 @@ Local Government Act 2002 (2002 No 84): sections 262, 266, 267(a)
 
 Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
 
-Public Audit Act 2001 (2001 No 10): sections 52, 53, 54(1)(a)
+Public Audit Act 2001 (2001 No 10): sections 52, 53, 54(1)﻿(a)
 
 Financial Reporting Amendment Act 1997 (1997 No 17): section 6
 
@@ -63,6 +65,6 @@ Gas Act 1992 (1992 No 124): section 58(2)
 
 Energy Companies Amendment Act 1992
 
-Energy Companies Act 1992 (1992 No 56): section 79(1)(e)
+Energy Companies Act 1992 (1992 No 56): section 79(1)﻿(e)
 
 Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46): section 137(1)

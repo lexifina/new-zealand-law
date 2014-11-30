@@ -18,7 +18,7 @@
 
 - **(2)** In respect of the matters required by subsection (1) to be specified in an Order in Council made in relation to a Board and its successor company, the Order in Council shall give effect to the provisions of the establishment plan approved in respect of that Board.
 
-- **(3)** On the date specified in the Order in Council pursuant to subsection (1)(c), the company shall—
+- **(3)** On the date specified in the Order in Council pursuant to subsection (1)﻿(c), the company shall—
 
   - **(a)** issue to such persons as are specified in the order in that behalf, and as fully paid up, equity securities of such kind, number and terms, and of such nominal value or for such consideration, as the case may be, as are specified in the order:
 
@@ -28,7 +28,7 @@
 
 ## History
 
-- Section 48(1)(a)(i): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 48(1)(a)(i): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 48(3)(a): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 48(1)﻿(a)﻿(i): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 48(1)﻿(a)﻿(i): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 48(3)﻿(a): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 48(4): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

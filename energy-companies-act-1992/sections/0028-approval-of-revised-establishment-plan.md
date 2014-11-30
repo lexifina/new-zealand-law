@@ -10,4 +10,4 @@
 
     - **(ii)** approve the plan (as amended) by notice in writing to the establishing authority, which notice shall be accompanied by a copy of the plan as approved.
 
-- **(2)** Before making any amendments to an establishment plan under subsection (1)(b), the Minister shall advise the establishing authority of the Minister's intention to do so, and shall give the establishing authority a reasonable opportunity to make submissions on the matter.
+- **(2)** Before making any amendments to an establishment plan under subsection (1)﻿(b), the Minister shall advise the establishing authority of the Minister's intention to do so, and shall give the establishing authority a reasonable opportunity to make submissions on the matter.

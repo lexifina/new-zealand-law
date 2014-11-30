@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 92: repealed, on 26 October 1993, by section 79(1)(e).
+- Section 92: repealed, on 26 October 1993, by section 79(1)﻿(e).

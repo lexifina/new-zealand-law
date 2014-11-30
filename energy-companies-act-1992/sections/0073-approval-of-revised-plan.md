@@ -10,4 +10,4 @@
 
     - **(ii)** approve the plan (as amended) by notice in writing to the Authority, which notice shall be accompanied by a copy of the plan as approved.
 
-- **(2)** Before making any amendments to the plan under subsection (1)(b), the Minister shall advise the Authority of the Minister's intention to do so, and shall give the Authority a reasonable opportunity to make submissions on the matter.
+- **(2)** Before making any amendments to the plan under subsection (1)﻿(b), the Minister shall advise the Authority of the Minister's intention to do so, and shall give the Authority a reasonable opportunity to make submissions on the matter.

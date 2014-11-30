@@ -14,13 +14,13 @@
 
   - **(b)** the Auckland Electric Power Board constituted under the Auckland Electric Power Board Act 1978:
 
-  - **(c)** the Rotorua Area Electricity Authority (which was constituted by an Order in Council made on 9 August 1971 and published in the *Gazette* on 12 August 1971 at page 1586 and which was continued as a body corporate by section 726(3)(b) of the Local Government Act 1974)
+  - **(c)** the Rotorua Area Electricity Authority (which was constituted by an Order in Council made on 9 August 1971 and published in the *Gazette* on 12 August 1971 at page 1586 and which was continued as a body corporate by section 726(3)﻿(b) of the Local Government Act 1974)
 
   **Board's successor company**, in relation to a Board, means the energy company to which the undertaking of the Board is to be, or has been, transferred in accordance with section 47
 
   **constituent local authority**, in relation to a Board, means a local authority the whole or any part of whose district is situated within the district of that Board
 
-  **debt security** has the same meaning as in section 2(1) of the Securities Act 1978
+  **debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
   **directorate**, in relation to an energy company, means the board of directors of that energy company
 
@@ -46,7 +46,7 @@
 
   - **(c)** the undertaking of a Board
 
-  **equity security** has the same meaning as in section 2(1) of the Securities Act 1978
+  **equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
   **establishing authority** means—
 
@@ -148,6 +148,8 @@
 
 ## History
 
+- Section 2(1) *debt security*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) *equity security*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) *financial statements*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) *gas*: amended, on 1 April 1993, by section 58(2) of the Gas Act 1992 (1992 No 124).
 - Section 2(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

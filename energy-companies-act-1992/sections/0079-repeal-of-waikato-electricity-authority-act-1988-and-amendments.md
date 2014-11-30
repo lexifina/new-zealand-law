@@ -8,7 +8,7 @@
 
   - **(c)** the Waikato Electricity Authority Amendment Act 1990:
 
-  - **(d)** section 7(2)(b) of the Local Government Official Information and Meetings Amendment Act 1991:
+  - **(d)** section 7(2)﻿(b) of the Local Government Official Information and Meetings Amendment Act 1991:
 
   - **(e)** section 92.
 

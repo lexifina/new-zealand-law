@@ -4,7 +4,7 @@
 
 - **(2)** For the purposes of section IA 5 of the Income Tax Act 2007, the person or persons on whom voting interests or, in any case where a market value circumstance exists, market value interests in a Board's successor company are conferred—
 
-  - **(a)** by reason of the vesting in that person or those persons, by virtue of section 47(1)(b), of shares in that company; or
+  - **(a)** by reason of the vesting in that person or those persons, by virtue of section 47(1)﻿(b), of shares in that company; or
 
   - **(b)** by reason of the issue to that person or those persons, pursuant to section 48(3), of equity securities in that company—
 
@@ -12,7 +12,7 @@
 
 - **(3)** Neither—
 
-  - **(a)** the vesting of shares by virtue of section 47(1)(b); nor
+  - **(a)** the vesting of shares by virtue of section 47(1)﻿(b); nor
 
   - **(b)** the issue of equity securities or debt securities pursuant to section 48(3)—
 

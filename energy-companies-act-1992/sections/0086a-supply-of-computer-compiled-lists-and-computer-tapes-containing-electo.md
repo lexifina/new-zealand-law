@@ -34,10 +34,10 @@
 
 - Section 86A: inserted, on 28 September 1993, by section 4 of the Energy Companies Amendment Act 1993 (1993 No 142).
 - Section 86A(1): amended, on 1 July 2012, by section 56(2) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 86A(3): amended, on 1 July 2012, by section 56(3)(a) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 86A(3): amended, on 1 July 2012, by section 56(3)(b) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 86A(3)(a): amended, on 1 July 2012, by section 56(3)(c) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 86A(3)(b): amended, on 1 July 2012, by section 56(3)(c) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 86A(3)(c): amended, on 1 July 2012, by section 56(3)(c) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 86A(3): amended, on 1 July 2012, by section 56(3)﻿(a) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 86A(3): amended, on 1 July 2012, by section 56(3)﻿(b) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 86A(3)﻿(a): amended, on 1 July 2012, by section 56(3)﻿(c) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 86A(3)﻿(b): amended, on 1 July 2012, by section 56(3)﻿(c) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 86A(3)﻿(c): amended, on 1 July 2012, by section 56(3)﻿(c) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 86A(3A): inserted, on 1 July 2012, by section 56(4) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 86A(4): amended, on 1 July 2012, by section 56(5) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).

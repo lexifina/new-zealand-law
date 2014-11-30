@@ -10,7 +10,7 @@
 
     shall, by virtue of this section, vest in such person or persons as are specified in the order, which for that purpose shall give effect to the provisions of the plan approved pursuant to section 72 or section 73; and
 
-  - **(b)** the undertaking of the Waikato Electricity Authority (other than the shares referred to in paragraph (a)(i), and the money and debt securities referred to in paragraph (a)(ii)) shall, by virtue of this section, vest in WEL Energy Group Limited.
+  - **(b)** the undertaking of the Waikato Electricity Authority (other than the shares referred to in paragraph (a)﻿(i), and the money and debt securities referred to in paragraph (a)﻿(ii)) shall, by virtue of this section, vest in WEL Energy Group Limited.
 
 - **(2)** On the date appointed under subsection (1) in relation to the Waikato Electricity Authority,—
 
@@ -22,9 +22,9 @@
 
 - **(4)** Neither—
 
-  - **(a)** the vesting of shares by virtue of paragraph (a)(i) of subsection (1); nor
+  - **(a)** the vesting of shares by virtue of paragraph (a)﻿(i) of subsection (1); nor
 
-  - **(b)** the vesting of money and debt securities by virtue of paragraph (a)(ii) of that subsection—
+  - **(b)** the vesting of money and debt securities by virtue of paragraph (a)﻿(ii) of that subsection—
 
   shall constitute a dutiable gift for the purposes of the Estate and Gift Duties Act 1968.
 

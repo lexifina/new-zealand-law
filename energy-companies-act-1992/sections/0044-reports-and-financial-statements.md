@@ -16,7 +16,7 @@
 
     - **(ii)** the performance targets and other measures by which performance has been judged in relation to the objectives.
 
-- **(4)** Every report under subsection (3)(a) shall—
+- **(4)** Every report under subsection (3)﻿(a) shall—
 
   - **(a)** contain such information as is necessary to enable an informed assessment of the operations of the energy company and its subsidiaries (if any), including a comparison of the performance of the energy company and its subsidiaries (if any) with any relevant statement of corporate intent; and
 
@@ -29,5 +29,5 @@
 ## History
 
 - Section 44 heading: amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 44(3)(b): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 44(3)﻿(b): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 44(5): repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

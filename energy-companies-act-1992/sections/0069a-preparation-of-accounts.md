@@ -14,4 +14,4 @@
 
 - Section 69A: inserted, on 28 September 1993, by section 2 of the Energy Companies Amendment Act 1993 (1993 No 142).
 - Section 69A(2): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
-- Section 69A(2): amended, on 1 July 2001, pursuant to section 54(1)(a) of the Public Audit Act 2001 (2001 No 10).
+- Section 69A(2): amended, on 1 July 2001, pursuant to section 54(1)﻿(a) of the Public Audit Act 2001 (2001 No 10).
