@@ -2,7 +2,7 @@
 
 Before contributing to any superannuation scheme established or arranged in respect of one or more of the members of the Defence Force pursuant to section 73B, the Chief of Defence Force shall ensure—
 
-- **(a)** that the scheme is registered under the Superannuation Schemes Act 1989; and
+- **(a)**
 
 - **(b)** that the scheme provides that the sum of all benefits (including any lump sum payments, annuities, and other benefits) payable from the scheme in respect of any member of the scheme will not exceed the sum of—
 
@@ -27,3 +27,4 @@ Before contributing to any superannuation scheme established or arranged in resp
 ## History
 
 - Section 73C: inserted, on 1 July 1992, by section 2 of the Defence Amendment Act 1992 (1992 No 62).
+- Section 73C(a): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
