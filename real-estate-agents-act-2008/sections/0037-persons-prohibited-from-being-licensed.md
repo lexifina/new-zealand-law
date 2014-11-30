@@ -18,7 +18,7 @@
 
   - **(f)** a person who is an officer of a licensee company, a chief executive officer of a licensee company, or a branch manager and who has been disqualified from holding a licence or whose licence has been suspended under the Real Estate Agents Act 1976:
 
-  - **(g)** a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated body under the Companies Act 1993, the Securities Markets Act 1988, or the Takeovers Act 1993:
+  - **(g)** a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated body under the Companies Act 1993, the Financial Markets Conduct Act 2013, or the Takeovers Act 1993:
 
   - **(h)** a company, or other corporate entity or partnership, where a person concerned in its management is disqualified from being licensed in his or her own right under paragraph (a):
 
@@ -30,3 +30,4 @@
 
 - Section 37(1)(b): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 37(1)(d): replaced, on 12 December 2012, by section 4 of the Real Estate Agents Amendment Act 2012 (2012 No 112).
+- Section 37(1)(g): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

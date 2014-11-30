@@ -19,15 +19,17 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Fair Trading Amendment Act 2013 (2013 No 143): section 41(2)
-
 Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): section 23
 
 Auctioneers Act 2013 (2013 No 148): section 28(3)
 
+Fair Trading Amendment Act 2013 (2013 No 143): section 41(2)
+
 Real Estate Agents Amendment Act 2013
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
+
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 

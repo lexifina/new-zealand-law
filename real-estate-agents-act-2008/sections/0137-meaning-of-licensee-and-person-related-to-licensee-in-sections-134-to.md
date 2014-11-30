@@ -20,8 +20,9 @@
 
   - **(h)** a grandparent, parent, uncle, or aunt of the licensee or of any person referred to in paragraph (d) or (e):
 
-  - **(i)** an entity that has an interest in the licensee or an entity (not being an entity listed on the New Zealand Stock Exchange) in which the licensee has an interest.
+  - **(i)** an entity that has an interest in the licensee or an entity in which the licensee has an interest (except where either interest is in quoted financial products within the meaning given for those terms in section 6(1) of the Financial Markets Conduct Act 2013).
 
 ## History
 
 - Section 137(2)(h): replaced, on 12 December 2012, by section 7 of the Real Estate Agents Amendment Act 2012 (2012 No 112).
+- Section 137(2)(i): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
