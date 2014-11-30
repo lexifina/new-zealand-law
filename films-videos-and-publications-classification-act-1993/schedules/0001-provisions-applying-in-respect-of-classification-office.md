@@ -32,7 +32,7 @@ For the purposes of section 16, the Chief Censor shall, from time to time, desig
 
 ## 5: Superannuation or retiring allowances
 
-- **(1)** For the purpose of providing superannuation or retiring allowances for the Chief Censor or the Deputy Chief Censor, the Classification Office may, out of the funds of the Classification Office, make payments to or subsidise any superannuation scheme that is registered under the Superannuation Schemes Act 1989.
+- **(1)** For the purpose of providing superannuation or retiring allowances for the Chief Censor or the Deputy Chief Censor, the Classification Office may, out of the funds of the Classification Office, make payments to or subsidise any retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013).
 
 - **(2)** Notwithstanding anything in this Act, any person who, immediately before being appointed as the Chief Censor or the Deputy Chief Censor or, as the case may be, becoming an employee of the Classification Office, is a contributor to the Government Superannuation Fund under Part 2 or Part 2A of the Government Superannuation Fund Act 1956 shall be deemed to be, for the purposes of the Government Superannuation Fund Act 1956, employed in the Government service so long as that person continues to hold office as the Chief Censor or the Deputy Chief Censor or, as the case may be, to be an employee of the Classification Office; and that Act shall apply to that person in all respects as if that person's service as the Chief Censor or the Deputy Chief Censor or, as the case may be, as such an employee were Government service.
 
@@ -41,6 +41,8 @@ For the purposes of section 16, the Chief Censor shall, from time to time, desig
 - **(4)** For the purpose of applying the Government Superannuation Fund Act 1956, in accordance with subclause (2), to a person who holds office as the Chief Censor or the Deputy Chief Censor or, as the case may be, is in the service of the Classification Office as an employee and (in any such case) is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to any such person, means the Classification Office.
 
 > Schedule 1 clause 5(1): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+
+> Schedule 1 clause 5(1): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 6: Application of certain Acts
 

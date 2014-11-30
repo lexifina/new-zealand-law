@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): section 123
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
 
 Films, Videos, and Publications Classification Amendment Act 2012
