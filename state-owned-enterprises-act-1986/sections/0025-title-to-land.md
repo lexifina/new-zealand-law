@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 25(1)(a): amended, on 31 July 1989, by section 2(1) of the State-Owned Enterprises Amendment Act (No 2) 1989 (1989 No 57).
+- Section 25(1)﻿(a): amended, on 31 July 1989, by section 2(1) of the State-Owned Enterprises Amendment Act (No 2) 1989 (1989 No 57).
 - Section 25(1A): inserted, on 31 July 1989, by section 2(2) of the State-Owned Enterprises Amendment Act (No 2) 1989 (1989 No 57).
 - Section 25(3): substituted, on 31 July 1989, by section 2(3) of the State-Owned Enterprises Amendment Act (No 2) 1989 (1989 No 57).

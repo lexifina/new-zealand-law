@@ -108,7 +108,7 @@ The Land Act 1948 shall have effect in respect of any land transferred to the La
 
 - **(f)** sections 122 to 124, 124A, 125, 126, 127, 131, 132, 132A, and 133 to 151:
 
-- **(g)** sections 153 to 158, 160, 164A, 164B, 170, 170A, 170B, 171, 174, and 183.”
+- **(g)** sections 153 to 158, 160, 164A, 164B, 170, 170A, 170B, 171, 174, and 183.
 
 ### Part 4: Post Office Act 1959
 
@@ -140,7 +140,7 @@ Section 11(2) of the Post Office Act 1959 shall have effect as if, after the wor
 
 ## 23
 
-Sections 12 to 15, 20, 40, 42, 46, 70, 74(1), 74(3), 75, 76, and 77(2) of the Post Office Act 1959 shall have effect as if every reference therein to the Post Office, Postmaster-General, or Director-General were a reference to New Zealand Post Limited.”
+Sections 12 to 15, 20, 40, 42, 46, 70, 74(1), 74(3), 75, 76, and 77(2) of the Post Office Act 1959 shall have effect as if every reference therein to the Post Office, Postmaster-General, or Director-General were a reference to New Zealand Post Limited.
 
 ## 24
 
@@ -236,7 +236,7 @@ Section 182 of the Post Office Act 1959 shall have effect—
 
 - **(b)** as if, for the words shall from time to time, without further appropriation than this section, pay out of the Post Office Account in subsection (2), there were substituted the words , New Zealand Post Limited, Telecom Corporation of New Zealand Limited, and Post Office Bank Limited shall pay:
 
-- **(c)** as if the words in accordance with regulations under this Act in subsection (3)(b) were omitted.
+- **(c)** as if the words in accordance with regulations under this Act in subsection (3)﻿(b) were omitted.
 
 ## 42
 

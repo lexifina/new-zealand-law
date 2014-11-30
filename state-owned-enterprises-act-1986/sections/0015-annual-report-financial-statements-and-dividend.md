@@ -8,7 +8,7 @@
 
   - **(c)** the auditor's report on those financial statements.
 
-- **(2)** Every report under subsection (1)(a) shall—
+- **(2)** Every report under subsection (1)﻿(a) shall—
 
   - **(a)** contain such information as is necessary to enable an informed assessment of the operations of the State enterprise and its subsidiaries, including a comparison of the performance of the State enterprise and subsidiaries with the relevant statement of corporate intent; and
 
@@ -17,4 +17,4 @@
 ## History
 
 - Section 15 heading: amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 15(1)(b): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 15(1)﻿(b): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

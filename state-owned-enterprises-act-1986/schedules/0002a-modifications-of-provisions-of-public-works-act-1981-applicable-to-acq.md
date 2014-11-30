@@ -6,7 +6,7 @@
 
 For the purposes of section 27C, the following provisions of Part 2 of the Public Works Act 1981 and of Schedule 3 of that Act shall not apply, namely:
 
-- **(a)** section 23(1)(b)(iv):
+- **(a)** section 23(1)﻿(b)﻿(iv):
 
 - **(b)** section 23(3):
 
@@ -16,7 +16,7 @@ For the purposes of section 27C, the following provisions of Part 2 of the Publi
 
 ## 2
 
-For the purposes of section 27C, section 23(1)(b) of the Public Works Act 1981 shall have effect as if, for subparagraphs (ii) and (iii), there were substituted the following subparagraph:
+For the purposes of section 27C, section 23(1)﻿(b) of the Public Works Act 1981 shall have effect as if, for subparagraphs (ii) and (iii), there were substituted the following subparagraph:
 
 - **(ii)** a statement that the land is to be resumed under section 27C of the State-Owned Enterprises Act 1986 pursuant to a recommendation of the Waitangi Tribunal; and
 
@@ -26,7 +26,7 @@ For the purposes of section 27C, section 23(1)(b) of the Public Works Act 1981 s
 
 For the purposes of section 27C, section 26 of the Public Works Act 1981 shall have effect as if, for subsection (1), there were substituted the following subsection:
 
-- **(1)** After the expiration of the period of 20 working days specified in the notice served under section 23(1)(c), the land intended to be taken shall be taken in the following manner:
+- **(1)** After the expiration of the period of 20 working days specified in the notice served under section 23(1)﻿(c), the land intended to be taken shall be taken in the following manner:
 
   - **(a)** subject to the provisions of section 32—
 

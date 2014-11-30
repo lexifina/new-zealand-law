@@ -12,7 +12,7 @@
 
   - **(c)** all livestock, products from livestock, and crops:
 
-  - **(d)** all securities within the meaning of the Securities Act 1978:
+  - **(d)** all financial products within the meaning of the Financial Markets Conduct Act 2013:
 
   - **(e)** all rights of any kind, including rights under Acts, deeds, agreements, or licences, and any kind of consent granted under the Resource Management Act 1991, and all applications for and objections against applications for such rights:
 
@@ -26,7 +26,7 @@
 
   - **(a)** liabilities and obligations under any Act or agreement; and
 
-  - **(b)** deposits and other debt securities within the meaning of the Securities Act 1978; and
+  - **(b)** deposits and other debt securities within the meaning of the Financial Markets Conduct Act 2013; and
 
   - **(c)** contingent liabilities
 
@@ -55,5 +55,7 @@
 ## History
 
 - Section 29(1): amended, on 10 April 1992, by section 10(1) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 29(1) *assets* paragraph (d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 29(1) *assets* paragraph (e): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 29(1) *liabilities* paragraph (b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 29(1) *transfer* paragraph (b): amended, on 10 April 1992, by section 10(2) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).

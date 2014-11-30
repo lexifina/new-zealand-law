@@ -23,6 +23,8 @@ Companies Amendment Act 2013 (2013 No 111): section 14
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+
 State-Owned Enterprises (Genesis Energy Limited) Order 2013 (SR 2013/435): clause 3
 
 Legislation Act 2012 (2012 No 119): section 77(3)
@@ -46,8 +48,6 @@ State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87): clause 3
 Television New Zealand Act 2003 (2003 No 1): section 30
 
 Local Government Act 2002 (2002 No 84): section 262
-
-Securities Markets Amendment Act 2002 (2002 No 44): section 30
 
 Public Audit Act 2001 (2001 No 10): section 53
 

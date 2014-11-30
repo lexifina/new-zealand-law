@@ -64,7 +64,7 @@ Transpower New Zealand Limited
 
 > Schedule 2 KiwiRail Holdings Limited: inserted, on 31 December 2012, by clause 3 of the State-Owned Enterprises (KiwiRail Holdings Limited) Order 2012 (SR 2012/346).
 
-> Schedule 2 Kordia Group Limited: inserted, on 22 March 2007, by clause 5(3)(b) of the State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
+> Schedule 2 Kordia Group Limited: inserted, on 22 March 2007, by clause 5(3)﻿(b) of the State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
 
 > Schedule 2 Land Corporation Limited: repealed, on 12 April 2001, by clause 3 of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 
@@ -108,7 +108,7 @@ Transpower New Zealand Limited
 
 > Schedule 2 Trans Power New Zealand Limited: repealed, on 21 November 1997, by clause 2 of the State-Owned Enterprises (Transpower New Zealand Limited) Order 1997 (SR 1997/299).
 
-> Schedule 2 Transmission Holdings Limited: repealed, on 22 March 2007, by clause 5(3)(a) of the State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
+> Schedule 2 Transmission Holdings Limited: repealed, on 22 March 2007, by clause 5(3)﻿(a) of the State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
 
 > Schedule 2 Transpower New Zealand Limited: inserted, on 21 November 1997, by clause 2 of the State-Owned Enterprises (Transpower New Zealand Limited) Order 1997 (SR 1997/299).
 

@@ -86,12 +86,12 @@
 
 - **(9B)**
 
-- **(10)** Notwithstanding any other provision of this Act, where prior to the date on which this Act comes into force any Maori land was leased to the Crown under a lease administered by the Minister of Forests, the shareholding Ministers shall not, except with the consent of the lessor or where the lease so permits, transfer that leasehold interest to a State enterprise, but the shareholding Ministers may enter into an agreement with a State enterprise pursuant to subsection (1)(b) to manage, on behalf of the Crown, its rights under that lease.
+- **(10)** Notwithstanding any other provision of this Act, where prior to the date on which this Act comes into force any Maori land was leased to the Crown under a lease administered by the Minister of Forests, the shareholding Ministers shall not, except with the consent of the lessor or where the lease so permits, transfer that leasehold interest to a State enterprise, but the shareholding Ministers may enter into an agreement with a State enterprise pursuant to subsection (1)﻿(b) to manage, on behalf of the Crown, its rights under that lease.
 
 ## History
 
-- Section 23(1)(ba): inserted (with effect on 1 April 1987), on 1 July 1987, by section 6(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
-- Section 23(5)(d): substituted, on 28 March 1990, by section 3 of the State-Owned Enterprises Amendment Act 1990 (1990 No 23).
+- Section 23(1)﻿(ba): inserted (with effect on 1 April 1987), on 1 July 1987, by section 6(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 23(5)﻿(d): substituted, on 28 March 1990, by section 3 of the State-Owned Enterprises Amendment Act 1990 (1990 No 23).
 - Section 23(6A): inserted, on 4 July 1990, by section 2(1) of the State-Owned Enterprises Amendment Act (No 3) 1990 (1990 No 83).
 - Section 23(6B): inserted, on 4 July 1990, by section 2(1) of the State-Owned Enterprises Amendment Act (No 3) 1990 (1990 No 83).
 - Section 23(8): substituted, on 10 April 1992, by section 4 of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
