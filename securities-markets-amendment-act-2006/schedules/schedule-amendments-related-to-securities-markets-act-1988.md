@@ -2,7 +2,7 @@
 
 *Made under s 14*
 
-### 1: Related amendments to Securities Markets Act 1988 (1988 No 234)
+### Part 1: Related amendments to Securities Markets Act 1988 (1988 No 234)
 
 ### Securities Markets Act 1988 (1988 No 234)
 
@@ -90,7 +90,7 @@ Insert above section 44:
 
 .
 
-### 2: Related amendments to other Acts
+### Part 2: Related amendments to other Acts
 
 ### Construction Contracts Act 2002 (2002 No 46)
 
@@ -147,7 +147,7 @@ Part 2 of the First Schedule: insert in its appropriate alphabetical order:
 |  | 43N | persons automatically banned from investment adviser or broker activities |
 |  | 43T | offence of contravening order to preserve assets |
 
-### 3: Related amendments to regulations
+### Part 3: Related amendments to regulations
 
 ### Securities (Substantial Security Holders) Regulations 1997 (SR 1997/110)
 
