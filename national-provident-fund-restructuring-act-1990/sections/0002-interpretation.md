@@ -30,7 +30,7 @@ In this Act, unless the context otherwise requires,—
 
 **DBP contributors scheme** means the scheme to be established under section 41(2)(b)
 
-**debt security** has the same meaning as in section 2 of the Securities Act 1978
+**debt security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
 **dedicated reserves** means the amounts (other than amounts that are free reserves) that are shown in the records of the Board as at the beginning of the transfer day as being reserves attributable to a particular scheme or schemes
 
@@ -48,7 +48,7 @@ In this Act, unless the context otherwise requires,—
 
 **employer** means any person who pays, or is liable to pay, to any person (being an employee within the meaning of this section) any earnings as an employee
 
-**equity security** has the same meaning as in section 2 of the Securities Act 1978
+**equity security** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
 
 **existing investment arrangement** means any investment arrangement that is referred to in Part 2 of Schedule 1
 
@@ -98,6 +98,8 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** includes any body that is declared by an enactment to be a local authority for the purposes of the National Provident Fund Act 1950 or this Act
 
+**managed investment product** has the same meaning as in section 8 of the Financial Markets Conduct Act 2013
+
 **management**,—
 
 - **(a)** in relation to any existing scheme, includes administration, and management of the investments, of the scheme:
@@ -112,7 +114,7 @@ and **manage** and **manager** have corresponding meanings
 
 - **(a)** for the purpose of Schedule 2, the market value calculated according to the accounting policies applied by the Board in the 1989–1990 financial period, or such other criteria as may be agreed between the Minister and the Board:
 
-- **(b)** for any other purpose, the market value calculated according to the same criteria as those applied by the Board in the preparation under section 14 of the Superannuation Schemes Act 1989 of the most recent annual reports for the existing schemes, or such other criteria as may be agreed between the Minister and the Board at the time that the calculation is made
+- **(b)** for any other purpose, the market value calculated according to the same criteria as those applied by the Board in the preparation of the most recent annual reports for the existing schemes, or such other criteria as may be agreed between the Minister and the Board at the time that the calculation is made
 
 **member**, in relation to a scheme, means a natural person who has been admitted to membership of the scheme and who is, or may become, entitled to benefits under the scheme
 
@@ -148,11 +150,13 @@ and **manage** and **manager** have corresponding meanings
 
 **proposal** means the proposal approved by the Governor-General by Order in Council under section 9, as amended in accordance with section 10 or section 10A, but does not include the proposed trust deeds referred to in section 7(1)
 
+**registered scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+
 **rights** means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective
 
 **solicitor** means a person enrolled as a barrister and solicitor of the court under or by virtue of the Law Practitioners Act 1982
 
-**superannuation scheme** has the same meaning as in section 2 of the Superannuation Schemes Act 1989, and includes each existing scheme
+**superannuation scheme** means a retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013), and includes each existing scheme
 
 **transfer day** means 1 April 1991
 
@@ -171,7 +175,13 @@ and **manage** and **manager** have corresponding meanings
 ## History
 
 - Section 2 *actuary*: substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2 *debt security*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2 *equity security*: replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2 *existing scheme* or *scheme* paragraph (b): amended, on 29 October 1997, by section 3 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
 - Section 2 *Government Actuary*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *managed investment product*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2 *market value* paragraph (b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2 *proposal*: amended, on 8 May 1992, by section 2 of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).
+- Section 2 *registered scheme*: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2 *superannuation scheme*: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

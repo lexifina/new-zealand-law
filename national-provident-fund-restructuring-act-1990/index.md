@@ -76,6 +76,8 @@
 
 > Heading: inserted, on 29 October 1997, by section 5 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
 
+> Heading: inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
 
 *Existing schemes closed to new members as at transfer day*
 
@@ -127,6 +129,10 @@
 *Miscellaneous provision in respect of notices*
 
 - [Section 59: Notices](sections/0059-notices.md)
+
+*Application of Financial Markets Conduct Act 2013*
+
+- [Section 59A: Application of Financial Markets Conduct Act 2013](sections/0059a-application-of-financial-markets-conduct-act-2013.md)
 
 ### Part 5: Guarantees and subsidies
 

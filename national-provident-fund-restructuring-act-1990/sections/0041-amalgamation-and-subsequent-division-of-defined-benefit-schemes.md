@@ -8,7 +8,7 @@
 
   - **(b)** secondly, the DBP contributors scheme, which shall have only contributors as members; and
 
-  - **(c)** each such scheme shall be deemed to be registered under the Superannuation Schemes Act 1989.
+  - **(c)**
 
 - **(3)** For the purposes of this section, the term **annuitants** means—
 
@@ -17,3 +17,7 @@
   - **(b)** such other persons as the Minister may determine to be annuitants for the purposes of this section.
 
 - **(4)** For the purposes of this section, the term **contributors** means all persons (other than annuitants) who were, immediately before the transfer day, members of a defined benefit scheme.
+
+## History
+
+- Section 41(2)(c): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
