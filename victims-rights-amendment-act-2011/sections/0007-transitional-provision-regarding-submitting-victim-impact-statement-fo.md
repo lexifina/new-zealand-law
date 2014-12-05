@@ -1,3 +1,7 @@
 # Section 7: Transitional provision regarding submitting victim impact statement for purpose of sentence indication
 
-A victim impact statement may be submitted under section 21A of the principal Act (as inserted by section 6 of this Act) even if it was prepared before the date on which section 6 came into force.
+*[repealed]*
+
+## History
+
+- Section 7: repealed, on 6 December 2014, by section 53 of the Victims’ Rights Act 2002 (2002 No 39).

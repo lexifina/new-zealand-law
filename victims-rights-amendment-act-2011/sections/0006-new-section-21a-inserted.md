@@ -1,7 +1,7 @@
 # Section 6: New section 21A inserted
 
-The following section is inserted after section 21:
+*[repealed]*
 
-## 21A: Victim impact statement may be used for purpose of sentence indication
+## History
 
-A victim impact statement within the meaning of section 22 of this Act may be submitted to a judicial officer for the purpose of giving a sentence indication under section 61 of the Criminal Procedure Act 2011.
+- Section 6: repealed, on 6 December 2014, by section 53 of the Victims’ Rights Act 2002 (2002 No 39).

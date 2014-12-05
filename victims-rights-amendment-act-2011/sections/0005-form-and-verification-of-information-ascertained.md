@@ -1,15 +1,7 @@
 # Section 5: Form and verification of information ascertained
 
-- **(1)** Section 19(3)(a) is amended by inserting and might be used by a judicial officer for the purpose of giving the accused a sentence indication after offender.
+*[repealed]*
 
-- **(2)** Section 19(4) is amended by repealing paragraph (a) and substituting the following paragraphs:
+## History
 
-  - **(a)** advised the victim that—
-
-    - **(i)** it was for submission to the judicial officer sentencing the offender; and
-
-    - **(ii)** it might also be used by a judicial officer for the purpose of giving the accused a sentence indication; and
-
-  - **(ab)** advised the victim that he or she was required to ensure that any information that he or she gave is true; and
-
-  .
+- Section 5: repealed, on 6 December 2014, by section 53 of the Victims’ Rights Act 2002 (2002 No 39).
