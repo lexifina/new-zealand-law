@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Parole Amendment Act 2014
+
 Administration of Community Sentences and Orders Act 2013 (2013 No 88):
 Part 4
 

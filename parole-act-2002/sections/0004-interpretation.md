@@ -94,7 +94,7 @@
 
   **variation**, in relation to the variation by the Board of release conditions, includes the suspension and addition of conditions, and the variation of their duration
 
-  **victim** means (unless provided otherwise), in relation to an offender, a person who has asked for notice or advice and copies, and has given his or her current address, under section 31 of the Victims' Rights Act 2002.
+  **victim** means (unless provided otherwise), in relation to an offender, a person who has asked for notice or advice and copies, and has given his or her address, under section 32B of the Victims' Rights Act 2002.
 
 - **(2)** In this Act, a reference to section 2 of the Criminal Justice Act 1985, or to Part 4 or Part 6 (or any provision within those Parts) of the Criminal Justice Act 1985, is a reference to that section, Part, or provision as it was immediately before the commencement date.
 
@@ -114,4 +114,5 @@
 - Section 4(1) *standard extended supervision conditions*: inserted, on 1 October 2007, by section 4(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 4(1) *statutory release date* paragraph (b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) *variation*: amended, on 1 October 2007, by section 4(6) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 4(1) *victim*: amended, on 6 December 2014, by section 4 of the Parole Amendment Act 2014 (2014 No 37).
 - Section 4(1) *victim*: amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).

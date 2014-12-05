@@ -94,7 +94,7 @@
 - [Section 44: Information for victims](sections/0044-information-for-victims.md)
 - [Section 45: Decision on type of hearing](sections/0045-decision-on-type-of-hearing.md)
 - [Section 46: Review of decision on type of hearing](sections/0046-review-of-decision-on-type-of-hearing.md)
-- [Section 47: Interviews of offender before hearings](sections/0047-interviews-of-offender-before-hearings.md)
+- [Section 47: Interviews before hearings](sections/0047-interviews-before-hearings.md)
 - [Section 48: Unattended hearings](sections/0048-unattended-hearings.md)
 - [Section 49: Attended hearing](sections/0049-attended-hearing.md)
 - [Section 50: Decisions must be notified](sections/0050-decisions-must-be-notified.md)

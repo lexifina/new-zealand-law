@@ -32,14 +32,18 @@
 
   - **(a)** if the hearing is to be an unattended one,—
 
-    - **(i)** a summary of the reasons for deciding that the hearing will be unattended; and
+    - **(i)** a summary of the reasons for the decision that the hearing will be unattended; and
 
-    - **(ii)** advice to the offender on the offender's right to an interview under section 47; and
+    - **(ii)** advice on the right under section 46 to seek a review of the decision; and
 
-    - **(iii)** advice to the offender on the offender's right to seek a review under section 46; and
+    - **(iii)** advice to the offender and victim on the right under section 47 to have an interview; and
 
-  - **(b)** if the hearing is to be an attended one, notice of the date of the hearing and relevant information about the rights of people attending.
+  - **(b)** if the hearing is to be an attended one,—
+
+    - **(i)** notice of the date of the hearing; and
+
+    - **(ii)** relevant information about the rights of people attending.
 
 ## History
 
-- Section 45(7): substituted, on 1 October 2007, by section 25 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 45(7): replaced, on 6 December 2014, by section 7 of the Parole Amendment Act 2014 (2014 No 37).

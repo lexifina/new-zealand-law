@@ -32,6 +32,8 @@
 
   - **(f)** the Police.
 
+- **(2A)** When, under subsection (2)(b), the Board gives notice to a victim that a hearing is pending, the Board must also prepare and send to the victim an explanation of the hearing process and how the victim may participate in that process.
+
 - **(3)** If the hearing relates to an offender who is subject to a long-term sentence, any victim who is notified must be advised that he or she may request information on the offender under section 44.
 
 - **(4)** A failure to notify any person listed in subsection (2)(b) to (f), and a failure to obtain all the information referred to in subsection (1)(a), does not invalidate a hearing.
@@ -54,3 +56,4 @@
 - Section 43(2)(d): repealed, on 1 October 2007, by section 23(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 43(2)(e): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 43(2)(ea): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 43(2A): inserted, on 6 December 2014, by section 5 of the Parole Amendment Act 2014 (2014 No 37).
