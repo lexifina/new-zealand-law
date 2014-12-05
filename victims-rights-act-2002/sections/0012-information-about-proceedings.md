@@ -8,15 +8,21 @@
 
   - **(c)** the victim's role as a witness in the prosecution of the offence:
 
+  - **(ca)** the possibility (if any) of the court making an order prohibiting the publication of identifying information about the victim, and the steps that the victim may take in relation to the making of that order:
+
   - **(d)** the date and place of each event listed in subsection (2):
 
-  - **(e)** every final disposition of all proceedings (at first instance or on appeal (if any)) relating to the offence, for example—
+  - **(e)** the outcome of the prosecution of the offence (and of any proceedings on appeal), for example—
 
-    - **(i)** any convictions or pleas of guilty entered, and sentences imposed, in relation to the offence; or
+    - **(i)** any plea of guilty or conviction entered, and sentence imposed or substituted; or
 
-    - **(ii)** any acquittal or deemed acquittal or finding that the charge was not proved; but not
+    - **(ii)** any finding that an accused is unfit to stand trial; or
 
-    - **(iii)** whether the accused or offender is granted bail.
+    - **(iii)** any finding that the charge was not proved; or
+
+    - **(iv)** any acquittal or deemed acquittal; or
+
+    - **(v)** any grant of free pardon.
 
 - **(2)** The events referred to in subsection (1)(d) are—
 
@@ -28,7 +34,9 @@
 
   - **(d)** any hearings set down for sentencing for the offence:
 
-  - **(e)** any hearings of appeals (if any) against conviction of the offence, or against the sentence imposed, or to be imposed, for the offence, or both.
+  - **(e)** any hearings of appeals (if any) against conviction of the offence, or against the sentence imposed, or to be imposed, for the offence, or both:
+
+  - **(f)** any hearing of a question of conviction or sentence referred by the Governor-General under section 406(a) of the Crimes Act 1961 and any hearing of an appeal against the determination of that question.
 
 - **(3)** Nothing in this section prevents information of a kind that, under this section, must be given to a victim of an offence, from also being given to any other person (for example, to a person who was disadvantaged by the offence).
 
@@ -36,5 +44,8 @@
 
 ## History
 
+- Section 12(1)(ca): inserted, on 6 December 2014, by section 8(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 12(1)(e): replaced, on 6 December 2014, by section 8(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 12(2)(c): amended, on 1 July 2013, by section 8 of the Victims' Rights Amendment Act 2011 (2011 No 95).
+- Section 12(2)(f): inserted, on 6 December 2014, by section 8(3) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 12(4): amended, on 1 July 2013, by section 8 of the Victims' Rights Amendment Act 2011 (2011 No 95).

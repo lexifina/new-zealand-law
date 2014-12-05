@@ -4,7 +4,11 @@ In this Act, unless the context otherwise requires,—
 
 **accused** or **person accused of the offence**, in relation to a victim, means a person charged (whether as a principal or party or accessory after the fact or otherwise) with the commission of the offence that affected the victim
 
+**address**, in relation to a victim or representative, means the address to which notices may be sent by post or electronic means (including by fax or email) and received by the victim or representative
+
 **child** means a boy or girl under the age of 14 years
+
+**domestic violence** has the meaning given in section 3 of the Domestic Violence Act 1995
 
 **facility** has the same meaning as in section 9 of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; and includes a secure facility within the meaning of that section
 
@@ -56,13 +60,21 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means a person convicted of the crime or offence that affected the victim; and
 
-- **(b)** in sections 17 to 27 (which relate to victim impact statements), includes a person found guilty of, or who pleads guilty to, that crime or offence
+- **(b)** in section 9 (which relates to meetings requested by victims) and sections 17AA to 27 (which relate to victim impact statements), includes a person found guilty of, or who pleads guilty to, that crime or offence
+
+**representative** means a person appointed under section 40
+
+**Secretary** means the Secretary for Justice
+
+**specified offence** has the meaning given in section 29
 
 **support person**, in relation to a victim, means—
 
 - **(a)** a spouse, civil union partner, or de facto partner of the victim:
 
 - **(b)** a parent or another close relative or a legal guardian of the victim:
+
+- **(ba)** a person whom the victim nominates by notice in writing as his or her support person (not being a person accused of the offence, or the offender):
 
 - **(c)** a Social Worker (as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989) if—
 
@@ -96,20 +108,36 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** a parent or legal guardian of a child, or of a young person, who falls within subparagraph (i), unless that parent or guardian is charged with the commission of, or convicted or found guilty of, or pleads guilty to, the offence concerned; and
 
+  - **(iii)** a person who has experienced domestic violence; and
+
+  - **(iv)** a child or young person residing with a person who falls within subparagraph (iii); and
+
 - **(c)** despite paragraphs (a) and (b), if an offence is committed by a person, does not include another person charged (whether as a principal or party or accessory after the fact or otherwise) with the commission of, or convicted or found guilty of, or who pleads guilty to,—
 
   - **(i)** that offence; or
 
   - **(ii)** an offence relating to the same incident or series of incidents as that crime or offence
 
+**victim of a specified offence** means a victim of an offence that the Commissioner of Police determines, under section 29A, is a specified offence
+
 **young person** means a boy or girl of or over the age of 14 years but under 17 years; but does not include a person who is or has been married or in a civil union.
 
 ## History
 
+- Section 4 *address*: inserted, on 6 December 2014, by section 4(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 *domestic violence*: inserted, on 6 December 2014, by section 4(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 *facility*: inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 4 *immediate family* paragraph (b): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 4 *offender* paragraph (b): replaced, on 6 December 2014, by section 4(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 *representative*: inserted, on 6 December 2014, by section 4(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 *Secretary*: inserted, on 6 December 2014, by section 4(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 *specified offence*: inserted, on 6 December 2014, by section 4(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 *support person* paragraph (a): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 4 *support person* paragraph (ba): inserted, on 6 December 2014, by section 4(3) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 *support person* paragraph (c)(ii): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
 - Section 4 *support person* paragraph (c)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 4 *victim* paragraph (b)(iii): inserted, on 6 December 2014, by section 4(4) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 *victim* paragraph (b)(iv): inserted, on 6 December 2014, by section 4(4) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 4 *victim of a specified offence*: inserted, on 6 December 2014, by section 4(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 *young person*: amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

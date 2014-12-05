@@ -29,3 +29,9 @@
 ### Sentencing Act 2002 (2002 No 9)
 
 *Amendment(s) incorporated in the Act(s).*
+
+### Victims' Rights Amendment Act 2011 (2011 No 95)
+
+Repeal sections 4 to 7.
+
+> Schedule: amended, on 6 December 2014, by section 32 of the Victims’ Rights Amendment Act 2014 (2014 No 35).

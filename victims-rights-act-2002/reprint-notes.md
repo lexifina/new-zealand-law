@@ -33,18 +33,10 @@ Victims' Rights Amendment Act 2008
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): section 26
 
-Sentencing Amendment Act 2007 (2007 No 27): section 58
-
 Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
-
-Prisoners’ and Victims’ Claims Act 2005 (2005 No 74): sections 76, 77
 
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
 Care of Children Act 2004 (2004 No 90): section 151
 
-Corrections Act 2004 (2004 No 50): section 206
-
 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115): section 51
-
-State Sector Amendment Act 2003 (2003 No 41): sections 13(1), 14(1)

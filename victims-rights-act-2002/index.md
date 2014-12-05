@@ -21,7 +21,7 @@
 
 - [Section 7: Treatment](sections/0007-treatment.md)
 - [Section 8: Access to services](sections/0008-access-to-services.md)
-- [Section 9: Meetings to resolve issues relating to offence](sections/0009-meetings-to-resolve-issues-relating-to-offence.md)
+- [Section 9: Restorative justice meetings to resolve issues relating to offence](sections/0009-restorative-justice-meetings-to-resolve-issues-relating-to-offence.md)
 - [Section 10: Enforceability of principles](sections/0010-enforceability-of-principles.md)
 
 *Information to be given to victims*
@@ -34,18 +34,23 @@
 *Privacy of victims*
 
 - [Section 15: Victim's rights under Privacy Act 1993](sections/0015-victim-s-rights-under-privacy-act-1993.md)
-- [Section 16: Restriction on giving victim's precise address in evidence or information provided to court](sections/0016-restriction-on-giving-victim-s-precise-address-in-evidence-or-informat.md)
+- [Section 16: Restriction on disclosing victim's contact details in evidence or information provided to court](sections/0016-restriction-on-disclosing-victim-s-contact-details-in-evidence-or-info.md)
 - [Section 16A: Criminal proceedings to which section 16 does not apply](sections/0016a-criminal-proceedings-to-which-section-16-does-not-apply.md)
 
 *Victim impact statements*
 
-- [Section 17: Victim impact statements in sentencing of offender](sections/0017-victim-impact-statements-in-sentencing-of-offender.md)
+- [Section 17AA: Victim impact statement defined](sections/0017aa-victim-impact-statement-defined.md)
+- [Section 17AB: Purpose of victim impact statements](sections/0017ab-purpose-of-victim-impact-statements.md)
+- [Section 17: Information to be ascertained from victim](sections/0017-information-to-be-ascertained-from-victim.md)
 - [Section 18: Procedure before ascertaining information from victim](sections/0018-procedure-before-ascertaining-information-from-victim.md)
 - [Section 19: Form and verification of information ascertained](sections/0019-form-and-verification-of-information-ascertained.md)
 - [Section 20: Statements by others disadvantaged by offence](sections/0020-statements-by-others-disadvantaged-by-offence.md)
-- [Section 21: Information ascertained to be submitted to judicial officer](sections/0021-information-ascertained-to-be-submitted-to-judicial-officer.md)
-- [Section 21A: Victim impact statement may be used for purpose of sentence indication](sections/0021a-victim-impact-statement-may-be-used-for-purpose-of-sentence-indication.md)
-- [Section 22: Victim impact statement defined](sections/0022-victim-impact-statement-defined.md)
+- [Section 21AA: Victim impact statement may be used for purpose of sentence indication](sections/0021aa-victim-impact-statement-may-be-used-for-purpose-of-sentence-indication.md)
+- [Section 21: Victim impact statement to be submitted to judicial officer](sections/0021-victim-impact-statement-to-be-submitted-to-judicial-officer.md)
+- [Section 21A: Victim impact statement may be used for purpose of sentence indication](sections/0021a-victim-impact-statement-may-be-used-for-purpose-of-sentence-indication.md) *(repealed)*
+- [Section 22: Victim impact statement may be read to court](sections/0022-victim-impact-statement-may-be-read-to-court.md)
+- [Section 22A: Victim impact statement may be presented to court in some other manner](sections/0022a-victim-impact-statement-may-be-presented-to-court-in-some-other-manner.md)
+- [Section 22B: Weight to be given to victim impact statement](sections/0022b-weight-to-be-given-to-victim-impact-statement.md)
 - [Section 23: Offender not to be given statement to keep](sections/0023-offender-not-to-be-given-statement-to-keep.md)
 - [Section 24: Return of statements at end of proceedings](sections/0024-return-of-statements-at-end-of-proceedings.md)
 - [Section 25: Judicial officer may withhold part of statement from offender to protect victim's physical safety or security](sections/0025-judicial-officer-may-withhold-part-of-statement-from-offender-to-prote.md)
@@ -58,33 +63,48 @@
 
 ### Part 3: Provisions relating to rights of victims of certain offences
 
+> Heading: replaced, on 6 December 2014, by section 16 of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
-*Sections 30 to 48 apply only to victims of certain offences*
+> Heading: replaced, on 6 December 2014, by section 16 of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
-- [Section 29: Application of sections 30 to 48](sections/0029-application-of-sections-30-to-48.md)
+> Heading: replaced, on 6 December 2014, by section 16 of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+> Heading: inserted, on 6 December 2014, by section 16 of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+
+
+*Sections 30 to 48 apply only to victims of specified offences*
+
+- [Section 29: Specified offence defined](sections/0029-specified-offence-defined.md)
+- [Section 29A: Commissioner of Police to determine whether offence affecting victim is specified offence](sections/0029a-commissioner-of-police-to-determine-whether-offence-affecting-victim-i.md)
 
 *Victim's views about release on bail of accused or offender*
 
 - [Section 30: Victim's views about release on bail of accused or offender](sections/0030-victim-s-views-about-release-on-bail-of-accused-or-offender.md)
 
-*Sections 32 to 38 and 47 apply only to victim who asked for notice and gave his or her current address*
+*Duties in relation to informing victims about receiving notices under sections 34 to 39*
 
-- [Section 31: Application of sections 32 to 38 and 47](sections/0031-application-of-sections-32-to-38-and-47.md)
+- [Section 31: Police to give victims of specified offences information about right to ask for notice and to appoint representative](sections/0031-police-to-give-victims-of-specified-offences-information-about-right-t.md)
+- [Section 32: Police to give Secretary information about victims of specified offences](sections/0032-police-to-give-secretary-information-about-victims-of-specified-offenc.md)
+- [Section 32A: Secretary to give victim information about right to appoint representative and to request notices](sections/0032a-secretary-to-give-victim-information-about-right-to-appoint-representa.md)
 
-*Duties of Police in relation to notice under sections 34 to 39*
+*Sections 34 to 38 and 47 apply only to certain victims who request notice and give address*
 
-- [Section 32: Police to give information about right to ask for notice and appointment of representative](sections/0032-police-to-give-information-about-right-to-ask-for-notice-and-appointme.md)
+- [Section 32B: Application of sections 34 to 38 and 47](sections/0032b-application-of-sections-34-to-38-and-47.md)
 
 *Victim's address to be forwarded in certain cases*
 
-- [Section 33: Victim's address to be forwarded in certain cases](sections/0033-victim-s-address-to-be-forwarded-in-certain-cases.md)
-- [Section 33A: Secretary must request victim's current address for notice under Prisoners' and Victims' Claims Act 2005](sections/0033a-secretary-must-request-victim-s-current-address-for-notice-under-priso.md)
+- [Section 33: Address of victim or victim's representative to be forwarded in certain cases](sections/0033-address-of-victim-or-victim-s-representative-to-be-forwarded-in-certai.md)
+- [Section 33A: Notification of change of address of victim or representative](sections/0033a-notification-of-change-of-address-of-victim-or-representative.md)
+- [Section 33B: Notification of withdrawal of request to be given notice](sections/0033b-notification-of-withdrawal-of-request-to-be-given-notice.md)
+- [Section 33C: Secretary must request victim's address for notice under Prisoners' and Victims' Claims Act 2005](sections/0033c-secretary-must-request-victim-s-address-for-notice-under-prisoners-and.md)
 
 *Notice of certain matters to be given to victims of certain offences*
 
 - [Section 34: Notice of release on bail of accused or offender](sections/0034-notice-of-release-on-bail-of-accused-or-offender.md)
-- [Section 35: Notice of temporary release from, or escape or absconding from, or death in, prison detention or home detention, of accused or offender](sections/0035-notice-of-temporary-release-from-or-escape-or-absconding-from-or-death.md)
-- [Section 36: Notice of convictions for breaching release or detention conditions and of decisions on recall orders](sections/0036-notice-of-convictions-for-breaching-release-or-detention-conditions-an.md)
+- [Section 35: Notice of release or escape from prison detention, or of death, of offender](sections/0035-notice-of-release-or-escape-from-prison-detention-or-of-death-of-offen.md)
+- [Section 35A: Notice of cessation of, or absconding from, or death during, home detention of offender](sections/0035a-notice-of-cessation-of-or-absconding-from-or-death-during-home-detenti.md)
+- [Section 36: Notice of convictions and sentences for breaching release or detention conditions](sections/0036-notice-of-convictions-and-sentences-for-breaching-release-or-detention.md)
+- [Section 36A: Notice of decisions on recall orders](sections/0036a-notice-of-decisions-on-recall-orders.md)
 - [Section 37: Notice of discharge, leave of absence, or escape or death of accused or offender who is compulsorily detained in hospital or facility](sections/0037-notice-of-discharge-leave-of-absence-or-escape-or-death-of-accused-or.md)
 - [Section 38: Exception to section 37 once certain offenders no longer liable to detention for sentence imposed for offence](sections/0038-exception-to-section-37-once-certain-offenders-no-longer-liable-to-det.md)
 - [Section 39: Notice of proposal to cancel or suspend liability for deportation](sections/0039-notice-of-proposal-to-cancel-or-suspend-liability-for-deportation.md)
@@ -104,7 +124,7 @@
 
 *Participation in process under Parole Act 2002*
 
-- [Section 47: Victim may participate in process for offender's release from prison or release to or from home detention](sections/0047-victim-may-participate-in-process-for-offender-s-release-from-prison-o.md)
+- [Section 47: Victim may participate in process for offender's release from prison](sections/0047-victim-may-participate-in-process-for-offender-s-release-from-prison.md)
 
 *Submissions on deportation of offender*
 
@@ -119,6 +139,7 @@
 
 - [Section 49: Complaints](sections/0049-complaints.md)
 - [Section 50: Other ways in which rights may be enforced](sections/0050-other-ways-in-which-rights-may-be-enforced.md)
+- [Section 50A: Information about complaints to be included in annual report](sections/0050a-information-about-complaints-to-be-included-in-annual-report.md)
 
 *Return of property held as evidence*
 

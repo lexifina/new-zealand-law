@@ -14,13 +14,13 @@
 
     - **(ii)** the criminal offender has appealed against his or her liability for deportation to the Immigration and Protection Tribunal; and
 
-  - **(b)** ask the specified person to provide the current address of the victim of the offence to the chief executive if that address—
+  - **(b)** request the specified person to provide to the chief executive the address of the victim of the offence, or of the victim's representative.
 
-    - **(i)** has been given or forwarded to the specified person under section 31 or 33; and
+- **(3)** A specified person must, as soon as practicable after receiving a request under subsection (2)(b), comply with that request if—
 
-    - **(ii)** has not been forwarded by the specified person under section 33.
+  - **(a)** that address has been given or forwarded to the specified person under sections 32B to 33A; and
 
-- **(3)** Each specified person must, as soon as practicable after receiving a request under subsection (2)(b), consider, respond to, and, if possible, comply with that request.
+  - **(b)** the specified person has not forwarded that address under section 33 to any other specified person.
 
 - **(4)** For the purposes of subsection (2), each of the following persons is a specified person:
 
@@ -41,3 +41,5 @@
 ## History
 
 - Section 39: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 39(2)(b): replaced, on 6 December 2014, by section 22(1) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 39(3): replaced, on 6 December 2014, by section 22(2) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
