@@ -12,13 +12,13 @@
 
   - **(b)** providing for any other matters contemplated by the provisions of this Part (other than sections 107 to 113), necessary for their administration, or necessary for giving them full effect.
 
-- **(2)** Any body established under subsection (1)(a)(i) is a statutory board within the meaning of the Fees and Travelling Allowances Act 1951, and every member of it is entitled to—
+- **(2)** Any body established under subsection (1)⁠(a)⁠(i) is a statutory board within the meaning of the Fees and Travelling Allowances Act 1951, and every member of it is entitled to—
 
   - **(a)** remuneration by way of fees, salary, or allowances for the member's services as a member of it:
 
   - **(b)** payment of travelling allowances and expenses in respect of time spent travelling in its service.
 
-- **(3)** If regulations made under subsection (1) provide for the matters described in subsection (1)(a)(ii) (relating to the Social Security Appeal Authority), regulations may—
+- **(3)** If regulations made under subsection (1) provide for the matters described in subsection (1)⁠(a)⁠(ii) (relating to the Social Security Appeal Authority), regulations may—
 
   - **(a)** provide for the function of the Benefits Review Committees in relation to appeals under this Act; and
 

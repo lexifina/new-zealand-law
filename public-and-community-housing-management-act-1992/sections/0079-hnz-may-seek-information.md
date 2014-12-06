@@ -1,6 +1,6 @@
 # Section 79: HNZ may seek information
 
-- **(1)** For the purposes of a review under section 75 or an investigation under section 77, HNZ may request any person to—
+- **(1)** For the purposes of a review undersection 75 or an investigation under section 77, HNZ may request any person to—
 
   - **(a)** answer questions; or
 

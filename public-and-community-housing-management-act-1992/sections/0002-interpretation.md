@@ -82,7 +82,7 @@
 
   - **(b)** all buildings, vehicles, plant, equipment, and machinery belonging to the Corporation, and any rights therein:
 
-  - **(c)** all financial products within the meaning of the Financial Markets Conduct Act 2013 belonging to the Corporation:
+  - **(c)** all financial products within the meaning of the Financial Markets Conduct Act 2013 belonging to the Corporation:
 
   - **(d)** all rights of any kind belonging to the Corporation, including rights under Acts, deeds, agreements, or licences, and all applications, objections, submissions, and appeals in respect of such rights:
 
@@ -120,7 +120,7 @@
 
   - **(a)** liabilities and obligations under any Act or agreement; and
 
-  - **(b)** deposits and other debt securities within the meaning of the Financial Markets Conduct Act 2013; and
+  - **(b)** deposits and other debt securities within the meaning of the Financial Markets Conduct Act 2013; and
 
   - **(c)** contingent liabilities
 

@@ -18,7 +18,7 @@
 
   - **(e)** provisions otherwise restricting requirements under section 125 being made to an employer to information specified in the code relating to the employment and the address of an employee or former employee of that employer.
 
-- **(2)** In subsection (1)(c), **reasonable cause** includes—
+- **(2)** In subsection (1)⁠(c), **reasonable cause** includes—
 
   - **(a)** cause to suspect that the person—
 
@@ -28,7 +28,7 @@
 
     - **(iii)** as a result of committing fraud, pays or continues to pay an income-related rent or remains in social housing or particular social housing:
 
-  - **(b)** the fact that the person has failed, within the time specified in the code, or has refused to provide information in accordance with a requirement made to that person under a provision referred to in subsection (1)(a).
+  - **(b)** the fact that the person has failed, within the time specified in the code, or has refused to provide information in accordance with a requirement made to that person under a provision referred to in subsection (1)⁠(a).
 
 ## History
 

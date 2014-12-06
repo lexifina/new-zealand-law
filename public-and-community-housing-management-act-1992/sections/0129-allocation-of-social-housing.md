@@ -2,7 +2,7 @@
 
 - **(1)** The matters to which the agency may have regard in doing any of the things stated in subsection (2) may include criteria that have, or are capable of having, the effect that tenants, people who are or might be applicable persons in relation to those tenants, and other people who are or might be residing in the housing concerned are treated differently on the basis of—
 
-  - **(a)** their marital status, disability or absence of disability, age, or family status (as the terms marital status, disability, age, and family status are defined in section 21(1)(b), (h), (i), and (l) of the Human Rights Act 1993); or
+  - **(a)** their marital status, disability or absence of disability, age, or family status (as the terms marital status, disability, age, and family status are defined in section 21(1)⁠(b), (h), (i), and (l) of the Human Rights Act 1993); or
 
   - **(b)** whether or not they are resident, or ordinarily resident, or permanently resident, or lawfully resident, in New Zealand; or
 

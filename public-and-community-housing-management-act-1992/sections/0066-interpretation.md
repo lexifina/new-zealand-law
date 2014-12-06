@@ -8,7 +8,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** a lump sum payable under any of sections 61DB, 61DC, and 61DD of that Act; or
 
-- **(c)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)(d) of that Act; or
+- **(c)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)⁠(d) of that Act; or
 
 - **(d)** an allowance established by regulations made under section 303 of the Education Act 1989
 

@@ -6,7 +6,7 @@
 
   - **(b)** in the case of a sole tenant, dies.
 
-- **(2)** In subclause (1)(a), **replacement social housing**, in relation to any HNZ housing in respect of which a rebate applied, means any HNZ housing a tenancy of which replaced—
+- **(2)** In subclause (1)⁠(a), **replacement social housing**, in relation to any HNZ housing in respect of which a rebate applied, means any HNZ housing a tenancy of which replaced—
 
   - **(a)** a tenancy of that housing; or
 
@@ -14,5 +14,5 @@
 
 ## History
 
-- Schedule 3 clause 5(1)(a): amended, on 14 April 2014, by section 24(11) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 3 clause 5(1)⁠(a): amended, on 14 April 2014, by section 24(11) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Schedule 3 clause 5(2): amended, on 14 April 2014, by section 24(12) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).

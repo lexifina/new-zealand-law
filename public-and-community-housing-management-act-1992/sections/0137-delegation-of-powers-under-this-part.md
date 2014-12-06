@@ -2,7 +2,7 @@
 
 - **(1)** The agency—
 
-  - **(a)** may not delegate a power under section 116(2)(b), 122(b), 123, or 127, except to a person who is an employee of the agency; and
+  - **(a)** may not delegate a power under section 116(2)⁠(b), 122(b), 123, or 127, except to a person who is an employee of the agency; and
 
   - **(b)** may not delegate any other power under this Part, the calculation mechanism, or Schedule 3, except to a person who is—
 
@@ -22,7 +22,7 @@
 
   - **(d)** by an employee of the agency, to another employee of the agency.
 
-- **(4)** If the agency delegates a power under this Part, the calculation mechanism, or Schedule 3 (not being a power referred to in subsection (1)(a)) to a body corporate engaged by the agency under a contract for services,—
+- **(4)** If the agency delegates a power under this Part, the calculation mechanism, or Schedule 3 (not being a power referred to in subsection (1)⁠(a)) to a body corporate engaged by the agency under a contract for services,—
 
   - **(a)** the body corporate cannot subdelegate it except to a person who is an employee of the body corporate; and
 

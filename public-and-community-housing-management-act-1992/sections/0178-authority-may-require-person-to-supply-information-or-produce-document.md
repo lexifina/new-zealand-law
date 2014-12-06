@@ -8,7 +8,7 @@
 
   - **(c)** if necessary, to reproduce, or assist in reproducing, in usable form, information recorded or stored in any document or class of documents specified in the notice (within the time and in the manner specified in the notice).
 
-- **(2)** Information supplied in response to a notice under subsection (1)(a) must be—
+- **(2)** Information supplied in response to a notice under subsection (1)⁠(a) must be—
 
   - **(a)** given in writing; and
 

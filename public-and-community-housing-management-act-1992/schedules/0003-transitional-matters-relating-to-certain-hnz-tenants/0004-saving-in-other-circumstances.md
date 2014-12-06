@@ -30,9 +30,9 @@
 
 ## History
 
-- Schedule 3 clause 4(1)(a): amended, on 14 April 2014, by section 24(7) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Schedule 3 clause 4(1)(a)(i): amended, on 14 April 2014, by section 24(8) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Schedule 3 clause 4(1)(b): amended, on 14 April 2014, by section 24(7) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Schedule 3 clause 4(2)(a): amended, on 14 April 2014, by section 24(7) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 3 clause 4(1)⁠(a): amended, on 14 April 2014, by section 24(7) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 3 clause 4(1)⁠(a)⁠(i): amended, on 14 April 2014, by section 24(8) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 3 clause 4(1)⁠(b): amended, on 14 April 2014, by section 24(7) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 3 clause 4(2)⁠(a): amended, on 14 April 2014, by section 24(7) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Schedule 3 clause 4(3): amended, on 14 April 2014, by section 24(9) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Schedule 3 clause 4(3)(a): amended, on 14 April 2014, by section 24(10) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 3 clause 4(3)⁠(a): amended, on 14 April 2014, by section 24(10) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).

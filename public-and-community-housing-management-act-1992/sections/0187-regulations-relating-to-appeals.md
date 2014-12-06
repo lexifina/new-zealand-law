@@ -6,7 +6,7 @@
 
   - **(b)** providing that such appeals are to be made to a District Court, and providing that the District Courts Act 1947 and the rules of the District Court apply, with or without modification, to the hearing and disposal of appeals.
 
-- **(2)** Any body established under subsection (1)(a) is a statutory board within the meaning of the Fees and Travelling Allowances Act 1951, and every member of it is entitled to—
+- **(2)** Any body established under subsection (1)⁠(a) is a statutory board within the meaning of the Fees and Travelling Allowances Act 1951, and every member of it is entitled to—
 
   - **(a)** remuneration by way of fees, salary, or allowances for the member's services as a member of it:
 

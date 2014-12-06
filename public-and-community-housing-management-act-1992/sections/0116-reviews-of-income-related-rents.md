@@ -24,11 +24,11 @@
 
 - **(4)** The agency—
 
-  - **(a)** does not have to calculate that other income-related rent under subsection (2)(a) unless, in the agency's opinion, it would result in a material difference to the existing income-related rent; and
+  - **(a)** does not have to calculate that other income-related rent under subsection (2)⁠(a) unless, in the agency's opinion, it would result in a material difference to the existing income-related rent; and
 
   - **(b)** does not have to give a notification under section 103 or 106 unless the agency has calculated the income-related rent and, in the agency's opinion, the result is a material difference from the existing income-related rent; and
 
-  - **(c)** does not have to act under subsection (2)(b) unless in the agency's opinion, there has been a material under-payment of rent for the housing concerned.
+  - **(c)** does not have to act under subsection (2)⁠(b) unless in the agency's opinion, there has been a material under-payment of rent for the housing concerned.
 
 ## History
 

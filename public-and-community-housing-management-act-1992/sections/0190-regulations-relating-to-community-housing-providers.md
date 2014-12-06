@@ -62,7 +62,7 @@
 
   - **(j)** providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** Any fee prescribed under subsection (1)(c) must be reasonable, having regard to the need to recover the costs incurred by the authority in performing its functions under this Part.
+- **(2)** Any fee prescribed under subsection (1)⁠(c) must be reasonable, having regard to the need to recover the costs incurred by the authority in performing its functions under this Part.
 
 ## History
 

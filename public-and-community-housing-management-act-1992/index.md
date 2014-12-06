@@ -19,7 +19,7 @@
 
 ### Part 2: Acquisition by the Crown of shares in company
 
-> Part 2: repealed, on 1 July 2001, pursuant to section 25(1)(c) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+> Part 2: repealed, on 1 July 2001, pursuant to section 25(1)⁠(c) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 - [Section 9: Acquisition by the Crown of shares in company](sections/0009-acquisition-by-the-crown-of-shares-in-company.md) *(repealed)*
 - [Section 10: Application of Companies Act 1955](sections/0010-application-of-companies-act-1955.md) *(repealed)*
@@ -30,7 +30,7 @@
 
 ### Part 3: Accountability
 
-> Part 3: repealed, on 1 July 2001, pursuant to section 25(1)(c) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+> Part 3: repealed, on 1 July 2001, pursuant to section 25(1)⁠(c) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 - [Section 15: Statement of corporate intent](sections/0015-statement-of-corporate-intent.md) *(repealed)*
 - [Section 16: Annual report, accounts, and dividend](sections/0016-annual-report-accounts-and-dividend.md) *(repealed)*

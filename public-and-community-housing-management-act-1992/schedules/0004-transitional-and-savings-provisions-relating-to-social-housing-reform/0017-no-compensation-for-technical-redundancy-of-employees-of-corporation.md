@@ -6,7 +6,7 @@
 
   - **(b)** the employee is offered and accepts employment in the agency.
 
-- **(2)** In subclause (1)(a), **employment in an equivalent position** means employment that is—
+- **(2)** In subclause (1)⁠(a), **employment in an equivalent position** means employment that is—
 
   - **(a)** in substantially the same position; and
 

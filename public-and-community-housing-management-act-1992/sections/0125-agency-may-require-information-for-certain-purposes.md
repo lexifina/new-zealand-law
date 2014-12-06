@@ -46,7 +46,7 @@
 
   - **(b)** is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared by or kept in connection with a trust account of the lawyer.
 
-- **(8)** If a person refuses to disclose any information or document on the ground that it is privileged under subsection (6)(a) or (b),—
+- **(8)** If a person refuses to disclose any information or document on the ground that it is privileged under subsection (6)⁠(a) or (b),—
 
   - **(a)** the agency or that person or any other person to whom the information or document relates may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid; and
 

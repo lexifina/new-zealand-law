@@ -10,7 +10,7 @@
 
   - **(b)** it believes on reasonable grounds that any person whose circumstances it may investigate has deliberately given a false or misleading answer to any question asked under section 122(a); or
 
-  - **(c)** for the purpose of a review under section 117 or 118, the agency requires information from a tenant under section 125(1)(d), and—
+  - **(c)** for the purpose of a review under section 117 or 118, the agency requires information from a tenant under section 125(1)⁠(d), and—
 
     - **(i)** the tenant fails or refuses to comply fully with the requirement for information; or
 

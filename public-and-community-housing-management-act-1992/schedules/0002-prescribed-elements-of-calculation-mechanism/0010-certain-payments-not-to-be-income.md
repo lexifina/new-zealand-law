@@ -1,6 +1,6 @@
 # Clause 10: Certain payments not to be income
 
-For the purposes of section 110(1)(b), a person's weekly income does not include—
+For the purposes of section 110(1)⁠(b), a person's weekly income does not include—
 
 - **(a)** an amount or payment—
 
@@ -21,7 +21,7 @@ For the purposes of section 110(1)(b), a person's weekly income does not include
 ## History
 
 - Schedule 2 clause 10: amended, on 14 April 2014, by section 23(11) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Schedule 2 clause 10(a)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 2 clause 10(a)(ii): amended (with effect on 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Schedule 2 clause 10(a)(ii): amended, on 1 April 2006, by section 23(1) of the Taxation (Working for Families) Act 2004 (2004 No 52).
-- Schedule 2 clause 10(c)(i): amended, on 14 April 2014, by section 23(12) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Schedule 2 clause 10(a)⁠(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 2 clause 10(a)⁠(ii): amended (with effect on 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Schedule 2 clause 10(a)⁠(ii): amended, on 1 April 2006, by section 23(1) of the Taxation (Working for Families) Act 2004 (2004 No 52).
+- Schedule 2 clause 10(c)⁠(i): amended, on 14 April 2014, by section 23(12) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).

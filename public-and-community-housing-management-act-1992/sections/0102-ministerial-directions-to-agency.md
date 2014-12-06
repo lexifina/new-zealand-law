@@ -26,7 +26,7 @@
 
   - **(b)** any social housing provider that, in the Minister's opinion, will be materially affected by the direction.
 
-- **(5)** The requirement in subsection (4)(b) does not apply to the first directions to be made under subsection (2) or (3).
+- **(5)** The requirement in subsection (4)⁠(b) does not apply to the first directions to be made under subsection (2) or (3).
 
 - **(6)** The agency must, in carrying out functions under this Act, give effect to any directions that are given to it under this section and that are signed by the joint Ministers and, if applicable, any other Minister responsible for the agency.
 
