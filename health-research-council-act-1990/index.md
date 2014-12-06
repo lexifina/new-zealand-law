@@ -83,7 +83,7 @@
 
 ### Part 3: Consequential amendments and repeals
 
-- [Section 51: Consequential amendment to War Pensions Act 1954](sections/0051-consequential-amendment-to-war-pensions-act-1954.md)
+- [Section 51: Consequential amendment to War Pensions Act 1954](sections/0051-consequential-amendment-to-war-pensions-act-1954.md) *(repealed)*
 - [Section 52: Consequential amendment to Ministry of Transport Act 1968](sections/0052-consequential-amendment-to-ministry-of-transport-act-1968.md)
 - [Section 53: Consequential amendments to Local Authorities (Members' Interests) Act 1968](sections/0053-consequential-amendments-to-local-authorities-members-interests-act-19.md)
 - [Section 54: Consequential amendment to Estate and Gift Duties Act 1968](sections/0054-consequential-amendment-to-estate-and-gift-duties-act-1968.md)
