@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 38: repealed, on 17 September 1997, pursuant to section 6(4)(c) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 38: repealed, on 17 September 1997, pursuant to section 6(4)﻿(c) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).

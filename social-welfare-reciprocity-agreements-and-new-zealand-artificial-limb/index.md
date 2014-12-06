@@ -100,7 +100,7 @@
 - [Section 28: District Executive Committees and Area Welfare Executive Committees](sections/0028-district-executive-committees-and-area-welfare-executive-committees.md) *(repealed)*
 - [Section 29: Functions of District Executive Committees and Area Welfare Executive Committees](sections/0029-functions-of-district-executive-committees-and-area-welfare-executive.md) *(repealed)*
 - [Section 30: Committees](sections/0030-committees.md)
-- [Section 31: Members of Commission, etc, not deemed to be in service of Crown](sections/0031-members-of-commission-etc-not-deemed-to-be-in-service-of-crown.md)
+- [Section 31: Members of Commission, etc, not deemed to be in service of the Crown](sections/0031-members-of-commission-etc-not-deemed-to-be-in-service-of-the-crown.md)
 - [Section 32: Members of existing Commission and committees](sections/0032-members-of-existing-commission-and-committees.md) *(repealed)*
 - [Section 33: Repeal of Part 1 of Department of Social Welfare Act 1971](sections/0033-repeal-of-part-1-of-department-of-social-welfare-act-1971.md)
 - [Section 34: Amending Social Security Act 1964](sections/0034-amending-social-security-act-1964.md) *(repealed)*

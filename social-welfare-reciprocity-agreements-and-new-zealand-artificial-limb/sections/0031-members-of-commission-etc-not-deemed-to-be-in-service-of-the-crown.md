@@ -1,4 +1,4 @@
-# Section 31: Members of Commission, etc, not deemed to be in service of Crown
+# Section 31: Members of Commission, etc, not deemed to be in service of the Crown
 
 No person, by reason only that he or she is a member of a committee appointed under section 30 of this Act, shall be deemed to be employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956.
 

@@ -34,9 +34,9 @@
 
   - **(c)** both provisions described in paragraphs (a) and (b).
 
-- **(3)** No provision of the kind referred to in subsection (2)(a) may be included in an agreement unless it is subject to the terms and conditions set out in section 19B or terms and conditions to the like effect.
+- **(3)** No provision of the kind referred to in subsection (2)﻿(a) may be included in an agreement unless it is subject to the terms and conditions set out in section 19B or terms and conditions to the like effect.
 
-- **(4)** No provision of the kind referred to in subsection (2)(b) may be included in an agreement unless it is subject to the terms and conditions set out in section 19C or terms and conditions to the like effect.
+- **(4)** No provision of the kind referred to in subsection (2)﻿(b) may be included in an agreement unless it is subject to the terms and conditions set out in section 19C or terms and conditions to the like effect.
 
 - **(5)** Nothing in section 19(2A) or this section prevents an agreement containing other provisions for mutual assistance if those provisions are not of the kind referred to in subsection (2).
 

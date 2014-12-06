@@ -4,9 +4,9 @@
 
   - **(a)** declare that the provisions contained in any agreement or Convention or alteration thereto set out in a schedule of the Order in Council shall have force and effect so far as they relate to New Zealand:
 
-  - **(b)** declare that the provisions of this Act and of the Social Security Act 1964 and Part 6 of the War Pensions Act 1954 and of Part 1 of the New Zealand Superannuation and Retirement Income Act 2001 and of the regulations and orders in force under those Acts shall have effect subject to such modifications as may be required for the purpose of giving effect to the agreement or Convention or alteration thereto:
+  - **(b)** declare that the provisions of this Act and of the Social Security Act 1964 and Part 6 of the Veterans' Support Act 2014 and of Part 1 of the New Zealand Superannuation and Retirement Income Act 2001 and of the regulations and orders in force under those Acts shall have effect subject to such modifications as may be required for the purpose of giving effect to the agreement or Convention or alteration thereto:
 
-  - **(c)** revoke any previous Order in Council which applied in respect of any such agreement or Convention which is no longer in force or which is intended to be no longer in force on the commencement of the Order in Council.
+  - **(c)** revoke any previous Order in Council which applied in respect of any such agreement or Convention that is no longer in force or that is intended to be no longer in force on the commencement of the Order in Council.
 
 - **(2)** The Governor-General may, by the same or a subsequent Order in Council, specify the date on which any Order in Council made under subsection (1) is to come into force, which may be a date before or on or after the date on which the Order in Council is so made.
 
@@ -14,7 +14,7 @@
 
   - **(a)** whether the provision complies with the privacy principles set out in the Privacy Act 1993, having regard to the matters set out in paragraphs (a) to (f) of section 98 of that Act:
 
-  - **(b)** if the provision is of the kind referred to in section 19A(2)(b), the adequacy of the privacy protection given in the other country to information about any individual that may be supplied by New Zealand under the provision.
+  - **(b)** if the provision is of the kind referred to in section 19A(2)﻿(b), the adequacy of the privacy protection given in the other country to information about any individual that may be supplied by New Zealand under the provision.
 
 - **(2B)** Subsection (2A) does not apply to a provision that relates solely to the recovery of moneys paid under the agreement or Convention in excess of that to which the recipient was entitled under that agreement or Convention.
 
@@ -24,8 +24,9 @@
 
 ## History
 
-- Section 19(1)(b): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 19(1)(b): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 19(1)(b): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 19(1)﻿(b): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 19(1)﻿(b): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 19(1)﻿(b): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 19(1)﻿(b): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 19(2A): inserted, on 23 November 2000, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 - Section 19(2B): inserted, on 23 November 2000, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).

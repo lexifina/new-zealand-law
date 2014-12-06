@@ -30,9 +30,9 @@
 
   - **(g)** a party must supply the competent institution of the other party with any information required by that institution to answer any questions or to make any report or return required by a person or body authorised to monitor compliance with that party's privacy laws.
 
-- **(2)** In relation to New Zealand, section 99(4) of the Privacy Act 1993 applies, with any necessary modifications, to an agreement between the competent institutions of the parties under subsection (1)(d).
+- **(2)** In relation to New Zealand, section 99(4) of the Privacy Act 1993 applies, with any necessary modifications, to an agreement between the competent institutions of the parties under subsection (1)﻿(d).
 
 ## History
 
 - Section 19C: inserted, on 23 November 2000, by section 6 of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Section 19C(1)(b): substituted, on 27 April 2002, by section 6 of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Section 19C(1)﻿(b): substituted, on 27 April 2002, by section 6 of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).

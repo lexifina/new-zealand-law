@@ -6,7 +6,7 @@
 
   - **(b)** all money that is purportedly payable to the existing body shall become payable to the Board.
 
-- **(2)** On the commencement of this Act, every person who purports to be an employee of the existing body shall become an employee of the Board but, for the purposes of every enactment, award, determination, contract, and agreement relating to the employment of each such employee, the contract of employment which that employee purports to have with the existing body shall be deemed to have been unbroken and the period of service with the existing body shall be deemed to have been a period of service with the Board.
+- **(2)** On the commencement of this Act, every person who purports to be an employee of the existing body shall become an employee of the Board but, for the purposes of every enactment, award, determination, contract, and agreement relating to the employment of each such employee, the contract of employment that that employee purports to have with the existing body shall be deemed to have been unbroken and the period of service with the existing body shall be deemed to have been a period of service with the Board.
 
 - **(3)** The terms and conditions of employment of each employee to whom subsection (2) applies shall, until varied, be identical with the terms and conditions that purport to be the terms and conditions of that employee's purported employment with the existing body immediately before the commencement of this Act.
 

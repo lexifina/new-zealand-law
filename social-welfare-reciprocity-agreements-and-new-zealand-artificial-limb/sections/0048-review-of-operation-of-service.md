@@ -19,8 +19,8 @@ As soon as practicable after the expiry of the period of 3 years beginning on 1�
 ## History
 
 - Section 48 heading: amended, on 5 December 2013, by section 23(1) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 48: amended, on 5 December 2013, by section 23(2)(a) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 48: amended, on 5 December 2013, by section 23(2)(b) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 48: amended, on 5 December 2013, by section 23(2)﻿(a) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 48: amended, on 5 December 2013, by section 23(2)﻿(b) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 48(a): amended, on 5 December 2013, by section 23(3) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 48(a)(i): amended, on 5 December 2013, by section 23(4) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 48(b)(i): amended, on 5 December 2013, by section 23(3) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 48(a)﻿(i): amended, on 5 December 2013, by section 23(4) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 48(b)﻿(i): amended, on 5 December 2013, by section 23(3) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).

@@ -42,17 +42,17 @@
 
   - **(g)** the party requesting assistance to recover a social security debt must pay the costs of the other party of recovering the debt, including court costs or other fees payable under the laws of that party.
 
-- **(1A)** For the purposes of subsection (1)(a)(ii), a right of review or appeal under the law under which a debt was determined has expired—
+- **(1A)** For the purposes of subsection (1)﻿(a)﻿(ii), a right of review or appeal under the law under which a debt was determined has expired—
 
   - **(a)** if the right has not been exercised within the time limit provided for its exercise; and
 
   - **(b)** irrespective of whether the court or tribunal or body or person that would have jurisdiction in respect of the review or appeal, or any other person, retains a discretion (however expressed in that law) to allow the right of review or appeal to be exercised after that time.
 
-- **(2)** Where any institution, court, or tribunal defers the recovery of a social security debt, or orders or arranges for a social security debt to be paid by instalments, the 5-year period referred to in subsection (1)(a)(iv) is extended by the period of deferral or, as the case requires, the period over which the debt is to be paid by instalments.
+- **(2)** Where any institution, court, or tribunal defers the recovery of a social security debt, or orders or arranges for a social security debt to be paid by instalments, the 5-year period referred to in subsection (1)﻿(a)﻿(iv) is extended by the period of deferral or, as the case requires, the period over which the debt is to be paid by instalments.
 
 ## History
 
 - Section 19B: inserted, on 23 November 2000, by section 6 of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Section 19B(1)(a)(ii): substituted, on 27 April 2002, by section 5(1) of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
-- Section 19B(1)(fa): inserted, on 27 April 2002, by section 5(2) of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Section 19B(1)﻿(a)﻿(ii): substituted, on 27 April 2002, by section 5(1) of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Section 19B(1)﻿(fa): inserted, on 27 April 2002, by section 5(2) of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
 - Section 19B(1A): inserted, on 27 April 2002, by section 5(3) of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).

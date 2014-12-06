@@ -16,9 +16,10 @@
 
     - **(ii)** for taxation or other contribution levied specifically for social security under the laws of that country.
 
-- **(2)** Unless the context otherwise requires, expressions defined in section 3(1) of the Social Security Act 1964 and in section 2 of the War Pensions Act 1954 have in this Act the meanings so defined.
+- **(2)** Unless the context otherwise requires, expressions defined in section 3(1) of the Social Security Act 1964 and in section 7 of the Veterans' Support Act 2014 have in this Act the meanings so defined.
 
 ## History
 
 - Section 2: substituted, on 23 November 2000, by section 4(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 - Section 2(1) *social security debt* paragraph (a): amended, on 7 July 2014, by section 35 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 2(2): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
