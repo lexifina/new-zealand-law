@@ -57,17 +57,17 @@
 
 ## History
 
-- Section 58(1)(b): amended, on 17 May 2005, by section 7(1)(a) of the Defence Amendment Act 2005 (2005 No 49).
-- Section 58(1)(c): amended, on 17 May 2005, by section 7(1)(b) of the Defence Amendment Act 2005 (2005 No 49).
-- Section 58(1)(d): amended, on 17 May 2005, by section 7(1)(c) of the Defence Amendment Act 2005 (2005 No 49).
+- Section 58(1)﻿(b): amended, on 17 May 2005, by section 7(1)﻿(a) of the Defence Amendment Act 2005 (2005 No 49).
+- Section 58(1)﻿(c): amended, on 17 May 2005, by section 7(1)﻿(b) of the Defence Amendment Act 2005 (2005 No 49).
+- Section 58(1)﻿(d): amended, on 17 May 2005, by section 7(1)﻿(c) of the Defence Amendment Act 2005 (2005 No 49).
 - Section 58(3): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
 - Section 58(3): amended, on 17 May 2005, by section 7(2) of the Defence Amendment Act 2005 (2005 No 49).
-- Section 58(3)(b): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
+- Section 58(3)﻿(b): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
 - Section 58(4): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
 - Section 58(4): amended, on 17 May 2005, by section 7(3) of the Defence Amendment Act 2005 (2005 No 49).
-- Section 50(4)(b): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
+- Section 50(4)﻿(b): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
 - Section 58(5): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
 - Section 58(5): amended, on 17 May 2005, by section 7(4) of the Defence Amendment Act 2005 (2005 No 49).
-- Section 58(5)(b): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
+- Section 58(5)﻿(b): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
 - Section 58(11): amended, on 7 July 2010, by section 4 of the Defence Amendment Act 2010 (2010 No 61).
 - Section 58(11): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).

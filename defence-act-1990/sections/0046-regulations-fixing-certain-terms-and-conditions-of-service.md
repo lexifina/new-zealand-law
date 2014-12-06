@@ -1,6 +1,6 @@
 # Section 46: Regulations fixing certain terms and conditions of service
 
-Without limiting the power to make regulations under section 101, regulations may be made under that section, not inconsistent with this Act, the Government Superannuation Fund Act 1956, or the War Pensions Act 1954, relating to all or any of the following matters:
+Without limiting the power to make regulations under section 101, regulations may be made under that section, not inconsistent with this Act, the Government Superannuation Fund Act 1956, or the Veterans' Support Act 2014, relating to all or any of the following matters:
 
 - **(a)** the making of grants in the amounts and circumstances prescribed by the regulations to—
 
@@ -36,4 +36,5 @@ Without limiting the power to make regulations under section 101, regulations ma
 
 ## History
 
+- Section 46: amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 46(a): substituted, on 22 October 2003, by section 3 of the Defence Amendment Act 2003 (2003 No 69).

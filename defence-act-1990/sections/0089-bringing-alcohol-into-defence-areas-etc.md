@@ -31,10 +31,10 @@
 
 - Section 89 heading: amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 89(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 89(1)(a): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
-- Section 89(1)(b): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
-- Section 89(1)(c): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
-- Section 89(2)(c): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
-- Section 89(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 89(1)﻿(a): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 89(1)﻿(b): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 89(1)﻿(c): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 89(2)﻿(c): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 89(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 89(5): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 89(5A): inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).

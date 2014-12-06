@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 32(1)(d): substituted, on 28 July 1997, by section 5(1) of the Defence Amendment Act 1997 (1997 No 41).
+- Section 32(1)﻿(d): substituted, on 28 July 1997, by section 5(1) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 32(1A): inserted, on 28 July 1997, by section 5(2) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 32(3): amended, on 28 July 1997, by section 5(3) of the Defence Amendment Act 1997 (1997 No 41).

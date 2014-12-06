@@ -14,7 +14,7 @@
 
   - **(f)** approve the conducting of training courses or other activities by any unit of the cadet forces within a defence area under the supervision and direction of a member of the Armed Forces.
 
-- **(2)** When a member of the Armed Forces is engaged in directing, supervising, or assisting a unit of the cadet forces under subsection (1)(e), that member shall be deemed to be on duty.
+- **(2)** When a member of the Armed Forces is engaged in directing, supervising, or assisting a unit of the cadet forces under subsection (1)﻿(e), that member shall be deemed to be on duty.
 
 - **(3)** The terms and conditions of service of cadet officers and other members of the cadet forces determined by the Chief of Defence Force under subsection (1) shall be promulgated in such a manner as the Chief of Defence Force directs.
 
@@ -24,10 +24,10 @@
 
 - Section 78(1): amended, on 28 July 1997, by section 19(a) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 78(1): amended, on 28 July 1997, by section 19(b) of the Defence Amendment Act 1997 (1997 No 41).
-- Section 78(1)(a): amended, on 28 July 1997, by section 19(a) of the Defence Amendment Act 1997 (1997 No 41).
-- Section 78(1)(e): amended, on 15 November 2000, by section 5(a) of the Defence Amendment Act 2000 (2000 No 59).
-- Section 78(1)(f): amended, on 15 November 2000, by section 5(a) of the Defence Amendment Act 2000 (2000 No 59).
-- Section 78(1)(f): amended, on 15 November 2000, by section 5(b) of the Defence Amendment Act 2000 (2000 No 59).
+- Section 78(1)﻿(a): amended, on 28 July 1997, by section 19(a) of the Defence Amendment Act 1997 (1997 No 41).
+- Section 78(1)﻿(e): amended, on 15 November 2000, by section 5(a) of the Defence Amendment Act 2000 (2000 No 59).
+- Section 78(1)﻿(f): amended, on 15 November 2000, by section 5(a) of the Defence Amendment Act 2000 (2000 No 59).
+- Section 78(1)﻿(f): amended, on 15 November 2000, by section 5(b) of the Defence Amendment Act 2000 (2000 No 59).
 - Section 78(2): amended, on 15 November 2000, by section 5(a) of the Defence Amendment Act 2000 (2000 No 59).
 - Section 78(2): amended, on 15 November 2000, by section 5(c) of the Defence Amendment Act 2000 (2000 No 59).
 - Section 78(3): amended, on 28 July 1997, by section 19(c) of the Defence Amendment Act 1997 (1997 No 41).

@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 12(1)(b): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
-- Section 12(2)(a): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
+- Section 12(1)﻿(b): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
+- Section 12(2)﻿(a): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).

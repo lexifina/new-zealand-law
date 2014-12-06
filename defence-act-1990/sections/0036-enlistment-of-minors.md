@@ -32,11 +32,11 @@
 
   - **(b)** a written acknowledgment by the person giving the consent that he or she is aware that the person enlisting will be liable for active service at any time after that person attains the age of 18 years.
 
-- **(5)** An acknowledgment referred to in subsection (4)(b) need not be given or signified separately from the written consent if the consent is given on a form that contains a conspicuous statement to the effect that the person enlisting will be liable for active service outside New Zealand at any time after attaining the relevant (specified) age.
+- **(5)** An acknowledgment referred to in subsection (4)﻿(b) need not be given or signified separately from the written consent if the consent is given on a form that contains a conspicuous statement to the effect that the person enlisting will be liable for active service outside New Zealand at any time after attaining the relevant (specified) age.
 
 - **(6)** If any such application is not accompanied by the required consent, it shall be accompanied by a statement of the reasons as to why consent has not or cannot be obtained.
 
-- **(7)** The enlistment of any person pursuant to this section shall be binding on that person notwithstanding anything to the contrary in the Minors Contracts Act 1969 or any other enactment.
+- **(7)** The enlistment of any person pursuant to this section shall be binding on that person notwithstanding anything to the contrary in the Minors’ Contracts Act 1969 or any other enactment.
 
 - **(8)** For the purposes of this section, a person shall be deemed to be under a disability if, by reason of his or her mental condition, that person is unable to understand the nature of any objection or, as the case may be, any consent made or given for the purposes of this section.
 
@@ -44,10 +44,10 @@
 
 - Section 36(1): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
 - Section 36(1): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 36(2)(c): substituted, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
-- Section 36(2)(c): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 36(2)﻿(c): substituted, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
+- Section 36(2)﻿(c): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
 - Section 36(4): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
 - Section 36(4): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 36(4)(a)(vii): substituted, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
-- Section 36(4)(a)(vii): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
-- Section 36(4)(b): substituted, on 27 September 2001, by section 4 of the Defence Amendment Act 2001 (2001 No 62).
+- Section 36(4)﻿(a)﻿(vii): substituted, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
+- Section 36(4)﻿(a)﻿(vii): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 36(4)﻿(b): substituted, on 27 September 2001, by section 4 of the Defence Amendment Act 2001 (2001 No 62).

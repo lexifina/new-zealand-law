@@ -40,7 +40,7 @@
 
   **component**, in relation to the Navy or the Army or the Air Force, means the regular force or a territorial force or a reserve force of that Service
 
-  **defence area** means any land, water, or part of the seabed, or any building, or part of a building, either in New Zealand or elsewhere, that is set apart, used, or occupied for the purposes of the Defence Force, whether the property is owned by the Crown or is used or occupied by or on behalf of the Defence Force with the consent of the owner or is requisitioned under section 10(2)(b); and more particularly includes—
+  **defence area** means any land, water, or part of the seabed, or any building, or part of a building, either in New Zealand or elsewhere, that is set apart, used, or occupied for the purposes of the Defence Force, whether the property is owned by the Crown or is used or occupied by or on behalf of the Defence Force with the consent of the owner or is requisitioned under section 10(2)﻿(b); and more particularly includes—
 
   - **(a)** every naval establishment, army camp, and air force base:
 
@@ -198,7 +198,7 @@
 
 ## History
 
-- Section 2(1) *Civil Staff*: amended, on 28 July 1997, by section 3(2)(a) of the Defence Amendment Act 1997 (1997 No 41).
+- Section 2(1) *Civil Staff*: amended, on 28 July 1997, by section 3(2)﻿(a) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 2(1) *defence area*: amended, on 28 July 1997, by section 2(1) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 2(1) *intellectual property*: inserted, on 28 July 1997, by section 2(2) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 2(1) *New Zealand force*: inserted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).

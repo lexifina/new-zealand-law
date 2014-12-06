@@ -26,6 +26,6 @@
 
 - Section 74(1): substituted, on 28 July 1997, by section 17(1) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 74(1A): inserted, on 28 July 1997, by section 17(1) of the Defence Amendment Act 1997 (1997 No 41).
-- Section 74(2)(a): substituted, on 22 October 2003, by section 5 of the Defence Amendment Act 2003 (2003 No 69).
-- Section 74(2)(b): substituted, on 22 October 2003, by section 5 of the Defence Amendment Act 2003 (2003 No 69).
-- Section 74(2)(c): added, on 28 July 1997, by section 17(2) of the Defence Amendment Act 1997 (1997 No 41).
+- Section 74(2)﻿(a): substituted, on 22 October 2003, by section 5 of the Defence Amendment Act 2003 (2003 No 69).
+- Section 74(2)﻿(b): substituted, on 22 October 2003, by section 5 of the Defence Amendment Act 2003 (2003 No 69).
+- Section 74(2)﻿(c): added, on 28 July 1997, by section 17(2) of the Defence Amendment Act 1997 (1997 No 41).

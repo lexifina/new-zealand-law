@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 8(3)(a): substituted, on 17 May 2005, by section 3 of the Defence Amendment Act 2005 (2005 No 49).
-- Section 8(3)(b): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
+- Section 8(3)﻿(a): substituted, on 17 May 2005, by section 3 of the Defence Amendment Act 2005 (2005 No 49).
+- Section 8(3)﻿(b): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).

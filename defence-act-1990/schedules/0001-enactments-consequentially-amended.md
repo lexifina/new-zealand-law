@@ -28,7 +28,7 @@
 
 ### Visiting Forces Act 1939 (1939 No 36) (RS Vol 11, p 807)
 
-> Schedule 1 *Fire Service Act 1975*: item(s) repealed, on 1 January 1991, by section 14(2)(b) of the Fire Service Amendment Act 1990 (1990 No 136).
+> Schedule 1 *Fire Service Act 1975*: item(s) repealed, on 1 January 1991, by section 14(2)﻿(b) of the Fire Service Amendment Act 1990 (1990 No 136).
 
 > Schedule 1 *Naval and Victualling Stores Act 1908*: item(s) repealed, on 3 June 1998, by section 2(2) of the Naval and Victualling Stores Act Repeal Act 1998 (1998 No 55).
 

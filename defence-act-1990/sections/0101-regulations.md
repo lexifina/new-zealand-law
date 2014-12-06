@@ -22,7 +22,7 @@
 
   - **(e)** controlling the packing, marking, handling, carriage, storage, and use in defence areas of hazardous substances as defined in section 2 of the Hazardous Substances and New Organisms Act 1996:
 
-  - **(f)** providing for the enlistment of forces under section 11(3)(e), (4)(d), or (5)(d), and providing for the terms and conditions of service of those forces:
+  - **(f)** providing for the enlistment of forces under section 11(3)﻿(e), (4)﻿(d), or (5)﻿(d), and providing for the terms and conditions of service of those forces:
 
   - **(g)** providing for such matters as are specified in section 46 or section 93:
 
@@ -48,10 +48,10 @@
 
 ## History
 
-- Section 101(1)(b): substituted, on 28 July 1997, by section 21 of the Defence Amendment Act 1997 (1997 No 41).
-- Section 101(1)(e): substituted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Section 101(1)(f): substituted, on 22 October 2003, by section 6 of the Defence Amendment Act 2003 (2003 No 69).
-- Section 101(1)(ga): inserted, on 3 June 1998, by section 7 of the Defence Amendment Act 1998 (1998 No 39).
-- Section 101(1)(gb): inserted, on 3 June 1998, by section 7 of the Defence Amendment Act 1998 (1998 No 39).
-- Section 101(1)(gc): inserted, on 15 December 2005, by section 5 of the Defence Amendment Act (No 2) 2005 (2005 No 100).
-- Section 101(1)(gc): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 101(1)﻿(b): substituted, on 28 July 1997, by section 21 of the Defence Amendment Act 1997 (1997 No 41).
+- Section 101(1)﻿(e): substituted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 101(1)﻿(f): substituted, on 22 October 2003, by section 6 of the Defence Amendment Act 2003 (2003 No 69).
+- Section 101(1)﻿(ga): inserted, on 3 June 1998, by section 7 of the Defence Amendment Act 1998 (1998 No 39).
+- Section 101(1)﻿(gb): inserted, on 3 June 1998, by section 7 of the Defence Amendment Act 1998 (1998 No 39).
+- Section 101(1)﻿(gc): inserted, on 15 December 2005, by section 5 of the Defence Amendment Act (No 2) 2005 (2005 No 100).
+- Section 101(1)﻿(gc): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

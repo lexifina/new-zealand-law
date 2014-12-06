@@ -1,6 +1,6 @@
 # Section 52: Members may give notice of intention to leave regular forces
 
-- **(1)** Subject to section 38(2)(b) and sections 53 to 57, a member of the regular forces may terminate his or her service in the regular forces at any time by giving notice to the officer in command of the member’s ship or unit.
+- **(1)** Subject to section 38(2)﻿(b) and sections 53 to 57, a member of the regular forces may terminate his or her service in the regular forces at any time by giving notice to the officer in command of the member’s ship or unit.
 
 - **(2)** A notice given by a member of the regular forces for the purposes of this section shall be in writing, and the period of the notice shall commence to run on the day on which it is given to the officer in command of the member’s ship or unit.
 

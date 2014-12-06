@@ -28,7 +28,7 @@
 
 - Section 29 heading: substituted, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
 - Section 29(1): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
-- Section 29(1)(b): substituted, on 17 May 2005, by section 5 of the Defence Amendment Act 2005 (2005 No 49).
-- Section 29(1)(c): substituted, on 17 May 2005, by section 5 of the Defence Amendment Act 2005 (2005 No 49).
-- Section 29(1)(d): substituted, on 17 May 2005, by section 5 of the Defence Amendment Act 2005 (2005 No 49).
+- Section 29(1)﻿(b): substituted, on 17 May 2005, by section 5 of the Defence Amendment Act 2005 (2005 No 49).
+- Section 29(1)﻿(c): substituted, on 17 May 2005, by section 5 of the Defence Amendment Act 2005 (2005 No 49).
+- Section 29(1)﻿(d): substituted, on 17 May 2005, by section 5 of the Defence Amendment Act 2005 (2005 No 49).
 - Section 29(6): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).

@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 24(2)(e)(iv): amended, on 28 July 1997, by section 4 of the Defence Amendment Act 1997 (1997 No 41).
+- Section 24(2)﻿(e)﻿(iv): amended, on 28 July 1997, by section 4 of the Defence Amendment Act 1997 (1997 No 41).

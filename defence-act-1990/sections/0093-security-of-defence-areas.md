@@ -30,15 +30,15 @@
 
 - Section 93(1): amended, on 3 June 1998, by section 6(a) of the Defence Amendment Act 1998 (1998 No 39).
 - Section 93(1): amended, on 3 June 1998, by section 6(c) of the Defence Amendment Act 1998 (1998 No 39).
-- Section 93(2)(a): amended, on 3 June 1998, by section 6(a) of the Defence Amendment Act 1998 (1998 No 39).
-- Section 93(2)(a): amended, on 3 June 1998, by section 6(c) of the Defence Amendment Act 1998 (1998 No 39).
-- Section 93(2)(b): amended, on 3 June 1998, by section 6(e) of the Defence Amendment Act 1998 (1998 No 39).
-- Section 93(2)(c): amended, on 3 June 1998, by section 6(d) of the Defence Amendment Act 1998 (1998 No 39).
-- Section 93(2)(c): amended, on 3 June 1998, by section 6(e) of the Defence Amendment Act 1998 (1998 No 39).
-- Section 93(2)(c)(i): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 93(2)(c)(ii): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 93(2)(c)(ii): amended, on 3 June 1998, by section 6(b) of the Defence Amendment Act 1998 (1998 No 39).
-- Section 93(2)(d): amended, on 3 June 1998, by section 6(b) of the Defence Amendment Act 1998 (1998 No 39).
-- Section 93(2)(e): amended, on 3 June 1998, by section 6(b) of the Defence Amendment Act 1998 (1998 No 39).
-- Section 93(2)(f): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 93(2)(h): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 93(2)﻿(a): amended, on 3 June 1998, by section 6(a) of the Defence Amendment Act 1998 (1998 No 39).
+- Section 93(2)﻿(a): amended, on 3 June 1998, by section 6(c) of the Defence Amendment Act 1998 (1998 No 39).
+- Section 93(2)﻿(b): amended, on 3 June 1998, by section 6(e) of the Defence Amendment Act 1998 (1998 No 39).
+- Section 93(2)﻿(c): amended, on 3 June 1998, by section 6(d) of the Defence Amendment Act 1998 (1998 No 39).
+- Section 93(2)﻿(c): amended, on 3 June 1998, by section 6(e) of the Defence Amendment Act 1998 (1998 No 39).
+- Section 93(2)﻿(c)﻿(i): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 93(2)﻿(c)﻿(ii): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 93(2)﻿(c)﻿(ii): amended, on 3 June 1998, by section 6(b) of the Defence Amendment Act 1998 (1998 No 39).
+- Section 93(2)﻿(d): amended, on 3 June 1998, by section 6(b) of the Defence Amendment Act 1998 (1998 No 39).
+- Section 93(2)﻿(e): amended, on 3 June 1998, by section 6(b) of the Defence Amendment Act 1998 (1998 No 39).
+- Section 93(2)﻿(f): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 93(2)﻿(h): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

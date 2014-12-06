@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Veterans’ Support Act 2014 (2014 No 56): section 278
+
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): section 417(1)
@@ -29,7 +31,7 @@ Financial Markets Authority Act 2011 (2011 No 5): section 82
 
 Defence Amendment Act 2010
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Defence Amendment Act (No 2) 2007
 
@@ -87,4 +89,4 @@ Defence Amendment Act 1992 (1992 No 62)
 
 Employment Contracts Act 1991 (1991 No 22): section 154
 
-Fire Service Amendment Act 1990 (1990 No 136): section 14(2)(b)
+Fire Service Amendment Act 1990 (1990 No 136): section 14(2)﻿(b)

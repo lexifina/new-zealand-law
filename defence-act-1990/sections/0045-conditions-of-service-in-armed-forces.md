@@ -39,7 +39,7 @@
 - Section 45(2): amended, on 28 July 1997, by section 7(b) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 45(3): amended, on 28 July 1997, by section 7(b) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 45(4): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 45(4)(b): substituted, on 17 May 2005, by section 6 of the Defence Amendment Act 2005 (2005 No 49).
-- Section 45(4)(c): substituted, on 17 May 2005, by section 6 of the Defence Amendment Act 2005 (2005 No 49).
-- Section 45(4)(d): substituted, on 17 May 2005, by section 6 of the Defence Amendment Act 2005 (2005 No 49).
+- Section 45(4)﻿(b): substituted, on 17 May 2005, by section 6 of the Defence Amendment Act 2005 (2005 No 49).
+- Section 45(4)﻿(c): substituted, on 17 May 2005, by section 6 of the Defence Amendment Act 2005 (2005 No 49).
+- Section 45(4)﻿(d): substituted, on 17 May 2005, by section 6 of the Defence Amendment Act 2005 (2005 No 49).
 - Section 45(5): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

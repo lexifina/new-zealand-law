@@ -24,7 +24,7 @@
 
   - **(c)** be responsible to the Chief of Defence Force for the implementation of policies, plans, and programmes prescribed or approved in accordance with this Act in relation to the Air Force.
 
-- **(4)** Where the Chief of Defence Force places a joint force under the command of a Chief of Service pursuant to section 12(1)(b), that Chief of Service shall, under the Chief of the Defence Force, command that force through the joint force commander; and nothing in subsections (1) to (3) shall authorise a Chief of Service to exercise command over a joint force, or any part of a joint force, unless the Chief of the Defence Force has placed that joint force under the command of that Chief of Service.
+- **(4)** Where the Chief of Defence Force places a joint force under the command of a Chief of Service pursuant to section 12(1)﻿(b), that Chief of Service shall, under the Chief of the Defence Force, command that force through the joint force commander; and nothing in subsections (1) to (3) shall authorise a Chief of Service to exercise command over a joint force, or any part of a joint force, unless the Chief of the Defence Force has placed that joint force under the command of that Chief of Service.
 
 - **(5)** The Chief of Defence Force shall give to each Chief of Service written terms of reference (not being inconsistent with any of the provisions of this Act) setting out the terms and conditions of appointment as Chief of Navy or Chief of Army or Chief of Air Force, as the case may be; and it shall be the duty of each Chief of Service to perform the functions and to exercise the powers of that appointment in accordance with those terms of reference.
 

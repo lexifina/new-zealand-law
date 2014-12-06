@@ -16,7 +16,7 @@
 
     - **(ii)** liable to serve outside New Zealand pursuant to an offer under section 50.
 
-- **(5)** Except in time of war or other like emergency, or in the event of an actual or imminent emergency involving the deployment of members of the Armed Forces outside New Zealand, a member of the Armed Forces shall not be dealt with under subsection (4)(b)(ii) without that member’s consent.
+- **(5)** Except in time of war or other like emergency, or in the event of an actual or imminent emergency involving the deployment of members of the Armed Forces outside New Zealand, a member of the Armed Forces shall not be dealt with under subsection (4)﻿(b)﻿(ii) without that member’s consent.
 
 ## History
 

@@ -34,5 +34,5 @@
 
 ## History
 
-- Section 25(1)(b)(iii): amended, on 1 July 1999, by section 8 of the Veterans’ Affairs Act 1999 (1999 No 76).
-- Section 25(1)(c): added, on 1 July 1999, by section 8 of the Veterans’ Affairs Act 1999 (1999 No 76).
+- Section 25(1)﻿(b)﻿(iii): amended, on 1 July 1999, by section 8 of the Veterans’ Affairs Act 1999 (1999 No 76).
+- Section 25(1)﻿(c): added, on 1 July 1999, by section 8 of the Veterans’ Affairs Act 1999 (1999 No 76).

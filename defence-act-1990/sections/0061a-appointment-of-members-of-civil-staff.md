@@ -11,4 +11,4 @@
 ## History
 
 - Section 61A: inserted, on 28 July 1997, by section 12 of the Defence Amendment Act 1997 (1997 No 41).
-- Section 61A(1)(b): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 61A(1)﻿(b): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

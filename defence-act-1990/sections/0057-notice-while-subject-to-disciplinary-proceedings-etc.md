@@ -14,7 +14,7 @@
 
   that member’s period of service shall not be deemed to have been completed until the proceedings have been completed, and the member has served any sentence of imprisonment or detention imposed as a result of those proceedings.
 
-- **(3)** Notwithstanding subsection (3) of section 52 but subject to subsection (2)(b) of this section, if a member of the regular forces who is serving a sentence of imprisonment or detention gives notice under that section, that member’s period of service shall not be deemed to have been completed until the member has served that sentence.
+- **(3)** Notwithstanding subsection (3) of section 52 but subject to subsection (2)﻿(b) of this section, if a member of the regular forces who is serving a sentence of imprisonment or detention gives notice under that section, that member’s period of service shall not be deemed to have been completed until the member has served that sentence.
 
 ## History
 
