@@ -4702,9 +4702,9 @@ Canterbury earthquake relief) for the purposes of that section
 
 **portable veteran’s pension** means a veteran's pension paid or payable overseas under—
 
-- **(a)** section 74J(2)(a) of the War Pensions Act 1954, or under section 74J(2)(b) where the pensioner is residing in a country to which section 74J(1)(a) of that Act applies; or
+- **(a)** section 182(1)(a) of the Veterans' Support Act 2014, or under section 182(1)(b) where the pensioner is residing in a country to which section 181(a) of that Act applies; or
 
-- **(b)** section 74O of the War Pensions Act 1954; or
+- **(b)** section 191 of the Veterans' Support Act 2014; or
 
 - **(c)** section 19 of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990
 
@@ -6581,7 +6581,7 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **Venture Investment Fund** means the company called New Zealand Venture Investment Fund Limited that is listed in Schedule 2 of the Crown Entities Act 2004
 
-**veteran’s pension** means a veteran's pension, other than a portable veteran's pension, paid or payable under Part 6 of the War Pensions Act 1954
+**veteran’s pension** means a veteran's pension, other than a portable veteran's pension, paid or payable under Part 6 of the Veterans' Support Act 2014
 
 **volunteer** is defined in section CW 62B (Voluntary activities) for the purposes of that section
 
@@ -7265,6 +7265,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *portable New Zealand superannuation*: substituted, on 5 January 2010, by section 118(20) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *portable New Zealand superannuation* paragraph (c): amended, on 5 December 2013, by section 12(2)(b) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section YA 1 *portable veteran's pension*: substituted, on 5 January 2010, by section 118(20) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *portable veteran’s pension* paragraph (a): replaced, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
+- Section YA 1 *portable veteran’s pension* paragraph (b): replaced, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
 - Section YA 1 *portable veteran's pension* paragraph (c): amended, on 5 December 2013, by section 12(2)(c) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section YA 1 *portfolio allocation period*: repealed, on 1 April 2010, by section 557(154) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *portfolio calculation period*: repealed, on 1 April 2010, by section 557(154) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -7494,6 +7496,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *venture investment agreement*: amended, on 1 April 2008, by section 550(67) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *Venture Investment Fund*: amended, on 18 July 2013, by section 57 of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section YA 1 *veteran's pension*: replaced, on 17 July 2013, by section 98(41) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 *veteran’s pension*: amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
 - Section YA 1 *volunteer*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(219) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *voting interest* paragraph (a): amended, on 2 November 2012, by section 154(41) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 *voting interest* paragraph (b): amended, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

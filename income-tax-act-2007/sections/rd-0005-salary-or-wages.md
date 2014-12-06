@@ -14,6 +14,8 @@
 
     - **(iii)** an accident compensation earnings-related payment; and
 
+    - **(iv)** weekly income compensation under subpart 4 of Part 3 of the Veterans' Support Act 2014 or weekly compensation under subpart 5 of Part 4 of that Act; and
+
   - **(c)** does not include—
 
     - **(i)** an amount of exempt income:
@@ -68,7 +70,7 @@
 
   - **(b)** an income-tested benefit:
 
-  - **(bb)** a veteran's pension, other than a veteran's pension paid under section 74J(2)(b) of the War Pensions Act 1954:
+  - **(bb)** a veteran's pension, other than a veteran's pension paid under section 182 of the Veterans' Support Act 2014:
 
   - **(bc)** New Zealand superannuation, other than New Zealand superannuation paid under section 26(2)(b) of the New Zealand Superannuation and Retirement Income Act 2001:
 
@@ -93,6 +95,7 @@
 ## History
 
 - Section RD 5(1)(b)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 504(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5(1)(b)(iv): inserted, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
 - Section RD 5(1)(c)(v): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 126(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 5(1)(c)(v): substituted (with effect on 1 April 2008), on 6 October 2009, by section 504(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(1)(c)(vi): amended, on 1 April 2012, by section 8(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
@@ -107,6 +110,7 @@
 - Section RD 5(6)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 504(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(6)(b): substituted, on 5 January 2010, by section 102 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 5(6)(bb): inserted, on 5 January 2010, by section 102 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 5(6)(bb): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
 - Section RD 5(6)(bc): inserted, on 5 January 2010, by section 102 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 5(6)(bd): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section RD 5(6)(c): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 122(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

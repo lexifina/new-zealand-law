@@ -18,12 +18,12 @@
 
   - **(c)** a person who is taking parental leave under the Parental Leave and Employment Protection Act 1987 for which a parental leave payment under Part 7A of that Act is payable, is treated as employed in the week for the number of hours for which they would have worked but for the period of parental leave:
 
-  - **(d)** a person who receives or will receive weekly compensation from the Accident Compensation Corporation as a surviving spouse or partner of a deceased claimant is treated as being employed, during the week to which that compensation relates, for the number of hours that the deceased claimant would have been employed for in a week before dying, but for their incapacity.
+  - **(d)** a person who receives or will receive weekly compensation from the Accident Compensation Corporation, Veterans' Affairs New Zealand, or both, as a surviving spouse or partner of a deceased claimant is treated as being employed, during the week to which that compensation relates, for the number of hours that the deceased claimant would have been employed for in a week before dying, but for their incapacity.
     The number of hours under this paragraph are in addition to the person's own hours.
 
 ### Incapacity
 
-- **(3)** The incapacity referred to in subsection (2)(b) and (d) is an incapacity due to personal injury by accident for which an accident compensation earnings-related payment has been, is being, or will be paid.
+- **(3)** The incapacity referred to in subsection (2)(b) and (d) is an incapacity due to personal injury by accident for which an accident compensation earnings-related payment, weekly income compensation under subpart 4 of Part 3 of the Veterans' Support Act 2014 or weekly compensation under subpart 5 of Part 4 of that Act, or both, has been, is being, or will be paid.
 
 *Defined in this Act: accident compensation earnings-related payment, civil union partner, de facto partner, employment, pay, pay period, spouse*
 
@@ -33,5 +33,7 @@
 - Section MA 7(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 349(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MA 7(2)(c): amended (with effect on 1 April 2008), on 2 November 2012, by section 120(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MA 7(2)(d): inserted (with effect on 1 April 2008), on 2 November 2012, by section 120(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MA 7(2)(d): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
+- Section MA 7(3): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
 - Section MA 7(3): amended (with effect on 1 April 2008), on 2 November 2012, by section 120(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MA 7 list of defined terms *employment*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 349(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
