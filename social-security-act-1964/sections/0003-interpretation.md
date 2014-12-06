@@ -26,7 +26,7 @@
 
   - **(b)** includes—
 
-    - **(i)** New Zealand superannuation payable under the New Zealand Superannuation and Retirement Income Act 2001 and veterans' pensions payable under Part 6 of the War Pensions Act 1954 (including, without limitation, any New Zealand superannuation, or veteran's pension, payable under that Act by virtue of an agreement or convention given effect in relation to New Zealand by an order under section 19 of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990):
+    - **(i)** New Zealand superannuation payable under the New Zealand Superannuation and Retirement Income Act 2001 and veterans' pensions payable under Part 6 of the Veterans' Support Act 2014 (including, without limitation, any New Zealand superannuation, or veteran's pension, payable under that Act by virtue of an agreement or convention given effect in relation to New Zealand by an order under section 19 of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990):
 
     - **(ia)**
 
@@ -240,11 +240,11 @@
 
   - **(f)** does not include—
 
-    - **(i)** any benefit, grant, allowance, or concession received under this Act or Part 6 of the War Pensions Act 1954 or the New Zealand Superannuation and Retirement Income Act 2001, including the value of any benefit under Part 2 of this Act:
+    - **(i)** any benefit, grant, allowance, or concession received under this Act or Part 6 of the Veterans' Support Act 2014 or the New Zealand Superannuation and Retirement Income Act 2001, including the value of any benefit under Part 2 of this Act:
 
-    - **(ii)** any pension or allowance under the War Pensions Act 1954 received by any person by reason of his or her own disablement:
+    - **(ii)** any pension or allowance under the Veterans' Support Act 2014 received by any person by reason of his or her own disablement:
 
-    - **(iii)** any pension received under Part 2 or Part 4 or Part 5 of the War Pensions Act 1954 by the surviving spouse or partner of a deceased member of the New Zealand or any other Commonwealth forces or of the Emergency Reserve Corps or of the New Zealand mercantile marine in respect of the death of that member:
+    - **(iii)** any pension received under the Veterans' Support Act 2014 by the surviving spouse or partner of a deceased member of the New Zealand or any other Commonwealth forces or of the Emergency Reserve Corps or of the New Zealand mercantile marine in respect of the death of that member:
 
     - **(iv)** any pension or other periodical allowance or any part thereof received by any person from the Government of any Commonwealth country (other than New Zealand) which the chief executive determines is analogous to a pension or allowance specified in subparagraph (ii) or subparagraph (iii):
 
@@ -344,11 +344,7 @@
 
   - **(e)** a supported living payment:
 
-  - **(f)** New Zealand superannuation payable at the appropriate rate in clause 2 of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001 or a veteran's pension payable—
-
-    - **(i)** at the appropriate rate in clause 1 of Schedule 11 of the War Pensions Act 1954 if the pension is subject to abatement under section 74D of that Act; or
-
-    - **(ii)** at the appropriate rate in clause 2 of Schedule 11 of the War Pensions Act 1954:
+  - **(f)** New Zealand superannuation payable at the appropriate rate in clause 2 of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001 or a veteran's pension payable under Part 6 of the Veterans' Support Act 2014 if the pension is subject to abatement under section 171 of that Act:
 
   - **(g)** an orphan's benefit:
 
@@ -530,7 +526,7 @@
 
   **union** has the same meaning as in section 5 of the Employment Relations Act 2000
 
-  **veteran's pension** means a veteran's pension payable under Part 6 of the War Pensions Act 1954
+  **veteran's pension** means a veteran's pension payable under Part 6 of the Veterans' Support Act 2014
 
   **work test**, in relation to a person, means the person's obligations under section 102A(1); and **work test obligations** has a corresponding meaning
 
@@ -632,7 +628,7 @@
 
 - **(2A)**
 
-- **(3)** Except for the purposes of a means assessment under Part 4, and notwithstanding the definition of the term income in subsection (1), where it is necessary to determine, for the purposes of this Act or Part 6 of the War Pensions Act 1954 or the New Zealand Superannuation and Retirement Income Act 2001, the income of any person who—
+- **(3)** Except for the purposes of a means assessment under Part 4, and notwithstanding the definition of the term income in subsection (1), where it is necessary to determine, for the purposes of this Act or Part 6 of the Veterans' Support Act 2014 or the New Zealand Superannuation and Retirement Income Act 2001, the income of any person who—
 
   - **(a)** meets the residential qualification for New Zealand superannuation set out in the New Zealand Superannuation and Retirement Income Act 2001; and
 
@@ -687,6 +683,7 @@
 - Section 3(1) *benefit* paragraph (a): amended, on 1 July 2001, by section 13(1) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 3(1) *benefit* paragraph (aa): repealed, on 1 July 2001, by section 13(2) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 3(1) *benefit* paragraph (b)(i): replaced, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 3(1) *benefit* paragraph (b)(i): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 3(1) *benefit* paragraph (b)(i): amended, on 5 December 2013, by section 15(3) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 3(1) *benefit* paragraph (b)(i): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 3(1) *benefit* paragraph (b)(ia): repealed, on 15 April 2005, by section 3(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
@@ -764,10 +761,13 @@
 - Section 3(1) *income* paragraph (d)(iva): inserted, on 1 July 2002, by section 6 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 3(1) *income* paragraph (d)(iv): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *income* paragraph (d)(v): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 3(1) *income* paragraph (f)(i): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 3(1) *income* paragraph (f)(i): amended, on 5 December 2013, by section 15(5)(a) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 3(1) *income* paragraph (f)(i): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 3(1) *income* paragraph (f)(i): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 3(1) *income* paragraph (f)(i): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 3(1) *income* paragraph (f)(ii): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 3(1) *income* paragraph (f)(iii): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 3(1) *income* paragraph (f)(iii): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *income* paragraph (f)(iv): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) *income* paragraph (f)(iva): inserted, on 1 September 1998, by section 11(3) of the Social Security Amendment Act 1998 (1998 No 19).
@@ -812,8 +812,7 @@
 - Section 3(1) *income-tested benefit* paragraph (b): amended, on 15 July 2013, by section 85(1)(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *income-tested benefit* paragraph (d): repealed, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) *income-tested benefit* paragraph (e): amended, on 15 July 2013, by section 96(1)(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 3(1) *income-tested benefit* paragraph (f): replaced, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 3(1) *income-tested benefit* paragraph (f): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 3(1) *income-tested benefit* paragraph (f): replaced, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 3(1) *income-tested benefit* paragraph (h): repealed, on 15 April 2005, by section 3(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 3(1) *income-tested benefit* paragraph (j): repealed, on 15 July 2013, by section 70(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *income-tested benefit* paragraph (k): inserted, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
@@ -888,6 +887,7 @@
 - Section 3(1) *transitional retirement benefit*: repealed, on 15 April 2005, by section 3(3) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 3(1) *union*: replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 3(1) *veteran's pension*: replaced, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 3(1) *veteran’s pension*: amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 3(1) *work preparation exercise*: repealed, on 15 July 2013, by section 98(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) *work test*: replaced, on 1 October 1998, by section 2(3) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 3(1) *work test*: amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -934,6 +934,7 @@
 - Section 3(2): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(2A): repealed, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(3): inserted, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 3(3): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 3(3): amended, on 5 December 2013, by section 15(5)(b) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 3(3): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 3(3): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).

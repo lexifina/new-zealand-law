@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Veterans' Support Act 2014 (2014 No 56): section 278
+
 Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014
 
 Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014

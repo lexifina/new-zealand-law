@@ -40,7 +40,7 @@
 
     - **(ii)** failing to apply for suitable employment that requires candidates to undertake drug tests; or
 
-  - **(l)** a decision to decline a claim for a veteran's pension under section 70 of the War Pensions Act 1954, or to cancel any such pension, in either case on the ground of the applicant's or beneficiary's mental or physical infirmity.
+  - **(l)** a decision to decline a claim for a veteran's pension under section 164 of the Veterans' Support Act 2014, or to cancel any such pension, in either case on the ground of the applicant's or beneficiary's mental or physical infirmity.
 
 - **(2)** An appeal under this section must be made within—
 
@@ -67,3 +67,4 @@
 ## History
 
 - Section 10B: inserted, on 15 July 2013, by section 62 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 10B(1)(l): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).

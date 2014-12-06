@@ -22,7 +22,7 @@
 
     - **(i)** this Act or the New Zealand Superannuation and Retirement Income Act 2001; or
 
-    - **(ii)** the War Pensions Act 1954 (other than a war disability pension); and
+    - **(ii)** the Veterans' Support Act 2014 (other than a disablement pension under Part 3 of that Act); and
 
   - **(b)** the gross amount of any payment received in consideration of providing board and lodgings to any person in excess of 2—
 
@@ -86,6 +86,7 @@
 - Section 69FA(1) *income* paragraph (a)(i): amended, on 5 December 2013, by section 15(5)(c) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 69FA(1) *income* paragraph (a)(i): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 69FA(1) *income* paragraph (a)(i): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 69FA *income* paragraph (a)(ii): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 69FA(1) *medical services*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 69FA(2): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 69FA(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

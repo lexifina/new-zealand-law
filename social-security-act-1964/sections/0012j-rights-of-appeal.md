@@ -8,7 +8,9 @@
 
   - **(b)** a welfare programme approved by the Minister under section 124(1)(d); or
 
-  - **(c)** Part 6 of the War Pensions Act 1954; or
+  - **(c)**
+
+  - **(cb)** Part 6 of the Veterans' Support Act 2014, subject to section 175(2) of that Act; or
 
   - **(d)** Part 1 of the New Zealand Superannuation and Retirement Income Act 2001; or
 
@@ -87,3 +89,5 @@
 ## History
 
 - Section 12J: replaced, on 7 July 2014, by section 5 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 12J(1)(c): repealed, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 12J(1)(cb): inserted, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).

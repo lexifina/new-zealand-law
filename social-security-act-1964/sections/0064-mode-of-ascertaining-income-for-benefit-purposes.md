@@ -1,10 +1,10 @@
 # Section 64: Mode of ascertaining income for benefit purposes
 
-- **(1)** Where in relation to the rate of any benefit reference is made in this Act or in any schedule of this Act or in Part 6 of the War Pensions Act 1954 or in the New Zealand Superannuation and Retirement Income Act 2001 to the annual income of the beneficiary or of any other person, that reference shall, unless the context otherwise requires, be deemed to be a reference to the estimated income of the person concerned for the period of 52 weeks commencing on the date on which the benefit, if granted or renewed, as the case may be, will commence.
+- **(1)** Where in relation to the rate of any benefit reference is made in this Act or in any schedule of this Act or in Part 6 of the Veterans' Support Act 2014 or in the New Zealand Superannuation and Retirement Income Act 2001 to the annual income of the beneficiary or of any other person, that reference shall, unless the context otherwise requires, be deemed to be a reference to the estimated income of the person concerned for the period of 52 weeks commencing on the date on which the benefit, if granted or renewed, as the case may be, will commence.
 
 - **(2)** Except as provided in subsection (3), the estimated annual income for the period of 52 weeks specified in subsection (1) shall be deemed to be an amount equal to the income received by the person concerned for a period of 52 weeks ending on such day preceding the date on which the benefit, if granted or renewed, will commence as the chief executive determines.
 
-- **(2A)** Where, in relation to the rate of any benefit or additional benefit, reference is made in this Act or in any schedule of this Act or in Part 6 of the War Pensions Act 1954 or in the New Zealand Superannuation and Retirement Income Act 2001 to the weekly income of a person, such income shall, unless the context otherwise requires, be determined by dividing the person's total income over the appropriate number of weeks specified in regulations made under this Act (not exceeding 52 weeks) by the number of weeks in that period.
+- **(2A)** Where, in relation to the rate of any benefit or additional benefit, reference is made in this Act or in any schedule of this Act or in Part 6 of the Veterans' Support Act 2014 or in the New Zealand Superannuation and Retirement Income Act 2001 to the weekly income of a person, such income shall, unless the context otherwise requires, be determined by dividing the person's total income over the appropriate number of weeks specified in regulations made under this Act (not exceeding 52 weeks) by the number of weeks in that period.
 
 - **(2B)** For the purposes of determining a person's weekly income under subsection (2A), the chief executive may determine the period or periods to which any income relates, having regard to—
 
@@ -19,6 +19,7 @@
 ## History
 
 - Section 64 heading: amended, on 26 September 2002, by section 13(1) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 64(1): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 64(1): amended, on 5 December 2013, by section 15(6)(b) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 64(1): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 64(1): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -28,6 +29,7 @@
 - Section 64(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 64(2): amended, on 11 October 1978, by section 18(1) of the Social Security Amendment Act 1978 (1978 No 58).
 - Section 64(2A): inserted, on 11 October 1978, by section 18(2) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 64(2A): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 64(2A): amended, on 5 December 2013, by section 15(6)(b) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 64(2A): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 64(2A): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).

@@ -476,7 +476,7 @@
 - [Section 70B: Entitlement to benefits in cases of shared custody](sections/0070b-entitlement-to-benefits-in-cases-of-shared-custody.md)
 - [Section 71: Special provisions where compensation or damages recoverable by applicant](sections/0071-special-provisions-where-compensation-or-damages-recoverable-by-applic.md)
 - [Section 71A: Deduction of weekly compensation from income-tested benefits](sections/0071a-deduction-of-weekly-compensation-from-income-tested-benefits.md)
-- [Section 72: Limitation where applicant receiving another benefit or war pension](sections/0072-limitation-where-applicant-receiving-another-benefit-or-war-pension.md)
+- [Section 72: Limitation where applicant receiving another benefit or pension](sections/0072-limitation-where-applicant-receiving-another-benefit-or-pension.md)
 - [Section 73: Limitation where applicant entitled to claim under Family Protection Act 1955](sections/0073-limitation-where-applicant-entitled-to-claim-under-family-protection-a.md)
 - [Section 74: Limitation in certain other cases](sections/0074-limitation-in-certain-other-cases.md)
 - [Section 74AA: Residential requirements for certain benefits](sections/0074aa-residential-requirements-for-certain-benefits.md)

@@ -54,7 +54,7 @@
 
 - **(2)** Subject to subsections (2A) and (2B), if any person has obtained any payment or received any credit or advance referred to in section 85A in excess of the amount to which he or she was entitled and, in the opinion of the chief executive, that payment or credit or advance in excess was obtained by fraud, the chief executive may, in his or her discretion, which discretion may be exercised in respect of any particular case or class or classes of case, recover from that person, by way of penalty, an amount not exceeding 3 times the amount in excess.
   Nothing in this subsection shall relieve that person from any other liability in respect of any fraud committed by him or her.
-  Any penalty under this subsection may be recovered by way of deduction from any instalments of the same or any other benefit or student allowance or payment thereafter becoming payable to that person under this Act or under section 124(1)(d) or under Part 6 of the War Pensions Act 1954 or under the New Zealand Superannuation and Retirement Income Act 2001; and may be recovered as a debt due to the Crown at the suit of the chief executive.
+  Any penalty under this subsection may be recovered by way of deduction from any instalments of the same or any other benefit or student allowance or payment thereafter becoming payable to that person under this Act or under section 124(1)(d) or under Part 6 of the Veterans' Support Act 2014 or under the New Zealand Superannuation and Retirement Income Act 2001; and may be recovered as a debt due to the Crown at the suit of the chief executive.
 
 - **(2A)** The chief executive shall not impose any penalty on any person under subsection (2)—
 
@@ -160,9 +160,9 @@
 - Section 86(1F): repealed, on 30 April 2007, by section 23(2) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(2) heading: inserted, on 7 July 2014, by section 10(3) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(2): replaced, on 30 June 1993, by section 25(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86(2): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 86(2): amended, on 5 December 2013, by section 15(6)(c) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 86(2): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 86(2): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 86(2): amended, on 26 September 2002, by section 22(3) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(2): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 86(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

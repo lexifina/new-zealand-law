@@ -8,7 +8,7 @@
 
   - **(c)** sections 21 to 35 of the New Zealand Superannuation and Retirement Income Act 2001; or
 
-  - **(d)** sections 74E to 74T of the War Pensions Act 1954.
+  - **(d)** sections 176 to 196 of the Veterans' Support Act 2014.
 
 - **(2)** A benefit is payable to a beneficiary in respect of any 1 or more absences of the beneficiary from New Zealand equal to or shorter than 4 weeks in total in any 52-week period if—
 
@@ -71,7 +71,7 @@
 
   - **(a)** New Zealand superannuation payable under the New Zealand Superannuation and Retirement Income Act 2001:
 
-  - **(b)** veterans' pensions payable under Part 6 of the War Pensions Act 1954:
+  - **(b)** veterans' pensions payable under Part 6 of the Veterans' Support Act 2014:
 
   - **(c)** entitlements pursuant to an agreement or convention that is given effect in relation to New Zealand by an Order in Council made pursuant to section 19 of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
 
@@ -81,6 +81,7 @@
 - Section 77 heading: amended, on 15 July 2013, by section 33(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(1): replaced, on 15 July 2013, by section 33(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(1)(b): amended, on 5 December 2013, by section 15(4)(h) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 77(1)(d): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 77(2): replaced, on 15 July 2013, by section 33(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(2A): inserted, on 15 July 2013, by section 33(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(3): replaced, on 15 July 2013, by section 33(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -96,4 +97,5 @@
 - Section 77(7): inserted, on 15 July 2013, by section 33(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(8): inserted, on 15 July 2013, by section 33(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(9): inserted, on 15 July 2013, by section 33(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 77(9)(b): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 77(9)(c): amended, on 5 December 2013, pursuant to section 4(1) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).

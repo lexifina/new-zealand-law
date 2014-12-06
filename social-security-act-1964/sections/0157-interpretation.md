@@ -34,7 +34,7 @@ In this Part and in Schedule 26,—
 
 - **(c)** New Zealand superannuation paid at a rate specified in clause 2 of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001; or
 
-- **(d)** a veteran’s pension paid at a rate specified in clause 2 of Schedule 11 of the War Pensions Act 1954
+- **(d)** a veteran’s pension at the relationship (partner not receiving superannuation or pension) rate or the relationship (partner not receiving superannuation or pension) legacy rate (as defined in section 158 of the Veterans' Support Act 2014)
 
 **teen parent unit** means an educational facility for teenage parents attached to a State school (within the meaning of the Education Act 1989)
 
@@ -55,3 +55,4 @@ In this Part and in Schedule 26,—
 - Section 157 *specified beneficiary* paragraph (b): amended, on 15 July 2013, by section 93(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 157 *specified beneficiary* paragraph (b): amended, on 15 July 2013, by section 108 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 157 *specified beneficiary* paragraph (b): amended, on 15 July 2013, by section 128(2)(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 157 *specified beneficiary* paragraph (d): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
