@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Veterans’ Support Act 2014 (2014 No 56): section 276
+
 War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 17
