@@ -24,7 +24,7 @@ Sections 129 to 131 and the heading above section 129 are repealed and the follo
 
   - **(b)** a person who, on or after 1 April 2016, defaults in a payment of financial support under this Act:
 
-  - **(c)** a person who is in receipt of a benefit under the Social Security Act 1964, the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990, Part 6 of the War Pensions Act 1954, or the New Zealand Superannuation and Retirement Income Act 2001:
+  - **(c)** a person who is in receipt of a benefit under the Social Security Act 1964, the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990, Part 6 of the Veterans' Support Act 2014, or the New Zealand Superannuation and Retirement Income Act 2001:
 
   - **(d)** a person who is in receipt of a basic grant or an independent circumstances grant under the Student Allowances Regulations 1998.
 
@@ -134,6 +134,7 @@ All financial support that a person is required by this Act to pay on or after 1
 
 ## History
 
+- Section 38: amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
 - Section 38: amended, on 27 February 2014, by section 155(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 38: amended, on 27 February 2014, by section 155(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 38: amended, on 27 February 2014, by section 155(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

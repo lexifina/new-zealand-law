@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Veterans' Support Act 2014 (2014 No 56): section 278
+
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): sections 150–164
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 10
