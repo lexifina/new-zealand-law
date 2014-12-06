@@ -130,7 +130,6 @@
 | University Grants Committee |  | Universities Act 1961 (1961 No 54) |
 | Veterinary Council of New Zealand |  | Veterinarians Act 2005 (2005 No 126) |
 | Wairarapa Cadet Training Farm Trust Board |  | Taratahi Agricultural Training Centre (Wairarapa) Act 1969 (1969 No 138) |
-| War Pensions Advisory Board |  | War Pensions Amendment Act 1988 (1988 No 149) |
 | Winston Churchill Memorial Trust Board |  | Winston Churchill Memorial Trust Act 1965 (1965 No 39) |
 
 > Schedule 1 Part 2 Accident Compensation Commission: repealed, on 1 April 1983, pursuant to section 122(8) of the Accident Compensation Act 1982 (1982 No 181).
@@ -309,7 +308,7 @@
 
 > Schedule 1 Part 2 Wairarapa Cadet Training Farm Trust Board: amended, on 22 October 1981, pursuant to section 2(3) of the Taratahi Agricultural Training Centre (Wairarapa) Amendment Act 1981 (1981 No 97).
 
-> Schedule 1 Part 2 War Pensions Advisory Board: inserted, on 1 April 1989, by section 10(3) of the War Pensions Amendment Act 1988 (1988 No 148).
+> Schedule 1 Part 2 War Pensions Advisory Board: repealed, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 
 > Schedule 1 Part 2 War Pensions Medical Research Trust Board: repealed, on 1 April 1989, by section 10(3) of the War Pensions Amendment Act 1988 (1988 No 148).
 

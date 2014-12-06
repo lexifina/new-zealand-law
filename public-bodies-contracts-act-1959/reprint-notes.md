@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Veterans’ Support Act 2014 (2014 No 56): section 278
+
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): section 27
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): sections 14, 28
