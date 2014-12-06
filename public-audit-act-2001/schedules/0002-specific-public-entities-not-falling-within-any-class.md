@@ -96,13 +96,15 @@ Te Urewera Board as defined in section 7 of the Te Urewera Act 2014
 
 Valuers Registration Board
 
-Waitangi National Trust Board
+Veterans’ Medical Research Trust Fund
 
-War Pensions Advisory Board
+Waitangi National Trust Board
 
 West Coast Development Trust
 
 Winston Churchill Memorial Trust
+
+> Schedule 2: amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 
 > Schedule 2: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
