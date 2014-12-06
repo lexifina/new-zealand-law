@@ -40,7 +40,7 @@
 
     - **(vi)** any family tax credit payable under the Income Tax Act 2007:
 
-    - **(vii)** any salary or wages of a person in receipt of any supported living payment, sole parent support, or related emergency benefit under the Social Security Act 1964 or a veteran's pension under Part 6 of the War Pensions Act 1954 or a veteran's pension under the Social Welfare (Transitional Provisions) Act 1990, being salary or wages earned in respect of a period before the date of commencement of that benefit or pension
+    - **(vii)** any salary or wages of a person in receipt of any supported living payment, sole parent support, or related emergency benefit under the Social Security Act 1964 or a veteran's pension under Part 6 of the Veterans' Support Act 2014 or a veteran's pension under the Social Welfare (Transitional Provisions) Act 1990, being salary or wages earned in respect of a period before the date of commencement of that benefit or pension
 
   **local authority** means a local authority within the meaning of the Local Government Act 2002
 
@@ -98,6 +98,7 @@
 - Section 2(1) *income* paragraph (d)(iii): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 2(1) *income* paragraph (d)(vi): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *income* paragraph (d)(vi): amended (with effect from 1 April 2007), on 19 December 2007, by section 299 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 2(1) *income* paragraph (d)(vii): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
 - Section 2(1) *income* paragraph (d)(vii): amended, on 15 July 2013, by section 86 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) *income* paragraph (d)(vii): amended, on 15 July 2013, by section 97 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) *income* paragraph (d)(vii): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
