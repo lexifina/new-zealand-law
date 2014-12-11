@@ -8,11 +8,11 @@
 
   - **(a)** accords with any directions given under subsection (4); and
 
-  - **(b)** includes the statement on warrants required by section 4K; and
+  - **(b)** includes the statement on warrants required by section 4K.
 
   - **(c)**
 
-- **(4)** Before presenting a copy of the report to the House of Representatives under subsection (3), the Minister may direct that any material (other than the statements referred to in subsection (3)(b) and section 45E(1)(c)(i) of the Public Finance Act 1989) be deleted from the report, if the Minister considers that the material is likely—
+- **(4)** Before presenting a copy of the report to the House of Representatives under subsection (3), the Minister may direct that any material (other than the statements referred to in subsection (3)﻿(b) and section 45E(1)﻿(c)﻿(i) of the Public Finance Act 1989) be deleted from the report, if the Minister considers that the material is likely—
 
   - **(a)** to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
 
@@ -30,6 +30,6 @@
 
 - Section 4J: inserted, on 1 September 1999, by section 6 of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
 - Section 4J(1): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 4J(3)(c): repealed, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 4J(3)﻿(c): repealed, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 4J(4): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 4J(5): repealed, on 2 April 2003, by section 29 of the Government Communications Security Bureau Act 2003 (2003 No 9).

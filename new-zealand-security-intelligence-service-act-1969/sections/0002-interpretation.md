@@ -143,14 +143,14 @@
 - Section 2(1) *intelligence warrant*: inserted, on 13 July 2011, by section 5(3) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 2(1) *intercept*: inserted, on 16 November 1977, by section 2(1) of the New Zealand Security Intelligence Service Amendment Act 1977 (1977 No 50).
 - Section 2(1) *interception warrant*: repealed, on 13 July 2011, by section 5(2) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
-- Section 2(1) *New Zealand Intelligence Council*: repealed, on 2 July 1996, by section 2(1)(b) of the New Zealand Security Intelligence Service Amendment Act 1996 (1996 No 48).
+- Section 2(1) *New Zealand Intelligence Council*: repealed, on 2 July 1996, by section 2(1)﻿(b) of the New Zealand Security Intelligence Service Amendment Act 1996 (1996 No 48).
 - Section 2(1) *Officials Committee for Domestic and External Security Coordination*: inserted, on 2 July 1996, by section 2(2) of the New Zealand Security Intelligence Service Amendment Act 1996 (1996 No 48).
 - Section 2(1) *permanent resident*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 2(1) *place*: inserted, on 1 April 1999, by section 2(1) of the New Zealand Security Intelligence Service Amendment Act 1999 (1999 No 14).
 - Section 2(1) *removal warrant*: inserted, on 13 July 2011, by section 5(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 2(1) *security*: substituted, on 1 September 1999, by section 2(2) of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
-- Section 2(1) *security* paragraph (a): amended, on 31 October 2003, by section 3(1)(a) of the New Zealand Security Intelligence Service Amendment Act 2003 (2003 No 108).
-- Section 2(1) *security* paragraph (d): added, on 31 October 2003, by section 3(1)(b) of the New Zealand Security Intelligence Service Amendment Act 2003 (2003 No 108).
+- Section 2(1) *security* paragraph (a): amended, on 31 October 2003, by section 3(1)﻿(a) of the New Zealand Security Intelligence Service Amendment Act 2003 (2003 No 108).
+- Section 2(1) *security* paragraph (d): added, on 31 October 2003, by section 3(1)﻿(b) of the New Zealand Security Intelligence Service Amendment Act 2003 (2003 No 108).
 - Section 2(1) *seize*: inserted, on 1 April 1999, by section 2(1) of the New Zealand Security Intelligence Service Amendment Act 1999 (1999 No 14).
 - Section 2(1) *State services*: substituted, on 2 July 1996, by section 2(4) of the New Zealand Security Intelligence Service Amendment Act 1996 (1996 No 48).
 - Section 2(1) *terrorism*: repealed, on 31 October 2003, by section 3(2) of the New Zealand Security Intelligence Service Amendment Act 2003 (2003 No 108).

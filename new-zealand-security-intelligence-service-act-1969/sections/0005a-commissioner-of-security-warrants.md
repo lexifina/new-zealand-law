@@ -27,8 +27,8 @@
 ## History
 
 - Section 5A: inserted, on 1 September 1999, by section 7 of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
-- Section 5A(5)(a): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
-- Section 5A(5)(b): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
-- Section 5A(5)(c): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
-- Section 5A(5)(d): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
-- Section 5A(5)(g): inserted, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
+- Section 5A(5)﻿(a): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 5A(5)﻿(b): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 5A(5)﻿(c): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 5A(5)﻿(d): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 5A(5)﻿(g): inserted, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).

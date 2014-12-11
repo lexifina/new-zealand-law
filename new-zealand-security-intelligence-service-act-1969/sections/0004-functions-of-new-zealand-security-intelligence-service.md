@@ -28,10 +28,10 @@
 
 ## History
 
-- Section 4(1)(ba): inserted, on 1 September 1999, by section 3(1) of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
-- Section 4(1)(bb): inserted, on 1 September 1999, by section 3(1) of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
-- Section 4(1)(bc): inserted, on 1 September 1999, by section 3(1) of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
-- Section 4(1)(bc): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 4(1)(d): substituted, on 2 July 1996, by section 4(1) of the New Zealand Security Intelligence Service Amendment Act 1996 (1996 No 48).
+- Section 4(1)﻿(ba): inserted, on 1 September 1999, by section 3(1) of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
+- Section 4(1)﻿(bb): inserted, on 1 September 1999, by section 3(1) of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
+- Section 4(1)﻿(bc): inserted, on 1 September 1999, by section 3(1) of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
+- Section 4(1)﻿(bc): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 4(1)﻿(d): substituted, on 2 July 1996, by section 4(1) of the New Zealand Security Intelligence Service Amendment Act 1996 (1996 No 48).
 - Section 4(2): substituted, on 1 September 1999, by section 3(2) of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
 - Section 4(3): repealed, on 1 September 1999, by section 3(2) of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).

@@ -68,11 +68,11 @@
 - Section 4A(2): substituted, on 1 September 1999, by section 5 of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
 - Section 4A(2): amended, on 13 July 2011, by section 7(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 4A(2): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
-- Section 4A(2)(b)(i): amended, on 13 July 2011, by section 7(2) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 4A(2)﻿(b)﻿(i): amended, on 13 July 2011, by section 7(2) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 4A(3): substituted, on 1 September 1999, by section 5 of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
-- Section 4A(3)(a): amended, on 13 July 2011, by section 7(3) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
-- Section 4A(3)(b): amended, on 13 July 2011, by section 7(3) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
-- Section 4A(3)(d)(i): substituted, on 13 July 2011, by section 7(4) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 4A(3)﻿(a): amended, on 13 July 2011, by section 7(3) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 4A(3)﻿(b): amended, on 13 July 2011, by section 7(3) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 4A(3)﻿(d)﻿(i): substituted, on 13 July 2011, by section 7(4) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 4A(3A): repealed, on 1 September 1999, by section 5 of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
 - Section 4A(3B): repealed, on 1 September 1999, by section 5 of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
 - Section 4A(3C): repealed, on 1 September 1999, by section 5 of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).

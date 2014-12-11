@@ -35,10 +35,10 @@
 - Section 4B: substituted, on 1 September 1999, by section 6 of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
 - Section 4B heading: amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 4B(1): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
-- Section 4B(1)(b): amended, on 13 July 2011, by section 8(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
-- Section 4B(1)(c)(i): amended, on 13 July 2011, by section 8(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
-- Section 4B(1)(c)(ii): amended, on 13 July 2011, by section 8(2) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
-- Section 4B(1)(d): added, on 13 July 2011, by section 8(2) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 4B(1)﻿(b): amended, on 13 July 2011, by section 8(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 4B(1)﻿(c)﻿(i): amended, on 13 July 2011, by section 8(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 4B(1)﻿(c)﻿(ii): amended, on 13 July 2011, by section 8(2) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 4B(1)﻿(d): added, on 13 July 2011, by section 8(2) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 4B(2): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 4B(3): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 4B(4): added, on 13 July 2011, by section 8(3) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).

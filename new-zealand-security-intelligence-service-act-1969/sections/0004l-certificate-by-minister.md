@@ -15,5 +15,5 @@
 ## History
 
 - Section 4L: inserted, on 1 September 1999, by section 6 of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
-- Section 4L(2)(a): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
-- Section 4L(2)(b): amended, on 13 July 2011, by section 13 of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 4L(2)﻿(a): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 4L(2)﻿(b): amended, on 13 July 2011, by section 13 of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).

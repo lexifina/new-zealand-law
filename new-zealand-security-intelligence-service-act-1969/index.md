@@ -35,6 +35,22 @@
 
 - [Section 4I: Issue of removal warrant](sections/0004i-issue-of-removal-warrant.md)
 
+*Visual surveillance warrants*
+
+- [Section 4IA: Interpretation](sections/0004ia-interpretation.md)
+- [Section 4IB: Issue of visual surveillance warrant](sections/0004ib-issue-of-visual-surveillance-warrant.md)
+- [Section 4IC: Provisions applying to visual surveillance warrants](sections/0004ic-provisions-applying-to-visual-surveillance-warrants.md)
+
+*Situations of emergency or urgency*
+
+- [Section 4ID: Intelligence warrant or visual surveillance warrant need not be obtained in some situations of emergency or urgency](sections/0004id-intelligence-warrant-or-visual-surveillance-warrant-need-not-be-obtain.md)
+- [Section 4IE: Requirements after authorisation under section 4ID(1) given](sections/0004ie-requirements-after-authorisation-under-section-4id-1-given.md)
+- [Section 4IF: Provisions applying to authorisations under section 4ID(1)](sections/0004if-provisions-applying-to-authorisations-under-section-4id-1.md)
+
+*Repeals*
+
+- [Section 4IG: Repeals](sections/0004ig-repeals.md)
+
 *Reporting by Service*
 
 - [Section 4J: Annual report](sections/0004j-annual-report.md)

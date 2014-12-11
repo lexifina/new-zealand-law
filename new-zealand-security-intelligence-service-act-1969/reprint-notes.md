@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Zealand Security Intelligence Service Amendment Act 2014
+
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): section 123
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
