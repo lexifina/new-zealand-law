@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+New Zealand Security Intelligence Service Amendment Act 2014 (2014 No 73): section 8
+
 Road User Charges Amendment Act 2014 (2014 No 23): section 16
 
 Fair Trading Amendment Act 2013 (2013 No 143): section 41(2)
