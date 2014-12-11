@@ -10,6 +10,8 @@
 
   - **(ad)** to supervise offenders released on compassionate release under section 41 of the Parole Act 2002 and to ensure that the conditions of release (if any) are complied with:
 
+  - **(ae)** to supervise persons released subject to a protective supervision order under the Public Safety (Public Protection Orders) Act 2014 and to ensure that the requirements included in the order are complied with:
+
   - **(b)** to arrange and administer community-based sentences and sentences of home detention imposed under section 80A of the Sentencing Act 2002 referred to the officer for that administration, and to ensure that the sentences are carried out:
 
   - **(c)** to co-ordinate and arrange community involvement (including the use of volunteers) in the administration of any particular community-based sentence or sentence of home detention imposed under section 80A of the Sentencing Act 2002, or any particular release under the Parole Act 2002, where appropriate and in accordance with any instructions issued by a controlling officer:
@@ -38,5 +40,6 @@
 - Section 25(1)(ab): inserted, on 7 July 2004, by section 14(3) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 25(1)(ac): inserted, on 15 December 2005, by section 4 of the Corrections Amendment Act 2005 (2005 No 97).
 - Section 25(1)(ad): inserted, on 15 December 2005, by section 4 of the Corrections Amendment Act 2005 (2005 No 97).
+- Section 25(1)(ae): inserted, on 12 December 2014, by section 144 of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 25(1)(b): replaced, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 25(1)(c): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69): section 29
+
+Public Safety (Public Protection Orders) Act 2014 (2014 No 68): section 144
+
 Psychoactive Substances Act 2013 (2013 No 53): section 110(1)
 
 Corrections Amendment Act 2013

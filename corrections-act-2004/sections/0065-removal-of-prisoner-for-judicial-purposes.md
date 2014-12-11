@@ -10,7 +10,9 @@
 
   - **(a)** a prisoner is charged with an offence, not being the offence for which the prisoner is in custody; or
 
-  - **(ab)** a prisoner is the subject of an application under Part 1A of the Parole Act 2002 for an extended supervision order or for the extension of an extended supervision order; or
+  - **(ab)** a prisoner is the subject of an application under Part 1A of the Parole Act 2002 for an extended supervision order; or
+
+  - **(ac)** a prisoner is the subject of an application for a public protection order under the Public Safety (Public Protection Orders) Act 2014; or
 
   - **(b)** in any other case, the interests of justice require the attendance for judicial purposes of a prisoner.
 
@@ -24,3 +26,5 @@
 
 - Section 65(1)(a): amended, on 1 July 2013, by section 6 of the Corrections Amendment Act 2011 (2011 No 84).
 - Section 65(2)(ab): inserted, on 7 July 2004, by section 14(4) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 65(2)(ab): amended, on 12 December 2014, by section 29(2) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 65(2)(ac): inserted, on 12 December 2014, by section 144 of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
