@@ -1,6 +1,6 @@
 # Section 69: Methods of delivery of legal services
 
-Without limiting section 68(2)(c), the methods of delivery of legal services may include—
+Without limiting section 68(2)﻿(c), the methods of delivery of legal services may include—
 
 - **(a)** making arrangements, subject to the Lawyers and Conveyancers Act 2006, for the services of non-lawyers to be made available:
 

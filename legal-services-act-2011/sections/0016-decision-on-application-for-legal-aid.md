@@ -10,7 +10,7 @@
 
   - **(d)** decline the application.
 
-- **(2)** When granting legal aid under subsection (1)(a) or (b), the Commissioner—
+- **(2)** When granting legal aid under subsection (1)﻿(a) or (b), the Commissioner—
 
   - **(a)** must specify the conditions, as described in section 18, attaching to the grant; and
 
@@ -22,7 +22,7 @@
 
   - **(a)** payments made under the grant cease—
 
-    - **(i)** when the Commissioner decides the application under subsection (1)(a) or (d); or
+    - **(i)** when the Commissioner decides the application under subsection (1)﻿(a) or (d); or
 
     - **(ii)** if the Commissioner considers it appropriate that the payments should cease; and
 

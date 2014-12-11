@@ -12,7 +12,7 @@
 
   - **(c)** the hardship that would be caused to the applicant if the costs were not paid by the Commissioner.
 
-- **(4)** For the purposes of subsection (3)(c), the Commissioner may require any person to furnish information on the financial circumstances and needs of the applicant.
+- **(4)** For the purposes of subsection (3)﻿(c), the Commissioner may require any person to furnish information on the financial circumstances and needs of the applicant.
 
 - **(5)** If, having regard to the matters specified in subsection (3) and to any information received under subsection (4), and to all relevant circumstances, the Commissioner considers that any payment should be made by the Commissioner to the applicant, the Commissioner may determine accordingly and must make the payment.
 

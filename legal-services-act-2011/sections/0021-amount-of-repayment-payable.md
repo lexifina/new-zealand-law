@@ -28,9 +28,9 @@
 
     - **(ii)** any deductions allowed by the Commissioner in accordance with this Act or the regulations:
 
-  - **(b)** the prescribed repayment amount minus the amounts referred to in paragraph (a)(i) and (ii).
+  - **(b)** the prescribed repayment amount minus the amounts referred to in paragraph (a)﻿(i) and (ii).
 
-- **(5)** The prescribed repayment amount referred to in subsection (2)(a) is zero in respect of victims' claims proceedings.
+- **(5)** The prescribed repayment amount referred to in subsection (2)﻿(a) is zero in respect of victims' claims proceedings.
 
 - **(6)** Subsection (4) does not apply to victims' claims proceedings.
 

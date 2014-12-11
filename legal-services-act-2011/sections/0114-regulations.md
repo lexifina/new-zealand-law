@@ -68,7 +68,7 @@
 
   - **(o)** exempting, in accordance with subsection (8), any specified class or classes of person or proceeding from the application of—
 
-    - **(i)** section 10(2) and (4)(a) and (b):
+    - **(i)** section 10(2) and (4)﻿(a) and (b):
 
     - **(ii)** section 18 or 18A:
 
@@ -134,7 +134,7 @@
 
 ### Regulations exempting class of person or proceedings
 
-- **(8)** No regulations may be made for the purposes of subsection (1)(o) unless the Minister is satisfied that the proposed exemption is justified on 1 or more of the following grounds:
+- **(8)** No regulations may be made for the purposes of subsection (1)﻿(o) unless the Minister is satisfied that the proposed exemption is justified on 1 or more of the following grounds:
 
   - **(a)** the proposed exemption is in the public interest:
 
@@ -144,21 +144,21 @@
 
 ### Regulations providing for transitional or savings provisions
 
-- **(9)** Any transitional or savings provisions prescribed in regulations made under subsection (1)(v) are in addition to the provisions of sections 117 to 137.
+- **(9)** Any transitional or savings provisions prescribed in regulations made under subsection (1)﻿(v) are in addition to the provisions of sections 117 to 137.
 
-- **(10)** All regulations made under subsection (1)(v) that are still in force on the day that is 3 years after the commencement of this section expire at the close of that day.
+- **(10)** All regulations made under subsection (1)﻿(v) that are still in force on the day that is 3 years after the commencement of this section expire at the close of that day.
 
 ## History
 
-- Section 114(1)(ca): inserted, on 2 September 2013, by section 24(1) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 114(1)(cb): inserted, on 2 September 2013, by section 24(1) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 114(1)(cc): inserted, on 2 September 2013, by section 24(1) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 114(1)(cd): inserted, on 2 September 2013, by section 24(1) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 114(1)(ea): inserted, on 2 September 2013, by section 24(2) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 114(1)(ia): inserted, on 2 September 2013, by section 24(3) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 114(1)(k): replaced, on 2 September 2013, by section 24(4) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 114(1)(o)(ii): amended, on 2 September 2013, by section 24(5) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 114(1)(w): replaced, on 2 September 2013, by section 24(6) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)﻿(ca): inserted, on 2 September 2013, by section 24(1) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)﻿(cb): inserted, on 2 September 2013, by section 24(1) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)﻿(cc): inserted, on 2 September 2013, by section 24(1) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)﻿(cd): inserted, on 2 September 2013, by section 24(1) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)﻿(ea): inserted, on 2 September 2013, by section 24(2) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)﻿(ia): inserted, on 2 September 2013, by section 24(3) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)﻿(k): replaced, on 2 September 2013, by section 24(4) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)﻿(o)﻿(ii): amended, on 2 September 2013, by section 24(5) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 114(1)﻿(w): replaced, on 2 September 2013, by section 24(6) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(2): amended, on 2 September 2013, by section 24(7) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(5): repealed, on 2 September 2013, by section 24(8) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 114(6): repealed, on 2 September 2013, by section 24(8) of the Legal Services Amendment Act 2013 (2013 No 43).

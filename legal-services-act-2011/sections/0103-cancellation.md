@@ -42,6 +42,6 @@
 
 ## History
 
-- Section 103(1)(c): replaced, on 2 September 2013, by section 23(1) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 103(4)(a): amended, on 2 September 2013, by section 23(2) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 103(1)﻿(c): replaced, on 2 September 2013, by section 23(1) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 103(4)﻿(a): amended, on 2 September 2013, by section 23(2) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 103(5): inserted, on 2 September 2013, by section 23(3) of the Legal Services Amendment Act 2013 (2013 No 43).

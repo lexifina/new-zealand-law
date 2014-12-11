@@ -8,7 +8,7 @@
 
   - **(b)** evidence in an investigation by the performance review committee.
 
-- **(3)** Information produced for the purposes stated in subsection (2)(a) or (b) that is protected by legal professional privilege must not be used—
+- **(3)** Information produced for the purposes stated in subsection (2)﻿(a) or (b) that is protected by legal professional privilege must not be used—
 
   - **(a)** in any proceedings against the client; or
 

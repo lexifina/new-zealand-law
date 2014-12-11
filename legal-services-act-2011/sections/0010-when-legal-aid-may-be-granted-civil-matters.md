@@ -59,4 +59,4 @@
 - Section 10(2): replaced, on 2 September 2013, by section 6(1) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 10(2A): inserted, on 2 September 2013, by section 6(1) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 10(3A): inserted, on 2 September 2013, by section 6(2) of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 10(6)(c): repealed, on 2 September 2013, by section 6(3) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 10(6)﻿(c): repealed, on 2 September 2013, by section 6(3) of the Legal Services Amendment Act 2013 (2013 No 43).

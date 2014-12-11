@@ -18,4 +18,4 @@
 
   - **(e)** to carry out any other function conferred on the Commissioner by the Minister, by the Secretary, or by or under this Act or any other enactment.
 
-- **(2)** The Commissioner must act independently when performing any function stated in subsection (1)(a) to (d).
+- **(2)** The Commissioner must act independently when performing any function stated in subsection (1)﻿(a) to (d).

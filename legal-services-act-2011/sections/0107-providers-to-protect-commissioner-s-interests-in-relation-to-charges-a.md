@@ -14,6 +14,6 @@
 
   - **(c)** must advise the Commissioner if he or she is aware that the aided person has avoided, is avoiding, or is attempting to avoid making payments to the Commissioner from proceeds of proceedings.
 
-- **(3)** For the purposes of subsection (2)(c), an aided person is deemed to have waived any legal professional privilege that might otherwise prevent a person to whom this section applies from complying with subsection (2)(c).
+- **(3)** For the purposes of subsection (2)﻿(c), an aided person is deemed to have waived any legal professional privilege that might otherwise prevent a person to whom this section applies from complying with subsection (2)﻿(c).
 
 - **(4)** If a person to whom this section applies fails to fulfil his or her duties under this section, the money that should have been paid to the Commissioner under a charge or from proceeds of proceedings may be deducted from any money owing by the Commissioner to that person.

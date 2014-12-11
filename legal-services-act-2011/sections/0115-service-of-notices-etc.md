@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 115(1)(b): amended, on 2 September 2013, by section 25 of the Legal Services Amendment Act 2013 (2013 No 43).
-- Section 115(1)(c): amended, on 2 September 2013, by section 25 of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 115(1)﻿(b): amended, on 2 September 2013, by section 25 of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 115(1)﻿(c): amended, on 2 September 2013, by section 25 of the Legal Services Amendment Act 2013 (2013 No 43).

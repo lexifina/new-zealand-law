@@ -8,6 +8,6 @@
 
   - **(b)** notify the Commissioner of the pending investigation by the performance review committee if the Secretary considers it appropriate to do so.
 
-- **(3)** On receiving a notice under subsection (2)(b), the Commissioner must cease assigning the provider to aided persons and assign another provider to the aided persons that the provider is currently assigned to.
+- **(3)** On receiving a notice under subsection (2)﻿(b), the Commissioner must cease assigning the provider to aided persons and assign another provider to the aided persons that the provider is currently assigned to.
 
 - **(4)** A person’s approval to provide legal aid services or specified legal services is not affected by any act done under subsection (2) or (3).

@@ -20,7 +20,7 @@
 
   - **(a)** any claim to the extent that it exceeds the maximum grant specified in the grant; and
 
-  - **(b)** where a claim or part of a claim is for, or is determined by the Commissioner to be for, work of a kind for which a fee is prescribed by regulations pursuant to section 114(1)(ca) or authorised pursuant to section 114(1)(cc), so much of that claim as exceeds the fee so prescribed or authorised; and
+  - **(b)** where a claim or part of a claim is for, or is determined by the Commissioner to be for, work of a kind for which a fee is prescribed by regulations pursuant to section 114(1)﻿(ca) or authorised pursuant to section 114(1)﻿(cc), so much of that claim as exceeds the fee so prescribed or authorised; and
 
   - **(c)** any claim to the extent to which it is for a disbursement of a type not approved for payment by the Commissioner; and
 

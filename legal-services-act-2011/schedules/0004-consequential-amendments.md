@@ -8,15 +8,15 @@ Section 67(3): repeal.
 
 ### Crimes Act 1961 (1961 No 43)
 
-Section 392(1B)(c): repeal and substitute:
+Section 392(1B)﻿(c): repeal and substitute:
 
 - **(c)** the Legal Services Commissioner, on request by the Commissioner.
 
 ### Criminal Proceeds (Recovery) Act 2009 (2009 No 8)
 
-Section 82(1)(b): omit Legal Services Agency and substitute Secretary for Justice.
+Section 82(1)﻿(b): omit Legal Services Agency and substitute Secretary for Justice.
 
-Section 83(1)(b): omit Legal Services Agency and substitute Secretary for Justice.
+Section 83(1)﻿(b): omit Legal Services Agency and substitute Secretary for Justice.
 
 Section 85(b): omit Legal Services Agency and substitute Secretary for Justice.
 
@@ -36,13 +36,13 @@ Definition of *community law centre* in section 6: repeal and substitute:
 
 .
 
-Section 9(1)(e): omit Legal Services Agency and substitute Ministry of Justice.
+Section 9(1)﻿(e): omit Legal Services Agency and substitute Ministry of Justice.
 
 Section 31(4): omit Legal Services Agency and substitute Secretary for Justice.
 
 Section 298(1): omit Legal Services Agency and substitute Secretary for Justice.
 
-Section 307(4)(a), (b), and (c): repeal and substitute:
+Section 307(4)﻿(a), (b), and (c): repeal and substitute:
 
 - **(a)** in the course of his or her employment by a community law centre, provides to the public—
 
@@ -62,9 +62,9 @@ Item relating to the Legal Services Agency in Part 2 of Schedule 1: omit.
 
 ### Prisoners' and Victims' Claims Act 2005 (2005 No 74)
 
-Section 18(1)(a)(i): omit Legal Services Agency and substitute Secretary for Justice.
+Section 18(1)﻿(a)﻿(i): omit Legal Services Agency and substitute Secretary for Justice.
 
-Section 18(1)(a)(iii): omit section 32 of the Legal Services Act 2000 and substitute section 36 of the Legal Services Act 2011.
+Section 18(1)﻿(a)﻿(iii): omit section 32 of the Legal Services Act 2000 and substitute section 36 of the Legal Services Act 2011.
 
 ### Privacy Act 1993 (1993 No 28)
 

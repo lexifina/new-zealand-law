@@ -26,7 +26,7 @@
 
   - **(b)** proceedings under the Children, Young Persons, and Their Families Act 1989, other than proceedings in respect of an offence; and
 
-  - **(c)** despite paragraph (b), proceedings under Part 2 of the Children, Young Persons, and Their Families Act 1989 on the ground specified in section 14(1)(e) of that Act
+  - **(c)** despite paragraph (b), proceedings under Part 2 of the Children, Young Persons, and Their Families Act 1989 on the ground specified in section 14(1)﻿(e) of that Act
 
   **Commissioner** means the Legal Services Commissioner appointed under section 70
 
@@ -146,13 +146,15 @@
 
   - **(c)** by a care recipient or proposed care recipient in respect of proceedings under the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; or
 
+  - **(ca)** by a person who is a respondent to an application under the Public Safety (Public Protection Orders) Act 2014, or who is subject to an order under that Act, in respect of an application under that Act; or
+
   - **(d)** in respect of proceedings under the Protection of Personal and Property Rights Act 1988; or
 
   - **(e)** by a victim in respect of—
 
     - **(i)** an inquest held by a coroner for the purposes of Part 3 of the Coroners Act 2006; or
 
-    - **(ii)** a hearing of the New Zealand Parole Board (other than one in a proceeding specified in section 6(c)(i)) that concerns an offender and is a hearing at which the victim may appear as of right or with the Board’s leave; or
+    - **(ii)** a hearing of the New Zealand Parole Board (other than one in a proceeding specified in section 6(c)﻿(i)) that concerns an offender and is a hearing at which the victim may appear as of right or with the Board’s leave; or
 
     - **(iii)** any victims' claims proceedings; or
 
@@ -164,9 +166,9 @@
 
   - **(g)** in respect of a proceeding under Part 2 or 3A of the Children, Young Persons, and Their Families Act 1989; or
 
-  - **(h)** in respect of a proceeding that is specified in section 7(1)(j) to (n) and that involves, or is connected with, the recognition of a person as a refugee or protected person
+  - **(h)** in respect of a proceeding that is specified in section 7(1)﻿(j) to (n) and that involves, or is connected with, the recognition of a person as a refugee or protected person
 
-  **specified legal services** means legal services specified by the Secretary under section 68(2)(b)
+  **specified legal services** means legal services specified by the Secretary under section 68(2)﻿(b)
 
   **Tribunal** means the Legal Aid Tribunal established under section 62
 
@@ -190,7 +192,7 @@
 
     - **(ii)** an offence relating to the same incident or series of incidents as that crime or offence
 
-  **victims' claims proceedings** means proceedings of the kind specified in section 7(1)(r).
+  **victims' claims proceedings** means proceedings of the kind specified in section 7(1)﻿(r).
 
 - **(2)** The assistance described in subparagraphs (i), (iii), and (iv) of paragraph (a) of the definition of legal services in subsection (1) does not apply to legal aid for proceedings before the Waitangi Tribunal.
 
@@ -205,4 +207,5 @@
 - Section 4(1) *criminal proceedings* paragraph (b): amended, on 13 February 2012, by section 26 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 4(1) *prescribed repayment amount*: amended, on 2 September 2013, by section 4(1) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) *specified application*: inserted, on 2 September 2013, by section 4(2) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 4(1) *specified application* paragraph (ca): inserted, on 12 December 2014, by section 142(2) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 4(1) *user charge*: inserted, on 2 September 2013, by section 4(2) of the Legal Services Amendment Act 2013 (2013 No 43).

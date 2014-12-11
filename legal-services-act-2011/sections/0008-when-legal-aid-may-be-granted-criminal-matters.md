@@ -36,10 +36,10 @@
 
 - **(3)** When determining whether an applicant has sufficient means to enable him or her to obtain legal assistance, the Commissioner must, except as provided under section 9(1), have regard to the applicant's income and disposable capital as set out in Schedule 1.
 
-- **(4)** Subsection (1)(c)(i) does not apply in respect of—
+- **(4)** Subsection (1)﻿(c)﻿(i) does not apply in respect of—
 
   - **(a)** an appeal; or
 
   - **(b)** a proceeding to which section 6(c) applies.
 
-- **(5)** Despite subsection (1)(a), the Commissioner may not grant legal aid to a child or a young person (as those terms are defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989) in respect of any proceedings against that child or young person for an offence, if those proceedings are heard in a Youth Court.
+- **(5)** Despite subsection (1)﻿(a), the Commissioner may not grant legal aid to a child or a young person (as those terms are defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989) in respect of any proceedings against that child or young person for an offence, if those proceedings are heard in a Youth Court.

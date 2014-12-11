@@ -6,7 +6,7 @@
 
   - **(b)** require an aided person to commence or recommence payment of a debt.
 
-- **(2)** The Commissioner must not make a decision under subsection (1)(a) or (b) unless—
+- **(2)** The Commissioner must not make a decision under subsection (1)﻿(a) or (b) unless—
 
   - **(a)** the Commissioner considers, in light of new information, that the decision is justified; and
 

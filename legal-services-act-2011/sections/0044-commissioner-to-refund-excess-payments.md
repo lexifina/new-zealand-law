@@ -6,7 +6,7 @@
 
   - **(b)** more than the cost of services.
 
-- **(2)** In assessing the cost of services for the purposes of subsection (1)(b), any interest paid under section 40 must be disregarded.
+- **(2)** In assessing the cost of services for the purposes of subsection (1)﻿(b), any interest paid under section 40 must be disregarded.
 
 ## History
 

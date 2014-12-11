@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 97(2)(a): amended, on 2 September 2013, by section 21 of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 97(2)﻿(a): amended, on 2 September 2013, by section 21 of the Legal Services Amendment Act 2013 (2013 No 43).

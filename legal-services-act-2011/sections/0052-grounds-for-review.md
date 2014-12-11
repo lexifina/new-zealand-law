@@ -16,7 +16,7 @@
 
   - **(d)** the maximum grant under a grant of a legal aid:
 
-  - **(da)** any decision to depart from, or to refuse to depart from, fees prescribed by regulations under section 114(1)(cc):
+  - **(da)** any decision to depart from, or to refuse to depart from, fees prescribed by regulations under section 114(1)﻿(cc):
 
   - **(e)** the withdrawal of, or amendment to, a grant of legal aid:
 
@@ -42,5 +42,5 @@
 
 ## History
 
-- Section 52(2)(da): inserted, on 2 September 2013, by section 17(1) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 52(2)﻿(da): inserted, on 2 September 2013, by section 17(1) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 52(3A): inserted, on 2 September 2013, by section 17(2) of the Legal Services Amendment Act 2013 (2013 No 43).

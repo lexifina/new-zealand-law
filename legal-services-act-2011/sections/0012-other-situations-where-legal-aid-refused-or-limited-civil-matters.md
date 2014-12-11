@@ -22,9 +22,9 @@
 
 - **(2)** Subsection (1) does not apply in respect of—
 
-  - **(a)** proceedings referred to in subsection (1)(b) for which a person was granted legal aid before the date fixed under section 2(1) of the Immigration Act 2009 for the coming into force of that Act; or
+  - **(a)** proceedings referred to in subsection (1)﻿(b) for which a person was granted legal aid before the date fixed under section 2(1) of the Immigration Act 2009 for the coming into force of that Act; or
 
-  - **(b)** proceedings specified in section 7(1)(j) to (n) of this Act.
+  - **(b)** proceedings specified in section 7(1)﻿(j) to (n) of this Act.
 
 - **(3)** The Commissioner must refuse to grant legal aid to an applicant who applies for legal aid in connection with a civil proceeding in which he or she is concerned in a representative, fiduciary, or official capacity, unless it appears to the Commissioner that,—
 

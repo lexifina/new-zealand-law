@@ -16,6 +16,6 @@
 
   - **(a)** the aided person's grant of legal aid is in respect of a civil matter; and
 
-  - **(b)** the purpose of the disclosure is to inform the Commissioner of matters relevant to the withdrawal or amendment of legal aid on the grounds set out in section 30(2)(d).
+  - **(b)** the purpose of the disclosure is to inform the Commissioner of matters relevant to the withdrawal or amendment of legal aid on the grounds set out in section 30(2)﻿(d).
 
 - **(6)** The Commissioner may advise any person who disclosed a communication under subsection (5) whether the grant has been withdrawn or amended.

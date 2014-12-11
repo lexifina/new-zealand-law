@@ -32,7 +32,7 @@
 
   - **(h)** proceedings before the Tenancy Tribunal:
 
-  - **(i)** proceedings before a body established under section 63(1)(a)(i) of the Housing Restructuring and Tenancy Matters Act 1992 to hear appeals under section 62 of that Act:
+  - **(i)** proceedings before a body established under section 63(1)﻿(a)﻿(i) of the Housing Restructuring and Tenancy Matters Act 1992 to hear appeals under section 62 of that Act:
 
   - **(ia)** proceedings before any body established under the Housing Restructuring and Tenancy Matters Act 1992 to hear appeals under sections 132 to 135 of that Act or proceedings before any body established under that Act to hear appeals under sections 183 to 188 of that Act:
 
@@ -54,11 +54,11 @@
 
   - **(r)** proceedings before a Tribunal under subpart 2 of Part 2 of the Prisoners' and Victims' Claims Act 2005 in respect of 1 or more victims' claims under that subpart.
 
-- **(2)** To avoid any doubt, subsection (1)(e)(v) applies, without limitation, to the following proceedings:
+- **(2)** To avoid any doubt, subsection (1)﻿(e)﻿(v) applies, without limitation, to the following proceedings:
 
   - **(a)** an inquest held by a coroner for the purposes of Part 3 of the Coroners Act 2006; and
 
-  - **(b)** a hearing of the New Zealand Parole Board (other than one in a proceeding specified in section 6(c)(i)) that concerns an offender and is a hearing at which a victim may appear as of right or with the Board's leave.
+  - **(b)** a hearing of the New Zealand Parole Board (other than one in a proceeding specified in section 6(c)﻿(i)) that concerns an offender and is a hearing at which a victim may appear as of right or with the Board's leave.
 
 - **(3)** Paragraphs (o) and (p) of subsection (1) do not restrict any other paragraph of that subsection.
 
@@ -68,13 +68,13 @@
 
     - **(i)** section 7A(2); or
 
-    - **(ii)** section 7A(4)(b)(ii) or (iii); or
+    - **(ii)** section 7A(4)﻿(b)﻿(ii) or (iii); or
 
-    - **(iii)** section 7A(4)(c); or
+    - **(iii)** section 7A(4)﻿(c); or
 
     - **(iv)** section 7A(6); or
 
-  - **(b)** a lawyer is acting in the proceedings as permitted by section 7A(4)(a) or (b)(i) of that Act, but the proceedings are not of a kind specified in subsection (3B); or
+  - **(b)** a lawyer is acting in the proceedings as permitted by section 7A(4)﻿(a) or (b)﻿(i) of that Act, but the proceedings are not of a kind specified in subsection (3B); or
 
   - **(c)** a lawyer is providing legal advice to a party who—
 
@@ -82,7 +82,7 @@
 
     - **(ii)** has been advised by the Judge to obtain legal advice before that order is made.
 
-- **(3B)** The kinds of proceedings referred to in subsection (3A)(b) are—
+- **(3B)** The kinds of proceedings referred to in subsection (3A)﻿(b) are—
 
   - **(a)** proceedings commenced by an application that—
 
@@ -94,7 +94,7 @@
 
   - **(b)** proceedings where every person in respect of whom the order is sought has either died or cannot be found.
 
-- **(4)** Despite subsection (1), but subject to subsection (5)(e), legal aid is not available in proceedings under Part 4 of the Family Proceedings Act 1980 (which relates to proceedings relating to the status of marriage or civil union) unless the Commissioner is of the opinion—
+- **(4)** Despite subsection (1), but subject to subsection (5)﻿(e), legal aid is not available in proceedings under Part 4 of the Family Proceedings Act 1980 (which relates to proceedings relating to the status of marriage or civil union) unless the Commissioner is of the opinion—
 
   - **(a)** that the unusual complexity of the case requires that the applicant be legally represented; or
 
@@ -122,7 +122,7 @@
 
 ## History
 
-- Section 7(1)(ia): inserted, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 7(1)﻿(ia): inserted, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 7(3A): inserted, on 31 March 2014, by section 4(1) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
 - Section 7(3B): inserted, on 31 March 2014, by section 4(1) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
 - Section 7(6): inserted, on 31 March 2014, by section 4(2) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
