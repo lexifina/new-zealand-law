@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Amendment Act 2014
+
 Trade (Safeguard Measures) Act 2014 (2014 No 66): section 29
 
 Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014

@@ -623,6 +623,7 @@
 - [Section 280J: Defined terms for sections 280K and 280L](sections/0280j-defined-terms-for-sections-280k-and-280l.md)
 - [Section 280K: Disclosure of arrival and departure information for purposes of Child Support Act 1991](sections/0280k-disclosure-of-arrival-and-departure-information-for-purposes-of-child.md)
 - [Section 280L: Direct access to arrival and departure information for purposes of Child Support Act 1991](sections/0280l-direct-access-to-arrival-and-departure-information-for-purposes-of-chi.md)
+- [Section 280M: Direct access to database information for counter-terrorism investigation purposes](sections/0280m-direct-access-to-database-information-for-counter-terrorism-investigat.md)
 - [Section 281: Disclosure of information overseas](sections/0281-disclosure-of-information-overseas.md)
 - [Section 282: Information that may be disclosed](sections/0282-information-that-may-be-disclosed.md)
 - [Section 282A: Customs may for certain purposes collect, use, or disclose certain information](sections/0282a-customs-may-for-certain-purposes-collect-use-or-disclose-certain-infor.md)
