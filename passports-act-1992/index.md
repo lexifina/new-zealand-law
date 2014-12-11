@@ -82,6 +82,8 @@
 
 > Heading: inserted, on 21 April 2005, by section 24 of the Passports Amendment Act 2005 (2005 No 44).
 
+> Heading: inserted, on 12 December 2014, by section 4 of the Passports Amendment Act 2014 (2014 No 71).
+
 
 *Appeals*
 
@@ -134,3 +136,12 @@
 *Validation*
 
 - [Section 44: Validation of certain prescribed fees](sections/0044-validation-of-certain-prescribed-fees.md)
+
+*Application*
+
+- [Section 45: Application of temporary provisions in Schedule](sections/0045-application-of-temporary-provisions-in-schedule.md)
+- [Section 46: Transitional provision](sections/0046-transitional-provision.md)
+
+### Schedules
+
+- [Schedule : Temporary provisions](schedules/9999-temporary-provisions/index.md)
