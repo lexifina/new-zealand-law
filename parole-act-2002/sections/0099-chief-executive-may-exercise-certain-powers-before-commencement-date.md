@@ -8,6 +8,6 @@
 
   - **(c)** providing victims who request information (as permitted under section 44) with that information; and
 
-  - **(d)** fixing times for attended hearings and giving notice as required by section 45(7)(b) and (c).
+  - **(d)** fixing times for attended hearings and giving notice as required by section 45(7)﻿(b) and (c).
 
 - **(2)** After the commencement date, any power exercised by the chief executive under subsection (1) is deemed to have been exercised by the Board.

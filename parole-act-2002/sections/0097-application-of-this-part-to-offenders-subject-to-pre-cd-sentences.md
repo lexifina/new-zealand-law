@@ -14,7 +14,7 @@
 
 - **(3)** If, before the commencement date, an offender is being considered by the Minister of Corrections for early release under section 94 of the Criminal Justice Act 1985 but the Minister has not made a decision, then, after the commencement date, the offender must be brought to the attention of the chairperson for consideration for referral to the Board under section 41 of this Act.
 
-- **(4)** If an offender referred to in subsection (3) was being considered by the Minister of Corrections on the ground referred to in section 94(1)(c) of the Criminal Justice Act 1985, the chairperson may refer the offender, and the Board may release him or her under section 41 of this Act, as if he or she were eligible to be considered under that section.
+- **(4)** If an offender referred to in subsection (3) was being considered by the Minister of Corrections on the ground referred to in section 94(1)﻿(c) of the Criminal Justice Act 1985, the chairperson may refer the offender, and the Board may release him or her under section 41 of this Act, as if he or she were eligible to be considered under that section.
 
 - **(5)** A properly made application for a recall order that is made under the Criminal Justice Act 1985 before the commencement date must, after the commencement date, be treated as if it were a properly made recall application under section 60 of this Act, and sections 65 and 66 apply accordingly.
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 97(1)(b): amended, on 1 October 2007, by section 52 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 97(1)﻿(b): amended, on 1 October 2007, by section 52 of the Parole Amendment Act 2007 (2007 No 28).

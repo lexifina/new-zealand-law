@@ -12,11 +12,11 @@
 
     - **(ii)** deducting that period from the sentence expiry date of the notional single sentence.
 
-- **(3)** When subsection (2)(b) applies, if the notional single sentence is subsequently revised (by extending or reducing the notional single sentence), the offender's final release date—
+- **(3)** When subsection (2)﻿(b) applies, if the notional single sentence is subsequently revised (by extending or reducing the notional single sentence), the offender's final release date—
 
   - **(a)** is cancelled if the revised notional single sentence is a short-term sentence; or
 
-  - **(b)** must be calculated by deducting the period referred to in subsection (2)(b)(i) from the expiry date of the revised notional single sentence.
+  - **(b)** must be calculated by deducting the period referred to in subsection (2)﻿(b)﻿(i) from the expiry date of the revised notional single sentence.
 
 - **(4)** Subsection (1) may not be applied if the result would be to extend the offender's final release date to a date that is later than his or her original statutory release date.
 

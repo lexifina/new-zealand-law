@@ -6,7 +6,7 @@
 
   - **(b)** in the secure facility following an application under section 29(1) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; or
 
-  - **(c)** in the hospital or the secure facility under an order under section 34(1)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
+  - **(c)** in the hospital or the secure facility under an order under section 34(1)﻿(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
 
 - **(2)** An offender to whom this section applies must be treated for the purposes of this Part and Part 1A as if he or she were detained in a prison, and a reference to an offender detained in a prison is a reference to an offender detained in, or on leave from, a hospital or, as the case requires, a secure facility.
 

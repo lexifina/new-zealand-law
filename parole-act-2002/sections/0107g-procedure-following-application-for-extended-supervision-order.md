@@ -51,7 +51,7 @@
 - Section 107G: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 107G(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 107G(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 107G(5)(b): amended, on 1 October 2007, by section 58 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107G(5)﻿(b): amended, on 1 October 2007, by section 58 of the Parole Amendment Act 2007 (2007 No 28).
 - Section 107G(6): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 107G(7): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 107G(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

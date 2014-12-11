@@ -12,7 +12,7 @@
 
   - **(b)** in the case of an offender who is detained under a court order, on the date the offender is released.
 
-- **(2A)** If an offender is released early under section 52 and the offender is subject to an extended supervision order that is reactivated in the circumstances described in subsection (2)(a), then—
+- **(2A)** If an offender is released early under section 52 and the offender is subject to an extended supervision order that is reactivated in the circumstances described in subsection (2)﻿(a), then—
 
   - **(a)** the extended supervision conditions and any special conditions (including any special conditions imposed under section 107IA) are reactivated on the offender's actual release date; but
 
@@ -30,6 +30,6 @@
 
 - Section 107P: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 107P(1): substituted, on 1 October 2007, by section 64(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 107P(2)(a): amended, on 1 October 2007, by section 64(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107P(2)﻿(a): amended, on 1 October 2007, by section 64(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 107P(2A): inserted, on 22 January 2014, by section 57 of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 107P(3): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).

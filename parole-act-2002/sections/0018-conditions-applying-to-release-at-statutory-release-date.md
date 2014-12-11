@@ -8,7 +8,7 @@
 
   - **(b)** may impose any special conditions for a period of up to 6 months from the offender's statutory release date.
 
-- **(2AA)** Despite subsection (2)(a), if the Board imposes any special conditions on the offender that the Board considers incompatible with all or any of the standard release conditions, the Board may suspend the incompatible standard release conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
+- **(2AA)** Despite subsection (2)﻿(a), if the Board imposes any special conditions on the offender that the Board considers incompatible with all or any of the standard release conditions, the Board may suspend the incompatible standard release conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
 
 - **(2A)** If an offender in respect of whom an extended supervision order is made is released at his or her statutory release date, or released early under section 52, the Board may impose special conditions, the duration of which are determined by section 107L(2A).
 

@@ -12,7 +12,7 @@
 
   - **(b)** the actual date of release is determined under sections 51(2) and 52 as if the offender were being released at his or her statutory release date.
 
-- **(5)** If for any reason an offender is released in accordance with subsection (1) or subsection (2) before the Board has imposed release conditions as required by subsection (4)(a), then,—
+- **(5)** If for any reason an offender is released in accordance with subsection (1) or subsection (2) before the Board has imposed release conditions as required by subsection (4)﻿(a), then,—
 
   - **(a)** if the offender was, at the start date of the sentence (or earliest applicable sentence), subject to any release conditions, the Board is deemed to have reimposed those release conditions for the remainder of the period for which they were originally imposed; and
 

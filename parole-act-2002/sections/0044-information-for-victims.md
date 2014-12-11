@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 44(d): repealed, on 1 October 2007, by section 24 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 44(1)﻿(d): repealed, on 1 October 2007, by section 24 of the Parole Amendment Act 2007 (2007 No 28).
 - Section 44(2): inserted, on 6 December 2014, by section 6 of the Parole Amendment Act 2014 (2014 No 37).

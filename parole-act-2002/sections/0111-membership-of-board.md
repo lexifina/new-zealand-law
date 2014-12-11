@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 111(3)(d): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
+- Section 111(3)﻿(d): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).

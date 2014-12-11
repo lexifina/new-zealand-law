@@ -4,9 +4,15 @@
 
   - **(a)** if the order is made while the offender is detained under a sentence of imprisonment or liable to be recalled, on the offender's statutory release date; or
 
-  - **(b)** if the order is made at any other time, on the date specified in the order.
+  - **(b)** if the order is in respect of an offender who is already subject to an extended supervision order, on the expiry of that order, unless an earlier date is specified in the new order; or
 
-- **(1A)** If an offender is released early under section 52 and the offender is subject to an extended supervision order made in the circumstances described in subsection (1)(a), then—
+  - **(c)** in any other case,—
+
+    - **(i)** on the date that the order is made; or
+
+    - **(ii)** if a different date is specified in the order, on the specified date.
+
+- **(1A)** If an offender is released early under section 52 and the offender is subject to an extended supervision order made in the circumstances described in subsection (1)﻿(a), then—
 
   - **(a)** the extended supervision conditions and any special conditions (including any special conditions imposed under section 107IA) come into force on the offender's actual release date; but
 
@@ -26,12 +32,21 @@
 
     - **(iii)** declines to impose any special conditions.
 
-- **(3)** An extended supervision order expires on the date on which the order is cancelled or the term of the order expires.
+- **(3)** An extended supervision order expires on the earliest of the following:
+
+  - **(a)** the date on which the order is cancelled:
+
+  - **(b)** the date on which the term of the order expires:
+
+  - **(c)** if the offender becomes subject to a new extended supervision order before the expiry of an earlier extended supervision order, the commencement of the new extended supervision order.
 
 ## History
 
 - Section 107L: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 107L(1)(a): amended, on 1 October 2007, by section 63(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107L(1)﻿(a): amended, on 1 October 2007, by section 63(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107L(1)﻿(b): replaced, on 12 December 2014, by section 19(1) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107L(1)﻿(c): inserted, on 12 December 2014, by section 19(1) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107L(1A): inserted, on 22 January 2014, by section 56 of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 107L(2): substituted, on 1 October 2007, by section 63(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 107L(2A): inserted, on 1 October 2007, by section 63(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107L(3): replaced, on 12 December 2014, by section 19(2) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).

@@ -42,4 +42,4 @@
 - Section 34(1B): inserted, on 22 January 2014, by section 51(2) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 34(3): amended, on 22 January 2014, by section 51(3) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 34(4): amended, on 22 January 2014, by section 51(4) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
-- Section 34(4)(b): amended, on 22 January 2014, by section 51(4) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 34(4)﻿(b): amended, on 22 January 2014, by section 51(4) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).

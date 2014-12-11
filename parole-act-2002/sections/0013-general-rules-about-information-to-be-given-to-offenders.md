@@ -32,8 +32,8 @@
 
 ## History
 
-- Section 13(2)(a): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
-- Section 13(2)(b): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
+- Section 13(2)﻿(a): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
+- Section 13(2)﻿(b): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
 - Section 13(5A): inserted, on 1 October 2007, by section 8 of the Parole Amendment Act 2007 (2007 No 28).
 - Section 13(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 13(8): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).

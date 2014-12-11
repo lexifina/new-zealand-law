@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Parole (Extended Supervision Orders) Amendment Act 2014
+
 Parole Amendment Act 2014
 
 Administration of Community Sentences and Orders Act 2013 (2013 No 88):
@@ -34,7 +36,7 @@ Parole (Extended Supervision Orders) Amendment Act 2009
 
 Corrections Amendment Act 2009 (2009 No 3): sections 36, 37
 
-Policing Act 2008 (2008 No 72): sections 116(a)(i), (ii), 130(1)
+Policing Act 2008 (2008 No 72): sections 116(a)﻿(i), (ii), 130(1)
 
 Parole Amendment Act 2007
 

@@ -22,6 +22,6 @@
 - Section 66(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 66(3): amended, on 7 July 2004, by section 25(1) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 66(3A): inserted, on 7 July 2004, by section 25(2) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 66(3A): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 66(3A): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 66(3A): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 66(4)(b): amended, on 1 October 2007, by section 42 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 66(4)﻿(b): amended, on 1 October 2007, by section 42 of the Parole Amendment Act 2007 (2007 No 28).

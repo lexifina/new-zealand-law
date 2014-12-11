@@ -34,7 +34,7 @@
 
 ## History
 
-- Section 60(2)(c): amended, on 1 October 2007, by section 38(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 60(2)﻿(c): amended, on 1 October 2007, by section 38(1) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 60(2A): inserted, on 1 October 2007, by section 38(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 60(4): replaced, on 22 January 2014, by section 54 of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 60(5): inserted, on 22 January 2014, by section 54 of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).

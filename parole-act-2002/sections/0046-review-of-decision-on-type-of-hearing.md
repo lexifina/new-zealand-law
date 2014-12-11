@@ -19,4 +19,3 @@
 - Section 46(2): substituted, on 1 October 2007, by section 26(1) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 46(3): amended, on 1 October 2007, by section 26(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 46(5): amended, on 6 December 2014, by section 8(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2014 No 37).
-- Section 46(5): amended, on 1 October 2007, by section 26(3) of the Parole Amendment Act 2007 (2007 No 28).

@@ -18,7 +18,7 @@
 
 - **(6)** The Board may direct the release on parole of an offender considered under this section if—
 
-  - **(a)** the Board is satisfied on reasonable grounds that the offender, if released on parole, will not pose an undue risk to the safety of the community or any person or class of persons within the term of the sentence, having regard to the matters set out in section 28(2)(a) and (b); and
+  - **(a)** the Board is satisfied on reasonable grounds that the offender, if released on parole, will not pose an undue risk to the safety of the community or any person or class of persons within the term of the sentence, having regard to the matters set out in section 28(2)﻿(a) and (b); and
 
   - **(b)** in the Board's opinion, the interests of justice require that the offender be released before his or her parole eligibility date.
 

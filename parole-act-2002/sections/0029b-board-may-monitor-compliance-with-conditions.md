@@ -10,7 +10,7 @@
 
 - **(3)** Each power specified in subsection (2) may be exercised on 1 or more occasions during the specified period, but may not be exercised more frequently than at 3-monthly intervals.
 
-- **(4)** A hearing that an offender is required to attend under subsection (2)(b)—
+- **(4)** A hearing that an offender is required to attend under subsection (2)﻿(b)—
 
   - **(a)** is a special condition imposed on the offender; and
 
@@ -20,7 +20,7 @@
 
   - **(d)** is subject to section 13 (which is about the information to be given to, or withheld from, the offender).
 
-- **(5)** At a hearing that an offender is required to attend under subsection (2)(b), the Board may, if it considers it appropriate to do so, take 1 or more of the following actions:
+- **(5)** At a hearing that an offender is required to attend under subsection (2)﻿(b), the Board may, if it considers it appropriate to do so, take 1 or more of the following actions:
 
   - **(a)** vary any special conditions previously imposed on the offender:
 
@@ -28,9 +28,9 @@
 
   - **(c)** if the offender is on parole or compassionate release, and if the Board is satisfied of the matters stated in section 62, make an order in respect of the offender that has the same effect as an interim recall order under that section.
 
-- **(6)** Sections 57 and 58 apply, with any necessary modifications, to any action taken under subsection (5)(a) or (b).
+- **(6)** Sections 57 and 58 apply, with any necessary modifications, to any action taken under subsection (5)﻿(a) or (b).
 
-- **(6A)** Sections 63 and 65 to 66A apply, with any necessary modifications, in respect of an order made under subsection (5)(c) as if—
+- **(6A)** Sections 63 and 65 to 66A apply, with any necessary modifications, in respect of an order made under subsection (5)﻿(c) as if—
 
   - **(a)** the order were an interim recall order made under section 62; and
 

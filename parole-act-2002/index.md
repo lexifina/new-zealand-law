@@ -228,7 +228,7 @@
 
 > Heading: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
-> Heading: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+> Heading: replaced, on 12 December 2014, by section 20 of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 > Heading: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 
@@ -240,18 +240,23 @@
 *Preliminary*
 
 - [Section 107A: Overview of Part](sections/0107a-overview-of-part.md)
-- [Section 107B: Meaning of relevant offence](sections/0107b-meaning-of-relevant-offence.md)
+- [Section 107B: Meaning of relevant offence, relevant sexual offence, and relevant violent offence](sections/0107b-meaning-of-relevant-offence-relevant-sexual-offence-and-relevant-viole.md)
 - [Section 107C: Meaning of eligible offender](sections/0107c-meaning-of-eligible-offender.md)
 - [Section 107D: Meaning of sentencing court](sections/0107d-meaning-of-sentencing-court.md)
-- [Section 107E: Obligation to assess eligible offenders](sections/0107e-obligation-to-assess-eligible-offenders.md)
+- [Section 107E: Obligation to assess eligible offenders](sections/0107e-obligation-to-assess-eligible-offenders.md) *(repealed)*
 
 *Application for, and making of extended supervision orders*
 
 - [Section 107F: Chief executive may apply for extended supervision order](sections/0107f-chief-executive-may-apply-for-extended-supervision-order.md)
+- [Section 107FA: Sentencing court may make interim supervision order](sections/0107fa-sentencing-court-may-make-interim-supervision-order.md)
 - [Section 107G: Procedure following application for extended supervision order](sections/0107g-procedure-following-application-for-extended-supervision-order.md)
+- [Section 107GAA: Procedure where hearing contingent on outcome of PPO application](sections/0107gaa-procedure-where-hearing-contingent-on-outcome-of-ppo-application.md)
 - [Section 107GA: Application of section 107G during epidemic](sections/0107ga-application-of-section-107g-during-epidemic.md)
 - [Section 107H: Hearings relating to extended supervision orders](sections/0107h-hearings-relating-to-extended-supervision-orders.md)
 - [Section 107I: Sentencing court may make extended supervision order](sections/0107i-sentencing-court-may-make-extended-supervision-order.md)
+- [Section 107IAA: Matters court must be satisfied of when assessing risk](sections/0107iaa-matters-court-must-be-satisfied-of-when-assessing-risk.md)
+- [Section 107IAB: Chief executive may apply for imposition of intensive monitoring condition](sections/0107iab-chief-executive-may-apply-for-imposition-of-intensive-monitoring-condi.md)
+- [Section 107IAC: Court may order imposition of intensive monitoring condition](sections/0107iac-court-may-order-imposition-of-intensive-monitoring-condition.md)
 - [Section 107IA: Court may impose special conditions on interim basis](sections/0107ia-court-may-impose-special-conditions-on-interim-basis.md)
 
 *Nature of extended supervision order*
@@ -261,10 +266,10 @@
 - [Section 107K: Board may impose special conditions](sections/0107k-board-may-impose-special-conditions.md)
 - [Section 107L: Commencement and expiry of extended supervision order](sections/0107l-commencement-and-expiry-of-extended-supervision-order.md)
 
-*Cancellation, extension, variation, and suspension of extended supervision orders or conditions*
+*Cancellation, variation, and suspension*
 
 - [Section 107M: Sentencing court may cancel extended supervision order](sections/0107m-sentencing-court-may-cancel-extended-supervision-order.md)
-- [Section 107N: Extension of short extended supervision order](sections/0107n-extension-of-short-extended-supervision-order.md)
+- [Section 107N: Extension of short extended supervision order](sections/0107n-extension-of-short-extended-supervision-order.md) *(repealed)*
 - [Section 107O: Board may vary conditions of extended supervision order](sections/0107o-board-may-vary-conditions-of-extended-supervision-order.md)
 - [Section 107P: Suspension of conditions of extended supervision order](sections/0107p-suspension-of-conditions-of-extended-supervision-order.md)
 - [Section 107Q: Effect of new sentence on offender subject to extended supervision order](sections/0107q-effect-of-new-sentence-on-offender-subject-to-extended-supervision-ord.md)
@@ -272,6 +277,8 @@
 *Appeals and reviews*
 
 - [Section 107R: Appeals against decisions of sentencing court](sections/0107r-appeals-against-decisions-of-sentencing-court.md)
+- [Section 107RA: Review by court](sections/0107ra-review-by-court.md)
+- [Section 107RB: Biennial review of high-impact conditions](sections/0107rb-biennial-review-of-high-impact-conditions.md)
 - [Section 107S: Review of Board decisions](sections/0107s-review-of-board-decisions.md)
 
 *Miscellaneous provisions*
@@ -284,8 +291,10 @@
 
 *Transitional measures*
 
-- [Section 107Y: Definitions](sections/0107y-definitions.md)
-- [Section 107Z: Applications in respect of transitional eligible offenders to be made within first 6 months after commencement](sections/0107z-applications-in-respect-of-transitional-eligible-offenders-to-be-made.md)
+- [Section 107ZA: Extension of certain orders that are in force before this section comes into force](sections/0107za-extension-of-certain-orders-that-are-in-force-before-this-section-come.md)
+- [Section 107ZB: Modification of conditions on extended supervision orders in force before this section comes into force](sections/0107zb-modification-of-conditions-on-extended-supervision-orders-in-force-bef.md)
+- [Section 107Y: Definitions](sections/0107y-definitions.md) *(repealed)*
+- [Section 107Z: Applications in respect of transitional eligible offenders to be made within first 6 months after commencement](sections/0107z-applications-in-respect-of-transitional-eligible-offenders-to-be-made.md) *(repealed)*
 
 ### Part 2: New Zealand Parole Board and amendments to other enactments relating to parole and release generally
 

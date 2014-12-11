@@ -14,7 +14,7 @@
 
   - **(c)** if the hearing is an attended hearing, may, with the leave of the Board, appear and make oral submissions to the Board, in accordance with section 49(4).
 
-- **(3)** If the person seeks information from the Board in order to take a step in subsection (2)(a) or (b) or (c), the Board may—
+- **(3)** If the person seeks information from the Board in order to take a step in subsection (2)﻿(a) or (b) or (c), the Board may—
 
   - **(a)** advise the person of the relevant hearing date; and
 

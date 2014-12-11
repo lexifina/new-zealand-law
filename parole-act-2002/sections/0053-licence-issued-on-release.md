@@ -28,6 +28,6 @@
 
 - Section 53(1): amended, on 1 October 2007, by section 32(1) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 53(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 53(1)(a): amended, on 1 October 2007, by section 32(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 53(1)﻿(a): amended, on 1 October 2007, by section 32(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 53(3): substituted, on 1 October 2007, by section 32(3) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 53(4): amended, on 1 October 2007, by section 32(4) of the Parole Amendment Act 2007 (2007 No 28).

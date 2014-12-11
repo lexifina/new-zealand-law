@@ -6,7 +6,7 @@
 
   - **(b)** an application for cancellation of an extended supervision order:
 
-  - **(c)** an application for extension of an extended supervision order:
+  - **(c)**
 
   - **(d)** an appeal under section 107R.
 
@@ -27,4 +27,5 @@
 ## History
 
 - Section 107H: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107H(1)﻿(c): repealed, on 12 December 2014, by section 14 of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107H(6A): inserted, on 1 October 2007, by section 59 of the Parole Amendment Act 2007 (2007 No 28).

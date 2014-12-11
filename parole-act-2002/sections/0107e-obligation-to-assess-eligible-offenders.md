@@ -1,7 +1,7 @@
 # Section 107E: Obligation to assess eligible offenders
 
-The chief executive must ensure that, before an eligible offender is released from detention, the offender is assessed to determine the likelihood that the offender will commit any of the relevant offences referred to in section 107B(2) after release.
+*[repealed]*
 
 ## History
 
-- Section 107E: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107E: repealed, on 12 December 2014, by section 10 of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).

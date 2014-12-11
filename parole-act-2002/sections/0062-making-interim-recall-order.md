@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 62(1)(c): substituted, on 1 October 2007, by section 40 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 62(1)﻿(c): substituted, on 1 October 2007, by section 40 of the Parole Amendment Act 2007 (2007 No 28).

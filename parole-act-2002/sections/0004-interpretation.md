@@ -26,6 +26,8 @@
 
   **indeterminate sentence** means a sentence of imprisonment that is imprisonment for life or preventive detention
 
+  **intensive monitoring condition** means the special condition described in section 107IAC(2)
+
   **interim recall order** means an interim recall order made under section 62
 
   **key date**, in relation to a sentence of imprisonment, means the start date, sentence expiry date, and release date of the sentence
@@ -104,6 +106,7 @@
 - Section 4(1) *epidemic management notice*: inserted, on 19 December 2006, by section 4 of the Parole Amendment Act 2006 (2006 No 88).
 - Section 4(1) *extended supervision order*: inserted, on 7 July 2004, by section 3 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 4(1) *home detention*: repealed, on 1 October 2007, by section 4(4) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 4(1) *intensive monitoring condition*: inserted, on 12 December 2014, by section 4 of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 4(1) *penal institution*: repealed, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) *prison*: inserted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) *release date*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

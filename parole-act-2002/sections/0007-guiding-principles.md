@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 7(2)(a): amended, on 1 October 2007, by section 6(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 7(2)(b): amended, on 1 October 2007, by section 6(2) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 7(2)(d): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
+- Section 7(2)﻿(a): amended, on 1 October 2007, by section 6(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 7(2)﻿(b): amended, on 1 October 2007, by section 6(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 7(2)﻿(d): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).

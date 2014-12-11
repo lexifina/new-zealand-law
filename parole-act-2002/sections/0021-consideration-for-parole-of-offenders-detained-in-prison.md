@@ -10,7 +10,7 @@
 
   - **(c)** the offender is detained following an application for a recall order, or under an interim or final recall order.
 
-- **(3)** If subsection (2)(c) (but not subsection (2)(a)) applies to an offender, the Board must consider the offender for parole within 12 months of any final recall order that is, or is subsequently, made.
+- **(3)** If subsection (2)﻿(c) (but not subsection (2)﻿(a)) applies to an offender, the Board must consider the offender for parole within 12 months of any final recall order that is, or is subsequently, made.
 
 ## History
 

@@ -7,5 +7,5 @@
 ## History
 
 - Section 73A: inserted, on 7 July 2004, by section 27 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 73A(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 73A(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 73A(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 73A(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

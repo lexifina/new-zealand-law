@@ -21,5 +21,5 @@
 ## History
 
 - Section 58(1): amended, on 1 October 2007, by section 37(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 58(2)(b): amended, on 1 October 2007, by section 37(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 58(2)﻿(b): amended, on 1 October 2007, by section 37(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 58(3): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).

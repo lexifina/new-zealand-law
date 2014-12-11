@@ -32,11 +32,11 @@
 
   - **(f)** the Police.
 
-- **(2A)** When, under subsection (2)(b), the Board gives notice to a victim that a hearing is pending, the Board must also prepare and send to the victim an explanation of the hearing process and how the victim may participate in that process.
+- **(2A)** When, under subsection (2)﻿(b), the Board gives notice to a victim that a hearing is pending, the Board must also prepare and send to the victim an explanation of the hearing process and how the victim may participate in that process.
 
 - **(3)** If the hearing relates to an offender who is subject to a long-term sentence, any victim who is notified must be advised that he or she may request information on the offender under section 44.
 
-- **(4)** A failure to notify any person listed in subsection (2)(b) to (f), and a failure to obtain all the information referred to in subsection (1)(a), does not invalidate a hearing.
+- **(4)** A failure to notify any person listed in subsection (2)﻿(b) to (f), and a failure to obtain all the information referred to in subsection (1)﻿(a), does not invalidate a hearing.
 
 - **(5)** Any person notified under subsection (2) may write to the Board, by a given date, making submissions on, or giving information relevant to,—
 
@@ -44,16 +44,16 @@
 
   - **(b)** whether the hearing should be an unattended hearing or an attended hearing.
 
-- **(6)** For the purpose of providing the reports required under subsection (1)(e) and (f), the responsible clinician (or other health professional) referred to in subsection (1)(e), or the chief executive referred to in subsection (1)(f) (as the case may be), must, on request by the chief executive, supply a report on the relevant offender to the chief executive as required.
+- **(6)** For the purpose of providing the reports required under subsection (1)﻿(e) and (f), the responsible clinician (or other health professional) referred to in subsection (1)﻿(e), or the chief executive referred to in subsection (1)﻿(f) (as the case may be), must, on request by the chief executive, supply a report on the relevant offender to the chief executive as required.
 
 ## History
 
 - Section 43(1): amended, on 1 October 2007, by section 23(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 43(1)(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 43(1)(d): repealed, on 1 October 2007, by section 23(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 43(1)(ea): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 43(2)(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 43(2)(d): repealed, on 1 October 2007, by section 23(2) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 43(2)(e): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
-- Section 43(2)(ea): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 43(1)﻿(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 43(1)﻿(d): repealed, on 1 October 2007, by section 23(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 43(1)﻿(ea): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 43(2)﻿(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 43(2)﻿(d): repealed, on 1 October 2007, by section 23(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 43(2)﻿(e): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 43(2)﻿(ea): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 43(2A): inserted, on 6 December 2014, by section 5 of the Parole Amendment Act 2014 (2014 No 37).

@@ -50,11 +50,11 @@
 
 ## History
 
-- Section 109(1)(b): repealed, on 1 October 2007, by section 66(1) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 109(1)(d)(iii): repealed, on 1 October 2007, by section 66(2) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 109(1)(da): inserted, on 1 October 2007, by section 66(5) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 109(1)(e)(i): amended, on 1 October 2007, by section 66(3) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 109(1)(e)(ia): inserted, on 7 July 2004, by section 12(1) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 109(1)(e)(ii): amended, on 1 October 2007, by section 66(4) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 109(1)(ga): inserted, on 7 July 2004, by section 12(2) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 109(2)(d): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
+- Section 109(1)﻿(b): repealed, on 1 October 2007, by section 66(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 109(1)﻿(d)﻿(iii): repealed, on 1 October 2007, by section 66(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 109(1)﻿(da): inserted, on 1 October 2007, by section 66(5) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 109(1)﻿(e)﻿(i): amended, on 1 October 2007, by section 66(3) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 109(1)﻿(e)﻿(ia): inserted, on 7 July 2004, by section 12(1) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 109(1)﻿(e)﻿(ii): amended, on 1 October 2007, by section 66(4) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 109(1)﻿(ga): inserted, on 7 July 2004, by section 12(2) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 109(2)﻿(d): amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).

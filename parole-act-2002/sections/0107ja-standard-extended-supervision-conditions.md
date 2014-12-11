@@ -18,11 +18,15 @@
 
   - **(h)** the offender must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer:
 
-  - **(i)** the offender must not associate with, or contact, a person under the age of 16 years, except in the presence and under the supervision of an adult who—
+  - **(i)** the offender must not associate with, or contact, a person under the age of 16 years, except—
 
-    - **(i)** has been informed about the relevant offending:
+    - **(i)** with the prior written approval of a probation officer; and
 
-    - **(ii)** has been approved in writing by a probation officer as suitable to undertake the role of supervision:
+    - **(ii)** in the presence and under the supervision of an adult who—
+
+      - **(A)** has been informed about the relevant offending; and
+
+      - **(B)** has been approved in writing by a probation officer as suitable to undertake the role of supervision:
 
   - **(j)** the offender must not associate with, or contact, a victim of the offender without the prior written approval of a probation officer:
 
@@ -30,6 +34,10 @@
 
 - **(2)** In this section, **contact**, includes communicating, or attempting to communicate, with a person by any means, such as by telephone or via the Internet.
 
+- **(3)** The condition in subsection (1)﻿(i) applies to extended supervision orders made before and after the commencement of section 17 of the Parole (Extended Supervision Orders) Amendment Act 2014.
+
 ## History
 
 - Section 107JA: inserted, on 1 October 2007, by section 61 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107JA(1)﻿(i): replaced, on 12 December 2014, by section 17(1) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107JA(3): inserted, on 12 December 2014, by section 17(2) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
