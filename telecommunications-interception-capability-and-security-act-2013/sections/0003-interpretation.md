@@ -80,7 +80,7 @@
 
   - **(a)** section 53 of the Search and Surveillance Act 2012:
 
-  - **(b)** section 4A(1) or (2) of the New Zealand Security Intelligence Service Act 1969:
+  - **(b)** section 4A(1) or (2), 4IB(1) or (2), or 4ID(1) of the New Zealand Security Intelligence Service Act 1969:
 
   - **(c)** section 15A(1)(a) of the Government Communications Security Bureau Act 2003
 
@@ -209,3 +209,7 @@
   - **(b)** is provided exclusively over 1 or more networks that are owned, controlled, or operated by network operator A.
 
 - **(2)** In this Act, unless the context otherwise requires, **network**, **telecommunication**, **telecommunication link**, **telecommunications service**, and **telephone device** have the meanings given to them by section 5 of the Telecommunications Act 2001.
+
+## History
+
+- Section 3(1) *interception warrant* paragraph (b): amended, on 12 December 2014, by section 9(2) of the New Zealand Security Intelligence Service Amendment Act 2014 (2014 No 73).
