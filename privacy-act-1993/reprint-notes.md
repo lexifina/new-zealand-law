@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69): section 30
+
+Public Safety (Public Protection Orders) Act 2014 (2014 No 68): section 143
+
 Privacy (Information Sharing Agreement between Inland Revenue and Internal Affairs) Order 2014 (LI 2014/223): clause 14
 
 Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Order 2014 (LI 2014/184): clause 14
