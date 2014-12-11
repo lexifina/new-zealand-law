@@ -38,6 +38,8 @@ In this Part, unless the context otherwise requires,—
 
 - **(f)** a residence established under section 364 of the Children, Young Persons, and Their Families Act 1989:
 
+- **(fa)** a residence established under section 114 of the Public Safety (Public Protection Orders) Act 2014:
+
 - **(g)** premises approved under the Immigration Act 2009:
 
 - **(h)** a service penal establishment as defined in section 2 of the Armed Forces Discipline Act 1971
@@ -49,4 +51,5 @@ In this Part, unless the context otherwise requires,—
 - Section 16: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
 - Section 16 *National Preventive Mechanism* paragraph (b): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 16 *National Preventive Mechanism* paragraph (d): substituted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 16 *place of detention* paragraph (fa): inserted, on 12 December 2014, by section 144 of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 16 *place of detention* paragraph (g): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
