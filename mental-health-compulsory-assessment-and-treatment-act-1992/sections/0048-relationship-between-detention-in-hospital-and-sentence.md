@@ -18,7 +18,9 @@
 
     - **(ii)** the release date (if any) of the person's sentence, as defined under Part 1 of the Parole Act 2002:
 
-    - **(iii)** the date on which the sentence is determined.
+    - **(iii)** the date on which the sentence is determined:
+
+    - **(iv)** in the case of a person subject to a public protection order under the Public Safety (Public Protection Orders) Act 2014, the date on which that order is cancelled.
 
 - **(2)** The term of a sentence applicable to a person immediately before his or her admission to hospital—
 
@@ -47,4 +49,5 @@
 - Section 48: replaced, on 1 April 2000, by section 33 of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 48(1)(a)(i): replaced, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 48(1)(d): replaced, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 48(1)(d)(iv): inserted, on 12 December 2014, by section 144 of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 48(3)(ba): inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).

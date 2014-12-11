@@ -6,13 +6,17 @@
 
   - **(a)** a prison; and
 
-  - **(b)** a certified institution under the Alcoholism and Drug Addiction Act 1966
+  - **(b)** a certified institution under the Alcoholism and Drug Addiction Act 1966; and
+
+  - **(c)** a residence established under section 114 of the Public Safety (Public Protection Orders) Act 2014
 
   **superintendent**,—
 
   - **(a)** in relation to a prison, means the manager of that prison; and
 
-  - **(b)** in relation to a certified institution under the Alcoholism and Drug Addiction Act 1966, means the chief resident officer of that institution.
+  - **(b)** in relation to a certified institution under the Alcoholism and Drug Addiction Act 1966, means the chief resident officer of that institution; and
+
+  - **(c)** in relation to a residence established under section 114 of the Public Safety (Public Protection Orders) Act 2014, means the residence manager within the meaning of that Act.
 
 - **(2)** The superintendent of an institution, or any other officer of the institution authorised by the superintendent, may make an application under section 8A in respect of a person detained in the institution if the superintendent has reasonable grounds to believe that the person may be mentally disordered.
 
@@ -54,7 +58,11 @@
 
 - Section 45 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 45(1) *institution* paragraph (a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 45(1) *institution* paragraph (b): amended, on 12 December 2014, by section 144 of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
+- Section 45(1) *institution* paragraph (c): inserted, on 12 December 2014, by section 144 of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 45(1) *superintendent* paragraph (a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 45(1) *superintendent* paragraph (b): amended, on 12 December 2014, by section 144 of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
+- Section 45(1) *superintendent* paragraph (c): inserted, on 12 December 2014, by section 144 of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
 - Section 45(2): replaced, on 1 April 2000, by section 32(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 45(3): replaced, on 1 April 2000, by section 32(1) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).
 - Section 45(4): amended, on 1 April 2000, by section 32(2) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 1999 (1999 No 140).

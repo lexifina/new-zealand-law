@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Public Safety (Public Protection Orders) Act 2014 (2014 No 68): section 144
+
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Mental Health (Compulsory Assessment and Treatment) Amendment Act 2008
