@@ -1,0 +1,33 @@
+# Schedule 2: Cultural redress properties
+
+*Made under ss 35, 52, 53*
+
+### Properties vested in fee simple
+
+| *Name of property* |  | *Description* |  | *Interests* |
+| --- | --- | --- | --- | --- |
+| Puahue |  | *South Auckland Land District–Waipa District*0.4216 hectares, more or less, being Lots 2 and 3 DPS 9683. All Transfer S465738. |  | Subject to a mining permit created by SA71B/94. |
+| Tau Pakanga |  | *South Auckland Land District–South Waikato District*2.3300 hectares, more or less, being Section 1 SO 59555. Part Proclamation 6030. |  | Subject to a pipeline easement in gross in favour of Vector Gas Limited. |
+| Tunakawa |  | *South Auckland Land District–Waipa District*0.0937 hectares, more or less, being Section 1 SO 462032. All *Gazette* notice S606138. |  |  |
+
+### Properties vested in fee simple to be administered as reserves
+
+| *Name of property* |  | *Description* |  | *Interests* |
+| --- | --- | --- | --- | --- |
+| Koroki Kahukura ki Hinuera |  | *South Auckland Land District–Waipa District*32.0982 hectares, more or less, being Sections 152 and 157 Block XVI Cambridge Survey District. All *Gazette* 1987, p 23. |  | Subject to being a reserve, as referred to in section 39(3).Subject to a water easement created by document S123406.Subject to a right of way easement created by document S134688.Subject to GN H080406 declaring adjoining State Highway 1 to be limited access road. |
+| Taumatawiwi |  | *South Auckland Land District–Waipa District*4.3869 hectares, more or less, being Section 1 SO 462033. Part *Gazette* 1996, p 1838. |  | Subject to being a recreation reserve, as referred to in section 40(2).Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104.Subject to an unregistered lease in favour of Brooklyn Water Ski Club (Incorporated), dated 2 December 1994. |
+| Te Reti |  | *South Auckland Land District–Waipa District*27.9380 hectares, more or less, being Section 12 Block X Maungatautari Survey District. All *Gazette* notice H476156.2.6610 hectares, more or less, being Lot 1 DPS 31406. All Transfer H432476.6. |  | Subject to being a scenic reserve, as referred to in section 41(3). |
+| Waikaukau |  | *South Auckland Land District–Waipa District*0.8986 hectares, more or less, being Section 2 SO 465103. Part *Gazette* notice 5724545.2. |  | Subject to being a recreation reserve, as referred to in section 42(2).Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672073.1, held in computer interest register 544097. |
+
+### Properties vested in fee simple to be administered as Māori reservations
+
+| *Name of property* |  | *Description* |  | *Interests* |
+| --- | --- | --- | --- | --- |
+| Ara Hinerua |  | *South Auckland Land District–Waipa District*0.0365 hectares, more or less, being Section 3 SO 306282. Part *Gazette* notice 5266206.2. |  | Subject to being a Maori reservation, as referred to in section 68(2).Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
+| Horahora Island |  | *South Auckland Land District–South Waikato District*1.2327 hectares, more or less, being Section 3 SO 461172. Part *Gazette* notice 5567426.1. |  | Subject to being a Maori reservation, as referred to in section 68(2).Subject to an easement in gross to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
+| Kohi Wheua |  | *South Auckland Land District–Waipa District*0.0600 hectares, more or less, being Section 2 SO 306282. Part *Gazette* notice 5266206.2. |  | Subject to being a Maori reservation, as referred to in section 68(2).Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
+| Koroki Kahukura ki Piarere |  | *South Auckland Land District–South Waikato and Matamata-Piako Districts*4.7089 hectares, more or less, being Section 6 SO 461172. Part *Gazette* notice 5567426.1. |  | Subject to being a Maori reservation, as referred to in section 68(2).Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
+| Motu Aratau |  | *South Auckland Land District–Waipa District*11.1005 hectares, more or less, being Section 1 SO 462109. Part *Gazette* 1996, p 55. |  | Subject to being a Maori reservation, as referred to in section 68(2).Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672073.1 and held in computer interest register 544097. |
+| Te Kiwa and Te Uira |  | *South Auckland Land District–Waipa District*0.0435 hectares, more or less, being Sections 1 and 2 SO 461172. Part *Gazette* notice 5567426.1. |  | Subject to being a Maori reservation, as referred to in section 68(2).Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
+| Waitoa |  | *South Auckland Land District–Waipa District*12.4532 hectares, more or less, being Section 2 SO 462109. All *Gazette* 2003, p 2295. |  | Subject to being a Maori reservation, as referred to in section 68(2).Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672073.1, held in computer interest register 544097. |
+| Whanatangi and Ihaia |  | *South Auckland Land District–Waipa District*1.5337 hectares, more or less, being Sections 4 and 5 SO 461172. Part *Gazette* notice 5729973.1. |  | Subject to being a Maori reservation, as referred to in section 68(2).Subject to an easement in gross for a right to store water and to install and operate hydroelectricity works in favour of Mighty River Power Limited, created by deed of easement 8672093.1 and held in computer interest register 544104. |
