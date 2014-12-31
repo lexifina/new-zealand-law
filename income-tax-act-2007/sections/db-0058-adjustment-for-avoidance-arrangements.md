@@ -31,4 +31,4 @@
 - **(3)** Subsection (1) overrides, and subsection (2) supplements, the general permission.
   The general limitations still apply.
 
-*Defined in this Act: amount, arrangement, close company, Commissioner, deduction, depreciation loss, director, film production expenditure, film rights, general limitation, general permission, relative, shareholder*
+*Defined in this Act: amount, arrangement, close company, Commissioner, deduction, depreciation loss, director, film production expenditure, film right, general limitation, general permission, relative, shareholder*

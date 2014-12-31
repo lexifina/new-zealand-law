@@ -3,7 +3,7 @@
 The financial arrangements rules do not apply to a financial arrangement transferred on a settlement of relationship property if the financial arrangement meets the criteria set out in section EW 10(6) (Financial arrangements to which financial arrangements rules apply).
 For the application of the old financial arrangements rules, *see* section EZ 45(c) (Application of old financial arrangements rules).
 
-*Defined in this Act: financial arrangement, financial arrangements rules, old financial arrangement rules, settlement of relationship property*
+*Defined in this Act: financial arrangement, financial arrangements rules, old financial arrangements rules, settlement of relationship property*
 
 ## History
 

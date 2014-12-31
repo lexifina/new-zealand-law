@@ -20,4 +20,4 @@
 
 - **(2)** The requirements of the continuity provision are treated as met at the time.
 
-*Defined in this Act: company, continuity provision, market value, market value interest, share*
+*Defined in this Act: company, continuity provisions, market value, market value interest, share*

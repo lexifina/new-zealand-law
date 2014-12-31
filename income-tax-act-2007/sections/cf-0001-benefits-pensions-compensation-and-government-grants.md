@@ -50,9 +50,9 @@
 
   - **(g)** a payment under section 81(1)(b) of the Accident Compensation Act 2001 paid by the Corporation as defined in that Act, for attendant care as defined in schedule 1, clause 12 of that Act:
 
-  - **(h)** a personal service rehabilitation payment for a person under the Accident Compensation Act 2001
+  - **(h)** a personal service rehabilitation payment for a person under the Accident Compensation Act 2001:
 
-  - **(i)** a payment of weekly compensation made under subpart 5 of Part 4 of the Veterans' Support Act 2014.
+  - **(i)** a payment of weekly compensation made under subpart 5 of Part 4 of the Veterans' Support Act 2014
 
   **education grant** means a basic grant or an independent circumstances grant under regulations made under section 303 of the Education Act 1989
 

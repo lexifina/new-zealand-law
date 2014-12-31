@@ -28,7 +28,7 @@
 
 - **(3)** In this section, **less than 10% holder** means a person whose direct voting interest or direct market value interest is, at all relevant times, an interest to which section YC 10 applies.
 
-*Defined in this Act: company, continuity provision, director, less than 10% holder, recognised exchange, share, trustee, unit trust, widely-held trust*
+*Defined in this Act: company, continuity provisions, director, less than 10% holder, recognised exchange, share, trustee, unit trust, widely-held trust*
 
 ## History
 

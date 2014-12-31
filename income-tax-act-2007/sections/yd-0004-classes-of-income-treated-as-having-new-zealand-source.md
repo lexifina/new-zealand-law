@@ -113,7 +113,7 @@
 
 - **(18)** Income derived directly or indirectly from any other source in New Zealand has a source in New Zealand.
 
-*Defined in this Act: accident compensation payment, amount, business, company, debentures, deduction, dispose, employer, fixed establishment, general insurance, income, interest, life insurer, local authority, money lent, New Zealand, New Zealand partnership, New Zealand resident, non-resident, partner, pay, pension, public authority, redemption payment, royalty, share, source in New Zealand, superannuation scheme*
+*Defined in this Act: accident compensation payment, amount, business, company, debenture, deduction, dispose, employer, fixed establishment, general insurance, income, interest, life insurer, local authority, money lent, New Zealand, New Zealand partnership, New Zealand resident, non-resident, partner, pay, pension, public authority, redemption payment, royalty, share, source in New Zealand, superannuation scheme*
 
 ## History
 

@@ -30,7 +30,7 @@
 
   - **(b)** a payment from a sickness, accident, or death benefit fund to which the person was a contributor when the period of incapacity began, but not a payment referred to in paragraph (d) or (e) of the definition of **accident compensation payment** in section CF 1(2):
 
-  - **(c)** a payment under a policy of personal sickness or accident insurance, or an accident insurance contract, but neither a payment referred to in paragraph (d) or (e) or (f) of the definition of **accident compensation payment** in section CF 1(2) nor a payment calculated according to loss of earnings or profits.
+  - **(c)** a payment under a policy of personal sickness or accident insurance, or an accident insurance contract, but neither a payment referred to in paragraph (d) or (e) or (f) of the definition of **accident compensation payment** in section CF 1(2) nor a payment calculated according to loss of earnings or profits:
 
   - **(d)** an impairment payment made under subpart 4 of Part 4 of the Veterans' Support Act 2014.
 
@@ -38,4 +38,4 @@
 
 ## History
 
-- Section CW 34(2)(d): inserted, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
+- Section CW 34(2) *payment relating to incapacity for work* paragraph (d): inserted, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
