@@ -6,7 +6,7 @@
 
   - **(b)** as if the reference in section 127(3) to sections 88 to 121 of that Act were a reference to sections 25 and 27 to 42 of this Act and any provisions of the Resource Management Act 1991 referred to in those sections (as modified by this Act); and
 
-  - **(c)** as if the reference in section 129(1)(e) to section 36(1)(cb) of that Act were a reference to section 77(1)(e) of this Act; and
+  - **(c)** as if the reference in section 129(1)﻿(e) to section 36(1)﻿(cb) of that Act were a reference to section 77(1)﻿(e) of this Act; and
 
   - **(d)** with all other necessary modifications.
 

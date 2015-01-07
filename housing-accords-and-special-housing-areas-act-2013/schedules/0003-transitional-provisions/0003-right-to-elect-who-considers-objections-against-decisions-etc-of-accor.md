@@ -14,4 +14,4 @@
 
   - **(b)** the accord territorial authority must, as soon as practicable after the chief executive requires it to do so, provide any further information that the chief executive reasonably considers to be necessary to allow the objection to be considered and decided on and that the accord territorial authority holds.
 
-- **(6)** For the purposes of sections 77(1)(f), 82, and 83, the chief executive is deemed to be the authorised agency in respect of all objections that persons elect under this clause to have considered and decided by the chief executive.
+- **(6)** For the purposes of sections 77(1)﻿(f), 82, and 83, the chief executive is deemed to be the authorised agency in respect of all objections that persons elect under this clause to have considered and decided by the chief executive.

@@ -16,7 +16,7 @@
 
   - **(c)** section 34 (delegation of functions, etc, by local authorities), but only if the authorised agency is a local authority (including where the local authority is acting under delegation from the chief executive under section 86):
 
-  - **(d)** section 34A (delegation of powers and functions to employees and other persons), except that section 34A(1)(a) must be read as referring to any functions or powers under subpart 3 (except as provided in section 90(3)):
+  - **(d)** section 34A (delegation of powers and functions to employees and other persons), except that section 34A(1)﻿(a) must be read as referring to any functions or powers under subpart 3 (except as provided in section 90(3)):
 
   - **(e)** section 36A (no duty under this Act to consult about resource consent applications and notices of requirement):
 

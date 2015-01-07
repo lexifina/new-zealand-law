@@ -10,4 +10,4 @@
 
 - **(2)** Schedule 2 provides for the time periods that must be excluded from the time limit specified in subsection (1).
 
-- **(3)** Section 113 of the Resource Management Act 1991 applies, with all necessary modifications, to the decision given under subsection (1)(a).
+- **(3)** Section 113 of the Resource Management Act 1991 applies, with all necessary modifications, to the decision given under subsection (1)﻿(a).

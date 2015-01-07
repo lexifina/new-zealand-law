@@ -26,7 +26,7 @@
 
   - **(a)** as if every reference to a consent authority or a local authority were a reference to an authorised agency; and
 
-  - **(b)** as if section 274(1)(d), (da), and (f) were repealed and section 274(1)(e) read a person who made a submission about the subject matter of the proceedings; and; and
+  - **(b)** as if section 274(1)﻿(d), (da), and (f) were repealed and section 274(1)﻿(e) read a person who made a submission about the subject matter of the proceedings; and; and
 
   - **(c)** with any other necessary modifications.
 

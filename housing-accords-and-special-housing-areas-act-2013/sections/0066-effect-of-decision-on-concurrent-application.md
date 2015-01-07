@@ -2,7 +2,7 @@
 
 - **(1)** If the authorised agency rejects the request, any concurrent application lapses.
 
-- **(2)** If, under section 65(1)(b), an authorised agency accepts the request in part so that the activity that a concurrent application relates to remains a prohibited activity, the authority must decline the concurrent application as a result of the decision.
+- **(2)** If, under section 65(1)﻿(b), an authorised agency accepts the request in part so that the activity that a concurrent application relates to remains a prohibited activity, the authority must decline the concurrent application as a result of the decision.
 
 - **(3)** If a request is withdrawn or deemed to be withdrawn under section 75, any concurrent application that relates to the request must be treated as having been withdrawn.
 
@@ -12,4 +12,4 @@
 
   - **(b)** withdraw a concurrent application and lodge a replacement concurrent application.
 
-- **(5)** *See* section 26(3)(c) concerning the time for applying for a resource consent if a concurrent application has not been lodged at the time of lodging the request.
+- **(5)** *See* section 26(3)﻿(c) concerning the time for applying for a resource consent if a concurrent application has not been lodged at the time of lodging the request.

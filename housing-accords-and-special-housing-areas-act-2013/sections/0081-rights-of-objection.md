@@ -14,7 +14,7 @@
 
     - **(i)** section 51 of this Act (which relates to lapsing of consents); or
 
-    - **(ii)** section 126(2)(b) of the Resource Management Act 1991, as modified by section 52 of this Act (which relates to the cancellation of consents):
+    - **(ii)** section 126(2)﻿(b) of the Resource Management Act 1991, as modified by section 52 of this Act (which relates to the cancellation of consents):
 
   - **(f)** in respect of the authorised agency’s decision on an application or a review described in subsection (3), an applicant or a consent holder in respect of a consent granted, or a consent notice issued, by the authorised agency:
 
@@ -28,13 +28,13 @@
 
     - **(iii)** reject the request under section 65(4) in whole or in part.
 
-- **(2)** For the purposes of subsection (1)(a), the circumstances are—
+- **(2)** For the purposes of subsection (1)﻿(a), the circumstances are—
 
   - **(a)** that the application was notified, but no submissions were received on the application or, if any submissions were received, they were withdrawn; or
 
   - **(b)** that the application was not notified.
 
-- **(3)** Subsection (1)(f) applies to—
+- **(3)** Subsection (1)﻿(f) applies to—
 
   - **(a)** an application made under section 127 of the Resource Management Act 1991, as modified by section 52 of this Act, for a change or cancellation of a condition of the resource consent; and
 

@@ -8,7 +8,7 @@
 
   - **(b)** the applicant agrees that a joint hearing need not be held.
 
-- **(3)** When a joint hearing of applications for resource consents is to be held, the authorised agency under section 23(2)(a)(i) or (ii) (or, if there are more than 2 authorised agencies, the authorised agency agreed between them) is responsible for notifying the hearing under section 30, setting the procedure, and providing administrative services.
+- **(3)** When a joint hearing of applications for resource consents is to be held, the authorised agency under section 23(2)﻿(a)﻿(i) or (ii) (or, if there are more than 2 authorised agencies, the authorised agency agreed between them) is responsible for notifying the hearing under section 30, setting the procedure, and providing administrative services.
 
 - **(4)** After jointly hearing the applications,—
 

@@ -36,9 +36,9 @@
 
   **proposed Auckland combined plan**—
 
-  - **(a)** means the proposed Auckland combined plan initially prepared by the Auckland Council in accordance with section 123(2) of the Local Government (Auckland Transitional Provisions) Act 2010, on and from the date on which that plan is publicly notified in accordance with clause 5(1)(b) of Schedule 1 of the Resource Management Act 1991; and
+  - **(a)** means the proposed Auckland combined plan initially prepared by the Auckland Council in accordance with section 123(2) of the Local Government (Auckland Transitional Provisions) Act 2010, on and from the date on which that plan is publicly notified in accordance with clause 5(1)﻿(b) of Schedule 1 of the Resource Management Act 1991; and
 
-  - **(b)** includes, at a given point in time, any amendment that has been made to the plan and any variation that, under section 125(3) of the Local Government (Auckland Transitional Provisions) Act 2010, has been notified in accordance with clause 5(1)(b) of Schedule 1 of the Resource Management Act 1991
+  - **(b)** includes, at a given point in time, any amendment that has been made to the plan and any variation that, under section 125(3) of the Local Government (Auckland Transitional Provisions) Act 2010, has been notified in accordance with clause 5(1)﻿(b) of Schedule 1 of the Resource Management Act 1991
 
   **proposed plan**—
 

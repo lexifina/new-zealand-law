@@ -34,4 +34,4 @@
 
 - **(5)** If an authorised agency makes a direction under subsection (4), the infrastructure provider or local authority must provide the information requested as soon as is reasonably practicable.
 
-- **(6)** The Ministry must ensure that a copy of the document referred to in subsection (1)(e), or a link to that document, is on the Ministry's Internet site and that members of the public can easily access the document via that site, free of charge, at all reasonable times.
+- **(6)** The Ministry must ensure that a copy of the document referred to in subsection (1)﻿(e), or a link to that document, is on the Ministry's Internet site and that members of the public can easily access the document via that site, free of charge, at all reasonable times.

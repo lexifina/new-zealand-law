@@ -12,7 +12,7 @@
 
   - **(b)** the chief executive, if the application is made after the end of the 3-month period referred to in paragraph (a).
 
-- **(3)** Despite subclause (2)(b), the accord territorial authority remains the authorised agency for an application for a resource consent made under section 25, if that application is made in conjunction with a request for a plan change or a variation to a proposed plan under section 61 that is made before the date that the housing accord terminates (the **termination date**).
+- **(3)** Despite subclause (2)﻿(b), the accord territorial authority remains the authorised agency for an application for a resource consent made under section 25, if that application is made in conjunction with a request for a plan change or a variation to a proposed plan under section 61 that is made before the date that the housing accord terminates (the **termination date**).
 
 - **(4)** The accord territorial authority must not accept new applications made under section 25 or requests made under section 61 after the termination date.
 
@@ -22,7 +22,7 @@
 
     - **(i)** all resource consent applications (including applications made in conjunction with a request for a plan change or variation of a proposed plan under section 61), requests, objections, and other matters provided for in Part 2 that exist at the public notice date; and
 
-    - **(ii)** all resource consent applications and requests to which subclauses (2)(a) and (3) apply; and
+    - **(ii)** all resource consent applications and requests to which subclauses (2)﻿(a) and (3) apply; and
 
   - **(b)** accept and process the following in respect of the resource consent applications referred to in paragraph (a):
 
@@ -34,4 +34,4 @@
 
   - **(c)** Part 2 continues to apply for the purposes of paragraphs (a) and (b) as if the former accord territorial authority were still an authorised agency.
 
-- **(6)** Subclause (5)(b)(iii) is subject to clause 3.
+- **(6)** Subclause (5)﻿(b)﻿(iii) is subject to clause 3.

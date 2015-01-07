@@ -10,4 +10,4 @@
 
   - **(c)** any of the persons listed in section 29(3) who did not make a submission, and for this purpose section 29(3) applies as if every reference in that provision to the land subject to the application were a reference to the land subject to the application together with the additional land identified in the submission.
 
-- **(3)** Section 67(2) to (4) applies in relation to notices given under this section, except that, in section 67(2)(a), the reference to 20 working days from the date of the notice must be read as a reference to 10 working days from the date of the notice.
+- **(3)** Section 67(2) to (4) applies in relation to notices given under this section, except that, in section 67(2)﻿(a), the reference to 20 working days from the date of the notice must be read as a reference to 10 working days from the date of the notice.

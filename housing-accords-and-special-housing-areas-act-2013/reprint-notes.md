@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Housing Accords and Special Housing Areas (Schedule 1) Order (No 2) 2014
+
 Housing Accords and Special Housing Areas (Schedule 1) Order 2014
 
 Housing Accords and Special Housing Areas (Schedule 1) Order 2013

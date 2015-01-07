@@ -22,14 +22,14 @@
 
 - **(3)** In this section, **prescribed**,—
 
-  - **(a)** in subsection (1)(b) and (c), means prescribed for qualifying developments in special housing areas by an Order in Council made under section 15(1) or, if applicable, prescribed for the special housing area or part of the special housing area—
+  - **(a)** in subsection (1)﻿(b) and (c), means prescribed for qualifying developments in special housing areas by an Order in Council made under section 15(1) or, if applicable, prescribed for the special housing area or part of the special housing area—
 
-    - **(i)** in the Order in Council declaring the special housing area, as provided for in section 15(2)(a); or
+    - **(i)** in the Order in Council declaring the special housing area, as provided for in section 15(2)﻿(a); or
 
-    - **(ii)** by an Order in Council made under section 15(2)(b) at any time after the special housing area is declared; and
+    - **(ii)** by an Order in Council made under section 15(2)﻿(b) at any time after the special housing area is declared; and
 
-  - **(b)** in subsection (1)(d), means prescribed for the special housing area or part of the special housing area—
+  - **(b)** in subsection (1)﻿(d), means prescribed for the special housing area or part of the special housing area—
 
-    - **(i)** in the Order in Council declaring the special housing area, as provided for in section 15(2)(a); or
+    - **(i)** in the Order in Council declaring the special housing area, as provided for in section 15(2)﻿(a); or
 
-    - **(ii)** by an Order in Council made under section 15(2)(b) at any time after the special housing area is declared.
+    - **(ii)** by an Order in Council made under section 15(2)﻿(b) at any time after the special housing area is declared.

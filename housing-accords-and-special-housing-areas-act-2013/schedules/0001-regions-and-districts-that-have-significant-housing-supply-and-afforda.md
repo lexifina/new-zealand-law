@@ -8,22 +8,34 @@ The district of each of the following territorial authorities:
 
 Christchurch City Council
 
+Hamilton City Council
+
 Hutt City Council
 
 Kapiti Coast District Council
+
+Nelson City Council
 
 Porirua City Council
 
 Queenstown–Lakes District Council
 
+Selwyn District Council
+
+Tasman District Council
+
 Tauranga City Council
 
 Upper Hutt City Council
+
+Waimakariri District Council
 
 Wellington City Council
 
 Western Bay of Plenty District Council
 
-> Schedule: amended, on 17 July 2014, by clause 3 of the Housing Accords and Special Housing Areas (Schedule 1) Order 2014 (LI 2014/190).
+> Schedule 1: amended, on 8 January 2015, by clause 3 of the Housing Accords and Special Housing Areas (Schedule 1) Order (No 2) 2014 (LI 2014/388).
 
-> Schedule: amended, on 9 January 2014, by clause 3 of the Housing Accords and Special Housing Areas (Schedule 1) Order 2013 (SR 2013/493).
+> Schedule 1: amended, on 17 July 2014, by clause 3 of the Housing Accords and Special Housing Areas (Schedule 1) Order 2014 (LI 2014/190).
+
+> Schedule 1: amended, on 9 January 2014, by clause 3 of the Housing Accords and Special Housing Areas (Schedule 1) Order 2013 (SR 2013/493).
