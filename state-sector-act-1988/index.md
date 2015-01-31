@@ -257,6 +257,7 @@
 ### Schedules
 
 - [Schedule 1: Departments of the Public Service](schedules/0001-departments-of-the-public-service.md)
+- [Schedule 1A](schedules/0001a.md)
 - [Schedule 2: State enterprises](schedules/0002-state-enterprises.md) *(repealed)*
 - [Schedule 3: Procedure for conciliation and arbitration](schedules/0003-procedure-for-conciliation-and-arbitration.md) *(repealed)*
 - [Schedule 4: Final offer arbitration](schedules/0004-final-offer-arbitration.md) *(repealed)*

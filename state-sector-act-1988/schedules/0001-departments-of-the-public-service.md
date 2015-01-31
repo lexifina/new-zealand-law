@@ -2,8 +2,6 @@
 
 *Made under ss 2(1), 27*
 
-Canterbury Earthquake Recovery Authority
-
 Crown Law Office
 
 Department of Conservation
@@ -66,7 +64,7 @@ The Treasury
 
 > Schedule 1 Audit Department: repealed, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).
 
-> Schedule 1 Canterbury Earthquake Recovery Authority: inserted, on 29 March 2011, by clause 3 of the State Sector (Canterbury Earthquake Recovery Authority) Order 2011 (SR 2011/65).
+> Schedule 1 Canterbury Earthquake Recovery Authority: repealed, on 1 February 2015, by clause 3(1) of the State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014 (LI 2014/372).
 
 > Schedule 1 Customs Department: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 

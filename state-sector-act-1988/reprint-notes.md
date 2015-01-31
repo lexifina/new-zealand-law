@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014
+
 State Sector Amendment Act (No 2) 2013
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
@@ -32,8 +34,6 @@ State Sector (Ministry for Primary Industries) Order 2012
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2011
-
-State Sector (Canterbury Earthquake Recovery Authority) Order 2011
 
 Public Records Amendment Act (No 2) 2010 (2010 No 133): section 19
 
