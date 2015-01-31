@@ -4,8 +4,6 @@
 
 ### Part 1: Government departments
 
-Canterbury Earthquake Recovery Authority
-
 Crown Law Office
 
 Department of Conservation
@@ -74,7 +72,7 @@ Treasury
 
 > Schedule 1 Part 1 Audit Department: repealed, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).
 
-> Schedule 1 Part 1 Canterbury Earthquake Recovery Authority: inserted, on 29 March 2011, by clause 3 of the Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2011 (SR 2011/66).
+> Schedule 1 Part 1 Canterbury Earthquake Recovery Authority: repealed, on 1 February 2015, by clause 3 of the Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2014 (LI 2014/373).
 
 > Schedule 1 Part 1 Customs Department: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 

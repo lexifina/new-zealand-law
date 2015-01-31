@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2014
+
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): section 78
 
 Te Urewera Act 2014 (2014 No 51): section 138
@@ -84,8 +86,6 @@ Ombudsmen Act (Schedule 1—Ministry of Fisheries) Order 2011
 Financial Markets Authority Act 2011 (2011 No 5): section 82
 
 Legal Services Act 2011 (2011 No 4): section 144
-
-Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2011
 
 New Zealand Productivity Commission Act 2010 (2010 No 136): section 16
 
