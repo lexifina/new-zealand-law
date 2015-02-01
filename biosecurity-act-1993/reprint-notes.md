@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Te Urewera Act 2014 (2014 No 51): section 138
+
 Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
