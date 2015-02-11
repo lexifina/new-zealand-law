@@ -876,7 +876,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 - **(2)** The Government Superannuation Fund Act 1956 applies to the person in all respects as if the person's service as an employee of the Education Council were government service.
 
-- **(3)** Nothing in subsection (2) entitles a person to become a contributor to the Government Superannuation Fund or to the State Sector Retirement Savings Scheme if the person has ceased to be a contributor.
+- **(3)** Nothing in subsection (1) entitles a person to become a contributor to the Government Superannuation Fund or to the State Sector Retirement Savings Scheme if the person has ceased to be a contributor.
 
 - **(4)** For the purpose of applying the Government Superannuation Fund Act 1956, the chief executive of the Education Council is the controlling authority.
 
