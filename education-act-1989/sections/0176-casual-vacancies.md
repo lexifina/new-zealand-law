@@ -1,15 +1,19 @@
 # Section 176: Casual vacancies
 
-- **(1)** If the office of a member of a council becomes vacant before the end of the member's term of office, a person shall, subject to subsection (2), be appointed, elected or co-opted to the vacant office by the same procedure as that by which the member whose office became vacant became a member.
+- **(1)** If the office of a member of the council of an institution becomes vacant before the end of the member's term of office,—
 
-- **(2)** If the vacancy occurs within 3 months before the end of the member's term of office, the council may decide that the vacancy need not be filled under this section.
+  - **(a)** another person must be appointed to the office by the procedure by which the member became a member; but
 
-- **(3)** A member appointed, elected or co-opted under this section holds office for the period commencing on the date of the appointment, election or co-option and ending at the expiration of the term of office of the member whose office became vacant.
+  - **(b)** if the procedure is no longer available (or no longer applicable to the vacant position), the council must consider whether it is necessary to appoint another person under its constitution and, if so,—
 
-- **(4)** Notwithstanding subsection (3), if the term of office of a member referred to in that subsection who was appointed or elected as mentioned in section 171(2) expires before a successor is appointed or elected, the member continues in office until a successor is appointed or elected.
+    - **(i)** determine the appropriate procedure for appointment of another person; and
 
-- **(5)** This section has effect subject to section 174.
+    - **(ii)** appoint another person using it.
+
+- **(2)** If the office becomes vacant within 3 months before the end of the member's term of office, the Minister or council (as the case may be) may decide that the vacancy does not need to be filled under this section.
+
+- **(3)** Sections 173 and 174 apply to an appointment under this section.
 
 ## History
 
-- Section 176: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 176: replaced, on 13 February 2015, by section 9 of the Education Amendment Act 2015 (2015 No 1).

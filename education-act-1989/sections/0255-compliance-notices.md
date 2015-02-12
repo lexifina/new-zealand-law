@@ -36,7 +36,7 @@
 
   - **(c)** if the notice related to an accreditation, withdraw the accreditation, or impose new conditions, or amend or revoke any existing conditions on the accreditation; or
 
-  - **(d)** if the notice related to a consent to assess against standards, withdraw the consent, impose new conditions, or amend or revoke any existing conditions on the approval; or
+  - **(d)** if the notice related to a consent to assess against standards, withdraw the consent, impose new conditions, or amend or revoke any existing conditions on the consent; or
 
   - **(e)** if the notice related to any quality assurance conditions on workplace training, withdraw the programme or training scheme approval to which the training relates, impose new conditions, or amend or revoke any existing conditions.
 
@@ -53,3 +53,4 @@
 ## History
 
 - Section 255: replaced, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+- Section 255(7)﻿(d): amended, on 13 February 2015, by section 35 of the Education Amendment Act 2015 (2015 No 1).

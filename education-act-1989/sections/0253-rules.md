@@ -64,6 +64,10 @@
 
   - **(p)** for the purposes of rules made under paragraph (o), specifying the qualifications or standards for which institutions are required to report the credits gained by students undertaking or who have undertaken study or training towards those qualifications or standards:
 
+  - **(pa)** prescribing the quality assurance requirements for tertiary education bodies in respect of whom the Authority grants approvals or consents under this Part:
+
+  - **(pb)** prescribing the types of programmes and training schemes that are exempt from the requirements specified in section 234E(1):
+
   - **(q)** providing for any other matters contemplated by this Part or Part 18, necessary for their administration, or necessary for giving them full effect.
 
 - **(2)** Without limiting any power to make rules under this section, restrictions on the use of standards may be included in any rules made under subsection (1)﻿(b) that—
@@ -75,6 +79,12 @@
   - **(c)** prescribe criteria that the Authority must apply when considering applications for the listing of a standard on the Directory of Assessment Standards that relates to any programme leading to a degree or postgraduate qualification.
 
 - **(3)** Rules made under subsection (1)﻿(n) may specify different requirements for different qualifications.
+
+- **(3A)** Rules made under subsection (1)﻿(pb) before the day 12 months after the day on which the Education Amendment Act 2015 received the Royal assent come into force—
+
+  - **(a)** on the day 12 months after the day on which the Education Amendment Act 2015 received the Royal assent; or
+
+  - **(b)** on a later day stated in those rules.
 
 - **(4)** Before making rules under this section that apply to a class of institutions, the Authority must consult,—
 
@@ -99,3 +109,6 @@
 - Section 253: replaced, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
 - Section 253(1)﻿(ga): inserted, on 23 April 2014, by section 25 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
 - Section 253(1)﻿(gb): inserted, on 23 April 2014, by section 25 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
+- Section 253(1)﻿(pa): inserted, on 13 February 2015, by section 34(1) of the Education Amendment Act 2015 (2015 No 1).
+- Section 253(1)﻿(pb): inserted, on 13 February 2015, by section 34(1) of the Education Amendment Act 2015 (2015 No 1).
+- Section 253(3A): inserted, on 13 February 2015, by section 34(2) of the Education Amendment Act 2015 (2015 No 1).

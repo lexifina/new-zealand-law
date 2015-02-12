@@ -10,6 +10,8 @@
 
   - **(b)** if the establishment has provided false or misleading information in its application for registration; or
 
+  - **(ba)** if it is satisfied on reasonable grounds that the establishment has failed or refused to comply with any relevant duties or obligations under this Act, including, but not limited to, the obligations relating to student fee protection; or
+
   - **(c)** at the written request of the establishment.
 
 - **(2)** The Authority must cancel the registration of a private training establishment if—
@@ -30,10 +32,12 @@
 
   - **(c)** consider any submissions made by the establishment in response to the notice.
 
-- **(4)** If the Authority cancels a registration, it must give notice of its decision to both the establishment and the Commission, with reasons.
+- **(4)** If the Authority cancels a registration under this section, it must give notice of its decision to both the establishment and the Commission, with reasons.
 
 - **(5)** Nothing in this section limits the Authority's powers under section 255(7)﻿(a) to cancel an establishment's registration.
 
 ## History
 
 - Section 233D: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+- Section 233D(1)﻿(ba): inserted, on 13 February 2015, by section 16(1) of the Education Amendment Act 2015 (2015 No 1).
+- Section 233D(4): amended, on 13 February 2015, by section 16(2) of the Education Amendment Act 2015 (2015 No 1).

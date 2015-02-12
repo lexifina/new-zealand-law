@@ -4,7 +4,7 @@
 
 - **(2)** It is the duty of the chairperson of a council to convene such meetings as he or she thinks necessary for the efficient performance of the functions of the council.
 
-- **(3)** If so requested by written notice by not fewer than 5 members of a council, the chairperson of the council shall convene a meeting.
+- **(3)** If so requested by written notice by not fewer than 3 members of a council, the chairperson of the council shall convene a meeting.
 
 - **(4)** If there is no chairperson of a council or for any reason the chairperson is not available, the deputy chairperson of the council has the powers and duties of the chairperson under subsections (1) to (3) and references in those subsections to the chairperson shall be construed as references to the deputy chairperson.
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 178: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 178(3): amended, on 13 February 2015, by section 12 of the Education Amendment Act 2015 (2015 No 1).

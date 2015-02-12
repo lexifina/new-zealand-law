@@ -2,7 +2,11 @@
 
 - **(1)** The Minister must specify, by notice in the *Gazette*, for the purposes of refunds under section 235A,—
 
-  - **(a)** the period within which an international student may withdraw from a programme or training scheme of 3 months' duration or more and be entitled to a refund under that section; and
+  - **(a)** either—
+
+    - **(i)** the end of the period within which an international student may withdraw from a programme or training scheme of 3 months' duration or more and be entitled to a refund under that section; or
+
+    - **(ii)** a means by which the end of that period may be calculated or ascertained; and
 
   - **(b)** the maximum percentage of the payment or payments that an establishment may retain; and
 
@@ -23,4 +27,5 @@
 ## History
 
 - Section 235B: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+- Section 235B(1)﻿(a): replaced, on 13 February 2015, by section 22 of the Education Amendment Act 2015 (2015 No 1).
 - Section 235B(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

@@ -20,6 +20,13 @@
 
   - **(b)** must, if approval for a trustee is withdrawn, appoint a new trustee in accordance with the rules.
 
+- **(5)** The requirements specified in subsection (1) do not apply—
+
+  - **(a)** in respect of any programme or training scheme that is exempt from those requirements by rules made under section 253(1)﻿(pb); or
+
+  - **(b)** in the case of a student or group of students for whom the private training establishment has deposited, with an independent trustee approved by the Authority, an amount of money that is sufficient to make the necessary refunds to that student or those students under section 235 or 235A.
+
 ## History
 
 - Section 234E: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+- Section 234E(5): inserted, on 13 February 2015, by section 20 of the Education Amendment Act 2015 (2015 No 1).

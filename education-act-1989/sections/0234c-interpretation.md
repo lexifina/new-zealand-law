@@ -4,7 +4,15 @@
 
   **independent trustee**, in relation to a private training establishment, means a trustee that does not provide any other service to the establishment other than that referred to in section 234E
 
-  **refund period** means, in relation to a domestic student who is enrolled in a programme or part of a programme, or enrolled in a training scheme, the 7 days after the first day of the programme or scheme for which the attendance of the student at the establishment is required
+  **refund period** means,—
+
+  - **(a)** in relation to a domestic student who, on or after 1 January 2015, is enrolled in a programme or part of a programme, or enrolled in a training scheme, the period of time that begins when the student’s fees are paid to the private training establishment (or paid directly to the independent trustee) and ends on the later of 7 days after—
+
+    - **(i)** the first day of the programme or scheme for which the attendance of the student at the establishment is required; or
+
+    - **(ii)** any other day that the establishment permits the student to begin attendance:
+
+  - **(b)** in relation to a domestic student who, before 1 January 2015, is enrolled in a programme or part of a programme, or enrolled in a training scheme, the 7 days after the first day of the programme or scheme for which the attendance of the student at the establishment is required
 
   **trustee** means Public Trust, a trustee company under the Trustee Companies Act 1967, a chartered accountant in public practice, or a lawyer whose practising certificate allows the holding of trust funds.
 
@@ -13,3 +21,4 @@
 ## History
 
 - Section 234C: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+- Section 234C(1) *refund period*: replaced, on 13 February 2015, by section 19 of the Education Amendment Act 2015 (2015 No 1).

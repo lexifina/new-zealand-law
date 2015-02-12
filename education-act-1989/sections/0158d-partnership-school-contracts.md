@@ -16,7 +16,7 @@
 
   - **(c)** the maximum roll of the school; and
 
-  - **(d)** the number or percentage of teaching positions (within the meaning of section 120) that must be filled by registered teachers or holders of limited authority to teach; and
+  - **(d)** the number or percentage of teaching positions (within the meaning of section 120) that must be filled by people holding a practising certificate or limited authority to teach; and
 
   - **(e)** the curriculum to be taught at the school; and
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 158D: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
+- Section 158D(3)﻿(d): amended, on 13 February 2015, by section 5 of the Education Amendment Act 2015 (2015 No 1).

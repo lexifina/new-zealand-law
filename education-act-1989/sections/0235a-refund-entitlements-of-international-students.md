@@ -18,8 +18,9 @@
 
   - **(b)** the private training establishment may, if the Authority approves, make alternative arrangements in relation to the fees paid.
 
-- **(4)** In this section, **refund period** means the period referred to in section 235B(1)﻿(a) as specified in the notice made under section 235B.
+- **(4)** In this section, **refund period** means the period that begins when the student’s fees are paid to the private training establishment (or paid directly to the independent trustee) and ends on the date specified in the notice made under section 235B.
 
 ## History
 
 - Section 235A: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+- Section 235A(4): replaced, on 13 February 2015, by section 21 of the Education Amendment Act 2015 (2015 No 1).

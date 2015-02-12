@@ -1,6 +1,6 @@
 # Section 233: Grant or refusal of application
 
-- **(1)** The Authority must grant an application for registration of a private training establishment, and may grant the application, only if it is satisfied that—
+- **(1)** The Authority must grant an application for registration of a private training establishment if it is satisfied that—
 
   - **(a)** every governing member of the establishment is a fit and proper person (after considering the criteria set out in section 233A); and
 
@@ -34,14 +34,18 @@
 
 - **(3)** The grant of registration does not entitle the establishment or any of its students to receive financial assistance out of public money appropriated by Parliament.
 
-- **(4)** The Authority may refuse to grant registration to a private training establishment or withdraw the establishment's registration (if already granted) if the Authority is satisfied that a governing member of the establishment has provided a false or misleading declaration under section 232D(2)﻿(c).
+- **(4)** The Authority may refuse to grant registration to a private training establishment or cancel the establishment's registration (if already granted) if the Authority is satisfied that a governing member of the establishment has provided a false or misleading declaration under section 232D(2)﻿(c).
 
 - **(5)** The Authority must give written notice to a private training establishment—
 
-  - **(a)** when it grants, refuses to grant, or withdraws registration; and
+  - **(a)** when it grants, refuses to grant, or cancels registration; and
 
-  - **(b)** if it refuses or withdraws registration, give reasons for doing so.
+  - **(b)** if it refuses or cancels registration, give reasons for doing so.
 
 ## History
 
 - Section 233: replaced, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+- Section 233(1): amended, on 13 February 2015, by section 15(1) of the Education Amendment Act 2015 (2015 No 1).
+- Section 233(4): amended, on 13 February 2015, by section 15(2) of the Education Amendment Act 2015 (2015 No 1).
+- Section 233(5)﻿(a): amended, on 13 February 2015, by section 15(3) of the Education Amendment Act 2015 (2015 No 1).
+- Section 233(5)﻿(b): amended, on 13 February 2015, by section 15(3) of the Education Amendment Act 2015 (2015 No 1).

@@ -1,6 +1,6 @@
 # Section 250A: Conditions on accreditation
 
-- **(1)** Every accreditation is subject to the condition that the institution will at all times comply with the rules made under section 253(1)﻿(d) and (e), except to the extent that the Authority exempts the institution, by a condition on the accreditation, from compliance.
+- **(1)** Every accreditation is subject to the condition that the institution will at all times comply with the relevant rules made under section 253, except to the extent that the Authority exempts the institution, by a condition on the accreditation, from compliance.
 
 - **(2)** When granting accreditation to an institution to provide an approved programme, the Authority may impose conditions on the accreditation that are—
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 250A: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+- Section 250A(1): amended, on 13 February 2015, by section 30 of the Education Amendment Act 2015 (2015 No 1).

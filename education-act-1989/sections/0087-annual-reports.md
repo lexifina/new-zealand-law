@@ -48,6 +48,8 @@
 
   - **(j)** in relation to each statement required by paragraphs (a) to (c), paragraph (d), and paragraph (e) and, if appropriate, by paragraph (g), comparative actual figures for the previous financial year.
 
+- **(3AA)** The annual financial statements in the annual report must be in the form (if any) determined by the Secretary after consultation with the Auditor-General.
+
 - **(3A)** In addition, a board that is a parent in a Crown entity group must, to the extent required to do so by generally accepted accounting practice, prepare consolidated financial statements in relation to the group for that financial year.
 
 - **(4)** The annual financial statements must be accompanied by a statement of responsibility that complies with section 155 of the Crown Entities Act 2004 but that is signed by the chair of the board and principal instead of 2 members.
@@ -71,6 +73,7 @@
 - Section 87(2)﻿(e): inserted, on 25 October 2001, by section 23(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 87(3): inserted, on 25 October 2001, by section 23(3) of the Education Standards Act 2001 (2001 No 88).
 - Section 87(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(3AA): inserted, on 13 February 2015, by section 4 of the Education Amendment Act 2015 (2015 No 1).
 - Section 87(3A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 87(4): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 87(5): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

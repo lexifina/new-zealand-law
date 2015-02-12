@@ -32,6 +32,9 @@
 
   - **(c)** a statement of the powers conferred on that person under this section.
 
+- **(4)** Every person commits an offence, and is liable on conviction to a fine not exceeding $10,000, who obstructs, hinders, resists, or deceives any person exercising or attempting to exercise a power of entry conferred by subsection (1).
+
 ## History
 
 - Section 255A: replaced, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+- Section 255A(4): inserted, on 13 February 2015, by section 36 of the Education Amendment Act 2015 (2015 No 1).

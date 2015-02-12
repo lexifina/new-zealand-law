@@ -832,12 +832,24 @@
 - [Section 168: Constitutions of councils of existing institutions](sections/0168-constitutions-of-councils-of-existing-institutions.md) *(repealed)*
 - [Section 169: Constitutions of councils of new institutions](sections/0169-constitutions-of-councils-of-new-institutions.md)
 - [Section 170: Amendment of constitution](sections/0170-amendment-of-constitution.md)
-- [Section 171: Requirements as to constitutions of councils](sections/0171-requirements-as-to-constitutions-of-councils.md)
+- [Section 170A: Constitution to provide for membership of council](sections/0170a-constitution-to-provide-for-membership-of-council.md)
+- [Section 171: Membership of council](sections/0171-membership-of-council.md)
+- [Section 171A: Certain people disqualified from appointment](sections/0171a-certain-people-disqualified-from-appointment.md)
+- [Section 171B: Matters to be considered when appointing members](sections/0171b-matters-to-be-considered-when-appointing-members.md)
+- [Section 171C: Statutes relating to appointment of members by councils of institutions](sections/0171c-statutes-relating-to-appointment-of-members-by-councils-of-institution.md)
+- [Section 171D: Limitations on number of occasions on which people may be appointed as members of councils](sections/0171d-limitations-on-number-of-occasions-on-which-people-may-be-appointed-as.md)
+- [Section 171E: Membership of more than 1 council](sections/0171e-membership-of-more-than-1-council.md)
+- [Section 171F: Certain acts and proceedings not invalidated by defects](sections/0171f-certain-acts-and-proceedings-not-invalidated-by-defects.md)
 - [Section 172: Transitional provisions relating to an institution's first council](sections/0172-transitional-provisions-relating-to-an-institution-s-first-council.md) *(repealed)*
 - [Section 173: Term of office](sections/0173-term-of-office.md)
 - [Section 174: Vacation of office](sections/0174-vacation-of-office.md)
 - [Section 175: Disclosure of interest](sections/0175-disclosure-of-interest.md)
 - [Section 176: Casual vacancies](sections/0176-casual-vacancies.md)
+- [Section 176A: Individual duties of members of councils](sections/0176a-individual-duties-of-members-of-councils.md)
+- [Section 176B: Accountability for individual duties](sections/0176b-accountability-for-individual-duties.md)
+- [Section 176C: Removal of members](sections/0176c-removal-of-members.md)
+- [Section 176D: Process for removal](sections/0176d-process-for-removal.md)
+- [Section 176E: Application of Local Authorities (Members' Interests) Act 1968](sections/0176e-application-of-local-authorities-members-interests-act-1968.md)
 - [Section 177: Chairperson and deputy chairperson](sections/0177-chairperson-and-deputy-chairperson.md)
 - [Section 178: Meetings of councils](sections/0178-meetings-of-councils.md)
 - [Section 179: Fees and allowances](sections/0179-fees-and-allowances.md)
@@ -940,14 +952,14 @@
 *Polytechnic councils*
 
 - [Section 222AA: Constitution of polytechnic councils](sections/0222aa-constitution-of-polytechnic-councils.md)
-- [Section 222AB: Statutes relating to appointment of members by polytechnic councils](sections/0222ab-statutes-relating-to-appointment-of-members-by-polytechnic-councils.md)
-- [Section 222AC: Membership of more than one polytechnic council](sections/0222ac-membership-of-more-than-one-polytechnic-council.md)
+- [Section 222AB: Statutes relating to appointment of members by polytechnic councils](sections/0222ab-statutes-relating-to-appointment-of-members-by-polytechnic-councils.md) *(repealed)*
+- [Section 222AC: Membership of more than one polytechnic council](sections/0222ac-membership-of-more-than-one-polytechnic-council.md) *(repealed)*
 - [Section 222AD: Matters to be considered when appointments made](sections/0222ad-matters-to-be-considered-when-appointments-made.md)
-- [Section 222AE: Term of office](sections/0222ae-term-of-office.md)
+- [Section 222AE: Term of office](sections/0222ae-term-of-office.md) *(repealed)*
 - [Section 222AF: Reappointment and re-election](sections/0222af-reappointment-and-re-election.md)
 - [Section 222AG: Chairperson and deputy chairperson](sections/0222ag-chairperson-and-deputy-chairperson.md)
-- [Section 222AH: Duties of members of polytechnic councils](sections/0222ah-duties-of-members-of-polytechnic-councils.md)
-- [Section 222AI: Accountability for individual duties](sections/0222ai-accountability-for-individual-duties.md)
+- [Section 222AH: Duties of members of polytechnic councils](sections/0222ah-duties-of-members-of-polytechnic-councils.md) *(repealed)*
+- [Section 222AI: Accountability for individual duties](sections/0222ai-accountability-for-individual-duties.md) *(repealed)*
 - [Section 222AJ: Removal of members](sections/0222aj-removal-of-members.md)
 - [Section 222AK: Process for removal](sections/0222ak-process-for-removal.md)
 
@@ -1359,6 +1371,7 @@
 - [Section 297: Transitional provisions consequential on repeal of Universities Act 1961](sections/0297-transitional-provisions-consequential-on-repeal-of-universities-act-19.md)
 - [Section 298: Taxes and duties in relation to certain property of former University Grants Committee](sections/0298-taxes-and-duties-in-relation-to-certain-property-of-former-university.md)
 - [Section 299: Transitional provisions consequential on repeal of Vocational Awards Act 1979](sections/0299-transitional-provisions-consequential-on-repeal-of-vocational-awards-a.md)
+- [Section 299A: Transitional and savings provisions relating to councils of tertiary institutions consequential on enactment of Education Amendment Act 2015](sections/0299a-transitional-and-savings-provisions-relating-to-councils-of-tertiary-i.md)
 - [Section 300: Taxes and duties in relation to property of former Authority for Advanced Vocational Awards](sections/0300-taxes-and-duties-in-relation-to-property-of-former-authority-for-advan.md)
 - [Section 301: Regulations](sections/0301-regulations.md)
 - [Section 301A: Change of names of education entities](sections/0301a-change-of-names-of-education-entities.md)
@@ -1566,3 +1579,4 @@
 - [Schedule 16: Administrative provisions applying to the Agency continued by section 270](schedules/0016-administrative-provisions-applying-to-the-agency-continued-by-section.md) *(repealed)*
 - [Schedule 17: Administrative provisions applying to the Service continued by section 279](schedules/0017-administrative-provisions-applying-to-the-service-continued-by-section.md) *(repealed)*
 - [Schedule 18: Administrative provisions applying to Tertiary Research Board](schedules/0018-administrative-provisions-applying-to-tertiary-research-board.md) *(repealed)*
+- [Schedule 19: Transitional and savings provisions relating to councils of tertiary institutions](schedules/0019-transitional-and-savings-provisions-relating-to-councils-of-tertiary-i/index.md)

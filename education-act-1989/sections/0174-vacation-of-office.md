@@ -2,21 +2,15 @@
 
 - **(1)** A member of a council may resign as a member by written notice signed by the member and given to the chief executive.
 
-- **(1A)** Subsection (1) does not apply to—
+- **(1A)** Subsection (1) does not apply to the chief executive of an institution who has been appointed by its council pursuant to a statute requiring it to appoint the chief executive as a member of the council.
 
-  - **(a)** the chief executive of an institution that is not a designated polytechnic; or
+- **(2)**
 
-  - **(b)** the chief executive of a designated polytechnic who has been appointed by its council pursuant to a statute requiring it to appoint the chief executive a member of its council.
-
-- **(2)** A member of the council of an institution who was elected as mentioned in paragraph (c) or paragraph (d) of section 171(2) ceases to hold office as a member if he or she—
-
-  - **(a)** being a member referred to in section 171(2)﻿(c), ceases to be a permanent member of the academic staff of the institution; or
-
-  - **(b)** being a member referred to in section 171(2)﻿(d), ceases to be a permanent member of the general staff of the institution.
-
-- **(2A)** Subsection (2) does not apply to the council of a designated polytechnic.
+- **(2A)**
 
 - **(3)** The council may, by resolution, dismiss a member of a council (other than the chief executive) as a member if the member—
+
+  - **(aa)** has, after the commencement of section 7 of the Education Amendment Act 2015, been removed as a member of the council of some other institution; or
 
   - **(a)** is declared bankrupt; or
 
@@ -48,8 +42,10 @@
 
 - Section 174: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 - Section 174(1): amended, on 1 March 2010, by section 12(1) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
-- Section 174(1A): inserted, on 1 March 2010, by section 12(2) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
-- Section 174(2A): inserted, on 1 March 2010, by section 12(3) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 174(1A): replaced, on 13 February 2015, by section 8(1) of the Education Amendment Act 2015 (2015 No 1).
+- Section 174(2): repealed, on 13 February 2015, by section 8(2) of the Education Amendment Act 2015 (2015 No 1).
+- Section 174(2A): repealed, on 13 February 2015, by section 8(2) of the Education Amendment Act 2015 (2015 No 1).
+- Section 174(3)﻿(aa): inserted, on 13 February 2015, by section 8(3) of the Education Amendment Act 2015 (2015 No 1).
 - Section 174(3)﻿(b): replaced, on 10 September 2008, by section 4(5) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 174(3)﻿(ba): inserted, on 10 September 2008, by section 4(5) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 174(3A): inserted, on 10 September 2008, by section 4(6) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

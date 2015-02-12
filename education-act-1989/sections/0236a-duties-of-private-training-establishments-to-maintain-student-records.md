@@ -2,7 +2,11 @@
 
 - **(1)** Every private training establishment must—
 
-  - **(a)** keep accurate enrolment and academic records for each student enrolled in a programme or training scheme provided by the establishment; and
+  - **(a)** keep accurate enrolment and academic records for each student enrolled in—
+
+    - **(i)** a programme or training scheme provided by the establishment; or
+
+    - **(ii)** standards-based study or training provided by the establishment through a consent to assess against standards granted under section 252; and
 
   - **(b)** comply with rules made under section 253(1)﻿(n) in respect of those records; and
 
@@ -25,3 +29,4 @@
 ## History
 
 - Section 236A: replaced, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+- Section 236A(1)﻿(a): replaced, on 13 February 2015, by section 23 of the Education Amendment Act 2015 (2015 No 1).
