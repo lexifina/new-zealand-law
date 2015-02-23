@@ -1,4 +1,4 @@
-# Section 35: Regulations
+# Section 35: Other regulations
 
 - **(1)** The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
@@ -40,6 +40,8 @@
 
   - **(f)** prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amounts of the fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $10,000:
 
+  - **(fa)** prescribing, in respect of the levy that is payable under section 24, the types of petroleum or engine fuels for which the levy is payable:
+
   - **(g)** providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
 - **(1A)**
@@ -58,21 +60,23 @@
 
 ## History
 
-- Section 35(1)(b): amended, on 20 September 2007, by section 8 of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
-- Section 35(1)(c): amended, on 1 October 2008, by section 10(1) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 35(1)(c): amended, on 20 September 2007, by section 8 of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
-- Section 35(1)(d): substituted, on 1 October 2008, by section 10(2) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 35(1)(da): inserted, on 1 October 2008, by section 10(2) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 35(1)(ea): inserted, on 1 October 2008, by section 10(3) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 35(1)(ea): amended, on 23 December 2008, by section 5(1) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 35(1)(eb): repealed, on 23 December 2008, by section 5(2) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 35(1)(ec): repealed, on 23 December 2008, by section 5(2) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 35(1)(ed): repealed, on 23 December 2008, by section 5(2) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 35(1)(ee): repealed, on 23 December 2008, by section 5(2) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 35(1)(ef): repealed, on 23 December 2008, by section 5(2) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 35(1)(eg): inserted, on 1 October 2008, by section 10(3) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 35(1)(eh): inserted, on 1 October 2008, by section 10(3) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 35 (1)(f): amended, on 28 July 1997, by section 2 of the Ministry of Energy (Abolition) Amendment Act 1997 (1997 No 50).
+- Section 35 heading: replaced, on 24 February 2015, by section 10(1) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
+- Section 35(1)﻿(b): amended, on 20 September 2007, by section 8 of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
+- Section 35(1)﻿(c): amended, on 1 October 2008, by section 10(1) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 35(1)﻿(c): amended, on 20 September 2007, by section 8 of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
+- Section 35(1)﻿(d): substituted, on 1 October 2008, by section 10(2) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 35(1)﻿(da): inserted, on 1 October 2008, by section 10(2) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 35(1)﻿(ea): inserted, on 1 October 2008, by section 10(3) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 35(1)﻿(ea): amended, on 23 December 2008, by section 5(1) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35(1)﻿(eb): repealed, on 23 December 2008, by section 5(2) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35(1)﻿(ec): repealed, on 23 December 2008, by section 5(2) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35(1)﻿(ed): repealed, on 23 December 2008, by section 5(2) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35(1)﻿(ee): repealed, on 23 December 2008, by section 5(2) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35(1)﻿(ef): repealed, on 23 December 2008, by section 5(2) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35(1)﻿(eg): inserted, on 1 October 2008, by section 10(3) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 35(1)﻿(eh): inserted, on 1 October 2008, by section 10(3) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 35(1)﻿(f): amended, on 28 July 1997, by section 2 of the Ministry of Energy (Abolition) Amendment Act 1997 (1997 No 50).
+- Section 35(1)﻿(fa): inserted, on 24 February 2015, by section 10(2) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
 - Section 35(1A): repealed, on 23 December 2008, by section 5(3) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 35(2): added, on 7 May 1999, by section 2 of the Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
 - Section 35(2): amended, on 23 December 2008, by section 5(4) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).

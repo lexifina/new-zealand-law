@@ -13,4 +13,4 @@
 ## History
 
 - Section 37A: inserted, on 1 October 2008, by section 14 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 37A(1)(b): repealed, on 23 December 2008, by section 10 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 37A(1)﻿(b): repealed, on 23 December 2008, by section 10 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).

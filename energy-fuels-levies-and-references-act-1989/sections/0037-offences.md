@@ -16,9 +16,9 @@
 
 ## History
 
-- Section 37(1)(a): amended, on 1 October 2008, by section 13(1) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 37(1)(b): amended, on 1 October 2008, by section 13(1) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 37(1)(c): substituted, on 1 October 2008, by section 13(2) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 37(1)﻿(a): amended, on 1 October 2008, by section 13(1) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 37(1)﻿(b): amended, on 1 October 2008, by section 13(1) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 37(1)﻿(c): substituted, on 1 October 2008, by section 13(2) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 37(2): substituted, on 1 October 2008, by section 13(3) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 37(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 37(2): amended, on 23 December 2008, by section 9 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).

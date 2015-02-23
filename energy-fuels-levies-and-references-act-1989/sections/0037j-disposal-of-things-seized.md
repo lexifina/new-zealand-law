@@ -20,4 +20,4 @@
 
 - Section 37J: inserted, on 1 October 2008, by section 14 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 37J(1): amended, on 23 December 2008, by section 12 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 37J(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 37J(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

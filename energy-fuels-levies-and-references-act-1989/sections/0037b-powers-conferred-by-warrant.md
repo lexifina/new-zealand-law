@@ -18,11 +18,11 @@
 
 - **(3)** The person executing the search warrant may also seize any thing that he or she, or any person assisting him or her, finds in the course of executing the warrant, if the person executing the warrant has reasonable grounds to believe that a search warrant could be obtained to search for that thing.
 
-- **(4)** A person assisting the person executing the warrant also has the powers referred to in subsection (1)(c) to (f) while in the company and under the direction of the person executing the warrant.
+- **(4)** A person assisting the person executing the warrant also has the powers referred to in subsection (1)﻿(c) to (f) while in the company and under the direction of the person executing the warrant.
 
 - **(5)** The warrant must be executed in accordance with any conditions specified under section 37A(2).
 
 ## History
 
 - Section 37B: inserted, on 1 October 2008, by section 14 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 37B(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 37B(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

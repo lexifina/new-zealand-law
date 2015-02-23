@@ -46,14 +46,14 @@
 - [Section 24: Petroleum or engine fuel monitoring levy](sections/0024-petroleum-or-engine-fuel-monitoring-levy.md)
 - [Section 25: Supplementary levies](sections/0025-supplementary-levies.md) *(repealed)*
 - [Section 25A: Administration charge](sections/0025a-administration-charge.md) *(repealed)*
-- [Section 26: Rebates](sections/0026-rebates.md)
+- [Section 26: Rebates](sections/0026-rebates.md) *(repealed)*
 - [Section 27: Due dates for payment](sections/0027-due-dates-for-payment.md)
 - [Section 28: Penalty for late payment](sections/0028-penalty-for-late-payment.md)
 - [Section 29: Recovery of levies](sections/0029-recovery-of-levies.md)
 - [Section 30: Payment of levy into account](sections/0030-payment-of-levy-into-account.md)
 - [Section 31: Power to inspect property, obtain information, and enter land](sections/0031-power-to-inspect-property-obtain-information-and-enter-land.md)
 - [Section 32: Offence to make incorrect statement, etc](sections/0032-offence-to-make-incorrect-statement-etc.md)
-- [Section 33: Rates of levies, etc, may be prescribed](sections/0033-rates-of-levies-etc-may-be-prescribed.md)
+- [Section 33: Regulations prescribing levy rates](sections/0033-regulations-prescribing-levy-rates.md)
 - [Section 34: Amount of goods and services tax excluded](sections/0034-amount-of-goods-and-services-tax-excluded.md)
 
 ### Part 3A: Biofuel obligation
@@ -104,7 +104,7 @@
 
 > Heading: inserted, on 1 October 2008, by section 15 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 
-- [Section 35: Regulations](sections/0035-regulations.md)
+- [Section 35: Other regulations](sections/0035-other-regulations.md)
 - [Section 35A: Power of Minister to require selling of engine fuel to cease](sections/0035a-power-of-minister-to-require-selling-of-engine-fuel-to-cease.md)
 - [Section 35B: Keeping of records](sections/0035b-keeping-of-records.md)
 - [Section 35C: Power to inspect property, obtain information, and enter land to conduct compliance check](sections/0035c-power-to-inspect-property-obtain-information-and-enter-land-to-conduct.md)

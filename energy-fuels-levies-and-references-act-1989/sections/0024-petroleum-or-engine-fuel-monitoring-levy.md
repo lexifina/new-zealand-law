@@ -31,5 +31,5 @@
 ## History
 
 - Section 24: substituted, on 1 October 2008, by section 7 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 24(1)(a): substituted, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 24(1)(b): substituted, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 24(1)﻿(a): substituted, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 24(1)﻿(b): substituted, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
