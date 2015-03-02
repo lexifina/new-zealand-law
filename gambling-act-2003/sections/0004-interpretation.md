@@ -2,7 +2,13 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **allocation**, in relation to an instant game (including a New Zealand lottery that is an instant game), means the determination of the winning tickets or the money or other reward that tickets bear, conducted before or simultaneously with the sale of tickets, randomly or wholly by chance
+  **allocate**, in relation to tickets in an instant game,—
+
+  - **(a)** that is a New Zealand lottery or part of a New Zealand lottery, means to determine, in accordance with section 248, the tickets that are prize-bearing tickets or the prize that each ticket bears:
+
+  - **(b)** that is not a New Zealand lottery or part of a New Zealand lottery, means to determine wholly by chance the tickets that are prize-bearing tickets or the prize that each ticket bears
+
+  **apply**, in relation to the application by a corporate society of net proceeds from class 4 gambling to an authorised purpose, means spending the net proceeds directly on the corporate society’s own authorised purpose
 
   **approved evidence of age document** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012
 
@@ -28,7 +34,7 @@
 
     - **(iv)** an electioneering purpose:
 
-  - **(b)** for class 4 gambling, any of the purposes specified in paragraph (a)(i) to (iii)
+  - **(b)** for class 4 gambling, any of the purposes specified in paragraph (a)﻿(i) to (iii)
 
   **authorised representative**, in relation to a society, means a natural person employed or engaged by the society for, mainly, non-gambling tasks
 
@@ -92,7 +98,7 @@
 
   - **(b)** an existing gaming machine licence
 
-  **class 4 venue** means a place used to conduct class 4 gambling
+  **class 4 venue** means a place used to operate class 4 gambling
 
   **class 4 venue agreement** means an agreement or agreements between the holder of, or applicant for, a class 4 operator’s licence or a class 4 venue licence and the venue operator that sets out their respective rights and responsibilities
 
@@ -128,7 +134,11 @@
 
   **Department** means the Department of Internal Affairs or any other department of State that has assumed responsibility for the administration of this Act
 
+  **distribute**, in relation to the distribution by a corporate society of net proceeds from class 4 gambling to an authorised purpose, means the corporate society making a grant to another person for that person to spend on an authorised purpose
+
   **draw**, in relation to a lottery, means to determine by lot, or wholly by chance, the participants entitled to a prize
+
+  **EFTPOS device** means an electronic funds transfer at point of sale device
 
   **electioneering purpose** means the purpose of a group or an individual standing for election to public office (including, for example, candidates in a national or local body election or candidates for election to community trusts or energy trusts)
 
@@ -164,9 +174,11 @@
 
   **gambling area means**,—
 
-  - **(a)** for a class 4 venue, that part of the venue that is specified by the Secretary, under section 70(2)(h), as an area where class 4 gambling is permitted or, if the Secretary does not specify an area under that section, the class 4 venue; or
+  - **(a)** for a class 4 venue, that part of the venue that is specified by the Secretary, under section 70(2)﻿(h), as an area where class 4 gambling is permitted or, if the Secretary does not specify an area under that section, the class 4 venue; or
 
   - **(b)** for a casino venue, that part of the venue that is specified by the Gambling Commission under section 139 or the Casino Control Authority under the Casino Control Act 1990 as an area where casino gambling is permitted or, if the Gambling Commission does not specify an area under that section or the Casino Control Authority has not specified an area, the casino venue
+
+  **gambling assets** means assets acquired to enable the conduct of gambling, including, but not limited to, any fittings or chattels
 
   **Gambling Commission** means the commission established by section 220
 
@@ -192,7 +204,11 @@
 
   **gaming machine**—
 
-  - **(a)** means a device, whether totally or partly mechanically or electronically operated, that is adapted or designed and constructed for use in gambling; and
+  - **(a)** means a device, whether totally or partly mechanically or electronically operated, that—
+
+    - **(i)** is adapted or designed and constructed for gambling; and
+
+    - **(ii)** is played or confers a right to participate, whether totally or partly, by the insertion of money into it or by the direct or indirect payment of money by any other means; and
 
   - **(b)** includes a device for gambling that is conducted partly by a machine and partly by other means; and
 
@@ -205,6 +221,8 @@
     - **(ii)** a random selection device used in a game of housie; or
 
     - **(iii)** a device used only to dispense tickets that is not capable of being used to decide the outcome of gambling; or
+
+    - **(iiia)** a jackpot device that links a series of gaming machines and that can only be played through those gaming machines; or
 
     - **(iv)** a communication device that is used both to dispense tickets in and draw a lottery that is a sales promotion scheme; and
 
@@ -240,15 +258,15 @@
 
   - **(b)** includes any other game played in a similar manner to that specified in paragraph (a)
 
-  **illegal gambling** means gambling described as illegal in section 9 or section 17(2)
+  **illegal gambling** means gambling declared as illegal by section 9, 17(3), or 17A(2)
 
   **infringement offence** means—
 
   - **(a)** an offence against a section listed in Schedule 6:
 
-  - **(b)** a breach of any regulations made under this Act that is prescribed as an infringement offence
+  - **(b)** an offence prescribed as an infringement offence by regulations made under section 360
 
-  **instant game** means gambling when a winning ticket or the money or other reward that a winning ticket bears is determined, before or simultaneously with the sale of tickets, randomly or wholly by chance
+  **instant game** means a form of gambling where prizes are allocated before, or simultaneously with, the sale of a ticket
 
   **junket** means entering New Zealand for a limited period of time with the primary purpose of gambling in a casino where—
 
@@ -284,7 +302,7 @@
 
       - **(B)** a trustee of a community trust holding office under section 369 of that Act or elected in accordance with sections 370 to 373 of that Act or appointed under section 374 of that Act:
 
-    - **(v)** a person contracted to service gambling equipment at a class 4 venue; and
+    - **(v)** a person who services gambling equipment at a class 4 venue; and
 
   - **(c)** in relation to a licensed promoter’s licence, a person who—
 
@@ -328,9 +346,9 @@
 
   - **(c)** deferral or cancellation of some or all of an obligation to pay money
 
-  **net proceeds**, in relation to gambling, means the turnover of the gambling plus interest or other investment return on that turnover plus proceeds from the sale of fittings, chattels, and gambling equipment purchased from that turnover or investment return less—
+  **net proceeds**, in relation to gambling, means the turnover of the gambling (less prizes) plus interest or other investment return on that turnover plus any gain above the book value from the sale of gambling assets less—
 
-  - **(a)** the actual, reasonable, and necessary costs (including prizes), levies, and taxes incurred in conducting the gambling; and
+  - **(a)** the actual, reasonable, and necessary costs, levies, and taxes incurred in conducting the gambling; and
 
   - **(b)** the actual, reasonable, and necessary costs incurred in complying with whichever of the following apply to the gambling:
 
@@ -338,11 +356,15 @@
 
     - **(ii)** an operator’s licence:
 
-    - **(iii)** a venue licence
+    - **(iii)** a venue licence; and
+
+  - **(c)** the amount by which any gambling asset is depreciated in each year in accordance with generally accepted accounting practice (as defined in section 108) and, where applicable, the depreciation rates set under section 116; and
+
+  - **(d)** any loss from selling or disposing of a gambling asset at a price or value below the gambling asset's book value at the time of the sale or disposal
 
   **New Zealand lottery**—
 
-  - **(a)** means a form of gambling promoted by the Lotteries Commission under subpart 2 of Part 3 by means of—
+  - **(a)** means a form of gambling conducted by the Lotteries Commission under subpart 2 of Part 3 that is—
 
     - **(i)** a lottery; or
 
@@ -474,7 +496,7 @@
 
   - **(a)** a crime involving dishonesty; or
 
-  - **(b)** a crime considered by the Secretary or the Gambling Commission, as the case may be, to be relevant and serious; or
+  - **(b)** an offence considered by the Secretary or the Gambling Commission (as the case may be) to be relevant; or
 
   - **(c)** an offence against this Act, the previous gaming Acts, the Racing Act 2003, or the Racing Act 1971; or
 
@@ -482,11 +504,15 @@
 
   **remote interactive gambling**—
 
-  - **(a)** includes gambling by a person at a distance by interaction through a communication device; but
+  - **(a)** includes—
+
+    - **(i)** gambling by a person at a distance by interaction through a communication device; or
+
+    - **(ii)** the conduct of gambling described in subparagraph (i) by a person; but
 
   - **(b)** does not include—
 
-    - **(i)** gambling promoted by the Lotteries Commission; or
+    - **(i)** gambling conducted by the Lotteries Commission; or
 
     - **(ii)** gambling authorised under the Racing Act 2003; or
 
@@ -494,27 +520,29 @@
 
     - **(iv)** a sales promotion scheme that is in the form of a lottery and is conducted in New Zealand
 
-  **responsible gambling** means lawful participation in gambling that is—
+  **responsible gambling** means lawful participation in gambling—
 
-  - **(a)** lawful, fair, and honest; and
+  - **(a)** that is lawful, fair, and honest; and
 
   - **(b)** conducted—
 
     - **(i)** in a safe and secure environment; and
 
-    - **(ii)** without pressure or devices designed to encourage gambling at levels that may cause harm; and
+    - **(ii)** without pressure or devices that encourage or may encourage gambling at levels that cause or may cause harm; and
 
-    - **(iii)** by informed participants who understand the nature of the activity and do not participate in ways that may cause harm
+  - **(c)** by informed participants who understand the nature of the activity and do not participate in ways that cause or may cause harm; and
+
+  - **(d)** conducted in a manner that is consistent with the general law of New Zealand, including being consistent with the maintenance of law and order
 
   **responsible Ministers** means the Minister responsible for the department developing and implementing the integrated problem gambling strategy and the Minister responsible for this Act
 
-  **sales promotion scheme** means gambling that does not involve a gaming machine nor a prize prohibited under section 17, used by a creator, distributor, or vendor of goods or services to promote the sale of those goods or services if—
+  **sales promotion scheme** means gambling that does not involve a gaming machine nor a prize restricted or prohibited under section 17, used by a creator, distributor, or vendor of goods or services to promote the sale of those goods or services if—
 
   - **(a)** participation in the gambling requires a person to purchase the goods or services promoted for a price not exceeding the usual retail price; and
 
   - **(b)** the date or period on or over which the outcome of the gambling will be determined is clear to the participant at the time and place of sale; and
 
-  - **(c)** the person is not required to pay direct or indirect consideration other than to purchase the goods or services promoted; and
+  - **(c)** the person is not required to pay direct or indirect consideration other than to purchase the goods or services promoted (except the cost, at the standard rate, incurred in submitting an entry into the promotion, for example, the cost of postage at the standard rate or sending a telecommunication by mobile telephone at the standard rate); and
 
   - **(d)** the outcome is determined—
 
@@ -548,20 +576,52 @@
 
   **venue manager** means 1 natural person responsible for supervising the gambling and venue personnel at a class 4 venue and for banking the proceeds of class 4 gambling
 
-  **venue operator** means the occupier of a class 4 venue to which section 65(3) applies who owns the primary business at the venue
+  **venue operator** means the occupier of a class 4 venue for which the licence application was required under section 65(3) to be accompanied by a class 4 venue agreement where the occupier owns the primary business at the venue
 
   **venue personnel** means a person who works at a class 4 venue or a casino and whose work involves dealing with gambling equipment, gamblers, or the proceeds of gambling.
 
 - **(2)**
 
+- **(2A)** For the purposes of the definition of **sales promotion scheme**, the reference to standard rate means a rate that—
+
+  - **(a)** is determined solely by a telecommunications provider or other service provider who is not associated with the sales promotion scheme; and
+
+  - **(b)** relates solely to the communication cost incurred in submitting an entry into the promotion and does not reflect cost incurred in participating in the promotion.
+
+- **(2B)** In this Act, a reference to possibility, in relation to problem gambling or underage gambling, is a reference to risk, and vice versa.
+
 - **(3)** References to this Act include regulations made or continued under this Act.
 
 ## History
 
+- Section 4(1) *allocate*: inserted, on 3 March 2015, by section 5(1) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *allocation*: repealed, on 3 March 2015, by section 5(1) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *apply*: inserted, on 3 March 2015, by section 5(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *approved evidence of age document*: inserted, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 4(1) *class 4 venue*: amended, on 3 March 2015, by section 5(3) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *distribute*: inserted, on 3 March 2015, by section 5(2) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *EFTPOS device*: inserted, on 3 March 2015, by section 5(2) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *gambling assets*: inserted, on 3 March 2015, by section 5(2) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *gaming machine* paragraph (a): replaced, on 3 March 2015, by section 5(4) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *gaming machine* paragraph (d)﻿(iiia): inserted, on 3 March 2015, by section 5(5) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *game rules*: amended, on 15 December 2005, by section 3(1) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
-- Section 4(1) *harm* paragraph (b)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 4(1) *harm* paragraph (b)﻿(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4(1) *housie* paragraph (a): amended, on 15 December 2005, by section 3(2) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
-- Section 4(1) *key person* paragraph (b)(iv): substituted, on 21 April 2005, by section 3 of the Gambling Amendment Act 2005 (2005 No 35).
-- Section 4(1) *key person* paragraph (b)(iva): replaced, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 4(1) *illegal gambling*: replaced, on 3 March 2015, by section 5(6) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *infringement offence* paragraph (b): replaced, on 3 March 2015, by section 5(7) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *instant game*: replaced, on 3 March 2015, by section 5(8) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *key person* paragraph (b)﻿(iv): substituted, on 21 April 2005, by section 3 of the Gambling Amendment Act 2005 (2005 No 35).
+- Section 4(1) *key person* paragraph (b)﻿(iva): replaced, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 4(1) *key person* paragraph (b)﻿(v): amended, on 3 March 2015, by section 5(9) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *net proceeds*: replaced, on 3 March 2015, by section 5(10) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *New Zealand lottery* paragraph (a): amended, on 3 March 2015, by section 5(11) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *relevant offence* paragraph (b): replaced, on 3 March 2015, by section 5(12) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *remote interactive gambling* paragraph (a): replaced, on 3 March 2015, by section 5(13) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *remote interactive gambling* paragraph (b)﻿(i): amended, on 3 March 2015, by section 5(14) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *responsible gambling*: replaced, on 3 March 2015, by section 5(15) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *sales promotion scheme*: amended, on 3 March 2015, by section 5(16) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *sales promotion scheme* paragraph (c): replaced, on 3 March 2015, by section 5(17) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *venue operator*: replaced, on 3 March 2015, by section 5(18) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(2): repealed, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 4(2A): inserted, on 3 March 2015, by section 5(19) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(2B): inserted, on 3 March 2015, by section 5(19) of the Gambling Amendment Act 2015 (2015 No 3).

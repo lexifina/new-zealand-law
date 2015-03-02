@@ -12,4 +12,4 @@
 
   - **(b)** the number of gaming machines approved by the Minister under section 96.
 
-- **(3)** The limits in subsection (2) may be reduced by regulations made under section 314(1)(a).
+- **(3)** The limits in subsection (2) may be reduced by regulations made under section 314(1)﻿(a).

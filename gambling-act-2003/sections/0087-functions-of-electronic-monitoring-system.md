@@ -20,4 +20,4 @@
 
   - **(c)** disabling or enabling gaming machines.
 
-- **(2)** Any statistical information that is collated by the Secretary from information received under subsection (1)(a) must be made available on the Department’s website, or in another electronic form that is easily accessible to the public, within a reasonable time after that information is collated.
+- **(2)** Any statistical information that is collated by the Secretary from information received under subsection (1)﻿(a) must be made available on the Department’s website, or in another electronic form that is easily accessible to the public, within a reasonable time after that information is collated.

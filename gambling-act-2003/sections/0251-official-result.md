@@ -6,7 +6,7 @@
 
   - **(b)** announce or display the official result in accordance with the rules for the type of New Zealand lottery to which the drawing relates.
 
-- **(2)** No person, other than a broadcaster with whom the Lotteries Commission specifically contracts for the purpose, may publish or broadcast the announced results of a New Zealand lottery before the official result is announced or displayed under subsection (1)(b).
+- **(2)** No person, other than a broadcaster with whom the Lotteries Commission specifically contracts for the purpose, may publish or broadcast the announced results of a New Zealand lottery before the official result is announced or displayed under subsection (1)﻿(b).
 
 - **(3)** A person who contravenes subsection (2) commits an offence and is liable on conviction to a fine not exceeding $200.
 

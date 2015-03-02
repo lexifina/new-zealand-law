@@ -14,9 +14,10 @@
 
   - **(a)** an offence against this Act; or
 
-  - **(b)** a crime involving dishonesty that involves or relates to gambling.
+  - **(b)** a crime involving dishonesty that involves or relates to gambling or the conduct of gambling.
 
 ## History
 
 - Section 336(3): replaced, on 1 October 2012, by section 254(4) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 336(5): repealed, on 1 October 2012, by section 254(5) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 336(6)﻿(b): amended, on 3 March 2015, by section 115 of the Gambling Amendment Act 2015 (2015 No 3).

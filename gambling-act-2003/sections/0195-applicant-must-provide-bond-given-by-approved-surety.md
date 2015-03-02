@@ -16,4 +16,4 @@
 
 - **(4)** In considering whether or not to approve a person as an approved surety, the Secretary must have regard to the person’s ability to pay the bond on demand.
 
-- **(5)** To avoid doubt, in the case of a licensed promoter’s licence that was granted before the date specified in subsection (2)(a)(ii) and that is renewed after that date, the bond given by the approved surety must be increased to $200,000 at the time an application for a renewal of the licence is made.
+- **(5)** To avoid doubt, in the case of a licensed promoter’s licence that was granted before the date specified in subsection (2)﻿(a)﻿(ii) and that is renewed after that date, the bond given by the approved surety must be increased to $200,000 at the time an application for a renewal of the licence is made.

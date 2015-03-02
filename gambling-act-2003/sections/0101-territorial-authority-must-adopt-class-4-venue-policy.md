@@ -30,6 +30,6 @@
 
 ## History
 
-- Section 101(3)(b): amended, on 14 September 2013, by section 10(1) of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).
-- Section 101(3)(c): inserted, on 14 September 2013, by section 10(2) of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).
+- Section 101(3)﻿(b): amended, on 14 September 2013, by section 10(1) of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).
+- Section 101(3)﻿(c): inserted, on 14 September 2013, by section 10(2) of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).
 - Section 101(5): inserted, on 14 September 2013, by section 10(3) of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).

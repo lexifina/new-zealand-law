@@ -22,6 +22,10 @@
 
     - **(iii)** whether the applicant or person with a significant influence has sufficient financial resources; and
 
+    - **(iv)** whether the applicant or person has been prohibited or disqualified from acting as a director or promoter of, or in any way, whether directly or indirectly, being concerned or taking part in the management of, a company under section 382, 383, or 385 of the Companies Act 1993; and
+
+    - **(v)** whether the applicant or person has been prohibited from acting as a director or directly or indirectly being concerned, or taking part, in the management of a company under section 299 of the Insolvency Act 2006; and
+
   - **(c)** the business skills of the applicant or person with a significant influence, including—
 
     - **(i)** whether the applicant or person with a significant influence has sufficient business management experience; and
@@ -39,3 +43,8 @@
     - **(iii)** whether all such interests encourage the applicant’s effective compliance with the Act; and
 
   - **(e)** any other matter the Gambling Commission considers relevant.
+
+## History
+
+- Section 124(2)﻿(b)﻿(iv): inserted, on 3 March 2015, by section 74 of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 124(2)﻿(b)﻿(v): inserted, on 3 March 2015, by section 74 of the Gambling Amendment Act 2015 (2015 No 3).

@@ -16,10 +16,14 @@
 
   - **(a)** must be consistent with this Act; and
 
-  - **(b)** must contribute to achieving the purposes of this Act; and
+  - **(b)** must contribute to achieving the purpose of this Act; and
 
   - **(c)** must contribute to the efficient and effective administration of this Act; and
 
   - **(d)** must not permit an increase in the opportunities for casino gambling; and
 
   - **(e)** may relate to any matter, including the matters specified in Schedule 1, within the confines of paragraphs (a) to (d).
+
+## History
+
+- Section 39(2)﻿(b): amended, on 3 March 2015, by section 75 of the Gambling Amendment Act 2015 (2015 No 3).

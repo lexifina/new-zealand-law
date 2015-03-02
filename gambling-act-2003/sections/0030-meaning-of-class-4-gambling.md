@@ -1,15 +1,21 @@
 # Section 30: Meaning of class 4 gambling
 
-In this Act, **class 4 gambling** is—
+In this Act, **class 4 gambling** is gambling that satisfies the following criteria:
 
-- **(a)** gambling that is not gambling of another class and that satisfies the following criteria:
+- **(a)** the net proceeds from the gambling are applied to, or distributed for, authorised purposes; and
 
-  - **(i)** the net proceeds from the gambling are applied to or distributed for authorised purposes:
+- **(b)** no commission is paid to, or received by, a person for conducting the gambling; and
 
-  - **(ii)** no commission is paid to, or received by, a person for conducting the gambling:
+- **(c)** there are game rules for the gambling; and
 
-  - **(iii)** the gambling satisfies relevant game rules; and
+- **(d)** the gambling, and the conduct of the gambling, satisfies relevant game rules; and
 
-- **(b)** gambling that utilises or involves a gaming machine; or
+- **(e)** either—
 
-- **(c)** gambling categorised by the Secretary as class 4 gambling.
+  - **(i)** the Secretary has categorised the gambling as class 4 gambling and not as another class of gambling; or
+
+  - **(ii)** the gambling utilises or involves a gaming machine.
+
+## History
+
+- Section 30: replaced, on 3 March 2015, by section 16 of the Gambling Amendment Act 2015 (2015 No 3).

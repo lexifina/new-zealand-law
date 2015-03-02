@@ -24,7 +24,7 @@
 
   - **(i)** make copies of the decision available to the public.
 
-- **(2)** The Gambling Commission may require the Secretary to report to it on the matters referred to in subsection (1)(a) as part of its investigation under that paragraph.
+- **(2)** The Gambling Commission may require the Secretary to report to it on the matters referred to in subsection (1)﻿(a) as part of its investigation under that paragraph.
 
 - **(3)** Subsection (1) sets out the minimum that the Gambling Commission must do to determine an application for renewal of a casino venue licence, but the Gambling Commission may take additional steps, or repeat or combine processes, as the Gambling Commission considers appropriate.
 

@@ -12,4 +12,4 @@ An applicant for a licensed promoter’s licence must, after lodging the applica
 
 ## History
 
-- Section 193(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 193(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

@@ -4,7 +4,7 @@
 
   - **(a)** that the owner or occupier of the place was causing or permitting the place to be used for bookmaking in contravention of section 19(1):
 
-  - **(b)** that the owner and occupier was conducting bookmaking in contravention of section 19(1).
+  - **(b)** that the owner or occupier was conducting bookmaking in contravention of section 19(1).
 
 - **(2)** In proceedings for a bookmaking offence, it is not necessary for the prosecution to prove that a bet was made in the presence of a gambling inspector or constable.
 
@@ -16,4 +16,5 @@
 
 ## History
 
-- Section 362(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 362(1)﻿(b): amended, on 3 March 2015, by section 118 of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 362(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

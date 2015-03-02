@@ -18,6 +18,8 @@
 
   - **(b)** a key person in relation to a class 4 venue licence.
 
+- **(3A)** Any other person involved in making decisions on grant applications made to the holder of a class 4 operator’s licence must not knowingly receive or seek money, a benefit, an advantage, a privilege, or a gift from a grant recipient (or potential grant recipient) if the receipt has a condition attached to it, and whether the receipt or condition is direct, indirect, formal, informal, or otherwise.
+
 - **(4)** Subsections (2) and (3) do not prevent the holder of a class 4 operator’s licence paying a key person in relation to a class 4 venue costs associated with the class 4 venue if the costs—
 
   - **(a)** do not exceed the amounts specified in any venue agreement; and
@@ -30,10 +32,13 @@
 
 - **(6)** To avoid doubt, this section applies whether—
 
-  - **(a)** the condition is attached either before or after the money is received by the person concerned; or
+  - **(a)** the condition is attached either before or after the money, benefit, advantage, privilege, or gift is received by the person concerned; or
 
-  - **(b)** any money is actually received by the person concerned.
+  - **(b)** any money, benefit, advantage, privilege, or gift is actually received by the person concerned.
 
 ## History
 
+- Section 118(3A): inserted, on 3 March 2015, by section 73(1) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 118(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 118(6)﻿(a): amended, on 3 March 2015, by section 73(2) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 118(6)﻿(b): amended, on 3 March 2015, by section 73(2) of the Gambling Amendment Act 2015 (2015 No 3).

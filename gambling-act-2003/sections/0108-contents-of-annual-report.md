@@ -2,7 +2,7 @@
 
 - **(1)** An annual report must include—
 
-  - **(a)** an itemised statement of the application or distribution of net proceeds from class 4 gambling for authorised purposes; and
+  - **(a)** an itemised statement of the application or distribution of net proceeds from class 4 gambling to or for authorised purposes; and
 
   - **(b)** financial statements prepared in accordance with generally accepted accounting practice.
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 108: replaced, on 1 April 2014, by section 90 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 108(1)﻿(a): amended, on 3 March 2015, by section 64 of the Gambling Amendment Act 2015 (2015 No 3).

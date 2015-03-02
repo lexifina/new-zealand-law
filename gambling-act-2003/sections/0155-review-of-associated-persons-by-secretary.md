@@ -4,4 +4,8 @@
 
 - **(2)** The Secretary may revoke the approval of a person as an associated person if, after a review, the Secretary considers that the person does not satisfy the suitability requirements specified in section 124.
 
-- **(3)** The Secretary must notify the relevant person, and each casino licence holder with whom that person is associated, of a revocation under subsection (1).
+- **(3)** The Secretary must notify the relevant person, and each casino licence holder with whom that person is associated, of a revocation under subsection (2).
+
+## History
+
+- Section 155(3): amended, on 3 March 2015, by section 78 of the Gambling Amendment Act 2015 (2015 No 3).

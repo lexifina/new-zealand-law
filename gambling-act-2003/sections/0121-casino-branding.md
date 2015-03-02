@@ -8,7 +8,7 @@
 
   - **(c)** a person referred to in subsection (2) for the time specified in subsection (3).
 
-- **(2)** Subsection (3) applies to persons (other than persons referred to in subsection (1)(a) and (b)) who, at the time this section commences, use in their branding the word casino, or any other word or get-up, in a way that conveys the impression that a place is a casino and accessible to the public.
+- **(2)** Subsection (3) applies to persons (other than persons referred to in subsection (1)﻿(a) and (b)) who, at the time this section commences, use in their branding the word casino, or any other word or get-up, in a way that conveys the impression that a place is a casino and accessible to the public.
 
 - **(3)** Persons referred to in subsection (2) must cease using the word or get-up referred to in subsection (2) 18 months after the commencement of this section.
 

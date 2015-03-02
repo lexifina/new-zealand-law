@@ -1,7 +1,7 @@
 # Section 299: Third parties
 
-The transfers under section 298—
+*[repealed]*
 
-- **(a)** do not entitle a person to terminate, alter, or affect in any way the thing transferred; and
+## History
 
-- **(b)** occur despite any restriction or requirement concerning transfer in an enactment or in the thing transferred.
+- Section 299: repealed, on 3 March 2015, by section 94 of the Gambling Amendment Act 2015 (2015 No 3).

@@ -18,11 +18,7 @@
 
 - **(2)** The corporate society may apply to the Minister for approval to operate up to 18 gaming machines at the proposed venue.
 
-- **(3)** The Minister may approve an application under subsection (2) as the Minister thinks fit, but may not consider an application before the earlier of the following dates:
-
-  - **(a)** when an electronic monitoring system approved by the Secretary is operating at the proposed venue:
-
-  - **(b)** 1 January 2005.
+- **(3)** The Minister may approve an application under subsection (2) as the Minister sees fit.
 
 - **(4)** The Minister’s approval must specify the number of gaming machines that may be operated but the number—
 
@@ -32,4 +28,15 @@
 
 - **(5)** The corporate society may then apply to the Secretary for a class 4 venue licence for the venue in accordance with section 65 or, if it holds a class 4 venue licence for the venue, an amendment to the licence in accordance with section 73.
 
-- **(6)** The limits in subsection (4) may be reduced by regulations made under section 314(1)(a).
+- **(5A)** On the issue of a new class 4 venue licence,—
+
+  - **(a)** the Secretary must cancel any previous class 4 venue licences held by the corporate society, and there is no right of appeal against that cancellation; and
+
+  - **(b)** a corporate society may not, within 6 months after the cancellation, submit an application for a class 4 venue licence in relation to any of the class 4 venues referred to in paragraph (a).
+
+- **(6)** The limits in subsection (4) may be reduced by regulations made under section 314(1)﻿(a).
+
+## History
+
+- Section 96(3): replaced, on 3 March 2015, by section 55(1) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 96(5A): inserted, on 3 March 2015, by section 55(2) of the Gambling Amendment Act 2015 (2015 No 3).

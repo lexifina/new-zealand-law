@@ -12,7 +12,7 @@
 
   - **(d)** an advertisement for gambling equipment intended for distribution only to buyers of gambling equipment; or
 
-  - **(e)** an overseas gambling advertisement in which the publicising or promotion of gambling or a gambling operator is incidental to the purpose of the advertisement.
+  - **(e)** an advertisement in which the publicising or promotion of gambling or a gambling operator is incidental to the purpose of the advertisement.
 
 - **(3)** A person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
@@ -20,4 +20,5 @@
 
 ## History
 
+- Section 16(2)﻿(e): amended, on 3 March 2015, by section 9 of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 16(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

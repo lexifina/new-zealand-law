@@ -26,7 +26,7 @@
 
     - **(ii)** he or she may request, and appear at, a hearing (whether personally or by counsel) and may call, examine, and cross-examine witnesses.
 
-- **(6)** If the applicant requests a hearing or the Secretary decides to hold a hearing, the Secretary must—
+- **(6)** If the holder of the certificate of approval requests a hearing or the Secretary decides to hold a hearing, the Secretary must—
 
   - **(a)** fix the earliest practicable date for the hearing; and
 
@@ -40,4 +40,5 @@
 
 ## History
 
-- Section 166(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 166(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 166(6): amended, on 3 March 2015, by section 81 of the Gambling Amendment Act 2015 (2015 No 3).

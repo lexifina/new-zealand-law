@@ -18,10 +18,10 @@
 
 - **(3)** A person who fails to comply with this section,—
 
-  - **(a)** in the case of a person specified in subsection (2)(a) or (b), commits an offence and is liable on conviction to a fine not exceeding $5,000; and
+  - **(a)** in the case of a person specified in subsection (2)﻿(a) or (b), commits an offence and is liable on conviction to a fine not exceeding $5,000; and
 
-  - **(b)** in the case of a person specified in subsection (2)(c) or (d), must be treated as having breached the code of conduct (if any) issued under section 57 of the State Sector Act 1988.
+  - **(b)** in the case of a person specified in subsection (2)﻿(c) or (d), must be treated as having breached the code of conduct (if any) issued under section 57 of the State Sector Act 1988.
 
 ## History
 
-- Section 347(3)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 347(3)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

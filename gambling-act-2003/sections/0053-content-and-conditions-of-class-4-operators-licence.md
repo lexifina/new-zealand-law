@@ -1,6 +1,6 @@
 # Section 53: Content and conditions of class 4 operator’s licence
 
-- **(1)** A class 4 operator’s licence granted after the commencement of this section must include the following information and conditions:
+- **(1)** A class 4 operator’s licence must include the following information and conditions:
 
   - **(a)** the name of the corporate society that holds the licence; and
 
@@ -12,7 +12,7 @@
 
 - **(2)** The conditions that the Secretary may add to a class 4 operator’s licence include—
 
-  - **(a)** conditions intended to minimise risks of players becoming problem gamblers:
+  - **(a)** conditions intended to minimise the risk of problem gambling:
 
   - **(b)** conditions concerning the management of the gambling, including the records that must be maintained and reporting requirements:
 
@@ -37,3 +37,8 @@
   - **(a)** the right to appeal the decision; and
 
   - **(b)** the process to be followed for an appeal under section 61.
+
+## History
+
+- Section 53(1): amended, on 3 March 2015, by section 30(1) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 53(2)﻿(a): amended, on 3 March 2015, by section 30(2) of the Gambling Amendment Act 2015 (2015 No 3).

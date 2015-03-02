@@ -14,7 +14,7 @@
 
 - **(2)** The conditions that the Secretary may add to a class 3 operator’s licence include—
 
-  - **(a)** conditions intended to minimise risks of players becoming problem gamblers:
+  - **(a)** conditions intended to minimise the risk of problem gambling:
 
   - **(b)** conditions concerning the management of the gambling, including the records that must be maintained and reporting requirements:
 
@@ -39,3 +39,7 @@
   - **(a)** the right to appeal the decision; and
 
   - **(b)** the process to be followed for an appeal under section 46.
+
+## History
+
+- Section 38(2)﻿(a): amended, on 3 March 2015, by section 20 of the Gambling Amendment Act 2015 (2015 No 3).

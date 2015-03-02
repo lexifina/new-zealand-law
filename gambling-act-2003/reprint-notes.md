@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Gambling Amendment Act 2015
+
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): section 27
 
 Gambling Amendment Act 2013
@@ -41,7 +43,7 @@ Financial Reporting Amendment Act 2011 (2011 No 22): section 12
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Summary Proceedings Amendment Act 2006 (2006 No 13): section 34
 

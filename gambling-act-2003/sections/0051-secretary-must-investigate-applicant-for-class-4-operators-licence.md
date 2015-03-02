@@ -12,10 +12,15 @@
 
 - **(3)** If a racing code is required to provide information about a person, then it must provide any information that it holds that relates to—
 
-  - **(a)** breaches, within the last 10 years, by the person of any rules of racing made under the Racing Act 2003 or the Racing Act 1971; or
+  - **(a)** breaches, within the last 7 years, by the person of any rules of racing made under the Racing Act 2003 or the Racing Act 1971; or
 
-  - **(b)** the conviction, within the last 10 years, of the person for an offence against the Racing Act 2003 or the Racing Act 1971.
+  - **(b)** the conviction, within the last 7 years, of the person for an offence against the Racing Act 2003 or the Racing Act 1971.
 
 - **(4)** A person required to provide information under this section must provide the information as promptly as is reasonable in the circumstances.
 
 - **(5)** Subsection (2) does not limit subsection (1).
+
+## History
+
+- Section 51(3)﻿(a): amended, on 3 March 2015, by section 27 of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 51(3)﻿(b): amended, on 3 March 2015, by section 27 of the Gambling Amendment Act 2015 (2015 No 3).

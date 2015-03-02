@@ -2,7 +2,7 @@
 
 - **(1)** A corporate society—
 
-  - **(a)** must surrender a class 4 venue licence to the Secretary in the circumstances described in section 71(1)(g):
+  - **(a)** must surrender a class 4 venue licence to the Secretary in the circumstances described in section 71(1)﻿(g):
 
   - **(b)** may surrender a class 4 venue licence to the Secretary at any other time.
 

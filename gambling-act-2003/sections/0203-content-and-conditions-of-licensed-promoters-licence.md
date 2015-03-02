@@ -40,7 +40,7 @@
 
   - **(b)** the process to be followed for an appeal under section 209.
 
-- **(6)** A licensed promoter who contravenes subsection (2)(c) commits an offence and is liable on conviction to a fine not exceeding $1,000.
+- **(6)** A licensed promoter who contravenes subsection (2)﻿(c) commits an offence and is liable on conviction to a fine not exceeding $1,000.
 
 ## History
 

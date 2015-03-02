@@ -14,29 +14,35 @@
 
   - **(f)** the applicant is able to comply with applicable regulatory requirements; and
 
-  - **(g)** the applicant will minimise the risks of problem gambling; and
+  - **(g)** the applicant will minimise the risk of problem gambling; and
 
   - **(h)** any investigations carried out by the Secretary do not cause the Secretary not to be satisfied about the suitability of the applicant or any key person, in terms of subsection (4); and
 
   - **(i)** there are no factors that are likely to detract from achieving the purpose of this Act; and
 
-  - **(j)** a key person is not a key person in relation to a class 4 venue licence held, or applied for, by the applicant (except in the case of a club that intends to operate gambling equipment on its own non-commercial premises, the New Zealand Racing Board, or a racing club).
+  - **(j)** a key person is not a key person in relation to a class 4 venue licence held, or applied for, by the applicant (except in the case of a class 4 venue licence application, which was not or is not required under section 65(3) or (4) to be accompanied by a class 4 venue agreement).
 
-- **(2)** In assessing financial viability under subsection (1)(c), the Secretary must consider, among other things, the ability of the applicant to reward winners and pay levies, taxes, and other costs, as well as apply or distribute the net proceeds from the class 4 gambling to or for authorised purposes.
+- **(2)** In assessing financial viability under subsection (1)﻿(c), the Secretary must consider, among other things, the ability of the applicant to reward winners and pay levies, taxes, and other costs, as well as apply or distribute the net proceeds from the class 4 gambling to or for authorised purposes.
 
 - **(3)** The Secretary may refuse to grant a class 4 operator’s licence if an applicant fails to provide the information requested by the Secretary in accordance with section 51.
 
 - **(4)** In determining whether an applicant is suitable for a class 4 operator’s licence, the Secretary may investigate and take into account the following things:
 
-  - **(a)** whether the applicant or a key person has, within the last 10 years,—
+  - **(a)** whether the applicant or a key person has, within the last 7 years,—
 
     - **(i)** been convicted of a relevant offence:
 
     - **(ii)** held, or been a key person in relation to a class 3 or class 4 operator’s licence, a class 4 venue licence, a casino licence, or a licensed promoter’s licence under this Act or any licence under previous gaming Acts that has been cancelled, suspended, or for which an application for renewal has been refused:
 
-    - **(iii)** been placed in receivership, gone into liquidation, or been adjudged bankrupt; and
+    - **(iii)** been placed in receivership, gone into liquidation, or been adjudged bankrupt:
 
-  - **(b)** the financial position of the applicant and the credit history of the applicant and each key person; and
+    - **(iv)** been a director of a company that has been placed in receivership or put into liquidation, and been involved in the events leading to the company being placed in receivership or put into liquidation:
+
+    - **(v)** been prohibited or disqualified from acting as a director or promoter of, or in any way, whether directly or indirectly, being concerned or taking part in the management of, a company under section 382, 383, or 385 of the Companies Act 1993:
+
+    - **(vi)** been prohibited from acting as a director or directly or indirectly being concerned, or taking part, in the management of a company under section 299 of the Insolvency Act 2006; and
+
+  - **(b)** the financial position and credit history of the applicant and each key person; and
 
   - **(c)** the profile of past compliance by the applicant and each key person with—
 
@@ -57,3 +63,14 @@
   - **(b)** the right to appeal the decision; and
 
   - **(c)** the process to be followed for an appeal under section 61.
+
+## History
+
+- Section 52(1)﻿(g): amended, on 3 March 2015, by section 28(1) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(1)﻿(j): amended, on 3 March 2015, by section 28(2) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(4)﻿(a): amended, on 3 March 2015, by section 28(3) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(4)﻿(a)﻿(iii): amended, on 3 March 2015, by section 28(4) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(4)﻿(a)﻿(iv): inserted, on 3 March 2015, by section 28(4) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(4)﻿(a)﻿(v): inserted, on 3 March 2015, by section 28(4) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(4)﻿(a)﻿(vi): inserted, on 3 March 2015, by section 28(4) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(4)﻿(b): replaced, on 3 March 2015, by section 28(5) of the Gambling Amendment Act 2015 (2015 No 3).

@@ -10,7 +10,7 @@
 
   - **(c)** notify the persons in paragraph (b) of their right to a hearing.
 
-- **(3)** The persons referred to in subsection (2)(b) may—
+- **(3)** The persons referred to in subsection (2)﻿(b) may—
 
   - **(a)** make written submissions to the Gambling Commission concerning the application for suspension or cancellation within 20 working days after the date of the notice under subsection (2), or within any longer period that the Gambling Commission allows if an application for an extension is made within the time period specified in this paragraph; and
 
@@ -20,8 +20,8 @@
 
   - **(a)** fix the earliest practicable date for the hearing; and
 
-  - **(b)** give at least 20 working days’ notice of the date, time, and place of the hearing to the persons referred to in subsection (2)(b).
+  - **(b)** give at least 20 working days’ notice of the date, time, and place of the hearing to the persons referred to in subsection (2)﻿(b).
 
-- **(5)** The Secretary and the persons referred to in subsection (2)(b) are entitled to produce evidence and to appear and be heard at the hearing, personally or by counsel or agent, and to call, examine, and cross-examine witnesses.
+- **(5)** The Secretary and the persons referred to in subsection (2)﻿(b) are entitled to produce evidence and to appear and be heard at the hearing, personally or by counsel or agent, and to call, examine, and cross-examine witnesses.
 
 - **(6)** The Gambling Commission may adjourn a hearing to allow the licence holder an opportunity to deal with any matters that the Gambling Commission requires the licence holder to deal with.

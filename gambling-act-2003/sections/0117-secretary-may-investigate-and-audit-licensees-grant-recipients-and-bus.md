@@ -1,6 +1,6 @@
 # Section 117: Secretary may investigate and audit licensees, grant recipients, and businesses at class 4 venues
 
-- **(1)** The Secretary may, to the extent that is necessary to determine compliance with this Act, investigate and audit the generation and distribution of the proceeds from class 4 gambling, which may include—
+- **(1)** The Secretary may, to the extent that is necessary to determine compliance with this Act, investigate and audit the generation, application, and distribution of the proceeds from class 4 gambling, which may include—
 
   - **(a)** an investigation and audit of the holder of a class 4 operator’s licence or a class 4 venue licence:
 
@@ -22,4 +22,5 @@
 
 ## History
 
+- Section 117(1): amended, on 3 March 2015, by section 72 of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 117(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

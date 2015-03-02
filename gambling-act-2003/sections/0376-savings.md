@@ -8,6 +8,10 @@
 
   - **(c)** all rules made by the New Zealand Lotteries Commission under section 90 of the Gaming and Lotteries Act 1977, except the rules specified in section 375(2).
 
-- **(2)** Until all of subpart 4 of Part 2 is in force, both the Gaming and Lotteries Act 1977 and those relevant parts of this Act in force apply to existing gaming machine licences.
+- **(2)**
 
 - **(3)** However, if there is any inconsistency between the provisions of this Act and any provisions of the Gaming and Lotteries Act 1977, this Act prevails.
+
+## History
+
+- Section 376(2): repealed, on 3 March 2015, by section 126 of the Gambling Amendment Act 2015 (2015 No 3).

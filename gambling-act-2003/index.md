@@ -11,10 +11,11 @@
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
-- [Section 5: Meaning of conducting gambling](sections/0005-meaning-of-conducting-gambling.md)
+- [Section 5: Extended meaning of conduct](sections/0005-extended-meaning-of-conduct.md)
 - [Section 6: Multi-terminal and multi-player gaming machines](sections/0006-multi-terminal-and-multi-player-gaming-machines.md)
 - [Section 7: Meaning of significant influence in casino](sections/0007-meaning-of-significant-influence-in-casino.md)
 - [Section 8: Secretary may seek information to assess influence](sections/0008-secretary-may-seek-information-to-assess-influence.md)
+- [Section 8A: Act binds the Crown](sections/0008a-act-binds-the-crown.md)
 
 ### Part 2: Gambling
 
@@ -29,7 +30,8 @@
 - [Section 14: Legality of gambling contracts](sections/0014-legality-of-gambling-contracts.md)
 - [Section 15: Providing credit for gambling prohibited](sections/0015-providing-credit-for-gambling-prohibited.md)
 - [Section 16: Advertising overseas gambling prohibited](sections/0016-advertising-overseas-gambling-prohibited.md)
-- [Section 17: Regulations may specify property that must not be used to reward winners](sections/0017-regulations-may-specify-property-that-must-not-be-used-to-reward-winne.md)
+- [Section 17: Regulations may restrict or prohibit prizes](sections/0017-regulations-may-restrict-or-prohibit-prizes.md)
+- [Section 17A: Retail value of non-cash prize must be stated](sections/0017a-retail-value-of-non-cash-prize-must-be-stated.md)
 - [Section 18: Sales promotion schemes authorised](sections/0018-sales-promotion-schemes-authorised.md)
 - [Section 19: Offences](sections/0019-offences.md)
 
@@ -78,6 +80,7 @@
 
 - [Section 37: Grounds for granting class 3 operator’s licence](sections/0037-grounds-for-granting-class-3-operators-licence.md)
 - [Section 38: Content and conditions of class 3 operator’s licence](sections/0038-content-and-conditions-of-class-3-operators-licence.md)
+- [Section 38A: Continuing obligations of class 3 operator](sections/0038a-continuing-obligations-of-class-3-operator.md)
 - [Section 39: Significant changes in relation to class 3 operator’s licence must be notified](sections/0039-significant-changes-in-relation-to-class-3-operators-licence-must-be-n.md)
 - [Section 40: Change of purpose and winding up provisions of holder of class 3 operator’s licence ineffective without approval](sections/0040-change-of-purpose-and-winding-up-provisions-of-holder-of-class-3-opera.md)
 
@@ -110,7 +113,9 @@
 *Grant of class 4 operator’s licence*
 
 - [Section 52: Grounds for granting class 4 operator’s licence](sections/0052-grounds-for-granting-class-4-operators-licence.md)
+- [Section 52A: Circumstances in which corporate society may apply net proceeds to authorised purpose](sections/0052a-circumstances-in-which-corporate-society-may-apply-net-proceeds-to-aut.md)
 - [Section 53: Content and conditions of class 4 operator’s licence](sections/0053-content-and-conditions-of-class-4-operators-licence.md)
+- [Section 53A: Continuing obligations of class 4 operator](sections/0053a-continuing-obligations-of-class-4-operator.md)
 - [Section 54: Significant changes in relation to class 4 operator’s licence must be notified](sections/0054-significant-changes-in-relation-to-class-4-operators-licence-must-be-n.md)
 - [Section 55: Change of purpose and winding up provisions of holder of class 4 operator’s licence ineffective without approval](sections/0055-change-of-purpose-and-winding-up-provisions-of-holder-of-class-4-opera.md)
 
@@ -142,6 +147,7 @@
 - [Section 67: Grounds for granting class 4 venue licence](sections/0067-grounds-for-granting-class-4-venue-licence.md)
 - [Section 68: Determining suitability for class 4 venue licence](sections/0068-determining-suitability-for-class-4-venue-licence.md)
 - [Section 69: Form and content of class 4 venue agreement](sections/0069-form-and-content-of-class-4-venue-agreement.md)
+- [Section 69A: Continuing obligations of corporate society in relation to class 4 venue licence](sections/0069a-continuing-obligations-of-corporate-society-in-relation-to-class-4-ven.md)
 - [Section 70: Content and conditions of class 4 venue licence](sections/0070-content-and-conditions-of-class-4-venue-licence.md)
 - [Section 71: Significant changes in relation to class 4 venue licence must be notified](sections/0071-significant-changes-in-relation-to-class-4-venue-licence-must-be-notif.md)
 
@@ -189,7 +195,7 @@
 
 *Territorial authority consent*
 
-- [Section 98: When territorial authority consent is required](sections/0098-when-territorial-authority-consent-is-required.md)
+- [Section 98: When territorial authority consent required](sections/0098-when-territorial-authority-consent-required.md)
 - [Section 99: Application for territorial authority consent](sections/0099-application-for-territorial-authority-consent.md)
 - [Section 100: Considering and determining application for territorial authority consent](sections/0100-considering-and-determining-application-for-territorial-authority-cons.md)
 - [Section 101: Territorial authority must adopt class 4 venue policy](sections/0101-territorial-authority-must-adopt-class-4-venue-policy.md)
@@ -200,6 +206,7 @@
 
 - [Section 104: Gaming machine profits must be banked](sections/0104-gaming-machine-profits-must-be-banked.md)
 - [Section 105: Interest, etc, on gaming machine profits](sections/0105-interest-etc-on-gaming-machine-profits.md)
+- [Section 105A: Management of gaming machine profits bank account](sections/0105a-management-of-gaming-machine-profits-bank-account.md)
 - [Section 106: Corporate society must apply or distribute net proceeds from class 4 gambling to or for authorised purpose](sections/0106-corporate-society-must-apply-or-distribute-net-proceeds-from-class-4-g.md)
 - [Section 107: Corporate society must provide annual report to Secretary](sections/0107-corporate-society-must-provide-annual-report-to-secretary.md)
 - [Section 108: Contents of annual report](sections/0108-contents-of-annual-report.md)
@@ -213,6 +220,7 @@
 - [Section 113: Key persons must not be involved in certain activities or decisions](sections/0113-key-persons-must-not-be-involved-in-certain-activities-or-decisions.md)
 - [Section 114: Regulations regarding application or distribution of net proceeds from class 4 gambling](sections/0114-regulations-regarding-application-or-distribution-of-net-proceeds-from.md)
 - [Section 115: Payment of commission prohibited](sections/0115-payment-of-commission-prohibited.md)
+- [Section 115A: Duty on grant recipients](sections/0115a-duty-on-grant-recipients.md)
 - [Section 116: Secretary may limit or exclude costs of corporate society](sections/0116-secretary-may-limit-or-exclude-costs-of-corporate-society.md)
 - [Section 117: Secretary may investigate and audit licensees, grant recipients, and businesses at class 4 venues](sections/0117-secretary-may-investigate-and-audit-licensees-grant-recipients-and-bus.md)
 - [Section 118: Certain persons must not seek, receive, or offer benefits with conditions attached](sections/0118-certain-persons-must-not-seek-receive-or-offer-benefits-with-condition.md)
@@ -266,7 +274,7 @@
 - [Section 145: Procedure for suspending or cancelling casino licence](sections/0145-procedure-for-suspending-or-cancelling-casino-licence.md)
 - [Section 146: Notification of suspension and cancellation](sections/0146-notification-of-suspension-and-cancellation.md)
 - [Section 147: Surrender of casino licence](sections/0147-surrender-of-casino-licence.md)
-- [Section 148: Appeal against cancellation or suspension](sections/0148-appeal-against-cancellation-or-suspension.md)
+- [Section 148: Appeal against cancellation or suspension](sections/0148-appeal-against-cancellation-or-suspension.md) *(repealed)*
 
 *Associated persons*
 
@@ -306,7 +314,7 @@
 - [Section 176: Training for employees](sections/0176-training-for-employees.md)
 - [Section 177: Books must be kept in casino venue](sections/0177-books-must-be-kept-in-casino-venue.md)
 - [Section 178: Gambling equipment must be kept in casino venue](sections/0178-gambling-equipment-must-be-kept-in-casino-venue.md)
-- [Section 179: Obligation on disposing of gaming machine](sections/0179-obligation-on-disposing-of-gaming-machine.md)
+- [Section 179: Obligation on disposal of gaming machines](sections/0179-obligation-on-disposal-of-gaming-machines.md)
 - [Section 180: Prohibition on certain gaming machines in casino](sections/0180-prohibition-on-certain-gaming-machines-in-casino.md)
 - [Section 181: Restriction on certain agreements](sections/0181-restriction-on-certain-agreements.md)
 - [Section 182: Review of agreements](sections/0182-review-of-agreements.md)
@@ -317,6 +325,8 @@
 - [Section 187: Temporary authority](sections/0187-temporary-authority.md)
 
 #### Subpart 6: Licensed promoters of class 3 gambling
+
+> Heading: amended, on 3 March 2015, by section 85 of the Gambling Amendment Act 2015 (2015 No 3).
 
 - [Section 188: Society may engage licensed promoter](sections/0188-society-may-engage-licensed-promoter.md)
 - [Section 189: Licensed promoter may only promote licensed class 3 gambling activity](sections/0189-licensed-promoter-may-only-promote-licensed-class-3-gambling-activity.md)
@@ -343,11 +353,13 @@
 - [Section 201: Grounds for granting licensed promoter’s licence](sections/0201-grounds-for-granting-licensed-promoters-licence.md)
 - [Section 202: Secretary must notify Police if licence granted](sections/0202-secretary-must-notify-police-if-licence-granted.md)
 - [Section 203: Content and conditions of licensed promoter’s licence](sections/0203-content-and-conditions-of-licensed-promoters-licence.md)
+- [Section 203A: Significant changes in relation to licensed promoter’s licence must be notified](sections/0203a-significant-changes-in-relation-to-licensed-promoters-licence-must-be.md)
 - [Section 204: Secretary must keep register of licensed promoters](sections/0204-secretary-must-keep-register-of-licensed-promoters.md)
 
-*Renewal of licensed promoter’s licence*
+*Renewal or amendment of licensed promoter’s licence*
 
 - [Section 205: Renewal of licensed promoter’s licence](sections/0205-renewal-of-licensed-promoters-licence.md)
+- [Section 205A: Amending licensed promoter’s licence](sections/0205a-amending-licensed-promoters-licence.md)
 
 *Suspension, cancellation, or refusal to renew licensed promoter’s licence*
 
@@ -383,8 +395,9 @@
 - [Section 223: Termination of appointment of Gambling Commissioner](sections/0223-termination-of-appointment-of-gambling-commissioner.md)
 - [Section 224: Functions of Gambling Commission](sections/0224-functions-of-gambling-commission.md)
 - [Section 225: Gambling Commission is Commission of Inquiry](sections/0225-gambling-commission-is-commission-of-inquiry.md)
+- [Section 225A: Protection of Gambling Commission and Department](sections/0225a-protection-of-gambling-commission-and-department.md)
 - [Section 226: Gambling Commission may engage experts and receive wide evidence](sections/0226-gambling-commission-may-engage-experts-and-receive-wide-evidence.md)
-- [Section 227: Gambling Commission to sit in divisions](sections/0227-gambling-commission-to-sit-in-divisions.md)
+- [Section 227: Gambling Commission may sit in divisions](sections/0227-gambling-commission-may-sit-in-divisions.md)
 - [Section 228: Department must service Gambling Commission](sections/0228-department-must-service-gambling-commission.md)
 - [Section 229: Gambling Commission must provide annual report to Minister](sections/0229-gambling-commission-must-provide-annual-report-to-minister.md)
 - [Section 230: Remuneration of Gambling Commissioners](sections/0230-remuneration-of-gambling-commissioners.md)
@@ -496,10 +509,12 @@
 
 #### Subpart 4: Casino Control Authority
 
-- [Section 297: Casino Control Authority abolished](sections/0297-casino-control-authority-abolished.md)
-- [Section 298: Consequences of dissolution](sections/0298-consequences-of-dissolution.md)
-- [Section 299: Third parties](sections/0299-third-parties.md)
-- [Section 300: Employees of Authority](sections/0300-employees-of-authority.md)
+> Subpart 4: repealed, on 3 March 2015, by section 94 of the Gambling Amendment Act 2015 (2015 No 3).
+
+- [Section 297: Casino Control Authority abolished](sections/0297-casino-control-authority-abolished.md) *(repealed)*
+- [Section 298: Consequences of dissolution](sections/0298-consequences-of-dissolution.md) *(repealed)*
+- [Section 299: Third parties](sections/0299-third-parties.md) *(repealed)*
+- [Section 300: Employees of Authority](sections/0300-employees-of-authority.md) *(repealed)*
 
 ### Part 4: Harm prevention and minimisation, enforcement, and other matters
 
@@ -518,9 +533,11 @@
 - [Section 307: Admission to class 4 venue and casino venue](sections/0307-admission-to-class-4-venue-and-casino-venue.md)
 - [Section 308: Requirement to develop policy for identifying problem gamblers](sections/0308-requirement-to-develop-policy-for-identifying-problem-gamblers.md)
 - [Section 309: Exclusion order may be issued to problem gambler identified under section 308](sections/0309-exclusion-order-may-be-issued-to-problem-gambler-identified-under-sect.md)
+- [Section 309A: Duty to assist problem gambler if ongoing concern exists](sections/0309a-duty-to-assist-problem-gambler-if-ongoing-concern-exists.md)
 - [Section 310: Exclusion order must be issued to self-identified problem gambler](sections/0310-exclusion-order-must-be-issued-to-self-identified-problem-gambler.md)
 - [Section 311: Requirement to remove person who enters gambling venue in breach of exclusion order](sections/0311-requirement-to-remove-person-who-enters-gambling-venue-in-breach-of-ex.md)
 - [Section 312: Offences relating to breach of exclusion order](sections/0312-offences-relating-to-breach-of-exclusion-order.md)
+- [Section 312A: Duty to keep record of excluded persons](sections/0312a-duty-to-keep-record-of-excluded-persons.md)
 
 #### Subpart 3: Regulations relating to harm prevention and minimisation
 
@@ -535,15 +552,17 @@
 - [Section 318: Process for developing integrated problem gambling strategy](sections/0318-process-for-developing-integrated-problem-gambling-strategy.md)
 - [Section 319: Regulations relating to problem gambling levy](sections/0319-regulations-relating-to-problem-gambling-levy.md)
 - [Section 320: Calculating levy](sections/0320-calculating-levy.md)
-- [Section 321: Initial levy](sections/0321-initial-levy.md)
+- [Section 320A: Levy may be calculated for period of less than 3 years](sections/0320a-levy-may-be-calculated-for-period-of-less-than-3-years.md)
+- [Section 321: Initial levy](sections/0321-initial-levy.md) *(repealed)*
 - [Section 322: Early reconsideration](sections/0322-early-reconsideration.md)
 - [Section 323: Collection](sections/0323-collection.md)
 - [Section 324: Accountability](sections/0324-accountability.md)
-- [Section 325: Problem gambling committee](sections/0325-problem-gambling-committee.md)
+- [Section 325: Problem gambling committee](sections/0325-problem-gambling-committee.md) *(repealed)*
 
 #### Subpart 5: Minimum standards for gambling equipment
 
 - [Section 326: Gambling equipment must comply with minimum standards](sections/0326-gambling-equipment-must-comply-with-minimum-standards.md)
+- [Section 326A: Temporary operation of gambling equipment for research or evaluation purposes](sections/0326a-temporary-operation-of-gambling-equipment-for-research-or-evaluation-p.md)
 - [Section 327: Secretary may prescribe minimum standards](sections/0327-secretary-may-prescribe-minimum-standards.md)
 - [Section 328: Secretary must give notice of minimum standard](sections/0328-secretary-must-give-notice-of-minimum-standard.md)
 
@@ -618,9 +637,10 @@
 - [Section 368: Regulations relating to forms of gambling and gambling equipment](sections/0368-regulations-relating-to-forms-of-gambling-and-gambling-equipment.md)
 - [Section 369: Regulations relating to forms](sections/0369-regulations-relating-to-forms.md)
 - [Section 370: Regulations relating to fees](sections/0370-regulations-relating-to-fees.md)
+- [Section 370A: Regulations relating to offences](sections/0370a-regulations-relating-to-offences.md)
 - [Section 371: Other regulations](sections/0371-other-regulations.md)
 - [Section 372: Consultation before regulation](sections/0372-consultation-before-regulation.md)
-- [Section 373: Amendments to Casino Control Act 1990 and Gaming and Lotteries Act 1977](sections/0373-amendments-to-casino-control-act-1990-and-gaming-and-lotteries-act-197.md)
+- [Section 373: Amendments to Casino Control Act 1990 and Gaming and Lotteries Act 1977](sections/0373-amendments-to-casino-control-act-1990-and-gaming-and-lotteries-act-197.md) *(repealed)*
 - [Section 374: Amendments to other enactments](sections/0374-amendments-to-other-enactments.md)
 - [Section 375: Repeals and revocations](sections/0375-repeals-and-revocations.md)
 - [Section 376: Savings](sections/0376-savings.md)

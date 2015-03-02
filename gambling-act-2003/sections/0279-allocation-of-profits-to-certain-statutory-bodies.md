@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 279(1)(a): amended, on 30 April 2014, by section 27 of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
+- Section 279(1)﻿(a): amended, on 30 April 2014, by section 27 of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).

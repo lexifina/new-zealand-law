@@ -8,7 +8,11 @@
 
   - **(c)** requiring specified persons to retain documents and information relating to gambling and gambling equipment:
 
-  - **(d)** specifying the time frame within which, and the accounts into which, the profits from class 4 gambling must be banked:
+  - **(d)** specifying the time frame within which, and the accounts into which, the profits from gambling must be banked:
+
+  - **(da)** specifying the time frame within which, and the accounts from which, the costs incurred in conducting gambling must be met:
+
+  - **(db)** specifying the time frame within which, and the accounts from which, funds must be applied to or distributed for authorised purposes:
 
   - **(e)** prescribing systems or processes to ensure compliance with this Act:
 
@@ -28,4 +32,11 @@
 
   - **(c)** to particular gambling equipment or classes of gambling equipment:
 
-  - **(d)** to particular games or classes of game.
+  - **(d)** to particular games or classes of games, or categories, classes, or forms of gambling.
+
+## History
+
+- Section 371(1)﻿(d): amended, on 3 March 2015, by section 123(1) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 371(1)﻿(da): inserted, on 3 March 2015, by section 123(2) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 371(1)﻿(db): inserted, on 3 March 2015, by section 123(2) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 371(2)﻿(d): amended, on 3 March 2015, by section 123(3) of the Gambling Amendment Act 2015 (2015 No 3).

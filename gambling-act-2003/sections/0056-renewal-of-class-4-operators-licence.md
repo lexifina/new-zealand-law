@@ -16,10 +16,16 @@
 
   - **(a)** any investigations carried out by the Secretary cause the Secretary not to be satisfied about any of the matters specified in section 52; or
 
-  - **(b)** the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, licence conditions, game rules, and minimum standards.
+  - **(b)** the Secretary is not satisfied that the applicant complies with section 53A; or
+
+  - **(c)** the Secretary is not satisfied that the applicant will comply with all applicable regulatory requirements of this Act, including the obligations set out in section 53A, minimum standards, game rules, *Gazette* notices, and licence conditions.
 
 - **(6)** A class 4 operator’s licence continues in force after its expiry date if—
 
   - **(a)** the corporate society has applied for renewal before the expiry date; and
 
   - **(b)** the application has not been refused.
+
+## History
+
+- Section 56(5): replaced, on 3 March 2015, by section 32 of the Gambling Amendment Act 2015 (2015 No 3).

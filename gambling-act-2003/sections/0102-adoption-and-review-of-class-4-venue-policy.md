@@ -1,14 +1,14 @@
 # Section 102: Adoption and review of class 4 venue policy
 
-- **(1)** A policy on class 4 venues under section 101 must be adopted in accordance with the special consultative procedure in section 83 of the Local Government Act 2002 and, for the purpose of subsection (1)(e) of that section, the territorial authority must give notice of the proposed policy, in a manner that the territorial authority considers appropriate, to—
+- **(1)** A policy on class 4 venues under section 101 must be adopted in accordance with the special consultative procedure in section 83 of the Local Government Act 2002 and, for the purpose of subsection (1)﻿(e) of that section, the territorial authority must give notice of the proposed policy, in a manner that the territorial authority considers appropriate, to—
 
-  - **(a)** each society that holds a class 4 venue licence for a venue in the territorial authority district; and
+  - **(a)** each corporate society that holds a class 4 venue licence for a venue in the territorial authority district; and
 
   - **(b)** organisations representing Māori in the territorial authority district.
 
 - **(2)** A policy may be amended or replaced only in accordance with the special consultative procedure, and this section applies to that amendment or replacement.
 
-- **(3)** Subsection (1)(b) does not affect the ability of a territorial authority to take similar action in respect of any other population group.
+- **(3)** Subsection (1)﻿(b) does not affect the ability of a territorial authority to take similar action in respect of any other population group.
 
 - **(4)** A territorial authority must, as soon as practicable after adopting, amending, or replacing a policy, provide a copy of the policy to the Secretary.
 
@@ -22,5 +22,6 @@
 
 ## History
 
+- Section 102(1)﻿(a): amended, on 3 March 2015, by section 58 of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 102(5A): inserted, on 14 September 2013, by section 11 of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).
 - Section 102(5B): inserted, on 14 September 2013, by section 11 of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).

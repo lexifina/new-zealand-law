@@ -16,4 +16,10 @@
 
   - **(a)** any investigations carried out by the Secretary cause the Secretary not to be satisfied about any of the matters specified in section 37; or
 
-  - **(b)** the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, licence conditions, game rules, and minimum standards.
+  - **(b)** the Secretary is not satisfied that the applicant complies with section 38A; or
+
+  - **(c)** the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, including the obligations set out in section 38A, minimum standards, game rules, and licence conditions.
+
+## History
+
+- Section 42(5): replaced, on 3 March 2015, by section 23 of the Gambling Amendment Act 2015 (2015 No 3).

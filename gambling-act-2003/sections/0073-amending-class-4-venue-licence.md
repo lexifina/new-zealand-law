@@ -16,6 +16,14 @@
 
 - **(5)** The Secretary must refuse to amend a class 4 venue licence if—
 
-  - **(a)** any investigations carried out by the Secretary cause the Secretary not to be satisfied about any of the matters specified in section 67; or
+  - **(a)** the applicant does not hold the associated operator’s licence; or
 
-  - **(b)** the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, licence conditions, game rules, and minimum standards.
+  - **(b)** any investigations carried out by the Secretary cause the Secretary not to be satisfied about any of the matters specified in section 67; or
+
+  - **(c)** the Secretary is not satisfied that the applicant complies with section 69A; or
+
+  - **(d)** the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, including the obligations set out in section 69A, minimum standards, game rules, *Gazette* notices, and licence conditions.
+
+## History
+
+- Section 73(5): replaced, on 3 March 2015, by section 44 of the Gambling Amendment Act 2015 (2015 No 3).

@@ -10,6 +10,6 @@
 
   - **(b)** if, in the Secretary’s opinion, answers given or submissions made are not satisfactory or if no answers are given and no submissions made, the Secretary may direct the termination of the agreement.
 
-- **(4)** The Secretary’s direction referred to in subsection (3)(b), and the reasons for it, must be given in writing to the parties to the agreement and must specify a date on which the agreement is terminated under this Act.
+- **(4)** The Secretary’s direction referred to in subsection (3)﻿(b), and the reasons for it, must be given in writing to the parties to the agreement and must specify a date on which the agreement is terminated under this Act.
 
 - **(5)** The agreement in question, if not sooner terminated by the parties to the agreement, is terminated by force of this Act on the date specified in the direction.

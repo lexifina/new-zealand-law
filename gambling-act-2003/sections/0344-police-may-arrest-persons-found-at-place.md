@@ -4,4 +4,4 @@ A constable who is executing, or assisting in the execution of, a search warrant
 
 ## History
 
-- Section 344: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 344: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

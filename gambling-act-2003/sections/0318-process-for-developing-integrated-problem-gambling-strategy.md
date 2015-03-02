@@ -10,7 +10,7 @@
 
   - **(d)** in the case of the initial levy period, estimate the costs of the department that has responsibility for the integrated problem gambling strategy during the transition to the strategy in the period before the introduction of the initial levy; and
 
-  - **(e)** take into account any under-recovery or over-recovery of levy in the previous levy period; and
+  - **(e)** take into account any under-recovery or over-recovery of levy (gambling sector by gambling sector) in previous levy periods; and
 
   - **(f)** estimate annual funding requirements for the strategy for a 3-year period; and
 
@@ -51,3 +51,7 @@
 - **(5)** Within 10 working days of the meeting convened under subsection (3), the Gambling Commission must submit a report to the responsible Ministers making recommendations on the total annual amount of the problem gambling levy for the relevant 3-year period and the levy rate for each gambling sector or each gambling operator or each class of gambling operator that is subject to the levy.
 
 - **(6)** To avoid doubt, the Gambling Commission may engage an expert under subsection (3) in any area that it considers relevant (for example, facilitation or mediation).
+
+## History
+
+- Section 318(1)﻿(e): replaced, on 3 March 2015, by section 106 of the Gambling Amendment Act 2015 (2015 No 3).

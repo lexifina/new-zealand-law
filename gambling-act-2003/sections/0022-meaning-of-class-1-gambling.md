@@ -14,7 +14,9 @@ In this Act, **class 1 gambling** is gambling that satisfies the following crite
 
 - **(d)** if the gambling is conducted in sessions of more than 1 game, a society conducts no more than 1 session per day; and
 
-- **(e)** the gambling satisfies relevant regulations and game rules; and
+- **(da)** there are game rules for the gambling; and
+
+- **(e)** the gambling, and the conduct of the gambling, satisfies relevant regulations and game rules; and
 
 - **(f)** the gambling does not utilise or involve a gaming machine, directly or indirectly; and
 
@@ -26,4 +28,6 @@ In this Act, **class 1 gambling** is gambling that satisfies the following crite
 
 ## History
 
-- Section 22(a)(i): amended, on 15 December 2005, by section 4 of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 22(a)﻿(i): amended, on 15 December 2005, by section 4 of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 22(da): inserted, on 3 March 2015, by section 13(1) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 22(e): amended, on 3 March 2015, by section 13(2) of the Gambling Amendment Act 2015 (2015 No 3).

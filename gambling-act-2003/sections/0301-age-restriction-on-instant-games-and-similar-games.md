@@ -18,7 +18,7 @@
 
 - **(4)** It is a defence to a charge under subsection (2) or subsection (3) if the defendant proves that the defendant had reasonable grounds to believe that the person to whom the charge relates was 18 years or over.
 
-- **(5)** Without limiting subsection (4), reasonable grounds exist for the purposes of that subsection if the defendant proves that he or she had sighted an evidence of age document of the person to whom the charge relates, indicating that the person was 18 years or over.
+- **(5)** Without limiting subsection (4), reasonable grounds exist for the purposes of that subsection if the defendant proves that the defendant had sighted an evidence of age document of the person to whom the charge relates, indicating that the person was 18 years or over.
 
 - **(6)** Every person who commits an offence—
 
@@ -26,10 +26,11 @@
 
   - **(b)** against subsection (2) or subsection (3) is liable on conviction to a fine not exceeding $1,000.
 
-- **(7)** A notice given under subsection (1)(c) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(7)** A notice given under subsection (1)﻿(c) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 
-- Section 301(6)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 301(6)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 301(5): amended, on 3 March 2015, by section 95 of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 301(6)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 301(6)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 301(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

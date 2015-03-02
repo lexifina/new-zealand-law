@@ -18,14 +18,15 @@
 
   - **(a)** an offence against this Act; or
 
-  - **(b)** a crime involving dishonesty that involves or relates to gambling.
+  - **(b)** a crime involving dishonesty that involves or relates to gambling or the conduct of gambling.
 
 ## History
 
-- Section 340(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 340(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 340(2): replaced, on 1 October 2012, by section 254(7) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 340(3): amended, on 1 October 2012, by section 254(8) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 340(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 340(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 340(3A): inserted, on 1 October 2012, by section 254(9) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 340(3B): inserted, on 1 October 2012, by section 254(9) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 340(4): amended, on 1 October 2012, by section 254(10) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 340(4)﻿(b): amended, on 3 March 2015, by section 116 of the Gambling Amendment Act 2015 (2015 No 3).

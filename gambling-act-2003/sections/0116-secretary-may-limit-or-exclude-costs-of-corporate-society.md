@@ -1,6 +1,10 @@
 # Section 116: Secretary may limit or exclude costs of corporate society
 
-- **(1)** The Secretary may, by notice in the *Gazette*, set limits on, or exclude, the costs that may be incurred by a corporate society that conducts class 4 gambling.
+- **(1)** The Secretary may, by notice in the *Gazette*,—
+
+  - **(a)** set limits on, or exclude, the costs that may be incurred by a corporate society that conducts class 4 gambling:
+
+  - **(b)** set the rates of depreciation for gambling assets acquired by a corporate society in respect of class 4 gambling.
 
 - **(2)** The costs that may be limited or excluded by the Secretary include the following:
 
@@ -34,4 +38,5 @@
 
 ## History
 
+- Section 116(1): replaced, on 3 March 2015, by section 71 of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 116(6): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

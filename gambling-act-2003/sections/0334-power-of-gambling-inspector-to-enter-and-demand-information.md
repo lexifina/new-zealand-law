@@ -4,7 +4,7 @@
 
   - **(a)** to which a venue licence applies, or at which a gambling inspector has reasonable grounds to believe that gambling has been, or is being, conducted; or
 
-  - **(b)** where the holder, or the former holder, of an operator’s licence or a licensed promoter’s licence has a registered office or keeps records that relate to the operation of gambling by the holder, or former holder, of the licence.
+  - **(b)** where the holder, or the former holder, of an operator’s licence or a licensed promoter’s licence has a registered office or keeps records that relate to the conduct of gambling by the holder, or former holder, of the licence.
 
 - **(2)** A gambling inspector must not enter a place under subsection (1) at any time that the place is not open to the public unless—
 
@@ -14,7 +14,7 @@
 
 - **(3)** During an inspection, a gambling inspector may—
 
-  - **(a)** require the production of, and examine, any books, accounts, records, tickets, or other documents (including electronic records or documents), or machine or equipment that relates to, or is used in, gambling; and
+  - **(a)** require the production of, and examine, any books, accounts, records, tickets, or other documents (including electronic records or documents), or machine or equipment that relates to, or is used in, gambling or the conduct of gambling; and
 
   - **(b)** inspect any gambling equipment found on the premises to ensure that it conforms with minimum standards as required by section 326; and
 
@@ -29,3 +29,8 @@
 - **(5)** A person (other than a licence holder) is not required to answer a question asked by an inspector under this section if the answer would or could tend to incriminate the person.
 
 - **(6)** Before an inspector requires a person (other than a licence holder) to answer a question, the person must be informed of the right specified in subsection (5).
+
+## History
+
+- Section 334(1)﻿(b): amended, on 3 March 2015, by section 114(1) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 334(3)﻿(a): amended, on 3 March 2015, by section 114(2) of the Gambling Amendment Act 2015 (2015 No 3).

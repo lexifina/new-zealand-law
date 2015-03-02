@@ -16,7 +16,7 @@
 
     - **(ii)** there is no right of appeal against the cancellation; and
 
-  - **(b)** despite section 100(1)(b)(i), the maximum number of gaming machines permitted to operate at the new venue at the time when the new class 4 venue licence takes effect is the same as the maximum number of gaming machines permitted to operate at the old venue immediately before the licence relating to the old venue is cancelled; and
+  - **(b)** despite section 100(1)﻿(b)﻿(i), the maximum number of gaming machines permitted to operate at the new venue at the time when the new class 4 venue licence takes effect is the same as the maximum number of gaming machines permitted to operate at the old venue immediately before the licence relating to the old venue is cancelled; and
 
   - **(c)** for the purposes of this Act,—
 

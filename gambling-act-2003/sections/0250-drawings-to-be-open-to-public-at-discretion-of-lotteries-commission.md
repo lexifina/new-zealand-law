@@ -11,4 +11,4 @@
 
   - **(b)** in the case of a drawing that is to be broadcast, the time and channel or station of the drawing.
 
-- **(4)** Subsection (2) is subject to any rules made under section 243 and to any provisions specified by the Minister under section 244(1)(a).
+- **(4)** Subsection (2) is subject to any rules made under section 243 and to any provisions specified by the Minister under section 244(1)﻿(a).

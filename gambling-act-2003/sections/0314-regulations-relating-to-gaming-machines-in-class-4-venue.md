@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 314(1)(ga): inserted, on 14 September 2013, by section 13 of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).
+- Section 314(1)﻿(ga): inserted, on 14 September 2013, by section 13 of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).

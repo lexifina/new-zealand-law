@@ -28,9 +28,9 @@
 
   - **(j)** provides or installs gambling equipment if the person knows or ought to know that it is intended to be used for illegal gambling.
 
-- **(2)** Every person who commits an offence against subsection (1)(a) or (b) is liable on conviction to a fine not exceeding $1,000.
+- **(2)** Every person who commits an offence against subsection (1)﻿(a) or (b) is liable on conviction to a fine not exceeding $1,000.
 
-- **(3)** Every person who commits an offence against subsection (1)(c) to (j) is liable on conviction,—
+- **(3)** Every person who commits an offence against subsection (1)﻿(c) to (j) is liable on conviction,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 1 year or to a fine not exceeding $20,000:
 

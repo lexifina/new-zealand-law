@@ -92,7 +92,7 @@
 
 ### Tax Administration Act 1994 (1994 No 166)
 
-Insert, after section 81(4)(e):
+Insert, after section 81(4)﻿(e):
 
 - **(ea)** communicating to any officer, being an employee of the Department of Internal Affairs, any information, being information—
 
@@ -100,9 +100,7 @@ Insert, after section 81(4)(e):
 
   - **(ii)** which the Commissioner considers is not undesirable to disclose and is essential to enable that officer to carry out any duty lawfully conferred on the officer relating to the determination of the problem gambling levy rate:
 
-.
-
-Insert in section 87(5)(a)(i), after the expression (e),, the expression (ea),.
+Insert in section 87(5)﻿(a)﻿(i), after the expression (e),, the expression (ea),.
 
 ### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
 

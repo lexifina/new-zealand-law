@@ -26,4 +26,4 @@
 
 - **(5)** The Gambling Commission must give notice of its decision, with reasons, to both the person and the Secretary.
 
-- **(6)** A certificate of approval remains unchanged until the period for appeal in subsection (2) expires, or pending the outcome of an appeal if the appellant appeals a suspension or cancellation under subsection (1)(b).
+- **(6)** A certificate of approval remains unchanged until the period for appeal in subsection (2) expires, or pending the outcome of an appeal if the appellant appeals a suspension or cancellation under subsection (1)﻿(b).

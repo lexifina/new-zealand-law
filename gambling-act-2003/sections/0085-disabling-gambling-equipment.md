@@ -20,4 +20,8 @@
 
   - **(c)** all or some gambling equipment at various venues.
 
-- **(6)** If a fault in the electronic monitoring system or the telecommunications system used to operate the electronic monitoring system causes gambling equipment not to operate, the Crown is not liable for any compensation to any person for loss or damage caused by the failure of the equipment to operate.
+- **(6)** If a fault in the electronic monitoring system or the telecommunications system used to operate the electronic monitoring system causes gambling equipment not to operate, the Crown or a person appointed under section 88 to implement and operate the system is not liable for any compensation to any person for loss or damage caused by the failure of the equipment to operate.
+
+## History
+
+- Section 85(6): amended, on 3 March 2015, by section 49 of the Gambling Amendment Act 2015 (2015 No 3).

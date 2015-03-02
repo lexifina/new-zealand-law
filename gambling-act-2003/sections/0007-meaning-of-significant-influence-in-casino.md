@@ -12,4 +12,4 @@
 
 - **(3)** Subsection (1) does not limit what the Secretary or the Gambling Commission, as the case may be, considers to be a significant influence under subsection (2).
 
-- **(4)** In subsection (1)(a), the term **director** includes a person described in section 126(1) of the Companies Act 1993.
+- **(4)** In subsection (1)﻿(a), the term **director** includes a person described in section 126(1) of the Companies Act 1993.

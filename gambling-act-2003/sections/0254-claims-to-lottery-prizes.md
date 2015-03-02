@@ -1,6 +1,6 @@
 # Section 254: Claims to lottery prizes
 
-- **(1)** A participant who is entitled to a lottery prize may be required to submit evidence of his or her entitlement to the prize, in accordance with rules made under section 243 and any provisions specified by the Minister under section 244(1)(a), to the Lotteries Commission or to a selling agent of the Commission.
+- **(1)** A participant who is entitled to a lottery prize may be required to submit evidence of his or her entitlement to the prize, in accordance with rules made under section 243 and any provisions specified by the Minister under section 244(1)﻿(a), to the Lotteries Commission or to a selling agent of the Commission.
 
 - **(2)** If the Lotteries Commission or, if appropriate, the selling agent is satisfied that the participant is entitled to the prize, the Commission or agent must pay the participant the amount of the prize out of the money constituting the prize fund for the lottery.
 

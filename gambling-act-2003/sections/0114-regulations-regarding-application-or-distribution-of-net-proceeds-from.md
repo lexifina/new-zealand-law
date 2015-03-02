@@ -2,9 +2,9 @@
 
 - **(1)** The Governor-General may, by Order in Council, make regulations for all or any of the following purposes relating to the application and distribution of net proceeds from class 4 gambling:
 
-  - **(a)** prescribing the amount (or a minimum amount) that a corporate society must apply or distribute to or for authorised purposes, and that amount may be prescribed as a specific amount or as a percentage (for example, as a percentage of turnover, player expenditure, or net proceeds):
+  - **(a)** prescribing the amount (or a minimum amount) that a corporate society must allocate for application, apply, or distribute to or for authorised purposes, and that amount may be prescribed as a specific amount or as a percentage (for example, as a percentage of turnover, player expenditure, or net proceeds):
 
-  - **(b)** prescribing a time period within which the application or distribution of net proceeds from class 4 gambling must occur:
+  - **(b)** prescribing a time period within which the application or distribution to or for authorised purposes of net proceeds from class 4 gambling must occur:
 
   - **(c)** prescribing requirements for advertising the availability of net proceeds from class 4 gambling for distribution:
 
@@ -36,4 +36,6 @@
 
 ## History
 
+- Section 114(1)﻿(a): amended, on 3 March 2015, by section 69(1) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 114(1)﻿(b): amended, on 3 March 2015, by section 69(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 114(3): inserted, on 14 September 2013, by section 12 of the Gambling (Gambling Harm Reduction) Amendment Act 2013 (2013 No 71).

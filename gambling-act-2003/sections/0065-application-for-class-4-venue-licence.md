@@ -10,9 +10,9 @@
 
   - **(c)** a copy of a class 4 venue agreement if required under subsection (3); and
 
-  - **(d)** a statement by the applicant of how it proposes to minimise the risks of problem gambling and underage gambling at the class 4 venue; and
+  - **(d)** a statement by the applicant of how it proposes to minimise the risk of problem gambling and underage gambling at the class 4 venue; and
 
-  - **(e)** a profile of the venue manager and the venue operator, including details of their experience in class 4 gambling, history in gambling, character, and qualifications; and
+  - **(e)** a profile of the venue manager and the venue operator, including details of their experience in conducting class 4 gambling, character, and qualifications; and
 
   - **(f)** details of gambling equipment that the applicant intends to operate at the venue and evidence that it meets relevant minimum standards; and
 
@@ -24,7 +24,7 @@
 
   - **(j)** evidence that the class 4 venue is not to be used mainly for operating gaming machines; and
 
-  - **(k)** for a class 4 venue that is not established before the commencement of this section, evidence that the class 4 venue is not to be part of a place at which another class 4 venue or a casino is located; and
+  - **(k)** if the application relates to a venue for which a class 4 venue licence was not held at the time of commencement of this section, evidence that the class 4 venue is not to be part of a place at which another class 4 venue or a casino is located; and
 
   - **(l)** evidence that the venue is suitable in all other respects to be a class 4 venue.
 
@@ -39,3 +39,9 @@
 - **(5)** The Secretary may return an incomplete application, and the accompanying documents and any fee, to an applicant.
 
 - **(6)** The Secretary may request from the applicant any further information that the Secretary considers necessary to consider the application properly.
+
+## History
+
+- Section 65(2)﻿(d): amended, on 3 March 2015, by section 36(1) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 65(2)﻿(e): amended, on 3 March 2015, by section 36(2) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 65(2)﻿(k): amended, on 3 March 2015, by section 36(3) of the Gambling Amendment Act 2015 (2015 No 3).

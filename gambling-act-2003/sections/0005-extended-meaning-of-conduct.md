@@ -1,6 +1,6 @@
-# Section 5: Meaning of conducting gambling
+# Section 5: Extended meaning of conduct
 
-In this Act, **conducting gambling** includes any of the following activities:
+In this Act, **conduct**, in relation to gambling, includes any of the following activities:
 
 - **(a)** organising, using, managing, supervising, and operating (but not playing) gambling or gambling equipment:
 
@@ -11,3 +11,7 @@ In this Act, **conducting gambling** includes any of the following activities:
 - **(d)** promoting gambling:
 
 - **(e)** assisting in activities described in paragraphs (a) to (d).
+
+## History
+
+- Section 5: replaced, on 3 March 2015, by section 6 of the Gambling Amendment Act 2015 (2015 No 3).

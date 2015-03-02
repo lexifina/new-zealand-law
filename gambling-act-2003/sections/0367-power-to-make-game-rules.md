@@ -2,9 +2,9 @@
 
 - **(1)** The Secretary may make rules and amend or revoke rules made—
 
-  - **(a)** for playing or participating in particular games, categories, classes, or forms of gambling; and
+  - **(a)** for playing or participating in particular games or classes of games, or categories, classes, or forms of gambling; and
 
-  - **(b)** for the systems, processes, information, and documentation to be associated with particular games, categories, classes, or forms of gambling.
+  - **(b)** for the systems, processes, information, and documentation associated with particular games or classes of games, or categories, classes, or forms of gambling.
 
 - **(2)** The Secretary must publish a notice in the *Gazette* containing the following information, as soon as reasonably practicable after making, amending, or revoking game rules under subsection (1):
 
@@ -26,6 +26,5 @@
 
 ## History
 
-- Section 367(1)(a): amended, on 15 December 2005, by section 11 of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
-- Section 367(1)(b): amended, on 15 December 2005, by section 11 of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 367(1): replaced, on 3 March 2015, by section 120 of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 367(7): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

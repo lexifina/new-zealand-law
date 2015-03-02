@@ -10,7 +10,7 @@
 
     - **(ii)** operating the number of machines specified in any class 4 venue licences held immediately before making an application to the Minister under subsection (2); and
 
-  - **(c)** can each demonstrate that they intend to merge into a single club operating at a single class 4 venue to which section 92 applies; and
+  - **(c)** can each demonstrate that they intend to merge into a single club operating at a single class 4 venue; and
 
   - **(d)** can demonstrate to the Minister’s satisfaction that the proposed class 4 venue is not a commercial premises; and
 
@@ -20,11 +20,7 @@
 
 - **(2)** The corporate societies may apply jointly to the Minister for approval to operate up to the number of gaming machines consented to by the territorial authority at the proposed venue.
 
-- **(3)** The Minister may approve an application under subsection (2) as the Minister thinks fit, but may not consider an application before the earlier of the following dates:
-
-  - **(a)** when an electronic monitoring system approved by the Secretary is operating at the proposed venue:
-
-  - **(b)** 1 January 2005.
+- **(3)** The Minister may approve an application under subsection (2) as the Minister sees fit.
 
 - **(4)** The Minister’s approval must specify the number of gaming machines that may be operated, but the number—
 
@@ -44,8 +40,15 @@
 
 - **(6)** On issue of the class 4 venue licence,—
 
-  - **(a)** the Secretary must cancel the previous class 4 venue licences held by the corporate societies, and there is no right of appeal against that cancellation; and
+  - **(a)** the Secretary must cancel any previous class 4 venue licences held by the corporate societies, and there is no right of appeal against that cancellation; and
 
-  - **(b)** the Secretary must not consider an application for a class 4 venue licence for any of the venues for which the corporate societies held class 4 venue licences within 6 months after the cancellation.
+  - **(b)** a corporate society may not, within 6 months after the cancellation, submit an application for a class 4 venue licence in relation to any of the class 4 venues referred to in paragraph (a).
 
-- **(7)** The limits in subsection (4) may be reduced by regulations made under section 314(1)(a).
+- **(7)** The limits in subsection (4) may be reduced by regulations made under section 314(1)﻿(a).
+
+## History
+
+- Section 95(1)﻿(c): amended, on 3 March 2015, by section 54(1) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 95(3): replaced, on 3 March 2015, by section 54(2) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 95(6)﻿(a): amended, on 3 March 2015, by section 54(3)﻿(a) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 95(6)﻿(b): replaced, on 3 March 2015, by section 54(3)﻿(b) of the Gambling Amendment Act 2015 (2015 No 3).

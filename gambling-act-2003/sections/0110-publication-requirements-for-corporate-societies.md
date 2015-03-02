@@ -1,6 +1,6 @@
 # Section 110: Publication requirements for corporate societies
 
-- **(1)** This section applies to a corporate society that conducts class 4 gambling mainly to distribute net proceeds to the community.
+- **(1)** This section applies to a corporate society that mainly or wholly distributes net proceeds to the community.
 
 - **(2)** A corporate society must publish, at intervals of not more than 3 months, the availability of net proceeds for authorised purposes.
 
@@ -10,7 +10,7 @@
 
   - **(b)** the names of the persons who hold office in the corporate society and a brief summary of their background; and
 
-  - **(c)** the process that the corporate society follows for dealing with complaints regarding distribution of proceeds.
+  - **(c)** the process that the corporate society follows for dealing with complaints regarding distribution of net proceeds.
 
 - **(4)** A corporate society must publish at least annually, or more frequently if specified in regulations made under section 114,—
 
@@ -30,4 +30,6 @@
 
 ## History
 
+- Section 110(1): amended, on 3 March 2015, by section 66(1) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 110(3)﻿(c): amended, on 3 March 2015, by section 66(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 110(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

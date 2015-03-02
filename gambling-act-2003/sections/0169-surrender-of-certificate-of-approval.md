@@ -6,7 +6,7 @@
 
   - **(b)** may surrender the certificate of approval to the Secretary by notice accompanied by the certificate of approval.
 
-- **(2)** A person who fails to comply with subsection (1)(a) commits an offence and is liable on conviction to a fine not exceeding $500.
+- **(2)** A person who fails to comply with subsection (1)﻿(a) commits an offence and is liable on conviction to a fine not exceeding $500.
 
 ## History
 

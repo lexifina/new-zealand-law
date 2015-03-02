@@ -6,11 +6,11 @@
 
   - **(b)** contact details for the holder of the class 4 venue licence:
 
-  - **(c)** if the net proceeds from gambling at the class 4 venue are distributed to the community,—
+  - **(c)** if the net proceeds from gambling at the class 4 venue are mainly or wholly distributed to the community,—
 
     - **(i)** details of how and where to apply for a grant of net proceeds; and
 
-    - **(ii)** details of where to complain if an application for a grant of net proceeds is unsuccessful; and
+    - **(ii)** the corporate society’s contact details for submitting complaints regarding the distribution of net proceeds; and
 
     - **(iii)** a statement that the law does not permit venue personnel to be involved in decisions about, or to manage or provide applications for, grants to the community:
 
@@ -28,4 +28,6 @@
 
 ## History
 
+- Section 82(1)﻿(c): amended, on 3 March 2015, by section 47(a) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 82(1)﻿(c)﻿(ii): replaced, on 3 March 2015, by section 47(b) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 82(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
