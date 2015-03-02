@@ -32,7 +32,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(a)** all amounts paid by the casino in the return period to redeem chips; and
 
-- **(b)** all amounts in money, or in money's worth other than chips, paid or returned by the casino during the return period as winnings in respect of authorised games conducted or played in the casino
+- **(b)** all amounts in money, or in money's worth other than chips, paid or returned by the casino during the return period as winnings in respect of casino gambling conducted or played in the casino
 
 **play**, in relation to casino gambling, includes participate in or commence that gambling
 
@@ -44,7 +44,7 @@ In this Part, unless the context otherwise requires,—
 - Section 12M *authorised game*: repealed, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 12M *casino*: amended, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 12M *casino gambling*: inserted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 12M*casino losses*: amended, on 14 December 1992, by section 4(1)(b) of the Gaming Duties Amendment Act 1992 (1992 No 119).
+- Section 12M *casino losses*: amended, on 14 December 1992, by section 4(1)(b) of the Gaming Duties Amendment Act 1992 (1992 No 119).
 - Section 12M *casino operator*: replaced, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 12M *casino win*: replaced, on 14 December 1992, by section 4(2) of the Gaming Duties Amendment Act 1992 (1992 No 119).
 - Section 12M *chips*: amended, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
@@ -54,6 +54,7 @@ In this Part, unless the context otherwise requires,—
 - Section 12M *gaming income* paragraph (b): amended, on 14 December 1992, by section 4(3)(a) of the Gaming Duties Amendment Act 1992 (1992 No 119).
 - Section 12M *gaming wins*: amended, on 14 December 1992, by section 4(3)(b) of the Gaming Duties Amendment Act 1992 (1992 No 119).
 - Section 12M *gaming wins* paragraph (a): amended, on 14 December 1992, by section 4(3)(b) of the Gaming Duties Amendment Act 1992 (1992 No 119).
+- Section 12M *gaming wins* paragraph (b): amended, on 3 March 2015, by section 129(5) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 12M *gaming wins* paragraph (b): amended, on 14 December 1992, by section 4(3)(b) of the Gaming Duties Amendment Act 1992 (1992 No 119).
 - Section 12M *play*: replaced, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 12M *return period*: amended, on 14 December 1992, by section 4(3)(c) of the Gaming Duties Amendment Act 1992 (1992 No 119).
