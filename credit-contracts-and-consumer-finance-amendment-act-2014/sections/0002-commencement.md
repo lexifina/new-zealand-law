@@ -11,3 +11,7 @@
 - **(5)** To the extent that it is not previously brought into force under subsection (1), (2), (3), or (4), the rest of this Act comes into force on the day that is 12 months after the date on which this Act receives the Royal assent.
 
 - **(6)** In this section, **provision** includes any item, or any part of an item, in any of the schedules.
+
+## History
+
+- Section 2(4): section 82 brought into force, but only for the purpose of the item in Schedule 3 relating to the Private Security Personnel and Private Investigators Act 2010, on 6 March 2015, by the Credit Contracts and Consumer Finance Amendment Act 2014 Commencement Order 2015 (LI 2015/26).
