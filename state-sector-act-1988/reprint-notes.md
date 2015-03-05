@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014
 
+Employment Relations Amendment Act 2014 (2014 No 61): section 78
+
 State Sector Amendment Act (No 2) 2013
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150

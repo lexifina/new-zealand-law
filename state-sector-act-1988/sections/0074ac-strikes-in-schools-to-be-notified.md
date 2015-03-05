@@ -8,7 +8,11 @@
 
   - **(b)** the school or schools that will be affected by the proposed strike; and
 
-  - **(c)** the period of the proposed strike, which is to be specified by giving the date on which the proposed strike is to commence and the date on which the proposed strike is to end.
+  - **(c)** the period of the proposed strike, which is to be specified by giving—
+
+    - **(i)** the date and time on which the proposed strike is to commence; and
+
+    - **(ii)** the date and time on which, or an event on the occurrence of which, the proposed strike is to end.
 
 - **(3)** The notice must be signed by a representative of the employees' union.
 
@@ -20,8 +24,12 @@
 
   - **(c)** the employee's name has not been notified to the Commissioner in a current notice given under section 74AD.
 
+- **(4A)** A notice required under subsection (1) may be withdrawn at any time by a representative of the employees' union giving written or electronic notice of the withdrawal to the Commissioner and each Board of Trustees.
+
 - **(5)** The provisions of this section are in addition to, and not in derogation of, the provisions of the Employment Relations Act 2000.
 
 ## History
 
 - Section 74AC: inserted, on 6 April 2004, by section 4 of the State Sector Amendment Act 2004 (2004 No 15).
+- Section 74AC(2)(c): replaced, on 6 March 2015, by section 78 of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 74AC(4A): inserted, on 6 March 2015, by section 78 of the Employment Relations Amendment Act 2014 (2014 No 61).
