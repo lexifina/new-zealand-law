@@ -4,7 +4,7 @@
 
 - **(2)** The Licensing Authority may issue a temporary certificate of approval at any time after receiving a correct application for a certificate of approval under section 46 if,—
 
-  - **(a)** in the case of an applicant applying for a certificate as a responsible employee of a class in section 13, 14, 17, 18, or 19, the applicant is of or over the age of 18 years; and
+  - **(a)** in the case of an applicant applying for a certificate as a responsible employee of a class in section 13, 14, 16A, 17, 18, or 19, the applicant is of or over the age of 18 years; and
 
   - **(b)** the prescribed fee (if any) is paid; and
 
@@ -23,3 +23,7 @@
 - **(4)** A temporary certificate of approval issued under subsection (2) gives the holder all the rights and duties of a certificate of approval issued under section 54 to be a responsible employee of the class or classes to which the application relates.
 
 - **(5)** A temporary certificate of approval is in force for a period of 3 months after the date of its issue, or until a certificate of approval is issued to the applicant under section 54, whichever comes first.
+
+## History
+
+- Section 60(2)(a): amended, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).

@@ -10,7 +10,11 @@ In this Act, unless the context otherwise requires,—
 
 **confidential document destruction agent employee** has the meaning given to it in section 16
 
+**consumer goods** has the same meaning as in section 5 of the Credit Contracts and Consumer Finance Act 2003
+
 **credit bureau** means a person, or an association of persons whether incorporated or unincorporated, who, in consideration of the payment of a subscription, fee, or levy, supplies to a subscriber to the service provided by that person or association, or to a member of that association, but to no other person, information relating to the financial position of a person
+
+**creditor** has the same meaning as in section 5 of the Credit Contracts and Consumer Finance Act 2003, and includes a creditor referred to in section 83B(2)(b) of that Act
 
 **crowd controller** has the meaning given to it in section 11
 
@@ -72,6 +76,10 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a newspaper within the meaning of section 2 of the Films, Videos, and Publications Classification Act 1993
 
+**repossession agent** has the meaning given to it in section 8A
+
+**repossession employee** has the meaning given to it in section 16A
+
 **responsible department** means the department of State that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
 **responsible employee** means any or all of the classes of employee defined in sections 13 to 19
@@ -85,3 +93,10 @@ In this Act, unless the context otherwise requires,—
 **security technician** has the meaning given to it in section 6
 
 **security technician employee** has the meaning given to it in section 14.
+
+## History
+
+- Section 4 *consumer goods*: inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 4 *creditor*: inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 4 *repossession agent*: inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 4 *repossession employee*: inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).

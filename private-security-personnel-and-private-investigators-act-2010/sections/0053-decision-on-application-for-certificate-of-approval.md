@@ -2,7 +2,7 @@
 
 - **(1)** The Licensing Authority may grant an application only if—
 
-  - **(a)** in the case of an applicant applying for a certificate as a responsible employee of a class in section 13, 14, 17, 18, or 19, the applicant is of or over the age of 18 years; and
+  - **(a)** in the case of an applicant applying for a certificate as a responsible employee of a class in section 13, 14, 16A, 17, 18, or 19, the applicant is of or over the age of 18 years; and
 
   - **(b)** the requirements of section 46 are satisfied.
 
@@ -23,3 +23,7 @@
 - **(7)** The Licensing Authority may impose conditions on the performance by the certificate holder of duties as a responsible employee of any particular class in respect of which the certificate is issued.
 
 - **(8)** The Licensing Authority must give written notice to the applicant and the Police (if an objection was filed) when it grants or refuses to grant an application, and give reasons for the grant or refusal of the application.
+
+## History
+
+- Section 53(1)(a): amended, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).

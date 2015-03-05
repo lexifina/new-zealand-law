@@ -36,4 +36,8 @@
 
     - **(vii)** in the course of and for the purposes of the business of a bank, or of a credit bureau, or of a debt collecting agency; or
 
-  - **(b)** he or she is a security technician, security consultant, confidential document destruction agent, property guard, personal guard, or crowd controller.
+  - **(b)** he or she is a security technician, security consultant, confidential document destruction agent, repossession agent, property guard, personal guard, or crowd controller.
+
+## History
+
+- Section 5(4)(b): amended, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).

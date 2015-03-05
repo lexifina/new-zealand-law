@@ -10,6 +10,8 @@
 
   - **(d)** a confidential document destruction agent employee:
 
+  - **(da)** a repossession employee:
+
   - **(e)** a property guard employee:
 
   - **(f)** a personal guard employee:
@@ -26,4 +28,5 @@
 
 ## History
 
+- Section 44(1)(da): inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 44(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

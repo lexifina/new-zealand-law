@@ -26,7 +26,7 @@
 
   - **(j)** prescribing requirements and other matters relating to the making of emergency appointments under section 61:
 
-  - **(k)** requiring records or other documents to be kept by any class or classes of licensees, certificate holders, or persons other than licensees who employ or engage crowd controller employees under the Act:
+  - **(k)** requiring records or other documents to be kept by any class or classes of licensees, certificate holders, or persons other than licensees who employ or engage repossession employees or crowd controller employees under the Act:
 
   - **(l)** prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section or section 115, and prescribing the amount of any fine that may be imposed in respect of such offence, being an amount not exceeding $2,000 and, where the offence is a continuing one, a further amount not exceeding $20 for every day during which the offence has continued:
 
@@ -43,3 +43,7 @@
   - **(b)** exempt certain persons or classes of persons from all or part of the prescribed requirements:
 
   - **(c)** without limiting paragraph (b), provide that a standard or other measure of competency, knowledge, and skills met within a certain period before a specified date be accepted as meeting the requirements prescribed under subsection (1)(h)(ii).
+
+## History
+
+- Section 114(1)(k): amended, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).

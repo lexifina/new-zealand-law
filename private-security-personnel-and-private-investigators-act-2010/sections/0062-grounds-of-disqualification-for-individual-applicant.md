@@ -20,6 +20,8 @@ The grounds of disqualification for an individual applicant for a licence, or an
 
   - **(iii)** offence under section 10, 11, 12A, 13, 16, 19, 21, 24, 47F, or 47J of the Fair Trading Act 1986; or
 
+  - **(iiia)** offence under section 103(1) of the Credit Contracts and Consumer Finance Act 2003 that involves a breach of any provision of Part 3A of that Act; or
+
   - **(iv)** offence under section 8 or 25 of the Harassment Act 1997; or
 
   - **(v)** offence against section 6 of the Misuse of Drugs Act 1975 in relation to a Class A controlled drug, a Class B controlled drug, or a Class C controlled drug, in relation to which the amount, level, or quantity at and over which the drug is presumed to be for supply is specified in Schedule 5 of that Act; or
@@ -41,3 +43,4 @@ The grounds of disqualification for an individual applicant for a licence, or an
 ## History
 
 - Section 62(f)(iii): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 62(f)(iiia): inserted, on 6 March 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
