@@ -1,6 +1,6 @@
 # Section 17A: Obligation to consult before making determinations about Parliamentary salaries and allowances
 
-Before making a determination under section 12(1)(a)(i), the Authority must—
+Before making a determination under section 12(1)﻿(a)﻿(i), the Authority must—
 
 - **(a)** consult the Speaker of the House of Representatives and the Minister who is, with the authority of the Prime Minister, for the time being responsible for Ministerial Services about the services for which they have jurisdiction, including, for the purposes of section 16(2) of the Members of Parliament (Remuneration and Services) Act 2013, about—
 
@@ -12,7 +12,7 @@ Before making a determination under section 12(1)(a)(i), the Authority must—
 
   - **(i)** about the taxation consequences of the Authority's proposed determination; and
 
-  - **(ii)** as required under section 16(2)(a) of the Members of Parliament (Remuneration and Services Act 2013).
+  - **(ii)** as required under section 16(2)﻿(a) of the Members of Parliament (Remuneration and Services Act 2013).
 
 ## History
 

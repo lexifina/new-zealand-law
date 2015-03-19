@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 33(2)(b): amended, on 1 April 2003, pursuant to section 3(3) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 33(2)﻿(b): amended, on 1 April 2003, pursuant to section 3(3) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

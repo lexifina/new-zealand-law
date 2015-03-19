@@ -1,6 +1,6 @@
 # Section 12A: Remuneration
 
-- **(1)** Notwithstanding anything in this Act, where the Authority has jurisdiction to determine the salary of any persons or group of persons pursuant to any subparagraph of section 12(1)(a) (other than subparagraph (i)), the Authority may, in relation to any such person or to any member of that group of persons,—
+- **(1)** Notwithstanding anything in this Act, where the Authority has jurisdiction to determine the salary of any persons or group of persons pursuant to any subparagraph of section 12(1)﻿(a) (other than subparagraph (i)), the Authority may, in relation to any such person or to any member of that group of persons,—
 
   - **(a)** determine at any time that no remuneration may be paid to him in addition to that salary:
 

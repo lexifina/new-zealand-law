@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5):
+Part 1
+
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): sections 60–63
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
@@ -79,7 +82,7 @@ Disputes Tribunals Amendment Act 1998 (1998 No 84): section 10
 
 District Courts Amendment Act 1998 (1998 No 76): section 7
 
-Resource Management Amendment Act 1996 (1996 No 160): section 6(2)(b)
+Resource Management Amendment Act 1996 (1996 No 160): section 6(2)﻿(b)
 
 Government Superannuation Fund Amendment Act 1995 (1995 No 28): section 32
 

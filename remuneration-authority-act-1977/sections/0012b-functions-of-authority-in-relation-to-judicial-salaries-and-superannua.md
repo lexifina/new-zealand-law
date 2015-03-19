@@ -24,19 +24,19 @@
 
   - **(b)** the superannuation rights and obligations of those judicial officers specified in subsection (1) who are not contributors under Part 4 or Part 5 or Part 5A of the Government Superannuation Fund Act 1956.
 
-- **(3)** The Authority shall, in making a determination under subsection (2)(b), determine—
+- **(3)** The Authority shall, in making a determination under subsection (2)﻿(b), determine—
 
   - **(a)** the maximum amount that in any year may be paid by way of superannuation subsidy in respect of any judicial officer who chooses to contribute to any retirement scheme; and
 
   - **(b)** the contribution that the judicial officer must make to that retirement scheme in order to be entitled to any of the subsidy referred to in paragraph (a), expressed as a ratio of the subsidy to the officer's contribution.
 
-- **(4)** Any maximum amount determined under subsection (3)(a) may be expressed as either a specified monetary amount or a percentage of salary, either of which may vary according to any category of judicial officer.
+- **(4)** Any maximum amount determined under subsection (3)﻿(a) may be expressed as either a specified monetary amount or a percentage of salary, either of which may vary according to any category of judicial officer.
 
 - **(5)** Nothing shall prevent the holder of any one particular judicial office from being treated as a category of judicial officer for the purposes of subsection (4) if the Authority considers it to be appropriate.
 
 - **(6)** Any reference in this section to **judicial officer** includes any person appointed to the office of Solicitor-General.
 
-- **(7)** For the avoidance of doubt, it is hereby declared that the Crown's liability to any retirement scheme to which a judicial officer referred to in subsection (2)(b) chooses to contribute shall be limited to payment of such subsidy as may be determined pursuant to subsection (3).
+- **(7)** For the avoidance of doubt, it is hereby declared that the Crown's liability to any retirement scheme to which a judicial officer referred to in subsection (2)﻿(b) chooses to contribute shall be limited to payment of such subsidy as may be determined pursuant to subsection (3).
 
 - **(8)**
 
@@ -47,17 +47,17 @@
 - Section 12B: replaced, on 1 July 1992, by section 3(1) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
 - Section 12B heading: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12B(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 12B(1)(a): replaced, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
-- Section 12B(1)(aa): inserted, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Section 12B(1)(b): amended, on 2 September 1996, pursuant to section 6(2)(b) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 12B(1)(ba): inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
-- Section 12B(1)(e): replaced, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
-- Section 12B(1)(f): inserted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 12B(1)﻿(a): replaced, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
+- Section 12B(1)﻿(aa): inserted, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 12B(1)﻿(b): amended, on 2 September 1996, pursuant to section 6(2)﻿(b) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 12B(1)﻿(ba): inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 12B(1)﻿(e): replaced, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 12B(1)﻿(f): inserted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
 - Section 12B(2): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 12B(2)(b): replaced, on 1 October 1995, by section 32(2) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 12B(2)﻿(b): replaced, on 1 October 1995, by section 32(2) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 12B(3): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 12B(3)(a): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 12B(3)(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 12B(3)﻿(a): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 12B(3)﻿(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 12B(5): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12B(7): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 12B(8): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

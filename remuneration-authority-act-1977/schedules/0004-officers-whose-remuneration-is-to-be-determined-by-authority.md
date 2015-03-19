@@ -1,6 +1,6 @@
 # Schedule 4: Officers whose remuneration is to be determined by Authority
 
-*Made under s 12(1)(a)(v)*
+*Made under s 12(1)﻿(a)﻿(v)*
 
 The adjudicator of the Motor Vehicle Disputes Tribunal appointed under section 83 of the Motor Vehicle Sales Act 2003
 
@@ -130,9 +130,9 @@ The State Services Commissioner and other Commissioners of the State Services Co
 
 > Schedule 4: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
 
-> Schedule 4: amended, on 21 October 1994, by section 77(1)(a) of the Health and Disability Commissioner Act 1994 (1994 No 88).
+> Schedule 4: amended, on 21 October 1994, by section 77(1)﻿(a) of the Health and Disability Commissioner Act 1994 (1994 No 88).
 
-> Schedule 4: amended, on 21 October 1994, by section 77(1)(b) of the Health and Disability Commissioner Act 1994 (1994 No 88).
+> Schedule 4: amended, on 21 October 1994, by section 77(1)﻿(b) of the Health and Disability Commissioner Act 1994 (1994 No 88).
 
 > Schedule 4: amended, on 1 October 1994, by section 150(1) of the Films, Videos, and Publications Classification Act 1993 (1993 No 94).
 
@@ -142,9 +142,9 @@ The State Services Commissioner and other Commissioners of the State Services Co
 
 > Schedule 4: amended, on 1 July 1993, by section 129(1) of the Privacy Act 1993 (1993 No 28).
 
-> Schedule 4: amended, on 15 May 1991, by section 160(2)(a) of the Employment Contracts Act 1991 (1991 No 22).
+> Schedule 4: amended, on 15 May 1991, by section 160(2)﻿(a) of the Employment Contracts Act 1991 (1991 No 22).
 
-> Schedule 4: amended, on 15 May 1991, by section 160(2)(b) of the Employment Contracts Act 1991 (1991 No 22).
+> Schedule 4: amended, on 15 May 1991, by section 160(2)﻿(b) of the Employment Contracts Act 1991 (1991 No 22).
 
 > Schedule 4: amended, on 1 January 1991, by section 64 of the Fire Service Amendment Act 1990 (1990 No 136).
 

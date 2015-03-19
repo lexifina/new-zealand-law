@@ -1,6 +1,6 @@
 # Section 24: Remuneration of existing holder not to be reduced
 
-- **(1)** Where any position is subject to the determination of the Authority under section 12(1)(a) or section 12B and the remuneration for that position is determined by the Authority at a rate that is lower than that being lawfully received by the holder of that position, his remuneration shall not be reduced as a result of that determination.
+- **(1)** Where any position is subject to the determination of the Authority under section 12(1)﻿(a) or section 12B and the remuneration for that position is determined by the Authority at a rate that is lower than that being lawfully received by the holder of that position, his remuneration shall not be reduced as a result of that determination.
 
 - **(2)** This principle does not apply to any change in remuneration arising from the Remuneration Authority (Members of Parliament) Amendment Act 2002 or section 16 or 17 of the Members of Parliament (Remuneration and Services) Act 2013.
 

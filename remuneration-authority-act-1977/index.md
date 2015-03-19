@@ -7,6 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
+- [Section 3A: Transitional, savings, and related provisions](sections/0003a-transitional-savings-and-related-provisions.md)
 - [Section 4: Establishment of Remuneration Authority](sections/0004-establishment-of-remuneration-authority.md)
 - [Section 5: Membership of Authority](sections/0005-membership-of-authority.md)
 - [Section 6: Term of office](sections/0006-term-of-office.md)
@@ -28,6 +29,7 @@
 - [Section 17A: Obligation to consult before making determinations about Parliamentary salaries and allowances](sections/0017a-obligation-to-consult-before-making-determinations-about-parliamentary.md)
 - [Section 18: Criteria of Authority](sections/0018-criteria-of-authority.md)
 - [Section 18A: Countervailing economic conditions](sections/0018a-countervailing-economic-conditions.md)
+- [Section 18B: Fixing salaries of members of Parliament](sections/0018b-fixing-salaries-of-members-of-parliament.md)
 - [Section 19: Frequency of adjustments](sections/0019-frequency-of-adjustments.md)
 - [Section 20: Interim adjustments](sections/0020-interim-adjustments.md) *(repealed)*
 - [Section 21: Submissions to Authority](sections/0021-submissions-to-authority.md)
@@ -49,6 +51,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Corporations and bodies whose highest paid executive officers' remuneration is to be determined by Authority](schedules/0001-corporations-and-bodies-whose-highest-paid-executive-officers-remunera.md) *(repealed)*
 - [Schedule 2: University positions the remuneration for which is to be determined by Higher Salaries Commission](schedules/0002-university-positions-the-remuneration-for-which-is-to-be-determined-by.md) *(repealed)*
 - [Schedule 3: Local authorities whose chief executive officers' remuneration is to be determined by Higher Salaries Commission](schedules/0003-local-authorities-whose-chief-executive-officers-remuneration-is-to-be.md) *(repealed)*

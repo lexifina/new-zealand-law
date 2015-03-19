@@ -1,0 +1,5 @@
+# Clause 3: No acts or omissions unlawful
+
+- **(1)** No act done in accordance with the Parliamentary Salaries and Allowances Determination 2015 (the **determination**) is unlawful solely because of the revocation of clause 5 and Schedule 1 of the determination.
+
+- **(2)** No omission to act in accordance with any provision of the determination before the date of the revocation of clause 5 and Schedule 1 of the determination is unlawful.
