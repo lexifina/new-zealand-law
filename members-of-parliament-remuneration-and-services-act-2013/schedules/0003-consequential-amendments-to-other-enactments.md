@@ -6,15 +6,15 @@
 
 Paragraph (d)(i) of the definition of **public servant** in section 3(1): omit Civil List Act 1979 and substitute Members of Parliament (Remuneration and Services) Act 2013.
 
-### Finance Act 1988 (1988 No 107)
+### Finance Act 1988 (1988 No 107)
 
 Section 6: repeal.
 
-### Goods and Services Tax Act 1985 (1985 No 141)
+### Goods and Services Tax Act 1985 (1985 No 141)
 
 Section 6(3)(c)(i): omit Civil List Act 1979 and substitute Members of Parliament (Remuneration and Services) Act 2013.
 
-### Government Superannuation Fund Act 1956 (1956 No 47)
+### Government Superannuation Fund Act 1956 (1956 No 47)
 
 Definition of **member** in section 82(1): omit section 16 of the Civil List Act 1979 and substitute section 8 of the Members of Parliament (Remuneration and Services) Act 2013.
 
@@ -22,7 +22,7 @@ Definition of **ordinary member** in section 82(1): omit Civil List Act 1979 and
 
 Definition of **salary** in section 82(1): omit Civil List Act 1979 and substitute Members of Parliament (Remuneration and Services) Act 2013.
 
-### Income Tax Act 2007 (2007 No 97)
+### Income Tax Act 2007 (2007 No 97)
 
 Section CW 31: repeal and substitute:
 
@@ -36,7 +36,7 @@ An amount is exempt income of a person to the extent that it is income of the pe
 
   - **(ii)** provided to a member of Parliament (including in his or her capacity as a member of the Executive), a qualifying electoral candidate, or a family member of one of those persons:
 
-- **(b)** the travel entitlements of a former member of Parliament (including the travel entitlements that apply in respect of a former member's spouse or partner) and is paid under section 39 of the Members of Parliament (Remuneration and Services) Act 2013 after 30 June 2014:
+- **(b)** the travel entitlements of a former member of Parliament (including the travel entitlements that apply in respect of a former member's spouse or partner) and is paid under section 39 of the Members of Parliament (Remuneration and Services) Act 2013 after 30 June 2014:
 
 - **(c)** the travel entitlements of a former Prime Minister (including the travel entitlements that apply in respect of a former Prime Minister's spouse or partner) and is paid under section 44 of the Members of Parliament (Remuneration and Services) Act 2013:
 
@@ -76,10 +76,10 @@ Definition of **ordinary member** in clause 3: omit Civil List Act 1979 and subs
 
 Definition of **salary** in clause 3: omit Civil List Act 1979 and substitute Members of Parliament (Remuneration and Services) Act 2013.
 
-### Petroleum Demand Restraint Act 1981 (1981 No 12)
+### Petroleum Demand Restraint Act 1981 (1981 No 12)
 
 Section 14(6): omit and to sections 14 and 15 of the Civil List Act 1979.
 
-### Stamp and Cheque Duties Act 1971 (1971 No 51)
+### Stamp and Cheque Duties Act 1971 (1971 No 51)
 
 Item relating to Civil List Act 1950 in Schedule 1: omit.

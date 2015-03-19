@@ -16,14 +16,14 @@
 
 - **(6)** Despite section 32,—
 
-  - **(a)** the Remuneration Authority must, before 1 September 2014 or the end of the transitional period, whichever is the earlier, make a determination under section 17 that comes into force at the end of the transitional period; and
+  - **(a)** the Remuneration Authority must, before 1 September 2014 or the end of the transitional period, whichever is the earlier, make a determination under section 17 that comes into force at the end of the transitional period; and
 
   - **(b)** the Authority may make a determination amending any entitlement referred to in subsection (2) at any time before it makes a determination in accordance with paragraph (a); and
 
-  - **(c)** the Speaker must, before 1 September 2014 or before the end of the transitional period, whichever is the earlier, issue directions under section 23 and make a determination under section 34 that come into force at the end of the transitional period; and
+  - **(c)** the Speaker must, before 1 September 2014 or before the end of the transitional period, whichever is the earlier, issue directions under section 23 and make a determination under section 34 that come into force at the end of the transitional period; and
 
   - **(d)** the Speaker may issue directions amending any directions referred to in subsection (3), or make a determination amending any entitlement referred to in subsection (4), at any time before the Speaker issues directions or, as the case may be, makes a determination in accordance with paragraph (c); and
 
-  - **(e)** the Minister Responsible for Ministerial Services must, before 1 September 2014 or before the end of the transitional period, whichever is the earlier, make a determination under section 27 that comes into force at the end of the transitional period; and
+  - **(e)** the Minister Responsible for Ministerial Services must, before 1 September 2014 or before the end of the transitional period, whichever is the earlier, make a determination under section 27 that comes into force at the end of the transitional period; and
 
   - **(f)** the Minister Responsible for Ministerial Services may make a determination amending any entitlement referred to in subsection (5) at any time before the Minister makes a determination in accordance with paragraph (e).

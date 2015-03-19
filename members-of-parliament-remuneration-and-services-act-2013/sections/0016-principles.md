@@ -18,7 +18,7 @@
 
   - **(b)** that entitlements to services should be determined in a way that has regard to the particular requirements of any members of Parliament with physical or sensory impairments:
 
-  - **(c)** that, if services provided include an element of remuneration or result in any other private benefit, the value of that benefit should be taken into account by the Remuneration Authority in determining relevant salaries and allowances under Part 2:
+  - **(c)** that, if changes to services provided increase or decrease any element of remuneration or other private benefit, the value of that increase or decrease should be taken into account by the Remuneration Authority in determining salaries under Part 2:
 
   - **(d)** that entitlements to services should be—
 
@@ -36,6 +36,15 @@
 
     - **(ii)** assess the value of the benefit; and
 
-  - **(b)** the value must be taken into account by the Remuneration Authority in determining the salaries and allowances of the relevant members of Parliament or Ministers under section 8; and
+    - **(iii)** include in the determination or direction a statement of the value assessed under subparagraph (ii); and
 
-  - **(c)** the Remuneration Authority must include in its determination of the salaries and allowances under section 8 a statement that sets out how it has taken that value into account in determining the relevant salaries and allowances.
+  - **(b)** when fixing salaries for a relevant 12-month period (as that term is defined in section 18B(2) of the Remuneration Authority Act 1977), the Remuneration Authority must take into account only the value of any change in personal benefit or potential personal benefit that has arisen because of a change in entitlements compared with entitlements included in the previous determination or direction; and
+
+  - **(c)** the Remuneration Authority must include in its determination of the salaries and allowances under section 8 a statement that sets out how it has taken values assessed under this subsection into account in determining salaries.
+
+## History
+
+- Section 16(1)(c): replaced, on 20 March 2015, by section 11(1) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 16(2)(a)(iii): inserted, on 20 March 2015, by section 11(2) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 16(2)(b): replaced, on 20 March 2015, by section 11(3) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 16(2)(c): replaced, on 20 March 2015, by section 11(3) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
