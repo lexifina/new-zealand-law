@@ -26,8 +26,9 @@
 
   by the granting and lawful exercise of the rights and powers contained in the licence.
 
-- **(6)** This section applies only to reserves vested in an administering body under section 26.
+- **(6)**
 
 ## History
 
 - Section 48A: replaced, on 1 July 1996, by section 6(1) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 48A(6): repealed, on 26 March 2015, by section 5 of the Reserves Amendment Act 2015 (2015 No 32).
