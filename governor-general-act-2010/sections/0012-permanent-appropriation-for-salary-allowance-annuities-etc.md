@@ -2,7 +2,7 @@
 
 Expenses may be incurred, without further appropriation than this section, to meet—
 
-- **(a)** the salary under section 5:
+- **(a)** the salary under section 5 and compulsory remuneration-related payments:
 
 - **(b)** the allowance under section 6:
 
@@ -15,3 +15,7 @@ Expenses may be incurred, without further appropriation than this section, to me
 - **(f)** specified benefits and privileges under an agreement made under section 11(1):
 
 - **(g)** specified benefits and privileges under an agreement referred to in section 28(1)(d).
+
+## History
+
+- Section 12(a): amended, on 26 March 2015, by section 4 of the Governor-General Amendment Act 2015 (2015 No 14).
