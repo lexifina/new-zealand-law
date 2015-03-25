@@ -50,7 +50,7 @@
 - Section 79(3): amended, on 1 November 2009, by section 20(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 79(3)(b): amended, on 5 November 2011, by section 39(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79(4)(c)(i): substituted, on 5 November 2011, by section 39(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 79(4)(c)(ii): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 79(4)(c)(ii): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 79(4)(d): amended, on 1 November 2009, by section 20(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 79(4)(e): added, on 1 November 2009, by section 20(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 79(4)(e): amended, on 1 November 2009, by section 16 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

@@ -35,4 +35,4 @@
 - Section 121 heading: amended, on 10 May 2011, by section 70 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 121(1)(a)(i): substituted, on 1 November 2009, by section 23 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 121(1)(a)(ii): amended, on 1 October 2007, by section 68 of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 121(3): amended, on 1 December 2014, by section 14 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 121(3): amended, on 1 December 2014, by section 14 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).

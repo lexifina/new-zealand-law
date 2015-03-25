@@ -34,8 +34,8 @@
 
 ## History
 
-- Section 56(1A): inserted, on 1 December 2014, by section 5(1) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
-- Section 56(2A): inserted, on 1 December 2014, by section 5(2) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
-- Section 56(2B): inserted, on 1 December 2014, by section 5(2) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 56(1A): inserted, on 1 December 2014, by section 5(1) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 56(2A): inserted, on 1 December 2014, by section 5(2) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 56(2B): inserted, on 1 December 2014, by section 5(2) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 56(4): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 56(4A): inserted, on 16 January 2006, by section 31(3) of the Land Transport Amendment Act 2005 (2005 No 77).

@@ -25,11 +25,11 @@
 ## History
 
 - Section 57AA: inserted, on 10 September 2012, by section 26 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 57AA(1): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 57AA(1): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 57AA(1): amended, on 1 July 2013, pursuant to section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 57AA(2): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 57AA(2): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 57AA(2): amended, on 1 July 2013, pursuant to section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 57AA(4): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 57AA(4): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 57AA(4): amended, on 1 July 2013, pursuant to section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 57AA(5): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 57AA(5): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 57AA(5): amended, on 1 July 2013, pursuant to section 413 of the Criminal Procedure Act 2011 (2011 No 81).

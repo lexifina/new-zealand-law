@@ -30,10 +30,14 @@
 
   - **(b)** include the same particulars, or substantially the same particulars, as the infringement notice; and
 
-  - **(c)** in the case of an offence to which demerit points apply, include a statement that demerit points apply to the alleged offence.
+  - **(c)** in the case of an offence to which demerit points apply, include a statement that demerit points apply to the alleged offence; and
+
+  - **(d)** in the case of an alleged infringement offence that is a stationary vehicle offence, include a summary of the provisions of section 133A.
 
 - **(3)** Different forms of infringement notices and reminder notices may be prescribed for different kinds of infringement offences.
 
 ## History
 
 - Section 140: replaced, on 1 August 2012, by section 16 of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 140(2)(c): amended, on 26 March 2015, by section 7(1) of the Land Transport Amendment Act 2015 (2015 No 17).
+- Section 140(2)(d): inserted, on 26 March 2015, by section 7(2) of the Land Transport Amendment Act 2015 (2015 No 17).

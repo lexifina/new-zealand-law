@@ -45,5 +45,5 @@
 - Section 60(1)(d): added, on 1 November 2009, by section 10(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 60(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 60(3A): inserted, on 16 January 2006, by section 33(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 60(3B): inserted, on 1 December 2014, by section 6 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
-- Section 60(3C): inserted, on 1 December 2014, by section 6 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 60(3B): inserted, on 1 December 2014, by section 6 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 60(3C): inserted, on 1 December 2014, by section 6 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).

@@ -18,7 +18,7 @@ In this section and in sections 91C to 91H, unless the context otherwise require
 
 **traffic offence** means—
 
-- **(a)** any offence against this Act, the Transport Act 1962, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Road User Charges Act 2012, or the Land Transport Management Act 2003, or against any regulation, rule, or bylaw made under any of those Acts:
+- **(a)** any offence against this Act, the Transport Act 1962, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Road User Charges Act 1977, the Road User Charges Act 2012, or the Land Transport Management Act 2003, or against any regulation, rule, or bylaw made under any of those Acts:
 
 - **(b)** any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of motor vehicles or parking places or transport stations
 
@@ -27,3 +27,4 @@ In this section and in sections 91C to 91H, unless the context otherwise require
 ## History
 
 - Section 91A: inserted, on 1 November 2013, by section 7 of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 91A *traffic offence* paragraph (a): amended, on 26 March 2015, by section 6 of the Land Transport Amendment Act 2015 (2015 No 17).

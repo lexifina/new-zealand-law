@@ -19,7 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Land Transport Amendment Act (No 2) 2014
+Land Transport Amendment Act 2015
+
+Land Transport Amendment Act (No 2) 2014
 
 Land Transport Amendment Act 2014
 

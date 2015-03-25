@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 70A: replaced, on 1 December 2014, by section 10 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 70A: replaced, on 1 December 2014, by section 10 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).

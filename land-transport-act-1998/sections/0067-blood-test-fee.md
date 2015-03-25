@@ -38,9 +38,9 @@
 
 ## History
 
-- Section 67(1): replaced, on 1 December 2014, by section 8 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
-- Section 67(1A): inserted, on 1 December 2014, by section 8 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
-- Section 67(1B): inserted, on 1 December 2014, by section 8 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
-- Section 67(1C): inserted, on 1 December 2014, by section 8 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 67(1): replaced, on 1 December 2014, by section 8 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 67(1A): inserted, on 1 December 2014, by section 8 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 67(1B): inserted, on 1 December 2014, by section 8 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 67(1C): inserted, on 1 December 2014, by section 8 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 67(2): substituted, on 1 November 2009, by section 14(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 67(3): added, on 1 November 2009, by section 14(4) of the Land Transport Amendment Act 2009 (2009 No 17).

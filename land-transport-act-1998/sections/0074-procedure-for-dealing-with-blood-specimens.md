@@ -42,7 +42,7 @@
 
   - **(b)** state the full name and address and the occupation of the person and the date of the alleged offence; and
 
-  - **(c)** identify the private analyst to whom the part of the blood specimen is to be sent and the address of the private analyst.
+  - **(c)** identify the private analyst to whom the blood specimen is to be sent and the address of the private analyst.
 
 - **(8)** A blood specimen sent to an approved laboratory under subsection (3) or subsection (4) may be destroyed at any time later than 1 year after the date the specimen was so sent.
 
@@ -59,6 +59,7 @@
 - Section 74(5)(b)(ii): substituted, on 5 November 2011, by section 35(7) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(6): amended, on 5 November 2011, by section 35(8) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(7)(a)(ii): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 74(7)(a)(iia): inserted, on 1 December 2014, by section 12 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
-- Section 74(7)(a)(iii): replaced, on 1 December 2014, by section 12 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 74(7)(a)(iia): inserted, on 1 December 2014, by section 12 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 74(7)(a)(iii): replaced, on 1 December 2014, by section 12 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 74(7)(c): amended, on 26 March 2015, by section 4 of the Land Transport Amendment Act 2015 (2015 No 17).
 - Section 74(8): amended, on 5 November 2011, by section 35(9) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

@@ -58,6 +58,6 @@
 - Section 69(1)(a): substituted, on 7 August 2011, by section 32(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 69(1)(aa): inserted, on 7 August 2011, by section 32(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 69(1)(ab): inserted, on 7 August 2011, by section 32(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 69(1)(ab): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 69(1)(ab): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 69(1)(b): repealed, on 7 August 2011, by section 32(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 69(4A): inserted, on 1 December 2014, by section 9 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 69(4A): inserted, on 1 December 2014, by section 9 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).

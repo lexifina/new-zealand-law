@@ -1,7 +1,15 @@
 # Section 79V: Search warrants in relation to offences against section 79T or 79U
 
-Even though offences under section 79T or 79U are not punishable by imprisonment, a court may issue a search warrant under section 198 of the Summary Proceedings Act 1957 in relation to an incident giving rise to an offence under section 79T or 79U if a constable believes on reasonable grounds that a person has committed an offence against section 79T or 79U.
+- **(1)** An issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) may issue a search warrant in relation to a place, vehicle, or other thing if, on application made by a constable in the manner provided in subpart 3 of Part 4 of that Act, he or she is satisfied that there are reasonable grounds—
+
+  - **(a)** to suspect that an offence has been, is being, or will be committed against section 79T or 79U; and
+
+  - **(b)** to believe that the search will find evidential material in respect of the offence in the place, vehicle, or other thing.
+
+- **(2)** The provisions of Part 4 of the Search and Surveillance Act 2012 apply.
+
+- **(3)** Despite subsection (2), sections 118 and 119 of the Search and Surveillance Act 2012 apply only in respect of a constable.
 
 ## History
 
-- Section 79V: inserted, on 10 May 2011, by section 46 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79V: replaced, on 26 March 2015, by section 5 of the Land Transport Amendment Act 2015 (2015 No 17).
