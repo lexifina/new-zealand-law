@@ -1,6 +1,6 @@
 # Section 5: Minister may prescribe rates of research levy
 
-- **(1)** Subject to this Act, the Minister may from time to time, on the recommendation of the Association, and after consultation with the New Zealand Manufacturing Engineer's Federation (Incorporated), prescribe, by notice in the *Gazette*, rates of research levy payable on any levied items.
+- **(1)** Subject to this Act, the Minister may from time to time, on the recommendation of the Association, and after consultation with The New Zealand Manufacturers and Exporters Association Incorporated, prescribe, by notice in the *Gazette*, rates of research levy payable on any levied items.
 
 - **(2)** The prescribed rates shall not,—
 
@@ -14,6 +14,7 @@
 
 ## History
 
+- Section 5(1): amended, on 26 March 2015, by section 4 of the Heavy Engineering Research Levy Amendment Act 2015 (2015 No 15).
 - Section 5(2): substituted, on 6 November 1986, by section 4 of the Heavy Engineering Research Levy Amendment Act 1986 (1986 No 89).
 - Section 5(2)(a): amended, on 12 December 2012, by section 4(1) of the Heavy Engineering Research Levy Amendment Act 2012 (2012 No 104).
 - Section 5(2)(b): amended, on 12 December 2012, by section 4(2) of the Heavy Engineering Research Levy Amendment Act 2012 (2012 No 104).

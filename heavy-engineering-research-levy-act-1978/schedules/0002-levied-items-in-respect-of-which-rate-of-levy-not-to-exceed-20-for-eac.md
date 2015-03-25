@@ -1,4 +1,4 @@
-# Schedule 2: Levied items in respect of which rate of levy not to exceed $5 for each tonne
+# Schedule 2: Levied items in respect of which rate of levy not to exceed $20 for each tonne
 
 *Made under s 4*
 
@@ -250,3 +250,4 @@
 ## History
 
 - Schedule 2: substituted, on 2 September 1996, by section 4(1) of the Heavy Engineering Research Levy Amendment Act 1996 (1996 No 128).
+- Schedule 2 heading: amended, on 26 March 2015, by section 5 of the Heavy Engineering Research Levy Amendment Act 2015 (2015 No 15).

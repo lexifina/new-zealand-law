@@ -1,4 +1,4 @@
-# Schedule 3: Levied items in respect of which rate of levy not to exceed 5 cents for each kilogram
+# Schedule 3: Levied items in respect of which rate of levy not to exceed 10 cents for each kilogram
 
 *Made under s 4*
 
@@ -143,3 +143,4 @@
 ## History
 
 - Schedule 3: substituted, on 2 September 1996, by section 5(1) of the Heavy Engineering Research Levy Amendment Act 1996 (1996 No 128).
+- Schedule 3 heading: amended, on 26 March 2015, by section 6 of the Heavy Engineering Research Levy Amendment Act 2015 (2015 No 15).

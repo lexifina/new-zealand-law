@@ -39,5 +39,5 @@
 ### Schedules
 
 - [Schedule 1: Typical items produced by the heavy engineering industry](schedules/0001-typical-items-produced-by-the-heavy-engineering-industry.md)
-- [Schedule 2: Levied items in respect of which rate of levy not to exceed $5 for each tonne](schedules/0002-levied-items-in-respect-of-which-rate-of-levy-not-to-exceed-5-for-each.md)
-- [Schedule 3: Levied items in respect of which rate of levy not to exceed 5 cents for each kilogram](schedules/0003-levied-items-in-respect-of-which-rate-of-levy-not-to-exceed-5-cents-fo.md)
+- [Schedule 2: Levied items in respect of which rate of levy not to exceed $20 for each tonne](schedules/0002-levied-items-in-respect-of-which-rate-of-levy-not-to-exceed-20-for-eac.md)
+- [Schedule 3: Levied items in respect of which rate of levy not to exceed 10 cents for each kilogram](schedules/0003-levied-items-in-respect-of-which-rate-of-levy-not-to-exceed-10-cents-f.md)
