@@ -20,5 +20,5 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ## History
 
-- Section 54(ea): inserted, on 14 May 1998, by section 13 of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
-- Section 54(f): substituted, on 12 August 1991, by section 12 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 54(ea): inserted, on 14 May 1998, by section 13 of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 54(f): substituted, on 12 August 1991, by section 12 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).

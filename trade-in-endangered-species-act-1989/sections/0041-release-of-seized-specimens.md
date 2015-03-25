@@ -10,6 +10,6 @@ such specimen, receptacle, or thing shall forthwith be released from the custody
 
 ## History
 
-- Section 41: amended, on 17 May 2005, by section 4 of the Trade in Endangered Species Amendment Act 2005 (2005 No 71).
-- Section 41: amended, on 12 August 1991, by section 8 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 41: amended, on 17 May 2005, by section 4 of the Trade in Endangered Species Amendment Act 2005 (2005 No 71).
+- Section 41: amended, on 12 August 1991, by section 8 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
 - Section 41(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

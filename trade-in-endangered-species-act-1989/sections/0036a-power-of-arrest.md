@@ -8,6 +8,6 @@
 
 ## History
 
-- Section 36A: inserted, on 12 August 1991, by section 5 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
-- Section 36A(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 36A(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 36A: inserted, on 12 August 1991, by section 5 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 36A(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 36A(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

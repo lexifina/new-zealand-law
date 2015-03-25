@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 51(1): amended, on 12 August 1991, by section 11 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
-- Section 51(2): amended, on 12 August 1991, by section 11 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 51(1): amended, on 12 August 1991, by section 11 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 51(2): amended, on 12 August 1991, by section 11 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).

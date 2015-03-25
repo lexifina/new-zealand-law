@@ -34,9 +34,9 @@
 
 ## History
 
-- Section 37(1)(d): added, on 14 May 1998, by section 9(a) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
-- Section 37(2): amended, on 14 May 1998, by section 9(b) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 37(1)(d): added, on 14 May 1998, by section 9(a) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 37(2): amended, on 14 May 1998, by section 9(b) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
 - Section 37(3): repealed, on 1 October 2012, by section 303(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 37(4): repealed, on 1 October 2012, by section 303(2) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 37(7): added, on 14 May 1998, by section 9(c) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 37(7): added, on 14 May 1998, by section 9(c) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
 - Section 37(8): inserted, on 1 October 2012, by section 303(3) of the Search and Surveillance Act 2012 (2012 No 24).

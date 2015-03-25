@@ -84,4 +84,4 @@
 
 ## History
 
-- Section 3(5): added, on 14 May 1998, by section 2 of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 3(5): added, on 14 May 1998, by section 2 of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).

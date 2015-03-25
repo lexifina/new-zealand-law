@@ -12,4 +12,4 @@ in order that those schedules may conform with the Convention as amended from ti
 
 ## History
 
-- Section 53: substituted, on 2 September 1996, by section 2 of the Trade in Endangered Species Amendment Act 1996 (1996 No 149).
+- Section 53: substituted, on 2 September 1996, by section 2 of the Trade in Endangered Species Amendment Act 1996 (1996 No 149).

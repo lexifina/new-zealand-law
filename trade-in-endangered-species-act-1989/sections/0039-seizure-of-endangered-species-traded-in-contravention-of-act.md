@@ -38,5 +38,5 @@
 
 ## History
 
-- Section 39(1): amended, on 20 September 2007, by section 4(1) of the Trade in Endangered Species Amendment Act 2007 (2007 No 85).
-- Section 39(6): added, on 20 September 2007, by section 4(2) of the Trade in Endangered Species Amendment Act 2007 (2007 No 85).
+- Section 39(1): amended, on 20 September 2007, by section 4(1) of the Trade in Endangered Species Amendment Act 2007 (2007 No 85).
+- Section 39(6): added, on 20 September 2007, by section 4(2) of the Trade in Endangered Species Amendment Act 2007 (2007 No 85).

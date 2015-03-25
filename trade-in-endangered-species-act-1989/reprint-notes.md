@@ -19,38 +19,40 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Trade in Endangered Species Amendment Act 2015
+
 Trade in Endangered Species Order 2014
 
 Search and Surveillance Act 2012 (2012 No 24): section 303
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Immigration Act 2009 (2009 No 51): section 406(1)
+Immigration Act 2009 (2009 No 51): section 406(1)
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)(ii)
 
-Trade in Endangered Species Amendment Act 2007 (2007 No 85)
+Trade in Endangered Species Amendment Act 2007 (2007 No 85)
 
-Trade in Endangered Species Amendment Act 2005 (2005 No 71)
+Trade in Endangered Species Amendment Act 2005 (2005 No 71)
 
-Customs and Excise Amendment Act 2004 (2004 No 55): section 47(4)(b)
+Customs and Excise Amendment Act 2004 (2004 No 55): section 47(4)(b)
 
-Trade in Endangered Species Amendment Act 1999 (1999 No 50)
+Trade in Endangered Species Amendment Act 1999 (1999 No 50)
 
-District Courts Amendment Act 1998 (1998 No 76): section 7
+District Courts Amendment Act 1998 (1998 No 76): section 7
 
-Trade in Endangered Species Amendment Act 1998 (1998 No 17)
+Trade in Endangered Species Amendment Act 1998 (1998 No 17)
 
-Postal Services Act 1998 (1998 No 2): section 62(1)
+Postal Services Act 1998 (1998 No 2): section 62(1)
 
-Trade in Endangered Species Amendment Act 1996 (1996 No 149)
+Trade in Endangered Species Amendment Act 1996 (1996 No 149)
 
 Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
 
-Customs and Excise Act 1996 (1996 No 27): sections 289(1), 294(2)
+Customs and Excise Act 1996 (1996 No 27): sections 289(1), 294(2)
 
-Biosecurity Act 1993 (1993 No 95): section 168(1)
+Biosecurity Act 1993 (1993 No 95): section 168(1)
 
-Crown Research Institutes Act 1992 (1992 No 47): section 46(1)
+Crown Research Institutes Act 1992 (1992 No 47): section 46(1)
 
-Trade in Endangered Species Amendment Act 1991 (1991 No 100)
+Trade in Endangered Species Amendment Act 1991 (1991 No 100)

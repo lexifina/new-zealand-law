@@ -4,4 +4,4 @@ Any person who proposes to import any specimen of a threatened species must pres
 
 ## History
 
-- Section 18: substituted, on 14 May 1998, by section 5 of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 18: substituted, on 14 May 1998, by section 5 of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).

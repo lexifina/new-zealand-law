@@ -670,8 +670,6 @@ The entries in the column headed “*Exceptions/limitations*” have the effect 
 |  |  | *Chigua* spp |  |  |  |  |
 |  |  | *Encephalartos* spp |  | Bread Trees or Bread Palms |  |  |
 |  |  | *Microcycas calocoma* |  |  |  |  |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
 
 ## History
 

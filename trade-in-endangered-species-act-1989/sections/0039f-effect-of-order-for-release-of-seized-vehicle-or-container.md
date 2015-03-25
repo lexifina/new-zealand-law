@@ -4,4 +4,4 @@ Where the Minister makes an order under section 39D(2) in respect of a vehicle o
 
 ## History
 
-- Section 39F: inserted, on 12 August 1991, by section 7 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 39F: inserted, on 12 August 1991, by section 7 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).

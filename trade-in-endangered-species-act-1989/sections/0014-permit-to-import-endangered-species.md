@@ -12,4 +12,4 @@ The Director-General may, after consultation with the appropriate other manageme
 
 ## History
 
-- Section 14(d): amended, on 14 May 1998, by section 4 of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 14(d): amended, on 14 May 1998, by section 4 of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).

@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 30(2): amended, on 14 May 1998, by section 7(a) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
-- Section 30(2): amended, on 14 May 1998, by section 7(b) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 30(2): amended, on 14 May 1998, by section 7(a) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 30(2): amended, on 14 May 1998, by section 7(b) of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).

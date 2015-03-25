@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 42(3): amended, on 17 May 2005, by section 5 of the Trade in Endangered Species Amendment Act 2005 (2005 No 71).
+- Section 42(3): amended, on 17 May 2005, by section 5 of the Trade in Endangered Species Amendment Act 2005 (2005 No 71).

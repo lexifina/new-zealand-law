@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 27(1): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 27(1): amended, on 12 August 1991, by section 2 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 27(1): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 27(1): amended, on 12 August 1991, by section 2 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).

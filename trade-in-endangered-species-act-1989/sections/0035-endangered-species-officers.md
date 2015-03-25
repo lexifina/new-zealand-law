@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 35(1): substituted, on 1 October 1993, by section 168(1) of the Biosecurity Act 1993 (1993 No 95).
-- Section 35(1): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 35(1): substituted, on 1 October 1993, by section 168(1) of the Biosecurity Act 1993 (1993 No 95).
+- Section 35(1): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

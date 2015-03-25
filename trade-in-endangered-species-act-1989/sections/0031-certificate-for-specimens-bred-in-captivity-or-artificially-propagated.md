@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 31(1): amended, on 12 August 1991, by section 4(1) of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
-- Section 31(2): amended, on 14 May 1998, by section 8 of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
-- Section 31(3): amended, on 12 August 1991, by section 4(2) of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 31(1): amended, on 12 August 1991, by section 4(1) of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 31(2): amended, on 14 May 1998, by section 8 of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 31(3): amended, on 12 August 1991, by section 4(2) of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).

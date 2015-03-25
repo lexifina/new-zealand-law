@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 39D: inserted, on 12 August 1991, by section 7 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 39D: inserted, on 12 August 1991, by section 7 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).

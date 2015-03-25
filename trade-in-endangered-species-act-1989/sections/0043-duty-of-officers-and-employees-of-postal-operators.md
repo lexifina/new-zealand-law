@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 43: substituted, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
+- Section 43: substituted, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).

@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 28: substituted, on 12 August 1991, by section 3 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 28: substituted, on 12 August 1991, by section 3 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
 - Section 28(1): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

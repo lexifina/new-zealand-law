@@ -107,7 +107,6 @@ The entries in the column headed “*Exceptions/limitations*” have the effect 
 |  |  |  |  |  |  |  |  | On a proposal from the Secretariat, the Standing Committee can decide to cause this trade to cease partially or completely in the event of non-compliance by exporting or importing countries, or in the case of proven detrimental impacts of the trade on other elephant populations. All other specimens are deemed to be specimens of species included in Schedule 1 and the trade in them is regulated accordingly |  |  |
 | Rodentia—Rodents |  | Sciuridae—Ground squirrels, tree squirrels |  | *Ratufa* spp |  | Giant Squirrels |  |  |  |  |
 | Scandentia—Tree shrews |  |  |  | Scandentia spp |  | Tree Shrews |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |
 
 ### Class—Aves (birds)
 
