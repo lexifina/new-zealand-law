@@ -12,7 +12,7 @@
 
   **Drug dealing offence** means,
 
-  - **(a)** In sections 30, 34, 38 to 41, 43, 46, and 47, any offence against section 12C(1)(a) of the principal Act:
+  - **(a)** In sections 30, 34, 38 to 41, 43, and 47, any offence against section 12C(1)(a) of the principal Act:
 
   - **(b)** Any offence against section 6 of the principal Act—
 
@@ -100,5 +100,6 @@
 
 ## History
 
+- Section 10(1) *drug dealing offence* paragraph (a): amended, on 26 March 2015, by section 4 of the Misuse of Drugs Amendment Act 1978 Amendment Act 2015 (2015 No 25).
 - Subsection (3) was substituted, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
 - Subsection (3) was amended, as from 31 October 2003 by section 3(2) Misuse of Drugs Amendment Act (No 2) 2003 (2003 No 107) by substituting the expression section 12 for the words Sections 12 and 13.
