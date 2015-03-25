@@ -1,6 +1,6 @@
-# Section 88AE: Powers of District Court Judge or Community Magistrate after considering report of Registrar under section 88AD
+# Section 88AE: Powers of District Court Judge or Community Magistrate after considering report of Registrar under section 88(2)(b) or 88AD(2)(c)
 
-- **(1)** After considering the report of the Registrar prepared under section 88AD and the defendant's financial position (whether determined from a declaration of financial capacity prepared by the defendant or from other sources), a District Court Judge or Community Magistrate may—
+- **(1)** After considering the report of the Registrar prepared under section 88(2)(b) or 88AD(2)(c) and the defendant's financial position (whether determined from a declaration of financial capacity prepared by the defendant or from other sources), a District Court Judge or Community Magistrate may—
 
   - **(a)** refer the matter to the Registrar with a direction that 1 or more of the enforcement actions referred to in section 87(2), as specified in the direction, be invoked; or
 
@@ -43,4 +43,6 @@
 ## History
 
 - Section 88AE: inserted, on 13 February 2012, by section 25 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 88AE heading: amended, on 26 March 2015, by section 7(1) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
+- Section 88AE(1): amended, on 26 March 2015, by section 7(2) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 - Section 88AE(3): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

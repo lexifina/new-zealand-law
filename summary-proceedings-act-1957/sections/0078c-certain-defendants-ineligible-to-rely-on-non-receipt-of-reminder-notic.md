@@ -12,8 +12,9 @@
 
 - **(4)** The Registrar must be satisfied of the matters referred to in subsection (3) on the basis of documentary evidence of a kind approved by the Registrar.
 
-- **(5)** In this section, **owner liability offence** means an offence referred to in section 41A of the Transport Act 1962 or section 133 of the Land Transport Act 1998.
+- **(5)** In this section, **owner liability offence** means an offence referred to in section 133 or 133A of the Land Transport Act 1998.
 
 ## History
 
 - Section 78C: inserted, on 1 August 2012, by section 9 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78C(5): amended, on 26 March 2015, by section 5 of the Summary Proceedings Amendment Act 2015 (2015 No 35).

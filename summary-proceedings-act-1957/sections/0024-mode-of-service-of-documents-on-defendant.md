@@ -24,7 +24,7 @@
 
 - **(2)** For the purposes of paragraph (b) of subsection (1) the expression **member of his family** means the defendant's father, mother, wife, husband, civil union partner, de facto partner, child, brother, sister, half brother, or half sister.
 
-- **(3)** Where service is effected in accordance with paragraph (c) or paragraph (d) of subsection (1), then, unless the contrary is shown, service shall be deemed to have been effected on the person to whom the letter is addressed at the time when the letter would have been delivered in the ordinary course of post, and in proving service it shall be sufficient to prove that the letter was properly addressed and posted.
+- **(3)** Where service is effected in accordance with paragraph (c) or paragraph (d) of subsection (1), then, unless the contrary is shown, service shall be deemed to have been effected on the person to whom the letter is addressed on the 6th working day after the day on which the letter was posted, and in proving service it shall be sufficient to prove that the letter was properly addressed and posted.
 
 ## History
 
@@ -38,4 +38,5 @@
 - Section 24(1A): inserted, on 18 October 2002, by section 30 of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 24(2): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 24(3): replaced, on 1 January 1969, by section 2(2) of the Summary Proceedings Amendment Act 1968 (1968 No 108).
+- Section 24(3): amended, on 26 March 2015, by section 4 of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 - Section 24(3): amended, on 1 April 1985, by section 3(2) of the Summary Proceedings Amendment Act 1985 (1985 No 51).

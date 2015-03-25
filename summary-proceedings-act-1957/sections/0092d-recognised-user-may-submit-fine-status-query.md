@@ -14,8 +14,9 @@
 
     - **(ii)** if the fine status query is sent by a credit reporter, the credit reporter is acting on a request by a subscriber.
 
-- **(2)** A recognised user who sends a fine status query must keep, for the period specified by regulations made under section 92I, a record evidencing the consent given by the query subject for the purpose of the fine status query.
+- **(2)** A recognised user who sends a fine status query must keep, for the period specified by regulations made under section 92I, a record evidencing the assurance of the consent given by the query subject for the purpose of the fine status query.
 
 ## History
 
 - Section 92D: inserted, on 13 February 2012, by section 31 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 92D(2): amended, on 26 March 2015, by section 8 of the Summary Proceedings Amendment Act 2015 (2015 No 35).

@@ -28,7 +28,7 @@
 
   - **(m)** prescribing, for audit purposes, the kinds of records that recognised users must keep in respect of fine status queries and fine status responses, and the manner in which, and the duration for which, those records must be kept:
 
-  - **(n)** providing for a person's status as a recognised user to be terminated by the Minister for Courts in specified circumstances, even though that person comes within the definition of that term in section 92A:
+  - **(n)** providing for an agency's status as a recognised user to be terminated by the Minister for Courts in specified circumstances, even though that agency comes within the definition of that term in section 92A:
 
   - **(o)** prescribing the fees that are payable in respect of access codes allocated by the chief executive, fine status queries, or fine status responses.
 
@@ -45,3 +45,5 @@
 ## History
 
 - Section 92I: inserted, on 23 July 2011, by section 31 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 92I(1)(n): amended, on 26 March 2015, by section 9(a) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
+- Section 92I(1)(n): amended, on 26 March 2015, by section 9(b) of the Summary Proceedings Amendment Act 2015 (2015 No 35).

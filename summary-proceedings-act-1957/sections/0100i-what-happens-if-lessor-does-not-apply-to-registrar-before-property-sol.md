@@ -20,7 +20,7 @@
 
   - **(b)** the proceeds of the sale of the property must be applied in the manner and order of priority set out in section 100R, except that,—
 
-    - **(i)** in the case of a lease for a term of less than 1 year, those proceeds must be applied for the payment to the lessor described in paragraph (a) after they are applied for the payments described in section 100R(1)(a) and (b), but before they are applied for the remainder of the payments described in section 100R(1)(c) to (j); and
+    - **(i)** in the case of a lease for a term of 1 year or less, those proceeds must be applied for the payment to the lessor described in paragraph (a) after they are applied for the payments described in section 100R(1)(a) and (b), but before they are applied for the remainder of the payments described in section 100R(1)(c) to (j); and
 
     - **(ii)** in the case of a lease for a term of more than 1 year, those proceeds must be applied for the payment to the lessor described in paragraph (a) as if they were payments described in section 100R(1)(c), and section 100R(2) applied.
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 100I: replaced, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100I(5)(b)(i): amended, on 26 March 2015, by section 10 of the Summary Proceedings Amendment Act 2015 (2015 No 35).
