@@ -10,7 +10,7 @@
 
   - **(d)** there is any thing which there are reasonable grounds to believe may be evidence of the commission of any offence against this Act or any regulations made under this Act,—
 
-  may issue a search warrant to authorise the constable or the inspector to search the land, premises, or place or the vehicle, aircraft, or ship.
+  may issue a search warrant to authorise every constable and inspector to search the land, premises, or place or the vehicle, aircraft, or ship.
 
 - **(2)** In the case of a ship that is neither a ship registered under the Ship Registration Act 1992 nor a ship entitled under any provision of that Act (other than section 8(1)(b)) to be registered as a New Zealand ship, the power that a constable or an inspector has, under a search warrant issued under subsection (1), may be exercised only if the ship—
 
@@ -24,6 +24,7 @@
 
 ## History
 
+- Section 131(1): amended, on 26 March 2015, by section 4 of the Animal Welfare Amendment Act 2015 (2015 No 6).
 - Section 131(1): amended, on 1 October 2012, by section 195(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 131(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 131(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
