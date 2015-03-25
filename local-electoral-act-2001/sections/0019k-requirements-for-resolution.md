@@ -6,7 +6,7 @@
 
 - **(2)** If any resolution under section 19H or section 19I or section 19J proposes any change to the basis of election, membership, or ward, constituency, community, or subdivision boundaries which applied at the last triennial general election of members of the territorial authority, regional council, local board, or community board, that resolution must include an explanation of the reasons for the proposed change.
 
-- **(3)** Subsection (1) applies to every resolution under section 19H(1)(a)(ii) or section 19H(1)(a)(iii) or section 19H(1)(g) or section 19I(1) or section 19J(2)(a) or section 19J(2)(b) or section 19J(2)(c) or section 19J(2)(d) or section 19J(2)(e) or section 19J(2)(h)(iii).
+- **(3)** Subsection (1) applies to every resolution under section 19H(1)﻿(a)﻿(ii) or section 19H(1)﻿(a)﻿(iii) or section 19H(1)﻿(g) or section 19I(1) or section 19J(2)﻿(a) or section 19J(2)﻿(b) or section 19J(2)﻿(c) or section 19J(2)﻿(d) or section 19J(2)﻿(e) or section 19J(2)﻿(h)﻿(iii).
 
 ## History
 

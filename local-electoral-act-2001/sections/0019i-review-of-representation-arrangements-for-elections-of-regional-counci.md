@@ -21,5 +21,5 @@
 ## History
 
 - Section 19I: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 19I(2)(b): replaced, on 29 June 2013, by section 7(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19I(2)﻿(b): replaced, on 29 June 2013, by section 7(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 19I(2A): inserted, on 29 June 2013, by section 7(2) of the Local Electoral Amendment Act 2013 (2013 No 40).

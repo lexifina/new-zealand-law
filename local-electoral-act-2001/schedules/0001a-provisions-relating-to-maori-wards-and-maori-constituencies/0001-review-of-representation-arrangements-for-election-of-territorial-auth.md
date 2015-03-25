@@ -26,4 +26,4 @@
 
 ## History
 
-- Schedule 1A clause 1(2)(b)(ii): amended, on 29 June 2013, by section 42 of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Schedule 1A clause 1(2)﻿(b)﻿(ii): amended, on 29 June 2013, by section 42 of the Local Electoral Amendment Act 2013 (2013 No 40).

@@ -1,6 +1,6 @@
 # Section 19J: Review of community boards
 
-- **(1)** A territorial authority must, on every occasion on which it passes a resolution under section 19H, determine by that resolution, and in accordance with this Part, not only the matters referred to in that section but also whether, in light of the principle set out in section 4(1)(a) (which relates to fair and effective representation for individuals and communities),—
+- **(1)** A territorial authority must, on every occasion on which it passes a resolution under section 19H, determine by that resolution, and in accordance with this Part, not only the matters referred to in that section but also whether, in light of the principle set out in section 4(1)﻿(a) (which relates to fair and effective representation for individuals and communities),—
 
   - **(a)** there should be communities and community boards; and
 
@@ -30,7 +30,7 @@
 
     - **(iii)** if the community comprises 2 or more whole wards, by the electors of each ward:
 
-  - **(i)** in any case to which paragraph (h)(ii) applies,—
+  - **(i)** in any case to which paragraph (h)﻿(ii) applies,—
 
     - **(i)** the proposed name and the proposed boundaries of each subdivision; and
 

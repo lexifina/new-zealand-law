@@ -27,7 +27,7 @@
 ## History
 
 - Section 71 heading: replaced, on 29 June 2013, by section 22(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
-- Section 71(1)(a): replaced, on 29 June 2013, by section 22(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 71(1)﻿(a): replaced, on 29 June 2013, by section 22(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 71(2): amended, on 29 June 2013, by section 22(3) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 71(3): amended, on 29 June 2013, by section 22(4) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 71(4): amended, on 29 June 2013, by section 22(4) of the Local Electoral Amendment Act 2013 (2013 No 40).

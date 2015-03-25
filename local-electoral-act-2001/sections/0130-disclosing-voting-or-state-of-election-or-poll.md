@@ -6,7 +6,7 @@
 
   - **(b)** before the close of voting, makes known the state of the election or poll or gives or pretends to give any information by which the state of the election or poll may be known.
 
-- **(2)** Subsection (1)(b) does not prevent an electoral officer from disclosing the total number of voting documents so far returned at an election or poll at any time during the voting period.
+- **(2)** Subsection (1)﻿(b) does not prevent an electoral officer from disclosing the total number of voting documents so far returned at an election or poll at any time during the voting period.
 
 - **(3)** A person who commits an offence against subsection (1) is liable on conviction to a fine—
 

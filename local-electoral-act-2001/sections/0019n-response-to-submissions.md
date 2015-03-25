@@ -8,7 +8,7 @@
 
 - **(2)** The public notice must—
 
-  - **(a)** incorporate any amendments resolved under subsection (1)(a); and
+  - **(a)** incorporate any amendments resolved under subsection (1)﻿(a); and
 
   - **(b)** state both the reasons for the amendments and the reasons for any rejection of submissions; and
 
@@ -18,7 +18,7 @@
 
   - **(c)** specify the right of appeal conferred by section 19O, including the place and closing date for the receipt of appeals; and
 
-  - **(d)** if the territorial authority or regional council has amended its proposals under subsection (1)(a), specify the right of objection conferred by section 19P, including the place and closing date for the receipt of objections.
+  - **(d)** if the territorial authority or regional council has amended its proposals under subsection (1)﻿(a), specify the right of objection conferred by section 19P, including the place and closing date for the receipt of objections.
 
 - **(3)** The territorial authority or regional council by which the public notice was given must—
 
@@ -39,6 +39,6 @@
 ## History
 
 - Section 19N: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 19N(2)(ba): inserted, on 29 June 2013, by section 11(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
-- Section 19N(2)(bb): inserted, on 29 June 2013, by section 11(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
-- Section 19N(3)(a)(iv): replaced, on 29 June 2013, by section 11(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19N(2)﻿(ba): inserted, on 29 June 2013, by section 11(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19N(2)﻿(bb): inserted, on 29 June 2013, by section 11(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19N(3)﻿(a)﻿(iv): replaced, on 29 June 2013, by section 11(2) of the Local Electoral Amendment Act 2013 (2013 No 40).

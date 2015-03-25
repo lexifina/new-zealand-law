@@ -6,7 +6,7 @@
 
   - **(b)** may, in addition, at any time during the inquiry direct a recount or scrutiny of the votes given at the election or poll.
 
-- **(2)** If a recount or scrutiny is conducted under subsection (1)(b), the District Court Judge must disallow the vote of every person who—
+- **(2)** If a recount or scrutiny is conducted under subsection (1)﻿(b), the District Court Judge must disallow the vote of every person who—
 
   - **(a)** has voted, despite not being entitled to vote at the election or poll; or
 

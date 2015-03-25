@@ -8,9 +8,9 @@
 
   - **(c)** may, if an Order in Council under section 25 of the Local Government Act 2002 so provides, include 1 or more appointed members.
 
-- **(2)** The maximum number of members appointed under subsection (1)(c) must be less than half the total number of members.
+- **(2)** The maximum number of members appointed under subsection (1)﻿(c) must be less than half the total number of members.
 
-- **(3)** The persons who are appointed under subsection (1)(c) as members of the local board must—
+- **(3)** The persons who are appointed under subsection (1)﻿(c) as members of the local board must—
 
   - **(a)** be members of, and must be appointed by, the governing body for the district in which the local board area is situated; and
 

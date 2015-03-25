@@ -12,7 +12,7 @@
 
     - **(iii)** in the case of a territorial authority that has made a resolution under section 19J, the matters specified in that section.
 
-- **(2)** For the purposes of making a determination under subsection (1)(b), the Commission—
+- **(2)** For the purposes of making a determination under subsection (1)﻿(b), the Commission—
 
   - **(a)** may make any enquiries that it considers appropriate; and
 

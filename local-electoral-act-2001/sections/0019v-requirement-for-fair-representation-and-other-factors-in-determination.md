@@ -18,7 +18,7 @@
 
 - **(4)** A territorial authority or regional council that decides under subsection (3) not to comply with subsection (2) must refer that decision to the Commission together with the information specified in section 19Q(a) to (e).
 
-- **(5)** A reference under subsection (4) must be treated as if it were an appeal against the decision of the territorial authority or regional council, for the purposes of sections 19R (other than subsection (1)(b)), 19S, and 19Y, which apply with any necessary modifications.
+- **(5)** A reference under subsection (4) must be treated as if it were an appeal against the decision of the territorial authority or regional council, for the purposes of sections 19R (other than subsection (1)﻿(b)), 19S, and 19Y, which apply with any necessary modifications.
 
 - **(6)** On receiving a reference under subsection (4), the Commission must determine, under section 19R(1), whether—
 
@@ -32,9 +32,9 @@
 - Section 19V(1): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 19V(2): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 19V(2): amended, on 7 July 2004, by section 7 of the Local Electoral Amendment Act 2004 (2004 No 62).
-- Section 19V(3)(a): replaced, on 29 June 2013, by section 13(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
-- Section 19V(3)(a): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 19V(3)﻿(a): replaced, on 29 June 2013, by section 13(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19V(3)﻿(a): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 19V(4): amended, on 29 June 2013, by section 13(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 19V(4): amended, on 29 June 2013, by section 13(3) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 19V(5): amended, on 29 June 2013, by section 13(3) of the Local Electoral Amendment Act 2013 (2013 No 40).
-- Section 19V(6)(a): amended, on 29 June 2013, by section 13(3) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19V(6)﻿(a): amended, on 29 June 2013, by section 13(3) of the Local Electoral Amendment Act 2013 (2013 No 40).

@@ -14,7 +14,7 @@
 
     - **(iii)** the amount of the contribution or, in the case of aggregated contributions, the total amount of the aggregated contributions; and
 
-  - **(c)** the total of all of the amounts disclosed under paragraph (b)(iii) in relation to the donation; and
+  - **(c)** the total of all of the amounts disclosed under paragraph (b)﻿(iii) in relation to the donation; and
 
   - **(d)** the total of all of the other contributions made in relation to the donation.
 

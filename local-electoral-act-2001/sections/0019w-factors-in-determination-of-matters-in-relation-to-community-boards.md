@@ -4,7 +4,7 @@ In determining the matters specified in paragraphs (a) to (i) of section 19J(2),
 
 - **(a)** that, in the case of the matters specified in paragraphs (a) to (g) of section 19J(2), it has regard to such of the criteria as apply to local government reorganisation under the Local Government Act 1974 or the Local Government Act 2002 as the territorial authority or the Commission considers appropriate in the circumstances; and
 
-- **(b)** that the election of members of the community board, in one of the ways specified in subparagraphs (i) to (iii) of section 19J(2)(h), will provide effective representation of communities of interest within the community and fair representation of electors; and
+- **(b)** that the election of members of the community board, in one of the ways specified in subparagraphs (i) to (iii) of section 19J(2)﻿(h), will provide effective representation of communities of interest within the community and fair representation of electors; and
 
 - **(c)** that the boundaries of every community, and of every subdivision of a community, coincide with the boundaries of the current statistical meshblock areas determined by Statistics New Zealand and used for parliamentary electoral purposes.
 

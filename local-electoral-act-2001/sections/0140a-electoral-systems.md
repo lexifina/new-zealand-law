@@ -1,6 +1,6 @@
 # Section 140A: Electoral systems
 
-Regulations made under section 139(1)(b) may include (without limitation) provisions—
+Regulations made under section 139(1)﻿(b) may include (without limitation) provisions—
 
 - **(a)** authorising or requiring 1 counting program to be used for the purpose of implementing the New Zealand method of counting single transferable votes or authorising more than 1 counting program or authorising a class of counting programs to be used for that purpose:
 

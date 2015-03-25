@@ -1,6 +1,6 @@
 # Section 101: Return of deposit
 
-- **(1)** The District Court Judge must direct that the deposit required by section 93(2)(c) be returned to the person who paid it unless, in the opinion of the Judge, the petitioner or petitioners have failed to establish—
+- **(1)** The District Court Judge must direct that the deposit required by section 93(2)﻿(c) be returned to the person who paid it unless, in the opinion of the Judge, the petitioner or petitioners have failed to establish—
 
   - **(a)** the grounds of complaint specified in the petition; or
 

@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 15(2)(g): amended, on 29 June 2013, by section 5 of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 15(2)﻿(g): amended, on 29 June 2013, by section 5 of the Local Electoral Amendment Act 2013 (2013 No 40).

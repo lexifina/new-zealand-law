@@ -14,7 +14,7 @@
 
 - **(3)** A territorial authority or regional council to whom subsection (1) applies must—
 
-  - **(a)** ensure that any person who makes a submission on the proposal within the period referred to in subsection (2)(d)—
+  - **(a)** ensure that any person who makes a submission on the proposal within the period referred to in subsection (2)﻿(d)—
 
     - **(i)** is sent a written notice acknowledging receipt of that person's submission; and
 

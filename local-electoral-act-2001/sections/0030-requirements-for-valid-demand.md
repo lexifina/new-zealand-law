@@ -34,7 +34,7 @@
 
   - **(b)** the address for which the person is qualified as an elector of the local authority.
 
-- **(3A)** If a valid demand is received after 28 February in the year before the next triennial general election, the poll required by the demand—
+- **(3A)** If a valid demand is received after 21 February in the year before the next triennial general election, the poll required by the demand—
 
   - **(a)** must be held after 21 May in that year; and
 
@@ -46,7 +46,8 @@
 
 ## History
 
-- Section 30(1)(b): substituted, on 25 December 2002, by section 12(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 30(2)(b)(i): amended, on 1 July 2012, by section 58(5) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 30(1)﻿(b): substituted, on 25 December 2002, by section 12(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 30(2)﻿(b)﻿(i): amended, on 1 July 2012, by section 58(5) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 30(3A): inserted, on 25 December 2002, by section 12(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 30(3A): amended, on 26 March 2015, by section 6 of the Local Electoral Amendment Act 2015 (2015 No 19).
 - Section 30(4): amended, on 25 December 2002, by section 12(3) of the Local Electoral Amendment Act 2002 (2002 No 85).

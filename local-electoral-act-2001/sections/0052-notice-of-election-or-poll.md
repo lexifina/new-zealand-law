@@ -36,4 +36,4 @@
 
 ## History
 
-- Section 52(1)(g): repealed, on 25 December 2002, by section 18 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 52(1)﻿(g): repealed, on 25 December 2002, by section 18 of the Local Electoral Amendment Act 2002 (2002 No 85).

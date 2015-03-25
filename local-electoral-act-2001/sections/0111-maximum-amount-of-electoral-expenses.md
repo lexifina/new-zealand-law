@@ -26,14 +26,14 @@
 
 - **(1A)** The sum is—
 
-  - **(a)** $100,000 plus the amount prescribed under section 139(1)(ha) for each elector; or
+  - **(a)** $100,000 plus the amount prescribed under section 139(1)﻿(ha) for each elector; or
 
-  - **(b)** $100,000 plus 50 cents for each elector, if no amount is prescribed under section 139(1)(ha).
+  - **(b)** $100,000 plus 50 cents for each elector, if no amount is prescribed under section 139(1)﻿(ha).
 
 - **(2)** Despite subsection (1), if a candidate is a candidate for more than 1 election held at the same time, the total electoral expenses (inclusive of goods and services tax) of that candidate must not exceed the highest amount permitted under subsection (1) in respect of any one of the elections for which the person is a candidate.
 
 ## History
 
-- Section 111(1)(j): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 111(1)(k): added, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 111(1)﻿(j): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 111(1)﻿(k): added, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 111(1A): inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

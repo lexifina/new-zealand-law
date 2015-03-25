@@ -44,5 +44,5 @@
 
 - Section 19Y: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 19Y(1): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 19Y(2)(a)(iv): amended, on 29 June 2013, by section 14 of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19Y(2)﻿(a)﻿(iv): amended, on 29 June 2013, by section 14 of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 19Y(3): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).

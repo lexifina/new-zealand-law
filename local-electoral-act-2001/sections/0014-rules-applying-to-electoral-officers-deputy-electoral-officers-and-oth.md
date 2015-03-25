@@ -23,5 +23,5 @@
 ## History
 
 - Section 14(1): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 14(4)(b): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 14(4)﻿(b): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 14(5): amended, on 25 December 2002, by section 5 of the Local Electoral Amendment Act 2002 (2002 No 85).

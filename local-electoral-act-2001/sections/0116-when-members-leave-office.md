@@ -6,7 +6,7 @@
 
   - **(b)** in a case where provision is made by any enactment to fill a vacancy by appointment, when the member's successor comes into office.
 
-- **(2)** Despite subsection (1)(a), if a member's office is the subject of an election, and neither the member nor any other person is elected at the election to that office, the member vacates office at the same time as any other member of the local authority who is not re-elected at the election.
+- **(2)** Despite subsection (1)﻿(a), if a member's office is the subject of an election, and neither the member nor any other person is elected at the election to that office, the member vacates office at the same time as any other member of the local authority who is not re-elected at the election.
 
 ## History
 

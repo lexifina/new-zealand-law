@@ -14,7 +14,7 @@
 
   - **(d)** details of the candidate's electoral expenses.
 
-- **(4)** The details referred to in subsection (3)(a) are—
+- **(4)** The details referred to in subsection (3)﻿(a) are—
 
   - **(a)** the name of the donor; and
 
@@ -24,7 +24,7 @@
 
   - **(d)** the date the donation was received or, in the case of aggregated donations, the date that each donation was received.
 
-- **(5)** The details referred to in subsection (3)(b) are—
+- **(5)** The details referred to in subsection (3)﻿(b) are—
 
   - **(a)** the name of the contributor; and
 
@@ -32,7 +32,7 @@
 
   - **(c)** the amount of the contribution or, in the case of aggregated contributions, the total amount of the aggregated contributions.
 
-- **(6)** The details referred to in subsection (3)(c) are—
+- **(6)** The details referred to in subsection (3)﻿(c) are—
 
   - **(a)** the date the donation was received; and
 

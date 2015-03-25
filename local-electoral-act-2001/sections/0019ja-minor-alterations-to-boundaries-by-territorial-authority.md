@@ -30,9 +30,9 @@
 
 - **(8)** The Commission may determine to uphold the proposed boundaries only if it is satisfied of the matters specified in subsection (2).
 
-- **(9)** The Commission must make its determination under subsection (6)(b) before 11 April in the year of the next triennial general election.
+- **(9)** The Commission must make its determination under subsection (6)﻿(b) before 11 April in the year of the next triennial general election.
 
-- **(10)** Section 19S applies to the Commission's determination as if it were made under section 19R(1)(b), and section 19Y(3) to (6) apply with any necessary modifications.
+- **(10)** Section 19S applies to the Commission's determination as if it were made under section 19R(1)﻿(b), and section 19Y(3) to (6) apply with any necessary modifications.
 
 - **(11)** A territorial authority must not use this section if the territorial authority—
 
@@ -40,11 +40,11 @@
 
   - **(b)** has, since the last triennial general election, made a resolution under section 19H; or
 
-  - **(c)** has, since the last triennial general election, already made a resolution under this section that was upheld by the Commission under subsection (6)(b).
+  - **(c)** has, since the last triennial general election, already made a resolution under this section that was upheld by the Commission under subsection (6)﻿(b).
 
 ## History
 
 - Section 19JA: inserted, on 29 June 2013, by section 8 of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 19JA(1): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 19JA(2)(a): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 19JA(2)﻿(a): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 19JA(4): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).

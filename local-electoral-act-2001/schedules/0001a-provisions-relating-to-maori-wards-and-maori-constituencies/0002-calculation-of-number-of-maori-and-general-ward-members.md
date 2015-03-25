@@ -12,7 +12,7 @@
 
   - **(nm)** is the proposed number of members of the territorial authority (other than the mayor).
 
-- **(2)** If a determination is made under clause 1(2)(b)(ii), the definition of nm in the formula must be applied as if for the words proposed number of members of the territorial authority (other than the mayor) there were substituted the words proposed number of members of the territorial authority (other than the mayor and the members to be elected by electors of the district as a whole).
+- **(2)** If a determination is made under clause 1(2)﻿(b)﻿(ii), the definition of nm in the formula must be applied as if for the words proposed number of members of the territorial authority (other than the mayor) there were substituted the words proposed number of members of the territorial authority (other than the mayor and the members to be elected by electors of the district as a whole).
 
 - **(3)** If the number of the Māori ward members (other than the mayor) calculated under subclause (1) includes a fraction, the fraction must be disregarded unless it exceeds a half.
   If the fraction exceeds a half, the number of Māori ward members must be the next whole number above the number that includes the fraction.

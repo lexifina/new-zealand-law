@@ -2,9 +2,9 @@
 
 If the territorial authority or regional council receives any appeal under section 19O or any objection under section 19P, the territorial authority or regional council must, as soon as practicable, but, in the year of a triennial general election, in no case later than 15 January, forward to the Commission—
 
-- **(a)** the resolution made under section 19H or section 19I or section 19J and any resolution made under section 19N(1)(a) that made amendments to the resolution made under section 19H or section 19I or section 19J; and
+- **(a)** the resolution made under section 19H or section 19I or section 19J and any resolution made under section 19N(1)﻿(a) that made amendments to the resolution made under section 19H or section 19I or section 19J; and
 
-- **(b)** a copy of the public notice given under section 19N(1)(b); and
+- **(b)** a copy of the public notice given under section 19N(1)﻿(b); and
 
 - **(c)** every submission made to the territorial authority or regional council on the resolution made by the territorial authority or regional council under section 19H or section 19I or section 19J; and
 

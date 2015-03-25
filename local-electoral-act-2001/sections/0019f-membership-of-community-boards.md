@@ -10,7 +10,7 @@
 
 - **(2)** The number of appointed members is to be less than half the total number of members.
 
-- **(3)** The persons who are appointed under subsection (1)(c) as members of the community board must—
+- **(3)** The persons who are appointed under subsection (1)﻿(c) as members of the community board must—
 
   - **(a)** be members of, and must be appointed by, the territorial authority for the district in respect of which the community is constituted; and
 

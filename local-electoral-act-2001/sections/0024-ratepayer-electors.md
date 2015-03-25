@@ -11,9 +11,9 @@
 ## History
 
 - Section 24(1): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 24(1)(a): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 24(1)(a): amended, on 7 July 2004, by section 8(a) of the Local Electoral Amendment Act 2004 (2004 No 62).
-- Section 24(1)(b): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 24(1)(b): amended, on 7 July 2004, by section 8(b)(i) of the Local Electoral Amendment Act 2004 (2004 No 62).
-- Section 24(1)(b): amended, on 7 July 2004, by section 8(b)(ii) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 24(1)﻿(a): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 24(1)﻿(a): amended, on 7 July 2004, by section 8(a) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 24(1)﻿(b): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 24(1)﻿(b): amended, on 7 July 2004, by section 8(b)﻿(i) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 24(1)﻿(b): amended, on 7 July 2004, by section 8(b)﻿(ii) of the Local Electoral Amendment Act 2004 (2004 No 62).
 - Section 24(2): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).

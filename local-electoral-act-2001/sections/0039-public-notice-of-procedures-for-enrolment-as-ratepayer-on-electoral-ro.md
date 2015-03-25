@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 39(1)(b): amended, on 7 July 2004, by section 9 of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 39(1)﻿(b): amended, on 7 July 2004, by section 9 of the Local Electoral Amendment Act 2004 (2004 No 62).

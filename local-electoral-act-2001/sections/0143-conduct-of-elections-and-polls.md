@@ -1,6 +1,6 @@
 # Section 143: Conduct of elections and polls
 
-- **(1)** Regulations made under section 139(1)(h) may include (without limitation)—
+- **(1)** Regulations made under section 139(1)﻿(h) may include (without limitation)—
 
   - **(a)** provisions—
 
@@ -34,7 +34,7 @@
 
   - **(c)** provisions authorising or requiring electoral officers to publish, display, or distribute in the prescribed manner neutral information designed to assist voters to exercise an informed vote at polls conducted under this Act.
 
-- **(2)** Without limiting the powers conferred by section 139(1)(h), different provision may be made for the matters referred to in subsection (1)(b) in respect of—
+- **(2)** Without limiting the powers conferred by section 139(1)﻿(h), different provision may be made for the matters referred to in subsection (1)﻿(b) in respect of—
 
   - **(a)** each electoral system:
 
@@ -48,4 +48,4 @@
 
 ## History
 
-- Section 143(1)(b)(x): amended, on 7 July 2004, by section 17 of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 143(1)﻿(b)﻿(x): amended, on 7 July 2004, by section 17 of the Local Electoral Amendment Act 2004 (2004 No 62).

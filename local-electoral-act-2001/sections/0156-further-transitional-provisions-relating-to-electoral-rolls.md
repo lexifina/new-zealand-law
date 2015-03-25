@@ -10,7 +10,7 @@
 
   - **(a)** section 7BA of the Local Elections and Polls Act 1976 applies as if, after the words Local Government Act 1974 in subsection (1), there appeared the words or, as the case requires, section 23 of the Local Electoral Act 2001:
 
-  - **(b)** section 7BB of the Local Elections and Polls Act 1976 applies as if, after the words Local Government Act 1974 in subsection (1)(a), there appeared the words or, as the case requires, section 24 of the Local Electoral Act 2001:
+  - **(b)** section 7BB of the Local Elections and Polls Act 1976 applies as if, after the words Local Government Act 1974 in subsection (1)﻿(a), there appeared the words or, as the case requires, section 24 of the Local Electoral Act 2001:
 
   - **(c)** section 7BE of the Local Elections and Polls Act 1976 applies as if, after the words Local Government Act 1974 in subsection (1), there appeared the words or, as the case requires, section 24 of the Local Electoral Act 2001:
 

@@ -1,6 +1,6 @@
 # Section 118: Notice of intention to fill vacancy by appointment
 
-- **(1)** If, under section 117(3)(a) or section 117A, a local authority or local board or community board resolves that a vacancy will be filled by the appointment of a person by the local authority or local board or community board, it must immediately, unless the vacancy is for the office of mayor, give public notice of—
+- **(1)** If, under section 117(3)﻿(a) or section 117A, a local authority or local board or community board resolves that a vacancy will be filled by the appointment of a person by the local authority or local board or community board, it must immediately, unless the vacancy is for the office of mayor, give public notice of—
 
   - **(a)** the resolution; and
 

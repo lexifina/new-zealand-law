@@ -18,7 +18,7 @@
 
   - **(h)** prescribing standards, performance measures, procedures, and forms for the conduct of elections or polls, or any specified class of election or poll, or any specified election or poll, and regulating the conduct of those elections or polls:
 
-  - **(ha)** prescribing the amount for each elector for the purposes of section 111(1A)(a):
+  - **(ha)** prescribing the amount for each elector for the purposes of section 111(1A)﻿(a):
 
   - **(i)** regulating the conduct of electoral officers, deputy electoral officers, other electoral officials, scrutineers, candidates, voters, electors, and any other person, at elections or polls, or at any specified class of election or poll, or at any specified election or poll:
 
@@ -32,11 +32,11 @@
 
   - **(m)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** Regulations may not be made under subsection (1)(c) authorising the use of a voting method (other than booth voting or postal voting or a combination of both methods) unless the Minister advises that he or she is satisfied that the voting method to be authorised for use will be able to operate in a manner consistent with the principles described in section 4.
+- **(2)** Regulations may not be made under subsection (1)﻿(c) authorising the use of a voting method (other than booth voting or postal voting or a combination of both methods) unless the Minister advises that he or she is satisfied that the voting method to be authorised for use will be able to operate in a manner consistent with the principles described in section 4.
 
 - **(3)** The Minister may not give the advice referred to in subsection (2) unless he or she has first consulted with those organisations or bodies that the Minister considers to be representative of organisations or persons likely to be substantially affected by the regulations.
 
 ## History
 
-- Section 139(1)(ha): inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 139(1)(la): inserted, on 25 December 2002, by section 45 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 139(1)﻿(ha): inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 139(1)﻿(la): inserted, on 25 December 2002, by section 45 of the Local Electoral Amendment Act 2002 (2002 No 85).

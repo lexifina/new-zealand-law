@@ -51,7 +51,7 @@ In this subpart and subpart 3,—
 ## History
 
 - Section 104: amended, on 29 June 2013, by section 31(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
-- Section 104 ***electoral activity*** paragraph (b)(i): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 104 ***electoral activity*** paragraph (b)﻿(i): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 104 *electoral donation*: repealed, on 29 June 2013, by section 31(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 104 *electoral expenses* paragraph (g): amended, on 29 June 2013, by section 31(3) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 104 *electoral expenses* paragraph (h): inserted, on 29 June 2013, by section 31(4) of the Local Electoral Amendment Act 2013 (2013 No 40).

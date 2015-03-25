@@ -4,7 +4,7 @@
 
 - **(2)** Despite subsection (1), if an electoral officer for a territorial authority or regional council receives 1 or more notices under both section 19ZC(5) and section 19ZD(4), or more than 1 notice under either section, in any period between 2 triennial general elections, the polls required to be taken under each notice may, to the extent that those polls would, if combined, take effect at the same general election, and if it is practicable to combine those polls, be combined.
 
-- **(3)** A poll held under this section must be held not later than 82 days after the date on which—
+- **(3)** A poll held under this section must be held not later than 89 days after the date on which—
 
   - **(a)** the notice referred to in subsection (1) is received; or
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 19ZF: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19ZF(3): amended, on 26 March 2015, by section 5 of the Local Electoral Amendment Act 2015 (2015 No 19).

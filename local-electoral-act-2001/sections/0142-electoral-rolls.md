@@ -1,6 +1,6 @@
 # Section 142: Electoral rolls
 
-Regulations made under section 139(1)(f) may include (without limitation)—
+Regulations made under section 139(1)﻿(f) may include (without limitation)—
 
 - **(a)** provision for different forms of electoral rolls for different classes of local government areas, including (without limitation) divided local government areas, and local government areas containing 1 or more local board areas or communities:
 

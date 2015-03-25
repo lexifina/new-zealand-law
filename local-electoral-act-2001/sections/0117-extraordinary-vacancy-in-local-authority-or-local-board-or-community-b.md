@@ -28,4 +28,4 @@
 - Section 117(2): amended, on 25 December 2002, by section 38 of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 117(3): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 117(3): amended, on 7 July 2004, by section 15 of the Local Electoral Amendment Act 2004 (2004 No 62).
-- Section 117(3)(a): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 117(3)﻿(a): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).

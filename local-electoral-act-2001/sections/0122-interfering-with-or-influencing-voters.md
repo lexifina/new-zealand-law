@@ -14,7 +14,7 @@
 
   - **(c)** prints, publishes, or distributes any instruction on the method of marking the voting document that differs in any material way from the instructions required by this Act or any regulations made under this Act to accompany the voting document.
 
-- **(2)** Despite subsection (1)(b), it is not an offence under that subsection to print, publish, distribute, or deliver a card or leaflet (not being an imitation voting document) on which is printed—
+- **(2)** Despite subsection (1)﻿(b), it is not an offence under that subsection to print, publish, distribute, or deliver a card or leaflet (not being an imitation voting document) on which is printed—
 
   - **(a)** the names of all or any of the candidates and the elective offices for which they are candidates (with or without the name of the organisations or groups to which those candidates are affiliated, and including those who are independent); and
 

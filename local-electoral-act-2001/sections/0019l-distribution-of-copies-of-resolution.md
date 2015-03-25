@@ -19,4 +19,4 @@ If a territorial authority or regional council makes a resolution under section 
 ## History
 
 - Section 19L: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 19L(a)(iv): replaced, on 29 June 2013, by section 10 of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 19L(a)﻿(iv): replaced, on 29 June 2013, by section 10 of the Local Electoral Amendment Act 2013 (2013 No 40).

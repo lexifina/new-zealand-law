@@ -4,7 +4,7 @@
 
 - **(2)** The appeal may be brought by the appellant lodging a notice of appeal in the office of the District Court that is closest to the principal office of the local authority that appointed the electoral officer.
 
-- **(3)** The notice of appeal must be lodged within 7 days after the date on which the appellant receives, under section 48(3)(b), written notice of the decision to which the appeal relates.
+- **(3)** The notice of appeal must be lodged within 7 days after the date on which the appellant receives, under section 48(3)﻿(b), written notice of the decision to which the appeal relates.
 
 - **(4)** Either before or immediately after lodging the notice of appeal, the appellant must serve a copy of the notice of appeal on the electoral officer.
 

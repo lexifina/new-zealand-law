@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Electoral Amendment Act 2015
+
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): section 76
 
 Local Electoral Amendment Act (No 2) 2013

@@ -10,9 +10,9 @@ If section 17 applies, and the election of 1 or more members of a local authorit
 
   - **(i)** issuing and receiving ordinary and special votes and other official documents; and
 
-  - **(ii)** carrying out any power or duty delegated to that officer or officers under section 12(2)(a); or
+  - **(ii)** carrying out any power or duty delegated to that officer or officers under section 12(2)﻿(a); or
 
-  - **(iii)** carrying out any power or duty that the officer or officers have been appointed or engaged to carry out under section 12(2)(b); and
+  - **(iii)** carrying out any power or duty that the officer or officers have been appointed or engaged to carry out under section 12(2)﻿(b); and
 
 - **(d)** if any electors at the election or poll are in a local government area that is not within the district of a territorial authority, the duties referred to in paragraph (c) must, in respect of those electors, be carried out by one of the electoral officers referred to in that paragraph appointed by the local authority for whom the election is held or poll is taken.
 

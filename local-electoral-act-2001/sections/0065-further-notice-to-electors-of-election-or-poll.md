@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 65(2)(da): repealed, on 29 June 2013, by section 19 of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 65(2)﻿(da): repealed, on 29 June 2013, by section 19 of the Local Electoral Amendment Act 2013 (2013 No 40).

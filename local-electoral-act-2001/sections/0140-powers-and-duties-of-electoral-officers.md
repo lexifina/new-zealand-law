@@ -1,6 +1,6 @@
 # Section 140: Powers and duties of electoral officers
 
-Regulations made under section 139(1)(a) may include (without limitation) provision for the following:
+Regulations made under section 139(1)﻿(a) may include (without limitation) provision for the following:
 
 - **(a)** 2 or more electoral officers to undertake specified duties or exercise specified powers in relation to the same election or poll:
 

@@ -30,9 +30,9 @@
 
 - **(8)** The Commission may determine to uphold the proposed boundaries only if it is satisfied of the matters specified in subsection (2).
 
-- **(9)** The Commission must make its determination under subsection (6)(b) before 11 April in the year of the next triennial general election.
+- **(9)** The Commission must make its determination under subsection (6)﻿(b) before 11 April in the year of the next triennial general election.
 
-- **(10)** Section 19S applies to the Commission's determination as if it were made under section 19R(1)(b), and section 19Y(3) to (6) apply with any necessary modifications.
+- **(10)** Section 19S applies to the Commission's determination as if it were made under section 19R(1)﻿(b), and section 19Y(3) to (6) apply with any necessary modifications.
 
 - **(11)** A regional council must not use this section if the regional council—
 
@@ -40,7 +40,7 @@
 
   - **(b)** has, since the last triennial general election, made a resolution under section 19I; or
 
-  - **(c)** has, since the last triennial general election, already made a resolution under this section that was upheld by the Commission under subsection (6)(b).
+  - **(c)** has, since the last triennial general election, already made a resolution under this section that was upheld by the Commission under subsection (6)﻿(b).
 
 ## History
 

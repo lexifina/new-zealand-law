@@ -36,7 +36,7 @@
 
   - **(f)** an illustration of how and where the voter indicates his or her choice or preferences, as the case may be; and
 
-  - **(g)** a warning describing the offences that a person may commit under sections 122(1)(a), 123(1)(c), and 124(b).
+  - **(g)** a warning describing the offences that a person may commit under sections 122(1)﻿(a), 123(1)﻿(c), and 124(b).
 
 - **(3)** Voting documents for an election may contain any other information that the electoral officer considers appropriate to ensure that—
 
@@ -46,5 +46,5 @@
 
 ## History
 
-- Section 75(2)(f): amended, on 29 June 2013, by section 25(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
-- Section 75(2)(g): inserted, on 29 June 2013, by section 25(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 75(2)﻿(f): amended, on 29 June 2013, by section 25(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 75(2)﻿(g): inserted, on 29 June 2013, by section 25(2) of the Local Electoral Amendment Act 2013 (2013 No 40).

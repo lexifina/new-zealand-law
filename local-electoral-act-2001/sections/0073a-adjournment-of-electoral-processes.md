@@ -20,7 +20,7 @@
 
 - **(6)** Before recommending the making of the Order in Council, the Minister—
 
-  - **(a)** must be satisfied, on reasonable grounds, that the order is necessary to ensure that the adverse effects of an emergency (whether local or national) or of anything referred to in section 73(1)(a) to (d) do not deny electors a reasonable opportunity to cast a valid vote, nominate a candidate, or accept nomination as a candidate in relation to the election; and
+  - **(a)** must be satisfied, on reasonable grounds, that the order is necessary to ensure that the adverse effects of an emergency (whether local or national) or of anything referred to in section 73(1)﻿(a) to (d) do not deny electors a reasonable opportunity to cast a valid vote, nominate a candidate, or accept nomination as a candidate in relation to the election; and
 
   - **(b)** must have consulted every local authority and electoral officer that will be affected.
 
@@ -36,4 +36,4 @@
 
 - Section 73A: inserted, on 29 June 2013, by section 24 of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 73A(1): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 73A(7)(a): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 73A(7)﻿(a): amended, on 8 August 2014, by section 76 of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).

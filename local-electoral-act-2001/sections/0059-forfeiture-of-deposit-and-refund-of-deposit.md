@@ -18,12 +18,12 @@
 
   - **(b)** the candidate (other than a candidate who dies before the close of voting) complies with section 112A (which requires candidates to file a return of electoral donations and expenses).
 
-- **(3)** Subsection (2)(a) overrides subsection (1).
+- **(3)** Subsection (2)﻿(a) overrides subsection (1).
 
 ## History
 
 - Section 59(2): substituted, on 25 December 2002, by section 23 of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 59(2)(a)(i): replaced, on 29 June 2013, by section 17(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
-- Section 59(2)(a)(ia): inserted, on 29 June 2013, by section 17(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
-- Section 59(2)(b): replaced, on 29 June 2013, by section 17(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 59(2)﻿(a)﻿(i): replaced, on 29 June 2013, by section 17(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 59(2)﻿(a)﻿(ia): inserted, on 29 June 2013, by section 17(1) of the Local Electoral Amendment Act 2013 (2013 No 40).
+- Section 59(2)﻿(b): replaced, on 29 June 2013, by section 17(2) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 59(3): added, on 25 December 2002, by section 23 of the Local Electoral Amendment Act 2002 (2002 No 85).
