@@ -8,7 +8,7 @@
 
   **ASEAN** means the Association of South East Asian Nations
 
-  **chief executive** means the chief executive of the Ministry of Economic Development
+  **chief executive**, in any provision, means the chief executive of the department responsible for the administration of that provision
 
   **Customs** or **the Customs** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
 
@@ -28,7 +28,7 @@
 
   **manufacturing area** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
 
-  **Minister** means the Minister of Commerce
+  **Minister**, in any provision, means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of that provision
 
   **Normal Tariff** means the rates of duty and the exemptions from duty specified in the column headed Normal Tariff in the Tariff; and includes any modification or amendment thereof that may hereafter be made
 
@@ -79,7 +79,7 @@
 - Section 2(1) *2010 Tariff Document*: inserted, on 8 December 2009, by section 6(2) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 2(1) *AANZFTA*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) *ASEAN*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
-- Section 2(1) *chief executive*: inserted, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 2(1) *chief executive*: replaced, on 26 March 2015, by section 4(1) of the Tariff Amendment Act 2015 (2015 No 36).
 - Section 2(1) *Collector*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *Comptroller*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *Customs* or *the Customs*: substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
@@ -88,6 +88,7 @@
 - Section 2(1) *least developed country*: amended, on 1 January 2010, by section 5(1) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) *less developed country*: amended, on 1 January 2010, by section 5(2) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) *manufacturing area*: substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *Minister*: replaced, on 26 March 2015, by section 4(2) of the Tariff Amendment Act 2015 (2015 No 36).
 - Section 2(1) *Normal Tariff*: amended, on 1 June 2000, by section 3(2)(a) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
 - Section 2(1) *preferential abbreviation*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) *preferential country*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
