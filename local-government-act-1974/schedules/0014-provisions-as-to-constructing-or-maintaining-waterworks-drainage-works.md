@@ -1,6 +1,6 @@
 # Schedule 14: Provisions as to constructing or maintaining waterworks, drainage works, trade wastes systems, and drainage channels, and laying gas pipes or electricity cables, and erecting poles on roads and works not under the control of the council
 
-*Made under ss 379, 380, 402, 426, 433, 445, 454, 477, 501B, 516, 522(1)(c), (d)*
+*Made under ss 379, 380, 402, 426, 433, 445, 454, 477, 501B, 516, 522(1)﻿(c), (d)*
 
 ## 1
 

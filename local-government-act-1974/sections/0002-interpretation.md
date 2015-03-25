@@ -98,7 +98,7 @@
 
   **maritime rules** means maritime rules made under the Maritime Transport Act 1994
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
   **member**, in relation to any local authority, includes any chairperson or mayor
 
@@ -238,9 +238,9 @@
 - Section 2(1) *debt security*: inserted, on 1 November 1989, by section 2(4) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) *Director of Maritime New Zealand*: inserted, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) *Director of Maritime Safety*: repealed, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 2(1) *District Commissioner of Works*: repealed, on 1 April 1988, by section 2(1)(a) of the Local Government Amendment Act 1988 (1988 No 71).
+- Section 2(1) *District Commissioner of Works*: repealed, on 1 April 1988, by section 2(1)﻿(a) of the Local Government Amendment Act 1988 (1988 No 71).
 - Section 2(1) *district community council*: repealed, on 1 November 1989, by section 2(16) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *district council*: amended, on 1 November 1989, by section 2(15)(a) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
+- Section 2(1) *district council*: amended, on 1 November 1989, by section 2(15)﻿(a) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) *district health board*: inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) *district plan, operative*: inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 2(1) *district scheme, operative*: repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
@@ -248,7 +248,7 @@
 - Section 2(1) *elector*: replaced, on 17 June 1986, by section 2(1) of the Local Government Amendment Act 1986 (1986 No 21).
 - Section 2(1) *elector*: amended, on 1 July 2001, by section 151 of the Local Electoral Act 2001 (2001 No 35).
 - Section 2(1) *engineer*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
-- Section 2(1) *Environment Court*: inserted, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 2(1) *Environment Court*: inserted, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2(1) *equity security*: inserted, on 1 November 1989, by section 2(5) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) *farm land*: inserted, on 1 April 1979, by section 3(2) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 2(1) *final scheme*: replaced, on 6 June 1989, by section 2(6) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
@@ -276,12 +276,12 @@
 - Section 2(1) *owner*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 - Section 2(1) *parliamentary elector*: inserted, on 17 June 1986, by section 2(2) of the Local Government Amendment Act 1986 (1986 No 21).
 - Section 2(1) *parliamentary elector*: amended, on 1 July 1994, pursuant to section 284 of the Electoral Act 1993 (1993 No 87).
-- Section 2(1) *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 2(1) *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2(1) *pleasure craft*: inserted, on 29 April 1999, by section 2(1) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
 - Section 2(1) *polling day*: inserted, on 17 June 1986, by section 2(3) of the Local Government Amendment Act 1986 (1986 No 21).
 - Section 2(1) *pollutant*: inserted, on 1 April 1980, by section 8(1) of the Local Government Amendment Act 1979 (1979 No 59).
 - Section 2(1) *principal administrative officer*: replaced, on 1 November 1989, by section 2(10) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 2(1) *principal authority*: repealed, on 25 November 1976, by section 7(2)(a) of the Local Government Amendment Act 1976 (1976 No 55).
+- Section 2(1) *principal authority*: repealed, on 25 November 1976, by section 7(2)﻿(a) of the Local Government Amendment Act 1976 (1976 No 55).
 - Section 2(1) *principal local authority*: inserted, on 1 November 1989, by section 2(10) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) *principal officer*: repealed, on 19 January 1981, by section 2(1) of the Local Government Amendment Act 1980 (1980 No 82).
 - Section 2(1) *property*: inserted, on 1 April 1978, by section 7(2) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).

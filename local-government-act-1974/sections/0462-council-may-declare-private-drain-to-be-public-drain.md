@@ -13,4 +13,4 @@
 ## History
 
 - Section 462: inserted, on 1 April 1980, by section 2 of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 462(3)(a): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 462(3)﻿(a): amended, on 19 January 1981, pursuant to section 2(2) of the Local Government Amendment Act 1980 (1980 No 82).

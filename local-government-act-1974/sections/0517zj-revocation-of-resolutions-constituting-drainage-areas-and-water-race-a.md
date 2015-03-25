@@ -16,5 +16,5 @@
 
 - Section 517ZJ: inserted, on 15 October 1999, by section 11 of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
 - Section 517ZJ heading: amended, on 7 July 2004, by section 18(1) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 517ZJ(1)(a): amended, on 7 July 2004, by section 18(2) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 517ZJ(1)﻿(a): amended, on 7 July 2004, by section 18(2) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 517ZJ(2): amended, on 7 July 2004, by section 18(3) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).

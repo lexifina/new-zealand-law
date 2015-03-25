@@ -6,7 +6,7 @@
 
   - **(b)** with the agreement of the council, abolish any toll gate or reduce the tolls to be taken at any toll gate if the Minister is of the opinion that any toll gate established by a council is not necessary or that the tolls taken thereat are excessive.
 
-- **(2)** Any authority granted under subsection (1)(a) may be granted subject to such terms and conditions as the Minister thinks fit, including, but without limiting the generality of the foregoing provisions of this subsection, terms and conditions as to—
+- **(2)** Any authority granted under subsection (1)﻿(a) may be granted subject to such terms and conditions as the Minister thinks fit, including, but without limiting the generality of the foregoing provisions of this subsection, terms and conditions as to—
 
   - **(a)** the tolls that may be taken:
 
@@ -37,4 +37,4 @@
 ## History
 
 - Section 361: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 361(1)(a): amended, on 7 July 2004, by section 14 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 361(1)﻿(a): amended, on 7 July 2004, by section 14 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).

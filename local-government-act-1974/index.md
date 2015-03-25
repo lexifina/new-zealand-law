@@ -2258,9 +2258,9 @@
 
 ### Part 39A: Navigation
 
-> Part 39A: repealed, on 23 October 2013, by section 85(2)(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+> Part 39A: repealed, on 23 October 2013, by section 85(2)﻿(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
-> Heading: repealed, on 23 October 2013, by section 85(2)(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+> Heading: repealed, on 23 October 2013, by section 85(2)﻿(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 - [Section 650A: Councils may carry out harbour works](sections/0650a-councils-may-carry-out-harbour-works.md) *(repealed)*
 - [Section 650B: Appointment of harbourmasters, enforcement officers, and honorary officers](sections/0650b-appointment-of-harbourmasters-enforcement-officers-and-honorary-office.md) *(repealed)*
@@ -2344,9 +2344,9 @@
 
 ### Part 43: Bylaws
 
-> Part 43: repealed, on 23 October 2013, by section 85(2)(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+> Part 43: repealed, on 23 October 2013, by section 85(2)﻿(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
-> Heading: repealed, on 23 October 2013, by section 85(2)(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+> Heading: repealed, on 23 October 2013, by section 85(2)﻿(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 - [Section 679: This Part to be subject to Bylaws Act 1910](sections/0679-this-part-to-be-subject-to-bylaws-act-1910.md) *(repealed)*
 - [Section 680: Application of Part 43](sections/0680-application-of-part-43.md) *(repealed)*
@@ -2518,25 +2518,25 @@
 
 ### Part 44B: Auckland Regional Services Trust
 
-> Part 44B: repealed, on 1 October 1998, by section 14(1)(e) of the Local Government Amendment Act 1998 (1998 No 89).
+> Part 44B: repealed, on 1 October 1998, by section 14(1)﻿(e) of the Local Government Amendment Act 1998 (1998 No 89).
 
-> Heading: repealed, on 1 October 1998, by section 14(1)(e) of the Local Government Amendment Act 1998 (1998 No 89).
+> Heading: repealed, on 1 October 1998, by section 14(1)﻿(e) of the Local Government Amendment Act 1998 (1998 No 89).
 
-> Heading: repealed, on 1 October 1998, by section 14(1)(e) of the Local Government Amendment Act 1998 (1998 No 89).
+> Heading: repealed, on 1 October 1998, by section 14(1)﻿(e) of the Local Government Amendment Act 1998 (1998 No 89).
 
-> Heading: repealed, on 1 October 1998, by section 14(1)(e) of the Local Government Amendment Act 1998 (1998 No 89).
+> Heading: repealed, on 1 October 1998, by section 14(1)﻿(e) of the Local Government Amendment Act 1998 (1998 No 89).
 
-> Heading: repealed, on 1 October 1998, by section 14(1)(e) of the Local Government Amendment Act 1998 (1998 No 89).
+> Heading: repealed, on 1 October 1998, by section 14(1)﻿(e) of the Local Government Amendment Act 1998 (1998 No 89).
 
-> Heading: repealed, on 1 October 1998, by section 14(1)(e) of the Local Government Amendment Act 1998 (1998 No 89).
+> Heading: repealed, on 1 October 1998, by section 14(1)﻿(e) of the Local Government Amendment Act 1998 (1998 No 89).
 
-> Heading: repealed, on 1 October 1998, by section 14(1)(e) of the Local Government Amendment Act 1998 (1998 No 89).
+> Heading: repealed, on 1 October 1998, by section 14(1)﻿(e) of the Local Government Amendment Act 1998 (1998 No 89).
 
-> Heading: repealed, on 1 October 1998, by section 14(1)(e) of the Local Government Amendment Act 1998 (1998 No 89).
+> Heading: repealed, on 1 October 1998, by section 14(1)﻿(e) of the Local Government Amendment Act 1998 (1998 No 89).
 
-> Heading: repealed, on 1 October 1998, by section 6(1)(c) of the Local Government Amendment Act 1998 (1998 No 89).
+> Heading: repealed, on 1 October 1998, by section 6(1)﻿(c) of the Local Government Amendment Act 1998 (1998 No 89).
 
-> Heading: repealed, on 1 October 1998, by section 14(1)(e) of the Local Government Amendment Act 1998 (1998 No 89).
+> Heading: repealed, on 1 October 1998, by section 14(1)﻿(e) of the Local Government Amendment Act 1998 (1998 No 89).
 
 - [Section 707N: Interpretation](sections/0707n-interpretation.md) *(repealed)*
 
@@ -2626,17 +2626,17 @@
 
 > Part 44C: repealed, on 1 November 2010, pursuant to section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
-> Heading: repealed, on 1 July 2004, by section 48(1)(a) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+> Heading: repealed, on 1 July 2004, by section 48(1)﻿(a) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
 
-> Heading: repealed, on 1 July 2004, by section 48(1)(a) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+> Heading: repealed, on 1 July 2004, by section 48(1)﻿(a) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
 
-> Heading: repealed, on 1 July 2004, by section 48(1)(a) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+> Heading: repealed, on 1 July 2004, by section 48(1)﻿(a) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
 
-> Heading: repealed, on 1 July 2004, by section 48(1)(a) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+> Heading: repealed, on 1 July 2004, by section 48(1)﻿(a) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
 
-> Heading: repealed, on 1 July 2004, by section 48(1)(a) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+> Heading: repealed, on 1 July 2004, by section 48(1)﻿(a) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
 
-> Heading: repealed, on 1 July 2004, by section 48(1)(a) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+> Heading: repealed, on 1 July 2004, by section 48(1)﻿(a) of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
 
 - [Section 707ZZH: Commencement](sections/0707zzh-commencement.md) *(repealed)*
 - [Section 707ZZI: Interpretation](sections/0707zzi-interpretation.md) *(repealed)*

@@ -1,6 +1,6 @@
 # Section 505: Procedure for demanding poll
 
-- **(1)** For the purposes of section 504(3)(a), a demand for a poll is made if—
+- **(1)** For the purposes of section 504(3)﻿(a), a demand for a poll is made if—
 
   - **(a)** the council resolves that a poll be taken; or
 

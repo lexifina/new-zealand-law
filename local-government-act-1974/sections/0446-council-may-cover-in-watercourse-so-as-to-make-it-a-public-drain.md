@@ -34,9 +34,9 @@
 
   - **(d)** publicise the summary of proposal in a way appropriate to the subject matter of the proposal.
 
-- **(6)** The council must not vote on a motion to undertake the proposed work until at least 20 working days after the summary of proposal is first publicised under subsection (5)(d).
+- **(6)** The council must not vote on a motion to undertake the proposed work until at least 20 working days after the summary of proposal is first publicised under subsection (5)﻿(d).
 
-- **(7)** An owner or occupier of land who may be affected by the work may apply to a District Court for an order under subsection (8) at any time between the publicising of the summary of proposal under subsection (5)(d) and 10 days after a resolution of the council is made under subsection (6).
+- **(7)** An owner or occupier of land who may be affected by the work may apply to a District Court for an order under subsection (8) at any time between the publicising of the summary of proposal under subsection (5)﻿(d) and 10 days after a resolution of the council is made under subsection (6).
 
 - **(8)** The court may make an order or orders—
 

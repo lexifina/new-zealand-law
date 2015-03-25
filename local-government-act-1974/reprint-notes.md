@@ -9,7 +9,8 @@ This is a reprint of the Local Government Act 1974 that incorporates all the ame
 ### 2: Legal status
 
 Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under section 17(1) of that Act.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3: Editorial and format changes
 
@@ -17,6 +18,8 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+Local Government Act 1974 Amendment Act 2015
 
 Maritime Transport Amendment Act 2013 (2013 No 84): section 85
 
@@ -42,7 +45,7 @@ Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
 Waste Minimisation Act 2008 (2008 No 89): section 61
 
-Policing Act 2008 (2008 No 72): sections 116(a)(ii), 130(1)
+Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), 130(1)
 
 Local Government Act 1974 Amendment Act 2008 (2008 No 63)
 
@@ -62,7 +65,7 @@ Building Act 2004 (2004 No 72): sections 414, 415(1)
 
 Local Government Act 1974 Amendment Act 2004 (2004 No 64)
 
-Local Government (Auckland) Amendment Act 2004 (2004 No 57): section 48(1)(a)
+Local Government (Auckland) Amendment Act 2004 (2004 No 57): section 48(1)﻿(a)
 
 Land Transport Management Act 2003 (2003 No 118): section 90
 
@@ -76,7 +79,7 @@ Local Government Act 2002 (2002 No 84): sections 262, 266, 267(a), 270
 
 Civil Defence Emergency Management Act 2002 (2002 No 33): section 117
 
-Local Government (Rating) Act 2002 (2002 No 6): sections 137(1), 138(1), 143(1)(c)
+Local Government (Rating) Act 2002 (2002 No 6): sections 137(1), 138(1), 143(1)﻿(c)
 
 Local Government (Elected Member Remuneration and Trading Enterprises) Amendment Act 2001 (2001 No 98)
 
@@ -106,7 +109,7 @@ Local Government Amendment Act (No 3) 1997 (1997 No 95)
 
 Local Government Amendment Act 1997
 
-Resource Management Amendment Act 1996 (1996 No 160): section 6(2)(a)
+Resource Management Amendment Act 1996 (1996 No 160): section 6(2)﻿(a)
 
 Local Government Amendment Act (No 3) 1996
 

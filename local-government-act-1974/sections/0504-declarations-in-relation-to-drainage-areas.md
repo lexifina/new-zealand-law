@@ -52,7 +52,7 @@
 
   - **(d)** publicise the summary of proposal in a way appropriate to the subject matter of the proposal.
 
-- **(5)** The council must not vote on a motion to make the declaration until at least 20 working days after the summary of proposal is first publicised under subsection (4)(d).
+- **(5)** The council must not vote on a motion to make the declaration until at least 20 working days after the summary of proposal is first publicised under subsection (4)﻿(d).
 
 ## History
 

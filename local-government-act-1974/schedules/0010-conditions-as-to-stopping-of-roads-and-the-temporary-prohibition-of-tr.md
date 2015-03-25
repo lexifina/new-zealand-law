@@ -18,7 +18,7 @@ The council shall also forthwith after that first publication serve a notice in 
 
 ## 3
 
-A notice of the proposed stoppage shall during the period between the first publication of the notice and the expiration of the last day for lodging objections as aforesaid be kept fixed in a conspicuous place at each end of the road proposed to be stopped:
+A notice of the proposed stoppage shall, during the period between the first publication of the notice and the expiration of the last day for lodging objections as aforesaid, be kept fixed in a conspicuous place at each end of the road proposed to be stopped:
 
 provided that the council shall not be deemed to have failed to comply with the provisions of this clause in any case where any such notice is removed without the authority of the council, but in any such case the council shall, as soon as conveniently may be after being informed of the unauthorised removal of the notice, cause a new notice complying with the provisions of this clause to be affixed in place of the notice so removed and to be kept so affixed for the period aforesaid.
 
@@ -30,7 +30,7 @@ If no objections are received within the time limited as aforesaid, the council 
 
 If objections are received as aforesaid, the council shall, after the expiration of the period within which an objection must be lodged, unless it decides to allow the objections, send the objections together with the plans aforesaid, and a full description of the proposed alterations to the Environment Court.
 
-> Schedule 10 clause 5: amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+> Schedule 10 clause 5: amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 ## 6
 
@@ -38,19 +38,19 @@ The Environment Court shall consider the district plan, the plan of the road pro
 
 > Schedule 10 clause 6: replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 
-> Schedule 10 clause 6: amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+> Schedule 10 clause 6: amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 ## 7
 
 If the Environment Court reverses the decision of the council, no proceedings shall be entertained by the Environment Court for stopping the road for 2 years thereafter.
 
-> Schedule 10 clause 7: amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+> Schedule 10 clause 7: amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 ## 8
 
 If the Environment Court confirms the decision of the council, the council may declare by public notice that the road is stopped; and the road shall, subject to the council's compliance with clause 9, thereafter cease to be a road.
 
-> Schedule 10 clause 8: amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+> Schedule 10 clause 8: amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 ## 9
 
@@ -64,7 +64,7 @@ The Chief Surveyor shall allocate a new description of the land comprising the s
 
 ## 11
 
-The council may, subject to such conditions as it thinks fit (including the imposition of a reasonable bond), and after consultation with the Police and the Ministry of Transport, close any road or part of a road to all traffic or any specified type of traffic (including pedestrian traffic)—
+The council may, subject to such conditions as it thinks fit (including the imposition of a reasonable bond), and after consultation with the Police and the New Zealand Transport Agency, close any road or part of a road to all traffic or any specified type of traffic (including pedestrian traffic)—
 
 - **(a)** while the road, or any drain, water race, pipe, or apparatus under, upon, or over the road is being constructed or repaired; or
 
@@ -79,6 +79,8 @@ The council may, subject to such conditions as it thinks fit (including the impo
 provided that no road may be closed for any purpose specified in paragraph (e) if that closure would, in the opinion of the council, be likely to impede traffic unreasonably.
 
 > Schedule 10 clause 11: replaced, on 14 August 1986, by section 14(1) of the Local Government Amendment Act (No 3) 1986 (1986 No 50).
+
+> Schedule 10 clause 11: amended, on 26 March 2015, by section 5 of the Local Government Act 1974 Amendment Act 2015 (2015 No 20).
 
 ## 11A
 

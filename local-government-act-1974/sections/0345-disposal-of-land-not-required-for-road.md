@@ -18,7 +18,7 @@
 
 - **(1A)** To avoid doubt, this section does not apply to the common marine and coastal area within the meaning of the Marine and Coastal Area (Takutai Moana) Act 2011.
 
-- **(2)** Where the council pursuant to subsection (1)(a)(i) sells the land to the owner or owners of any adjoining land, it may require, notwithstanding the provisions of any other enactment, the amalgamation of that land with the adjoining land under 1 certificate of title.
+- **(2)** Where the council pursuant to subsection (1)﻿(a)﻿(i) sells the land to the owner or owners of any adjoining land, it may require, notwithstanding the provisions of any other enactment, the amalgamation of that land with the adjoining land under 1 certificate of title.
   The District Land Registrar may, if he thinks fit, dispense with any survey that would otherwise be required for the purposes of the issue of a certificate of title under this section, and may issue a certificate of title limited as to parcels.
 
 - **(2A)** Where the council acting under subsection (2) requires the amalgamation of the land sold with the adjoining land under 1 certificate of title—
@@ -46,7 +46,7 @@
 ## History
 
 - Section 345: inserted, on 1 April 1979, by section 2 of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 345(1)(a): amended, on 7 July 2004, by section 11 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 345(1)﻿(a): amended, on 7 July 2004, by section 11 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 345(1A): replaced, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 345(2A): inserted, on 14 January 1983, by section 22 of the Local Government Amendment Act (No 2) 1982 (1982 No 166).
 - Section 345(2B): inserted, on 14 January 1983, by section 22 of the Local Government Amendment Act (No 2) 1982 (1982 No 166).

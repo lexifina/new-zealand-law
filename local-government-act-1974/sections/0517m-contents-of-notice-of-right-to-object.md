@@ -18,7 +18,7 @@ Every notice given under section 517L must—
 
   all the objections received by the local authority will be forwarded to the Commission for determination in accordance with section 517T:
 
-- **(e)** advise that, where a local authority receives an objection under paragraph (d)(i) or paragraph (d)(ii), any objections received by the local authority under paragraph (d)(iii) will also be forwarded to the Commission, notwithstanding that those objections are from scheme users who are occupiers of less than 5% of the number of separately rateable properties served by the land drainage scheme or water race scheme.
+- **(e)** advise that, where a local authority receives an objection under paragraph (d)﻿(i) or paragraph (d)﻿(ii), any objections received by the local authority under paragraph (d)﻿(iii) will also be forwarded to the Commission, notwithstanding that those objections are from scheme users who are occupiers of less than 5% of the number of separately rateable properties served by the land drainage scheme or water race scheme.
 
 ## History
 

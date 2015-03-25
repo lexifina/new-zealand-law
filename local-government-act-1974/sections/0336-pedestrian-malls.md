@@ -26,13 +26,13 @@
 
 - **(5)** The decision of the Environment Court under subsection (4) is final.
 
-- **(6)** Subsections (2)(b) and (3) to (5) do not apply to a declaration that gives effect to the provisions of an operative district plan under the Resource Management Act 1991.
+- **(6)** Subsections (2)﻿(b) and (3) to (5) do not apply to a declaration that gives effect to the provisions of an operative district plan under the Resource Management Act 1991.
 
 - **(7)** Every person commits an offence who drives, rides, or parks any vehicle or rides any animal, or causes or permits any vehicle to be driven, ridden, or parked or any animal to be ridden, in contravention of a declaration (including a declaration modified by the Environment Court).
 
 - **(8)** A declaration (including a modified declaration) may be revoked or varied by a subsequent declaration using the procedure in subsection (1), and that subsection applies with all necessary modifications.
 
-- **(9)** For the purposes of subsection (1), the public notice required by section 83(1)(e) of the Local Government Act 2002 must explain the right of appeal under subsection (3).
+- **(9)** For the purposes of subsection (1), the public notice required by section 83(1)﻿(e) of the Local Government Act 2002 must explain the right of appeal under subsection (3).
 
 - **(10)** In this section,—
 

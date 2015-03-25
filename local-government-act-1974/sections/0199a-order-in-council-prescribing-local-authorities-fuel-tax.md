@@ -6,7 +6,7 @@
 
   - **(b)** prescribe the scale rates for specified engine fuel.
 
-- **(2)** The scale rates of the local authorities fuel tax prescribed by an Order in Council under subsection (1)(b) may not exceed the rate of the local authorities fuel tax scale rates set out in Schedule 6 for any class of engine fuel—
+- **(2)** The scale rates of the local authorities fuel tax prescribed by an Order in Council under subsection (1)﻿(b) may not exceed the rate of the local authorities fuel tax scale rates set out in Schedule 6 for any class of engine fuel—
 
   - **(a)** for which the specified engine fuel is a functional substitute; or
 
@@ -17,4 +17,4 @@
 ## History
 
 - Section 199A: inserted, on 1 October 2008, by section 17 of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
-- Section 199A(1)(a): replaced, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 199A(1)﻿(a): replaced, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).

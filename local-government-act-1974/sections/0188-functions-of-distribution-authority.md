@@ -2,7 +2,7 @@
 
 The functions of a distribution authority shall be—
 
-- **(a)** of its own motion or at the request of 2 or more component authorities of the tax area, convene such meetings as may be required for the purposes of section 186:
+- **(a)** of its own motion or at the request of 2 or more component authorities of the tax area, to convene such meetings as may be required for the purposes of section 186:
 
 - **(b)** to collect and distribute the proceeds of the tax within the tax area in accordance with section 198:
 

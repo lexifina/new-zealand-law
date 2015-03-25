@@ -1,6 +1,6 @@
 # Section 505B: Petition to make declaration
 
-- **(1)** A petition for a declaration is made under section 504(3)(b) if—
+- **(1)** A petition for a declaration is made under section 504(3)﻿(b) if—
 
   - **(a)** a majority of the electors in the relevant area petition the local authority to make the proposed declaration under section 504(1); and
 

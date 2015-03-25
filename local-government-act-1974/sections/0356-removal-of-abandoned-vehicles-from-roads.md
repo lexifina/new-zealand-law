@@ -14,7 +14,7 @@
 
     - **(ii)** in the case of a category B vehicle, identifying the owner of the vehicle by reference to such numbers and by searching the motor vehicle security register or otherwise:
 
-  - **(d)** after making reasonable efforts to give notice under paragraph (c), the council may give not less than 10 working days' notice, by advertisement in 2  issues of a daily newspaper circulating in the district in which the road is situated, of its intention to sell the vehicle, but if the council is satisfied that the condition of the vehicle is such that it is of little or no value, it may dispense with the giving of such notice:
+  - **(d)** after making reasonable efforts to give notice under paragraph (c), the council may give not less than 10 working days' notice, by advertisement in 2 issues of a daily newspaper circulating in the district in which the road is situated, of its intention to sell the vehicle, but if the council is satisfied that the condition of the vehicle is such that it is of little or no value, it may dispense with the giving of such notice:
 
   - **(e)** at any time after the expiration of a notice given in accordance with paragraph (d) or at any time after the giving of such notice has been dispensed with under that paragraph, the council may sell or otherwise dispose of the vehicle to any person or otherwise dispose of the vehicle in such manner as the council thinks fit, and any person to whom such a vehicle is sold or disposed of shall thereupon become the lawful owner of the vehicle:
 
@@ -38,7 +38,7 @@
 
   - **(c)** paragraph (c) of that subsection shall apply as if the vehicle were a category B vehicle.
 
-- **(4)** If, after a search of the motor vehicle security register in accordance with subsection (2)(c)(ii) or subsection (3)(c), it is found that the vehicle is subject to a registered security interest, the council shall, before selling or otherwise disposing of the vehicle, notify the holder of that interest of its intention to sell or otherwise dispose of the vehicle.
+- **(4)** If, after a search of the motor vehicle security register in accordance with subsection (2)﻿(c)﻿(ii) or subsection (3)﻿(c), it is found that the vehicle is subject to a registered security interest, the council shall, before selling or otherwise disposing of the vehicle, notify the holder of that interest of its intention to sell or otherwise dispose of the vehicle.
 
 - **(5)** For the purposes of this section,—
 
@@ -59,11 +59,11 @@
 ## History
 
 - Section 356: replaced, on 1 April 1993, by section 2(1) of the Local Government Amendment Act (No 3) 1992 (1992 No 113).
-- Section 356(2)(a): amended, on 28 June 2006, by section 4(1) of the Local Government Act 1974 Amendment Act 2006 (2006 No 27).
-- Section 356(2)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 356(2)(b): amended, on 28 June 2006, by section 4(2) of the Local Government Act 1974 Amendment Act 2006 (2006 No 27).
-- Section 356(2)(c): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 356(2)(h): amended, on 28 June 2006, by section 4(3) of the Local Government Act 1974 Amendment Act 2006 (2006 No 27).
-- Section 356(3)(a): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 356(3)(b): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 356(2)﻿(a): amended, on 28 June 2006, by section 4(1) of the Local Government Act 1974 Amendment Act 2006 (2006 No 27).
+- Section 356(2)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 356(2)﻿(b): amended, on 28 June 2006, by section 4(2) of the Local Government Act 1974 Amendment Act 2006 (2006 No 27).
+- Section 356(2)﻿(c): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 356(2)﻿(h): amended, on 28 June 2006, by section 4(3) of the Local Government Act 1974 Amendment Act 2006 (2006 No 27).
+- Section 356(3)﻿(a): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 356(3)﻿(b): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 356(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

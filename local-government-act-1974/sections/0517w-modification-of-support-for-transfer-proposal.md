@@ -14,11 +14,11 @@
 
   - **(e)** states the local authority's obligations under subsection (3).
 
-- **(3)** Within 7 days after the date specified under subsection (2)(c), the local authority must determine whether—
+- **(3)** Within 7 days after the date specified under subsection (2)﻿(c), the local authority must determine whether—
 
-  - **(a)** after deleting any signature that is the subject of an application under subsection (2)(c); and
+  - **(a)** after deleting any signature that is the subject of an application under subsection (2)﻿(c); and
 
-  - **(b)** after, counting, as if it were a signature to the petition, any support for the petition recorded in accordance with an application under subsection (2)(d),—
+  - **(b)** after counting, as if it were a signature to the petition, any support for the petition recorded in accordance with an application under subsection (2)﻿(d),—
 
   the number of valid signatures on the transfer petition is equal to or greater than 75% of the number of separately rateable properties served by the land drainage scheme or water race scheme.
 

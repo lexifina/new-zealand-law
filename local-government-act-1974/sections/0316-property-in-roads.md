@@ -27,4 +27,4 @@
 - Section 316(2): replaced, on 7 July 2004, by section 4 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 316(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 316(3): replaced, on 7 July 2004, by section 4 of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 316(4)(c): amended, on 23 July 1988, by section 11(2) of the Local Government Amendment Act (No 3) 1988 (1988 No 109).
+- Section 316(4)﻿(c): amended, on 23 July 1988, by section 11(2) of the Local Government Amendment Act (No 3) 1988 (1988 No 109).

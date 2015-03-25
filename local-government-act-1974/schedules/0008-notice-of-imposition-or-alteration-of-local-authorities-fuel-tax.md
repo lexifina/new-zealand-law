@@ -20,5 +20,5 @@ Principal Administrative Officer of [*name of taxing authority*], distribution a
 
 ## History
 
-- Schedule 8: inserted, on 1 April 1978, by section 7(1)(b) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Schedule 8: inserted, on 1 April 1978, by section 7(1)﻿(b) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 - Schedule 8 heading: amended, on 1 October 2008, by section 21(1) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).

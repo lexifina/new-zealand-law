@@ -25,7 +25,7 @@
 
 - **(10)** Neither the Crown nor the Minister of Transport nor the council shall be liable for damages in respect of any accident arising out of the existence of a gate or cattle stop across any road erected under a permit granted pursuant to this section.
 
-- **(11)** The power conferred by this section to erect and maintain any swing gate or cattle stop on any road shall be deemed to include power to fence the road up to that gate or cattle stop and to maintain that fence, and every reference in this section to a *swing gate* or *cattle stop* shall be deemed to include a reference to such a fence.
+- **(11)** The power conferred by this section to erect and maintain any swing gate or cattle stop on any road shall be deemed to include power to fence the road up to that gate or cattle stop and to maintain that fence, and every reference in this section to a **swing gate** or **cattle stop** shall be deemed to include a reference to such a fence.
 
 - **(12)** This section shall apply with respect to every gate or cattle stop and fence lawfully erected across any road at the commencement of this Part pursuant to a permit granted under section 141 or section 142 or section 144 of the Public Works Act 1928 or section 11 of the Public Works Amendment Act 1935, as if it had been erected pursuant to a permit granted under this section.
 
