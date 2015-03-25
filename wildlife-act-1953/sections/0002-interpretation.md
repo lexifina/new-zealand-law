@@ -176,7 +176,7 @@
 
   **take**, and all references thereto, include taking, catching, or pursuing by any means or device, and also include the attempt to take
 
-  **threatened species** means any marine wildlife that is for the time being declared by a notice under subsection (1)(a) to be a threatened species
+  **threatened species** means any marine wildlife that is for the time being declared by a notice under subsection (1A) to be a threatened species
 
   **wildlife** means any animal that is living in a wild state; and includes any such animal or egg or offspring of any such animal held or hatched or born in captivity, whether pursuant to an authority granted under this Act or otherwise; but does not include any animals of any species specified in Schedule 6 (being animals that are wild animals subject to the Wild Animals Control Act 1977)
 
@@ -232,6 +232,7 @@
 - Section 2(1) *Secretary*: repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *society*: repealed, on 10 April 1990, by section 65 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2(1) *threatened species*: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 2(1) *threatened species*: amended, on 26 March 2015, by section 4 of the Wildlife Amendment Act 2015 (2015 No 39).
 - Section 2(1) *wildlife*: replaced, on 19 September 1980, by section 2(2) of the Wildlife Amendment Act 1980 (1980 No 17).
 - Section 2(1) *wildlife management reserve*: inserted, on 19 September 1980, by section 2(3) of the Wildlife Amendment Act 1980 (1980 No 17).
 - Section 2(1) *wildlife refuge*: replaced, on 19 September 1980, by section 2(4) of the Wildlife Amendment Act 1980 (1980 No 17).
