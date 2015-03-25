@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Ngāti Manuhiri Claims Settlement Amendment Act 2015
+
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8

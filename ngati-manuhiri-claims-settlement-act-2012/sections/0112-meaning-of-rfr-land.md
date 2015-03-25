@@ -6,7 +6,7 @@
 
     - **(i)** is vested in the Crown; or
 
-    - **(ii)** is held in fee simple by the Crown or a Crown body; or
+    - **(ii)** is held in fee simple by the Crown; or
 
     - **(iii)** is a reserve vested in an administering body that derived title to the reserve from the Crown; and
 
@@ -31,3 +31,7 @@
   - **(c)** the land's RFR period ends; or
 
   - **(d)** for a specified RFR property, notice is given for the property under section 113.
+
+## History
+
+- Section 112(1)(a)(ii): amended, on 26 March 2015, by section 4 of the Ngāti Manuhiri Claims Settlement Amendment Act 2015 (2015 No 28).
