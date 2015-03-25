@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Sale and Supply of Alcohol Amendment Act 2015
+
 Auctioneers Act 2013 (2013 No 148): section 28(3)
 
 Sale and Supply of Alcohol Amendment Act 2013

@@ -6,7 +6,7 @@
 
   - **(b)** is satisfied that the appellant did not make submissions as part of the special consultative procedure on the draft local alcohol policy concerned.
 
-- **(2)** The licensing authority must ask the territorial authority concerned to reconsider an element of a draft local alcohol policy appealed against if it is satisfied that—
+- **(2)** The licensing authority must ask the territorial authority concerned to reconsider an element of a provisional local alcohol policy appealed against if it is satisfied that—
 
   - **(a)** the appellant made submissions as part of the special consultative procedure on the draft local alcohol policy concerned; and
 
@@ -17,3 +17,7 @@
 - **(4)** The appellant has no right of appeal against the decision of the licensing authority.
 
 - **(5)** Subsection (4) does not limit or affect the Judicature Amendment Act 1972.
+
+## History
+
+- Section 83(2): amended, on 26 March 2015, by section 5 of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).

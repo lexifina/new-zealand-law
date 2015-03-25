@@ -6,4 +6,8 @@
 
   - **(b)** any different conditions, relating to any matter, that the authority or committee thinks fit.
 
-- **(2)** If the committee refuses to renew the licence, it must state the day on which the licence expires, and that day must be no later than 3 months after the date of its decision.
+- **(2)** If the licensing authority or the committee refuses to renew the licence, it must state the day on which the licence expires, and that day must be no later than 3 months after the date of its decision.
+
+## History
+
+- Section 135(2): amended, on 26 March 2015, by section 7 of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).

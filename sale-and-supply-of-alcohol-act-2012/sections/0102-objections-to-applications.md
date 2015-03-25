@@ -6,10 +6,17 @@
 
 - **(3)** No objection may be made in relation to a matter other than a matter specified in section 105.
 
-- **(4)** An objection may be made only in relation to the suitability of the applicant if—
+- **(4)** This subsection applies to an application—
 
-  - **(a)** the application relates to any premises for which a licence is in force; and
+  - **(a)** for a licence for premises that is of the same kind as the licence currently in force for those premises; and
 
-  - **(b)** the applicant seeks conditions the same as applying to that licence.
+  - **(b)** in which the conditions sought are the same as apply to that licence.
+
+- **(4A)** In the case of an application to which subsection (4) applies, the ground for an objection may not relate to any matter other than the suitability of the applicant.
 
 - **(5)** The secretary of the licensing committee concerned must give a copy of every objection to the applicant.
+
+## History
+
+- Section 102(4): replaced, on 26 March 2015, by section 6 of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
+- Section 102(4A): inserted, on 26 March 2015, by section 6 of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).

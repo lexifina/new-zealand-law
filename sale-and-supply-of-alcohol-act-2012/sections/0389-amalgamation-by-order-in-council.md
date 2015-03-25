@@ -6,7 +6,7 @@
 
   - **(b)** copies of the latest audited financial statements of each trust.
 
-- **(2)** On the recommendation of the Minister tendered at the request of each of the amalgamating trusts, the Governor-General may, by Order in Council, —
+- **(2)** On the recommendation of the Minister tendered at the request of each of the amalgamating trusts, the Governor-General may, by Order in Council,—
 
   - **(a)** amalgamate 2 or more community trusts into 1 new community trust; and
 

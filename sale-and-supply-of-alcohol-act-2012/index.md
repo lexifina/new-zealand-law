@@ -352,7 +352,7 @@
 - [Section 229: Temporary manager](sections/0229-temporary-manager.md)
 - [Section 230: Acting manager](sections/0230-acting-manager.md)
 - [Section 231: Notice of appointment, etc, of manager, temporary manager, or acting manager](sections/0231-notice-of-appointment-etc-of-manager-temporary-manager-or-acting-manag.md)
-- [Section 232: Licensees to keep record of temporary and acting managers](sections/0232-licensees-to-keep-record-of-temporary-and-acting-managers.md)
+- [Section 232: Licensees to keep record of managers, acting managers, and temporary managers](sections/0232-licensees-to-keep-record-of-managers-acting-managers-and-temporary-man.md)
 
 #### Subpart 8: Offences and closure of premises
 
