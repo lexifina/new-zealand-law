@@ -16,10 +16,10 @@
 
   - **(e)** shall be accompanied by a statement giving details of the total number of members in each category of member as recorded in the register kept pursuant to section 130.
 
-- **(4)** The annual return sent to the Registrar must be accompanied by the auditor's report on the financial statements referred to in subsection (3)(b).
+- **(4)** The annual return sent to the Registrar must be accompanied by the auditor's report on the financial statements referred to in subsection (3)﻿(b).
 
 ## History
 
-- Section 127(3)(b): replaced, on 1 April 2014, by section 79(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 127(3)(c): repealed, on 1 April 2014, by section 79(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 127(3)﻿(b): replaced, on 1 April 2014, by section 79(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 127(3)﻿(c): repealed, on 1 April 2014, by section 79(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 127(4): replaced, on 1 April 2014, by section 79(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

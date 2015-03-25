@@ -12,7 +12,7 @@
 
     - **(iii)** an incorporated society registered under the Incorporated Societies Act 1908; and
 
-  - **(c)** the designation referred to in section 17(1)(a) were that of a credit union.
+  - **(c)** the designation referred to in section 17(1)﻿(a) were that of a credit union.
 
 - **(2)** On any application for registration of a credit union or its rules or an amendment to its rules, the Registrar may require from the applicant such information or evidence as may be reasonable to show that the applicant will be or is bona fide carrying on the business of a credit union in accordance with this Part.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 104(1)(b): substituted, on 22 November 2006, by section 6 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 104(1)﻿(b): substituted, on 22 November 2006, by section 6 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).

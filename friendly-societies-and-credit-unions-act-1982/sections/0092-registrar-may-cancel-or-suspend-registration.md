@@ -20,7 +20,7 @@
 
 - **(3)** Before cancelling or suspending the registration of a society or branch under this section, the Registrar shall give to the society or, as the case may be, branch not less than 2 months' notice in writing, specifying briefly the reasons for the proposed cancellation or suspension, except no notice need be given in the case of—
 
-  - **(a)** a cancellation or suspension pursuant to subsection (1)(f) or (g); or
+  - **(a)** a cancellation or suspension pursuant to subsection (1)﻿(f) or (g); or
 
   - **(b)** the renewal of a suspension for a further period under subsection (1).
 

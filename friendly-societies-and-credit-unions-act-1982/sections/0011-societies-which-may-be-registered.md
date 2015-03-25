@@ -16,7 +16,7 @@
 
 - **(3A)** Subsection (3) does not apply to a licensed insurer.
 
-- **(4)** In the case of specially authorised societies and their registered branches (if any) established pursuant to subsection (1)(d)—
+- **(4)** In the case of specially authorised societies and their registered branches (if any) established pursuant to subsection (1)﻿(d)—
 
   - **(a)** the rules shall bind the society or registered branch and its members, and all persons claiming through them respectively, to the same extent as if each member had subscribed his name and (where appropriate) affixed his seal, and there were in such rules a covenant on the part of himself, his executors and administrators, to conform to such rules subject to the provisions of this Act:
 

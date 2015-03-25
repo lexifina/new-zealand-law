@@ -4,6 +4,6 @@
 
   - **(a)** the period of 7 days after the commencement of the proceedings:
 
-  - **(b)** the period of 3 months referred to in section 94(6)(a) or, as the case may require, section 95(6)(a).
+  - **(b)** the period of 3 months referred to in section 94(6)﻿(a) or, as the case may require, section 95(6)﻿(a).
 
 - **(2)** Where an order is made setting aside the dissolution of a society or branch, the society or branch shall give notice of the order to the Registrar within 7 days after the order is made.

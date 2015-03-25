@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 57(1)(f): added, on 10 July 1987, by section 2 of the Friendly Societies and Credit Unions Amendment Act 1987 (1987 No 142).
+- Section 57(1)﻿(f): added, on 10 July 1987, by section 2 of the Friendly Societies and Credit Unions Amendment Act 1987 (1987 No 142).

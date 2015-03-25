@@ -19,5 +19,5 @@
 ## History
 
 - Section 65(1): amended, on 1 April 2014, by section 70(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 65(1)(ab): inserted, on 1 April 2014, by section 70(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 65(1)(ac): inserted, on 1 April 2014, by section 70(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 65(1)﻿(ab): inserted, on 1 April 2014, by section 70(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 65(1)﻿(ac): inserted, on 1 April 2014, by section 70(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

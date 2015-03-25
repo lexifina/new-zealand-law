@@ -10,7 +10,7 @@
 
   - **(c)** using, in reference to the person, society, or body of persons, any name, title, or descriptive expression containing the words “credit union”, “money club”, “savings society”, or “loan society”, or any cognate term or any derivative of those words, when trading, carrying on business, or advertising for share capital, deposits, or loan funds.
 
-- **(3)** Nothing in subsection (2)(c) shall apply to—
+- **(3)** Nothing in subsection (2)﻿(c) shall apply to—
 
   - **(a)** the use by an officer or employee of a credit union of a title or descriptive expression indicating his office or post with the credit union; or
 

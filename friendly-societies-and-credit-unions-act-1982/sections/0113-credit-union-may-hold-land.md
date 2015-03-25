@@ -18,7 +18,7 @@
 
 - **(7)** No purchaser, assignee, mortgagee, or tenant shall be bound to inquire as to the authority for any sale, exchange, mortgage, or lease by the trustees, and the receipt of the trustees shall be a discharge for all money arising from or in connection with the sale, exchange, mortgage, or lease.
 
-- **(8)** Subject, in the case of an instrument affecting land under the Land Transfer Act 1952, to the provisions of section 33 (as applied by section 112(3)(e)), every document to be executed by a credit union in the exercise of any powers conferred on it by this section may (if its rules so provide) be executed by a majority of the trustees in whom the property of the credit union is vested.
+- **(8)** Subject, in the case of an instrument affecting land under the Land Transfer Act 1952, to the provisions of section 33 (as applied by section 112(3)﻿(e)), every document to be executed by a credit union in the exercise of any powers conferred on it by this section may (if its rules so provide) be executed by a majority of the trustees in whom the property of the credit union is vested.
 
 ## History
 

@@ -26,7 +26,7 @@ In this Act, unless the context otherwise requires,—
 
 **bank** means a person carrying on in New Zealand the business of banking; and includes the Reserve Bank of New Zealand, the Post Office Bank Limited, any private savings bank company's successor under the Private Savings Banks (Transfer of Undertakings) Act 1992, and any trustee bank's successor company constituted under the Companies Act 1993
 
-**benevolent society** means a society of the kind specified in section 11(1)(b)
+**benevolent society** means a society of the kind specified in section 11(1)﻿(b)
 
 **branch** means any number of the members of a society, under the control of a central body, having a separate fund administered by themselves or by a committee or officers appointed by themselves, and bound to contribute to a fund under the control of a central body; and includes a branch of a branch of a society
 
@@ -42,7 +42,7 @@ In this Act, unless the context otherwise requires,—
 
 **financial year** means the financial year of every registered society or branch or credit union, being a period of 12 months ending with 1 December or such other day as may be provided in the rules of the society, branch, or credit union
 
-**friendly society** means a society of the kind specified in section 11(1)(a)
+**friendly society** means a society of the kind specified in section 11(1)﻿(a)
 
 **generally accepted accounting practice** has the same meaning as in section 8 of the Financial Reporting Act 2013
 
@@ -74,13 +74,13 @@ In this Act, unless the context otherwise requires,—
 
 **share**, in relation to a credit union, means a share in the capital of that credit union
 
-**specially authorised society** means a society of a kind authorised by the Minister pursuant to section 11(1)(d); but does not include a credit union
+**specially authorised society** means a society of a kind authorised by the Minister pursuant to section 11(1)﻿(d); but does not include a credit union
 
 **special resolution**, where required under this Act, means a resolution passed in the manner prescribed by section 82
 
 **trustee company** means a trustee company within the meaning of the Trustee Companies Act 1967
 
-**working men's club** means a society of the kind specified in section 11(1)(c).
+**working men's club** means a society of the kind specified in section 11(1)﻿(c).
 
 ## History
 

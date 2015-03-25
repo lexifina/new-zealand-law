@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Friendly Societies and Credit Unions Amendment Act 2015
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): sections 64–85
 
 Companies Amendment Act 2013 (2013 No 111): section 14

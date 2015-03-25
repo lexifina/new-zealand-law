@@ -16,7 +16,7 @@
 - [Section 7: Functions of Registrar](sections/0007-functions-of-registrar.md)
 - [Section 8: Powers of inspection of records by Registrar](sections/0008-powers-of-inspection-of-records-by-registrar.md)
 - [Section 9: Registrar may publish statements, etc](sections/0009-registrar-may-publish-statements-etc.md)
-- [Section 10: Annual report](sections/0010-annual-report.md)
+- [Section 10: Annual report](sections/0010-annual-report.md) *(repealed)*
 
 ### Part 2: Friendly and other societies
 

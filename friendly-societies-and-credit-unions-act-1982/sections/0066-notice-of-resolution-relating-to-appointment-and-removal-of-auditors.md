@@ -1,6 +1,6 @@
 # Section 66: Notice of resolution relating to appointment and removal of auditors
 
-- **(1)** For the purposes of section 65(1)(a), a resolution at a general meeting of a registered society or branch—
+- **(1)** For the purposes of section 65(1)﻿(a), a resolution at a general meeting of a registered society or branch—
 
   - **(a)** appointing another auditor or auditors in place of a retiring qualified auditor; or
 

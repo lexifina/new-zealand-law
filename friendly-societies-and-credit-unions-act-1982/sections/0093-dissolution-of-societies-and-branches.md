@@ -4,7 +4,7 @@
 
   - **(a)** upon the happening of any event declared by the rules to lead to the termination of the society or branch; or
 
-  - **(b)** by the consent of not less than 75% of the members of the society or banch testified by their signatures to the instrument of dissolution and also, in the case of a branch of a society, with the consent of the central body of the society and in accordance with the society's rules; or
+  - **(b)** by the consent of not less than 75% of the members of the society or branch testified by their signatures to the instrument of dissolution and also, in the case of a branch of a society, with the consent of the central body of the society and in accordance with the society's rules; or
 
   - **(c)** by the award of the Registrar under section 95.
 

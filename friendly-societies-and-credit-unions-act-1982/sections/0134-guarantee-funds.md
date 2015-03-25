@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 134(1)(a): amended, on 31 August 2012, by section 15(1) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 134(1)﻿(a): amended, on 31 August 2012, by section 15(1) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 - Section 134(3): amended, on 31 August 2012, by section 15(2) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 - Section 134(5): amended, on 31 August 2012, by section 15(3) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 - Section 134(5): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).

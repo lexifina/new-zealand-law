@@ -8,10 +8,10 @@
 
   - **(b)** of the grant of probate of the will of the member or other person or of letters of administration to his estate.
 
-- **(2)** Subsection (1)(a) shall not apply to deaths at sea or out of New Zealand, nor to a death where the body cannot be found, nor to any death certified by a coroner to be the subject of a pending inquiry, nor to any case where the Registrar, on being satisfied of the fact of death, grants an exemption from this section.
+- **(2)** Subsection (1)﻿(a) shall not apply to deaths at sea or out of New Zealand, nor to a death where the body cannot be found, nor to any death certified by a coroner to be the subject of a pending inquiry, nor to any case where the Registrar, on being satisfied of the fact of death, grants an exemption from this section.
 
 ## History
 
-- Section 45(1)(a): substituted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 45(1)(ab): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 45(1)﻿(a): substituted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 45(1)﻿(ab): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 45(2): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).

@@ -16,7 +16,7 @@
 
   - **(e)** to provide any other services specified in subsection (4).
 
-- **(4)** Specified services for the purposes of subsection (3)(e) are—
+- **(4)** Specified services for the purposes of subsection (3)﻿(e) are—
 
   - **(a)** receiving deposits or subscriptions (other than subscriptions solely of an annual or periodic nature to be used for the association's purposes) from its component members for purposes specified in its rules:
 
@@ -36,5 +36,5 @@
 
 ## History
 
-- Section 143(3)(e): substituted, on 22 November 2006, by section 12(1) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 143(3)﻿(e): substituted, on 22 November 2006, by section 12(1) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
 - Section 143(4): substituted, on 22 November 2006, by section 12(2) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).

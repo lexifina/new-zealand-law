@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 82(4)(b): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 82(4)﻿(b): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

@@ -18,10 +18,10 @@
 
 - **(4)** In the case of a branch, the annual return, list, and statement shall be sent to the Registrar under the hand of the secretary of the society of which the branch forms part or, alternatively, may be comprised in the annual return of that society.
 
-- **(5)** The annual return sent to the Registrar must be accompanied by the auditor's report on the financial statements referred to in subsection (3)(b) (if any).
+- **(5)** The annual return sent to the Registrar must be accompanied by the auditor's report on the financial statements referred to in subsection (3)﻿(b) (if any).
 
 ## History
 
-- Section 70(3)(b): replaced, on 1 April 2014, by section 73(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 70(3)(c): repealed, on 1 April 2014, by section 73(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 70(3)﻿(b): replaced, on 1 April 2014, by section 73(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 70(3)﻿(c): repealed, on 1 April 2014, by section 73(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 70(5): replaced, on 1 April 2014, by section 73(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
