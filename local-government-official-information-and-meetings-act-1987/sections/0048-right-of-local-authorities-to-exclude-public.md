@@ -4,9 +4,9 @@
 
   - **(a)** that the public conduct of the whole or the relevant part of the proceedings of the meeting would be likely to result in the disclosure of information for which good reason for withholding would exist,—
 
-    - **(i)** where the local authority is named or specified in Schedule 1, under section 6 or section 7 (except section 7(2)(f)(i)):
+    - **(i)** where the local authority is named or specified in Schedule 1, under section 6 or section 7 (except section 7(2)﻿(f)﻿(i)):
 
-    - **(ii)** where the local authority is named or specified in Schedule 2 of this Act, under section 6 or section 7 or section 9 (except section 9(2)(g)(i)) of the Official Information Act 1982:
+    - **(ii)** where the local authority is named or specified in Schedule 2 of this Act, under section 6 or section 7 or section 9 (except section 9(2)﻿(g)﻿(i)) of the Official Information Act 1982:
 
   - **(b)** that the public conduct of the whole or the relevant part of the proceedings of the meeting would be likely to result in the disclosure of information the public disclosure of which would—
 
@@ -34,7 +34,7 @@
 
   - **(a)** the general subject of each matter to be considered while the public is excluded; and
 
-  - **(b)** the reason for the passing of that resolution in relation to that matter, including, where that resolution is passed in reliance on subsection (1)(a), the particular interest or interests protected by section 6 or section 7 of this Act, or section 6 or section 7 or section 9 of the Official Information Act 1982, as the case may require, which would be prejudiced by the holding of the whole or the relevant part of the proceedings in public; and
+  - **(b)** the reason for the passing of that resolution in relation to that matter, including, where that resolution is passed in reliance on subsection (1)﻿(a), the particular interest or interests protected by section 6 or section 7 of this Act, or section 6 or section 7 or section 9 of the Official Information Act 1982, as the case may require, which would be prejudiced by the holding of the whole or the relevant part of the proceedings in public; and
 
   - **(c)** the grounds on which that resolution is based (being 1 or more of the grounds set out in subsection (1)).
 
@@ -51,4 +51,4 @@
 ## History
 
 - Section 48: substituted, on 1 October 1991, by section 6(1) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
-- Section 48(2)(b): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 48(2)﻿(b): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

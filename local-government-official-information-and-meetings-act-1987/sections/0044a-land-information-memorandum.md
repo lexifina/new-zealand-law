@@ -49,10 +49,10 @@
 ## History
 
 - Section 44A: inserted, on 1 December 1992, by section 2 of the Local Government Official Information and Meetings Amendment Act (No 2) 1991 (1991 No 151).
-- Section 44A(2)(ba): inserted, on 1 July 2008, by section 18 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 44A(2)(bb): inserted, on 1 July 2008, by section 18 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
-- Section 44A(2)(d): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 44A(2)(da): inserted, on 28 November 2013, by section 77 of the Building Amendment Act 2013 (2013 No 100).
-- Section 44A(2)(e): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 44A(2)(ea): inserted, on 1 April 2007, by section 127(5) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
-- Section 44A(2)(h): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 44A(2)﻿(ba): inserted, on 1 July 2008, by section 18 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 44A(2)﻿(bb): inserted, on 1 July 2008, by section 18 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 44A(2)﻿(d): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 44A(2)﻿(da): inserted, on 28 November 2013, by section 77 of the Building Amendment Act 2013 (2013 No 100).
+- Section 44A(2)﻿(e): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 44A(2)﻿(ea): inserted, on 1 April 2007, by section 127(5) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
+- Section 44A(2)﻿(h): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).

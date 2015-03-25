@@ -18,8 +18,18 @@
 
 - **(6)** Nothing in subsection (5) prevents the chief executive of a local authority or any officer or employee of a local authority from consulting a local authority or any other person in relation to the decision that the chief executive or officer or employee proposes to make on any request made to the local authority in accordance with section 10 or transferred to the local authority in accordance with section 12 of this Act or section 14 of the Official Information Act 1982.
 
+- **(7)** If a request (the **original request**) is amended or clarified after the date on which it is received, the local authority that receives the request may treat the amended or clarified request as a new request that, for the purposes of subsection (1), replaces the original request.
+
+- **(8)** However, subsection (7) does not apply if—
+
+  - **(a)** the original request is amended or clarified because the local authority sought an amendment to, or a clarification of, the request; and
+
+  - **(b)** the local authority did not seek that amendment or clarification within 7 working days after receiving the original request.
+
 ## History
 
 - Section 13(1A): inserted, on 1 December 1989, by section 2 of the Local Government Official Information and Meetings Amendment Act (No 2) 1989 (1989 No 123).
 - Section 13(5): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 13(6): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 13(7): inserted, on 26 March 2015, by section 8 of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
+- Section 13(8): inserted, on 26 March 2015, by section 8 of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).

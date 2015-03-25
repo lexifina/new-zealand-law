@@ -22,7 +22,7 @@ The general subject of each matter to be considered while the public is excluded
 | — | — | — |
 | — | — | — |
 
-*This resolution is made in reliance on section 48(1)(a) of the Local Government Official Information and Meetings Act 1987 and the particular interest or interests protected by section 6 or section 7 of that Act or section 6 or section 7 or section 9 of the Official Information Act 1982, as the case may require, which would be prejudiced by the holding of the whole or the relevant part of the proceedings of the meeting in public are as follows:
+*This resolution is made in reliance on section 48(1)﻿(a) of the Local Government Official Information and Meetings Act 1987 and the particular interest or interests protected by section 6 or section 7 of that Act or section 6 or section 7 or section 9 of the Official Information Act 1982, as the case may require, which would be prejudiced by the holding of the whole or the relevant part of the proceedings of the meeting in public are as follows:
 
 [*give particulars*]
 

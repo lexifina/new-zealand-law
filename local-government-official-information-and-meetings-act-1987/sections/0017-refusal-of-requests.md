@@ -20,7 +20,7 @@ A request made in accordance with section 10 may be refused only for 1 or more o
 
   - **(ii)** for information that could be sought by the defendant under that Act and that has been disclosed to, or withheld from, the defendant under that Act:
 
-- **(e)** that the document alleged to contain the information requested does not exist or cannot be found:
+- **(e)** that the document alleged to contain the information requested does not exist or, despite reasonable efforts to locate it, cannot be found:
 
 - **(f)** that the information requested cannot be made available without substantial collation or research:
 
@@ -35,3 +35,4 @@ A request made in accordance with section 10 may be refused only for 1 or more o
 ## History
 
 - Section 17(da): inserted, on 29 June 2009, by section 37 of the Criminal Disclosure Act 2008 (2008 No 38).
+- Section 17(e): amended, on 26 March 2015, by section 10 of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).

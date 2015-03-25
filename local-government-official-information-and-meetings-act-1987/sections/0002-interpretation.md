@@ -94,14 +94,15 @@
 
 - **(5)**
 
-- **(6)** Where any local authority enters into any contract (other than a contract of employment) with any person in relation to any matter, any information that is held by that person and to which the local authority is, under or by virtue of that contract, entitled to have access, shall be deemed to be held by that local authority.
+- **(6)** Any information held by an independent contractor engaged by any local authority in his or her capacity as an independent contractor is, for the purposes of this Act, deemed to be held by the local authority.
 
 ## History
 
-- Section 2(1) *enactment* paragraph (a)(ii): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 2(1) *enactment* paragraph (a)﻿(ii): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 2(1) *official information* paragraph (b): amended, on 1 July 1993, by section 2(1) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) *official information* paragraph (c): added, on 1 July 1993, by section 2(2) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(2): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 2(4): substituted, on 1 July 1993, by section 2(3) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(5): repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(6): replaced, on 26 March 2015, by section 4 of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).

@@ -16,12 +16,20 @@
 
 - **(3A)** A complaint made orally must be put in writing as soon as practicable.
 
-- **(4)** If, in relation to any request made in accordance with section 10, any local authority fails within the time limit fixed by section 13(1) (or, where that time limit has been extended under this Act, within the time limit as so extended) to comply with paragraph (a) or paragraph (b) of section 13(1), that failure shall be deemed, for the purposes of subsection (1) of this section, to be a refusal to make available the official information to which the request relates.
+- **(4)** For the purposes of subsection (1)﻿(a), a refusal to make official information available includes, without limitation, a failure by the local authority to comply with section 13(1)—
+
+  - **(a)** as soon as is reasonably practicable, or at the latest within 20 working days, after receiving the request; or
+
+  - **(b)** within an extended time limit notified under section 14(3) to the person who requested the information.
 
 - **(5)** Undue delay in making official information available in response to a request for that information shall be deemed, for the purposes of subsection (1), to be a refusal to make that information available.
+
+- **(6)** If an Ombudsman receives a complaint that a local authority has refused to make official information available for any of the reasons specified in section 17(1)﻿(e) to (g), the Ombudsman may notify the Chief Archivist appointed under the Public Records Act 2005.
 
 ## History
 
 - Section 27(2): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 27(3): substituted, on 22 October 2003, by section 4 of the Local Government Official Information and Meetings Amendment Act 2003 (2003 No 82).
 - Section 27(3A): inserted, on 22 October 2003, by section 4 of the Local Government Official Information and Meetings Amendment Act 2003 (2003 No 82).
+- Section 27(4): replaced, on 26 March 2015, by section 11(1) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
+- Section 27(6): inserted, on 26 March 2015, by section 11(2) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).

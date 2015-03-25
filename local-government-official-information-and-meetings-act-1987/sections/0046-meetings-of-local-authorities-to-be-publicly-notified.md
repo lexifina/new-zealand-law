@@ -35,7 +35,7 @@
 - Section 46: substituted, on 1 October 1991, by section 4(1) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).
 - Section 46(3): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 46(4): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 46(8)(a): substituted, on 13 March 1996, by section 11 of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 46(8)(b): repealed, on 1 April 2000, by section 7 of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
-- Section 46(8)(d): added, on 1 January 2000, by section 196(1) of the Animal Welfare Act 1999 (1999 No 142).
-- Section 46(8)(e): added, on 1 January 2000, by section 196(1) of the Animal Welfare Act 1999 (1999 No 142).
+- Section 46(8)﻿(a): substituted, on 13 March 1996, by section 11 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 46(8)﻿(b): repealed, on 1 April 2000, by section 7 of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
+- Section 46(8)﻿(d): added, on 1 January 2000, by section 196(1) of the Animal Welfare Act 1999 (1999 No 142).
+- Section 46(8)﻿(e): added, on 1 January 2000, by section 196(1) of the Animal Welfare Act 1999 (1999 No 142).

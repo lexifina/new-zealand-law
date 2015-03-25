@@ -14,6 +14,8 @@
 
   - **(f)** by furnishing oral information about its contents.
 
+- **(1A)** Subject to subsections (2) and (3), information made available in any of the ways listed in subsection (1) may be made available in electronic form or by electronic means.
+
 - **(2)** Subject to section 16, the local authority shall make the information available in the way preferred by the person requesting it unless to do so would—
 
   - **(a)** impair efficient administration; or
@@ -27,3 +29,7 @@
   - **(a)** the reason for not providing the information in that way; and
 
   - **(b)** if that person so requests, the grounds in support of that reason, unless the giving of those grounds would itself prejudice the interests protected by section 6 or section 7 and (in the case of the interests protected by section 7) there is no countervailing public interest.
+
+## History
+
+- Section 15(1A): inserted, on 26 March 2015, by section 9 of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
