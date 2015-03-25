@@ -10,7 +10,9 @@
 
     - **(ii)** if the Commissioner is incapacitated in a way that affects the carrying out of his or her functions:
 
-    - **(iii)** during a vacancy in the office of Commissioner.
+    - **(iii)** during a vacancy in the office of Commissioner:
+
+    - **(iv)** if the Commissioner decides to refer a complaint to the Deputy Commissioner.
 
 - **(2)** In carrying out his or her function in relation to a complaint, the Deputy Commissioner may decide that he or she has a conflict of interest in relation to the complaint.
 
@@ -35,3 +37,4 @@
 ## History
 
 - Section 8B: inserted, on 23 March 2010, by section 7 of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
+- Section 8B(1)(b)(iv): inserted, on 26 March 2015, by section 4 of the Judicial Conduct Commissioner and Judicial Conduct Panel Amendment Act 2015 (2015 No 16).
