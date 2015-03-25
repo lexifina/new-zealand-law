@@ -16,7 +16,7 @@ Where no other provision is for the time being made by any other enactment for a
 
 - **(g)** providing for such other matters as are necessary or expedient for giving full effect to sovereignty in respect of Tokelau in relation to the territorial sea, and to the sovereign rights of Tokelau in relation to the zone:
 
-- **(h)** providing that a breach of any regulations made under this section shall be a criminal offence, and imposing penalties by way of fine not exceeding $10,000 for any such offences:
+- **(h)** providing that a breach of any regulations made under this section shall be a criminal offence, and imposing penalties by way of fine not exceeding $250,000 for any such offences:
 
 - **(i)** providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration:
 
@@ -24,4 +24,5 @@ Where no other provision is for the time being made by any other enactment for a
 
 ## History
 
+- Section 11(h): amended, on 26 March 2015, by section 6 of the Tokelau (Territorial Sea and Exclusive Economic Zone) Amendment Act 2015 (2015 No 37).
 - Section 11(j): added, on 1 May 2001, by section 3 of the Tokelau (Territorial Sea and Exclusive Economic Zone) Amendment Act 1999 (1999 No 106).

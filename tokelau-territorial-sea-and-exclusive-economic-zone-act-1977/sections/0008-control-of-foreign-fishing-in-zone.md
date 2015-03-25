@@ -26,15 +26,11 @@
 
   - **(j)** providing for such other measures as are necessary or expedient to ensure that foreign fishing craft are used for fishing within the zone only in accordance with the terms and conditions of their licences:
 
-  - **(k)** providing that a breach of any regulation made under this section shall be a criminal offence, and imposing penalties by way of fine for any such offences, not exceeding—
+  - **(k)** providing that a breach of any regulation made under this section is an offence and imposing fines as penalties for any such offences, not exceeding,—
 
-    - **(i)** in the case of the owner or master of an unlicensed foreign fishing craft, $100,000; and
+    - **(i)** in the case of the owner or master or any other crew member of an unlicensed foreign fishing craft, $500,000; and
 
-    - **(ii)** in the case of any other crew member of an unlicensed foreign fishing craft, $5,000; and
-
-    - **(iii)** in the case of the licensee or master of a licensed foreign fishing craft, $25,000; and
-
-    - **(iv)** in the case of any other crew member of a licensed foreign fishing craft, $1,500:
+    - **(ii)** in the case of the licensee or master or any other crew member of a licensed foreign fishing craft, $250,000:
 
   - **(l)** providing that—
 
@@ -51,5 +47,6 @@
 ## History
 
 - Section 8(1)(i): amended, on 1 July 1993, by section 6(1) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 8(1)(k): replaced, on 26 March 2015, by section 5 of the Tokelau (Territorial Sea and Exclusive Economic Zone) Amendment Act 2015 (2015 No 37).
 - Section 8(1)(n): added, on 1 May 2001, by section 2 of the Tokelau (Territorial Sea and Exclusive Economic Zone) Amendment Act 1999 (1999 No 106).
 - Section 8(2): amended, on 1 July 1993, by section 6(1) of the Foreign Affairs Amendment Act 1993 (1993 No 48).

@@ -2,14 +2,14 @@
 
 - **(1)** No foreign fishing craft shall be used for fishing within the territorial sea.
 
-- **(2)** Where any foreign fishing craft is used in contravention of subsection (1), each of them the owner, the master, and every crew member of the craft commits an offence against this Act and is liable on conviction—
-
-  - **(a)** in the case of the owner or master, to a fine not exceeding $100,000; and
-
-  - **(b)** in the case of any other crew member, to a fine not exceeding $5,000.
+- **(2)** If a foreign fishing craft is used in contravention of subsection (1), the owner, the master, and every crew member of the craft commit an offence and are each liable on conviction to a fine not exceeding $250,000.
 
 - **(3)** The court, on the conviction of any person of an offence under this section, may order in addition to any penalty that it may impose—
 
   - **(a)** the immediate forfeiture to the Crown of the foreign fishing craft in respect of which the offence was committed, and of any equipment on board or used by the craft, and of any fish on board the craft; or
 
   - **(b)** the detention for a specified period of the foreign fishing craft and of any such equipment and fish, and the forfeiture to the Crown of the craft, equipment, and fish if any fine or fines imposed in respect of the offence are not paid within that specified period.
+
+## History
+
+- Section 6(2): replaced, on 26 March 2015, by section 4 of the Tokelau (Territorial Sea and Exclusive Economic Zone) Amendment Act 2015 (2015 No 37).
