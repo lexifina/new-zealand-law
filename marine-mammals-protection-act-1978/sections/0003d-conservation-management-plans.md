@@ -14,8 +14,8 @@
 
 - Section 3D: inserted, on 10 April 1990, by section 107 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 3D(2): amended, on 25 November 1994, by section 2 of the Marine Mammals Protection Amendment Act 1994 (1994 No 111).
-- Section 3D(2)(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 3D(2)(a): amended, on 1 July 1995, pursuant to section 6(1)(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
-- Section 3D(2)(b): amended, on 1 July 1995, pursuant to section 6(1)(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
-- Section 3D(2)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 3D(2)(c): amended, on 1 July 1995, pursuant to section 6(1)(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- Section 3D(2)﻿(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 3D(2)﻿(a): amended, on 1 July 1995, pursuant to section 6(1)﻿(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- Section 3D(2)﻿(b): amended, on 1 July 1995, pursuant to section 6(1)﻿(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- Section 3D(2)﻿(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 3D(2)﻿(c): amended, on 1 July 1995, pursuant to section 6(1)﻿(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).

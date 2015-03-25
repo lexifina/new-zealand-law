@@ -49,5 +49,5 @@
 - Section 23(2A): inserted, on 25 October 2013, by section 41(2) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 23(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 23(3): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 23(3)(a): replaced, on 25 October 2013, by section 41(4) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 23(3)(b): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 23(3)﻿(a): replaced, on 25 October 2013, by section 41(4) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 23(3)﻿(b): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).

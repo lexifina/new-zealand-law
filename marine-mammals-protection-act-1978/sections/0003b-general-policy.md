@@ -6,7 +6,7 @@
 
 - **(3)** For the purposes of this section, sections 17B (except subsections (1) and (2)) and 17N of the Conservation Act 1987 shall, with any necessary modifications, apply with respect to such general policies, subject to the following provisions:
 
-  - **(a)** in addition to the consultation required by section 17B(3)(a) of that Act, the Director-General shall also consult the responsible chief executive, the Secretary for Transport, and the Secretary for the Environment before preparing any such policy:
+  - **(a)** in addition to the consultation required by section 17B(3)﻿(a) of that Act, the Director-General shall also consult the responsible chief executive, the Secretary for Transport, and the Secretary for the Environment before preparing any such policy:
 
   - **(b)** as soon as practicable after a draft policy is prepared under section 17B(3) of that Act, the Director-General shall send a copy of it to each of the persons referred to in paragraph (a) of this subsection:
 
@@ -15,4 +15,4 @@
 ## History
 
 - Section 3B: inserted, on 10 April 1990, by section 107 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 3B(3)(a): amended, on 1 July 1995, pursuant to section 6(1)(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- Section 3B(3)﻿(a): amended, on 1 July 1995, pursuant to section 6(1)﻿(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).

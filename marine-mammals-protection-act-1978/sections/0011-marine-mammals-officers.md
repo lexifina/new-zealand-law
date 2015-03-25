@@ -1,6 +1,6 @@
 # Section 11: Marine Mammals Officers
 
-- **(1)** Every warranted officer, and every fisheries officer appointed under section 196 of the Fisheries Act 1996, and every constable, shall be a Marine Mammals Officer for the purposes of this Act.
+- **(1)** Every warranted officer, and every fishery officer appointed under section 196 of the Fisheries Act 1996, and every constable, shall be a Marine Mammals Officer for the purposes of this Act.
 
 - **(2)** For the purposes of this Act, the Director-General may from time to time appoint any person to be a Marine Mammals Officer on such terms and conditions as may be approved.
   If any person appointed as an officer is a full-time officer or employee of the State services he shall not be entitled to any additional remuneration in respect of his appointment under this subsection.
@@ -13,7 +13,7 @@
 
 - **(6)** No person appointed under subsection (2) shall, by virtue of that appointment, be deemed to be employed in the service of Her Majesty for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956.
 
-- **(7)** Every person declared to be an officer under subsection (1) shall have and may exercise, in respect of supervising, administering, and enforcing the provisions of this Act, all the powers that an warranted officer has in relation to supervising, administering, and enforcing the provisions of the Conservation Act 1987.
+- **(7)** Every person declared to be an officer under subsection (1) shall have and may exercise, in respect of supervising, administering, and enforcing the provisions of this Act, all the powers that a warranted officer has in relation to supervising, administering, and enforcing the provisions of the Conservation Act 1987.
 
 - **(8)** Every officer appointed under subsection (2) shall have such duties and may exercise such powers in relation to marine mammals as the Director-General may direct, being powers of no greater extent than those exercised by a warranted officer.
 
@@ -23,10 +23,10 @@
 
 ## History
 
-- Section 11(1): amended, on 1 October 2001, pursuant to section 314(1)(v) of the Fisheries Act 1996 (1996 No 88).
+- Section 11(1): amended, on 1 October 2001, pursuant to section 314(1)﻿(v) of the Fisheries Act 1996 (1996 No 88).
 - Section 11(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 11(6): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
 - Section 11(7): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 11(8): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 11(10): amended, on 1 October 2001, pursuant to section 314(1)(v) of the Fisheries Act 1996 (1996 No 88).
+- Section 11(10): amended, on 1 October 2001, pursuant to section 314(1)﻿(v) of the Fisheries Act 1996 (1996 No 88).
 - Section 11(10): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

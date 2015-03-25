@@ -31,5 +31,5 @@
 - Section 4(1A): inserted, on 25 November 1994, by section 3(1) of the Marine Mammals Protection Act Amendment 1994 (1994 No 111).
 - Section 4(3): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 4(4): repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 4(5)(a): amended, on 1 April 1987, pursuant to section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 4(5)(b): amended, on 1 April 1987, pursuant to section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 4(5)﻿(a): amended, on 1 April 1987, pursuant to section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 4(5)﻿(b): amended, on 1 April 1987, pursuant to section 65(1) of the Conservation Act 1987 (1987 No 65).

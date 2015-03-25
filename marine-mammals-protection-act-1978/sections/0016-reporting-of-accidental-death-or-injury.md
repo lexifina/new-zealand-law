@@ -28,11 +28,11 @@
 
 - Section 16(1): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 16(1): amended, on 1 October 1983, by section 108(1) of the Fisheries Act 1983 (1983 No 14).
-- Section 16(1)(a): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
-- Section 16(1)(b): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 16(1)﻿(a): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 16(1)﻿(b): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 16(2): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
-- Section 16(3)(a): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
-- Section 16(3)(c): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 16(3)﻿(a): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
+- Section 16(3)﻿(c): amended, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 16(3A): inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
 - Section 16(5): inserted, on 25 October 2013, by section 40 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 16(6): inserted, on 25 October 2013, by section 40 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).

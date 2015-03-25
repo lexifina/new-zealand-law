@@ -65,4 +65,4 @@
 ## History
 
 - Section 3H: inserted, on 1 October 1996, by section 316(1) of the Fisheries Act 1996 (1996 No 88).
-- Section 3H(1)(o): inserted, on 23 June 1998, by section 36 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 3H(1)﻿(o): inserted, on 23 June 1998, by section 36 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).

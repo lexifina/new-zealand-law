@@ -34,6 +34,6 @@
 
 - **(5)** The following Orders in Council are hereby consequentially revoked:
 
-  - **(a)** the Order in Council dated 4 March 1913, and published in the *Gazette* on 13 March 1913 at page 815, whereby consent was given to sections 3 and 4 of the enactment mentioned in subsection (4)(b) of this section being extended to New Zealand:
+  - **(a)** the Order in Council dated 4 March 1913, and published in the *Gazette* on 13 March 1913 at page 815, whereby consent was given to sections 3 and 4 of the enactment mentioned in subsection (4)﻿(b) of this section being extended to New Zealand:
 
   - **(b)** the Order in Council dated 18 August 1913, and published in the *Gazette* on 21 August 1913 at pages 2633 and 2634, whereby a date was declared for the sections mentioned in paragraph (a) of this subsection to come into operation in New Zealand.
