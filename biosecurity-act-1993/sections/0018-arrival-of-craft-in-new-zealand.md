@@ -12,4 +12,4 @@
 
   - **(b)** shall prevent risk goods from leaving the craft without the permission of an inspector.
 
-- **(2)** The person in charge of any such craft shall, if so required by an inspector, pay a bond for such amount not exceeding $10,000 as the inspector may require to secure due compliance with subsection (1)(b).
+- **(2)** The person in charge of any such craft shall, if so required by an inspector, pay a bond for such amount not exceeding $10,000 as the inspector may require to secure due compliance with subsection (1)⁠(b).

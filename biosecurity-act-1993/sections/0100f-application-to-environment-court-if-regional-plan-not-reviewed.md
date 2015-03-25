@@ -14,7 +14,7 @@
 
   - **(b)** direct the council to modify the plan, delete a provision from the plan, or insert a provision in the plan.
 
-- **(6)** The council must comply with a direction under subsection (5)(b).
+- **(6)** The council must comply with a direction under subsection (5)⁠(b).
 
 ## History
 

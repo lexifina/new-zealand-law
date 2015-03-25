@@ -2,7 +2,7 @@
 
 - **(1)** A craft risk management standard specifies requirements to be met for the effective management of risks that—
 
-  - **(a)** are associated with the entry of craft into New Zealand territory; and
+  - **(a)** are associated with the entry of craft into New Zealand territory or the arrival of craft in the EEZ; and
 
   - **(b)** are not already covered by, or are not suitable to be covered by, an import health standard.
 
@@ -49,3 +49,4 @@
 ## History
 
 - Section 24E: inserted, on 18 September 2012, by section 20 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 24E(1)⁠(a): amended, on 26 March 2015, by section 4 of the Biosecurity Amendment Act 2015 (2015 No 8).

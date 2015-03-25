@@ -1,6 +1,6 @@
 # Section 24: Review
 
-- **(1)** A person consulted under section 23(3)(b) may raise with the Director-General the question of whether scientific evidence about which the person raised a significant concern received sufficient regard in the development of the standard.
+- **(1)** A person consulted under section 23(3)⁠(b) may raise with the Director-General the question of whether scientific evidence about which the person raised a significant concern received sufficient regard in the development of the standard.
 
 - **(2)** The Director-General must ensure that there is a process to establish an independent review panel to review the question of whether scientific evidence about which a person has raised a significant concern received sufficient regard in the development of the standard.
 
@@ -12,7 +12,7 @@
 
   - **(c)** the procedures to be followed by—
 
-    - **(i)** a person consulted under section 23(3)(b); and
+    - **(i)** a person consulted under section 23(3)⁠(b); and
 
     - **(ii)** the panel in undertaking its review; and
 

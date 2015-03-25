@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Biosecurity Amendment Act 2015
+
 Te Urewera Act 2014 (2014 No 51): section 138
 
 Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014
@@ -50,7 +52,7 @@ Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 
 Biosecurity Amendment Act 2009
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)⁠(ii)
 
 Biosecurity Amendment Act (No 2) 2008
 
@@ -74,7 +76,7 @@ Local Government (Rating) Act 2002 (2002 No 6): section 137(1)
 
 Animal Welfare Act 1999 (1999 No 142): section 194
 
-Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): section 60(1)(a)
+Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): section 60(1)⁠(a)
 
 Biosecurity Amendment Act 1999
 

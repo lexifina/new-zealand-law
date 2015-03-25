@@ -10,7 +10,7 @@
 
 - **(3)** Subsection (1) does not apply if the biosecurity document expressly says that it does not apply.
 
-- **(4)** Subsection (1) does not apply to the material described in any of section 142M(1)(e) to (g).
+- **(4)** Subsection (1) does not apply to the material described in any of section 142M(1)⁠(e) to (g).
 
 ## History
 

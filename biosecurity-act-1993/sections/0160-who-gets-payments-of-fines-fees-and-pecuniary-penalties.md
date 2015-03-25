@@ -63,5 +63,5 @@
 ## History
 
 - Section 160: replaced, on 18 September 2012, by section 71 of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 160(1)(c): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 160(3)(c): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 160(1)⁠(c): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 160(3)⁠(c): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

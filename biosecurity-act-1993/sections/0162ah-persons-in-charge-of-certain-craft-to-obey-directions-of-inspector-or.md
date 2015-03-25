@@ -2,9 +2,9 @@
 
 - **(1)** Section 19 applies as if New Zealand read the EEZ.
 
-- **(2)** Section 19(2)(a)(ii) applies as if or the disembarkation of crew or passengers from the craft did not appear.
+- **(2)** Section 19(2)⁠(a)⁠(ii) applies as if or the disembarkation of crew or passengers from the craft did not appear.
 
-- **(3)** Section 19(2)(c) applies as if cargo, crew, passengers, stores, or did not appear.
+- **(3)** Section 19(2)⁠(c) applies as if cargo, crew, passengers, stores, or did not appear.
 
 ## History
 

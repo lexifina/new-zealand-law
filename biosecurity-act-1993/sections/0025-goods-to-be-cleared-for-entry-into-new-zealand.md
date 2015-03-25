@@ -38,7 +38,7 @@
 
   - **(c)** take all other reasonable steps to ensure that other persons act within its terms.
 
-- **(9)** A person who comes into possession or control of the goods before they are given a biosecurity clearance and has had the terms of the authorisation communicated under subsection (8)(b) must act within the terms.
+- **(9)** A person who comes into possession or control of the goods before they are given a biosecurity clearance and has had the terms of the authorisation communicated under subsection (8)⁠(b) must act within the terms.
 
 ## History
 

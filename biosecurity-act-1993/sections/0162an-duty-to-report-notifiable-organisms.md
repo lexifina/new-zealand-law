@@ -1,6 +1,6 @@
 # Section 162AN: Duty to report notifiable organisms
 
-Section 46(1)(a) applies as if or the EEZ appeared after New Zealand.
+Section 46(1)⁠(a) applies as if or the EEZ appeared after New Zealand.
 
 ## History
 

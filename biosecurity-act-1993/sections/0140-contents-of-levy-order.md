@@ -40,6 +40,6 @@
 
 ## History
 
-- Section 140(1)(g): replaced, on 24 June 2014, by section 10 of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
-- Section 140(1)(h): replaced, on 24 June 2014, by section 10 of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
-- Section 140(2)(d): inserted, on 26 November 1997, by section 93 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 140(1)⁠(g): replaced, on 24 June 2014, by section 10 of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 140(1)⁠(h): replaced, on 24 June 2014, by section 10 of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 140(2)⁠(d): inserted, on 26 November 1997, by section 93 of the Biosecurity Amendment Act 1997 (1997 No 89).

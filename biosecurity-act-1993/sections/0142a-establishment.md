@@ -28,7 +28,7 @@
 
 - **(5)** The information in the database may come from any source, such as—
 
-  - **(a)** information in the public domain:
+  - **(a)** information that is publicly available, as defined in section 142C(7):
 
   - **(b)** information provided voluntarily for inclusion in the database by a person to whom the information relates or by the person's agent:
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 142A: inserted, on 18 September 2012, by section 59 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 142A(5)⁠(a): amended, on 26 March 2015, by section 6 of the Biosecurity Amendment Act 2015 (2015 No 8).

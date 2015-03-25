@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 151(1)(b): amended, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 151(2)(b): amended, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 151(1)⁠(b): amended, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 151(2)⁠(b): amended, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).

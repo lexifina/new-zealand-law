@@ -32,11 +32,11 @@
 
   - **(c)** consider any comments made.
 
-- **(5)** If the material is material as described in section 142M(1)(e), the latest edition of the work available at the time of reading, together with any changes made to it up to that time, must be used.
+- **(5)** If the material is material as described in section 142M(1)⁠(e), the latest edition of the work available at the time of reading, together with any changes made to it up to that time, must be used.
 
-- **(6)** If the material is material as described in section 142M(1)(f), the specific edition must be used.
+- **(6)** If the material is material as described in section 142M(1)⁠(f), the specific edition must be used.
 
-- **(7)** If the material is material as described in section 142M(1)(g), the version of the register available at the time of reading must be used.
+- **(7)** If the material is material as described in section 142M(1)⁠(g), the version of the register available at the time of reading must be used.
 
 - **(8)** Failure to comply with this section does not invalidate a biosecurity document that incorporates material.
 

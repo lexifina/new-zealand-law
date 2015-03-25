@@ -10,9 +10,9 @@
 
   - **(c)** section 16C:
 
-  - **(d)** section 18(1)(b):
+  - **(d)** section 18(1)⁠(b):
 
-  - **(e)** section 24D(1)(a):
+  - **(e)** section 24D(1)⁠(a):
 
   - **(f)** section 25(1), (2), (8), or (9):
 

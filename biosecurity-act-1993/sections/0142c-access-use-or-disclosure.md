@@ -1,16 +1,16 @@
 # Section 142C: Access, use, or disclosure
 
-### Public domain
+### Publicly available information
 
-- **(1)** For information in the biosecurity database that comes from the public domain, the Director-General may—
+- **(1)** For information in the biosecurity database that is publicly available, the Director-General may—
 
   - **(a)** access, use, or disclose it for any lawful purpose:
 
   - **(b)** authorise other persons to access and use it for any lawful purpose.
 
-### Other sources
+### Information that is not publicly available
 
-- **(2)** For information in the biosecurity database that comes from any other source, the only rights that the Director-General has are—
+- **(2)** For information in the biosecurity database that is not publicly available, the only rights that the Director-General has are—
 
   - **(a)** to access, use, or disclose it for the purposes of this Act:
 
@@ -22,13 +22,25 @@
 
   - **(e)** to access, use, or disclose it in accordance with a permission of a kind described in subsection (4) or (5):
 
-  - **(f)** to authorise other persons to access and use it in accordance with a permission of a kind described in subsection (4) or (5).
+  - **(f)** to authorise other persons to access and use it in accordance with a permission of a kind described in subsection (4) or (5):
 
-- **(3)** The references to the Official Information Act 1982 (**OIA**) in subsection (2)(c) and (d) mean that the OIA cannot be used to access information in the biosecurity database, whether or not the OIA can be used to access the same information from another source.
+  - **(g)** to access, use, or disclose it for statistical or research purposes, provided that the information accessed, used, or disclosed—
 
-- **(4)** For information in the biosecurity database that comes from any other source, the person to whom the information relates or the person's agent may give written permission for access to it and use and disclosure of it for a purpose specified in the permission.
+    - **(i)** does not identify any person; and
 
-- **(5)** For information in the biosecurity database that comes from any other source, the person to whom the information relates or the person's agent may give an oral permission to which the following apply:
+    - **(ii)** is not published in any form that could reasonably be expected to identify any person:
+
+  - **(h)** to authorise other persons to access and use it for statistical or research purposes, provided that the information used—
+
+    - **(i)** does not identify any person; and
+
+    - **(ii)** is not published in any form that could reasonably be expected to identify any person.
+
+- **(3)** The references to the Official Information Act 1982 (**OIA**) in subsection (2)⁠(c) and (d) mean that the OIA cannot be used to access information in the biosecurity database, whether or not the OIA can be used to access the same information from another source.
+
+- **(4)** For information in the biosecurity database that is not publicly available, the person to whom the information relates or the person's agent may give written permission for access to it and use and disclosure of it for a purpose specified in the permission.
+
+- **(5)** For information in the biosecurity database that is not publicly available, the person to whom the information relates or the person's agent may give an oral permission to which the following apply:
 
   - **(a)** it must be for 1 or all of access to the information, use of the information, or disclosure of the information; and
 
@@ -56,6 +68,24 @@
 
   - **(b)** ensure that the register is available on an Internet site maintained by or on behalf of the Ministry.
 
+### Meaning of publicly available
+
+- **(7)** In this section and section 142A(5)⁠(a), information that is **publicly available** means information that—
+
+  - **(a)** comes directly or indirectly from a source that is, or was at the time of collection, available to the public; or
+
+  - **(b)** the Director-General believes on reasonable grounds is available to the public.
+
 ## History
 
 - Section 142C: inserted, on 18 September 2012, by section 59 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 142C(1) heading: replaced, on 26 March 2015, by section 7(1) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(1): amended, on 26 March 2015, by section 7(2) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(2) heading: replaced, on 26 March 2015, by section 7(3) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(2): amended, on 26 March 2015, by section 7(4) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(2)⁠(g): inserted, on 26 March 2015, by section 7(5) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(2)⁠(h): inserted, on 26 March 2015, by section 7(5) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(4): amended, on 26 March 2015, by section 7(4) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(5): amended, on 26 March 2015, by section 7(4) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(7) heading: inserted, on 26 March 2015, by section 7(6) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(7): inserted, on 26 March 2015, by section 7(6) of the Biosecurity Amendment Act 2015 (2015 No 8).

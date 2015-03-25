@@ -6,7 +6,7 @@
 
   - **(a)** an inspector has reason to believe that a defendant has committed an infringement offence:
 
-  - **(b)** an authorised person has reason to believe that a defendant has committed an infringement offence that the authorised person may deal with within his or her terms of appointment under section 103(1)(b), (2), or (3).
+  - **(b)** an authorised person has reason to believe that a defendant has committed an infringement offence that the authorised person may deal with within his or her terms of appointment under section 103(1)⁠(b), (2), or (3).
 
 - **(1B)** Proceedings may be taken against the defendant by filing a charging document under section 14 of the Criminal Procedure Act 2011.
 
@@ -51,5 +51,5 @@
 - Section 159(1B): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 159(1C): inserted, on 18 September 2012, by section 69(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159(2): amended, on 18 September 2012, by section 69(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 159(2)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 159(3)(b): replaced, on 22 April 2010, by section 6(3) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 159(2)⁠(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 159(3)⁠(b): replaced, on 22 April 2010, by section 6(3) of the Biosecurity Amendment Act 2009 (2009 No 66).

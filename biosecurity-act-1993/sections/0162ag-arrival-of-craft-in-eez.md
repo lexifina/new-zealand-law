@@ -2,7 +2,7 @@
 
 - **(1)** Section 18(1) applies as if craft that arrives at a place in New Zealand read craft that arrives in the EEZ.
 
-- **(2)** Section 18(1)(a)(ii) applies as if port or destination read approximate location.
+- **(2)** Section 18(1)⁠(a)⁠(ii) applies as if port or destination read approximate location.
 
 - **(3)** Section 18(3) applies as if or the EEZ appeared after New Zealand waters.
 

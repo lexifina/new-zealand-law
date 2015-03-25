@@ -184,7 +184,7 @@
 
   - **(i)** prescribing any additional particulars required in an infringement notice for a border infringement offence.
 
-- **(15)** The Governor-General may from time to time, by Order in Council, make regulations specifying requirements in regulations or rules whose contravention gives rise to liability for the purposes of section 154H(2)(r).
+- **(15)** The Governor-General may from time to time, by Order in Council, make regulations specifying requirements in regulations or rules whose contravention gives rise to liability for the purposes of section 154H(2)⁠(r).
 
 ### Risk goods, waste, organic material, and pest-ridden places
 

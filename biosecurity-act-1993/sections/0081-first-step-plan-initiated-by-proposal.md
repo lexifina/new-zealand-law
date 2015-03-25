@@ -38,7 +38,7 @@
 
     - **(xii)** the rationale for the proposed allocation of costs:
 
-    - **(xiii)** if it is proposed that the plan be funded by a levy under section 100L, how the proposed levy satisfies section 100L(5)(d) and what matters will be specified under section 100N(1):
+    - **(xiii)** if it is proposed that the plan be funded by a levy under section 100L, how the proposed levy satisfies section 100L(5)⁠(d) and what matters will be specified under section 100N(1):
 
     - **(xiv)** whether any unusual administrative problems or costs are expected in recovering the costs allocated to any of the persons whom the plan would require to pay the costs:
 

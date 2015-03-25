@@ -27,7 +27,7 @@
 ## History
 
 - Section 100S: inserted, on 18 September 2012, by section 39 of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 100S(1)(c): amended, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 100S(1)(d): amended, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 100S(3)(c): amended, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 100S(3)(d): amended, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 100S(1)⁠(c): amended, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 100S(1)⁠(d): amended, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 100S(3)⁠(c): amended, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 100S(3)⁠(d): amended, on 1 February 2014, by section 77(3) of the Legislation Act 2012 (2012 No 119).
