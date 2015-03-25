@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 12(1)(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 12(2)(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 12(3)(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 12(1)﻿(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 12(2)﻿(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 12(3)﻿(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

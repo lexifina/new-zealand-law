@@ -26,7 +26,7 @@
 
     - **(ix)** any other purpose the Minister thinks fit.
 
-- **(3)** Subsection (2)(b) of this section does not limit the generality of section 6(2)(a).
+- **(3)** Subsection (2)﻿(b) of this section does not limit the generality of section 6(2)﻿(a).
 
 - **(4)** An industry organisation may, with the written approval of a Minister, and subject to the conditions (if any) subject to which the approval was given, spend any amount of a levy it has imposed pursuant to a levy order for a purpose prohibited by subsection (1) or by the order.
 

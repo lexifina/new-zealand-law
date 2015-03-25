@@ -10,8 +10,8 @@
 
 - **(3)** Where the currency of a levy order has been extended under subsection (2), it may from time to time be further extended under that subsection.
 
-- **(4)** Section 12 and, except for subsection (1)(b), section 5 apply to the making of an order under subsection (2) of this section.
+- **(4)** Section 12 and, except for subsection (1)﻿(b), section 5 apply to the making of an order under subsection (2) of this section.
 
 ## History
 
-- Section 13(1)(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 13(1)﻿(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

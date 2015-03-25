@@ -102,22 +102,22 @@
 
 ## History
 
-- Section 5(2)(aa): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(ab): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(ac): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(ad): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(ae): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(af): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(ag): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(ah): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(ai): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(aj): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(ak): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(al): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(am): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(a): substituted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(b): repealed, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(c): repealed, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(d): repealed, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(e): repealed, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
-- Section 5(2)(f): repealed, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(aa): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(ab): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(ac): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(ad): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(ae): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(af): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(ag): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(ah): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(ai): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(aj): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(ak): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(al): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(am): inserted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(a): substituted, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(b): repealed, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(c): repealed, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(d): repealed, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(e): repealed, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).
+- Section 5(2)﻿(f): repealed, on 29 September 1993, by section 2(1) of the Commodity Levies Amendment Act 1993 (1993 No 151).

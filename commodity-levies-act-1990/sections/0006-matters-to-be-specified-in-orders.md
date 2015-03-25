@@ -98,5 +98,5 @@
 
 ## History
 
-- Section 6(1)(f): substituted, on 15 December 1995, by section 3(1) of the Commodity Levies Amendment Act 1995 (1995 No 85).
-- Section 6(1)(g): amended, on 15 December 1995, by section 3(2) of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 6(1)﻿(f): substituted, on 15 December 1995, by section 3(1) of the Commodity Levies Amendment Act 1995 (1995 No 85).
+- Section 6(1)﻿(g): amended, on 15 December 1995, by section 3(2) of the Commodity Levies Amendment Act 1995 (1995 No 85).
