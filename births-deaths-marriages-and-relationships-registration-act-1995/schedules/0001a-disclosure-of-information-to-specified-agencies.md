@@ -29,7 +29,7 @@
 
 > Schedule 1A: amended, on 5 December 2013, by section 5 of the Passports Amendment Act 2013 (2013 No 127).
 
-> Schedule 1A : amended, on 13 June 2013, by section 43 of the Education Amendment Act 2013 (2013 No 34).
+> Schedule 1A: amended, on 13 June 2013, by section 43 of the Education Amendment Act 2013 (2013 No 34).
 
 > Schedule 1A: amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 
