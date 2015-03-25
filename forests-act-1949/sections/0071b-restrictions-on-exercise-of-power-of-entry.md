@@ -16,7 +16,7 @@
 
     - **(ii)** on to any land or into any premises, vehicle, conveyance, ship, vessel, aircraft, railway, or drilling rig to obtain evidence of an offence—
 
-    shall be made following application in writing in the manner provided for an application for a search warrant in Part 4 of the Search and Surveillance Act 2012 by an authorised person to an issuing officer, who, if he has reason to believe that entry is necessary, may issue a warrant directed to the authorised person by name directing him to enter for the stated purpose.
+    shall be made following application in writing in the manner provided for an application for a search warrant in Part 4 of the Search and Surveillance Act 2012 by an authorised person to an issuing officer, who, if he has reason to believe that entry is necessary, may issue a warrant to every authorised person to enter for the stated purpose.
 
   - **(f)**
 
@@ -48,6 +48,7 @@
 - Section 71B(1)(b): repealed, on 1 October 2012, by section 317(6) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 71B(1)(c): repealed, on 1 October 2012, by section 317(6) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 71B(1)(d): repealed, on 1 October 2012, by section 317(6) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 71B(1)(e): amended, on 26 March 2015, by section 4 of the Forests Amendment Act 2015 (2015 No 12).
 - Section 71B(1)(e): amended, on 1 October 2012, by section 317(7) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 71B(1)(f): repealed, on 1 October 2012, by section 317(6) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 71B(2): amended, on 1 October 2012, by section 317(8) of the Search and Surveillance Act 2012 (2012 No 24).
