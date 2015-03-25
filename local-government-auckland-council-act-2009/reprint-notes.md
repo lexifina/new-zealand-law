@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Local Government (Auckland Council) Amendment Act 2015
+
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): section 77
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
