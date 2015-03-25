@@ -1,21 +1,25 @@
 # Section 17: Ombudsman may refuse to investigate complaint
 
-- **(1)** An Ombudsman may—
+- **(1)** An Ombudsman may refuse to investigate or further investigate a complaint if it appears to the Ombudsman that,—
 
-  - **(a)** refuse to investigate a complaint that is within his jurisdiction or to investigate any such complaint further if it appears to him that under the law or existing administrative practice there is an adequate remedy or right of appeal, other than the right to petition the House of Representatives, to which it would have been reasonable for the complainant to resort; or
+  - **(a)** under the law or existing administrative practice, the complainant has an adequate remedy or right of appeal (other than the right to petition the House of Representatives) and it is, or would have been, reasonable for the complainant to resort to that remedy or right of appeal; or
 
-  - **(b)** refuse to investigate any such complaint further if in the course of the investigation of the complaint it appears to him that, having regard to all the circumstances of the case, any further investigation is unnecessary.
+  - **(b)** the complaint relates to a decision, recommendation, act, or omission that the complainant has known about for more than 12 months; or
 
-- **(2)** Without limiting the generality of the powers conferred on Ombudsmen by this Act, it is hereby declared that an Ombudsman may in his discretion decide not to investigate, or, as the case may require, not to investigate further, any complaint if it relates to any decision, recommendation, act, or omission of which the complainant has had knowledge for more than 12 months before the complaint is received by the Ombudsman, or if in his opinion—
+  - **(c)** the subject matter of the complaint is trivial; or
 
-  - **(a)** the subject matter of the complaint is trivial; or
+  - **(d)** the complaint is frivolous or vexatious or is not made in good faith; or
 
-  - **(b)** the complaint is frivolous or vexatious or is not made in good faith; or
+  - **(e)** the complainant does not have a sufficient personal interest in the subject matter of the complaint; or
 
-  - **(c)** the complainant has not a sufficient personal interest in the subject matter of the complaint.
+  - **(f)** having regard to all the circumstances of the case,—
 
-- **(3)** In any case where an Ombudsman decides not to investigate or make further investigation of a complaint he shall inform the complainant of that decision, and shall state his reasons therefor.
+    - **(i)** following preliminary inquiries, an investigation is unnecessary; or
+
+    - **(ii)** having commenced an investigation, further investigation is unnecessary.
+
+- **(2)** If an Ombudsman refuses to investigate or further investigate a complaint, the Ombudsman must inform the complainant of the decision and give his or her reasons for it.
 
 ## History
 
-- Section 17(1)(a): amended, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
+- Section 17: replaced, on 26 March 2015, by section 4 of the Ombudsmen Amendment Act 2015 (2015 No 30).

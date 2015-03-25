@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Ombudsmen Amendment Act 2015
+
 Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2014
 
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): section 78
