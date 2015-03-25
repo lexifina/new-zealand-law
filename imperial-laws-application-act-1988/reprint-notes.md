@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Parliamentary Privilege Act 2014 (2014 No 58): section 36
 
+Royal Succession Act 2013 (2013 No 149): section 13
+
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Property Law Act 2007 (2007 No 91): section 365(4)
