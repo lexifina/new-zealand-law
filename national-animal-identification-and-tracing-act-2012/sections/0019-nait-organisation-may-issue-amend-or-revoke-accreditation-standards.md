@@ -10,13 +10,13 @@
 
   - **(b)** be satisfied that the accreditation standard, in the context of the NAIT scheme, is efficient, effective, and appropriate.
 
-- **(4)** However, the NAIT organisation is not required to consult under subsection (3)(a) if the NAIT organisation is satisfied that—
+- **(4)** However, the NAIT organisation is not required to consult under subsection (3)﻿(a) if the NAIT organisation is satisfied that—
 
   - **(a)** the accreditation standard needs to be issued, amended, or revoked urgently; or
 
   - **(b)** an amendment to the accreditation standard is minor and will not adversely affect the substantial interests of any person.
 
-- **(5)** Any consultation undertaken by NAIT Limited before the commencement of subsection (3)(a) in respect of an accreditation standard is to be treated as consultation by the NAIT organisation for the purposes of subsection (3)(a).
+- **(5)** Any consultation undertaken by NAIT Limited before the commencement of subsection (3)﻿(a) in respect of an accreditation standard is to be treated as consultation by the NAIT organisation for the purposes of subsection (3)﻿(a).
 
 - **(6)** If the NAIT organisation issues, amends, or revokes an accreditation standard, the NAIT organisation must give notice of the issue, amendment, or revocation—
 

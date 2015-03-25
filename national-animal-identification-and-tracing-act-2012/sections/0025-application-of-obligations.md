@@ -16,6 +16,6 @@
 
   - **(b)** an information provider to carry out functions and duties on behalf of the PICA under section 18.
 
-- **(3)** If subsection (2)(a) or (b) applies, the PICA remains responsible for compliance with this Act in respect of the action or duty.
+- **(3)** If subsection (2)﻿(a) or (b) applies, the PICA remains responsible for compliance with this Act in respect of the action or duty.
 
-- **(4)** To avoid doubt, an entity accredited under section 20(1)(b) to deal with NAIT animals may employ 1 or more PICAs for whom the obligations set out in this Part apply under subsection (1)(a).
+- **(4)** To avoid doubt, an entity accredited under section 20(1)﻿(b) to deal with NAIT animals may employ 1 or more PICAs for whom the obligations set out in this Part apply under subsection (1)﻿(a).

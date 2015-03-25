@@ -12,6 +12,6 @@
 
 - **(3)** If an order or a notice is to be served on a partnership for the purposes of this Act, service on any one of the partners in accordance with subclause (1) or (2) is deemed to be service on the partnership.
 
-- **(4)** If an order or a notice is sent by post to a person in accordance with subclause (1)(c), the order or notice is deemed, in the absence of proof to the contrary, to have been given on the third day after the day on which it was posted.
+- **(4)** If an order or a notice is sent by post to a person in accordance with subclause (1)﻿(c), the order or notice is deemed, in the absence of proof to the contrary, to have been given on the third day after the day on which it was posted.
 
 - **(5)** This clause is subject to any other provision of this Act that provides differently for the service of orders or notices.

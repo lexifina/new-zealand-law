@@ -18,7 +18,7 @@
 
   - **(a)** no person is lawfully present in or on the place, vehicle, or other thing to be searched; or
 
-  - **(b)** compliance with subclause (1)(a) would—
+  - **(b)** compliance with subclause (1)﻿(a) would—
 
     - **(i)** endanger the safety of any person; or
 
@@ -34,9 +34,9 @@
 
 - **(4)** If the occupier of a place is not present at any time during the search, or no person is in charge of the vehicle or other thing during the search, the person carrying out the search must,—
 
-  - **(a)** on completion of the search, leave a copy of the authority referred to in subclause (1)(b)(i) and the notice referred to in subclause (5) in a prominent position at the place, or in or on the vehicle or other thing; or
+  - **(a)** on completion of the search, leave a copy of the authority referred to in subclause (1)﻿(b)﻿(i) and the notice referred to in subclause (5) in a prominent position at the place, or in or on the vehicle or other thing; or
 
-  - **(b)** if the requirement of paragraph (a) is not reasonably practicable, provide the copy of the authority referred to in subclause (1)(b)(i) and the notice referred to in subclause (5) to the occupier of the place or the owner of the vehicle or other thing no later than 7 days after the exercise of the power.
+  - **(b)** if the requirement of paragraph (a) is not reasonably practicable, provide the copy of the authority referred to in subclause (1)﻿(b)﻿(i) and the notice referred to in subclause (5) to the occupier of the place or the owner of the vehicle or other thing no later than 7 days after the exercise of the power.
 
 - **(5)** The notice required by subclause (4) is a written notice containing the following particulars:
 
@@ -58,7 +58,7 @@
 
     - **(ii)** any person who the person executing the warrant has reasonable grounds to believe is not the occupier of the place or person in charge of the vehicle or other thing:
 
-  - **(b)** every reference to a copy of the authority referred to in subclause (1)(b)(i) means, in a case where a search is undertaken without a search warrant, written advice about the enactment that authorises the search.
+  - **(b)** every reference to a copy of the authority referred to in subclause (1)﻿(b)﻿(i) means, in a case where a search is undertaken without a search warrant, written advice about the enactment that authorises the search.
 
 - **(7)** Subclauses (4) and (5) are subject to clauses 60 and 61.
 

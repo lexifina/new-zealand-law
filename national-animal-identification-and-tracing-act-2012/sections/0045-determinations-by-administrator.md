@@ -12,7 +12,7 @@
 
     - **(ii)** is not another PICA's personal information.
 
-- **(3)** The administrator must grant the application if satisfied that the data is as described in subsection (2)(a) or (b).
+- **(3)** The administrator must grant the application if satisfied that the data is as described in subsection (2)﻿(a) or (b).
 
 - **(4)** The administrator must decline the application if not satisfied as described in subsection (3).
 

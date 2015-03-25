@@ -10,7 +10,7 @@
 
     - **(ii)** the consultation must be about the regulations proposed under this section; and
 
-  - **(b)** the reasons for an exemption proposed to be provided under subsection (3)(g) must be identified and prepared for inclusion in the regulations' explanatory note.
+  - **(b)** the reasons for an exemption proposed to be provided under subsection (3)﻿(g) must be identified and prepared for inclusion in the regulations' explanatory note.
 
 - **(3)** The purposes are—
 

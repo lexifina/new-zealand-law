@@ -32,7 +32,7 @@
 
 - **(5)** The NAIT organisation may, in relation to any NAIT identification system, impose any conditions that the NAIT organisation considers appropriate to ensure that—
 
-  - **(a)** an identification device that forms part of an identification system does not cause confusion with an identification device that forms part of a system specified in subsection (1)(a); and
+  - **(a)** an identification device that forms part of an identification system does not cause confusion with an identification device that forms part of a system specified in subsection (1)﻿(a); and
 
   - **(b)** the identification system is capable of providing the information required by the NAIT information system, including (but not limited to) its form, content, and quality.
 

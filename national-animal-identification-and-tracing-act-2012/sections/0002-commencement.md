@@ -1,12 +1,12 @@
 # Section 2: Commencement
 
-- **(1)** Sections 26, 29, 30(1)(b), 31, 32, and 33 come into force on the earlier of the following:
+- **(1)** Sections 26, 29, 30(1)﻿(b), 31, 32, and 33 come into force on the earlier of the following:
 
   - **(a)** a date to be fixed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made bringing these provisions into force on different dates:
 
   - **(b)** 1 November 2012.
 
-- **(2)** Section 30(1)(a) comes into force on 1 July 2012.
+- **(2)** Section 30(1)﻿(a) comes into force on 1 July 2012.
 
 - **(3)** Schedule 1, in relation to a species listed in that schedule, comes into force on the earlier of the following:
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 2: sections 26, 29, 30(1)(b), 31, 32, and 33 and Schedule 1, but only in relation to cattle, brought into force, on 1 July 2012, by the National Animal Identification and Tracing Act Commencement Order 2012 (SR 2012/113).
-- Section 2: Schedule 1 brought into force for all purposes, on 1 March 2013, by section 2(3)(b).
+- Section 2: sections 26, 29, 30(1)﻿(b), 31, 32, and 33 and Schedule 1, but only in relation to cattle, brought into force, on 1 July 2012, by the National Animal Identification and Tracing Act Commencement Order 2012 (SR 2012/113).
+- Section 2: Schedule 1 brought into force for all purposes, on 1 March 2013, by section 2(3)﻿(b).

@@ -12,7 +12,7 @@
 
   - **(a)** personal information within the meaning of the Privacy Act 1993; or
 
-  - **(b)** commercially sensitive within the meaning of section 9(2)(b)(ii) of the Official Information Act 1982.
+  - **(b)** commercially sensitive within the meaning of section 9(2)﻿(b)﻿(ii) of the Official Information Act 1982.
 
 - **(4)** Every person commits an offence who, in the circumstances set out in subclause (5),—
 

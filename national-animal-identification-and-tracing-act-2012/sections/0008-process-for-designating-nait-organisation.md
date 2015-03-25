@@ -40,7 +40,7 @@
 
 - **(3)** Despite subsection (1), if the Minister is unable to designate an entity that meets the criteria specified in subsection (2), NAIT Limited must continue to act as the NAIT organisation until such time as the Minister is able to designate an entity that meets the criteria.
 
-- **(4)** To avoid doubt, the Minister may, under subsection (1)(a), designate—
+- **(4)** To avoid doubt, the Minister may, under subsection (1)﻿(a), designate—
 
   - **(a)** NAIT Limited as the NAIT organisation; or
 

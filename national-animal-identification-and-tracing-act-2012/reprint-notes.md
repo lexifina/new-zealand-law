@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+National Animal Identification and Tracing Amendment Act 2015
+
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): section 123
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
@@ -29,4 +31,4 @@ Legislation Act 2012 (2012 No 119): section 77(3)
 
 National Animal Identification and Tracing Act Commencement Order 2012
 
-National Animal Identification and Tracing Act 2012 (2012 No 2): section 2(3)(b)
+National Animal Identification and Tracing Act 2012 (2012 No 2): section 2(3)﻿(b)

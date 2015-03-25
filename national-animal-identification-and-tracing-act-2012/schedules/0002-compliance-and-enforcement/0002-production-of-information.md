@@ -1,6 +1,6 @@
 # Clause 2: Production of information
 
-- **(1)** A NAIT officer or a NAIT authorised person may direct any person, including a person who is otherwise exempt from obligations by regulations made under section 69(3)(g),—
+- **(1)** A NAIT officer or a NAIT authorised person may direct any person, including a person who is otherwise exempt from obligations by regulations made under section 69(3)﻿(g),—
 
   - **(a)** to provide personal information about that individual, including identifying information such as the person's name, date of birth, gender, place of residence, and place of business:
 

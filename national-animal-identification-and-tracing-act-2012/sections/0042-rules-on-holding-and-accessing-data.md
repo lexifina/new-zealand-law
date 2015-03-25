@@ -12,7 +12,7 @@
 
 - **(4)** The NAIT information system must hold core data only for as long as reasonably necessary to achieve the purposes in section 40.
 
-- **(5)** The NAIT information system must hold non-core data for the period agreed under section 41(4)(a).
+- **(5)** The NAIT information system must hold non-core data for the period agreed under section 41(4)﻿(a).
 
 - **(6)** The NAIT organisation must not make exclusive arrangements for access to data in the NAIT information system.
 
@@ -20,6 +20,6 @@
 
   - **(a)** the NAIT organisation, NAIT officers, and NAIT authorised persons have access to the data when they need it to exercise their powers and carry out their functions and duties:
 
-  - **(b)** the persons described in section 41(4)(c) have access by the means provided for in the agreement:
+  - **(b)** the persons described in section 41(4)﻿(c) have access by the means provided for in the agreement:
 
   - **(c)** other persons must apply for access under section 43.

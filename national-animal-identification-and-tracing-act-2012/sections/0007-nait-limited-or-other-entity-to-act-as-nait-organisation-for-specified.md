@@ -20,4 +20,4 @@
 
       - **(B)** New Zealand's trading reputation or economic interests.
 
-- **(3)** Before replacing NAIT Limited under subsection (2)(b), the Minister must consult with the persons (or representatives of those persons) that appear to the Minister likely to be substantially affected by the replacement.
+- **(3)** Before replacing NAIT Limited under subsection (2)﻿(b), the Minister must consult with the persons (or representatives of those persons) that appear to the Minister likely to be substantially affected by the replacement.

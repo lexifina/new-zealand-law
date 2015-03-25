@@ -58,4 +58,4 @@
 
   - **(d)** a requirement for the funds from which the collectors of levy payments are to make payments to the NAIT organisation to be held on trust in a separate account.
 
-- **(4)** If an exemption is provided under subsection (2)(g), the reasons for it must be set out in the regulations' explanatory note.
+- **(4)** If an exemption is provided under subsection (2)﻿(g), the reasons for it must be set out in the regulations' explanatory note.

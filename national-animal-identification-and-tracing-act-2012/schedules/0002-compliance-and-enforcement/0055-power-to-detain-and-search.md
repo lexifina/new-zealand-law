@@ -12,13 +12,13 @@
 
   - **(a)** if a constable suspects on reasonable grounds that a person—
 
-    - **(i)** has knowingly accessed, in breach of this Act, information of a kind referred to in subclause (3)(a) or (b) in the NAIT information system; and
+    - **(i)** has knowingly accessed, in breach of this Act, information of a kind referred to in subclause (3)﻿(a) or (b) in the NAIT information system; and
 
     - **(ii)** is, or may be, holding that information in either or both electronic format or hard copy; or
 
   - **(b)** if a constable has been informed by a NAIT officer or NAIT authorised person who has reason to believe that a person—
 
-    - **(i)** has knowingly accessed, in breach of this Act, information of a kind referred to in subclause (3)(a) or (b); and
+    - **(i)** has knowingly accessed, in breach of this Act, information of a kind referred to in subclause (3)﻿(a) or (b); and
 
     - **(ii)** is or may be holding that information in either or both electronic format or hard copy.
 
@@ -26,7 +26,7 @@
 
   - **(a)** personal information (within the meaning of the Privacy Act 1993); and
 
-  - **(b)** commercially sensitive within the meaning of section 9(2)(b) of the Official Information Act 1982:
+  - **(b)** commercially sensitive within the meaning of section 9(2)﻿(b) of the Official Information Act 1982:
 
 - **(4)** A person may not be detained and searched under this clause before the constable has—
 

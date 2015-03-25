@@ -42,7 +42,7 @@
 
     - **(ii)** if the issuing officer is satisfied that a period of longer than 14 days is necessary for execution, a period specified by the issuing officer not exceeding 30 days from the date of issue:
 
-  - **(i)** any conditions specified by the issuing officer under subclause (3)(b):
+  - **(i)** any conditions specified by the issuing officer under subclause (3)﻿(b):
 
   - **(j)** if the warrant may be executed on more than 1 occasion, the number of times that the warrant may be executed:
 
@@ -56,4 +56,4 @@
 
 - **(6)** An issuing officer may not issue a search warrant authorising the remote access search of a thing unless he or she is satisfied that the thing is not located at a physical address that a person can enter and search.
 
-- **(7)** A person is not required, as a consequence of a condition imposed under subclause (3)(b)(ii), to give any information tending to incriminate the person.
+- **(7)** A person is not required, as a consequence of a condition imposed under subclause (3)﻿(b)﻿(ii), to give any information tending to incriminate the person.

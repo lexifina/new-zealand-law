@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 64(1)(c): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 64(1)(d): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 64(3)(c): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 64(1)(d): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 64(1)﻿(c): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 64(1)﻿(d): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 64(3)﻿(c): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 64(1)﻿(d): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

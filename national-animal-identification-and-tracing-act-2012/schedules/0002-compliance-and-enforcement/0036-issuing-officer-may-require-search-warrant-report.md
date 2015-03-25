@@ -1,6 +1,6 @@
 # Clause 36: Issuing officer may require search warrant report
 
-- **(1)** An issuing officer may impose a condition under clause 35(3)(b) requiring the employer of any person to whom a search warrant is issued to provide that issuing officer with a search warrant report within a specified period.
+- **(1)** An issuing officer may impose a condition under clause 35(3)﻿(b) requiring the employer of any person to whom a search warrant is issued to provide that issuing officer with a search warrant report within a specified period.
 
 - **(2)** A search warrant report must state—
 

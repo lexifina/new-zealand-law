@@ -6,7 +6,7 @@
 
     - **(i)** any documents described in the order that are in the possession or under the control of person A; and
 
-    - **(ii)** if clause 14(3)(g)(ii)(B) applies, documents described in the order that come into the possession or under the control of person A while the order is in force; and
+    - **(ii)** if clause 14(3)﻿(g)﻿(ii)﻿(B) applies, documents described in the order that come into the possession or under the control of person A while the order is in force; and
 
   - **(b)** if any of those documents are not, or are no longer, in the possession or under the control of person A, to disclose, to the best of person A’s knowledge or belief, the location of those documents to the NAIT officer who applied for the order or to the person identified in the order.
 

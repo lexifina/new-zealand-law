@@ -16,9 +16,9 @@
 
   - **(b)** specifying, as relevant,—
 
-    - **(i)** for a defence under subclause (1)(a), the reasonable steps that the defendant claims to have taken:
+    - **(i)** for a defence under subclause (1)﻿(a), the reasonable steps that the defendant claims to have taken:
 
-    - **(ii)** for a defence under subclause (1)(b), the circumstances of an adverse event or emergency and the reasons why the act or omission was necessary for the preservation, protection, or maintenance of animal or human life or for animal welfare purposes.
+    - **(ii)** for a defence under subclause (1)﻿(b), the circumstances of an adverse event or emergency and the reasons why the act or omission was necessary for the preservation, protection, or maintenance of animal or human life or for animal welfare purposes.
 
 - **(3)** A notice given under subclause (2) must be provided to the prosecutor—
 

@@ -28,7 +28,7 @@
 
     - **(ii)** not exceeding $2,000 for each device to which the offence relates, up to a maximum of $20,000.
 
-- **(3)** There is no offence under subclause (1)(b) in the case of removal of a NAIT device at, or immediately before, slaughter.
+- **(3)** There is no offence under subclause (1)﻿(b) in the case of removal of a NAIT device at, or immediately before, slaughter.
 
 ## History
 

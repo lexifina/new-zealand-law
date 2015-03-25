@@ -26,13 +26,13 @@
 
   - **(c)** be satisfied that the standard, in the context of the NAIT scheme, is efficient, effective, and appropriate.
 
-- **(4)** However, the NAIT organisation is not required to consult under subsection (3)(b) if the NAIT organisation is satisfied that—
+- **(4)** However, the NAIT organisation is not required to consult under subsection (3)﻿(b) if the NAIT organisation is satisfied that—
 
   - **(a)** the NAIT animal identification standard needs to be issued, amended, or revoked urgently; or
 
   - **(b)** an amendment to the NAIT animal identification standard is minor and will not adversely affect the substantial interests of any person.
 
-- **(5)** Any consultation undertaken by NAIT Limited before the commencement of subsection (3)(b) in respect of a NAIT animal identification standard is to be treated as consultation by the NAIT organisation for the purposes of subsection (3)(b).
+- **(5)** Any consultation undertaken by NAIT Limited before the commencement of subsection (3)﻿(b) in respect of a NAIT animal identification standard is to be treated as consultation by the NAIT organisation for the purposes of subsection (3)﻿(b).
 
 - **(6)** If the NAIT organisation issues, amends, or revokes a NAIT animal identification standard, the NAIT organisation must give notice of the issue, amendment, or revocation—
 

@@ -6,7 +6,7 @@
 
   - **(b)** an entity dealing with NAIT animals, if the entity meets the accreditation standards that the NAIT organisation has issued for entities that apply to be accredited.
 
-- **(2)** An accreditation under subsection (1)(b) is for the purpose of enabling a PICA sending a NAIT animal to (or receiving a NAIT animal from) a PICA employed by the entity to qualify for any exemptions specified in regulations made under this Act with respect to the obligation to declare movement of the animal.
+- **(2)** An accreditation under subsection (1)﻿(b) is for the purpose of enabling a PICA sending a NAIT animal to (or receiving a NAIT animal from) a PICA employed by the entity to qualify for any exemptions specified in regulations made under this Act with respect to the obligation to declare movement of the animal.
 
 - **(3)** An application for an accreditation under subsection (1) must—
 

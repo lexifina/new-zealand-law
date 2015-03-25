@@ -70,7 +70,7 @@
 
     - **(viii)** the need to be able to respond to the human health issues relating to food residues associated with animals, food-borne diseases associated with animals, and diseases transferable between animals and humans.
 
-- **(7)** Subsections (3) to (5) do not apply if the Minister is satisfied on reasonable grounds that urgent action under subsection (2)(a) is required for the purposes of this Act.
+- **(7)** Subsections (3) to (5) do not apply if the Minister is satisfied on reasonable grounds that urgent action under subsection (2)﻿(a) is required for the purposes of this Act.
 
 - **(8)** Before recommending the removal from Schedule 1 of a species or sub-group of species that was added under subsection (5), the Minister must—
 

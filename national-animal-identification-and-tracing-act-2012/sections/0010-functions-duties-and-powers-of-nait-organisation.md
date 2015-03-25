@@ -46,21 +46,29 @@
 
 - **(3)** The NAIT organisation—
 
-  - **(a)** may contract out the functions, duties, and powers specified in subsection (1)(a)(i) to (v) and (vii) to (x), but remains responsible and accountable for the performance of those functions and duties and the exercise of those powers; and
+  - **(a)** may contract out the functions, duties, and powers specified in subsection (1)﻿(a)﻿(i) to (v) and (vii) to (x), but remains responsible and accountable for the performance of those functions and duties and the exercise of those powers; and
 
-  - **(b)** may not contract out the compliance and enforcement functions specified in subsection (1)(a)(vi) apart from any compliance functions that relate to the provision of information and training.
+  - **(b)** may not contract out the compliance and enforcement functions specified in subsection (1)﻿(a)﻿(vi) unless—
 
-- **(4)** To avoid doubt, any compliance or enforcement function undertaken by the NAIT organisation under subsection (1)(a)(vi) does not displace or limit the compliance or enforcement functions of the Crown under this Act or any other enactment.
+    - **(i)** the functions are contracted out to the NAIT organisation's subsidiary or holding company; or
+
+    - **(ii)** the functions are compliance functions that relate to the provision of information and training.
+
+- **(3A)** When contracting out compliance and enforcement functions under subsection (3)﻿(b), the NAIT organisation remains responsible and accountable for the performance of those functions.
+
+- **(3B)** In subsection (3), **holding company** and **subsidiary** have the meanings given by section 5 of the Companies Act 1993.
+
+- **(4)** To avoid doubt, any compliance or enforcement function undertaken by the NAIT organisation under subsection (1)﻿(a)﻿(vi) does not displace or limit the compliance or enforcement functions of the Crown under this Act or any other enactment.
 
 - **(5)** The NAIT organisation—
 
-  - **(a)** must, on an annual basis, review any national operations plan that is implemented under subsection (1)(a)(x); and
+  - **(a)** must, on an annual basis, review any national operations plan that is implemented under subsection (1)﻿(a)﻿(x); and
 
   - **(b)** must amend the plan if the NAIT organisation considers an amendment necessary or desirable in the light of the purpose of this Act.
 
-- **(6)** Despite subsection (1)(a)(x) or (5), the Minister—
+- **(6)** Despite subsection (1)﻿(a)﻿(x) or (5), the Minister—
 
-  - **(a)** may, at any time, review any national operations plan that is implemented under subsection (1)(a)(x); and
+  - **(a)** may, at any time, review any national operations plan that is implemented under subsection (1)﻿(a)﻿(x); and
 
   - **(b)** may, after consulting the NAIT organisation, amend the plan if the Minister considers an amendment necessary or desirable in the light of the purpose of this Act.
 
@@ -71,3 +79,9 @@
   - **(b)** comply with any standards that the Minister issues under section 12.
 
 - **(8)** In the case of an inconsistency between this Act and any enactment under which the entity that became the NAIT organisation was established, this Act prevails.
+
+## History
+
+- Section 10(3)﻿(b): replaced, on 26 March 2015, by section 4(1) of the National Animal Identification and Tracing Amendment Act 2015 (2015 No 26).
+- Section 10(3A): inserted, on 26 March 2015, by section 4(2) of the National Animal Identification and Tracing Amendment Act 2015 (2015 No 26).
+- Section 10(3B): inserted, on 26 March 2015, by section 4(2) of the National Animal Identification and Tracing Amendment Act 2015 (2015 No 26).

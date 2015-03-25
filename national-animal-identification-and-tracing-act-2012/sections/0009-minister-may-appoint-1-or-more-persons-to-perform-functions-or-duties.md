@@ -16,7 +16,7 @@
 
 - **(2)** An appointment made under—
 
-  - **(a)** subsection (1)(a) must—
+  - **(a)** subsection (1)﻿(a) must—
 
     - **(i)** be in writing; and
 
@@ -28,7 +28,7 @@
 
       - **(C)** the powers to be exercised under this Act or regulations made under this Act:
 
-  - **(b)** subsection (1)(b) must be—
+  - **(b)** subsection (1)﻿(b) must be—
 
     - **(i)** by notice in the *Gazette*; and
 

@@ -1,6 +1,6 @@
 # Section 36: Obligation on other identification system administrators
 
-- **(1)** This section applies to any person who administers an animal identification system approved under section 15(1)(b).
+- **(1)** This section applies to any person who administers an animal identification system approved under section 15(1)﻿(b).
 
 - **(2)** A person to whom this section applies must—
 
