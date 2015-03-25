@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 44(3)(c): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 44(3)﻿(c): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 44(6): amended, on 17 May 2005, by section 3 of the National Parks Amendment Act 2005 (2005 No 62).
 - Section 44(8): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

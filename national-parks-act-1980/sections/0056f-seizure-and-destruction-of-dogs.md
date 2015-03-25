@@ -24,7 +24,7 @@
 
   - **(d)** the dog has caused injury to any person or to any protected wildlife or has killed any protected wildlife.
 
-- **(3)** Where a dog is at large in a national park and, a ranger or any other person has good cause to suspect,—
+- **(3)** Where a dog is at large in a national park and a ranger or any other person has good cause to suspect—
 
   - **(a)** that any condition of a dog control permit or any provision of any bylaw made under this Act is not being observed in relation to that dog; or
 

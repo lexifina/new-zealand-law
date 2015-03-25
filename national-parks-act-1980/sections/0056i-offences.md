@@ -8,7 +8,7 @@
 
   - **(c)** being the owner or a person in charge of a dog, fails to comply with any condition of a dog control permit.
 
-- **(2)** Without limiting the generality of subsection (1)(b), a dog shall, for the purposes of this Act, be deemed not to be under proper control if it is found at large in a national park.
+- **(2)** Without limiting the generality of subsection (1)﻿(b), a dog shall, for the purposes of this Act, be deemed not to be under proper control if it is found at large in a national park.
 
 ## History
 

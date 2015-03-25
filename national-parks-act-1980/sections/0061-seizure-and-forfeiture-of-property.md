@@ -34,7 +34,7 @@
 
 - **(7)** Subject to subsection (3), the provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3) apply.
 
-- **(8)**
+- **(8)** Where proceedings are taken against the person from whom the item was seized within 6 months of the seizure of the item, the item must, when the proceedings are completed, be returned to that person, unless the court, if it enters a conviction, directs that the item must be forfeited to the Crown.
 
 - **(9)** Every item that is forfeited to the Crown under this section shall be returned to the park or sold or otherwise disposed of in such manner as the Minister directs.
 
@@ -44,17 +44,17 @@
 
 - Section 61(2): repealed, on 1 October 2012, by section 285(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 61(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 61(3): amended, on 1 October 2012, by section 285(3)(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 61(3): amended, on 1 October 2012, by section 285(3)(b) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 61(3): amended, on 1 October 2012, by section 285(3)(c) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 61(3)(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
-- Section 61(3)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 61(3)(b)(i): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 61(3)(b)(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 61(3)(c): repealed, on 1 October 2012, by section 285(3)(d) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 61(4)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 61(4)(b)(i): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 61(4)(b)(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(3): amended, on 1 October 2012, by section 285(3)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 61(3): amended, on 1 October 2012, by section 285(3)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 61(3): amended, on 1 October 2012, by section 285(3)﻿(c) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 61(3)﻿(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 61(3)﻿(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(3)﻿(b)﻿(i): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(3)﻿(b)﻿(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(3)﻿(c): repealed, on 1 October 2012, by section 285(3)﻿(d) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 61(4)﻿(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(4)﻿(b)﻿(i): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 61(4)﻿(b)﻿(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
 - Section 61(6): amended, on 1 October 2012, by section 285(4) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 61(7): replaced, on 1 October 2012, by section 285(5) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 61(8): repealed, on 1 October 2012, by section 285(5) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 61(8): replaced, on 26 March 2015, by section 5 of the National Parks Amendment Act 2015 (2015 No 27).

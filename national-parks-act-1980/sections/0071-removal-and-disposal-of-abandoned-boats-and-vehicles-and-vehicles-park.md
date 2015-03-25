@@ -24,7 +24,7 @@
 
     the Minister may give not less than 14 days' notice to the person last registered under Part 17 of the Land Transport Act 1998 in respect of the vehicle of his intention to sell or destroy the vehicle.
 
-- **(5)** Any notice under subsection (4)(b) may be given by personal delivery to the person in question, or by posting it to him by registered letter addressed to him at his last known place of residence or business in New Zealand.
+- **(5)** Any notice under subsection (4)﻿(b) may be given by personal delivery to the person in question, or by posting it to him by registered letter addressed to him at his last known place of residence or business in New Zealand.
 
 - **(6)** Unless, before the expiry of the notice given under subsection (4), the owner of the vehicle—
 
@@ -42,7 +42,7 @@
 
 ## History
 
-- Section 71(4)(b): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 71(4)﻿(b): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 71(5): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 71(7): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 71(9): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).

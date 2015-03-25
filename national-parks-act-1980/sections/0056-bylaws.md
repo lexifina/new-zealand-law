@@ -36,6 +36,6 @@
 
 ## History
 
-- Section 56(1)(d): replaced, on 10 April 1990, by section 124 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 56(1)(m): replaced, on 25 October 2013, by section 10 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 56(1)(n): replaced, on 25 October 2013, by section 10 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 56(1)﻿(d): replaced, on 10 April 1990, by section 124 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 56(1)﻿(m): replaced, on 25 October 2013, by section 10 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 56(1)﻿(n): replaced, on 25 October 2013, by section 10 of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).

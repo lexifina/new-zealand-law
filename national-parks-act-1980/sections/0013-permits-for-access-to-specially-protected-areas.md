@@ -8,7 +8,7 @@
 
 - **(4)** No permit issued under this section shall be inconsistent with the management plan for the park.
 
-- **(5)** Every person commits an offence against this Act who,—
+- **(5)** Every person commits an offence against this Act who—
 
   - **(a)** enters or remains in any specially protected area, except under the authority of a permit issued under this section; or
 

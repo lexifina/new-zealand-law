@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+National Parks Amendment Act 2015
+
 Te Urewera Act 2014 (2014 No 51): section 14
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
@@ -72,7 +74,7 @@ Resource Management Act 1991 (1991 No 69): section 362
 
 Civil Aviation Act 1990 (1990 No 98): section 101(1)
 
-Conservation Law Reform Act 1990 (1990 No 31): sections 109, 111, 112(2), 113, 114(2), 115–119, 121(1)(a), (2), 124–126
+Conservation Law Reform Act 1990 (1990 No 31): sections 109, 111, 112(2), 113, 114(2), 115–119, 121(1)﻿(a), (2), 124–126
 
 Ministry of Energy (Abolition) Act 1989 (1989 No 140): section 4(a)
 

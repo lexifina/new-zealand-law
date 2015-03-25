@@ -24,11 +24,11 @@
 
 ## History
 
-- Section 50(1)(a): amended, on 10 April 1990, by section 121(1)(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 50(1)(b): repealed, on 1 July 1996, by section 6(1)(a) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 50(1)(d): replaced, on 1 July 1996, by section 6(2) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 50(2): amended, on 1 July 1996, by section 6(1)(b) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 50(3): repealed, on 1 July 1996, by section 6(1)(c) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 50(1)﻿(a): amended, on 10 April 1990, by section 121(1)﻿(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 50(1)﻿(b): repealed, on 1 July 1996, by section 6(1)﻿(a) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 50(1)﻿(d): replaced, on 1 July 1996, by section 6(2) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 50(2): amended, on 1 July 1996, by section 6(1)﻿(b) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 50(3): repealed, on 1 July 1996, by section 6(1)﻿(c) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 50(4): inserted, on 10 April 1990, by section 121(2) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 50(4): amended, on 1 July 1996, by section 6(1)(d) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 50(4): amended, on 1 July 1996, by section 6(1)﻿(d) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 50(5): inserted, on 10 April 1990, by section 121(2) of the Conservation Law Reform Act 1990 (1990 No 31).

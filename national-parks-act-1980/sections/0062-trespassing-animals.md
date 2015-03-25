@@ -4,7 +4,7 @@
 
 - **(2)** Where any such animal is unbranded or unregistered and has no reputed owner, it shall be forfeited to the Crown, and the Minister may cause it to be destroyed, sold, or otherwise disposed of as he thinks fit.
 
-- **(3)** Where any such animal is branded or registered or has a reputed owner, the Minister may,—
+- **(3)** Where any such animal is branded or registered or has a reputed owner, the Minister may—
 
   - **(a)** give written notice to the reputed owner, or his agent, or any person who ought to have charge of the animal; or
 
@@ -14,7 +14,7 @@
 
 - **(4)** If any animal referred to in subsection (3) is not so removed within the period mentioned in the notice, the Minister may cause it to be destroyed, sold, or otherwise disposed of.
 
-- **(5)** Any person convicted of an offence against section 60(1)(a) shall, in addition to any penalty for which he may be liable in respect of the offence, be liable to pay—
+- **(5)** Any person convicted of an offence against section 60(1)﻿(a) shall, in addition to any penalty for which he may be liable in respect of the offence, be liable to pay—
 
   - **(a)** any costs incurred by the Minister in giving or issuing any notice under subsection (3); and
 

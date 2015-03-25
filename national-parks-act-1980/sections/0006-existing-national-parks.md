@@ -22,7 +22,7 @@
 
   - **(j)** the Mount Aspiring National Park.
 
-- **(2)** The Arthur's Pass National Park named in subsection (1)(c) is the same national park as the Arthur Pass National Park existing immediately before the commencement of this Act.
+- **(2)** The Arthur's Pass National Park named in subsection (1)﻿(c) is the same national park as the Arthur Pass National Park existing immediately before the commencement of this Act.
 
 - **(3)** By virtue of section 162 of the Ngāi Tahu Claims Settlement Act 1998, the Mount Cook National Park is now called the Aoraki/Mount Cook National Park.
 
@@ -30,6 +30,6 @@
 
 ## History
 
-- Section 6(1)(g): repealed, on 28 July 2014, by section 14 of the Te Urewera Act 2014 (2014 No 51).
+- Section 6(1)﻿(g): repealed, on 28 July 2014, by section 14 of the Te Urewera Act 2014 (2014 No 51).
 - Section 6(3): inserted, on 1 October 1998, by section 162(3) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 6(4): repealed, on 28 July 2014, by section 14 of the Te Urewera Act 2014 (2014 No 51).

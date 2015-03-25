@@ -16,7 +16,7 @@ In this Act, unless the context otherwise requires,—
 
 **certified aerodrome** means an aerodrome licensed under the Civil Aviation Regulations 1953 or certificated under rules made under the Civil Aviation Act 1990
 
-**Chief Surveyor**, means the Chief Surveyor for each land district in which the park or any part of the park is situated
+**Chief Surveyor** means the Chief Surveyor for each land district in which the park or any part of the park is situated
 
 **companion dog** means a dog certified by the Top Dog Companion Trust as being a companion dog or a dog under training as a companion dog
 
@@ -82,7 +82,7 @@ under section 49
 
   - **(iii)** any document purporting to be a lease (whether or not the document gives the lessee exclusive possession of the land concerned) and issued under this Act before the commencement of the said section 2; but
 
-- **(b)** does not include a licence referred to in paragraph (b)(ii) of the definition of the term licence;—
+- **(b)** does not include a licence referred to in paragraph (b)﻿(ii) of the definition of the term licence;—
 
 and **lessee** has a corresponding meaning
 
@@ -205,8 +205,8 @@ and **permit holder** has a corresponding meaning
 - Section 2 *local authority*: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *Minister*: amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2 *motor vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
-- Section 2 *National Parks and Reserves Authority* or *Authority*: repealed, on 10 April 1990, by section 109(1)(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2 *National parks and reserves board* or *board*: repealed, on 10 April 1990, by section 109(1)(b) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2 *National Parks and Reserves Authority* or *Authority*: repealed, on 10 April 1990, by section 109(1)﻿(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2 *National parks and reserves board* or *board*: repealed, on 10 April 1990, by section 109(1)﻿(b) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2 *native plants and animals*: inserted, on 25 November 1994, by section 2(2) of the National Parks Amendment Act 1994 (1994 No 112).
 - Section 2 *owner*: inserted, on 2 May 1996, by section 2(1) of the National Parks Amendment Act (No 2) 1996 (1996 No 15).
 - Section 2 *owner*: amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).

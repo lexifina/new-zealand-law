@@ -6,11 +6,11 @@
 
   - **(a)** section 13(5), which relates to access to specially protected areas:
 
-  - **(b)** section 60(1)(a) to (i), (k), and (l), which relate to unauthorised acts in parks:
+  - **(b)** section 60(1)﻿(a) to (i), (k), and (l), which relate to unauthorised acts in parks:
 
-  - **(c)** section 60(2)(a) and (b), which relate to failure to remove animals, vehicles, or aircraft from parks:
+  - **(c)** section 60(2)﻿(a) and (b), which relate to failure to remove animals, vehicles, or aircraft from parks:
 
-  - **(d)** section 60(4)(b) and (c), which relate to the use of firearms:
+  - **(d)** section 60(4)﻿(b) and (c), which relate to the use of firearms:
 
   - **(e)** section 63(a), which relates to wilfully obstructing rangers.
 
