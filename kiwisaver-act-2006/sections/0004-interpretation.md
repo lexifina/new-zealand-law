@@ -236,7 +236,7 @@
 
   - **(a)** it excludes—
 
-    - **(i)** salary or wages described in section RD 5(4), (6)(b) to (bd), (6)(c), and (8) and RD 68 of the Income Tax Act 2007; and
+    - **(i)** salary or wages described in section RD 5(4), (6)(b) to (bc), (6)(c), and (8) and RD 68 of the Income Tax Act 2007; and
 
     - **(ia)** a payment under a Voluntary Bonding Scheme that is funded by the Ministry for Primary Industries, the Ministry of Health, or the Ministry of Education; and
 
@@ -250,7 +250,7 @@
 
     - **(v)** for the purposes of subpart 3A of Part 3 of this Act,—
 
-      - **(A)** salary or wages described in section RD 5(1)(b)(iii) and (7) of the Income Tax Act 2007; and
+      - **(A)** salary or wages described in section RD 5(1)(b)(iii), (6)(bd) to (bg), and (7) of the Income Tax Act 2007; and
 
       - **(B)** payments of weekly compensation, as defined in the Accident Compensation Act 2001, made by an employer, unless the employer chooses to not exclude the payments from this definition of salary or wages:
 
@@ -343,10 +343,12 @@
 - Section 4(1) *retirement scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *salary or wages*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *salary or wages* paragraph (a): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *salary or wages* paragraph (a)(i): amended (with effect on 5 January 2010), on 17 July 2013, by section 147(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 4(1) *salary or wages* paragraph (a)(i): amended (with effect on 7 December 2014), on 31 March 2015, by section 4(a) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section 4(1) *salary or wages* paragraph (a)(i): amended (with effect on 1 April 2008), on 29 August 2011, by section 210(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 4(1) *salary or wages* paragraph (a)(ia): inserted, on 17 July 2013, by section 147(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 4(1) *salary or wages* paragraph (a)(ib): repealed (with effect on 1 April 2008), on 29 August 2011, by section 210(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 4(1) *salary or wages* paragraph (a)(v)(A): amended, on 31 March 2015, by section 4(c) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section 4(1) *salary or wages* paragraph (a)(v)(A): amended (with effect on 7 December 2014), on 31 March 2015, by section 4(b) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section 4(1) *salary or wages* paragraph (a)(v)(B): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4(1) *salary or wages* paragraph (b): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *salary or wages* paragraph (b)(ii): amended (with effect on 1 April 2013), on 17 July 2013, by section 147(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

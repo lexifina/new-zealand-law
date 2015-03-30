@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40): sections 4–9
+
 KiwiSaver (Vulnerable Children) Amendment Act 2014
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): section 140
