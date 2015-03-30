@@ -23,7 +23,17 @@
 
 ### Incapacity
 
-- **(3)** The incapacity referred to in subsection (2)(b) and (d) is an incapacity due to personal injury by accident for which an accident compensation earnings-related payment, weekly income compensation under subpart 4 of Part 3 of the Veterans' Support Act 2014 or weekly compensation under subpart 5 of Part 4 of that Act, or both, has been, is being, or will be paid.
+- **(3)** The incapacity referred to in subsection (2)(b) and (d) is an incapacity due to—
+
+  - **(a)** personal injury by accident for which an accident compensation earnings-related payment has been, is being, or will be paid:
+
+  - **(b)** a service-related (as defined in section 7 of the Veterans’ Support Act 2014) injury, illness, condition, or whole-person impairment for which a payment has been, is being, or will be paid, under the Veterans’ Support Act 2014, and the payment is––
+
+    - **(i)** weekly income compensation paid under Part 3, subpart 4 of that Act:
+
+    - **(ii)** weekly compensation paid under Part 4, subpart 5 of that Act:
+
+    - **(iii)** weekly compensation or aggregated payments, as applicable, paid under schedule 2, part 4, clause 54 or 55 of that Act.
 
 *Defined in this Act: accident compensation earnings-related payment, civil union partner, de facto partner, employment, pay, pay period, spouse*
 
@@ -34,6 +44,5 @@
 - Section MA 7(2)(c): amended (with effect on 1 April 2008), on 2 November 2012, by section 120(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MA 7(2)(d): inserted (with effect on 1 April 2008), on 2 November 2012, by section 120(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MA 7(2)(d): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
-- Section MA 7(3): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
-- Section MA 7(3): amended (with effect on 1 April 2008), on 2 November 2012, by section 120(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MA 7(3): replaced, on 31 March 2015, by section 13 of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section MA 7 list of defined terms *employment*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 349(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

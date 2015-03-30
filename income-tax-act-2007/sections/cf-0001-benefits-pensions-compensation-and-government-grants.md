@@ -18,7 +18,15 @@
 
   - **(g)** a pension:
 
-  - **(h)** a veteran’s pension.
+  - **(h)** a veteran’s pension:
+
+  - **(i)** a retirement lump sum paid under Part 5, subpart 7 of the Veterans’ Support Act 2014:
+
+  - **(j)** weekly income compensation paid under Part 3, subpart 4 of that Act:
+
+  - **(k)** weekly compensation paid under Part 4, subpart 5 of that Act:
+
+  - **(l)** weekly compensation or aggregated payments, as applicable, paid under schedule 2, part 4, clause 54, 55, 58, or 59 of that Act.
 
 ### Some definitions
 
@@ -50,9 +58,9 @@
 
   - **(g)** a payment under section 81(1)(b) of the Accident Compensation Act 2001 paid by the Corporation as defined in that Act, for attendant care as defined in schedule 1, clause 12 of that Act:
 
-  - **(h)** a personal service rehabilitation payment for a person under the Accident Compensation Act 2001:
+  - **(h)** a personal service rehabilitation payment for a person under the Accident Compensation Act 2001
 
-  - **(i)** a payment of weekly compensation made under subpart 5 of Part 4 of the Veterans' Support Act 2014
+  - **(i)**
 
   **education grant** means a basic grant or an independent circumstances grant under regulations made under section 303 of the Education Act 1989
 
@@ -67,6 +75,11 @@
 ## History
 
 - Section CF 1(1)(d): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section CF 1(1)(h): replaced (with effect on 7 December 2014), on 31 March 2015, by section 11(1) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section CF 1(1)(i): replaced, on 31 March 2015, by section 11(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section CF 1(1)(j): inserted, on 31 March 2015, by section 11(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section CF 1(1)(k): inserted, on 31 March 2015, by section 11(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section CF 1(1)(l): inserted, on 31 March 2015, by section 11(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CF 1(2) *accident compensation payment* paragraph (a): amended (with effect on 1 April 2008), on 7 December 2009, by section 7 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section CF 1(2) *accident compensation payment* paragraph (b): amended (with effect on 1 April 2008), on 7 December 2009, by section 7 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section CF 1(2) *accident compensation payment* paragraph (f): substituted (with effect on 1 April 2008), on 6 October 2009, by section 26 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -75,6 +88,6 @@
 - Section CF 1(2) *accident compensation payment* paragraph (g): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CF 1(2) *accident compensation payment* paragraph (h): added (with effect on 1 April 2008), on 6 October 2009, by section 26 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CF 1(2) *accident compensation payment* paragraph (h): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section CF 1(2) *accident compensation payment* paragraph (i): inserted, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
+- Section CF 1(2) *accident compensation payment* paragraph (i): repealed, on 31 March 2015, by section 11(3) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CF 1 list of defined terms *living alone payment*: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section CF 1 list of defined terms *personal service rehabilitation payment*: inserted, on 1 July 2008, by section 320(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40): sections 11–14
+
 Veterans' Support Act 2014 (2014 No 56): section 278
 
 Te Urewera Act 2014 (2014 No 51): section 40(6)
