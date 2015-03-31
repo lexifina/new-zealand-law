@@ -24,7 +24,7 @@
 
 - **(4)** Without limiting any right of an employee to take a period of leave otherwise than by virtue of this Act, and subject to section 9(2), nothing in subsection (3) of this section shall entitle an employee to extend any period of parental leave with the result that,—
 
-  - **(a)** in the case of a period of maternity leave, the period of maternity leave exceeds 14 weeks:
+  - **(a)** in the case of a period of maternity leave, the period of maternity leave exceeds 16 weeks:
 
   - **(b)** in the case of a period of partner's/paternity leave, the duration of partner's/paternity leave exceeds—
 
@@ -34,7 +34,7 @@
 
   - **(c)** in the case of a period of extended leave, the period of extended leave, when aggregated with—
 
-    - **(i)** all maternity leave (other than maternity leave in excess of 14 weeks taken under section 9(2)) and extended leave taken or proposed to be taken by the employee or the employee's spouse or partner under this Act; and
+    - **(i)** all maternity leave (other than maternity leave in excess of 16 weeks taken under section 9(2)) and extended leave taken or proposed to be taken by the employee or the employee's spouse or partner under this Act; and
 
     - **(ii)** all leave (excluding partner's/paternity leave) taken or proposed to be taken by the employee or the employee's spouse or partner under any other Act or under any employment agreement,—
 
@@ -45,7 +45,9 @@
 - Section 45(1)(a): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 45(1)(c): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 45(2): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 45(4)(a): amended, on 1 April 2015, by section 13 of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Section 45(4)(b): substituted, on 1 December 2004, by section 16 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 45(4)(c)(i): amended, on 1 April 2015, by section 13 of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Section 45(4)(c)(i): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 45(4)(c)(ii): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 45(4)(c)(ii): amended, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).

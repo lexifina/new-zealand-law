@@ -14,7 +14,7 @@
 
 - **(2)** Employee B's entitlement to partner's/paternity leave is extended so that it is the same as the period of parental leave payments transferred to him or her.
 
-- **(3)** However, if section 7(b)(ii) or section 8(1)(b)(ii) or section 18(1)(b)(ii) applies to employee A, the total period formed by adding together maternity leave or partner's/paternity leave taken by employee A and extended partner's/paternity leave taken by employee B may not exceed 14 weeks.
+- **(3)** However, if section 7(b)(ii) or section 8(1)(b)(ii) or section 18(1)(b)(ii) applies to employee A, the total period formed by adding together maternity leave or partner's/paternity leave taken by employee A and extended partner's/paternity leave taken by employee B may not exceed 16 weeks.
 
 - **(4)** The taking by employee B of partner's/paternity leave under section 19 does not reduce the leave entitlements of either employee under subsection (3).
 
@@ -23,4 +23,4 @@
 - Section 19A: inserted, on 1 December 2004, by section 14 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
 - Section 19A heading: amended, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 19A(1)(b): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 19A(3): amended, on 1 December 2005, by section 29 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 19A(3): amended, on 1 April 2015, by section 8 of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).

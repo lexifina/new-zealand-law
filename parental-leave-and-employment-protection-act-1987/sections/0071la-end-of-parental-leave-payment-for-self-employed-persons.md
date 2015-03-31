@@ -2,7 +2,7 @@
 
 - **(1)** A parental leave payment is payable to a self-employed person for a period that ends on the earliest of—
 
-  - **(a)** 14 weeks after the date of commencement of his or her parental leave; or
+  - **(a)** 16 weeks after the date of commencement of his or her parental leave; or
 
   - **(b)** the date on which the self-employed person returns to work; or
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 71LA: inserted, on 1 July 2006, by section 35 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71LA(1)(a): amended, on 1 April 2015, by section 17 of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).

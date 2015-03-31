@@ -2,7 +2,7 @@
 
 - **(1)** A parental leave payment is payable to an employee for a period that ends on the earlier of—
 
-  - **(a)** 14 weeks after the date of commencement of his or her parental leave; or
+  - **(a)** 16 weeks after the date of commencement of his or her parental leave; or
 
   - **(b)** the date on which he or she returns to work or resigns from his or her employment.
 
@@ -20,13 +20,13 @@
 
   - **(b)** if the employee's spouse or partner succeeds to the parental leave payment entitlement under section 72B, in which case the payment to the employee stops on the date of succession.
 
-- **(4)** This section is subject to section 71EA (effect of transfer of entitlement to spouse or partner).
+- **(4)** This section is subject to section 71EA(effect of transfer of entitlement to spouse or partner).
 
 ## History
 
 - Section 71L: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71L heading: amended, on 1 July 2006, by section 34(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71L(1)(a): amended, on 1 December 2005, by section 33 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 71L(1)(a): amended, on 1 April 2015, by section 16 of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Section 71L(3)(b): amended, on 1 July 2006, by section 34(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71L(3)(b): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 71L(4): amended, on 1 July 2006, by section 34(3) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).

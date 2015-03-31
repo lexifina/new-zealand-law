@@ -8,11 +8,11 @@
 
 - **(2)** The employee's entitlement to partner's/paternity leave is the shorter of the following:
 
-  - **(a)** 14 weeks (including any period of partner's/paternity leave to which the employee is entitled under section 19):
+  - **(a)** 16 weeks (including any period of partner's/paternity leave to which the employee is entitled under section 19):
 
   - **(b)** if subsection (1)(b) applies, the period during which the employee receives the parental leave payment.
 
 ## History
 
 - Section 19B: inserted, on 1 December 2004, by section 14 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
-- Section 19B(2)(a): amended, on 1 December 2005, by section 30 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 19B(2)(a): amended, on 1 April 2015, by section 9 of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).

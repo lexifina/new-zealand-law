@@ -16,7 +16,7 @@ Where any notice is given in accordance with section 31 by an employee wishing t
 
 - **(d)** contain an assurance by the employee that the aggregate periods of—
 
-  - **(i)** all maternity leave (other than maternity leave in excess of 14 weeks taken under section 9(2)) and extended leave under this Act; and
+  - **(i)** all maternity leave (other than maternity leave in excess of 16 weeks taken under section 9(2)) and extended leave under this Act; and
 
   - **(ii)** all leave (other than partner's/paternity leave) to which the employee or the employee's spouse or partner is entitled by or under any Act other than this Act or under any employment agreement,—
 
@@ -29,6 +29,7 @@ Where any notice is given in accordance with section 31 by an employee wishing t
 - Section 32(c): amended, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 32(c): amended, on 15 May 1991, by section 3 of the Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
 - Section 32(c)(ii): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 32(d)(i): amended, on 1 April 2015, by section 12 of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 - Section 32(d)(ii): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 32(d)(ii): amended, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 32(d)(ii): amended, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
