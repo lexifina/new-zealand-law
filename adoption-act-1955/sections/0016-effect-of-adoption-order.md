@@ -48,7 +48,7 @@
 
 - **(5)** The first proviso to subsection (2)(a) applies subject to section 6(2) of the Child Support Act 1991.
 
-- **(6)** The first proviso to subsection (2)(i) applies subject to section 25(1)(b)(iii) of the Child Support Act 1991.
+- **(6)** The first proviso to subsection (2)(i) applies subject to section 25(2)(b) of the Child Support Act 1991.
 
 ## History
 
@@ -64,3 +64,4 @@
 - Section 16(4): inserted, on 1 July 1992, by section 243 of the Child Support Act 1991 (1991 No 142).
 - Section 16(5): inserted, on 1 July 1992, by section 243 of the Child Support Act 1991 (1991 No 142).
 - Section 16(6): inserted, on 1 July 1992, by section 243 of the Child Support Act 1991 (1991 No 142).
+- Section 16(6): amended, on 1 April 2015, by section 35 of the Child Support Amendment Act 2013 (2013 No 12).

@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
 
+Child Support Amendment Act 2013 (2013 No 12): section 35
+
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Adoption Amendment Act 2011
