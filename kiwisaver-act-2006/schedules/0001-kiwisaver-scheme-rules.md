@@ -204,11 +204,13 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
   - **(a)** at least 3 years have expired after the Commissioner received the first contribution in respect of the person (whether or not a contribution in relation to the scheme of which the member is currently a member); or
 
+  - **(ab)** the person has been a member of a complying superannuation fund for a period of 3 years or more; or
+
   - **(b)** the person has been a member of 1 or more KiwiSaver schemes for a period of 3 years or more.
 
 - **(2)** Every amount of contribution that is deducted from salary or wages under this Act is treated, for the purpose of subclause (1)(a), as received by the Commissioner on the 15th day of the month in which the deduction is made.
 
-- **(3)** A member to whom this clause applies may make a withdrawal from the KiwiSaver scheme of which the member is currently a member for the purchase of an estate in land (whether alone or as a joint tenant or tenant in common) if—
+- **(3)** A member to whom this clause applies may make a withdrawal from the KiwiSaver scheme of which the member is currently a member for the purchase of an estate in land located in New Zealand (whether alone or as a joint tenant or tenant in common) if—
 
   - **(a)** the purchase is made in the prescribed circumstances; or
 
@@ -224,17 +226,35 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
     - **(ii)** the member is a qualifying person under the regulations.
 
+- **(3B)** A member to whom this clause applies may make a withdrawal from the KiwiSaver scheme of which the member is currently a member for the purchase of an interest in a dwellinghouse on Maori land if—
+
+  - **(a)** the purchase is made in the prescribed circumstances; or
+
+  - **(b)** both of the following apply:
+
+    - **(i)** the dwellinghouse is, or is intended to be, the principal place of residence for the member or for the member and the member’s family; and
+
+    - **(ii)** the member has not, at any time before applying to make a withdrawal under this clause (whether before or after becoming a member of the KiwiSaver scheme), held an estate in land (whether alone or as a joint tenant or tenant in common); or
+
+  - **(c)** both of the following apply:
+
+    - **(i)** the dwellinghouse is, or is intended to be, the principal place of residence for the member or for the member and the member’s family; and
+
+    - **(ii)** the member is a qualifying person under the regulations.
+
 - **(4)** A member may not make a withdrawal under this clause of more than an amount equal to the member's accumulation, at the time of the withdrawal, less the total of the following 2 amounts:
 
-  - **(a)** the amount of the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution):
+  - **(a)** the amount of the contribution made by the Crown under section 226 (disregarding any positive or negative returns for the purpose of calculating the amount of that contribution):
 
   - **(b)** the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount).
 
-- **(5)** If a person holds an estate in land in any of the following circumstances, that estate must be disregarded for the purposes of subclause (3)(b)(ii):
+- **(5)** If a person holds an estate in land in any of the following circumstances, that estate must be disregarded for the purposes of subclauses (3)(b)(ii) and (3B)(b)(ii):
 
   - **(a)** the person holds the estate in land as a bare trustee:
 
   - **(ab)** the estate in land is a leasehold estate:
+
+  - **(ac)** the estate in land is an interest in Maori land:
 
   - **(b)** the person holds the estate in land as a trustee who—
 
@@ -242,41 +262,59 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
     - **(ii)** has no reasonable expectation of being entitled to occupy the land as the principal place of residence for the person or the person’s family until the death of the person who currently occupies the land (the **occupier**) or the death of the occupier’s survivor.
 
-- **(6)** In this clause, **estate** means a fee simple estate, a leasehold estate or a stratum estate.
+- **(6)** In this clause,––
 
-- **(7)** It is a condition of subclause (3) that—
+  **dwellinghouse** means a building that is intended to have as its principal use occupation as a private residence
 
-  - **(a)** any withdrawal made under that provision must be paid to a practitioner (within the meaning of section 6 of the Lawyers and Conveyancers Act 2006) acting on behalf of the member; and
+  **estate** means a fee simple estate, a leasehold estate, or a stratum estate
 
-  - **(b)** the manager may require from that practitioner, before payment of the withdrawal,—
+  **Maori land** has the same meaning as in the Te Ture Whenua Maori Act 1993.
 
-    - **(i)** a copy of an agreement for the sale and purchase of the estate in land showing the member as purchaser; and
+- **(7)** It is a condition of subclauses (3) and (3B) that—
 
-    - **(ii)** an undertaking that the agreement is unconditional at the time the manager makes the request; and
+  - **(a)** any withdrawal made under the relevant provision must be paid—
 
-    - **(iii)** an undertaking that the funds will be paid to the vendor as part of the purchase price or, if the settlement is not completed by the due date or any extended date, repaid to the manager on account of the member.
+    - **(i)** first, from the member’s accumulation excluding the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of that contribution) paid in respect of the member; and
+
+    - **(ii)** second, from the Crown contribution excluding the amount described in subclause (4)(a); and
+
+  - **(b)** any withdrawal made under the relevant provision must be paid to a practitioner (within the meaning of section 6 of the Lawyers and Conveyancers Act 2006) acting on behalf of the member; and
+
+  - **(c)** the manager may require from that practitioner, before payment of the withdrawal,—
+
+    - **(i)** a copy of an agreement for the sale and purchase (the *agreement*) of the estate in land or of the interest in a dwellinghouse on Maori land, showing the member as purchaser; and
+
+    - **(ii)** for an interest in a dwellinghouse on Maori land, evidence of the member’s right to occupy the Maori land; and
+
+    - **(iii)** an undertaking that the agreement is unconditional at the time the manager makes the request; and
+
+    - **(iv)** an undertaking that the funds will be paid to the vendors as part of the purchase price or will be repaid to the manager on account of the member if settlement of the agreement is not completed by the due date or any extended date.
 
 - **(8)** This clause is subject to the terms of any participation agreement that restricts or prevents the withdrawal of employer vested contributions that are not compulsory employer contributions in relation to the member.
 
 > Schedule 1 clause 8(1): substituted, on 6 October 2009, by section 733(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Schedule 1 clause 8(1)(ab): inserted, on 1 April 2015, by section 8(1) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+
+> Schedule 1 clause 8(3): amended, on 1 April 2015, by section 8(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+
+> Schedule 1 clause 8(3B): inserted, on 1 April 2015, by section 8(3) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+
 > Schedule 1 clause 8(4): replaced, on 1 July 2013, by section 189(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+> Schedule 1 clause 8(4)(a): replaced, on 1 April 2015, by section 8(4) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+
+> Schedule 1 clause 8(5): amended, on 1 April 2015, by section 8(5) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 
 > Schedule 1 clause 8(5): amended (with effect on 1 July 2010), on 21 December 2010, by section 180(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 > Schedule 1 clause 8(5)(ab): inserted (with effect on 1 July 2010), on 21 December 2010, by section 180(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
-> Schedule 1 clause 8(6): amended (with effect on 1 July 2010), on 21 December 2010, by section 180(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+> Schedule 1 clause 8(5)(ac): inserted, on 1 April 2015, by section 8(6) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 
-> Schedule 1 clause 8(7)(a): amended, on 14 September 2013, by section 107(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+> Schedule 1 clause 8(6): replaced, on 1 April 2015, by section 8(7) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 
-> Schedule 1 clause 8(7)(b): amended, on 14 September 2013, by section 107(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-
-> Schedule 1 clause 8(7)(b): amended, on 1 December 2014, by section 108(8) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-
-> Schedule 1 clause 8(7)(b)(ii): amended, on 1 December 2014, by section 108(9) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-
-> Schedule 1 clause 8(7)(b)(iii): amended, on 1 December 2014, by section 108(10) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+> Schedule 1 clause 8(7): replaced, on 1 April 2015, by section 8(7) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 
 > Schedule 1 clause 8(8): amended, on 1 April 2008, by section 102(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -374,13 +412,13 @@ If a member dies, the manager must,––
 
 ## 14: Withdrawal or transfer to foreign scheme in cases of permanent emigration
 
-- **(1)** Subject to clause 14B, a member may, on application to the manager, and no earlier than 1 year after the member's permanent emigration from New Zealand, withdraw an amount equal to the member's accumulation, at the time of the withdrawal, less the total of the following 2 amounts:
+- **(1)** Unless clause 14B applies, a member may, on application to the manager, and no earlier than 1 year after the member's permanent emigration from New Zealand, withdraw an amount equal to the member's accumulation, at the time of the withdrawal, less the total of the following 2 amounts:
 
   - **(a)** the amount of the Crown contribution arising from a tax credit under section MK 1 of the Income Tax Act 2007 (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution):
 
   - **(b)** the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount).
 
-- **(2)** Subject to clause 14B, a member may, on application to the manager, at any time after the member's permanent emigration from New Zealand, have the manager transfer to a foreign superannuation scheme authorised for that purpose under regulations made under section 228 the member's accumulation, less the total of the following 2 amounts:
+- **(2)** Unless clause 14B applies, a member may, on application to the manager, at any time after the member's permanent emigration from New Zealand, have the manager transfer to a foreign superannuation scheme authorised for that purpose under regulations made under section 228 the member's accumulation, less the total of the following 2 amounts:
 
   - **(a)** the amount of the Crown contribution arising from a tax credit under section MK 1 of the Income Tax Act 2007 (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution):
 
@@ -400,9 +438,13 @@ If a member dies, the manager must,––
 
 > Schedule 1 clause 14(1): replaced, on 1 July 2013, by section 189(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
+> Schedule 1 clause 14(1): amended, on 1 April 2015, by section 8(8) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+
 > Schedule 1 clause 14(1): amended, on 1 December 2014, by section 108(20) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Schedule 1 clause 14(2): replaced, on 1 July 2013, by section 189(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+> Schedule 1 clause 14(2): amended, on 1 April 2015, by section 8(9) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 
 > Schedule 1 clause 14(2): amended, on 1 December 2014, by section 108(21) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
@@ -416,7 +458,7 @@ If a member dies, the manager must,––
 
 ## 14B: Exceptions to clause 14 for Australian permanent emigration
 
-- **(1)** For a KiwiSaver scheme (but not for a complying superannuation fund) a member may not withdraw any amount, or have the manager transfer any amount, after the member's permanent emigration to Australia, except as provided by this clause.
+- **(1)** This clause applies for a KiwiSaver scheme (but not for a complying superannuation fund) after a member’s permanent emigration to Australia.
 
 - **(2)** At any time after the member's permanent emigration to Australia, a member may, on application to the manager, have the manager transfer the member's accumulation to an Australian complying superannuation scheme.
 
@@ -436,7 +478,7 @@ If a member dies, the manager must,––
 
 > Schedule 1 clause 14B: inserted, on 1 July 2013, by section 189(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
-> Schedule 1 clause 14B(1): amended, on 1 December 2014, by section 108(26) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+> Schedule 1 clause 14B(1): replaced, on 1 April 2015, by section 8(10) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 
 > Schedule 1 clause 14B(2): amended, on 1 December 2014, by section 108(27) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 

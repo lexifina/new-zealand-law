@@ -223,7 +223,7 @@
 - [Section 101H: Failure to pay: provider notice](sections/0101h-failure-to-pay-provider-notice.md) *(repealed)*
 - [Section 101I: Failure to pay: FMA's duties](sections/0101i-failure-to-pay-fma-s-duties.md) *(repealed)*
 - [Section 101J: Failure to pay: Commissioner](sections/0101j-failure-to-pay-commissioner.md) *(repealed)*
-- [Section 101K: Recovered amounts](sections/0101k-recovered-amounts.md)
+- [Section 101K: Recovered amounts](sections/0101k-recovered-amounts.md) *(repealed)*
 
 #### Subpart 4: Contributions holiday
 
@@ -498,6 +498,7 @@
 - [Section 236: Protection from non-compliance: Taxation (Budget Tax Measures) Act 2009](sections/0236-protection-from-non-compliance-taxation-budget-tax-measures-act-2009.md) *(repealed)*
 - [Section 237: Protection from non-compliance: Taxation (Annual Rates and Budget Measures) Act 2011](sections/0237-protection-from-non-compliance-taxation-annual-rates-and-budget-measur.md) *(repealed)*
 - [Section 238: Protection from non-compliance: Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012](sections/0238-protection-from-non-compliance-taxation-annual-rates-returns-filing-an.md)
+- [Section 239: Protection from non-compliance: Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015](sections/0239-protection-from-non-compliance-taxation-kiwisaver-homestart-and-remedi.md)
 
 ### Schedules
 

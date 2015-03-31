@@ -226,7 +226,7 @@
 
   **register of managed investment schemes** means the register of managed investment schemes kept under Schedule 2 of the Financial Markets Conduct Act 2013
 
-  **remittance certificate** means a PAYE payment form as defined in section YA 1 of the Income Tax Act 2007
+  **remittance certificate**means a PAYE payment form as defined in section YA 1 of the Income Tax Act 2007
 
   **restricted scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
