@@ -4,7 +4,7 @@
 
   - **(a)** it is made either—
 
-    - **(i)** by any of the parties referred to in section 47(2) and requires the payment by one party of a periodical sum of money to the eligible custodian towards the maintenance of the qualifying child; or
+    - **(i)** by any of the parties referred to in section 47(2) and requires the payment by one party of a periodical sum of money to a carer towards the maintenance of the qualifying child; or
 
     - **(ii)** by any of the parties referred to in section 47(3) and requires the payment by one party of a periodical sum of money to the other party towards the maintenance of the other party; and
 
@@ -21,3 +21,7 @@
 - **(3)** If the agreement also includes provisions of a kind not falling within subsection (1), those provisions do not have effect for the purposes of the application of this Act to the voluntary agreement.
 
 - **(4)** An agreement entered into by a person who is a minor shall, for the purposes of this Act, have effect as if it were entered into by a person of full age.
+
+## History
+
+- Section 48(1)﻿(a)﻿(i): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

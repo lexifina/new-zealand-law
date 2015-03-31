@@ -2,17 +2,43 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **adjusted taxable income** has the meaning in section 35
+
+  **annual amount of child support** means the amount payable in a child support year by a liable parent in respect of a qualifying child
+
+  **annual rate of child support** means the total amount payable in a child support year by a liable parent in respect of all of his or her qualifying children
+
   **approved form**, in relation to any application or other matter, means a form made available by the Commissioner for the purposes of that application or matter
 
   **assessment** means an assessment of child support or domestic maintenance in accordance with this Act
 
   **bank** has the meaning given to it by section 155
 
+  **care cost percentage** means the percentage of costs associated with providing a proportion of ongoing daily care to a child; and, in relation to a particular parent or carer of a child, is the percentage set out in column 2 of the table in Schedule 2 that reflects the proportion of ongoing daily care that the Commissioner establishes (under section 14) that the person provides to the child
+
+  **care order or agreement** means any of the following that are in force:
+
+  - **(a)** a parenting order made under section 48(1) of the Care of Children Act 2004:
+
+  - **(b)** an overseas parenting order as defined in section 8 of the Care of Children Act 2004:
+
+  - **(c)** any agreement (not being an order referred to in paragraph (a) or (b))—
+
+    - **(i)** that the parents and carers of a child agree to treat as binding on them; and
+
+    - **(ii)** that identifies the proportion of care that each parent and carer of the child will provide to the child
+
+  **carer** means, in relation to a child, a person (whether or not a parent) who provides ongoing daily care to the child, other than on a commercial basis
+
+  **child expenditure amount** has the meaning set out in section 30(2)
+
+  **child expenditure table** means, in relation to a child support year, the child expenditure table approved by the Commissioner under section 36D applying to that year
+
   **child support** means any payment required to be made under this Act by any person towards the support of a qualifying child, whether under a formula assessment or a voluntary agreement or an order of the court
 
-  **child support income amount** has the meaning given to it by section 29
+  **child support group**, in relation to a parent who, at a particular time, has more than 1 qualifying child, means the qualifying children of that parent who all share the same other parent and in relation to whom child support for that time has been assessed or is being assessed
 
-  **child support percentage** has the meaning given to it by section 29
+  **child support income amount** has the meaning given to it by section 34
 
   **child support year** means—
 
@@ -25,12 +51,6 @@
   **Commissioner** means the Commissioner of Inland Revenue as defined in the Tax Administration Act 1994
 
   **domestic maintenance** means any payment required to be made under this Act by any person towards the support of another person under section 58(2) or section 68(2)
-
-  **election period**, in relation to a child support year and to an election made by a person under section 40 that complies with that section, means the period in that child support year in which that election applies in accordance with section 41
-
-  **eligible applicant**, in relation to a qualifying child, means a person who is entitled to apply for a formula assessment of child support under section 8 or section 10
-
-  **eligible custodian** has the same meaning as in section 8
 
   **employee** has the same meaning as in paragraph (a) of the definition of employee in section YA 1 of the Income Tax Act 2007
 
@@ -56,7 +76,7 @@
 
   - **(d)** in receipt of a benefit (as defined in section 3 of the Social Security Act 1964) payable under that Act
 
-  **formula assessment** means an assessment made by the Commissioner in accordance with Part 2
+  **formula assessment** means an assessment made by the Commissioner in accordance with Parts 1 and 2
 
   **full employment**, in relation to any person, means—
 
@@ -66,25 +86,37 @@
 
   - **(c)** employment of the person for any number of hours which is regarded as full-time employment for the purposes of any award, agreement, or contract relating to that employment
 
-  **income amount order**, in relation to a liable parent, means a determination under Part 5A, 6A, or 6B or an order under Part 7, being a determination or an order varying the child support income amount of the liable parent or making provision with respect to the calculation of that amount
+  **income amount order** means a determination under Part 5A, 6A, or 6B, or an order under Part 7, that, in relation to a person who is subject to a formula assessment, substitutes a new—
+
+  - **(a)** child support income amount; or
+
+  - **(b)** amount of taxable income or adjusted taxable income; or
+
+  - **(c)** annual amount of child support
 
   **income from employment** has the same meaning as in paragraph (a) of the definition of that term in section YA 1 of the Income Tax Act 2007 in respect of the activities of a specified office
 
-  **inflation percentage** has the meaning given to it by section 29
+  **income percentage** means, in relation to a parent of a qualifying child, that parent's percentage of the combined child support income amounts of all the child's parents, as determined under section 33
+
+  **inflation percentage** means, in relation to a child support year, the movement in the all groups index number of the New Zealand Consumers Price Index during the 12-month period that ends with 31 December before the start of the child-support year
 
   **last relevant tax year** means,—
 
-  - **(a)** in a case where a liable parent's taxable income for the most recent tax year was derived solely from withholding income, the most recent tax year:
+  - **(a)** in a case where a parent's taxable income for the most recent tax year was derived solely from withholding income, and has no adjustments of the sort referred to in section 35(1), the calendar year ending in that tax year:
 
-  - **(b)** in the case of any other liable parent, the tax year immediately preceding the most recent tax year
+  - **(b)** in any other case, the tax year immediately preceding the most recent tax year
 
-  **liable parent** means a parent who is liable to pay child support in respect of any qualifying child under section 18 or section 58(1) or section 68(1)
+  **liable parent** means,—
+
+  - **(a)** in relation to a parent subject to a formula assessment, a parent of a qualifying child who the Commissioner determines under section 17 is a liable parent of the child; and
+
+  - **(b)** in relation to any other parent, a parent who is liable to pay child support under section 58(1) or 68(1)
 
   **liable person** means a person who is liable to pay financial support under this Act
 
   **liable spouse or partner** means a person who is liable to pay domestic maintenance under section 58(2) or section 68(2)
 
-  **living allowance** has the meaning given to it by section 30
+  **living allowance** has the meaning given to it by section 35A
 
   **most recent tax year**, in relation to a child support year, means the tax year that ended on 31 March immediately preceding the start of that child support year
 
@@ -102,37 +134,23 @@
 
   **payee** means,—
 
-  - **(a)** in relation to any child support required to be paid in respect of any qualifying child, the person who is the qualifying custodian of that child in relation to the child support so payable:
+  - **(a)** in relation to any child support required to be paid in respect of any qualifying child, a person who is a receiving carer of that child in relation to the child support so payable:
 
   - **(b)** in relation to any domestic maintenance, the person who is entitled to receive that domestic maintenance under section 58(2) or section 68(2)
 
   **person** includes a company, a local or public authority, and an unincorporated body of persons
 
-  **principal provider of ongoing daily care**, in respect of a child, has the meaning given to it by sections 11 and 12
-
   **proceeding** means a proceeding before a court or before the Commissioner under Part 5A, 6A, or 6B
 
-  **properly made**,—
-
-  - **(a)** in relation to an application for formula assessment of child support, means made in accordance with section 14; and
-
-  - **(b)** in relation to an application for acceptance of a voluntary agreement, means made in accordance with section 55
+  **properly made**, in relation to an application for acceptance of a voluntary agreement, means made in accordance with section 55
 
   **property** includes real and personal property, and any estate or interest in any real or personal property, and any debt, and any thing in action, and any other right or interest
 
   **qualifying child** means a child to whom section 5 applies
 
-  **qualifying custodian**, in relation to any qualifying child, means a person who is a custodian entitled to child support in relation to the child in terms of section 18 or section 58(1) or section 68(1)
-
   **qualifying voluntary agreement** means a voluntary agreement that, under section 48, qualifies for acceptance by the Commissioner
 
-  **relevant average weekly earnings amount** has the meaning given to it by section 29
-
-  **shared custody child**—
-
-  - **(a)** means a child whose ongoing daily care is shared substantially equally between 2 persons; but
-
-  - **(b)** does not include a child in respect of whom payments are being made under section 363 of the Children, Young Persons, and Their Families Act 1989
+  **receiving carer** means a carer of a qualifying child who the Commissioner determines under section 17 is a receiving carer of the child
 
   **social security benefit** means—
 
@@ -160,9 +178,9 @@
 
   **step-parent**, in relation to any child, means, in applying any provision of this Act relating to the liability of a person to pay child support, any person who has been declared to be a step-parent of the child by a Family Court under section 99
 
-  **substantially equal sharing of ongoing daily care**, in respect of a child, has the meaning given to it by section 13
+  **tax year** has the meaning in section YA 1 of the Income Tax Act 2007
 
-  **taxable income** has the meaning given to it by section 29
+  **taxable income** has the meaning in section YA 1 of the Income Tax Act 2007
 
   **unincorporated body of persons** includes—
 
@@ -186,16 +204,30 @@
 
   - **(b)** in relation to a person who is resident in a country outside New Zealand, the tax year of that country ends on a date nearest to the last day of the child support year.
 
-- **(4)** For the purposes of subsection (3)(a), if a person's income is assessed in relation to the year ending with the annual balance date of the person's accounts, the corresponding year is determined in accordance with section 38 of the Tax Administration Act 1994.
+- **(4)** For the purposes of subsection (3)﻿(a), if a person's income is assessed in relation to the year ending with the annual balance date of the person's accounts, the corresponding year is determined in accordance with section 38 of the Tax Administration Act 1994.
 
-- **(5)** For the purposes of subsection (3)(b), 30 September in any year is deemed to be nearer to the last preceding 31 March than to the next succeeding 31 March.
+- **(5)** For the purposes of subsection (3)﻿(b), 30 September in any year is deemed to be nearer to the last preceding 31 March than to the next succeeding 31 March.
 
 ## History
 
+- Section 2(1) *adjusted taxable income*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *annual amount of child support*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *annual rate of child support*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *assessment*: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) *care cost percentage*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *care order or agreement*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *carer*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *child expenditure amount*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *child expenditure table*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *child support group*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *child support income amount*: amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *child support percentage*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *Commissioner*: amended, on 23 September 1997, by section 2(1) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
 - Section 2(1) *Commissioner*: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) *domestic maintenance*: inserted, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) *election period*: repealed, on 1 April 2015, by section 206 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 2(1) *eligible applicant*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *eligible custodian*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *employee*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *employee*: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) *employer*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -206,38 +238,53 @@
 - Section 2(1) *financially independent* paragraph (c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 2(1) *financially independent* paragraph (c): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 2(1) *financially independent* paragraph (d): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 2(1) *income amount order*: amended, on 26 September 2006, by section 4(1)(a) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 2(1) *income from employment*: inserted (with effect on 1 April 2001), on 7 November 2001, by section 3(1)(b) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 2(1) *formula assessment*: amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *income amount order*: replaced, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *income from employment*: inserted (with effect on 1 April 2001), on 7 November 2001, by section 3(1)﻿(b) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 2(1) *income from employment*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *income percentage*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *inflation percentage*: replaced, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *last relevant income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(1) *last relevant tax year*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *last relevant tax year*: replaced, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *liable parent*: replaced, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *liable spouse*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) *liable spouse or partner*: inserted, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) *living allowance*: amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *married person*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) *most recent income year*: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) *most recent tax year*: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) *officer of the Department*: inserted, on 23 September 1997, by section 2(2) of the Child Support Amendment Act (No 3) 1997 (1997 No 76).
 - Section 2(1) *overseas jurisdiction*: inserted, on 26 September 2006, by section 4(2) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 2(1) *payee* paragraph (a): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *payee* paragraph (b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 2(1) *proceeding*: amended, on 26 September 2006, by section 4(1)(b) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 2(1) *principal provider of ongoing daily care*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *proceeding*: amended, on 26 September 2006, by section 4(1)﻿(b) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 2(1) *proceeding*: amended (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 2(1) *properly made*: replaced, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *qualifying custodian*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *receiving carer*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *relevant average weekly earnings amount*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *shared custody child*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) *social security benefit* paragraph (a): amended, on 15 July 2013, by section 86 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 2(1) *social security benefit* paragraph (c)(i): repealed, on 15 July 2013, by section 86 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 2(1) *social security benefit* paragraph (c)(ii): amended, on 15 July 2013, by section 97 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 2(1) *social security benefit* paragraph (c)(iii): substituted, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 2(1) *social security benefit* paragraph (c)(iii): amended, on 15 July 2013, by section 129 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 2(1) *social security benefit* paragraph (c)(iv): repealed, on 15 July 2013, by section 114 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 2(1) *social security benefit* paragraph (c)(v): replaced, on 20 August 2012, by section 27(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 2(1) *social security benefit* paragraph (c)﻿(i): repealed, on 15 July 2013, by section 86 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 2(1) *social security benefit* paragraph (c)﻿(ii): amended, on 15 July 2013, by section 97 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 2(1) *social security benefit* paragraph (c)﻿(iii): substituted, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 2(1) *social security benefit* paragraph (c)﻿(iii): amended, on 15 July 2013, by section 129 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 2(1) *social security benefit* paragraph (c)﻿(iv): repealed, on 15 July 2013, by section 114 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 2(1) *social security benefit* paragraph (c)﻿(v): replaced, on 20 August 2012, by section 27(2) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 2(1) *source deduction payment*: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *spousal maintenance*: repealed, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 2(1) *withholding income*: added (with effect on 1 April 2001), on 7 November 2001, by section 3(1)(b) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 2(1) *substantially equal sharing of ongoing daily care*: repealed, on 1 April 2015, by section 5(1) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *tax year*: inserted, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *taxable income*: replaced, on 1 April 2015, by section 5(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) *withholding income*: added (with effect on 1 April 2001), on 7 November 2001, by section 3(1)﻿(b) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 2(1) *withholding income* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *withholding income* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(3): added, on 24 July 1999, by section 2(3) of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 2(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(3)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2(3)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 2(4): added, on 24 July 1999, by section 2(3) of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 2(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 2(5): added, on 24 July 1999, by section 2(3) of the Child Support Amendment Act 1999 (1999 No 81).

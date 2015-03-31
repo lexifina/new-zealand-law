@@ -10,7 +10,7 @@
 
     - **(ii)** it would be—
 
-      - **(A)** just and equitable as regards the child, the qualifying custodian, and the liable parent; and
+      - **(A)** just and equitable as regards the child and all parties to the application; and
 
       - **(B)** otherwise proper,—
 
@@ -18,11 +18,11 @@
 
   the Commissioner may make the determination.
 
-- **(2)** For the purposes of subsection (1)(b)(i),—
+- **(2)** For the purposes of subsection (1)﻿(b)﻿(i),—
 
   - **(a)** the grounds for departure are the same as the grounds for departure set out in section 105(2); and
 
-  - **(b)** section 105(2)(b)(i) has effect subject to section 105(3).
+  - **(b)** section 105(2)﻿(b)﻿(i) has effect subject to section 105(3).
 
 - **(3)** Subsections (4) to (6) of section 105 apply to the Commissioner in the exercise of his or her powers under this section as if—
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 96C: inserted (with effect on 1 July 1994), on 15 July 1994, by section 5(1) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 96C(1)﻿(b)﻿(ii)﻿(A): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

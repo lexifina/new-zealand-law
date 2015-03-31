@@ -1,12 +1,26 @@
 # Section 106: Orders that may be made
 
-- **(1)** In determining an application made under section 104, a court may make either one, or both, of the following orders:
+- **(1)** In determining an application made under section 104, a court may make any of the following orders:
 
-  - **(a)** an order varying the child support percentage, child support income amount, or living allowance of the liable parent; or
+  - **(a)** an order departing from some or all of the provisions of this Act by substituting a different amount for any of the following amounts as they relate to a formula assessment, or prescribing an amount or a percentage by which any of those amounts must be varied:
 
-  - **(b)** an order directing that the child support income amount of a liable parent in respect of any relevant child support year shall, notwithstanding paragraph (b) of the definition of child support income amount, be defined as being equal to the taxable income of the liable parent for the year that, in relation to that child support year and to that liable parent, is the last relevant tax year; or
+    - **(i)** a person's adjusted taxable income:
 
-  - **(c)** an order that the provisions of this Act relating to formula assessment of child support should not be departed from in relation to the child.
+    - **(ii)** a person's living allowance:
+
+    - **(iii)** a person's dependent child allowance:
+
+    - **(iv)** a person's child support income amount:
+
+    - **(v)** the child expenditure amount applying in respect of a qualifying child:
+
+  - **(b)** an order departing from some or all of the provisions of this Act relating to the formula assessment of child support in relation to the child and, as a result,—
+
+    - **(i)** substituting a different annual amount of child support payable by a liable parent in place of the amount determined under a formula assessment; or
+
+    - **(ii)** prescribing an amount or a percentage by which the annual amount of child support payable by a liable parent must vary from the amount determined under a formula assessment:
+
+  - **(c)** an order that the provisions of this Act relating to a formula assessment of child support must not be departed from in relation to a particular child.
 
 - **(2)** An order under this section may make different provision in relation to different child support years and in relation to different parts of a child support year.
 
@@ -16,7 +30,4 @@
 
 ## History
 
-- Section 106(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 106(1)(b): amended, on 24 July 1999, by section 24(1) of the Child Support Amendment Act 1999 (1999 No 81).
-- Section 106(1)(b): amended (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 106(1)(c): added (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 106(1): replaced, on 1 April 2015, by section 26 of the Child Support Amendment Act 2013 (2013 No 12).

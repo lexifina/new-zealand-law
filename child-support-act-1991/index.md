@@ -4,13 +4,28 @@
 
 ## Contents
 
-- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 1: Title and commencement](sections/0001-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 3A: Transitional and savings provisions relating to amendments to this Act](sections/0003a-transitional-and-savings-provisions-relating-to-amendments-to-this-act.md)
 - [Section 4: Objects](sections/0004-objects.md)
+- [Section 4A: Overview of child support payable under formula assessment](sections/0004a-overview-of-child-support-payable-under-formula-assessment.md)
 
 ### Part 1: Liability to pay child support under formula assessment
+
+> Heading: replaced, on 1 April 2015, by section 10 of the Child Support Amendment Act 2013 (2013 No 12).
+
+> Heading: repealed, on 1 April 2015, by section 10 of the Child Support Amendment Act 2013 (2013 No 12).
+
+> Heading: replaced, on 1 April 2015, by section 10 of the Child Support Amendment Act 2013 (2013 No 12).
+
+> Heading: inserted, on 1 April 2015, by section 10 of the Child Support Amendment Act 2013 (2013 No 12).
+
+> Heading: repealed, on 1 April 2015, by section 10 of the Child Support Amendment Act 2013 (2013 No 12).
+
+> Heading: inserted, on 1 April 2015, by section 10 of the Child Support Amendment Act 2013 (2013 No 12).
+
+> Heading: repealed, on 1 April 2015, by section 10 of the Child Support Amendment Act 2013 (2013 No 12).
 
 
 *General principles concerning liability to pay child support*
@@ -19,83 +34,121 @@
 - [Section 6: Parents by whom child support payable](sections/0006-parents-by-whom-child-support-payable.md)
 - [Section 7: Meaning of parent](sections/0007-meaning-of-parent.md)
 - [Section 7A: Commissioner may disregard document from overseas jurisdiction if not satisfied that document is valid and authentic](sections/0007a-commissioner-may-disregard-document-from-overseas-jurisdiction-if-not.md)
+- [Section 7B: Assumptions about parents of child](sections/0007b-assumptions-about-parents-of-child.md)
 
-*Persons who may apply for formula assessment of child support*
+*Application for formula assessment*
 
-- [Section 8: Custodian may apply for formula assessment](sections/0008-custodian-may-apply-for-formula-assessment.md)
-- [Section 9: Custodian in receipt of social security benefit must apply for formula assessment](sections/0009-custodian-in-receipt-of-social-security-benefit-must-apply-for-formula.md)
-- [Section 10: Non-custodial parent of child may apply for formula assessment](sections/0010-non-custodial-parent-of-child-may-apply-for-formula-assessment.md)
+- [Section 8: Who may apply for formula assessment](sections/0008-who-may-apply-for-formula-assessment.md)
+- [Section 9: Social security beneficiaries must apply for formula assessment](sections/0009-social-security-beneficiaries-must-apply-for-formula-assessment.md)
+- [Section 10: Form of application](sections/0010-form-of-application.md)
 
 *Persons who are principal providers of care or who share care substantially equally*
 
-- [Section 11: Person who is principal provider of care for child](sections/0011-person-who-is-principal-provider-of-care-for-child.md)
-- [Section 12: Position where no agreement as to who is principal provider of care](sections/0012-position-where-no-agreement-as-to-who-is-principal-provider-of-care.md)
-- [Section 13: Substantially equal sharing of care of child](sections/0013-substantially-equal-sharing-of-care-of-child.md)
+- [Section 11: Multiple applications in single form](sections/0011-multiple-applications-in-single-form.md)
+- [Section 12: Deemed application by beneficiary](sections/0012-deemed-application-by-beneficiary.md)
+- [Section 13: Notification by Commissioner of application](sections/0013-notification-by-commissioner-of-application.md)
 
-*Procedure on application for formula assessment*
+*Determining care cost percentages*
 
-- [Section 14: Application requirements](sections/0014-application-requirements.md)
-- [Section 15: Dual applications](sections/0015-dual-applications.md)
-- [Section 16: Deemed application by beneficiary where child support ceases to be payable under voluntary agreement](sections/0016-deemed-application-by-beneficiary-where-child-support-ceases-to-be-pay.md)
-- [Section 17: Decision on application](sections/0017-decision-on-application.md)
+- [Section 14: Commissioner to establish proportions of care](sections/0014-commissioner-to-establish-proportions-of-care.md)
+- [Section 15: How Commissioner establishes proportions of care](sections/0015-how-commissioner-establishes-proportions-of-care.md)
+- [Section 16: Determining care cost percentages](sections/0016-determining-care-cost-percentages.md)
+
+*Liable parents and receiving carers*
+
+- [Section 17: Determining who are liable parents and receiving carers](sections/0017-determining-who-are-liable-parents-and-receiving-carers.md)
 
 *Commencement of liability to pay child support*
 
-- [Section 18: Liability arises on acceptance of application](sections/0018-liability-arises-on-acceptance-of-application.md)
-- [Section 19: Commencement of liability of person declared to be parent after application made](sections/0019-commencement-of-liability-of-person-declared-to-be-parent-after-applic.md)
-- [Section 20: Suspension of voluntary agreements](sections/0020-suspension-of-voluntary-agreements.md)
+- [Section 18: Effect of being liable parent or receiving carer](sections/0018-effect-of-being-liable-parent-or-receiving-carer.md)
+
+*Beginning of liability to pay child support under formula assessment*
+
+- [Section 19: When liability to pay child support starts](sections/0019-when-liability-to-pay-child-support-starts.md)
+- [Section 20: Suspension of voluntary agreements](sections/0020-suspension-of-voluntary-agreements.md) *(repealed)*
 
 *Procedure after acceptance or refusal of application for formula assessment*
 
-- [Section 21: Duty to give notice of decision to unsuccessful applicant](sections/0021-duty-to-give-notice-of-decision-to-unsuccessful-applicant.md)
-- [Section 22: Duty to give notice of decision to custodian](sections/0022-duty-to-give-notice-of-decision-to-custodian.md)
-- [Section 23: Duty to give notice to person from whom child support sought](sections/0023-duty-to-give-notice-to-person-from-whom-child-support-sought.md)
-- [Section 24: Duty to make assessment](sections/0024-duty-to-make-assessment.md)
+- [Section 21: Duty to give notice of decision to unsuccessful applicant](sections/0021-duty-to-give-notice-of-decision-to-unsuccessful-applicant.md) *(repealed)*
+- [Section 22: Duty to give notice of decision to custodian](sections/0022-duty-to-give-notice-of-decision-to-custodian.md) *(repealed)*
+- [Section 23: Duty to give notice to person from whom child support sought](sections/0023-duty-to-give-notice-to-person-from-whom-child-support-sought.md) *(repealed)*
+- [Section 24: Duty to make assessment](sections/0024-duty-to-make-assessment.md) *(repealed)*
 
 *Termination of liability to pay child support under formula assessment*
 
-- [Section 25: When child support ceases to be payable](sections/0025-when-child-support-ceases-to-be-payable.md)
-- [Section 26: Miscellaneous provisions relating to death of custodian](sections/0026-miscellaneous-provisions-relating-to-death-of-custodian.md)
+- [Section 25: When liability to pay child support ceases](sections/0025-when-liability-to-pay-child-support-ceases.md)
+- [Section 26: Miscellaneous provisions relating to death of carer](sections/0026-miscellaneous-provisions-relating-to-death-of-carer.md)
 
 *Election to end formula assessment*
 
-- [Section 27: Election by eligible custodian to end formula assessment](sections/0027-election-by-eligible-custodian-to-end-formula-assessment.md)
+- [Section 27: Election by receiving carer to end formula assessment](sections/0027-election-by-receiving-carer-to-end-formula-assessment.md)
 
 ### Part 2: Amount of child support payable under formula assessment made by Commissioner
 
+> Heading: repealed, on 1 April 2015, by section 12 of the Child Support Amendment Act 2013 (2013 No 12).
+
+> Heading: inserted, on 1 April 2015, by section 12 of the Child Support Amendment Act 2013 (2013 No 12).
+
+> Heading: inserted, on 1 April 2015, by section 12 of the Child Support Amendment Act 2013 (2013 No 12).
+
+> Heading: inserted, on 1 April 2015, by section 12 of the Child Support Amendment Act 2013 (2013 No 12).
+
+> Heading: inserted, on 1 April 2015, by section 13 of the Child Support Amendment Act 2013 (2013 No 12).
+
+> Heading: repealed, on 1 April 2015, by section 13 of the Child Support Amendment Act 2013 (2013 No 12).
+
 - [Section 28: This Part sets out rates of child support](sections/0028-this-part-sets-out-rates-of-child-support.md)
-- [Section 29: Basic amount of child support payable](sections/0029-basic-amount-of-child-support-payable.md)
-- [Section 30: Meaning of term living allowance](sections/0030-meaning-of-term-living-allowance.md)
-- [Section 31: Changes of circumstances that determine amount of living allowance](sections/0031-changes-of-circumstances-that-determine-amount-of-living-allowance.md)
+- [Section 29: Commissioner to assess child support payable under formula assessment](sections/0029-commissioner-to-assess-child-support-payable-under-formula-assessment.md)
+- [Section 30: Formula for assessing annual amount of child support](sections/0030-formula-for-assessing-annual-amount-of-child-support.md)
+- [Section 31: Annual amount of child support payable by liable parent](sections/0031-annual-amount-of-child-support-payable-by-liable-parent.md)
 
 *Modifications to basic formula in certain circumstances*
 
-- [Section 32: Position where parent liable to 2 custodians in respect of 1 child](sections/0032-position-where-parent-liable-to-2-custodians-in-respect-of-1-child.md)
-- [Section 33: Position where parent liable to 2 or more custodians in respect of 2 or more children](sections/0033-position-where-parent-liable-to-2-or-more-custodians-in-respect-of-2-o.md)
-- [Section 34: Position where custody of 2 or more children is split between 2 liable parents](sections/0034-position-where-custody-of-2-or-more-children-is-split-between-2-liable.md)
-- [Section 35: Position where liable parent shares custody of child](sections/0035-position-where-liable-parent-shares-custody-of-child.md)
-- [Section 36: Position where parent is liable under both formula assessment and voluntary agreement in respect of different children](sections/0036-position-where-parent-is-liable-under-both-formula-assessment-and-volu.md)
+- [Section 32: Minimum annual rate of child support](sections/0032-minimum-annual-rate-of-child-support.md)
+
+*Determining income percentages*
+
+- [Section 33: Income percentage](sections/0033-income-percentage.md)
+- [Section 34: Child support income amount](sections/0034-child-support-income-amount.md)
+- [Section 35: Adjusted taxable income](sections/0035-adjusted-taxable-income.md)
+- [Section 35A: Living allowance](sections/0035a-living-allowance.md)
+- [Section 35B: Dependent child allowance](sections/0035b-dependent-child-allowance.md)
+- [Section 36: Multi-group allowance](sections/0036-multi-group-allowance.md)
+
+*Amounts payable in respect of receiving carers*
+
+- [Section 36A: Where parent is sole receiving carer](sections/0036a-where-parent-is-sole-receiving-carer.md)
+- [Section 36B: Where no receiving carers are parents](sections/0036b-where-no-receiving-carers-are-parents.md)
+- [Section 36C: Where 1 receiving carer is parent and other is non-parent](sections/0036c-where-1-receiving-carer-is-parent-and-other-is-non-parent.md)
+
+*Expenditure on children*
+
+- [Section 36D: Child expenditure tables](sections/0036d-child-expenditure-tables.md)
 
 *Provisions relating to taxable income*
 
 - [Section 37: Nil assessment of taxable income](sections/0037-nil-assessment-of-taxable-income.md) *(repealed)*
 - [Section 38: Application of assessments under Income Tax Act 1976 or Tax Administration Act 1994](sections/0038-application-of-assessments-under-income-tax-act-1976-or-tax-administra.md)
-- [Section 38A: Position where taxable income from withholding income not available for full tax year](sections/0038a-position-where-taxable-income-from-withholding-income-not-available-fo.md)
+- [Section 38A: Position where taxable income from withholding income not available for full tax year](sections/0038a-position-where-taxable-income-from-withholding-income-not-available-fo.md) *(repealed)*
 - [Section 39: Position where taxable income not readily ascertainable](sections/0039-position-where-taxable-income-not-readily-ascertainable.md)
-- [Section 39A: Commissioner may take overseas taxable income into account](sections/0039a-commissioner-may-take-overseas-taxable-income-into-account.md)
+- [Section 39A: Commissioner may take overseas income into account](sections/0039a-commissioner-may-take-overseas-income-into-account.md)
+
+*Estimate of taxable income*
+
+- [Section 40AA: Interpretation for purposes of sections 40 to 45](sections/0040aa-interpretation-for-purposes-of-sections-40-to-45.md)
 
 *Election that child support income be based on estimated taxable income for current year*
 
-- [Section 40: Election where taxable income for child support purposes is estimated to have fallen at least 15%](sections/0040-election-where-taxable-income-for-child-support-purposes-is-estimated.md)
+- [Section 40: Estimated taxable income](sections/0040-estimated-taxable-income.md)
 - [Section 41: Effect of election](sections/0041-effect-of-election.md)
-- [Section 42: Revocation of election](sections/0042-revocation-of-election.md)
-- [Section 43: Effect of revocation](sections/0043-effect-of-revocation.md)
-- [Section 44: Reconciliation of estimated and actual taxable income after end of child support year](sections/0044-reconciliation-of-estimated-and-actual-taxable-income-after-end-of-chi.md)
-- [Section 44A: Reconciliation of estimated income where no tax return filed](sections/0044a-reconciliation-of-estimated-income-where-no-tax-return-filed.md)
+- [Section 42: Revocation of election and subsequent elections](sections/0042-revocation-of-election-and-subsequent-elections.md)
+- [Section 43: Effect of revocation of election](sections/0043-effect-of-revocation-of-election.md)
+- [Section 44: End-of-year reconciliation](sections/0044-end-of-year-reconciliation.md)
+- [Section 44A: Determining income amount if no tax return filed](sections/0044a-determining-income-amount-if-no-tax-return-filed.md)
 
 *Penalties for underestimation*
 
-- [Section 45: Penalty where income underestimated](sections/0045-penalty-where-income-underestimated.md)
+- [Section 45: Penalty if estimated income less than 80% of actual income](sections/0045-penalty-if-estimated-income-less-than-80-of-actual-income.md)
 - [Section 46: Interest to be charged on underestimations](sections/0046-interest-to-be-charged-on-underestimations.md) *(repealed)*
 
 ### Part 3: Voluntary agreements
@@ -171,18 +224,19 @@
 *Provisions relating to making of assessments*
 
 - [Section 77: Assessment on basis of information supplied to Commissioner](sections/0077-assessment-on-basis-of-information-supplied-to-commissioner.md)
-- [Section 78: Assessment to relate to all children for whom child support payable](sections/0078-assessment-to-relate-to-all-children-for-whom-child-support-payable.md)
+- [Section 78: Assessment to relate to all children for whom child support payable](sections/0078-assessment-to-relate-to-all-children-for-whom-child-support-payable.md) *(repealed)*
 - [Section 79: Assessment to relate to whole or part of single child support year](sections/0079-assessment-to-relate-to-whole-or-part-of-single-child-support-year.md)
 - [Section 80: Assessments for part of child support year](sections/0080-assessments-for-part-of-child-support-year.md)
-- [Section 81: Notification requirements of liable parent](sections/0081-notification-requirements-of-liable-parent.md)
-- [Section 82: Liable parent to advise Commissioner of certain changes in living circumstances](sections/0082-liable-parent-to-advise-commissioner-of-certain-changes-in-living-circ.md)
+- [Section 81: Notification requirements of parent](sections/0081-notification-requirements-of-parent.md)
+- [Section 82: Parents and receiving carers to advise Commissioner of changes](sections/0082-parents-and-receiving-carers-to-advise-commissioner-of-changes.md)
 - [Section 83: Evidence relating to assessments](sections/0083-evidence-relating-to-assessments.md)
 - [Section 84: Validity of assessments](sections/0084-validity-of-assessments.md)
 - [Section 85: Assumptions as to future events](sections/0085-assumptions-as-to-future-events.md)
 - [Section 86: Commissioner to give effect to changed circumstances](sections/0086-commissioner-to-give-effect-to-changed-circumstances.md)
 - [Section 87: Amendment of assessments](sections/0087-amendment-of-assessments.md)
-- [Section 88: Notice of assessment to be given to liable person](sections/0088-notice-of-assessment-to-be-given-to-liable-person.md)
-- [Section 89: Notice to be given to payee](sections/0089-notice-to-be-given-to-payee.md)
+- [Section 88: Notice of assessment of formula assessment of child support](sections/0088-notice-of-assessment-of-formula-assessment-of-child-support.md)
+- [Section 88A: Details in notices of assessments](sections/0088a-details-in-notices-of-assessments.md)
+- [Section 89: Notification by Commissioner to other payers and payees](sections/0089-notification-by-commissioner-to-other-payers-and-payees.md)
 
 ### Part 5A: Exemptions
 
@@ -280,9 +334,11 @@
 - [Section 95: Obligation to pay financial support where objection made](sections/0095-obligation-to-pay-financial-support-where-objection-made.md)
 - [Section 96: Objections to which this Part does not apply](sections/0096-objections-to-which-this-part-does-not-apply.md)
 
-### Part 6A: Departure from formula assessment of child support initiated by liable parent or qualifying custodian
+### Part 6A: Departure from formula assessment of child support initiated by liable parent or receiving carer
 
 > Part 6A: inserted (with effect on 1 July 1994), on 15 July 1994, by section 5(1) of the Child Support Amendment Act 1994 (1994 No 74).
+
+> Part 6A heading: amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 
 > Part 6A heading: amended, on 26 September 2006, by section 19 of the Child Support Amendment Act 2006 (2006 No 42).
 
@@ -293,7 +349,7 @@
 - [Section 96E: Requirements for application](sections/0096e-requirements-for-application.md)
 - [Section 96F: Commissioner may refuse to make determination because issues too complex](sections/0096f-commissioner-may-refuse-to-make-determination-because-issues-too-compl.md)
 - [Section 96G: Application disclosing no grounds, etc, for making determination—how dealt with](sections/0096g-application-disclosing-no-grounds-etc-for-making-determinationhow-deal.md)
-- [Section 96H: Other party to be notified](sections/0096h-other-party-to-be-notified.md)
+- [Section 96H: Other parties to be notified](sections/0096h-other-parties-to-be-notified.md)
 - [Section 96I: Procedure for dealing with application](sections/0096i-procedure-for-dealing-with-application.md)
 - [Section 96J: Circumstances in which representation or assistance at hearing may be approved](sections/0096j-circumstances-in-which-representation-or-assistance-at-hearing-may-be.md)
 - [Section 96K: Child support agreements entered into before determination made](sections/0096k-child-support-agreements-entered-into-before-determination-made.md)
@@ -310,13 +366,13 @@
 - [Section 96Q: Commissioner may make determination under this Part](sections/0096q-commissioner-may-make-determination-under-this-part.md)
 - [Section 96R: Matters that Commissioner must be satisfied of before making determination](sections/0096r-matters-that-commissioner-must-be-satisfied-of-before-making-determina.md)
 - [Section 96S: Commissioner may make preliminary enquiries](sections/0096s-commissioner-may-make-preliminary-enquiries.md)
-- [Section 96T: Notice to liable parent giving chance to respond](sections/0096t-notice-to-liable-parent-giving-chance-to-respond.md)
-- [Section 96U: Written response by liable parent](sections/0096u-written-response-by-liable-parent.md)
+- [Section 96T: Notice to subject parent giving chance to respond](sections/0096t-notice-to-subject-parent-giving-chance-to-respond.md)
+- [Section 96U: Written response by subject parent](sections/0096u-written-response-by-subject-parent.md)
 - [Section 96V: Decision by Commissioner to start proceedings under this Part](sections/0096v-decision-by-commissioner-to-start-proceedings-under-this-part.md)
-- [Section 96W: Commissioner to notify liable parent](sections/0096w-commissioner-to-notify-liable-parent.md)
-- [Section 96X: Commissioner to notify qualifying custodian](sections/0096x-commissioner-to-notify-qualifying-custodian.md)
-- [Section 96Y: Election by qualifying custodian to become party or discontinue proceedings](sections/0096y-election-by-qualifying-custodian-to-become-party-or-discontinue-procee.md)
-- [Section 96Z: Written representations by liable parent or qualifying custodian](sections/0096z-written-representations-by-liable-parent-or-qualifying-custodian.md)
+- [Section 96W: Commissioner to notify subject parent](sections/0096w-commissioner-to-notify-subject-parent.md)
+- [Section 96X: Commissioner to notify receiving carers and liable parent who is not subject parent](sections/0096x-commissioner-to-notify-receiving-carers-and-liable-parent-who-is-not-s.md)
+- [Section 96Y: Election by receiving carer or by liable parent who is not subject parent to become party or discontinue proceedings](sections/0096y-election-by-receiving-carer-or-by-liable-parent-who-is-not-subject-par.md)
+- [Section 96Z: Written representations by parties](sections/0096z-written-representations-by-parties.md)
 - [Section 96ZA: Procedure for making determination](sections/0096za-procedure-for-making-determination.md)
 - [Section 96ZB: Determinations that may be made](sections/0096zb-determinations-that-may-be-made.md)
 - [Section 96ZC: Commissioner may refuse to make determination because issues too complex](sections/0096zc-commissioner-may-refuse-to-make-determination-because-issues-too-compl.md)
@@ -340,9 +396,9 @@
 
 *Appeals from decisions of Commissioner in respect of objections under Part 6*
 
-- [Section 100: Appeal by person from whom formula assessment of child support sought](sections/0100-appeal-by-person-from-whom-formula-assessment-of-child-support-sought.md)
-- [Section 101: Appeal by unsuccessful applicant for formula assessment](sections/0101-appeal-by-unsuccessful-applicant-for-formula-assessment.md)
-- [Section 102: Appeals against other administrative decisions of Commissioner](sections/0102-appeals-against-other-administrative-decisions-of-commissioner.md)
+- [Section 100: Appeal by person from whom formula assessment of child support sought](sections/0100-appeal-by-person-from-whom-formula-assessment-of-child-support-sought.md) *(repealed)*
+- [Section 101: Appeal by unsuccessful applicant for formula assessment](sections/0101-appeal-by-unsuccessful-applicant-for-formula-assessment.md) *(repealed)*
+- [Section 102: Appeals against decisions of Commissioner](sections/0102-appeals-against-decisions-of-commissioner.md)
 - [Section 103: Appeals against assessments](sections/0103-appeals-against-assessments.md)
 
 *Appeals in relation to determinations*
@@ -441,7 +497,7 @@
 - [Section 135C: Discretionary relief if failure of another person to make deduction](sections/0135c-discretionary-relief-if-failure-of-another-person-to-make-deduction.md)
 - [Section 135D: Discretionary relief if honest oversight by liable person with no history of default](sections/0135d-discretionary-relief-if-honest-oversight-by-liable-person-with-no-hist.md)
 - [Section 135E: Discretionary relief if error made by Department](sections/0135e-discretionary-relief-if-error-made-by-department.md)
-- [Section 135F: Discretionary relief if debt uplifted](sections/0135f-discretionary-relief-if-debt-uplifted.md)
+- [Section 135F: Discretionary relief if debt waived or uplifted](sections/0135f-discretionary-relief-if-debt-waived-or-uplifted.md)
 - [Section 135G: Discretionary relief for residual incremental penalty debt](sections/0135g-discretionary-relief-for-residual-incremental-penalty-debt.md)
 
 *Mandatory relief in respect of initial late payment penalty*
@@ -477,9 +533,9 @@
 
 *Payments by Commissioner*
 
-- [Section 141: Payment to custodians who are not social welfare beneficiaries](sections/0141-payment-to-custodians-who-are-not-social-welfare-beneficiaries.md)
-- [Section 142: Payment of formula assessment child support to custodians who are social security beneficiaries](sections/0142-payment-of-formula-assessment-child-support-to-custodians-who-are-soci.md)
-- [Section 143: Payment of voluntary agreement child support to custodians who are social security beneficiaries](sections/0143-payment-of-voluntary-agreement-child-support-to-custodians-who-are-soc.md)
+- [Section 141: Payment to receiving carers who are not social welfare beneficiaries](sections/0141-payment-to-receiving-carers-who-are-not-social-welfare-beneficiaries.md)
+- [Section 142: Payment of formula assessment child support to receiving carers who are social security beneficiaries](sections/0142-payment-of-formula-assessment-child-support-to-receiving-carers-who-ar.md)
+- [Section 143: Payment of voluntary agreement child support to receiving carers who are social security beneficiaries](sections/0143-payment-of-voluntary-agreement-child-support-to-receiving-carers-who-a.md)
 - [Section 144: Payment of lump sum and other child support](sections/0144-payment-of-lump-sum-and-other-child-support.md)
 - [Section 145: Payment to spouses or other partners](sections/0145-payment-to-spouses-or-other-partners.md)
 - [Section 146: Time at which payments are to be made](sections/0146-time-at-which-payments-are-to-be-made.md)
@@ -491,6 +547,7 @@
 - [Section 151A: Relief where child support overpaid before estimation](sections/0151a-relief-where-child-support-overpaid-before-estimation.md)
 - [Section 152: Relief in cases of serious hardship](sections/0152-relief-in-cases-of-serious-hardship.md)
 - [Section 152A: Relief in case of exemption granted to liable person](sections/0152a-relief-in-case-of-exemption-granted-to-liable-person.md)
+- [Section 152B: Offsetting child support payments](sections/0152b-offsetting-child-support-payments.md)
 
 ### Part 10: Automatic deductions
 
@@ -533,6 +590,7 @@
 
 - [Section 178: Mode of recovery of unpaid financial support](sections/0178-mode-of-recovery-of-unpaid-financial-support.md)
 - [Section 179: Payee has no right to take action to recover financial support payments](sections/0179-payee-has-no-right-to-take-action-to-recover-financial-support-payment.md)
+- [Section 179A: Waiver of right to payment](sections/0179a-waiver-of-right-to-payment.md)
 - [Section 180: Payee may uplift financial support debt](sections/0180-payee-may-uplift-financial-support-debt.md)
 - [Section 181: Application of tax overpayments](sections/0181-application-of-tax-overpayments.md)
 - [Section 182: Bankruptcy](sections/0182-bankruptcy.md)
@@ -735,3 +793,5 @@
 ### Schedules
 
 - [Schedule 1: Transitional and savings provisions relating to amendments to Act made on or after 1 April 2015](schedules/0001-transitional-and-savings-provisions-relating-to-amendments-to-act-made/index.md)
+- [Schedule 2: Care cost percentage](schedules/0002-care-cost-percentage.md)
+- [Schedule 3: Expenditure on children](schedules/0003-expenditure-on-children.md)

@@ -14,6 +14,6 @@
 
   - **(a)** in writing in the English language or so as to enable the records to be readily accessible and convertible into writing in the English language; and
 
-  - **(b)** so as to enable the matters and acts referred to in subsection (1)(a) to be readily ascertained.
+  - **(b)** so as to enable the matters and acts referred to in subsection (1)﻿(a) to be readily ascertained.
 
 - **(3)** Nothing in this section shall require a person to retain records where the Commissioner has notified the person that retention of the records is not required.

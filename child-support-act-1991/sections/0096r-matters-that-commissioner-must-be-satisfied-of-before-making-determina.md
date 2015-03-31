@@ -6,7 +6,7 @@
 
   - **(b)** a determination under this Part would be—
 
-    - **(i)** just and equitable as regards the child, the qualifying custodian, and the liable parent; and
+    - **(i)** just and equitable as regards the child, the receiving carer, and the liable parent; and
 
     - **(ii)** otherwise proper.
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 96R: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96R(1)﻿(b)﻿(i): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

@@ -2,9 +2,9 @@
 
 For the purposes of sections 135A to 135O, unless the context otherwise requires,—
 
-**incremental penalty** means a penalty that is imposed under section 134(1)(b) or (c)
+**incremental penalty** means a penalty that is imposed under section 134(1)﻿(b) or (c)
 
-**initial late payment penalty** means a penalty that is imposed under section 134(1)(a)
+**initial late payment penalty** means a penalty that is imposed under section 134(1)﻿(a)
 
 **penalty** means a penalty that is imposed under section 134.
 

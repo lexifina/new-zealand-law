@@ -18,7 +18,7 @@
 
   - **(c)** giving effect to the happening of an event or change of circumstances to which the provisions of section 86 apply; or
 
-  - **(d)** giving effect to the acceptance of an application for formula assessment of child support by the Commissioner; or
+  - **(d)** giving effect to a formula assessment of child support by the Commissioner; or
 
   - **(da)** giving effect to Part 5A; or
 
@@ -48,9 +48,10 @@
 
 ## History
 
-- Section 87(2)(a): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 87(3)(da): inserted, on 26 September 2006, by section 16(1) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 87(3)(ea): inserted (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 87(3)(ea): amended, on 26 September 2006, by section 16(2) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 87(6)(a): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 87(6)(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 87(2)﻿(a): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 87(3)﻿(d): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 87(3)﻿(da): inserted, on 26 September 2006, by section 16(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 87(3)﻿(ea): inserted (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 87(3)﻿(ea): amended, on 26 September 2006, by section 16(2) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 87(6)﻿(a): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 87(6)﻿(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

@@ -18,7 +18,7 @@
 
     - **(i)** notwithstanding section 59, child support under the order or agreement shall commence to be payable from 1 July 1992:
 
-    - **(ii)** notwithstanding section 62 of this Act, child support under the order or agreement shall cease to be payable on the date on which the order or agreement ceases to remain in force or ceases to be registered or confirmed under the Family Proceedings Act 1980, as the case may be, in accordance with section 263(2)(b) of this Act.
+    - **(ii)** notwithstanding section 62 of this Act, child support under the order or agreement shall cease to be payable on the date on which the order or agreement ceases to remain in force or ceases to be registered or confirmed under the Family Proceedings Act 1980, as the case may be, in accordance with section 263(2)﻿(b) of this Act.
 
 - **(3)** The Commissioner shall, as soon as practicable, give a notice in accordance with section 60 to each party to an order or agreement to which this section applies.
 
@@ -28,4 +28,4 @@
 
   - **(a)** subsection (2) shall not apply; and
 
-  - **(b)** any party to the order or agreement who wishes the Commissioner to enforce it shall be required to make an application under section 265(2)(a).
+  - **(b)** any party to the order or agreement who wishes the Commissioner to enforce it shall be required to make an application under section 265(2)﻿(a).

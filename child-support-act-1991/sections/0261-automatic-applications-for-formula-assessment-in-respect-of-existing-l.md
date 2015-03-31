@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 261(1)(a): amended (with effect on 18 December 1991), on 1 April 1993, by section 3 of the Child Support Amendment Act 1993 (1993 No 15).
-- Section 261(1)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 261(1)﻿(a): amended (with effect on 18 December 1991), on 1 April 1993, by section 3 of the Child Support Amendment Act 1993 (1993 No 15).
+- Section 261(1)﻿(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

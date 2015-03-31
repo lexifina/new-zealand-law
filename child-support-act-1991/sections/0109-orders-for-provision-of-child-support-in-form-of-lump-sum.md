@@ -1,8 +1,8 @@
 # Section 109: Orders for provision of child support in form of lump sum
 
-- **(1)** Where a qualifying custodian or a liable parent makes an application to a Family Court under section 108 and the court is satisfied that it would be—
+- **(1)** Where a receiving carer or a liable parent makes an application to a Family Court under section 108 and the court is satisfied that it would be—
 
-  - **(a)** just and equitable as regards the child, the qualifying custodian, and the liable parent; and
+  - **(a)** just and equitable as regards the child, the receiving carer, and the liable parent; and
 
   - **(b)** otherwise proper,—
 
@@ -16,11 +16,11 @@
 
 - **(3)** In determining the application, the court must have regard to—
 
-  - **(a)** the formula assessment in force in relation to the child, the qualifying custodian, and the liable parent; and
+  - **(a)** the formula assessment in force in relation to the child, the receiving carer, and the liable parent; and
 
-  - **(aa)** any determination in force under Part 5A, or 6A, or 6B in relation to the child, the qualifying custodian, and the liable parent; and
+  - **(aa)** any determination in force under Part 5A, or 6A, or 6B in relation to the child, the receiving carer, and the liable parent; and
 
-  - **(b)** any order in force under section 106 in relation to the child, the qualifying custodian, and the liable parent; and
+  - **(b)** any order in force under section 106 in relation to the child, the receiving carer, and the liable parent; and
 
   - **(c)** the matters mentioned in section 105(4) and (5); and
 
@@ -32,5 +32,10 @@
 
 ## History
 
-- Section 109(3)(aa): inserted (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 109(3)(aa): amended, on 26 September 2006, by section 28 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 109(1): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 109(1)﻿(a): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 109(3)﻿(a): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 109(3)﻿(aa): inserted (with effect on 1 July 1994), on 15 July 1994, by section 6(1) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 109(3)﻿(aa): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 109(3)﻿(aa): amended, on 26 September 2006, by section 28 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 109(3)﻿(b): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

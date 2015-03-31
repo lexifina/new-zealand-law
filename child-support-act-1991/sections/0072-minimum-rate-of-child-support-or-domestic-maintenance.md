@@ -2,15 +2,13 @@
 
 - **(1)** The minimum annual rate at which the Commissioner shall assess—
 
-  - **(a)** child support under a formula assessment is, in respect of all of the children for whom the parent is liable to pay child support under a formula assessment,—
+  - **(a)** child support payable under a formula assessment by a liable parent in respect of all of his or her children is,—
 
-    - **(i)** for the child support year commencing 1 April 2002, $663:
+    - **(i)** for the child support year commencing on 1 April 2013, $871:
 
-    - **(ii)** for the child support year commencing 1 April 2003, $663 adjusted by the movement in the all groups index number of the New Zealand Consumer Price Index during the 9-month period that ends with 31 December 2002:
+    - **(ii)** for each later child support year, the minimum annual rate of child support under this paragraph for the immediately preceding child support year, adjusted by the applicable inflation percentage:
 
-    - **(iii)** for each subsequent child support year, the minimum annual child support rate under this paragraph for the immediately preceding child support year, adjusted by the applicable inflation percentage:
-
-  - **(b)** child support payable by a liable parent to a qualifying custodian under 1 or more voluntary agreements providing for payments to be made in respect of 1 or more children shall be, in the aggregate, $520 in respect of those children:
+  - **(b)** child support payable by a liable parent to a receiving carer under 1 or more voluntary agreements providing for payments to be made in respect of 1 or more children shall be, in the aggregate, $520 in respect of those children:
 
   - **(c)** domestic maintenance shall be $520.
 
@@ -19,5 +17,6 @@
 ## History
 
 - Section 72 heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 72(1)(a): substituted, on 7 November 2001, by section 5(1) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 72(1)(c): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 72(1)﻿(a): replaced, on 1 April 2015, by section 14(1) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 72(1)﻿(b): amended, on 1 April 2015, by section 14(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 72(1)﻿(c): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

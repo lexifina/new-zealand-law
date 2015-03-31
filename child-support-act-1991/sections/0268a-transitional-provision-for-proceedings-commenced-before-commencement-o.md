@@ -1,6 +1,6 @@
 # Section 268A: Transitional provision for proceedings commenced before commencement of Child Support Amendment Act (No 3) 2013 but not completed
 
-- **(1)** This section applies to proceedings under this Act that were commenced before the date of commencement of the Child Support Amendment Act (No 3) 2013 but were not by that date completed (a *pending proceeding*).
+- **(1)** This section applies to proceedings under this Act that were commenced before the date of commencement of the Child Support Amendment Act (No 3) 2013 but were not by that date completed (a **pending proceeding**).
 
 - **(2)** The following provisions do not apply to a pending proceeding:
 

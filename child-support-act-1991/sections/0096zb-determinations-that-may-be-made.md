@@ -8,16 +8,19 @@
 
   - **(c)** section 107 (which relates to implementation of orders):
 
-  - **(d)** section 119(1)(a) (which relates to cessation of orders).
+  - **(d)** section 119(1)﻿(a) (which relates to cessation of orders).
 
-- **(2)** The Commissioner must, in writing, give reasons for making the determination (including the reasons why the Commissioner is satisfied, in accordance with section 96R, that a determination should be made) to—
+- **(2)** The Commissioner must, in writing, give reasons for making the determination (including the reasons why the Commissioner is satisfied, in accordance with section 96R, that a determination should be made) to each party to the proceedings.
 
-  - **(a)** the liable parent; and
+  - **(a)**
 
-  - **(b)** the qualifying custodian if the qualifying custodian has elected to become a party in accordance with section 96Y.
+  - **(b)**
 
 - **(3)** A contravention of subsection (2) in relation to a determination does not affect the validity of the determination.
 
 ## History
 
 - Section 96ZB: inserted, on 26 September 2006, by section 24 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96ZB(2): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96ZB(2)﻿(a): repealed, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96ZB(2)﻿(b): repealed, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

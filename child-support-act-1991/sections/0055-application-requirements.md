@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 55(1)(b)(i): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 55(1)(da): inserted, on 7 October 1998, by section 4(1) of the Child Support Amendment Act 1998 (1998 No 103).
-- Section 55(1)(da): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 55(1)(e): repealed, on 24 July 1999, by section 18 of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 55(1)﻿(b)﻿(i): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 55(1)﻿(da): inserted, on 7 October 1998, by section 4(1) of the Child Support Amendment Act 1998 (1998 No 103).
+- Section 55(1)﻿(da): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 55(1)﻿(e): repealed, on 24 July 1999, by section 18 of the Child Support Amendment Act 1999 (1999 No 81).

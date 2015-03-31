@@ -2,7 +2,7 @@
 
 - **(1)** A party to a voluntary agreement that has been accepted by the Commissioner under this Act shall cease to be liable under this Act to make payments under the agreement from whichever is the earliest of the following days:
 
-  - **(a)** in relation to an agreement for the payment of child support in respect of a qualifying child to a qualifying custodian,—
+  - **(a)** in relation to an agreement for the payment of child support in respect of a qualifying child to a carer of the child,—
 
     - **(i)** the day that the agreement expires:
 
@@ -26,4 +26,5 @@
 
 ## History
 
-- Section 62(1)(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 62(1)﻿(a): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 62(1)﻿(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

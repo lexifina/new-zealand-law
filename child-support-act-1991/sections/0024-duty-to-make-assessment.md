@@ -1,13 +1,7 @@
 # Section 24: Duty to make assessment
 
-- **(1)** The Commissioner shall—
+*[repealed]*
 
-  - **(a)** as soon as practicable after the acceptance of a properly made application,—
+## History
 
-    - **(i)** assess the annual rate of child support payable by the liable parent in relation to that child support year; and
-
-    - **(ii)** where the application was made in the previous child support year, make such an assessment in relation to the previous child support year; and
-
-  - **(b)** before, or as soon as practicable after, the start of each later child support year in which child support continues to be payable in respect of that application, assess the annual rate of child support payable by the liable parent in relation to that child support year.
-
-- **(2)** Every assessment shall be made in accordance with Parts 2 and 5.
+- Section 24: repealed, on 1 April 2015, by section 10 of the Child Support Amendment Act 2013 (2013 No 12).

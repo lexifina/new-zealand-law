@@ -10,7 +10,7 @@
 
 - **(2)** The Commissioner must grant relief to the liable person—
 
-  - **(a)** by writing off the incremental penalty referred to in subsection (1)(a); or
+  - **(a)** by writing off the incremental penalty referred to in subsection (1)﻿(a); or
 
   - **(b)** if that incremental penalty has been paid, in whole or in part, by refunding to that person the whole or the part of that incremental penalty that has been paid, with or without writing off any part of that incremental penalty that has not been paid.
 

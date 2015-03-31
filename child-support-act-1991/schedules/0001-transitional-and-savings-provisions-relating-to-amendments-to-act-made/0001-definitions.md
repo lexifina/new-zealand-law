@@ -18,6 +18,6 @@ In this clause and clauses 2 to 8, unless the context otherwise requires,—
 
 ## History
 
-- Schedule 1 clause 1 *commencement date*: amended (with effect on 17 April 2013), on 27 February 2014, by section 149(2)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Schedule 1 clause 1 *commencement date*: amended (with effect on 17 April 2013), on 27 February 2014, by section 149(2)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Schedule 1 clause 1 *commencement date*: amended (with effect on 17 April 2013), on 27 February 2014, by section 149(2)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Schedule 1 clause 1 *commencement date*: amended (with effect on 17 April 2013), on 27 February 2014, by section 149(2)﻿(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Schedule 1 clause 1 *new assessment*: amended (with effect on 17 April 2013), on 27 February 2014, by section 149(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

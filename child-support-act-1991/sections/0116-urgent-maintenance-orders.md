@@ -6,8 +6,13 @@
 
   - **(a)** the final determination under this Act that child support is not payable for the child; or
 
-  - **(b)** if a determination is made under this Act that child support is payable for the child, the receipt by the eligible custodian of, or on account of, the first payment of such child support.
+  - **(b)** if a determination is made under this Act that child support is payable for the child, the receipt by the carer of, or on account of, the first payment of such child support.
 
-- **(3)** A proceeding under this section may be instituted by an eligible custodian who has applied for formula assessment of child support (other than an eligible custodian who is a social security beneficiary), against the person from whom the application sought payment of child support.
+- **(3)** A proceeding under this section may be instituted by a carer who has applied for formula assessment of child support (other than a carer who is a social security beneficiary), against the person from whom the application sought payment of child support.
 
 - **(4)** The Commissioner shall, as soon as practicable, take such action as is necessary to give effect to any order made under this section.
+
+## History
+
+- Section 116(2)﻿(b): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 116(3): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

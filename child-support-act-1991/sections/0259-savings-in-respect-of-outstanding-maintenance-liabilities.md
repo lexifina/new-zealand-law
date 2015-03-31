@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 259(1)(a): amended, on 17 September 1997, by section 3(a) of the Child Support Amendment Act (No 2) 1997 (1997 No 67).
-- Section 259(1)(b): amended, on 17 September 1997, by section 3(b) of the Child Support Amendment Act (No 2) 1997 (1997 No 67).
+- Section 259(1)﻿(a): amended, on 17 September 1997, by section 3(a) of the Child Support Amendment Act (No 2) 1997 (1997 No 67).
+- Section 259(1)﻿(b): amended, on 17 September 1997, by section 3(b) of the Child Support Amendment Act (No 2) 1997 (1997 No 67).

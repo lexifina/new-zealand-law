@@ -6,9 +6,9 @@
 
 - **(3)** Subsection (4) applies if 1 or more of the following applies:
 
-  - **(a)** the Commissioner has acted under section 89I(2) and the Commissioner is no longer satisfied that the estimates referred to in section 89I(2)(a) are fair and reasonable:
+  - **(a)** the Commissioner has acted under section 89I(2) and the Commissioner is no longer satisfied that the estimates referred to in section 89I(2)﻿(a) are fair and reasonable:
 
-  - **(b)** the Commissioner has acted under section 89I(2) and the Commissioner is no longer satisfied that the assumptions referred to in section 89I(2)(b) are reasonable in the circumstances of the case:
+  - **(b)** the Commissioner has acted under section 89I(2) and the Commissioner is no longer satisfied that the assumptions referred to in section 89I(2)﻿(b) are reasonable in the circumstances of the case:
 
   - **(c)** an exempted person's income is not in accordance with the estimates provided in or with the application for the exemption.
 

@@ -4,7 +4,7 @@
 
 - **(2)** Subsection (1) does not apply in relation to a person if—
 
-  - **(a)** the person has made an appeal under section 100 in relation to a child; and
+  - **(a)** the person has made an appeal under section 102 in relation to a child; and
 
   - **(b)** a ground of the appeal is that the person was not a parent of the child; and
 
@@ -18,4 +18,5 @@
 
 - Section 95 heading: amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 95(1): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 94(4): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 95(2)﻿(a): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 95(4): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

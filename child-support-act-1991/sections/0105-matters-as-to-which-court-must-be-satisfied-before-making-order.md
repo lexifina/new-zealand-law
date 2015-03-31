@@ -6,7 +6,7 @@
 
   - **(b)** it would be—
 
-    - **(i)** just and equitable as regards the child, the qualifying custodian, and the liable parent; and
+    - **(i)** just and equitable as regards the child, the receiving carer, and the liable parent; and
 
     - **(ii)** otherwise proper,—
 
@@ -14,7 +14,7 @@
 
   the court may make the order.
 
-- **(2)** For the purposes of subsection (1)(a), the grounds for departure are as follows:
+- **(2)** For the purposes of subsection (1)﻿(a), the grounds for departure are as follows:
 
   - **(a)** that, by virtue of special circumstances, the capacity of either parent to provide financial support for the child is significantly reduced because of—
 
@@ -30,7 +30,7 @@
 
   - **(b)** that, in the special circumstances of the case, the costs of maintaining the child are significantly affected because—
 
-    - **(i)** of high costs incurred by a liable parent or a qualifying custodian in enabling that liable parent access to the child; or
+    - **(i)** of high costs incurred by a parent or a receiving carer in enabling a parent or receiving carer to have contact with the child; or
 
     - **(ii)** of special needs of the child; or
 
@@ -40,13 +40,13 @@
 
     - **(i)** the income, earning capacity, property, and financial resources of either parent or the child; or
 
-    - **(ii)** any payments, and any transfer or settlement of property, previously made (whether under this Act, the Property (Relationships) Act 1976 or otherwise) by the liable parent to the child, to the qualifying custodian, or to any other person for the benefit of the child; or
+    - **(ii)** any payments, and any transfer or settlement of property, previously made (whether under this Act, the Property (Relationships) Act 1976 or otherwise) by the liable parent or a receiving carer to the child, to a liable parent or a receiving carer, or to any other person for the benefit of the child; or
 
-    - **(iii)** an entitlement of the custodian to the continued occupancy of a property in which the liable parent has a financial interest.
+    - **(iii)** an entitlement of the liable parent or receiving carer to the continued occupancy of a property in which the liable parent or receiving carer has a financial interest.
 
-- **(3)** For the purposes of subsection (2)(b)(i), costs incurred in enabling a liable parent access to the child are not to be taken to be high unless the total of those costs during a child support year is more than 5% of the child support income amount for the year in relation to the person concerned.
+- **(3)** For the purposes of subsection (2)﻿(b)﻿(i), costs incurred in enabling a parent or receiving carer to have contact with the child are not to be taken to be high unless the total of those costs during a child support year is more than 5% of the adjusted taxable income for the year of the person incurring the costs.
 
-- **(4)** In determining whether it would be just and equitable as regards the child, the qualifying custodian, and the liable parent to make a particular order of the type specified in section 106, the court shall have regard to—
+- **(4)** In determining whether it would be just and equitable as regards the child, a receiving carer, and the liable parent to make a particular order of the type specified in section 106, the court shall have regard to—
 
   - **(a)** the objects of this Act, and, in particular, the nature of the duty of a parent to maintain a child and the fact that it is the parents of a child themselves who have the primary duty to maintain the child; and
 
@@ -66,11 +66,11 @@
 
     - **(ii)** any other child or another person that the parent has a duty to maintain; and
 
-  - **(f)** the direct and indirect costs incurred by the qualifying custodian in providing care for the child, including the income and earning capacity foregone by the qualifying custodian in providing that care; and
+  - **(f)** the direct and indirect costs incurred by the receiving carer in providing care for the child, including the income and earning capacity foregone by the receiving carer in providing that care; and
 
   - **(g)** any hardship that would be caused to—
 
-    - **(i)** the child or the qualifying custodian by the making of, or the refusal to make, the order; or
+    - **(i)** the child or the receiving carer by the making of, or the refusal to make, the order; or
 
     - **(ii)** the liable parent, or any other child or another person that the liable parent has a duty to support, by the making of, or the refusal to make, the order.
 
@@ -84,4 +84,12 @@
 
 ## History
 
-- Section 105(2)(c)(ii): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 105(1)﻿(b)﻿(i): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(2)﻿(b)﻿(i): replaced, on 1 April 2015, by section 25(1) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(2)﻿(c)﻿(ii): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(2)﻿(c)﻿(ii): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 105(2)﻿(c)﻿(iii): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(3): replaced, on 1 April 2015, by section 25(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(4): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(4)﻿(f): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(4)﻿(g)﻿(i): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

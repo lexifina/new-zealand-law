@@ -1,10 +1,10 @@
 # Section 268: Enforcement of other maintenance orders and agreements
 
-- **(1)** This section applies to every order and agreement to which section 267(1)(a) and (b) applies and in respect of which either—
+- **(1)** This section applies to every order and agreement to which section 267(1)﻿(a) and (b) applies and in respect of which either—
 
-  - **(a)** no application is deemed to be made under section 267(2)(a); or
+  - **(a)** no application is deemed to be made under section 267(2)﻿(a); or
 
-  - **(b)** section 267(5)(a)(ii) applies.
+  - **(b)** section 267(5)﻿(a)﻿(ii) applies.
 
 - **(2)** The person who is entitled to receive payments under any order or agreement to which this section applies may, in a written application made to the Commissioner, request that the order or agreement be deemed to be an order to which Part 4 applies.
 

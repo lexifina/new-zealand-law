@@ -6,6 +6,6 @@
 
   - **(b)** order any steps to be taken to bring the proceeding to the notice of the respondent, and from time to time amend any such order.
 
-- **(2)** An order referred to in subsection (1)(b) may direct that notice of the proceeding be given by advertisement in any newspaper, or by the service of a notice on any solicitor or agent of the respondent or on any other person, or in any manner whatsoever.
+- **(2)** An order referred to in subsection (1)﻿(b) may direct that notice of the proceeding be given by advertisement in any newspaper, or by the service of a notice on any solicitor or agent of the respondent or on any other person, or in any manner whatsoever.
 
-- **(3)** Where the court is satisfied that an order referred to in subsection (1)(b) has been complied with and that a reasonable time has elapsed since the steps directed by the order were taken, the court may if it thinks fit hear and determine the application in the same manner as if the respondent had been served with notice of the application.
+- **(3)** Where the court is satisfied that an order referred to in subsection (1)﻿(b) has been complied with and that a reasonable time has elapsed since the steps directed by the order were taken, the court may if it thinks fit hear and determine the application in the same manner as if the respondent had been served with notice of the application.

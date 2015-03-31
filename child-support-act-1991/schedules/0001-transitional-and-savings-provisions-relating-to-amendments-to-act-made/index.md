@@ -15,5 +15,5 @@
 
 ## History
 
-- Schedule 1 heading: amended (with effect on 17 April 2013), on 27 February 2014, by section 149(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Schedule 1: inserted, on 17 April 2013, by section 32 of the Child Support Amendment Act 2013 (2013 No 12).
+- Schedule 1 heading: amended (with effect on 17 April 2013), on 27 February 2014, by section 149(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

@@ -32,6 +32,8 @@
 
 - **(4)** For the purposes of subsection (2), the proportion of incremental penalties that must be written off must be calculated in accordance with the following formula:
 
+> r = (a × c ÷ b) − d
+
   where—
 
   - **(r)** is the amount of incremental penalty that is to be written off

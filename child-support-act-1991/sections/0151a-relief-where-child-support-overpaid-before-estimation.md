@@ -6,7 +6,7 @@
 
   - **(b)** relates to an amount paid to the payee before the election was made by the liable parent; and
 
-  - **(c)** is repayable to the Commissioner under section 151(1)(c) in relation to a child support debt.
+  - **(c)** is repayable to the Commissioner under section 151(1)﻿(c) in relation to a child support debt.
 
 - **(2)** The Commissioner may, if the debt has been paid in whole or in part, refund to the payee the whole or any part of the debt that has been paid, with or without writing off any part of the debt that has not been paid.
 

@@ -1,11 +1,7 @@
 # Section 78: Assessment to relate to all children for whom child support payable
 
-- **(1)** If child support is payable by a liable parent for 2 or more children, any assessment of the child support is to relate to all of the children and not to any of the children separately.
+*[repealed]*
 
-- **(2)** Subsection (1) applies whether or not the child support is payable because of—
+## History
 
-  - **(a)** the acceptance by the Commissioner of 2 or more separate applications for formula assessment made otherwise than in the same form; or
-
-  - **(b)** the existence of 2 or more voluntary agreements made otherwise than in the same document; or
-
-  - **(c)** the acceptance by the Commissioner of an application for formula assessment, and the existence of a voluntary agreement.
+- Section 78: repealed, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

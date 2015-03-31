@@ -1,6 +1,6 @@
 # Section 103C: Appeal from determination under Part 6B
 
-- **(1)** A qualifying custodian or a liable parent may appeal to a Family Court against a determination made by the Commissioner under Part 6B.
+- **(1)** Any party referred to in section 96Q(2) may appeal to a Family Court against a determination made by the Commissioner under Part 6B.
 
 - **(2)** An appeal under this section must be lodged within—
 
@@ -12,7 +12,7 @@
 
   - **(a)** the appellant; and
 
-  - **(b)** the other party (if any) to the proceedings before the Commissioner resulting in the determination; and
+  - **(b)** any other party to the proceedings before the Commissioner resulting in the determination; and
 
   - **(c)** the Commissioner.
 
@@ -21,3 +21,5 @@
 ## History
 
 - Section 103C: inserted, on 26 September 2006, by section 25 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 103C(1): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 103C(3)﻿(b): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

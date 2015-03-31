@@ -2,25 +2,19 @@
 
 - **(1)** An order made under this Part as to the annual rate of child support must not operate in a child support year so as to reduce that rate below,—
 
-  - **(a)** for an appeal on, or other order relating to, a formula assessment or an order under section 109, the minimum annual rate for that year under section 72(1)(a); and
+  - **(a)** for an appeal on, or other order relating to, a formula assessment or an order under section 109, the minimum annual rate for that year under section 72(1)﻿(a); and
 
   - **(b)** for all other orders, $520.
 
-- **(2)** Where—
+- **(2)** Subsection (2A) applies when—
 
-  - **(a)** an order would, but for this section, operate in a child support year so as to reduce the annual rate of child support payable under a formula assessment below the minimum annual rate for that year under section 72(1)(a); and
+  - **(a)** an order would, but for this section, operate in a child support year so as to reduce the annual rate of child support payable under a formula assessment below the minimum annual rate for that year under section 72(1)﻿(a); and
 
-  - **(b)** the child support payable under the formula assessment is payable in relation to more than 1 eligible custodian,—
+  - **(b)** the child support payable is payable under the formula assessment in respect of more than 1 receiving carer.
 
-  the annual rate of child support payable in the child support year for each custodian is the minimum annual rate for that year under section 72(1)(a) multiplied by a factor calculated using the following formula:
+- **(2A)** When this subsection applies, the annual rate of child support payable in the child support year to each receiving carer is the minimum annual rate under section 72(1)﻿(a) divided between the receiving carers on the basis of the number of qualifying children of the liable parent that each receiving carer provides care for.
 
-  where—
-
-  - **(a)** is the annual rate of child support that would, but for subsection (1), be payable in relation to the eligible custodian by the liable parent; and
-
-  - **(b)** is the annual rate of child support that would, but for subsection (1), be payable in relation to all of the eligible custodians under the formula assessment by the liable parent.
-
-- **(3)** Subsection (2) applies notwithstanding—
+- **(3)** Subsection (2A) applies notwithstanding—
 
   - **(a)** that the annual rate of child support payable in respect of a child to whom the order relates is greater than the rate provided for by the order:
 
@@ -29,5 +23,6 @@
 ## History
 
 - Section 98(1): substituted, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 98(2): amended, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).
-- Section 98(2)(a): substituted, on 7 November 2001, by section 5(2) of the Child Support Amendment Act 2001 (2001 No 90).
+- Section 98(2): replaced, on 1 April 2015, by section 213(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 98(2A): inserted, on 1 April 2015, by section 213(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 98(3): amended, on 1 April 2015, by section 213(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

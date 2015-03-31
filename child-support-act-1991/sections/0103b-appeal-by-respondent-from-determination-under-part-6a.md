@@ -1,6 +1,6 @@
 # Section 103B: Appeal by respondent from determination under Part 6A
 
-- **(1)** A qualifying custodian may appeal to a Family Court against a determination made by the Commissioner under Part 6A if the qualifying custodian is not the person who made the application for the determination under section 96B.
+- **(1)** A receiving carer may appeal to a Family Court against a determination made by the Commissioner under Part 6A if the receiving carer is not the person who made the application for the determination under section 96B.
 
 - **(2)** A liable parent may appeal to a Family Court against a determination made by the Commissioner under Part 6A if the liable parent is not the person who made the application for the determination under section 96B.
 
@@ -14,10 +14,12 @@
 
   - **(a)** the appellant; and
 
-  - **(b)** the other party to the proceedings under Part 6A.
+  - **(b)** any other party to the proceedings under Part 6A.
 
 - **(5)** An appeal under this section is by way of rehearing.
 
 ## History
 
 - Section 103B: inserted, on 26 September 2006, by section 25 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 103B(1): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 103B(4)﻿(b): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

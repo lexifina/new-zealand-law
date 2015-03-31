@@ -1,17 +1,19 @@
 # Section 237: Rounding of amounts
 
-- **(1)** If an amount that is calculated for the purposes of this Act is not, apart from this section, a number of whole dollars, the amount is to be rounded to the nearest whole dollar.
+- **(1)** The following amounts must be rounded to whole dollars:
 
-- **(2)** If the amount that is calculated is an amount consisting of a number of whole dollars and fifty cents, the amount is to be rounded down to the nearest whole dollar.
+  - **(a)** late payment penalties:
 
-- **(3)** This section does not apply in relation to—
+  - **(b)** the amounts identified in the child expenditure table approved under section 36D:
 
-  - **(a)** the conversion of an annual rate of financial support into a daily, weekly, or monthly rate of financial support; or
+  - **(c)** the living allowances as identified in section 35A(2):
 
-  - **(b)** the allocation of child support to a custodian pursuant to section 32 or section 33; or
+  - **(d)** the minimum annual rate of child support referred to in section 72(1)﻿(a).
 
-  - **(c)**
+- **(2)** Except as provided elsewhere in this Act, the Commissioner may round any other amount referred to in, or arrived at in accordance with, this Act to a whole dollar or to any amount less than a whole dollar.
+
+- **(3)** If an amount that is rounded to a whole dollar consists of a number of whole dollars and 50 cents, the amount must be rounded down to the nearest whole dollar.
 
 ## History
 
-- Section 237(3)(c): repealed, on 24 July 1999, by section 17(2) of the Child Support Amendment Act 1999 (1999 No 81).
+- Section 237: replaced, on 1 April 2015, by section 30 of the Child Support Amendment Act 2013 (2013 No 12).

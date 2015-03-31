@@ -1,15 +1,29 @@
 # Section 5: Children who qualify for child support
 
-A child qualifies for child support if he or she—
+- **(1)** A child qualifies for child support if he or she—
 
-- **(a)** is under 19 years of age; and
+  - **(a)** is under the age of 18, or is aged 18 and enrolled at and attending a school; and
 
-- **(b)** is not living with another person in a marriage, civil union or de facto relationship; and
+  - **(b)** is not living with another person in a marriage, civil union or de facto relationship; and
 
-- **(c)** is not financially independent; and
+  - **(c)** is not financially independent; and
 
-- **(d)** is a New Zealand citizen or is ordinarily resident in New Zealand.
+  - **(d)** is a New Zealand citizen or is ordinarily resident in New Zealand.
+
+- **(2)** In subsection (1)﻿(a), **school** means—
+
+  - **(a)** a registered school (as defined in section 2(1) of the Education Act 1989); or
+
+  - **(b)** an overseas school.
+
+- **(3)** A child who is enrolled at a registered school and attends it until the end of the school's academic year is deemed to be enrolled at and attending the school until 31 December in that year.
+
+- **(4)** In relation to the child support year commencing on 1 April 2015, subsection (1) must be read as if the whole of paragraph (a) were replaced by a reference to a child under 19 years of age.
 
 ## History
 
-- Section 5(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 5(1)﻿(a): replaced, on 1 April 2015, by section 9(1) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 5(1)﻿(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 5(2): inserted, on 1 April 2015, by section 9(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 5(3): inserted, on 1 April 2015, by section 9(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 5(4): inserted, on 1 April 2015, by section 9(2) of the Child Support Amendment Act 2013 (2013 No 12).

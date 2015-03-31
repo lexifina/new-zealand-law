@@ -8,7 +8,7 @@
 
   - **(b)** must be paid to the Registrar of the court out of any proceeds that result from the enforcement.
 
-- **(3)** For the purposes of section 14(1)(b) of the Crown Proceedings Act 1950, the Secretary for Justice may, on behalf of the Crown, enforce a debt under this section.
+- **(3)** For the purposes of section 14(1)﻿(b) of the Crown Proceedings Act 1950, the Secretary for Justice may, on behalf of the Crown, enforce a debt under this section.
 
 ## History
 

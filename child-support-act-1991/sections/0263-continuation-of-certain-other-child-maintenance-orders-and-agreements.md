@@ -26,8 +26,8 @@
 
 ## History
 
-- Section 263(2)(b)(iii): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 263(2)(b)(iii): amended, on 5 December 2013, by section 9(2)(c) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 263(2)(b)(iii): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 263(2)(b)(iii): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 263(2)(b)(iii): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 263(2)﻿(b)﻿(iii): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 263(2)﻿(b)﻿(iii): amended, on 5 December 2013, by section 9(2)﻿(c) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 263(2)﻿(b)﻿(iii): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 263(2)﻿(b)﻿(iii): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 263(2)﻿(b)﻿(iii): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).

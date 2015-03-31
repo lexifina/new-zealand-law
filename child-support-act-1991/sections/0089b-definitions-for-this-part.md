@@ -38,7 +38,7 @@ In this Part, unless the context otherwise requires,—
 
 **relevant minimum annual rate of financial support** means, in relation to a child support year,—
 
-- **(a)** for an exemption from child support payable under a formula assessment or under an order under section 109, the minimum annual rate for that year under section 72(1)(a):
+- **(a)** for an exemption from child support payable under a formula assessment or under an order under section 109, the minimum annual rate for that year under section 72(1)﻿(a):
 
 - **(b)** for an exemption from any other child support payable under this Act or from domestic maintenance, $520
 

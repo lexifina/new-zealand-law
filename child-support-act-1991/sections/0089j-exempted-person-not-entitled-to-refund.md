@@ -12,7 +12,7 @@
 
 - **(4)** The Commissioner must, as soon as practicable after granting an exemption under this subpart, take the action that is necessary to—
 
-  - **(a)** give effect to subsection (2)(a); and
+  - **(a)** give effect to subsection (2)﻿(a); and
 
   - **(b)** ensure that a refund of the exemption excess is not paid, and does not become payable, to the person concerned.
 

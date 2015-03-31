@@ -1,6 +1,6 @@
 # Section 226C: Order requiring reimbursement of costs payments
 
-- **(1)** An order referred to in section 226B(4) must require the parties to reimburse to the Crown the prescribed proportion of the amount paid by the Crown, under section 226B(1)(b), in respect of the fees and expenses of a lawyer appointed under section 226 or 226A.
+- **(1)** An order referred to in section 226B(4) must require the parties to reimburse to the Crown the prescribed proportion of the amount paid by the Crown, under section 226B(1)﻿(b), in respect of the fees and expenses of a lawyer appointed under section 226 or 226A.
 
 - **(2)** Despite subsection (1), the court may decline to make an order against a party if satisfied that the order would cause serious hardship to the party or to a dependent child of the party.
 

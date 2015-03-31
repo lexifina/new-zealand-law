@@ -42,11 +42,11 @@
 
 ## History
 
-- Section 7(1)(a): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 7(1)(a): amended, on 26 September 2006, by section 5(1) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 7(1)(d): amended, on 26 September 2006, by section 5(1) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 7(1)(e): amended, on 26 September 2006, by section 5(2) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 7(1)(i): amended, on 26 September 2006, by section 5(1) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 7(4)(a): amended, on 1 July 2005, by section 16(a) of the Status of Children Amendment Act 2004 (2004 No 91).
-- Section 7(4)(b): amended, on 1 July 2005, by section 16(b) of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 7(1)﻿(a): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 7(1)﻿(a): amended, on 26 September 2006, by section 5(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 7(1)﻿(d): amended, on 26 September 2006, by section 5(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 7(1)﻿(e): amended, on 26 September 2006, by section 5(2) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 7(1)﻿(i): amended, on 26 September 2006, by section 5(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 7(4)﻿(a): amended, on 1 July 2005, by section 16(a) of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 7(4)﻿(b): amended, on 1 July 2005, by section 16(b) of the Status of Children Amendment Act 2004 (2004 No 91).
 - Section 7(5): repealed, on 26 September 2006, by section 5(3) of the Child Support Amendment Act 2006 (2006 No 42).

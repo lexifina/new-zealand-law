@@ -6,11 +6,11 @@
 
   - **(b)** the Commissioner is satisfied that—
 
-    - **(i)** the application in relation to the qualifying custodian, the child, or both of the provisions of this Act relating to formula assessment of child support would result in an unjust and inequitable determination of the level of financial support to be provided by the liable parent for the child because of the income, earning capacity, property, and financial resources of the liable parent; and
+    - **(i)** the application in relation to the receiving carer, the child, or both of the provisions of this Act relating to formula assessment of child support would result in an unjust and inequitable determination of the level of financial support to be provided by the liable parent for the child because of the income, earning capacity, property, and financial resources of the liable parent; and
 
     - **(ii)** a determination under this section would be—
 
-      - **(A)** just and equitable as regards the child, the qualifying custodian, and the liable parent; and
+      - **(A)** just and equitable as regards the child, the receiving carer, and the liable parent; and
 
       - **(B)** otherwise proper.
 
@@ -28,8 +28,10 @@
 
   - **(c)** section 107 (which relates to implementation of orders):
 
-  - **(d)** section 119(1)(a) (which relates to the cessation of orders).
+  - **(d)** section 119(1)﻿(a) (which relates to the cessation of orders).
 
 ## History
 
 - Section 89N: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89N(1)﻿(b)﻿(i): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 89N(1)﻿(b)﻿(ii)﻿(A): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

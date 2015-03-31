@@ -45,7 +45,7 @@
 
 - Section 169(1): amended, on 26 July 1996, by section 3(a) of the Child Support Amendment Act 1996 (1996 No 65).
 - Section 169(1): amended, on 26 July 1996, by section 3(b) of the Child Support Amendment Act 1996 (1996 No 65).
-- Section 169(3)(b): amended, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 169(3)﻿(b): amended, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 169(4): substituted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(4B): inserted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(5): substituted, on 25 November 2003, by section 3 of the Child Support Amendment Act (No 2) 2003 (2003 No 125).

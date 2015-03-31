@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 256(1)(a): amended, on 17 September 1997, by section 2 of the Child Support Amendment Act (No 2) 1997 (1997 No 67).
+- Section 256(1)﻿(a): amended, on 17 September 1997, by section 2 of the Child Support Amendment Act (No 2) 1997 (1997 No 67).
 - Section 256(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

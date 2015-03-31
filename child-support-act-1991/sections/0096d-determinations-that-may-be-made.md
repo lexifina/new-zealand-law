@@ -8,13 +8,14 @@
 
   - **(c)** section 107 (which relates to implementation of orders):
 
-  - **(d)** section 119(1)(a) (which relates to the cessation of orders).
+  - **(d)** section 119(1)﻿(a) (which relates to the cessation of orders).
 
-- **(2)** The Commissioner shall give both parties, in writing, the reasons for making the determination (including the reasons for which the Commissioner is satisfied as required by section 105(1)).
+- **(2)** The Commissioner shall give each party, in writing, the reasons for making the determination (including the reasons for which the Commissioner is satisfied as required by section 105(1)).
 
 - **(3)** A contravention of subsection (2) in relation to a determination does not affect the validity of the determination.
 
 ## History
 
 - Section 96D: inserted (with effect on 1 July 1994), on 15 July 1994, by section 5(1) of the Child Support Amendment Act 1994 (1994 No 74).
-- Section 96D(1)(d): added, on 26 September 2006, by section 20 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96D(1)﻿(d): added, on 26 September 2006, by section 20 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96D(2): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).

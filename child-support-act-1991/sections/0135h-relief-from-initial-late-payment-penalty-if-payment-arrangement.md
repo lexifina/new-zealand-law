@@ -20,13 +20,13 @@
 
   - **(c)** either,—
 
-    - **(i)** in the case of paragraph (b)(i), every one of those instalments is paid in full in accordance with that payment agreement; or
+    - **(i)** in the case of paragraph (b)﻿(i), every one of those instalments is paid in full in accordance with that payment agreement; or
 
-    - **(ii)** in the case of paragraph (b)(ii), every one of those deductions and payments is made in accordance with that notice.
+    - **(ii)** in the case of paragraph (b)﻿(ii), every one of those deductions and payments is made in accordance with that notice.
 
 - **(2)** If an initial late payment penalty is written off under this section, and that penalty has been paid in whole or in part, the Commissioner must refund to the liable person the whole or part of the initial late payment penalty that has been paid.
 
-- **(3)** For the purposes of this section, **first payment** means the first amount of financial support that is required to be paid by a liable person under an assessment made by the Commissioner under section 24(1)(a).
+- **(3)** For the purposes of this section, **first payment** means the first amount of financial support that is required to be paid by a liable person under an assessment made by the Commissioner under section 24(1)﻿(a).
 
 ## History
 

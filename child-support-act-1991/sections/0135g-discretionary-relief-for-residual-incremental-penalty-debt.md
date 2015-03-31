@@ -10,7 +10,7 @@
 
     - **(ii)** would place the liable person in serious hardship.
 
-- **(2)** Before making a decision under subsection (1)(b), the Commissioner must have regard to the matters referred to in sections 6 and 6A of the Tax Administration Act 1994.
+- **(2)** Before making a decision under subsection (1)﻿(b), the Commissioner must have regard to the matters referred to in sections 6 and 6A of the Tax Administration Act 1994.
 
 - **(3)** In this section,—
 

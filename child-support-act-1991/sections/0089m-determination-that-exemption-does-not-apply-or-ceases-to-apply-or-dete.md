@@ -18,7 +18,7 @@
 
   - **(b)** section 107 (which relates to implementation of orders):
 
-  - **(c)** section 119(1)(a) (which relates to the cessation of orders).
+  - **(c)** section 119(1)﻿(a) (which relates to the cessation of orders).
 
 - **(4)** The Commissioner may make a determination confirming that the specified exemption continues to apply to the whole or a part of a period for which it was granted if the Commissioner does not make a determination under subsection (1) in relation to that whole or part of a period.
 

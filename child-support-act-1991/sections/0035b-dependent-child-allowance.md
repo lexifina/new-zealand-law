@@ -1,0 +1,33 @@
+# Section 35B: Dependent child allowance
+
+- **(1)** For the purpose of calculating a parent's child support income amount under section 34 in a child support year, a parent is entitled to a dependent child allowance in respect of each of his or her dependent children.
+
+- **(2)** The amount of a parent's dependent child allowance, in relation to each dependent child, is—
+
+> c% × e ÷ n
+
+  where—
+
+  - **(c%)** is the care cost percentage of the parent in relation to the dependent child (being the percentage that would be determined under section 16 if the child were a qualifying child)
+
+  - **(e)** is the amount, determined in accordance with the child expenditure table applying to that child support year, that applies to the parent in respect of the dependent child on the basis of—
+
+    - **(a)** the child support income amount of the parent alone, with that amount being treated as the adjusted taxable income of the parent, minus the parent's living allowance; and
+
+    - **(b)** the total number of the parent's dependent children; and
+
+    - **(c)** the age group of those children
+
+  - **(n)** is the total number of the parent's dependent children.
+
+- **(3)** In this section, a person's **dependent child** means a child of whom the person is a parent (within the meaning in section 7) and who—
+
+  - **(a)** is maintained as a member of the parent's family and for whom the parent provides at least 28% of the ongoing daily care; and
+
+  - **(b)** is not a child in relation to whom any person is a liable parent or receiving carer, or for whom, under the law of another country, any person is required to make payments that are of the same nature as child support; and
+
+  - **(c)** meets the requirements of section 5(1)﻿(a) to (c) (which describe which children qualify for child support).
+
+## History
+
+- Section 35B: inserted, on 1 April 2015, by section 12 of the Child Support Amendment Act 2013 (2013 No 12).

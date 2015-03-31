@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 186(1)(b): substituted, on 1 October 1995, by section 31 of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Section 186(1)(b)(i): amended, on 2 October 2001, by section 40 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 186(1)﻿(b): substituted, on 1 October 1995, by section 31 of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 186(1)﻿(b)﻿(i): amended, on 2 October 2001, by section 40 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

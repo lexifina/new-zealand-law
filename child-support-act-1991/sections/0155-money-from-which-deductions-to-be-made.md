@@ -36,5 +36,5 @@
 
 ## History
 
-- Section 155(4)(b): amended, on 21 May 1999, pursuant to section 5 of the Trustee Banks Restructuring Act Repeal Act 1999 (1999 No 53).
-- Section 155(4)(e): amended, on 30 June 1995, pursuant to section 2(2) of the Banking Act Repeal Act 1995 (1995 No 32).
+- Section 155(4)﻿(b): amended, on 21 May 1999, pursuant to section 5 of the Trustee Banks Restructuring Act Repeal Act 1999 (1999 No 53).
+- Section 155(4)﻿(e): amended, on 30 June 1995, pursuant to section 2(2) of the Banking Act Repeal Act 1995 (1995 No 32).

@@ -31,5 +31,5 @@
 ## History
 
 - Section 89F: inserted, on 26 September 2006, by section 17(1) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 89F(1)(a)(i): amended, on 1 April 2014, by section 19A(1) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 89F(1)(a)(ii): amended, on 1 April 2014, by section 19A(2) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 89F(1)﻿(a)﻿(i): amended, on 1 April 2014, by section 19A(1) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 89F(1)﻿(a)﻿(ii): amended, on 1 April 2014, by section 19A(2) of the Child Support Amendment Act 2013 (2013 No 12).

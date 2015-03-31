@@ -12,7 +12,7 @@
 
   - **(a)** the parents of the child; or
 
-  - **(b)** a parent, or the parents, of the child and an eligible custodian of the child who is not the child's parent.
+  - **(b)** a parent, or the parents, of the child and a carer of the child who is not the child's parent.
 
 - **(3)** The parties to a voluntary agreement for domestic maintenance may be—
 
@@ -28,9 +28,10 @@
 
 ## History
 
-- Section 47(1)(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 47(1)﻿(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 47(2)﻿(b): amended, on 1 April 2015, by section 34 of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 47(3): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 47(3)(a): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
-- Section 47(3)(a): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 47(3)(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 47(3)(c): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 47(3)﻿(a): amended, on 19 August 2013, by section 9 of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
+- Section 47(3)﻿(a): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 47(3)﻿(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 47(3)﻿(c): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

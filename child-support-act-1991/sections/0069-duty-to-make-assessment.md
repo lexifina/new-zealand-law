@@ -17,6 +17,6 @@
 ## History
 
 - Section 69(1): amended, on 1 October 2003, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 69(1)(a)(i): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
-- Section 69(1)(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 69(1)﻿(a)﻿(i): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 69(1)﻿(b): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 69(2): amended, on 26 April 2005, by section 3 of the Child Support Amendment Act 2005 (2005 No 6).

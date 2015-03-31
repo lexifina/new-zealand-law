@@ -12,7 +12,7 @@
 
     - **(iv)** any maintenance order made against any person by any court in a Commonwealth or designated country that has been registered in New Zealand under the Family Proceedings Act 1980; and
 
-  - **(b)** except in the case of an order referred to in paragraph (a)(iv), the amount payable under the order or agreement is not less than $10 per week; and
+  - **(b)** except in the case of an order referred to in paragraph (a)﻿(iv), the amount payable under the order or agreement is not less than $10 per week; and
 
   - **(c)** the Commissioner obtains the following information from the Director-General of Social Welfare on or before 30 June 1992:
 
@@ -32,13 +32,13 @@
 
 - **(5)** Where any such notification is received by the Commissioner,—
 
-  - **(a)** in relation to any order or agreement referred to in any of subparagraphs (i), (ii), or (iii) of subsection (1)(a),—
+  - **(a)** in relation to any order or agreement referred to in any of subparagraphs (i), (ii), or (iii) of subsection (1)﻿(a),—
 
     - **(i)** subsection (2) shall not apply; and
 
     - **(ii)** the person who is entitled to receive the payments under the order or agreement shall be required to make an application under section 268(1) if that person wishes the Commissioner to enforce the order or agreement:
 
-  - **(b)** in relation to any order referred to in subparagraph (iv) of subsection (1)(a), the notification shall be deemed to be an objection made under section 90(2) to an appealable decision, and the provisions of this Act shall, with the necessary modifications, apply accordingly.
+  - **(b)** in relation to any order referred to in subparagraph (iv) of subsection (1)﻿(a), the notification shall be deemed to be an objection made under section 90(2) to an appealable decision, and the provisions of this Act shall, with the necessary modifications, apply accordingly.
 
 ## History
 

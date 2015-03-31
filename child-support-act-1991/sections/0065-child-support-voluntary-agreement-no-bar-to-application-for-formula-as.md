@@ -1,15 +1,14 @@
 # Section 65: Child support voluntary agreement no bar to application for formula assessment
 
-- **(1)** The existence of a voluntary agreement shall not prevent a person who is a qualifying custodian or a liable parent in relation to that agreement from applying to the Commissioner for formula assessment of child support under Part 1.
+- **(1)** The existence of a voluntary agreement shall not prevent any party in relation to that agreement from applying to the Commissioner for formula assessment of child support under Part 1.
 
-- **(2)** Where, in relation to a voluntary agreement made in relation to a child and to the persons who are respectively the qualifying custodian and the liable parent in relation to that child in terms of that agreement,—
+- **(2)** If a properly completed application for a formula assessment of child support in respect of the child to whom the agreement relates is completed, any person who, under the agreement, was a person to whom child support was payable is deemed—
 
-  - **(a)** the qualifying custodian or the liable parent makes a properly made application for formula assessment of child support in relation to that child; and
+  - **(a)** to have elected under section 64 that the liability of the other party to the agreement to pay child support in respect of the child under the agreement is to end with the day before the day on which the formula assessment is to first apply; and
 
-  - **(b)** in terms of that application those same persons are respectively the qualifying custodian and the liable parent in relation to that child,—
+  - **(b)** to have met the requirements of section 64(2) and (3).
 
-  the qualifying custodian is deemed—
+## History
 
-  - **(c)** to have elected under section 64 that the liability of the liable parent to pay child support in respect of the child under that agreement is to end with the day before the day on which that formula assessment is to first apply; and
-
-  - **(d)** to have met the requirements of subsections (2) and (3) of that section.
+- Section 65(1): amended, on 1 April 2015, by section 210(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 65(2): replaced, on 1 April 2015, by section 210(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

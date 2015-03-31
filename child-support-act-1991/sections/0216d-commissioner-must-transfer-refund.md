@@ -12,9 +12,9 @@
 
   - **(b)** a refund transferred to the account of a person is treated,—
 
-    - **(i)** in the case of a transfer under section 216B(1)(a) or (b), as tax paid by the person on the date of transfer, except for the purpose of imposing a shortfall penalty under Part 9 of the Tax Administration Act 1994; and
+    - **(i)** in the case of a transfer under section 216B(1)﻿(a) or (b), as tax paid by the person on the date of transfer, except for the purpose of imposing a shortfall penalty under Part 9 of the Tax Administration Act 1994; and
 
-    - **(ii)** in the case of a transfer under section 216B(1)(c), as the payment of financial support by the person on the date of transfer.
+    - **(ii)** in the case of a transfer under section 216B(1)﻿(c), as the payment of financial support by the person on the date of transfer.
 
 ## History
 
