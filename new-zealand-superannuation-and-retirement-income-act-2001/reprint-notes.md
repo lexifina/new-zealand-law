@@ -19,7 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): clauses 5, 6(2), (3)
+Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33): clauses 5, 6(2)
+
+Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): clause 6(3)
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 13
 
