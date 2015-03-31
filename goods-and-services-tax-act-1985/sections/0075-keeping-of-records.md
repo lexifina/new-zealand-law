@@ -8,7 +8,7 @@
 
   - **(b)** the charts and codes of account, the accounting instruction manuals, and the system and programme documentation which describes the accounting system used in each taxable period in the supply of goods and services; and
 
-  - **(c)** any list required to be prepared in accordance with section 19B(3) or section 78B(7).
+  - **(c)** any list required to be prepared in accordance with section 19B(3)or section 78B(7).
 
 - **(3)** Subject to subsections (4) to (7), every registered person must keep, for a period of at least 7 years after the end of the taxable period to which they relate, the records listed in subsection (2) and records that are sufficient to enable ready ascertainment by the Commissioner or an officer authorised by the Commissioner of the registered person's liability to tax.
 

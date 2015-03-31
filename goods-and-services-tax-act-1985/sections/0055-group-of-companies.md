@@ -58,7 +58,7 @@
 
   - **(a)** any taxable activity carried on by a member of the group shall be deemed to be carried on by the representative member and not to be carried on by any other member of the group; and
 
-  - **(b)** all members of the group shall have the same taxable period pursuant to sections 15 to 15E and the same accounting basis pursuant to section 19 or section 19A; and
+  - **(b)** all members of the group shall have the same taxable period pursuant to sections 15 to 15E and the same accounting basis pursuant to section 19or section 19A; and
 
   - **(c)** subject to paragraphs (db) and (dc), any taxable supply of goods and services by a member of the group to another member of the group may be disregarded; and
 

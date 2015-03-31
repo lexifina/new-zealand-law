@@ -16,7 +16,7 @@
 
   the provisions of sections 19 to 19C (except section 19B(2)) shall have effect in respect of that registered person as if each of the periods for which a Part 1 return or a Part 2 return is required to be made were a separate taxable period, and the Commissioner's direction shall have effect from the commencement of the period for which a Part 2 return is required to be furnished.
 
-- **(2)** Where the Commissioner directs a change in accounting basis for any registered person pursuant to section 19 or section 19A at any time after a new rate of tax comes into force,—
+- **(2)** Where the Commissioner directs a change in accounting basis for any registered person pursuant to section 19or section 19A at any time after a new rate of tax comes into force,—
 
   - **(a)** for the purpose of determining under section 19C the amount of any input tax deducted and output tax accounted for, and any input tax that would have been deducted and output tax that would have been accounted for if the person had been accounting for tax payable on a different basis,—
 

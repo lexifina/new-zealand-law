@@ -116,7 +116,7 @@
 
 - **(6A)** Where—
 
-  - **(a)** at any time after the new rate of tax comes into force, a registered person has been directed by the Commissioner pursuant to section 19 or section 19A to change from an invoice basis or a hybrid basis to a payments basis of accounting; and
+  - **(a)** at any time after the new rate of tax comes into force, a registered person has been directed by the Commissioner pursuant to section 19or section 19A to change from an invoice basis or a hybrid basis to a payments basis of accounting; and
 
   - **(b)** that registered person subsequently writes off as a bad debt any amount that would have been consideration for a qualifying supply if that registered person had in fact been on the payments basis of accounting as at the date on which the new rate of tax came into force,—
 
@@ -124,7 +124,7 @@
 
 - **(6B)** Where—
 
-  - **(a)** at any time after the new rate of tax comes into force, any registered person has been directed by the Commissioner pursuant to section 19 or section 19A to change from a payments basis to an invoice basis or a hybrid basis of accounting; and
+  - **(a)** at any time after the new rate of tax comes into force, any registered person has been directed by the Commissioner pursuant to section 19or section 19A to change from a payments basis to an invoice basis or a hybrid basis of accounting; and
 
   - **(b)** that registered person subsequently writes off as a bad debt any amount that was consideration for a qualifying supply,—
 
