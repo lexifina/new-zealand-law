@@ -14,7 +14,7 @@
 |  |  | Marriage information and civil union information |  | To verify the marriage or civil union of a person to a New Zealand citizen |
 |  |  | Death information |  | To identify deceased holders of temporary entry class visas |
 | Government Superannuation Fund Authority |  | Birth information, marriage information, civil union information, name change information, and death information |  | To verify the identity of a member or beneficiary of the Government Superannuation Fund, and the eligibility or continuing eligibility of a member or beneficiary for payments under the Fund |
-| Inland Revenue Department |  | Birth information, marriage information, civil union information, and name change information |  | To verify the identity of a person to establish—athe tax file number of the person:bthe details of an applicant for child support |
+| Inland Revenue Department |  | Birth information, marriage information, civil union information, and name change information |  | To verify the identity of a person to establish—athe tax file number of the person:bthe details of an applicant for child support:cfor child support purposes, details of the parentage, birth, and death of qualifying children or dependent children |
 |  |  | Death information |  | To identify deceased taxpayers and verify their details |
 | Ministry of Education |  | Birth information, name change information, and death information |  | To verify and update information on the National Student Index |
 | Ministry of Health |  | Birth information, name change information, and death information |  | To verify and update health information on the National Health Index |
@@ -26,6 +26,8 @@
 | New Zealand Transport Agency |  | Birth information and name change information |  | To verify details supplied by an applicant for a driver licence |
 |  |  | Marriage information and civil union information |  | To verify the name change of the holder of a driver licence |
 |  |  | Death information |  | To identify deceased holders of driver licences |
+
+> Schedule 1A: amended, on 1 April 2015, by section 36(2) of the Child Support Amendment Act 2013 (2013 No 12).
 
 > Schedule 1A: amended, on 5 December 2013, by section 5 of the Passports Amendment Act 2013 (2013 No 127).
 

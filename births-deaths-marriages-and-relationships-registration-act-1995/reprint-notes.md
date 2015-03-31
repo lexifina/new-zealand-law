@@ -29,6 +29,8 @@ Education Amendment Act 2013 (2013 No 34): section 43
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): section 9
 
+Child Support Amendment Act 2013 (2013 No 12): section 36(2)
+
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013
 
 Identity Information Confirmation Act 2012 (2012 No 124): section 22
