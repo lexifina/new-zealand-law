@@ -18,4 +18,4 @@
 
 - Section 74H: inserted, on 15 April 2003, by section 8 of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 74H heading: amended, on 1 July 2006, by section 6(1) of the War Pensions Amendment Act 2006 (2006 No 32).
-- Section 74H(1)(b): amended, on 1 July 2006, by section 6(2) of the War Pensions Amendment Act 2006 (2006 No 32).
+- Section 74H(1)﻿(b): amended, on 1 July 2006, by section 6(2) of the War Pensions Amendment Act 2006 (2006 No 32).

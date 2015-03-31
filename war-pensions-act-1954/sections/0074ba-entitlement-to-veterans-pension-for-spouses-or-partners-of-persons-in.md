@@ -17,5 +17,5 @@
 ## History
 
 - Section 74BA: inserted, on 1 July 2006, by section 5 of the War Pensions Amendment Act 2006 (2006 No 32).
-- Section 74BA(2)(a): amended, on 2 September 2013, by section 20(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
-- Section 74BA(2)(b): amended, on 2 September 2013, by section 20(2) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section 74BA(2)﻿(a): amended, on 2 September 2013, by section 20(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section 74BA(2)﻿(b): amended, on 2 September 2013, by section 20(2) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).

@@ -25,13 +25,13 @@
 
 > Schedule 4 item 1: amended, on 15 December 2001, by section 34(b) of the War Pensions Amendment Act 2001 (2001 No 97).
 
-> Schedule 4 item 1: amended, on 1 April 1989, by section 14(1)(a) of the War Pensions Amendment Act 1988 (1988 No 148).
+> Schedule 4 item 1: amended, on 1 April 1989, by section 14(1)﻿(a) of the War Pensions Amendment Act 1988 (1988 No 148).
 
 > Schedule 4 item 2: amended, on 15 December 2001, by section 34(b) of the War Pensions Amendment Act 2001 (2001 No 97).
 
-> Schedule 4 item 2: amended, on 1 April 1989, by section 14(1)(a) of the War Pensions Amendment Act 1988 (1988 No 148).
+> Schedule 4 item 2: amended, on 1 April 1989, by section 14(1)﻿(a) of the War Pensions Amendment Act 1988 (1988 No 148).
 
-> Schedule 4 item 2: amended, on 1 April 1989, by section 14(1)(b) of the War Pensions Amendment Act 1988 (1988 No 148).
+> Schedule 4 item 2: amended, on 1 April 1989, by section 14(1)﻿(b) of the War Pensions Amendment Act 1988 (1988 No 148).
 
 > Schedule 4 item 2(a): amended, on 1 April 2014, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
 
@@ -39,18 +39,18 @@
 
 > Schedule 4 item 4: amended, on 15 December 2001, by section 34(b) of the War Pensions Amendment Act 2001 (2001 No 97).
 
-> Schedule 4 item 4: amended, on 1 April 1989, by section 14(1)(a) of the War Pensions Amendment Act 1988 (1988 No 148).
+> Schedule 4 item 4: amended, on 1 April 1989, by section 14(1)﻿(a) of the War Pensions Amendment Act 1988 (1988 No 148).
 
-> Schedule 4 item 4: amended, on 1 April 1989, by section 14(1)(b) of the War Pensions Amendment Act 1988 (1988 No 148).
+> Schedule 4 item 4: amended, on 1 April 1989, by section 14(1)﻿(b) of the War Pensions Amendment Act 1988 (1988 No 148).
 
 > Schedule 4 item 6: amended, on 15 December 2001, by section 34(b) of the War Pensions Amendment Act 2001 (2001 No 97).
 
-> Schedule 4 item 6: amended, on 1 April 1989, by section 14(1)(a) of the War Pensions Amendment Act 1988 (1988 No 148).
+> Schedule 4 item 6: amended, on 1 April 1989, by section 14(1)﻿(a) of the War Pensions Amendment Act 1988 (1988 No 148).
 
-> Schedule 4 item 6: amended, on 1 April 1989, by section 14(1)(b) of the War Pensions Amendment Act 1988 (1988 No 148).
+> Schedule 4 item 6: amended, on 1 April 1989, by section 14(1)﻿(b) of the War Pensions Amendment Act 1988 (1988 No 148).
 
 ## History
 
 - Schedule 4: substituted, on 1 October 1986, by section 4(1) of the War Pensions Amendment Act (No 3) 1986 (1986 No 70).
 - Schedule 4 heading: amended, on 15 December 2001, by section 34(a) of the War Pensions Amendment Act 2001 (2001 No 97).
-- Schedule 4 heading: amended, on 1 April 1989, pursuant to section 14(1)(a) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Schedule 4 heading: amended, on 1 April 1989, pursuant to section 14(1)﻿(a) of the War Pensions Amendment Act 1988 (1988 No 148).

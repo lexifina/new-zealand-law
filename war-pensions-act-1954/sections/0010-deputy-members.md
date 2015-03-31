@@ -8,6 +8,6 @@
 
 ## History
 
-- Section 10(1): amended, on 1 April 1989, by section 5(2)(b) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 10(1): amended, on 1 April 1989, by section 5(2)﻿(b) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 10(2): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 10(3): amended, on 1 April 1989, by section 5(2)(c) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 10(3): amended, on 1 April 1989, by section 5(2)﻿(c) of the War Pensions Amendment Act 1988 (1988 No 148).

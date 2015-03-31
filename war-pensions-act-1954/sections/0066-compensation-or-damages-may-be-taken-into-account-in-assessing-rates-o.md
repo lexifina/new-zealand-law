@@ -4,4 +4,4 @@ The Secretary may, in determining the rate of any pension payable in respect of 
 
 ## History
 
-- Section 66: amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 66: amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).

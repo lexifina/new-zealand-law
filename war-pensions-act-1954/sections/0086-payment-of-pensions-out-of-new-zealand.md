@@ -19,10 +19,10 @@
 ## History
 
 - Section 86(2): amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).
-- Section 86(2): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 86(2): amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 86(2): amended, on 14 October 1966, by section 5(1) of the War Pensions Amendment Act 1966 (1966 No 41).
 - Section 86(2A): repealed, on 1 April 1990, by section 15(4) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 86(2B): repealed, on 1 April 1990, by section 15(4) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 86(2C): repealed, on 1 April 1990, by section 15(4) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Section 86(3): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 86(3): amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 86(3A): repealed, on 14 October 1966, by section 5(2) of the War Pensions Amendment Act 1966 (1966 No 41).

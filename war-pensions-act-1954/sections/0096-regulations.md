@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 96(2)(a): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 96(2)﻿(a): amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 96(2A): inserted, on 29 September 1981, by section 2(1) of the War Pensions Amendment Act 1981 (1981 No 32).
 - Section 96(3): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

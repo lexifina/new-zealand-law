@@ -19,7 +19,7 @@
 ## History
 
 - Section 23(1): substituted, on 1 November 1976, by section 3 of the War Pensions Amendment Act 1976 (1976 No 41).
-- Section 23(1)(c): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 23(2): amended, on 1 April 1989, by section 5(2)(i) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 23(1)﻿(c): amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 23(2): amended, on 1 April 1989, by section 5(2)﻿(i) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 23(3): added, on 16 June 1986, by section 3 of the War Pensions Amendment Act 1986 (1986 No 20).
 - Section 23(4): added, on 16 June 1986, by section 3 of the War Pensions Amendment Act 1986 (1986 No 20).

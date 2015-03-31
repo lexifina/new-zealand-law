@@ -33,5 +33,5 @@
 ## History
 
 - Section 4A: inserted, on 1 April 1989, by section 3 of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 4A(1)(a): amended, on 1 July 1999, by section 8 of the Veterans’ Affairs Act 1999 (1999 No 76).
+- Section 4A(1)﻿(a): amended, on 1 July 1999, by section 8 of the Veterans’ Affairs Act 1999 (1999 No 76).
 - Section 4A(1A): inserted, on 1 July 1999, by section 8 of the Veterans’ Affairs Act 1999 (1999 No 76).

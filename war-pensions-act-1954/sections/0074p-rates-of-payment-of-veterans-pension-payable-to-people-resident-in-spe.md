@@ -33,5 +33,5 @@
 ## History
 
 - Section 74P: inserted, on 15 April 2003, by section 8 of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 74P(2)(b): amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
-- Section 74P(2)(b): amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).
+- Section 74P(2)﻿(b): amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
+- Section 74P(2)﻿(b): amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).

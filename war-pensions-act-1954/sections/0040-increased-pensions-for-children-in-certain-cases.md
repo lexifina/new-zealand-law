@@ -9,4 +9,4 @@ Notwithstanding anything to the contrary in this Part,—
 ## History
 
 - Section 40(b): amended, on 15 December 2001, by section 11 of the War Pensions Amendment Act 2001 (2001 No 97).
-- Section 40(b): amended, on 1 April 1989, by section 5(2)(l) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 40(b): amended, on 1 April 1989, by section 5(2)﻿(l) of the War Pensions Amendment Act 1988 (1988 No 148).

@@ -19,13 +19,13 @@
 ## History
 
 - Section 74D: inserted, on 15 April 2003, by section 8 of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 74D(3)(a): amended, on 27 September 2010, by section 5(1) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
-- Section 74D(3)(a): amended, on 27 September 2010, by section 5(2) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
-- Section 74D(3)(b): amended, on 27 September 2010, by section 5(2) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
-- Section 74D(4)(a): amended, on 27 September 2010, by section 5(1) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
-- Section 74D(4)(a): amended, on 27 September 2010, by section 5(2) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
-- Section 74D(4)(a): amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
-- Section 74D(4)(a): amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).
-- Section 74D(4)(b): amended, on 27 September 2010, by section 5(2) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
-- Section 74D(4)(b): amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
-- Section 74D(4)(b): amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).
+- Section 74D(3)﻿(a): amended, on 27 September 2010, by section 5(1) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
+- Section 74D(3)﻿(a): amended, on 27 September 2010, by section 5(2) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
+- Section 74D(3)﻿(b): amended, on 27 September 2010, by section 5(2) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
+- Section 74D(4)﻿(a): amended, on 27 September 2010, by section 5(1) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
+- Section 74D(4)﻿(a): amended, on 27 September 2010, by section 5(2) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
+- Section 74D(4)﻿(a): amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
+- Section 74D(4)﻿(a): amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).
+- Section 74D(4)﻿(b): amended, on 27 September 2010, by section 5(2) of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
+- Section 74D(4)﻿(b): amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
+- Section 74D(4)﻿(b): amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).

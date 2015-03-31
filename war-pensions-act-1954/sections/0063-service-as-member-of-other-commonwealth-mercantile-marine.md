@@ -18,8 +18,8 @@
 
 ## History
 
-- Section 63(1): amended, on 1 April 1989, by section 5(2)(i) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 63(2): amended, on 1 April 1989, by section 5(2)(i) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 63(1): amended, on 1 April 1989, by section 5(2)﻿(i) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 63(2): amended, on 1 April 1989, by section 5(2)﻿(i) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 63(5): added, on 1 April 1971, by section 8 of the War Pensions Amendment Act (No 2) 1970 (1970 No 125).
 - Section 63(5): amended, on 15 December 2001, by section 23 of the War Pensions Amendment Act 2001 (2001 No 97).
 - Section 63(6): added, on 1 April 1971, by section 8 of the War Pensions Amendment Act (No 2) 1970 (1970 No 125).

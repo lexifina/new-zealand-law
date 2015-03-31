@@ -23,9 +23,9 @@
 ## History
 
 - Section 85: substituted, on 1 November 1976, by section 5 of the War Pensions Amendment Act 1976 (1976 No 41).
-- Section 85(2): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 85(2): amended, on 1 April 1989, by section 5(2)(k) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 85(2)(a): amended, on 15 December 2001, by section 29(a) of the War Pensions Amendment Act 2001 (2001 No 97).
-- Section 85(2)(a) proviso: amended, on 15 December 2001, by section 29(b) of the War Pensions Amendment Act 2001 (2001 No 97).
-- Section 85(2)(b): amended, on 1 April 1989, by section 5(2)(n) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 85(2)(c): amended, on 1 April 1989, by section 5(2)(n) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 85(2): amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 85(2): amended, on 1 April 1989, by section 5(2)﻿(k) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 85(2)﻿(a): amended, on 15 December 2001, by section 29(a) of the War Pensions Amendment Act 2001 (2001 No 97).
+- Section 85(2)﻿(a) proviso: amended, on 15 December 2001, by section 29(b) of the War Pensions Amendment Act 2001 (2001 No 97).
+- Section 85(2)﻿(b): amended, on 1 April 1989, by section 5(2)﻿(n) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 85(2)﻿(c): amended, on 1 April 1989, by section 5(2)﻿(n) of the War Pensions Amendment Act 1988 (1988 No 148).

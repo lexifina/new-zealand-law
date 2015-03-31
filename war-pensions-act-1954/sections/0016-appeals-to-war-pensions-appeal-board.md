@@ -23,11 +23,11 @@
 ## History
 
 - Section 16 heading: amended, on 1 April 1989, by section 8 of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 16(1): amended, on 1 April 1989, by section 8(1)(a) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 16(1)(b): amended, on 14 November 1973, by section 4(1) of the War Pensions Amendment Act 1973 (1973 No 33).
-- Section 16(1)(c): added, on 14 November 1973, by section 4(2) of the War Pensions Amendment Act 1973 (1973 No 33).
-- Section 16(2): amended, on 1 April 1989, by section 8(1)(b) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 16(4) proviso: amended, on 1 April 1989, by section 8(1)(c) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 16(1): amended, on 1 April 1989, by section 8(1)﻿(a) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 16(1)﻿(b): amended, on 14 November 1973, by section 4(1) of the War Pensions Amendment Act 1973 (1973 No 33).
+- Section 16(1)﻿(c): added, on 14 November 1973, by section 4(2) of the War Pensions Amendment Act 1973 (1973 No 33).
+- Section 16(2): amended, on 1 April 1989, by section 8(1)﻿(b) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 16(4) proviso: amended, on 1 April 1989, by section 8(1)﻿(c) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 16(5): added, on 1 April 1989, by section 8(2) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 16(6): added, on 1 April 1989, by section 8(2) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 16(6): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

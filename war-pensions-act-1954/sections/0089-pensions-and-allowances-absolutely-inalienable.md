@@ -9,5 +9,5 @@
 ## History
 
 - Section 89(1) proviso: amended, on 15 December 2001, by section 31 of the War Pensions Amendment Act 2001 (2001 No 97).
-- Section 89(1) proviso: amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 89(1) proviso: amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 89(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

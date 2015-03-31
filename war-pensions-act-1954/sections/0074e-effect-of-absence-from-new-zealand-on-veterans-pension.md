@@ -5,5 +5,5 @@ A person is not entitled to a veteran’s pension while that person is absent fr
 ## History
 
 - Section 74E: inserted, on 15 April 2003, by section 8 of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 74E: amended, on 5 December 2013, by section 17(2)(c) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 74E: amended, on 5 December 2013, by section 17(2)﻿(c) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 74E: amended, on 5 January 2010, by section 4 of the War Pensions Amendment Act 2009 (2009 No 41).

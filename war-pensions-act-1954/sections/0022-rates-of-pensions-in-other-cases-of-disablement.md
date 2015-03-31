@@ -4,4 +4,4 @@ Subject to the provisions of section 21, the rates of the pension payable to any
 
 ## History
 
-- Section 22: amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 22: amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).

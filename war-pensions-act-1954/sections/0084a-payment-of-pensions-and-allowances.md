@@ -11,5 +11,5 @@
 ## History
 
 - Section 84A: substituted, on 16 October 1978, by section 2(1) of the War Pensions Amendment Act 1978 (1978 No 59).
-- Section 84A(1) proviso: amended, on 1 April 1989, by section 5(2)(k) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 84A(1) proviso: amended, on 1 April 1989, by section 5(2)(m) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 84A(1) proviso: amended, on 1 April 1989, by section 5(2)﻿(k) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 84A(1) proviso: amended, on 1 April 1989, by section 5(2)﻿(m) of the War Pensions Amendment Act 1988 (1988 No 148).

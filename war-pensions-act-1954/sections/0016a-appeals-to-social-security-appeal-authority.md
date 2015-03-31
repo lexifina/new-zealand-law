@@ -16,10 +16,10 @@
 
 - Section 16A: inserted, on 1 May 1974, by section 5(1) of the War Pensions Amendment Act 1973 (1973 No 33).
 - Section 16A(1): amended, on 1 April 1989, by section 9(1) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 16A(1)(a): repealed, on 1 July 1999, by section 8 of the Veterans’ Affairs Act 1999 (1999 No 76).
-- Section 16A(1)(b): amended, on 15 December 2001, by section 4 of the War Pensions Amendment Act 2001 (2001 No 97).
-- Section 16A(1)(b): amended, on 1 July 1999, by section 8 of the Veterans’ Affairs Act 1999 (1999 No 76).
-- Section 16A(1)(b): amended, on 10 October 1975, by section 2 of the War Pensions Amendment Act 1975 (1975 No 124).
+- Section 16A(1)﻿(a): repealed, on 1 July 1999, by section 8 of the Veterans’ Affairs Act 1999 (1999 No 76).
+- Section 16A(1)﻿(b): amended, on 15 December 2001, by section 4 of the War Pensions Amendment Act 2001 (2001 No 97).
+- Section 16A(1)﻿(b): amended, on 1 July 1999, by section 8 of the Veterans’ Affairs Act 1999 (1999 No 76).
+- Section 16A(1)﻿(b): amended, on 10 October 1975, by section 2 of the War Pensions Amendment Act 1975 (1975 No 124).
 - Section 16A(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 16A(2): amended, on 1 April 1989, by section 9(2)(b) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 16A(2): amended, on 1 April 1989, by section 9(2)﻿(b) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 16A(3): added, on 1 April 1989, by section 9(3) of the War Pensions Amendment Act 1988 (1988 No 148).

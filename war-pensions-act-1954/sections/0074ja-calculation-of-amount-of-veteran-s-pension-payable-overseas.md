@@ -20,17 +20,17 @@
 
     - **(ii)** while the person's spouse or partner was engaged in missionary work (within the meaning of section 10(4) of the New Zealand Superannuation and Retirement Income Act 2001) as a member of, or on behalf of, any religious body, and the person was with his or her spouse or partner; or
 
-  - **(c)** any period of absence from New Zealand while the person was (by virtue of section 79(1)(a) of the Social Security Act 1964) deemed to have been resident in New Zealand; or
+  - **(c)** any period of absence from New Zealand while the person was (by virtue of section 79(1)﻿(a) of the Social Security Act 1964) deemed to have been resident in New Zealand; or
 
-  - **(d)** any period of absence from New Zealand while, as the spouse or partner of a person deemed by section 79(1)(a) of the Social Security Act 1964 to have been resident in New Zealand, the person was also (by virtue of section 79(1)(b) of the Social Security Act 1964) deemed to have been resident in New Zealand.
+  - **(d)** any period of absence from New Zealand while, as the spouse or partner of a person deemed by section 79(1)﻿(a) of the Social Security Act 1964 to have been resident in New Zealand, the person was also (by virtue of section 79(1)﻿(b) of the Social Security Act 1964) deemed to have been resident in New Zealand.
 
 - **(3)** Subsection (2) applies to a period of absence only if the Secretary is satisfied that during it the person concerned remained ordinarily resident in New Zealand.
 
-- **(4)** Subsection (2)(b) applies to a period of absence only if the Secretary is satisfied that the person concerned either was born in New Zealand or—
+- **(4)** Subsection (2)﻿(b) applies to a period of absence only if the Secretary is satisfied that the person concerned either was born in New Zealand or—
 
-  - **(a)** in the case of a person to whom subsection (2)(b)(i) applies, was ordinarily resident in New Zealand immediately before leaving New Zealand to engage in the missionary work concerned:
+  - **(a)** in the case of a person to whom subsection (2)﻿(b)﻿(i) applies, was ordinarily resident in New Zealand immediately before leaving New Zealand to engage in the missionary work concerned:
 
-  - **(b)** in the case of a person to whom subsection (2)(b)(ii) applies, was ordinarily resident in New Zealand immediately before leaving New Zealand to accompany or join his or her spouse or partner.
+  - **(b)** in the case of a person to whom subsection (2)﻿(b)﻿(ii) applies, was ordinarily resident in New Zealand immediately before leaving New Zealand to accompany or join his or her spouse or partner.
 
 ## History
 

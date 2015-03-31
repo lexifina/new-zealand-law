@@ -12,7 +12,7 @@
 
 - **(5)** Except as provided in subsections (6) and (7), all members of an Appeal Board shall be present at the hearing of any appeal under this Act from any decision of the Secretary.
 
-- **(6)** At the hearing of an appeal lodged under section 16(1)(c), the Chairman of the Appeal Board, 1 medical practitioner appointed under subsection (3), and the member appointed as a representative of the members of the forces under the said subsection, shall constitute a quorum.
+- **(6)** At the hearing of an appeal lodged under section 16(1)﻿(c), the Chairman of the Appeal Board, 1 medical practitioner appointed under subsection (3), and the member appointed as a representative of the members of the forces under the said subsection, shall constitute a quorum.
 
 - **(7)**
 
@@ -24,9 +24,9 @@
 - Section 8(2): amended, on 14 November 1973, by section 3(1) of the War Pensions Amendment Act 1973 (1973 No 33).
 - Section 8(3): substituted, on 1 April 1989, by section 6(1) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 8(3): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 8(5): amended, on 1 April 1989, by section 6(2)(a) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 8(5): amended, on 1 April 1989, by section 6(2)﻿(a) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 8(5): amended, on 14 November 1973, by section 3(3) of the War Pensions Amendment Act 1973 (1973 No 33).
 - Section 8(6): added, on 14 November 1973, by section 3(4) of the War Pensions Amendment Act 1973 (1973 No 33).
-- Section 8(6): amended, on 1 April 1989, by section 6(2)(b) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 8(6): amended, on 1 April 1989, by section 6(2)﻿(b) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 8(7): repealed, on 15 April 2003, by section 5 of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 8(8): added, on 14 November 1973, by section 3(4) of the War Pensions Amendment Act 1973 (1973 No 33).

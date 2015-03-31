@@ -4,7 +4,7 @@
 
 The following rates are before deduction of tax:
 
-|  |  | *Entitlements under section 70(1)(b)(i) or section 70(2)* | *Entitlements under section 70(1)(b)(ii) or section 71* |
+|  |  | *Entitlements under section 70(1)﻿(b)﻿(i) or section 70(2)* | *Entitlements under section 70(1)﻿(b)﻿(ii) or section 71* |
 | --- | --- | --- | --- |
 | 1 | ato a person at the single living alone rate | $421.76 per week | $421.76 per week, subject to section 74D |
 |  | bto a person at the single sharing accommodation rate | $387.58 per week | $387.58 per week, subject to section 74D |

@@ -2,7 +2,7 @@
 
 A person being paid a benefit under section 74O is not entitled to receive—
 
-- **(a)** any supplementary or special benefit, temporary additional support, lump sum payment, payment under a welfare programme approved under section 124(1)(d) of the Social Security Act 1964, or any other assistance under that Act.
+- **(a)** any supplementary or special benefit, temporary additional support, lump sum payment, payment under a welfare programme approved under section 124(1)﻿(d) of the Social Security Act 1964, or any other assistance under that Act.
 
 - **(b)**
 

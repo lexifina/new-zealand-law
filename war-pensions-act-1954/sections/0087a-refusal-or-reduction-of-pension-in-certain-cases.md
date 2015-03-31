@@ -6,6 +6,6 @@ Where the Secretary, in determining any claim for a pension or allowance under t
 
 - Section 87A: inserted, on 1 October 1958, by section 4 of the War Pensions Amendment Act 1958 (1958 No 45).
 - Section 87A: amended, on 15 December 2001, by section 30 of the War Pensions Amendment Act 2001 (2001 No 97).
-- Section 87A: amended, on 1 April 1989, by section 5(7)(a) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 87A: amended, on 1 April 1989, by section 5(7)(b) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 87A: amended, on 1 April 1989, by section 5(7)(c) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 87A: amended, on 1 April 1989, by section 5(7)﻿(a) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 87A: amended, on 1 April 1989, by section 5(7)﻿(b) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 87A: amended, on 1 April 1989, by section 5(7)﻿(c) of the War Pensions Amendment Act 1988 (1988 No 148).

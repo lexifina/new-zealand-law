@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 49(2): amended, on 1 April 1989, by section 5(2)(i) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 49(2): amended, on 1 April 1989, by section 5(2)﻿(i) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 49(2): amended, on 1 February 1961, by section 7(2) of the War Pensions Amendment Act 1960 (1960 No 14).

@@ -16,9 +16,9 @@
 
 - **(4)** The Order in Council applies to payments of the veteran’s pension under section 74O payable on or after the date on which the order takes effect.
 
-- **(5)** Section 61H(3) to (6) of the Social Security Act 1964 applies to every Order in Council made under subsection (2)(a) as if it had been made under that section.
+- **(5)** Section 61H(3) to (6) of the Social Security Act 1964 applies to every Order in Council made under subsection (2)﻿(a) as if it had been made under that section.
 
 ## History
 
 - Section 74N: inserted, on 15 April 2003, by section 8 of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 74N(1)(b): amended, on 5 December 2013, by section 17(2)(e) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 74N(1)﻿(b): amended, on 5 December 2013, by section 17(2)﻿(e) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).

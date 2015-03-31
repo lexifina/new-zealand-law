@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 17(3): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 17(3): amended, on 1 April 1989, by section 5(2)(h) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 17(3): amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 17(3): amended, on 1 April 1989, by section 5(2)﻿(h) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 17(3): amended, on 1 November 1976, by section 2 of the War Pensions Amendment Act 1976 (1976 No 41).

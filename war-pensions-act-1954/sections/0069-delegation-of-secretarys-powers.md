@@ -11,4 +11,4 @@
 ## History
 
 - Section 69: substituted, on 15 April 2003, by section 8 of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 69(1)(b): amended, on 5 December 2013, by section 17(2)(b) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 69(1)﻿(b): amended, on 5 December 2013, by section 17(2)﻿(b) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).

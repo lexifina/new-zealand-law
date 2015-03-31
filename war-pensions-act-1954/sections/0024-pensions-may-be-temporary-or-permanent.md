@@ -6,4 +6,4 @@ provided that where, in the opinion of the Secretary, any permanent disablement 
 
 ## History
 
-- Section 24 proviso: amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 24 proviso: amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).

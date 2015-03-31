@@ -10,11 +10,11 @@
 |  | in certain cases of severe disablement (additional pension) | $130.17 a week. |
 | 3 | Under section 28— |  |
 |  | clothing allowance (additional pension) as follows— |  |
-|  | aloss of 2 limbs or parts | $23.04 a week. |
-|  | bloss of leg or part | $22.23 a week. |
-|  | closs of arm or part | $16.11 a week. |
-|  | duse of mechanical appliance, etc | $16.11 a week. |
-|  | esoiling of clothing | $16.11 a week. |
+|  | aloss of 2 limbs or parts | $23.16 a week. |
+|  | bloss of leg or part | $22.34 a week. |
+|  | closs of arm or part | $16.19 a week. |
+|  | duse of mechanical appliance, etc | $16.19 a week. |
+|  | esoiling of clothing | $16.19 a week. |
 |  | *Part 2—Members of mercantile marine* |  |
 | 4 | Under section 62— |  |
 |  | the same rates as those specified in Part 1. |  |
@@ -26,15 +26,15 @@
 
 > Schedule 1 item 2: amended, on 1 April 2014, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
 
-> Schedule 1 item 3(a): amended, on 1 April 2014, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
+> Schedule 1 item 3(a): amended, on 1 April 2015, by clause 3(2) of the Veterans' Support (Rates of War Pensions Act 1954 Allowances) Order 2015 (LI 2015/51).
 
-> Schedule 1 item 3(b): amended, on 1 April 2014, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
+> Schedule 1 item 3(b): amended, on 1 April 2015, by clause 3(2) of the Veterans' Support (Rates of War Pensions Act 1954 Allowances) Order 2015 (LI 2015/51).
 
-> Schedule 1 item 3(c): amended, on 1 April 2014, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
+> Schedule 1 item 3(c): amended, on 1 April 2015, by clause 3(2) of the Veterans' Support (Rates of War Pensions Act 1954 Allowances) Order 2015 (LI 2015/51).
 
-> Schedule 1 item 3(d): amended, on 1 April 2014, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
+> Schedule 1 item 3(d): amended, on 1 April 2015, by clause 3(2) of the Veterans' Support (Rates of War Pensions Act 1954 Allowances) Order 2015 (LI 2015/51).
 
-> Schedule 1 item 3(e): amended, on 1 April 2014, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014 (LI 2014/60).
+> Schedule 1 item 3(e): amended, on 1 April 2015, by clause 3(2) of the Veterans' Support (Rates of War Pensions Act 1954 Allowances) Order 2015 (LI 2015/51).
 
 ## History
 

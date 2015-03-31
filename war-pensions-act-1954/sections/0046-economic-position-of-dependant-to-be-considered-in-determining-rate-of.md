@@ -7,7 +7,7 @@
 ## History
 
 - Section 46(1): amended, on 15 December 2001, by section 16 of the War Pensions Amendment Act 2001 (2001 No 97).
-- Section 46(1): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 46(1): amended, on 1 April 1989, by section 5(2)(o) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 46(2): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 46(2): amended, on 1 April 1989, by section 5(2)(k) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 46(1): amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 46(1): amended, on 1 April 1989, by section 5(2)﻿(o) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 46(2): amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 46(2): amended, on 1 April 1989, by section 5(2)﻿(k) of the War Pensions Amendment Act 1988 (1988 No 148).

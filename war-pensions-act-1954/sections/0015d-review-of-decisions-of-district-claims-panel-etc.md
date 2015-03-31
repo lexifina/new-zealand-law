@@ -14,7 +14,7 @@
 
 - **(4)** On considering a claim forwarded under section 15B(4), the national review officer, after taking into account the opinions of the members of the claims panel, shall consider the claim and make a decision on it.
 
-- **(5)** The provisions of section 15B(1)(a) to (d), with the necessary modifications, shall apply in respect of the review of a decision and the consideration of a claim by a national review officer under this section.
+- **(5)** The provisions of section 15B(1)﻿(a) to (d), with the necessary modifications, shall apply in respect of the review of a decision and the consideration of a claim by a national review officer under this section.
 
 - **(6)** If a national review officer requires a claimant to attend and give evidence in support of a claim, and the claimant or a person authorised by the claimant to represent the claimant does so, the Secretary, out of money appropriated by Parliament for the purpose, shall pay the actual and reasonable travelling and accommodation expenses (if any) incurred by the claimant or representative.
 

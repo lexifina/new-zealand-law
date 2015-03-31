@@ -7,4 +7,4 @@ Notwithstanding anything to the contrary in this Act, the Secretary may, in the 
 - Section 37: amended, on 15 December 2001, by section 10(a) of the War Pensions Amendment Act 2001 (2001 No 97).
 - Section 37: amended, on 15 December 2001, by section 10(b) of the War Pensions Amendment Act 2001 (2001 No 97).
 - Section 37: amended, on 15 December 2001, by section 10(c) of the War Pensions Amendment Act 2001 (2001 No 97).
-- Section 37: amended, on 1 April 1989, by section 5(2)(i) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 37: amended, on 1 April 1989, by section 5(2)﻿(i) of the War Pensions Amendment Act 1988 (1988 No 148).

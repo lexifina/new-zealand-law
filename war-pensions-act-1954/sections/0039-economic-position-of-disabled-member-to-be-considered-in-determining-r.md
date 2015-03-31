@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 39(3): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 39(3): amended, on 1 April 1989, by section 5(2)(k) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 39(3): amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 39(3): amended, on 1 April 1989, by section 5(2)﻿(k) of the War Pensions Amendment Act 1988 (1988 No 148).

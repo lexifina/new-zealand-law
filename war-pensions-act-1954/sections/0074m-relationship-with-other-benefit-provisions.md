@@ -4,11 +4,11 @@
 
 - **(2)**
 
-- **(3)** A person who is receiving a veteran’s pension overseas under section 74J is not entitled to receive any supplementary or special benefit, temporary additional support, lump sum payment, or any other assistance under the Social Security Act 1964 or under any welfare programme approved under section 124(1)(d) of that Act.
+- **(3)** A person who is receiving a veteran’s pension overseas under section 74J is not entitled to receive any supplementary or special benefit, temporary additional support, lump sum payment, or any other assistance under the Social Security Act 1964 or under any welfare programme approved under section 124(1)﻿(d) of that Act.
 
 - **(4)** Despite the provisions of section 80BD of the Social Security Act 1964, on the death of a person who receives a veteran’s pension overseas under section 74J, the benefit terminates on a date to be determined by the Secretary, being a date not more than 4 weeks after the date of death.
 
-- **(5)** Except as otherwise provided in this section, the provisions of the Social Security Act 1964 (other than sections 69G to 69I, 70, 74(1)(a), 75, 76, 77, and 82(7), 75A, and 76) apply to veterans’ pensions being paid overseas under section 74J.
+- **(5)** Except as otherwise provided in this section, the provisions of the Social Security Act 1964 (other than sections 69G to 69I, 70, 74(1)﻿(a), 75, 76, 77, and 82(7), 75A, and 76) apply to veterans’ pensions being paid overseas under section 74J.
 
 ## History
 

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Veterans' Support (Rates of War Pensions Act 1954 Allowances) Order 2015
+
 Veterans’ Support Act 2014 (2014 No 56): section 276
 
 War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014
@@ -36,7 +38,7 @@ War Pensions (Indexation—Budget Measures) Amendment Act 2012
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-War Pensions Amendment Act (No 2) 2010
+War Pensions Amendment Act (No 2) 2010
 
 War Pensions Amendment Act 2010
 

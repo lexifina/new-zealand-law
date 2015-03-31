@@ -8,7 +8,7 @@
 
 - Section 87 heading: amended, on 10 October 1975, by section 7 of the War Pensions Amendment Act 1975 (1975 No 124).
 - Section 87(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 87(1): amended, on 1 April 1989, by section 5(2)(l) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 87(1): amended, on 1 April 1989, by section 5(2)﻿(l) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 87(1): amended, on 10 October 1975, by section 7 of the War Pensions Amendment Act 1975 (1975 No 124).
-- Section 87(2): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 87(2): amended, on 1 April 1989, by section 5(2)(k) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 87(2): amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 87(2): amended, on 1 April 1989, by section 5(2)﻿(k) of the War Pensions Amendment Act 1988 (1988 No 148).

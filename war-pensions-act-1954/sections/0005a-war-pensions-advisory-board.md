@@ -15,5 +15,5 @@
 ## History
 
 - Section 5A: inserted, on 1 April 1989, by section 4 of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 5A(3)(b): amended, on 1 July 1999, by section 8 of the Veterans’ Affairs Act 1999 (1999 No 76).
-- Section 5A(3)(c): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 5A(3)﻿(b): amended, on 1 July 1999, by section 8 of the Veterans’ Affairs Act 1999 (1999 No 76).
+- Section 5A(3)﻿(c): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

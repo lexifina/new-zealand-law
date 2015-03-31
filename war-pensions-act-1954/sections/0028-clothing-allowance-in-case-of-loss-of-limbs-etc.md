@@ -17,4 +17,4 @@
 ## History
 
 - Section 28(1): amended (with effect from 1 October 1983), on 7 December 1983, by section 2(1) of the War Pensions Amendment Act 1983 (1983 No 58).
-- Section 28(1)(e): added (with effect from 1 October 1983), on 7 December 1983, by section 2(2) of the War Pensions Amendment Act 1983 (1983 No 58).
+- Section 28(1)﻿(e): added (with effect from 1 October 1983), on 7 December 1983, by section 2(2) of the War Pensions Amendment Act 1983 (1983 No 58).

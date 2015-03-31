@@ -7,5 +7,5 @@
 
 ## History
 
-- Section 25(2): amended, on 1 April 1989, by section 5(2)(i) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 25(2): amended, on 1 April 1989, by section 5(2)(j) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 25(2): amended, on 1 April 1989, by section 5(2)﻿(i) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 25(2): amended, on 1 April 1989, by section 5(2)﻿(j) of the War Pensions Amendment Act 1988 (1988 No 148).

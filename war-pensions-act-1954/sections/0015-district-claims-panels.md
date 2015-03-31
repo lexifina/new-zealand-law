@@ -18,7 +18,7 @@
 
 - **(2B)** A person who is allowed under subsection (2A) to participate as the claimant’s advocate in the consideration of a claim is not a member of the claims panel, and is not part of the panel for the purposes of section 15B(2) to (4).
 
-- **(3)** There may be paid to the member of the claims panel appointed under subsection (2)(b), out of a Crown Bank Account from money appropriated by Parliament for the purpose, remuneration by way of fees, salary, or allowances, and travelling allowances and expenses, in accordance with the Fees and Travelling Allowances Act 1951 as if the panel were a statutory board within the meaning of that Act; and that Act shall apply accordingly.
+- **(3)** There may be paid to the member of the claims panel appointed under subsection (2)﻿(b), out of a Crown Bank Account from money appropriated by Parliament for the purpose, remuneration by way of fees, salary, or allowances, and travelling allowances and expenses, in accordance with the Fees and Travelling Allowances Act 1951 as if the panel were a statutory board within the meaning of that Act; and that Act shall apply accordingly.
 
 ## History
 

@@ -8,5 +8,5 @@
 
 - Section 78A: inserted, on 13 September 1961, by section 3 of the War Pensions Amendment Act 1961 (1961 No 7).
 - Section 78A(1): amended, on 15 December 2001, by section 27 of the War Pensions Amendment Act 2001 (2001 No 97).
-- Section 78A(1): amended, on 1 April 1989, by section 5(2)(k) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 78A(2): amended, on 1 April 1989, by section 5(2)(k) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 78A(1): amended, on 1 April 1989, by section 5(2)﻿(k) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 78A(2): amended, on 1 April 1989, by section 5(2)﻿(k) of the War Pensions Amendment Act 1988 (1988 No 148).

@@ -21,7 +21,7 @@
 - Section 94: substituted, on 13 November 1964, by section 5 of the War Pensions Amendment Act 1964 (1964 No 49).
 - Section 94 heading: amended, on 1 July 1989, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 94(1): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
-- Section 94(2): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 94(2)(a): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
-- Section 94(2)(b): amended, on 15 December 2001, by section 32 of the War Pensions Amendment Act 2001 (2001 No 97).
-- Section 94(2)(b): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 94(2): amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 94(2)﻿(a): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 94(2)﻿(b): amended, on 15 December 2001, by section 32 of the War Pensions Amendment Act 2001 (2001 No 97).
+- Section 94(2)﻿(b): amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).

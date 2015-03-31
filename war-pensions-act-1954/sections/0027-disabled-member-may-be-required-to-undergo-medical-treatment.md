@@ -4,5 +4,5 @@ If the Secretary is satisfied, on the advice of not less than 2 medical practiti
 
 ## History
 
-- Section 27: amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 27: amended, on 1 April 1989, by section 5(2)(o) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 27: amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 27: amended, on 1 April 1989, by section 5(2)﻿(o) of the War Pensions Amendment Act 1988 (1988 No 148).

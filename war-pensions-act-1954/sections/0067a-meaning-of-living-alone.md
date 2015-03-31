@@ -36,7 +36,7 @@
 
   **boarding house** has the same meaning as in section 66B of the Residential Tenancies Act 1986
 
-  **territorial sea of New Zealand** and **internal waters** have the same meanings as in the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977.
+  **territorial sea of New Zealand** and **internal waters** have the same meanings as in the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977.
 
 ## History
 

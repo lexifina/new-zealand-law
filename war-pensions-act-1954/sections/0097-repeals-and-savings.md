@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 97(3): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 97(4): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 97(3): amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 97(4): amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 97(5): added, on 15 December 2001, by section 33 of the War Pensions Amendment Act 2001 (2001 No 97).
 - Section 97(6): added, on 15 December 2001, by section 33 of the War Pensions Amendment Act 2001 (2001 No 97).

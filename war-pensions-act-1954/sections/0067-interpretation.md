@@ -20,7 +20,7 @@
 
     - **(i)** subject to paragraph (b), any expenditure on account of an employee (within the meaning of section YA 1 of the Income Tax Act 2007); and
 
-    - **(ii)** any benefit of a kind referred to in section CE 1(d) of the Income Tax Act 2007; and
+    - **(ii)** any benefit of a kind referred to in section CE 1(d) of the Income Tax Act 2007; and
 
     - **(iii)** in the case of a person who, in the relevant period, has been provided, in respect of any office or position held by the person, with board or lodging, or the use of a house or quarters, or has been paid an allowance instead of being provided with board or lodging, or with the use of a house or quarters, the value of those benefits (and the value of the benefits is to be determined, in the case of a dispute, by the Secretary); but
 
@@ -53,12 +53,12 @@
 ## History
 
 - Section 67: substituted, on 15 April 2003, by section 8 of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 67(1) *employment income* paragraph (a)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 67(1) *employment income* paragraph (a)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 67(1) *employment income* paragraph (a)(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 67(1) *employment income* paragraph (a)﻿(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 67(1) *employment income* paragraph (a)﻿(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 67(1) *employment income* paragraph (a)﻿(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 67(1) *employment income* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 67(1) *employment income* paragraph (b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 67(1) *Income Test 3*: amended, on 27 September 2010, by section 4 of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
+- Section 67(1) *Income Test 3*: amended, on 27 September 2010, by section 4 of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
 - Section 67(1) *Income Test 3*: amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 67(1) *Income Test 3*: amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 67(1) *living alone*: inserted, on 2 September 2013, by section 18 of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).

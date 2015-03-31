@@ -41,5 +41,5 @@
 - Section 70: substituted, on 15 April 2003, by section 8 of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 70(2): amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 70(2): amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).
-- Section 70(4)(a): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 70(4)(b): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 70(4)﻿(a): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 70(4)﻿(b): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).

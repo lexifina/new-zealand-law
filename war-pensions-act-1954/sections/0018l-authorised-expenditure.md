@@ -19,7 +19,7 @@
 ## History
 
 - Section 18L: inserted, on 12 December 1968, by section 2 of the War Pensions Amendment Act 1968 (1968 No 56).
-- Section 18L(1): amended, on 1 April 1989, by section 10(1)(e) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 18L(1)(b): amended, on 1 April 1989, by section 10(1)(f) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 18L(2): amended, on 1 April 1989, by section 10(1)(e) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 18L(3)(b): amended, on 1 April 1989, by section 10(1)(f) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 18L(1): amended, on 1 April 1989, by section 10(1)﻿(e) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 18L(1)﻿(b): amended, on 1 April 1989, by section 10(1)﻿(f) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 18L(2): amended, on 1 April 1989, by section 10(1)﻿(e) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 18L(3)﻿(b): amended, on 1 April 1989, by section 10(1)﻿(f) of the War Pensions Amendment Act 1988 (1988 No 148).

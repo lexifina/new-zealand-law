@@ -9,5 +9,5 @@
 
 ## History
 
-- Section 29(1): amended, on 1 April 1989, by section 5(3)(a) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 29(2): amended, on 1 April 1989, by section 5(3)(b) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 29(1): amended, on 1 April 1989, by section 5(3)﻿(a) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 29(2): amended, on 1 April 1989, by section 5(3)﻿(b) of the War Pensions Amendment Act 1988 (1988 No 148).

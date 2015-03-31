@@ -10,7 +10,7 @@
 
   - **(a)** the person applied or applies for the veteran’s pension after 6 March 1995; and
 
-  - **(b)** the service qualifying that person for a veteran’s pension under section 70(1)(a) was solely with the Japan section of the Second New Zealand Expeditionary Force on or after 14 August 1945 and before 28 April 1952.
+  - **(b)** the service qualifying that person for a veteran’s pension under section 70(1)﻿(a) was solely with the Japan section of the Second New Zealand Expeditionary Force on or after 14 August 1945 and before 28 April 1952.
 
 - **(3)** Nothing in subsection (2) limits section 70(3).
 

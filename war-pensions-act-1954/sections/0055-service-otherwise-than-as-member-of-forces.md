@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 55(1): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 55(1): amended, on 1 April 1989, by section 5(2)﻿(g) of the War Pensions Amendment Act 1988 (1988 No 148).
 - Section 55(4): added, on 14 November 1973, by section 7 of the War Pensions Amendment Act 1973 (1973 No 33).

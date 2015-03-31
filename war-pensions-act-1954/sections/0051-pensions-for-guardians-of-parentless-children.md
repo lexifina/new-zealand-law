@@ -9,8 +9,8 @@
 ## History
 
 - Section 51 heading: amended, on 15 December 2001, by section 19(1) of the War Pensions Amendment Act 2001 (2001 No 97).
-- Section 51(1): amended, on 15 December 2001, by section 19(2)(a) of the War Pensions Amendment Act 2001 (2001 No 97).
-- Section 51(1): amended, on 15 December 2001, by section 19(2)(b) of the War Pensions Amendment Act 2001 (2001 No 97).
-- Section 51(1): amended, on 1 April 1989, by section 5(2)(i) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 51(1): amended, on 1 April 1989, by section 5(2)(k) of the War Pensions Amendment Act 1988 (1988 No 148).
-- Section 51(2): amended, on 15 December 2001, by section 19(2)(c) of the War Pensions Amendment Act 2001 (2001 No 97).
+- Section 51(1): amended, on 15 December 2001, by section 19(2)﻿(a) of the War Pensions Amendment Act 2001 (2001 No 97).
+- Section 51(1): amended, on 15 December 2001, by section 19(2)﻿(b) of the War Pensions Amendment Act 2001 (2001 No 97).
+- Section 51(1): amended, on 1 April 1989, by section 5(2)﻿(i) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 51(1): amended, on 1 April 1989, by section 5(2)﻿(k) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 51(2): amended, on 15 December 2001, by section 19(2)﻿(c) of the War Pensions Amendment Act 2001 (2001 No 97).
