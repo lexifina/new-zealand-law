@@ -42,8 +42,9 @@
 
 - **(6)** The control threshold applying for an income year in relation to the entity and its New Zealand parent applies to any company of the New Zealand parent.
 
-*Defined in this Act: company, excess debt entity, income year, New Zealand, non-resident*
+*Defined in this Act: company, excess debt entity, income year, New Zealand, non-resident, ownership interest*
 
 ## History
 
 - Section FE 27 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 27 list of defined terms *ownership interest*: inserted, on 1 April 2015, by section 116(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

@@ -48,7 +48,7 @@
 
   - **(b)** applying for the person's income year that includes 4 September 2010 and for all later income years.
 
-*Defined in this Act: accommodation, amount, Canterbury earthquakes, employee, employer, exempt income, greater Christchurch, land, pay, rebuilding, recovery*
+*Defined in this Act: accommodation, amount, Canterbury earthquakes, distant workplace, employee, employer, exempt income, greater Christchurch, land, pay, period of continuous work, project of limited duration, rebuilding, recovery*
 
 ## History
 

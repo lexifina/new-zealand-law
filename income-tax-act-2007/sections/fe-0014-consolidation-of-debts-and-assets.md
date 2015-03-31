@@ -16,6 +16,22 @@
 
   - **(b)** derive income, other than non-resident passive income, that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable.
 
+### When entity is part of more than 1 group
+
+- **(3B)** If an entity (the *common member*) is, under sections FE 3 and FE 26 to FE 29, a member or part of a member of different New Zealand groups, the debts and assets of the common member are included under this subpart in the total group debt and total group assets of not more than 1 New Zealand group and in no worldwide group other than the worldwide group determined using that New Zealand group.
+
+### Determining New Zealand group for common member's debts and assets
+
+- **(3C)** For the purposes of subsection (3B), the debts and assets of the common member referred to in subsection (3B) are included with the debts and assets of the other members of the New Zealand group—
+
+  - **(a)** given by section FE 26, in the absence of section FE 26(2)(bb) and (bc), (3)(d), (4D), and (6), for the common member; or
+
+  - **(b)** if paragraph (a) does not specify 1 New Zealand group, chosen by the excess debt entity to which the interest apportionment rules are being applied for the common member and the excess debt entity.
+
+### Determining worldwide group for common member's debts and assets
+
+- **(3D)** For the purposes of subsection (3B), the debts and assets of the common member referred to in subsection (3B) are included with the debts and assets of the other members of the worldwide group given by sections FE 31 to FE 36B for the common member and the common member's New Zealand group under subsection (3C).
+
 ### Treatment of specified leases and particular interest expenditure
 
 - **(4)** In this subpart, in the determination of total group debt and total group assets and the calculation of an amount for which a deduction is denied,—
@@ -39,6 +55,12 @@
 - Section FE 14(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 214(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 14(3): substituted (with effect on 30 June 2009), on 6 October 2009, by section 214(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 14(3)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 57(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 14(3B) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 110(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 14(3B): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 110(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 14(3C) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 110(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 14(3C): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 110(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 14(3D) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 110(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 14(3D): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 110(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 14 list of defined terms *double tax agreement*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 214(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 14 list of defined terms *non-resident passive income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 57(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 14 list of defined terms *source in New Zealand*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 214(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

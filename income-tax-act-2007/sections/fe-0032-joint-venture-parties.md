@@ -22,8 +22,9 @@
 
 - **(3)** For the purposes of this section, ownership interests are determined under sections FE 38 to FE 41.
 
-*Defined in this Act: company, excess debt entity, income year*
+*Defined in this Act: company, excess debt entity, income year, ownership interest*
 
 ## History
 
 - Section FE 32: substituted (with effect on 30 June 2009), on 6 October 2009, by section 226(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 32 list of defined terms *ownership interest*: inserted, on 1 April 2015, by section 116(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

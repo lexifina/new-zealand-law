@@ -46,7 +46,7 @@
 
     - **(ii)** the single non-resident has ownership interests of 50% or more in company B.
 
-*Defined in this Act: business, company, double tax agreement, excess debt entity, excess debt outbound company, fixed establishment, New Zealand, non-resident, non-resident passive income, resident in New Zealand, source in New Zealand, tax*
+*Defined in this Act: business, company, double tax agreement, excess debt entity, excess debt outbound company, fixed establishment, New Zealand, non-resident, non-resident passive income, ownership interest, resident in New Zealand, source in New Zealand, tax*
 
 ## History
 
@@ -59,5 +59,6 @@
 - Section FE 30 list of defined terms *double tax agreement*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 223(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 30 list of defined terms *excess debt outbound company*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 223(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 30 list of defined terms *non-resident passive income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 62(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 30 list of defined terms *ownership interest*: inserted, on 1 April 2015, by section 116(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 30 list of defined terms *source in New Zealand*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 223(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 30 list of defined terms *tax*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 62(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

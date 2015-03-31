@@ -185,7 +185,7 @@
 *Land use*
 
 - [Section CC 1: Land](sections/cc-0001-land.md)
-- [Section CC 1B: Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence](sections/cc-0001b-consideration-for-agreement-to-grant-renew-extend-or-transfer-leasehol.md)
+- [Section CC 1B: Consideration relating to grant, renewal, extension, or transfer of leasehold estate or licence](sections/cc-0001b-consideration-relating-to-grant-renewal-extension-or-transfer-of-lease.md)
 - [Section CC 1C: Consideration for agreement to surrender leasehold estate or terminate licence](sections/cc-0001c-consideration-for-agreement-to-surrender-leasehold-estate-or-terminate.md)
 - [Section CC 2: Non-compliance with covenant for repair](sections/cc-0002-non-compliance-with-covenant-for-repair.md)
 
@@ -304,6 +304,10 @@
 *Employment income*
 
 - [Section CE 1: Amounts derived in connection with employment](sections/ce-0001-amounts-derived-in-connection-with-employment.md)
+- [Section CE 1B: General rule: accommodation provided by employers](sections/ce-0001b-general-rule-accommodation-provided-by-employers.md)
+- [Section CE 1C: Exception: overseas accommodation](sections/ce-0001c-exception-overseas-accommodation.md)
+- [Section CE 1D: Exception: accommodation provided by Defence Force](sections/ce-0001d-exception-accommodation-provided-by-defence-force.md)
+- [Section CE 1E: Exception: accommodation provided to ministers of religion](sections/ce-0001e-exception-accommodation-provided-to-ministers-of-religion.md)
 - [Section CE 2: Value and timing of benefits under share purchase agreements](sections/ce-0002-value-and-timing-of-benefits-under-share-purchase-agreements.md)
 - [Section CE 3: Restrictions on disposal of shares under share purchase agreements](sections/ce-0003-restrictions-on-disposal-of-shares-under-share-purchase-agreements.md)
 - [Section CE 4: Adjustments to value of benefits under share purchase agreements](sections/ce-0004-adjustments-to-value-of-benefits-under-share-purchase-agreements.md)
@@ -595,9 +599,15 @@
 *Employee or contractor income*
 
 - [Section CW 16: Allowance of Governor-General and other benefits and privileges](sections/cw-0016-allowance-of-governor-general-and-other-benefits-and-privileges.md)
+- [Section CW 16B: Accommodation expenditure: out-of-town secondments and projects](sections/cw-0016b-accommodation-expenditure-out-of-town-secondments-and-projects.md)
+- [Section CW 16C: Time periods for certain accommodation expenditure](sections/cw-0016c-time-periods-for-certain-accommodation-expenditure.md)
+- [Section CW 16D: Accommodation expenditure: conferences and overnight stays](sections/cw-0016d-accommodation-expenditure-conferences-and-overnight-stays.md)
+- [Section CW 16E: Accommodation expenditure: new employees](sections/cw-0016e-accommodation-expenditure-new-employees.md)
+- [Section CW 16F: Accommodation expenditure: multiple workplaces](sections/cw-0016f-accommodation-expenditure-multiple-workplaces.md)
 - [Section CW 17: Expenditure on account, and reimbursement, of employees](sections/cw-0017-expenditure-on-account-and-reimbursement-of-employees.md)
 - [Section CW 17B: Relocation payments](sections/cw-0017b-relocation-payments.md)
 - [Section CW 17C: Payments for overtime meals and certain other allowances](sections/cw-0017c-payments-for-overtime-meals-and-certain-other-allowances.md)
+- [Section CW 17CB: Payments for certain work-related meals](sections/cw-0017cb-payments-for-certain-work-related-meals.md)
 - [Section CW 17CC: Payments for distinctive work clothing](sections/cw-0017cc-payments-for-distinctive-work-clothing.md)
 - [Section CW 18: Allowance for additional transport costs](sections/cw-0018-allowance-for-additional-transport-costs.md)
 - [Section CW 19: Amounts derived during short-term visits](sections/cw-0019-amounts-derived-during-short-term-visits.md)
@@ -921,7 +931,7 @@
 - [Section DB 7: Interest: most companies need no nexus with income](sections/db-0007-interest-most-companies-need-no-nexus-with-income.md)
 - [Section DB 8: Interest: money borrowed to acquire shares in group companies](sections/db-0008-interest-money-borrowed-to-acquire-shares-in-group-companies.md)
 - [Section DB 9: Interest incurred on money borrowed to acquire shares in qualifying companies](sections/db-0009-interest-incurred-on-money-borrowed-to-acquire-shares-in-qualifying-co.md)
-- [Section DB 10: Interest or expenditure connected to profit-related or substituting debentures](sections/db-0010-interest-or-expenditure-connected-to-profit-related-or-substituting-de.md)
+- [Section DB 10: Interest or expenditure connected to profit-related debentures](sections/db-0010-interest-or-expenditure-connected-to-profit-related-debentures.md)
 - [Section DB 10B: Interest or expenditure connected to stapled debt security](sections/db-0010b-interest-or-expenditure-connected-to-stapled-debt-security.md)
 
 *Financial arrangements adjustments*
@@ -2667,7 +2677,7 @@
 
 *New Zealand group*
 
-- [Section FE 25: New Zealand group for excess debt entity that is a company](sections/fe-0025-new-zealand-group-for-excess-debt-entity-that-is-a-company.md)
+- [Section FE 25: New Zealand group for excess debt entity that is a company or non-resident owning body](sections/fe-0025-new-zealand-group-for-excess-debt-entity-that-is-a-company-or-non-resi.md)
 - [Section FE 26: Identifying New Zealand parent](sections/fe-0026-identifying-new-zealand-parent.md)
 - [Section FE 27: Establishing companies under parent’s control](sections/fe-0027-establishing-companies-under-parents-control.md)
 - [Section FE 28: Identifying members of New Zealand group](sections/fe-0028-identifying-members-of-new-zealand-group.md)
@@ -2679,6 +2689,7 @@
 - [Section FE 31: Worldwide group for corporate excess debt entity if not excess debt outbound company](sections/fe-0031-worldwide-group-for-corporate-excess-debt-entity-if-not-excess-debt-ou.md)
 - [Section FE 31B: Worldwide group for excess debt outbound companies](sections/fe-0031b-worldwide-group-for-excess-debt-outbound-companies.md)
 - [Section FE 31C: CFCs in worldwide group for natural persons or trustees described in section FE 2(1)(g)](sections/fe-0031c-cfcs-in-worldwide-group-for-natural-persons-or-trustees-described-in-s.md)
+- [Section FE 31D: Worldwide group for entity with New Zealand parent depending on non-resident owning body](sections/fe-0031d-worldwide-group-for-entity-with-new-zealand-parent-depending-on-non-re.md)
 - [Section FE 32: Joint venture parties](sections/fe-0032-joint-venture-parties.md)
 
 *New Zealand banking group*
@@ -2905,6 +2916,8 @@
 
 > Heading: added, on 1 April 2008, by section 17(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
+> Heading: inserted, on 1 April 2015, by section 120 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
 
 *Arrangements involving dividend stripping*
 
@@ -3030,6 +3043,10 @@
 *Arrangements involving partners*
 
 - [Section GB 50: Arrangements involving partners](sections/gb-0050-arrangements-involving-partners.md)
+
+*Arrangements involving interest apportionment rules*
+
+- [Section GB 51: Proportionality between amount of debt and ownership interests](sections/gb-0051-proportionality-between-amount-of-debt-and-ownership-interests.md)
 
 #### Subpart GC: Market value substituted
 

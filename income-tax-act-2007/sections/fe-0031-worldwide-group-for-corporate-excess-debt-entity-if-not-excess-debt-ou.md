@@ -64,7 +64,7 @@
 
 - **(5)** In subsection (3), ownership interests are determined under sections FE 38 to FE 41.
 
-*Defined in this Act: associated person, company, excess debt entity, excess debt outbound company, generally accepted accounting practice, income year, New Zealand, non-resident, ultimate parent*
+*Defined in this Act: associated person, company, excess debt entity, excess debt outbound company, generally accepted accounting practice, income year, New Zealand, non-resident, ownership interest, ultimate parent*
 
 ## History
 
@@ -72,3 +72,4 @@
 - Section FE 31(1): amended (with effect on 30 June 2009), on 6 October 2009, by section 224(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 31(1)(a): substituted (with effect on 30 June 2009), on 6 October 2009, by section 224(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 31 list of defined terms *excess debt outbound company*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 224(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 31 list of defined terms *ownership interest*: inserted, on 1 April 2015, by section 116(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

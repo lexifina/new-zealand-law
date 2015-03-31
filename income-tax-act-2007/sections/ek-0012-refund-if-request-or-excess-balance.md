@@ -38,7 +38,7 @@
 
   - **(b)** **tax rate** is the highest rate of income tax on taxable income that—
 
-    - **(i)** is set out in schedule 1 ( Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits); and
+    - **(i)** is set out in schedule 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits); and
 
     - **(ii)** would apply to the person for the tax year if the person had sufficient taxable income.
 

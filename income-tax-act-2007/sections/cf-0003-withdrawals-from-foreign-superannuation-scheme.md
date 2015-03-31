@@ -183,11 +183,6 @@
 
 - **(17)** In the formula in subsection (16), *grow rate* is the amount calculated using the formula—
 
-|  |  |  |  |  | ( |  |  |  | ) |  | 1 |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  | accrued total |  |  | assessable years. |  |  |  |  |  |  |
-|  |  |  | value |  |  |  |  |  |  |  |  |  |  |  |
-
 ### Definition of other items in formulas in subsections (16) and (17)
 
 - **(18)** In the formulas in subsections (16) and (17),—

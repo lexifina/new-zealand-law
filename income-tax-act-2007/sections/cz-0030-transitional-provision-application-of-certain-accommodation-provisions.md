@@ -28,7 +28,7 @@
 
   - **(b)** applying for the person's income year that includes 1 January 2011 or 1 April 2011, as applicable, and for all later income years.
 
-*Defined in this Act: accommodation, employee, employer, tax*
+*Defined in this Act: accommodation, distant workplace, employee, employer, out-of-town secondment, period of continuous work, project of limited duration, tax*
 
 ## History
 

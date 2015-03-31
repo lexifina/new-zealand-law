@@ -2,7 +2,7 @@
 
 *Made under ss EC 15, YA 1*
 
-| *Column 1* *Types of livestock* | *Column 2* *Classes of livestock* |
+| *Column 1**Types of livestock* | *Column 2**Classes of livestock* |
 | --- | --- |
 | Beef cattle | *Beef breeds and beef crosses*Rising 1 year heifersRising 2 year heifersMixed-age cowsRising 1 year steers and bullsRising 2 year steers and bullsRising 3 year and older steers and bullsBreeding bulls |
 | Dairy cattle | *Friesian and related breeds, Jersey, and other dairy breeds*Rising 1 year heifersRising 2 year heifersMixed-age cowsRising 1 year steers and bullsRising 2 year steers and bullsRising 3 year and older steers and bullsBreeding bulls |

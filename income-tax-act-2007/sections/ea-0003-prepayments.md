@@ -60,7 +60,7 @@
 
 ### Allowances reimbursing employees
 
-- **(7)** In the case of expenditure subject to sections CW 17, CW 17B, CW 17C, and CW 18 (which relate to expenditure, reimbursement, and allowances of employees), this section applies on the basis that the relevant services were performed in the income year in which the employee’s expenditure is expected to occur.
+- **(7)** In the case of expenditure subject to sections CW 16B to CW 16F, CW 17, CW 17B, CW 17C, CW 17CB, CW 17CC, and CW 18 (which relate to expenditure, reimbursement, and allowances of employees), this section applies on the basis that the relevant services were performed in the income year in which the employee’s expenditure is expected to occur.
 
 ### Commissioner’s discretionary relief
 
@@ -72,6 +72,7 @@
 
 - Section EA 3(2)(db): inserted (with effect on 1 April 2013), on 17 July 2013, by section 38(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EA 3(2)(gb): inserted, on 1 April 2014, by section 46 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EA 3(7): amended, on 1 April 2015, by section 64 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EA 3(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 111 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EA 3 list of defined terms *land*: inserted (with effect on 1 April 2013), on 17 July 2013, by section 38(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EA 3 list of defined terms *leasehold estate*: inserted (with effect on 1 April 2013), on 17 July 2013, by section 38(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

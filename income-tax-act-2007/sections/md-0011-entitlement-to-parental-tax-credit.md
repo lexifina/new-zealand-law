@@ -8,7 +8,7 @@
 
   - **(b)** neither the person nor their spouse, civil union partner, or de facto partner receives—
 
-    - **(i)** a social assistance payment or has a suspended entitlement to an income-tested benefit at any time during the first 56 days after the date of the dependent child’s birth (the **parental entitlement period**); or
+    - **(i)** a social assistance payment or has a suspended entitlement to an income-tested benefit at any time during the first 70 days after the date of the dependent child’s birth (the **parental entitlement period**); or
 
     - **(ii)** a parental leave payment under Part 7A of the Parental Leave and Employment Protection Act 1987 at any time for the child.
 
@@ -42,10 +42,16 @@
 
   - **(a)** as a tax credit in an end-of-year assessment; or
 
-  - **(b)** in the 56 days after the date on which an application is made if—
+  - **(b)** in the 70 days after the date on which an application is made if—
 
     - **(i)** the person applies to receive the parental tax credit by instalment under section MF 1 (Application for payment of tax credit by instalment); and
 
-    - **(ii)** at any time during the period of 56 days, the person and their spouse, civil union partner, or de facto partner do not receive a social assistance payment and do not have a suspended entitlement to an income-tested benefit.
+    - **(ii)** at any time during the period of 70 days, the person and their spouse, civil union partner, or de facto partner do not receive a social assistance payment and do not have a suspended entitlement to an income-tested benefit.
 
 *Defined in this Act: assessment, civil union partner, de facto partner, dependent child, income-tested benefit, parental entitlement period, parental tax credit, social assistance payment, spouse, tax credit*
+
+## History
+
+- Section MD 11(1)(b)(i): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
+- Section MD 11(6)(b): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(2) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
+- Section MD 11(6)(b)(ii): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(3) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).

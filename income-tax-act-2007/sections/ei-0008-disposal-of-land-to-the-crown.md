@@ -6,7 +6,13 @@
 
 ### Timing of income
 
-- **(2)** The person may choose to allocate the income between the income year in which they derive it and any 3 later income years.
+- **(2)** The person may choose to—
+
+  - **(a)** divide the income into 4 equal portions; and
+
+  - **(b)** allocate a portion to the income year in which they derive the amount; and
+
+  - **(c)** similarly allocate a portion to each of the next 3 income years.
 
 ### Timing of deduction
 
@@ -33,4 +39,18 @@
 
   - **(b)** the cancellation does not affect income or a deduction that has been allocated to an earlier income year.
 
+### Transitional provision: 2015–16 and later income years
+
+- **(6)** Despite subsection (2), when a person has derived an amount of income to which this section applies before the 2015–16 income year, and all or part of that amount remains unallocated at the start of that income year, the person must—
+
+  - **(a)** if the period of 3 income years after the income year of derivation has expired before the start of the 2015–16 income year, allocate the remaining amount to the 2015–16 income year; or
+
+  - **(b)** if the period of 3 income years after the income year of derivation has not expired before the start of the 2015–16 income year, divide the remaining amount into equal portions based on the number of income years left in the period, and allocate a portion to each of those income years falling after the end of the 2014–15 income year.
+
 *Defined in this Act: amount, Commissioner, deduction, income, income tax liability, income year, tax year, year*
+
+## History
+
+- Section EI 8(2): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 72(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EI 8(6) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 72(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EI 8(6): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 72(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

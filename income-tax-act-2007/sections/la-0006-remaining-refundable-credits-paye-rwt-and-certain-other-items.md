@@ -18,7 +18,7 @@
 
   - **(e)** subpart LO (Tax credits for Maori authority credits):
 
-  - **(f)** section LS 1 (Tax credits for multi-rate PIEs):
+  - **(f)** section LS 1(Tax credits for multi-rate PIEs):
 
   - **(g)** section LS 2 (Tax credits for investors in multi-rate PIEs), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
 

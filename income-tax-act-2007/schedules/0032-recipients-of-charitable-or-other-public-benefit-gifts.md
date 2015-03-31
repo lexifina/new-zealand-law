@@ -50,6 +50,8 @@ DIPS’N Charitable Trust (International)
 
 Educational Aid for International Development Trust Board
 
+Every Home Global Concern Incorporated
+
 Four Sherpa Trust
 
 Fund for Timor
@@ -93,6 +95,8 @@ Medicine Mondiale
 Mission Without Borders (NZ), Humanitarian Aid Account
 
 Mobility Equipment for the Needs of Disabled Trust
+
+Namibian Educational Trust
 
 Nelson Mandela Trust (New Zealand)
 
@@ -234,6 +238,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Education Aid for International Development Trust Board*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Schedule 32 *Every Home Global Concern Incorporated*: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 149(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
 > Schedule 32 *Fund for Timor*: inserted, (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 105(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 > Schedule 32 *Global Hope*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -259,6 +265,8 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *Marama Global – Education*: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 129(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 > Schedule 32 *Marama Global – Health*: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 129(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+> Schedule 32 *Namibian Educational Trust*: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 149(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 > Schedule 32 *New Zealand Disaster Assistance Response Team Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 

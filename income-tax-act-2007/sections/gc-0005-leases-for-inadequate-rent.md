@@ -50,7 +50,7 @@
 
   **lease** means a tenancy of any duration, including a sublease or bailment
 
-  **related company** means a company that is associated with—
+  **related company**means a company that is associated with—
 
   - **(a)** in the case of a single lessor, the lessor, 1 or more relatives of the lessor, or a combination of them:
 

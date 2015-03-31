@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person (the **payer**) incurs an amount of expenditure as consideration for the agreement by another person (the **payee**) to the grant, renewal, extension, or transfer of a right (the **land right**) that is a leasehold estate, or a licence to use land; and
+  - **(a)** a person (the **payer**) incurs an amount of expenditure as consideration for the agreement by another person (the **payee**) to the grant, renewal, extension, or transfer of a right (the **land right**) that is a leasehold estate not including a perpetual right of renewal, or is a licence to use land; and
 
   - **(b)** the payer is the person who owns—
 
@@ -28,3 +28,4 @@
 ## History
 
 - Section DB 20B: inserted (with effect on 1 April 2013 and applying to an amount that is incurred on or after that date in relation to a lease or licence entered, renewed, extended, or transferred on or after that date), on 17 July 2013, by section 27(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DB 20B(1)(a): amended, on 1 April 2015 (applying to an amount incurred on or after that date), by section 44(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

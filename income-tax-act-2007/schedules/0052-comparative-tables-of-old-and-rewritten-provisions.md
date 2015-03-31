@@ -1883,7 +1883,7 @@ Notes
 | KD 2AAA(2) |  | MD 10 |
 | KD 2AAAB |  | MZ 1(2) |
 | KD 2AB |  | MD 11 |
-| KD 3(1) qualifying person |  | MC 3–MC 6 |
+| KD 3(1)qualifying person |  | MC 3–MC 6 |
 | KD 3(1) employment |  | ME 2(1), (2) |
 | KD 3(2) |  | LB 4 |
 | KD 3(2)–(5) |  | ME 1 |
@@ -5097,7 +5097,7 @@ Notes
 | MC 3 |  | KD 2AA(4), KD 3(1), OB 1 qualifying person (a)(i) |
 | MC 4 |  | KD 2AA(4), KD 3(1), OB 1 qualifying person (a)(ii) |
 | MC 5 |  | KD 3(1), OB 1 qualifying person (a)(iii) |
-| MC 6 |  | KD 3(1) qualifying person |
+| MC 6 |  | KD 3(1)qualifying person |
 | MC 7 |  | KD 3A(2)–(4) |
 | MC 8 |  | OB 1 eligible period |
 | MC 9 |  | KD 2AA(7)–(10), KD 3A(5)–(9) |

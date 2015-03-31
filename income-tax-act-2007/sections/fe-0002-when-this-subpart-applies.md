@@ -18,7 +18,27 @@
 
     - **(ii)** control of the company by any other means:
 
-  - **(d)** the trustee of a non-complying trust settled by a non-resident if the value of the settlements made by them, including the value of all settlements made by a person associated with them, are 50% or more of the value of the settlements made on the trust:
+  - **(cb)** a company that is resident in New Zealand if the company has members who make up a non-resident owning body for the company—
+
+    - **(i)** holding total ownership interests in the company of 50% or more, determined as if the members in the non-resident owning body were associated persons:
+
+    - **(ii)** having control of the company by any other means:
+
+  - **(cc)** a company that is resident in New Zealand if a trustee who meets the requirements of paragraph (d) or (db)—
+
+    - **(i)** holds total ownership interests in the company of 50% or more:
+
+    - **(ii)** has control of the company by any other means:
+
+  - **(d)** the trustee of a trust if 50% or more of the value of settlements made on the trust is from settlements made by—
+
+    - **(i)** a non-resident or an associated person of a non-resident:
+
+    - **(ii)** a person who is described in paragraphs (a) to (cc) or would be described by this paragraph or paragraph (db) if settlements made by the trustee and powers of appointment or removal held by the trustee were ignored:
+
+    - **(iii)** a group of persons who act in concert, each of whom is described in paragraphs (a) to (cc) or would be described by this paragraph or paragraph (db) if settlements made by the trustee and powers of appointment or removal held by the trustee were ignored:
+
+  - **(db)** the trustee of a trust if a person described in paragraphs (a) to (cc), or would be described by this paragraph or paragraph (d) if settlements made by the trustee and powers of appointment or removal held by the trustee were ignored, has the power to appoint or remove a trustee of the trust other than for the purpose of protecting a security interest:
 
   - **(e)** a company that is resident in New Zealand and has—
 
@@ -56,22 +76,30 @@
 
 ### Associated persons
 
-- **(4)** For the purposes of subsection (1)(b)(ii), a non-resident who does not have a direct or an indirect ownership interest in a company and a relative resident in New Zealand are not associated persons in relation to the company.
+- **(4)** A resident of New Zealand and a relative who is a non-resident are not associated persons—
+
+  - **(a)** in relation to a company for the purposes of subsection (1)(b)(ii), if the non-resident does not have a direct or indirect ownership interest in the company:
+
+  - **(b)** in relation to a trust for the purposes of subsection (1)(d)(i), if the non-resident has not made a settlement on the trust.
 
 ### New Zealand banking group of Crown-owned registered bank
 
 - **(5)** If the members of the New Zealand banking group of a registered bank are given by section FE 36B, the interests held by a member of the group for the purposes of subsection (1)(e) and (f) do not include interests held by an associated person who is not a member of the group.
 
-*Defined in this Act: associated person, attributable FIF income method, CFC, company, FIF, income interest, income year, interest, New Zealand, New Zealand banking group, non-complying trust, non-resident, non-resident company, relative, resident in New Zealand, settlement, trustee*
+*Defined in this Act: associated person, attributable FIF income method, CFC, company, FIF, income interest, income year, interest, New Zealand, New Zealand banking group, non-complying trust, non-resident, non-resident company, non-resident owning body, ownership interest, relative, resident in New Zealand, settlement, trustee*
 
 ## History
 
-- Section FE 2(1)(d): amended (with effect on 30 June 2009), on 6 October 2009, by section 207(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 2(1)(cb): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 2(1)(cc): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 2(1)(d): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 2(1)(db): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 2(1)(e): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2(1)(f): added (with effect on 30 June 2009), on 6 October 2009, by section 207(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 2(1)(g): added (with effect on 30 June 2009), on 6 October 2009, by section 207(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 2(1)(g)(ib): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2(1)(g)(ic): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 2(4): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 2(5) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2(5): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 51(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -80,3 +108,5 @@
 - Section FE 2 list of defined terms *FIF*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 51(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2 list of defined terms *income interest*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 207(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 2 list of defined terms *New Zealand banking group*: inserted (with effect on 1 July 2009), on 7 May 2012, by section 51(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 2 list of defined terms *non-resident owning body*: inserted, on 1 April 2015, by section 106(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 2 list of defined terms *ownership interest*: inserted, on 1 April 2015, by section 106(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

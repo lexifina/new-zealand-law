@@ -12,8 +12,9 @@
 
 - **(2)** Group 1 and group 2 combine into 1 New Zealand group.
 
-*Defined in this Act: excess debt outbound company, New Zealand*
+*Defined in this Act: excess debt outbound company, New Zealand, ownership interest*
 
 ## History
 
 - Section FE 29: substituted (with effect on 30 June 2009), on 6 October 2009, by section 222(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 29 list of defined terms *ownership interest*: inserted, on 1 April 2015, by section 116(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

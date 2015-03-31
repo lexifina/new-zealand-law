@@ -26,7 +26,7 @@
 
   - **(d)** **credit abatement** is the total amount, for the entitlement period, of—
 
-    - **(i)** a family credit abatement calculated using the formula in section MD 13(2); and
+    - **(i)** a family credit abatement calculated using the formula in section MD 13(2), and modified as necessary by section MD 2(3) and (4); and
 
     - **(ii)** a parental tax credit abatement calculated using the formula in section MD 16(2).
 
@@ -48,7 +48,7 @@
 - Section MD 1(3)(b)(i): amended, on 1 April 2008, by section 466(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 1(3)(b)(ii): amended, on 1 April 2008, by section 466(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 1(3)(d): substituted, on 1 April 2008, by section 466(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 1(3)(d)(i): replaced, on 1 April 2014, by section 114 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 1(3)(d)(i): replaced, on 1 April 2015 (applying for dependent children born on or after that date), by section 4(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 1 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 466(7)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 1 list of defined terms *family support*: repealed, on 1 April 2008, by section 466(7)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 1 list of defined terms *family tax credit*: inserted, on 1 April 2008, by section 466(7)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

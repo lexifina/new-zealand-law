@@ -12,4 +12,8 @@
 
 - **(3)** If the person’s direct ownership interest in company A is equal to or more than 50%, they are treated as holding an indirect ownership interest in company B that is equal to company A’s ownership interest in company B.
 
-*Defined in this Act: company*
+*Defined in this Act: company, ownership interest*
+
+## History
+
+- Section FE 40 list of defined terms *ownership interest*: inserted, on 1 April 2015, by section 116(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

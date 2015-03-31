@@ -21,12 +21,16 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40): sections 11–14
 
+Income Tax (Minimum Family Tax Credit) Order 2014 (LI 2014/350): clause 3
+
 Veterans' Support Act 2014 (2014 No 56): section 278
 
 Te Urewera Act 2014 (2014 No 51): section 40(6)
 
 Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39):
 Part 2
+
+Taxation (Parental Tax Credit) Act 2014
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4):
 Part 2
@@ -40,8 +44,6 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): se
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): section 66
 
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): section 123
-
-Income Tax (Minimum Family Tax Credit) Order 2013 (SR 2013/438): clause 3
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 

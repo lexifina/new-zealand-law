@@ -22,7 +22,7 @@
 
 - **(3)** For the purposes of this section, ownership interests are determined under sections FE 38 to FE 41.
 
-*Defined in this Act: attributable FIF income method, CFC, excess debt outbound company, FIF, income interest, New Zealand, non-resident*
+*Defined in this Act: attributable FIF income method, CFC, excess debt outbound company, FIF, income interest, New Zealand, non-resident, ownership interest*
 
 ## History
 
@@ -30,3 +30,4 @@
 - Section FE 31C(1)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 63(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 31C list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 63(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 31C list of defined terms *FIF*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 63(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 31C list of defined terms *ownership interest*: inserted, on 1 April 2015, by section 116(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

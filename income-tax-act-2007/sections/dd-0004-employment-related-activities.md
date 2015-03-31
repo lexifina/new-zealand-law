@@ -20,7 +20,7 @@
 
 - **(3)** The limitation rule does not apply to a deduction for expenditure on—
 
-  - **(a)** an amount that is exempt income of an employee under sections CW 17B and CW 17C (which relate to relocation expenses, expenditure on overtime meals, and sustenance allowances):
+  - **(a)** an amount that is exempt income of an employee under sections CW 17B, CW 17C, and CW 17CB (which relate to relocation expenses and expenditure on meals):
 
   - **(b)** a light meal consumed as part of the employee’s employment duties in an area of the person’s business premises that at the time is reserved for senior employees and their guests to use and is not open to all the person’s employees working in the premises.
 
@@ -30,4 +30,5 @@
 
 - Section DD 4(3) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 84(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DD 4(3)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 84(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DD 4(3)(a): amended, on 1 April 2015, by section 51 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DD 4 list of defined terms *amount*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 84(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

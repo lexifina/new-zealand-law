@@ -10,4 +10,8 @@ For the purposes of this subpart, a person’s ownership interest in a company i
 
 - **(d)** any indirect ownership interests held in the company by an associated person.
 
-*Defined in this Act: associated person, company*
+*Defined in this Act: associated person, company, ownership interest*
+
+## History
+
+- Section FE 38 list of defined terms *ownership interest*: inserted, on 1 April 2015, by section 116(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

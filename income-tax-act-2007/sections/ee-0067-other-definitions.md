@@ -24,7 +24,7 @@ In this Act,—
 
 **legal life,**—
 
-- **(a)** for an item to which paragraphs (b) and (c) do not apply, means the number of years, months, and days for which an owner’s interest in an item of intangible property exists under the contract or statute that creates the owner’s interest, assuming that the owner exercises any rights of renewal or extension that are either essentially unconditional or conditional on the payment of predetermined fees:
+- **(a)** for an item to which paragraphs (b) to (d) do not apply, means the number of years, months, and days for which an owner’s interest in an item of intangible property exists under the contract or statute that creates the owner’s interest, assuming that the owner exercises any rights of renewal or extension that are either essentially unconditional or conditional on the payment of predetermined fees:
 
 - **(b)** for an item that is a patent application or a patent, means the legal life under paragraph (a) that a patent would have if granted when a patent application is first lodged:
 
@@ -32,7 +32,13 @@ In this Act,—
 
   - **(i)** the legal life that the rights would have under paragraph (a); and
 
-  - **(ii)** the number of whole calendar months during which the person owns the plant variety rights application in relation to which the rights are granted
+  - **(ii)** the number of whole calendar months during which the person owns the plant variety rights application in relation to which the rights are granted:
+
+- **(d)** for a person and a right (a *land right*) that is a leasehold estate, or a licence to use land, means the number of years, months, and days for which the person or an associated person has an owner's interest in the land right, or in a consecutive or successive land right, under the contract or statute that creates the owner's interest, determined—
+
+  - **(i)** when the person acquires the owner's interest; and
+
+  - **(ii)** assuming that the person or associated person exercises rights of renewal, extension, or further grant that are either essentially unconditional or conditional on the payment of predetermined fees
 
 **petroleum-related depreciable property** means depreciable property that is—
 
@@ -60,6 +66,9 @@ In this Act,—
 
 ## History
 
-- Section EE 67 definition *special excluded depreciable property*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 83(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 67 *legal life* paragraph (a): amended, on 1 April 2015, by section 68(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EE 67 *legal life* paragraph (c)(ii): amended, on 1 April 2015, by section 68(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EE 67 *legal life* paragraph (d): inserted, on 1 April 2015, by section 68(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EE 67 *special excluded depreciable property*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 83(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 67 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 67 list of defined terms *special excluded depreciable property*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 83(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

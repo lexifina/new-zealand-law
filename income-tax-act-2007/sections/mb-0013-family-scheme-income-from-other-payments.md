@@ -24,6 +24,20 @@
 
     - **(ii)** not assessable income of the person disposing of the property:
 
+  - **(bb)** a repayment of a loan or of a mistaken or misdirected payment:
+
+  - **(bc)** a refund of a payment, including a refund of overpaid tax, student loan payments, or child support payments:
+
+  - **(bd)** a payment, other than a payment by a trustee, from the person's ownership of an investment activity or business, and the payment—
+
+    - **(i)** is received on capital account; and
+
+    - **(ii)** is not a loan:
+
+  - **(be)** a payment from a deceased's estate:
+
+  - **(bf)** money won from *gambling* or from a *New Zealand lottery*, as those terms are used in the Gambling Act 2003:
+
   - **(c)** a payment on behalf of the person by a local authority or public authority:
 
   - **(d)** a forgiveness of debt by a public authority:
@@ -66,13 +80,19 @@
 
 - **(3)** If, in the absence of this subsection, the total value of payments that would be included under subsection (1) in the family scheme income for the year of the person and the person's spouse, civil union partner, or de facto partner is less than or equal to $5,000, then the payments paid or provided to the person are not included in the person's family scheme income for the income year.
 
-*Defined in this Act: assessable income, dispose, exempt income, family scheme income, income, income year, insurance contract, land, loan, local authority, pay, public authority*
+*Defined in this Act: assessable income, dispose, exempt income, family scheme income, income, income year, insurance contract, land, loan, local authority, pay, public authority, trustee*
 
 ## History
 
 - Section MB 13: added, on 1 April 2011, by section 112 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MB 13(2)(bb): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 137(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section MB 13(2)(bc): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 137(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section MB 13(2)(bd): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 137(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section MB 13(2)(be): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 137(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section MB 13(2)(bf): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 137(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section MB 13(2)(g): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section MB 13(2)(kb): inserted (with effect on 1 April 2011), on 2 November 2012, by section 123 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MB 13(2)(m): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
 - Section MB 13(2)(q): amended (with effect on 1 April 2011), on 24 May 2011, by section 7 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 - Section MB 13(2)(r): added (with effect on 1 April 2011), on 24 May 2011, by section 7 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+- Section MB 13 list of defined terms *trustee*: inserted, on 1 April 2015, by section 137(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

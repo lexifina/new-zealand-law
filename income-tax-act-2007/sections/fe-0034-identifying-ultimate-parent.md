@@ -20,4 +20,8 @@
 
 - **(4)** For the purposes of this section, ownership interests are determined under sections FE 38 to FE 41.
 
-*Defined in this Act: company, fixed establishment, New Zealand, registered bank, ultimate parent*
+*Defined in this Act: company, fixed establishment, New Zealand, ownership interest, registered bank, ultimate parent*
+
+## History
+
+- Section FE 34 list of defined terms *ownership interest*: inserted, on 1 April 2015, by section 116(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

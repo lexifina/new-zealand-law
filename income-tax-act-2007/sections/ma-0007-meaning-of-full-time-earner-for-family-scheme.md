@@ -27,7 +27,7 @@
 
   - **(a)** personal injury by accident for which an accident compensation earnings-related payment has been, is being, or will be paid:
 
-  - **(b)** a service-related (as defined in section 7 of the Veterans’ Support Act 2014) injury, illness, condition, or whole-person impairment for which a payment has been, is being, or will be paid, under the Veterans’ Support Act 2014, and the payment is––
+  - **(b)** a service-related (as defined in section 7 of the Veterans’ Support Act 2014) injury, illness, condition, or whole-person impairment for which a payment has been, is being, or will be paid, under the Veterans’ Support Act 2014, and the payment is—
 
     - **(i)** weekly income compensation paid under Part 3, subpart 4 of that Act:
 
