@@ -1,6 +1,6 @@
 # Section 63: Conjugal status for benefit purposes
 
-For the purposes of determining any application for any benefit, or of reviewing any benefit already granted, or of determining the rate of any benefit, or of the granting of any payment of a funeral grant under section 61DB or of any welfare programme approved by the Minister under section 124(1)(d), or of assessing the financial means of any person under section 69FA or Part 4 (and with every determination under this section also applying for every debt-recovery or offence provision in or under this Act), but subject to section 151, the chief executive may in the chief executive's discretion—
+For the purposes of determining any application for any benefit, or of reviewing any benefit already granted, or of determining the rate of any benefit, or of the granting of any payment of a funeral grant under section 61DB or of any welfare programme approved by the Minister under section 124(1)(d), or of assessing the financial means of any person under section 69FAor Part 4 (and with every determination under this section also applying for every debt-recovery or offence provision in or under this Act), but subject to section 151, the chief executive may in the chief executive's discretion—
 
 - **(a)** regard as single any applicant or beneficiary who is married or in a civil union but is living apart from his or her spouse or partner:
 

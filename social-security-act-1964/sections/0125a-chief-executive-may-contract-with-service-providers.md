@@ -1,6 +1,6 @@
 # Section 125A: Chief executive may contract with service providers
 
-- **(1)** The chief executive may from time to time, on behalf of the Crown, enter into a contract with any person, body, or organisation (a *contracted service provider*) for the provision by the contracted service provider of services—
+- **(1)** The chief executive may from time to time, on behalf of the Crown, enter into a contract with any person, body, or organisation (a **contracted service provider**) for the provision by the contracted service provider of services—
 
   - **(a)** that, in relation to young persons, are—
 

@@ -10,7 +10,7 @@
 
   - **(d)** for any other reason—
 
-  to the person from whom that money may be recovered as a debt due to the Crown (in this section and in sections 86C to 86I referred to as the *debtor*).
+  to the person from whom that money may be recovered as a debt due to the Crown (in this section and in sections 86C to 86I referred to as the **debtor**).
 
 - **(1A)** For the avoidance of doubt, it is declared that a deduction notice may be issued under subsection (1), despite the fact that the debt to the Crown under this Act may not be recovered by civil action in a court of law because of the Limitation Act 2010.
 

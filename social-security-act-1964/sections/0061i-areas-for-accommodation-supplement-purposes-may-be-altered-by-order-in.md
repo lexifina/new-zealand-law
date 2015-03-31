@@ -12,7 +12,7 @@
 
 - **(2)** The provisions of section 61H(2) to (6) shall apply, with any necessary modifications, to any Order in Council made under subsection (1) as if that order had been made under section 61H(1).
 
-- **(3)** In this section *Area 1*, *Area 2*, *Area 3*, and *Area 4* refer to the terms defined in clause 1 of Part 1 of Schedule 18.
+- **(3)** In this section **Area 1**, **Area 2**, **Area 3**, and **Area 4** refer to the terms defined in clause 1 of Part 1 of Schedule 18.
 
 ## History
 

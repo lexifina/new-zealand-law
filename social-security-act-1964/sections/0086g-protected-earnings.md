@@ -2,7 +2,7 @@
 
 - **(1)** Notwithstanding anything in sections 86A to 86F and 86H and 86I, where a deduction notice is issued to an employer of a debtor, the employer shall not, in making deductions under the deduction notice, reduce the amount paid to the debtor by way of salary or wages in respect of any week to an amount that is less than 60% of the amount calculated as being the debtor's net ordinary weekly pay for a week.
 
-- **(2)** For the purposes of this section, the debtor's *ordinary weekly pay for a week* is the balance left after deducting from the debtor's ordinary weekly pay (as defined in section 8 of the Holidays Act 2003) the amount of tax required to be withheld or deducted in accordance with the PAYE rules of the Income Tax Act 2007 if that ordinary weekly pay were the only salary or wages paid to the debtor by the employer in respect of a week.
+- **(2)** For the purposes of this section, the debtor's **ordinary weekly pay for a week** is the balance left after deducting from the debtor's ordinary weekly pay (as defined in section 8 of the Holidays Act 2003) the amount of tax required to be withheld or deducted in accordance with the PAYE rules of the Income Tax Act 2007 if that ordinary weekly pay were the only salary or wages paid to the debtor by the employer in respect of a week.
 
 ## History
 

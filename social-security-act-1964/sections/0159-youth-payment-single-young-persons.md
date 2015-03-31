@@ -6,7 +6,7 @@
 
   - **(b)** the chief executive is satisfied that the young person is in exceptional circumstances.
 
-- **(2)** For the purposes of subsection (1), a young person is in *exceptional circumstances* if—
+- **(2)** For the purposes of subsection (1), a young person is in **exceptional circumstances** if—
 
   - **(a)** each of his or her parents (and guardians (if any)) is unable to support him or her financially; or
 
