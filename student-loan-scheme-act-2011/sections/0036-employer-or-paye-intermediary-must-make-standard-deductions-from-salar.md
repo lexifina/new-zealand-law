@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 36(1)(c): amended (with effect on 1 April 2012), on 12 April 2012, by section 11 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 36(1)﻿(c): amended (with effect on 1 April 2012), on 12 April 2012, by section 11 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

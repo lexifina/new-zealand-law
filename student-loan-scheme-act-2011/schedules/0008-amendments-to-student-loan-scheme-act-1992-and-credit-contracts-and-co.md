@@ -110,7 +110,7 @@ Each disclosure of information in accordance with section 63E must contain as mu
 
   - **(b)** by an electronic means (except a fax), if the person making the disclosure complies with the Electronic Transactions Act 2002, including by email or the Internet (if the borrower for whom the disclosure is intended is directly alerted to it in some manner).
 
-- **(2)** Despite subsection (1)(b) of this section and section 16 of the Electronic Transactions Act 2002, the consent of a borrower is not required in order for disclosure to be made in an electronic form.
+- **(2)** Despite subsection (1)﻿(b) of this section and section 16 of the Electronic Transactions Act 2002, the consent of a borrower is not required in order for disclosure to be made in an electronic form.
 
 - **(3)** However, subsection (1) does not apply if the loan manager or the Commissioner, as applicable, cannot reasonably locate the borrower.
 
@@ -172,14 +172,10 @@ A student loan establishment fee charged by the loan manager to a borrower under
 
 Section 87(1): insert after paragraph (bb):
 
-- **(bc)** specifying further information requirements in accordance with section 63C(1)(f):
-
-.
+- **(bc)** specifying further information requirements in accordance with section 63C(1)﻿(f):
 
 ### Credit Contracts and Consumer Finance Act 2003 (2003 No 52)
 
 Section 15(1): insert after paragraph (c):
 
 - **(ca)** a loan contract (as defined in section 2(1) of the Student Loan Scheme Act 1992):
-
-.

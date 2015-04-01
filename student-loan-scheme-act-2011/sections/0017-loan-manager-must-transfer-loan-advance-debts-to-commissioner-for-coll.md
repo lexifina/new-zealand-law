@@ -14,4 +14,4 @@
 
   - **(c)** the method by which transfers and notification must occur.
 
-- **(3)** Subsection (2)(b) and (c) apply despite section 211.
+- **(3)** Subsection (2)﻿(b) and (c) apply despite section 211.

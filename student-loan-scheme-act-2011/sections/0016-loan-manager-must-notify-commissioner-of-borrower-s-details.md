@@ -36,4 +36,4 @@
 
   - **(c)** the method by which that notification must be supplied.
 
-- **(4)** Subsection (3)(b) and (c) apply despite section 211.
+- **(4)** Subsection (3)﻿(b) and (c) apply despite section 211.

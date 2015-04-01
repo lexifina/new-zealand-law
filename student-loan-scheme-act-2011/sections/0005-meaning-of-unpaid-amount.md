@@ -34,7 +34,7 @@
 
     - **(i)** the last day of the tax year; or
 
-    - **(ii)** if the Commissioner has determined the instalments that must be paid under section 112(3), 115(1)(d), or 115A, the final date determined by the Commissioner; and
+    - **(ii)** if the Commissioner has determined the instalments that must be paid under section 112(3), 115(1)﻿(d), or 115A, the final date determined by the Commissioner; and
 
   - **(c)** in all other cases, has its ordinary meaning
 
@@ -54,13 +54,13 @@
 
 ## History
 
-- Section 5(1)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 7(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 5(1)(e): amended, on 1 April 2013, by section 55(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 5(1)(f): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 55(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 5(1)(g): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 55(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 5(1)(h): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 55(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 5(1)(i): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 55(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 5(2) *due date* paragraph (b)(ii): replaced, on 30 March 2013, by section 7(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 5(2) *interim payment default* paragraph (a)(i): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 7(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 5(2) *interim payment default* paragraph (a)(ii): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 7(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(1)﻿(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 7(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(1)﻿(e): amended, on 1 April 2013, by section 55(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(1)﻿(f): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 55(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(1)﻿(g): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 55(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(1)﻿(h): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 55(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(1)﻿(i): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 55(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(2) *due date* paragraph (b)﻿(ii): replaced, on 30 March 2013, by section 7(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(2) *interim payment default* paragraph (a)﻿(i): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 7(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(2) *interim payment default* paragraph (a)﻿(ii): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 7(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(2) *overseas-based instalment default*: replaced, on 30 March 2013, by section 7(4) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

@@ -2,7 +2,7 @@
 
 A borrower may apply to the Commissioner for an extension of time for the making of a declaration of adjusted net income in accordance with section 37(3) to (5) of the Tax Administration Act 1994, and those subsections apply, as far as applicable and with all necessary modifications, as if—
 
-- **(a)** the reference to the due date required under this section were a reference to the due date required under section 74(2)(b)(i) of the Student Loan Scheme Act 2011; and
+- **(a)** the reference to the due date required under this section were a reference to the due date required under section 74(2)﻿(b)﻿(i) of the Student Loan Scheme Act 2011; and
 
 - **(b)** every reference to a taxpayer were a reference to a borrower; and
 

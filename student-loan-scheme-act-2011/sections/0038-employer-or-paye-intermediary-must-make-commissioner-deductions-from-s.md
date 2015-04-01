@@ -14,10 +14,10 @@
 
     - **(i)** the Commissioner notifies the employer or PAYE intermediary otherwise; or
 
-    - **(ii)** the deductions equal the amount specified in the additional deduction rate notice in accordance with section 49(2)(b).
+    - **(ii)** the deductions equal the amount specified in the additional deduction rate notice in accordance with section 49(2)﻿(b).
 
 - **(4)** Nothing in this section limits section 36, 37, or 39.
 
 ## History
 
-- Section 38(3)(b): amended (with effect on 1 April 2012), on 12 April 2012, by section 13 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 38(3)﻿(b): amended (with effect on 1 April 2012), on 12 April 2012, by section 13 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

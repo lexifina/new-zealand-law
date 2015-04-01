@@ -1,6 +1,6 @@
 # Clause 4: Conditions to unplanned personal absence application
 
-A borrower who makes an application under section 25(1)(d) must—
+A borrower who makes an application under section 25(1)﻿(d) must—
 
 - **(a)** have been a New Zealand resident for the period to which the application applies; and
 

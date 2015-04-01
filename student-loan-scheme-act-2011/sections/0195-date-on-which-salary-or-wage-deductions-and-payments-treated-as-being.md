@@ -28,4 +28,4 @@
 
 - Section 195(3): amended (with effect on 1 April 2012), on 12 April 2012, by section 49(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 195(3A): inserted (with effect on 1 April 2012), on 12 April 2012, by section 49(2) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 195(4)(b): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 44 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 195(4)﻿(b): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 44 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

@@ -12,7 +12,7 @@
 
   - **(b)** must make a deduction from the income-tested benefit of an amount determined by the Commissioner in consultation with the chief executive.
 
-- **(2A)** If the amount of the deduction determined under subsection (2)(b) is zero, then sections 34 and 35 do not apply.
+- **(2A)** If the amount of the deduction determined under subsection (2)﻿(b) is zero, then sections 34 and 35 do not apply.
 
 - **(3)** This section overrides sections 36(2), 38, and 39.
 

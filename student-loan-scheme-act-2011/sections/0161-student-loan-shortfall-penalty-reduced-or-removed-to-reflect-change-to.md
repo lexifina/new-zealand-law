@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 161(1)(a): amended, on 30 March 2013, by section 29 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 161(1)﻿(a): amended, on 30 March 2013, by section 29 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

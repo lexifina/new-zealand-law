@@ -160,7 +160,7 @@
 
   - **(a)** standard deductions:
 
-  - **(b)** Commissioner deductions for the purposes set out in section 49(1)(a):
+  - **(b)** Commissioner deductions for the purposes set out in section 49(1)﻿(a):
 
   - **(c)** any amount that must be paid by a borrower in accordance with a written notification under section 52:
 
@@ -256,7 +256,7 @@
 - Section 4(1) *declaration of adjusted net income*: amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *end-of-year repayment obligation*: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *interim payment*: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(4) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 4(1) *loan balance* paragraph (a)(iva): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 54(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) *loan balance* paragraph (a)﻿(iva): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 54(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *net income*: repealed (with effect on 1 April 2012), on 12 April 2012, by section 5(2) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) *net pre-taxed income*: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(5) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) *new borrower*: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 6(7) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

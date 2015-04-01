@@ -22,7 +22,7 @@
 
   - **(j)** the borrower is in 1 or more of Niue, the Cook Islands, Tokelau, or the Ross Dependency.
 
-- **(2)** Subsection (1)(b) to (j) are subject to the conditions set out in, as applicable, clauses 2 to 11 of Schedule 1.
+- **(2)** Subsection (1)﻿(b) to (j) are subject to the conditions set out in, as applicable, clauses 2 to 11 of Schedule 1.
 
 ## History
 

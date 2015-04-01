@@ -1,6 +1,6 @@
 # Clause 3: Conditions to unexpected delay application
 
-A borrower who makes an application under section 25(1)(c) must—
+A borrower who makes an application under section 25(1)﻿(c) must—
 
 - **(a)** have been a New Zealand resident for the period to which the application applies; and
 

@@ -4,9 +4,7 @@
 
 - **(2)** Loan interest must be calculated in accordance with the formula (except as provided in subsection (3))—
 
-| a = |  | (b × c) |  |
-| --- | --- | --- | --- |
-| 365 |  |  |  |
+> a = b × c ÷ 365
 
   where—
 

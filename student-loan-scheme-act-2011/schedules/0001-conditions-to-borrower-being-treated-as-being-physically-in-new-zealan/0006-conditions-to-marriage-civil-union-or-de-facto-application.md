@@ -1,6 +1,6 @@
 # Clause 6: Conditions to marriage, civil union, or de facto application
 
-- **(1)** A borrower who makes an application under section 25(1)(f) must—
+- **(1)** A borrower who makes an application under section 25(1)﻿(f) must—
 
   - **(a)** be a New Zealand resident for the period to which the application applies; and
 
@@ -14,4 +14,4 @@
 
     - **(ii)** satisfies the conditions in clause 2, 5, 7, 8, or 9.
 
-- **(2)** The Commissioner may treat a borrower whose partner satisfies the conditions in clause 2 (working as a volunteer or for token payment for a charity) as being physically in New Zealand under section 25(1)(f) for a maximum aggregate period of up to 24 months.
+- **(2)** The Commissioner may treat a borrower whose partner satisfies the conditions in clause 2 (working as a volunteer or for token payment for a charity) as being physically in New Zealand under section 25(1)﻿(f) for a maximum aggregate period of up to 24 months.

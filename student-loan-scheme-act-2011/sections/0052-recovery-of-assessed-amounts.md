@@ -10,4 +10,4 @@
 
   - **(d)** that if that amount is not paid by the specified date, then it may be subject to late payment interest (*see* section 139(1)).
 
-- **(2)** The amount specified in accordance with subsection (1)(b) must be no greater than the amount the Commissioner considers the borrower should or would have paid under this subpart for the period in question.
+- **(2)** The amount specified in accordance with subsection (1)﻿(b) must be no greater than the amount the Commissioner considers the borrower should or would have paid under this subpart for the period in question.

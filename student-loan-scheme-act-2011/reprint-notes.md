@@ -37,4 +37,4 @@ Student Loan Scheme Amendment Act 2012
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Student Loan Scheme Act 2011 (2011 No 62): section 218(2)
+Student Loan Scheme Act 2011 (2011 No 62): sections 216(3)﻿(a), 218(2)

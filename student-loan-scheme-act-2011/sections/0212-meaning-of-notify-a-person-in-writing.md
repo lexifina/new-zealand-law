@@ -12,4 +12,4 @@
 
 - **(3)** A notification in writing that is given by post is treated as having been given at the time the notification would have been delivered in the ordinary course of the post.
 
-- **(4)** Despite subsection (1)(b) of this section, section 6 of the Tax Administration Act 1994, and sections 16 and 20 of the Electronic Transactions Act 2002, the consent of a person is not required in order for information to be communicated in an electronic form.
+- **(4)** Despite subsection (1)﻿(b) of this section, section 6 of the Tax Administration Act 1994, and sections 16 and 20 of the Electronic Transactions Act 2002, the consent of a person is not required in order for information to be communicated in an electronic form.

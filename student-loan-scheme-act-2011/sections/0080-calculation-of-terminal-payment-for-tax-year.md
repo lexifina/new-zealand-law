@@ -2,7 +2,7 @@
 
 - **(1)** The amount of a borrower's terminal payment for the tax year must be calculated in accordance with the formula—
 
-> a = (b – c) – (d – c)
+> a = (b − c) − (d − c)
 
   where—
 

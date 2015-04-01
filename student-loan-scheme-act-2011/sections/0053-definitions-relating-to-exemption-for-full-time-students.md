@@ -24,7 +24,7 @@ In sections 54 to 60,—
 
 - **(a)** is undertaking a programme of study; or
 
-- **(b)** will start a programme of study in the tax year referred to in section 54(1)(a)
+- **(b)** will start a programme of study in the tax year referred to in section 54(1)﻿(a)
 
 **programme of study** means a programme of study that—
 

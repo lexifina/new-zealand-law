@@ -14,4 +14,4 @@
 
 - Section 114A: inserted (with effect on 1 April 2012), on 12 April 2012, by section 34 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 114A(2): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 73 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 114A(2)(c): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 73 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 114A(2)﻿(c): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 73 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

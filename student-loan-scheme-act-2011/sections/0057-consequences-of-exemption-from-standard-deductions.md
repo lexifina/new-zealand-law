@@ -6,7 +6,7 @@
 
   - **(b)** nothing in sections 34 to 37 or 40 applies in relation to the borrower.
 
-- **(2)** Subsection (1)(a) and (b) apply from the later of—
+- **(2)** Subsection (1)﻿(a) and (b) apply from the later of—
 
   - **(a)** the start date of the exemption period specified in the notice issued in accordance with section 56(b); and
 

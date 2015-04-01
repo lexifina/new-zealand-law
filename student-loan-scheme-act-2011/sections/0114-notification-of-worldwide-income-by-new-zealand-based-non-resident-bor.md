@@ -15,5 +15,5 @@
 ## History
 
 - Section 114(2): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 73 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 114(3)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 18 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 114(3)﻿(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 18 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 114(4): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 73 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

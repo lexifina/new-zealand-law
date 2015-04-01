@@ -28,7 +28,7 @@
 
 - **(4)** The amount referred to in item b of the formula in subclause (3) is to be calculated for each company using the following formula:
 
-> x × (y – z)
+> x × (y − z)
 
   where—
 

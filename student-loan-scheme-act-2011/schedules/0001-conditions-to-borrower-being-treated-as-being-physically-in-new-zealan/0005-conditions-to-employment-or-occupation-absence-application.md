@@ -1,6 +1,6 @@
 # Clause 5: Conditions to employment or occupation absence application
 
-A borrower who makes an application under section 25(1)(e) must—
+A borrower who makes an application under section 25(1)﻿(e) must—
 
 - **(a)** be a New Zealand resident for the period to which the application applies; and
 

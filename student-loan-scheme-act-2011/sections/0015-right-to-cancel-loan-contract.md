@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 15(1)(b): amended, on 30 March 2013, by section 9(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 15(1)(c): repealed, on 30 March 2013, by section 9(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 15(1)﻿(b): amended, on 30 March 2013, by section 9(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 15(1)﻿(c): repealed, on 30 March 2013, by section 9(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

@@ -10,4 +10,4 @@
 
   - **(b)** by giving public notice.
 
-- **(2)** Despite subsection (1)(b), public notice must not be given for the purposes of section 19.
+- **(2)** Despite subsection (1)﻿(b), public notice must not be given for the purposes of section 19.

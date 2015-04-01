@@ -8,7 +8,7 @@
 
   - **(a)** continues to apply until the earlier of the date on which—
 
-    - **(i)** the deductions made from the borrower's salary or wages in accordance with the notice equal the amount specified in the notice in accordance with section 20A(2)(b) of the Student Loan Scheme Act 1992; or
+    - **(i)** the deductions made from the borrower's salary or wages in accordance with the notice equal the amount specified in the notice in accordance with section 20A(2)﻿(b) of the Student Loan Scheme Act 1992; or
 
     - **(ii)** the Commissioner notifies the relevant employer otherwise; and
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Schedule 6 clause 10(4)(b)(ii)(B): repealed (with effect on 1 April 2012), on 12 April 2012, by section 56(3) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Schedule 6 clause 10(4)﻿(b)﻿(ii)﻿(B): repealed (with effect on 1 April 2012), on 12 April 2012, by section 56(3) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

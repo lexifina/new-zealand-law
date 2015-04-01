@@ -14,7 +14,7 @@
 
     - **(ii)** an attempt has been made to obtain a student loan by improper means.
 
-- **(2)** For the purposes of subsection (1)(c), the information that the Commissioner may disclose includes the following:
+- **(2)** For the purposes of subsection (1)﻿(c), the information that the Commissioner may disclose includes the following:
 
   - **(a)** particulars of loan repayments made:
 
@@ -26,7 +26,7 @@
 
   - **(e)** for an address specified by the chief executive, the number of borrowers recorded as resident at that address:
 
-  - **(f)** any other particulars that the Commissioner considers relevant to the purposes of subsection (1)(c).
+  - **(f)** any other particulars that the Commissioner considers relevant to the purposes of subsection (1)﻿(c).
 
 - **(3)** Information obtained under subsection (1) must not be disclosed except to an authorised person and for the purposes of that subsection.
 
@@ -50,4 +50,4 @@
 
 ## History
 
-- Section 207(1)(ba): inserted, on 8 March 2014, by section 12 of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
+- Section 207(1)﻿(ba): inserted, on 8 March 2014, by section 12 of the Student Loan Scheme Amendment Act 2014 (2014 No 6).

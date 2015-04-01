@@ -1,6 +1,6 @@
 # Clause 7: Condition to study at postgraduate or undergraduate level overseas application
 
-- **(1)** A borrower who makes an application under section 25(1)(g) must—
+- **(1)** A borrower who makes an application under section 25(1)﻿(g) must—
 
   - **(a)** be undertaking study at postgraduate or undergraduate level; and
 
@@ -10,4 +10,4 @@
 
     - **(ii)** evidence from the borrower's overseas education provider verifying that the borrower is enrolled full-time in the course verified by the NZQA.
 
-- **(2)** In this clause, **study at postgraduate or undergraduate level** means study that is assessed by the NZQA as being equivalent to level 7, 8, 9, or 10 on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under section 253(1)(c) of the Education Act 1989.
+- **(2)** In this clause, **study at postgraduate or undergraduate level** means study that is assessed by the NZQA as being equivalent to level 7, 8, 9, or 10 on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under section 253(1)﻿(c) of the Education Act 1989.

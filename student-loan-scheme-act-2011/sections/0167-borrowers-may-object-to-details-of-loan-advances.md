@@ -12,6 +12,6 @@
 
   - **(c)** include a copy of the notification given to the borrower; and
 
-  - **(d)** be received by the loan manager on or before the date stated in the notification in accordance with section 18(2)(e).
+  - **(d)** be received by the loan manager on or before the date stated in the notification in accordance with section 18(2)﻿(e).
 
-- **(4)** However, the loan manager may extend the time allowed under subsection (3)(d).
+- **(4)** However, the loan manager may extend the time allowed under subsection (3)﻿(d).

@@ -20,9 +20,7 @@
 
 - **(3)** The borrower's repayment obligation for any portion of a tax year (being less than a full tax year) during which this section applies to the borrower must be calculated in accordance with the following formula:
 
-| x |  | × |  | y |
-| --- | --- | --- | --- | --- |
-| 365 |  |  |  |  |
+> (x ÷ 365) × y
 
   where—
 

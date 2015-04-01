@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 42(1)(b): amended (with effect on 1 April 2012), on 12 April 2012, by section 16 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 42(1)(c): repealed (with effect on 1 April 2012), on 12 April 2012, by section 16 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 42(1)﻿(b): amended (with effect on 1 April 2012), on 12 April 2012, by section 16 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 42(1)﻿(c): repealed (with effect on 1 April 2012), on 12 April 2012, by section 16 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

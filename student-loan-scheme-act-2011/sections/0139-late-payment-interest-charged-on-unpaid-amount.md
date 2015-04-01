@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 139(2)(a): amended, on 1 April 2013 (applying for 2013–14 and later tax years), by section 58(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 139(2)(b): amended, on 1 April 2013 (applying for 2013–14 and later tax years), by section 58(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 139(2)﻿(a): amended, on 1 April 2013 (applying for 2013–14 and later tax years), by section 58(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 139(2)﻿(b): amended, on 1 April 2013 (applying for 2013–14 and later tax years), by section 58(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 139(3): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by section 58(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

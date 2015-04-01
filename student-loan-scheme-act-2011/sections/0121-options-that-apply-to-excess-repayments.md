@@ -14,9 +14,9 @@
 
   - **(b)** must be refunded by the Commissioner (*see* sections 199 and 200).
 
-- **(3)** Subsection (2) overrides section 131(1)(a).
+- **(3)** Subsection (2) overrides section 131(1)﻿(a).
 
 ## History
 
-- Section 121(1)(a): repealed, on 1 April 2013 (applying for 2013–14 and later tax years), by section 6(1) of the Student Loan Scheme (Budget Measures) Amendment Act 2012 (2012 No 39).
-- Section 121(2)(a): repealed, on 1 April 2013 (applying for 2013–14 and later tax years), by section 6(1) of the Student Loan Scheme (Budget Measures) Amendment Act 2012 (2012 No 39).
+- Section 121(1)﻿(a): repealed, on 1 April 2013 (applying for 2013–14 and later tax years), by section 6(1) of the Student Loan Scheme (Budget Measures) Amendment Act 2012 (2012 No 39).
+- Section 121(2)﻿(a): repealed, on 1 April 2013 (applying for 2013–14 and later tax years), by section 6(1) of the Student Loan Scheme (Budget Measures) Amendment Act 2012 (2012 No 39).

@@ -8,9 +8,7 @@
 
 - **(2)** For the purposes of calculating the borrower's repayment obligations under subpart 2 of Part 2, the annual repayment threshold is calculated in accordance with the formula—
 
-| a = b × |  | c |  |
-| --- | --- | --- | --- |
-| 365 |  |  |  |
+> a = b × c ÷ 365
 
   where—
 
@@ -22,5 +20,5 @@
 
 ## History
 
-- Section 190(1)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 44 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 190(1)﻿(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 44 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 190(2): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 44 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

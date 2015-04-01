@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 196(1)(a): amended, on 1 April 2013 (applying for 2013–14 and later tax years), by section 67(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 196(1)﻿(a): amended, on 1 April 2013 (applying for 2013–14 and later tax years), by section 67(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 196(2): replaced (with effect on 1 April 2012), on 12 April 2012, by section 50 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 196(4): repealed, on 1 April 2013 (applying for 2013–14 and later tax years), by section 67(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

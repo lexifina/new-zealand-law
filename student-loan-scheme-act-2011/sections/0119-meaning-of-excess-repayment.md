@@ -10,7 +10,7 @@
 
 - **(2)** In determining whether an excess repayment has been made, the Commissioner must—
 
-  - **(a)** disregard any standard deduction (other than a significant over-deduction) or Commissioner deductions for the purposes set out in section 49(1)(a); and
+  - **(a)** disregard any standard deduction (other than a significant over-deduction) or Commissioner deductions for the purposes set out in section 49(1)﻿(a); and
 
   - **(b)** disregard a salary or wage deduction or a payment made to the Commissioner that is subsequently refunded; and
 

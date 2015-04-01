@@ -8,9 +8,9 @@
 
     - **(ii)** the borrower has prevented a standard deduction from being made; or
 
-  - **(b)** the Commissioner has been unable to obtain Commissioner deductions for the purposes set out in section 49(1)(a); or
+  - **(b)** the Commissioner has been unable to obtain Commissioner deductions for the purposes set out in section 49(1)﻿(a); or
 
-  - **(c)** the Commissioner is satisfied that he or she will be unable to obtain Commissioner deductions within a reasonable period of time from the borrower's future salary or wages for the purposes set out in section 49(1)(a).
+  - **(c)** the Commissioner is satisfied that he or she will be unable to obtain Commissioner deductions within a reasonable period of time from the borrower's future salary or wages for the purposes set out in section 49(1)﻿(a).
 
 - **(2)**
 
@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 51(1)(a)(i): amended (with effect on 1 April 2012), on 12 April 2012, by section 21(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 51(1)﻿(a)﻿(i): amended (with effect on 1 April 2012), on 12 April 2012, by section 21(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 51(2): repealed (with effect on 1 April 2012), on 12 April 2012, by section 21(2) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

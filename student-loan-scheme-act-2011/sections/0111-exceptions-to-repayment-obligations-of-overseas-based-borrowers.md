@@ -34,4 +34,4 @@
 
 - Section 111(4): replaced, on 30 March 2013, by section 16(4) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 111(5): replaced, on 30 March 2013, by section 16(5) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 111(5)(b)(iii): repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 75 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 111(5)﻿(b)﻿(iii): repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by section 75 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

@@ -4,7 +4,7 @@
 
 - **(2)** The borrower's adjusted net income for the income year includes an amount calculated using the following formula, if the amount is greater than zero,—
 
-> a × (b – c)
+> a × (b − c)
 
   where—
 

@@ -18,11 +18,11 @@
 
 - **(3)** To avoid doubt, the court may make an order under subsection (2) even if the Commissioner is able to recover the debt by other means.
 
-- **(4)** On making an order under subsection (2)(d) or (e), the court may direct the Registrar to give notice of the order to such departments of State, offices, or persons as the court or the Registrar thinks appropriate.
+- **(4)** On making an order under subsection (2)﻿(d) or (e), the court may direct the Registrar to give notice of the order to such departments of State, offices, or persons as the court or the Registrar thinks appropriate.
 
 - **(5)** Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000 who—
 
-  - **(a)** is a person against whom an order is in force under subsection (2)(d) or (e); and
+  - **(a)** is a person against whom an order is in force under subsection (2)﻿(d) or (e); and
 
   - **(b)** is in default of his or her overseas-based repayment obligation; and
 
@@ -34,7 +34,7 @@
 
 - **(6)** A person against whom an order under subsection (2) is in force may apply to the court for the discharge of the order, and the court may, if it considers it just or appropriate, discharge the order accordingly.
 
-- **(7)** If the court discharges an order made under subsection (2)(e), it must direct the return of any travel documents or tickets surrendered pursuant to the order (unless the court grants a new order under subsection (2)(e) in relation to the same documents).
+- **(7)** If the court discharges an order made under subsection (2)﻿(e), it must direct the return of any travel documents or tickets surrendered pursuant to the order (unless the court grants a new order under subsection (2)﻿(e) in relation to the same documents).
 
 ## History
 

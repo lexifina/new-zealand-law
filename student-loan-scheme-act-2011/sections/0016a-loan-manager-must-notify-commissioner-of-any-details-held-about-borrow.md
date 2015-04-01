@@ -20,7 +20,7 @@
 
   - **(c)** the method by which that notification must be supplied.
 
-- **(3)** Subsection (2)(b) and (c) apply despite section 211.
+- **(3)** Subsection (2)﻿(b) and (c) apply despite section 211.
 
 ## History
 

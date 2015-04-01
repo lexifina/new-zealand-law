@@ -21,4 +21,4 @@
 ## History
 
 - Section 84: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 14 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 84(2)(d): amended, on 8 March 2014, by section 5 of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
+- Section 84(2)﻿(d): amended, on 8 March 2014, by section 5 of the Student Loan Scheme Amendment Act 2014 (2014 No 6).

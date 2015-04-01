@@ -14,7 +14,7 @@ Regulation 8(c): omit student loan within the meaning of section 2(1) of the Stu
 
 ### Inland Revenue Department (Drafting) Order 1995 (SR 1995/286)
 
-Clause 2(2)(a): omit Student Loan Scheme Act 1992 and substitute Student Loan Scheme Act 2011.
+Clause 2(2)﻿(a): omit Student Loan Scheme Act 1992 and substitute Student Loan Scheme Act 2011.
 
 ### Sentencing (Orders of Reparation) Order 2006 (SR 2006/263)
 
@@ -24,6 +24,6 @@ Item relating to the Student Loan Scheme Act 1992 in the Schedule: omit Section 
 
 ### Student Allowances Regulations 1998 (SR 1998/277)
 
-Paragraph (c)(vii) of the definition of *personal income* in regulation 2(1): omit within the meaning of section 2 of the Student Loan Scheme Act 1992 and substitute as defined in section 4(1) of the Student Loan Scheme Act 2011.
+Paragraph (c)﻿(vii) of the definition of *personal income* in regulation 2(1): omit within the meaning of section 2 of the Student Loan Scheme Act 1992 and substitute as defined in section 4(1) of the Student Loan Scheme Act 2011.
 
-Paragraph (c)(v) of the definition of *spousal or partner's income* in regulation 2(1): omit within the meaning of section 2 of the Student Loan Scheme Act 1992 and substitute as defined in section 4(1) of the Student Loan Scheme Act 2011.
+Paragraph (c)﻿(v) of the definition of *spousal or partner's income* in regulation 2(1): omit within the meaning of section 2 of the Student Loan Scheme Act 1992 and substitute as defined in section 4(1) of the Student Loan Scheme Act 2011.

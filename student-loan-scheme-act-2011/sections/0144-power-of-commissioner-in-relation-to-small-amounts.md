@@ -20,7 +20,7 @@
 
 - **(3)** Any amount that the Commissioner refrains from collecting—
 
-  - **(a)** under subsection (1)(c) is written off:
+  - **(a)** under subsection (1)﻿(c) is written off:
 
   - **(b)** under subsection (2) is not written off, and is added to the borrower's loan balance.
 
@@ -28,8 +28,8 @@
 
 ## History
 
-- Section 144(1)(b): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 44 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 144(1)(c): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 24(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 144(1)(d): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 44 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 144(2)(a): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 24(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 144(3)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 24(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 144(1)﻿(b): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 44 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 144(1)﻿(c): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 24(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 144(1)﻿(d): repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 44 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 144(2)﻿(a): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 24(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 144(3)﻿(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by section 24(3) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

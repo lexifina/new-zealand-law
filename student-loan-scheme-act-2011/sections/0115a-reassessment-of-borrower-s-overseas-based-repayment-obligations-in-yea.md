@@ -16,7 +16,7 @@
 
 - **(3)** If the Commissioner reassesses a borrower's overseas-based repayment obligation under this section,—
 
-  - **(a)** the reassessment must be made in accordance with section 115, as if the borrower were New Zealand-based from the date notified by the borrower under subsection (1)(c); and
+  - **(a)** the reassessment must be made in accordance with section 115, as if the borrower were New Zealand-based from the date notified by the borrower under subsection (1)﻿(c); and
 
   - **(b)** section 109(6) and (7) apply to the reassessment as if it were an assessment under that section.
 
@@ -26,7 +26,7 @@
 
   - **(a)** the borrower does not become New Zealand-based; or
 
-  - **(b)** the borrower becomes New Zealand-based from a date that is different from the expected date notified to the Commissioner under subsection (1)(c).
+  - **(b)** the borrower becomes New Zealand-based from a date that is different from the expected date notified to the Commissioner under subsection (1)﻿(c).
 
 ## History
 
