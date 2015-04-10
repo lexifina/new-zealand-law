@@ -18,7 +18,9 @@
 
   - **(a)** is receiving a basic grant or an independent circumstances grant under the Student Allowances Regulations 1998; or
 
-  - **(b)** would be eligible to receive a basic grant or an independent circumstances grant under the Student Allowances Regulations 1998, but for the level of that person's income or the level of the income of that person's parent or parents; or
+  - **(ab)** would be eligible to receive a basic grant or an independent circumstances grant under the Student Allowances Regulations 1998, if he or she were to apply for the grant; or
+
+  - **(b)** would be eligible to receive a basic grant or an independent circumstances grant under the Student Allowances Regulations 1998, but for the level of that person's income or the level of the income of that person's parent or parents or spouse or partner, were the person to apply for the grant; or
 
   - **(c)** is a resident assessed as requiring care (as defined in section 136) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section 141 or section 142; or
 
@@ -44,6 +46,8 @@
 - Section 61EA(3): amended, on 1 April 2005, by section 9(b) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61EA(3): amended, on 1 April 1994, pursuant to section 2(1) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 - Section 61EA(4)(a): amended, on 1 October 1998, pursuant to regulation 49 of the Student Allowances Regulations 1998 (SR 1998/277).
+- Section 61EA(4)(ab): inserted, on 10 April 2015, by section 4(1) of the Social Security Amendment Act 2015 (2015 No 41).
+- Section 61EA(4)(b): amended, on 10 April 2015, by section 4(2) of the Social Security Amendment Act 2015 (2015 No 41).
 - Section 61EA(4)(b): amended, on 1 October 1998, pursuant to regulation 49 of the Student Allowances Regulations 1998 (SR 1998/277).
 - Section 61EA(4)(c): replaced, on 1 July 2005, by section 4(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 61EA(4)(d): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

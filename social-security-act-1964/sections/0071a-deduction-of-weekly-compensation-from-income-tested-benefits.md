@@ -8,7 +8,7 @@
 
 - **(2)** Where this section applies, the rate of the benefit payable to the person must be reduced by the amount of weekly compensation payable to the person.
 
-- **(3)** In this section, **weekly compensation** means weekly compensation for loss of earnings or loss of potential earning capacity payable to the person by the Corporation under the Accident Compensation Act 2001.
+- **(3)** In this section, **weekly compensation** means weekly compensation for loss of earnings or loss of potential earning capacity payable to the person under the Accident Compensation Act 2001 (whether payable by or on behalf of the Accident Compensation Corporation or by or on behalf of an accredited employer within the meaning of section 181 of that Act).
 
 - **(4)** Subsection (2) does not apply where the person—
 
@@ -25,5 +25,4 @@
 - Section 71A(1): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 71A(1)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 71A(1)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 71A(3): replaced, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
-- Section 71A(3): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 71A(3): replaced, on 10 April 2015, by section 5 of the Social Security Amendment Act 2015 (2015 No 41).

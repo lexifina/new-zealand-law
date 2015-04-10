@@ -11,7 +11,7 @@
 |  | (f) | To a beneficiary (with or without dependent children) receiving a supported living payment under section 40B on the ground of sickness, injury, disability, or total blindness who is married or in a civil union or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right |  | $218.86 a week, increased by $218.86 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 1 |
 |  | (g) | To a beneficiary (with or without dependent children) who is married or in a civil union or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a veteran's pension |  | $218.86 a week, subject to Income Test 1 |
 |  | (h) | To a beneficiary (with or without dependent children) receiving a supported living payment under section 40D on the ground of caring for a patient requiring care, if the beneficiary is married or in a civil union, or in a de facto relationship, and the beneficiary's spouse or partner is not granted a benefit in his or her own right |  | $218.86 a week, subject to Income Test 1 |
-| provided that, in computing the income of any beneficiary for the purpose of this schedule, the chief executive shall— |  |  |  |  |
+| provided that, in computing the income of any beneficiary receiving a supported living payment under section 40B for the purpose of this schedule, the chief executive shall— |  |  |  |  |
 |  | (a) | disregard that part of the beneficiary's income (not exceeding $20 a week) earned by the beneficiary's own efforts; and |  |  |
 |  | (b) | disregard all of the income of a totally blind beneficiary earned by the beneficiary's own efforts. |  |  |
 | 2 |  | Maximum amount from all sources where subsidy paid on earnings of blind beneficiary, in every case |  | $348.86 a week, increased by $43.78 a week if the beneficiary is a single person |
@@ -56,6 +56,8 @@
 > Schedule 6 clause 1(h): inserted, on 15 July 2013, by section 94(4) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 > Schedule 6 clause 1(h): amended, on 1 April 2015, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+
+> Schedule 6 clause 1 proviso: amended, on 10 April 2015, by section 8 of the Social Security Amendment Act 2015 (2015 No 41).
 
 > Schedule 6 clause 1 proviso: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 

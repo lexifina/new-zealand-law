@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Security Amendment Act 2015
+
 Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33): clauses 3, 4, 6(1)
 
 Veterans' Support Act 2014 (2014 No 56): section 278

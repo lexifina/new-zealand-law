@@ -488,7 +488,7 @@
 - [Section 77: Effect of absence of beneficiary from New Zealand: provisions](sections/0077-effect-of-absence-of-beneficiary-from-new-zealand-provisions.md)
 - [Section 77A: Effect of absence of beneficiary from New Zealand: department must explain provisions](sections/0077a-effect-of-absence-of-beneficiary-from-new-zealand-department-must-expl.md)
 - [Section 78: Effect of absence of beneficiary from New Zealand on residential qualification](sections/0078-effect-of-absence-of-beneficiary-from-new-zealand-on-residential-quali.md)
-- [Section 79: Persons liable for income tax on earnings while employed overseas deemed to be resident in New Zealand](sections/0079-persons-liable-for-income-tax-on-earnings-while-employed-overseas-deem.md)
+- [Section 79: Persons who have had income tax deducted or withheld on earnings from employment overseas to be treated as resident and present in New Zealand](sections/0079-persons-who-have-had-income-tax-deducted-or-withheld-on-earnings-from.md)
 - [Section 80: Commencement of benefits](sections/0080-commencement-of-benefits.md)
 - [Section 80AA: Minister may allow back-dating of benefit where earlier failure to grant it based on error](sections/0080aa-minister-may-allow-back-dating-of-benefit-where-earlier-failure-to-gra.md)
 - [Section 80A: Duty to advise change of circumstances affecting entitlement to benefit](sections/0080a-duty-to-advise-change-of-circumstances-affecting-entitlement-to-benefi.md)
