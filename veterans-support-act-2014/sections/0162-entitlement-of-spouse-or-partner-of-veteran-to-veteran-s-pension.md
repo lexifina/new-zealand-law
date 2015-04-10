@@ -1,6 +1,6 @@
 # Section 162: Entitlement of spouse or partner of veteran to veteran's pension
 
-- **(1)** For the purposes of subsection (2)(b), this subsection applies to a veteran if—
+- **(1)** For the purposes of subsection (2)⁠(b), this subsection applies to a veteran if—
 
   - **(a)** the veteran has qualifying operational service; and
 

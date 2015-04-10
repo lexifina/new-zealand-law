@@ -8,7 +8,7 @@
 
   - **(c)** arrange for the approval of the Code to be notified in daily newspapers published in Auckland, Hamilton, Wellington, Christchurch, and Dunedin.
 
-- **(2)** A notice given under subsection (1)(c) must state where copies of the Code may be obtained.
+- **(2)** A notice given under subsection (1)⁠(c) must state where copies of the Code may be obtained.
 
 - **(3)** The Code comes into force—
 

@@ -10,7 +10,7 @@
 
   - **(c)** sections 84F to 84M of the District Courts Act 1947; or
 
-  - **(d)** sections 87(2)(b), 88AE(1)(a), 103, 104, and 105 to 106B of the Summary Proceedings Act 1957; or
+  - **(d)** sections 87(2)⁠(b), 88AE(1)⁠(a), 103, 104, and 105 to 106B of the Summary Proceedings Act 1957; or
 
   - **(e)** section 27Y of the Social Security Act 1964 (as saved by section 256(1) of the Child Support Act 1991) or sections 71 and 86A of the Social Security Act 1964; or
 

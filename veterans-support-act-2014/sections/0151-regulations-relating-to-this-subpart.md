@@ -12,7 +12,7 @@
 
   - **(e)** how an asset assessment is to be conducted.
 
-- **(2)** For the purposes of subsection (1)(d),—
+- **(2)** For the purposes of subsection (1)⁠(d),—
 
   - **(a)** more than 1 asset threshold may be specified for different circumstances; and
 

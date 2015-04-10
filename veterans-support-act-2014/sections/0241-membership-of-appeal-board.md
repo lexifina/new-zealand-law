@@ -8,4 +8,4 @@
 
 - **(2)** The Minister must appoint members of the appeal board on any terms and conditions that the Minister thinks fit.
 
-- **(3)** The Minister must appoint the member referred to in subsection (1)(a) as the chairperson.
+- **(3)** The Minister must appoint the member referred to in subsection (1)⁠(a) as the chairperson.

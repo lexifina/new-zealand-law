@@ -30,9 +30,9 @@
 
     - **(i)** before the commencement of this Part and either—
 
-      - **(A)** the veteran was, at the date of his or her death, receiving a veteran's pension under section 70(1)(b)(ii) of the War Pensions Act 1954; or
+      - **(A)** the veteran was, at the date of his or her death, receiving a veteran's pension under section 70(1)⁠(b)⁠(ii) of the War Pensions Act 1954; or
 
-      - **(B)** VANZ considers that the veteran would have been eligible, at the date of his or her death, to receive a veteran's pension under section 70(1)(b)(ii) of the War Pensions Act 1954; or
+      - **(B)** VANZ considers that the veteran would have been eligible, at the date of his or her death, to receive a veteran's pension under section 70(1)⁠(b)⁠(ii) of the War Pensions Act 1954; or
 
     - **(ii)** after the commencement of this Part and the veteran was, at the date of his or her death, entitled to a veteran's pension under section 164.
 

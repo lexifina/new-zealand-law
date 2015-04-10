@@ -14,7 +14,7 @@
 
   - **(b)** 3 months have passed after the incapacity commenced.
 
-- **(4)** If the veteran's income tax return for the relevant year remains unavailable at the end of the 3-month period in subclause (3)(b), VANZ can pay weekly compensation only as an advance and only at the minimum rate referred to in clause 25.
+- **(4)** If the veteran's income tax return for the relevant year remains unavailable at the end of the 3-month period in subclause (3)⁠(b), VANZ can pay weekly compensation only as an advance and only at the minimum rate referred to in clause 25.
 
 - **(5)** In doing an estimate under subclause (3), VANZ must have regard to—
 

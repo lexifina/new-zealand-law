@@ -14,4 +14,4 @@
 
 - **(3)** If the veteran's degree of impairment is below the level at which lump sums are payable under the Accident Compensation Act 2001, the amount for the purposes of subsection (2) is an amount specified in regulations made under section 265.
 
-- **(4)** The amounts payable under subsections (2)(a)(ii) and (b) and (3) are payable by VANZ.
+- **(4)** The amounts payable under subsections (2)⁠(a)⁠(ii) and (b) and (3) are payable by VANZ.

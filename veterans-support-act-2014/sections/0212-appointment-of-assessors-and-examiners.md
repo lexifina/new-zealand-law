@@ -1,6 +1,6 @@
 # Section 212: Appointment of assessors and examiners
 
-- **(1)** VANZ must appoint as many health practitioners as it considers necessary to do assessments or examinations under sections 27(1)(c) and (2)(c), 124, 130, and 166(1), and clause 48 or 50 of Schedule 2.
+- **(1)** VANZ must appoint as many health practitioners as it considers necessary to do assessments or examinations under sections 27(1)⁠(c) and (2)⁠(c), 124, 130, and 166(1), and clause 48 or 50 of Schedule 2.
 
 - **(2)** VANZ may appoint a health practitioner to do assessments under the Act generally, or in respect of particular sections of the Act.
 

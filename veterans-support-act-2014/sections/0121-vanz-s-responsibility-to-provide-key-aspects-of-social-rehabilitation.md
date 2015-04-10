@@ -18,7 +18,7 @@
 
   - **(h)** transport for independence.
 
-- **(2)** Terms in subsection (1)(a), (b), and (d) to (h) have the same meaning as in clause 7 of Schedule 2.
+- **(2)** Terms in subsection (1)⁠(a), (b), and (d) to (h) have the same meaning as in clause 7 of Schedule 2.
 
 - **(3)** VANZ is responsible for providing a key aspect of social rehabilitation to a veteran—
 

@@ -2,7 +2,7 @@
 
 - **(1)** A veteran is entitled to a veteran's pension if, at the commencement of this Part, he or she—
 
-  - **(a)** was receiving a veteran’s pension under the War Pensions Act 1954 by reason of infirmity in accordance with section 70(1)(b)(ii) of that Act; and
+  - **(a)** was receiving a veteran’s pension under the War Pensions Act 1954 by reason of infirmity in accordance with section 70(1)⁠(b)⁠(ii) of that Act; and
 
   - **(b)** has not reached the New Zealand superannuation qualification age.
 

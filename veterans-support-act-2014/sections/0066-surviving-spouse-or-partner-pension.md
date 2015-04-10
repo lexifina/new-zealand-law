@@ -10,7 +10,7 @@
 
     - **(ii)** a permanent disablement pension granted under subpart 3 in relation to whole-person impairment of 52% or more; or
 
-  - **(c)** VANZ considers that, had the veteran not died, the veteran would have been eligible to receive a pension specified in paragraph (b)(i) or (ii) (to the extent of impairment specified) had he or she applied for it immediately before his or her death.
+  - **(c)** VANZ considers that, had the veteran not died, the veteran would have been eligible to receive a pension specified in paragraph (b)⁠(i) or (ii) (to the extent of impairment specified) had he or she applied for it immediately before his or her death.
 
 - **(2)** Subsection (1) does not apply if, immediately before the veteran's death,—
 

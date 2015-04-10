@@ -22,4 +22,4 @@
 
   - **(g)** the likely duration of the limitations arising from the injury or illness for which the veteran has entitlements under this Act.
 
-- **(2)** For the purposes of subclause (1)(b)(iii), the assessment of whether a veteran is living independently is not affected by whether the veteran lives with others.
+- **(2)** For the purposes of subclause (1)⁠(b)⁠(iii), the assessment of whether a veteran is living independently is not affected by whether the veteran lives with others.

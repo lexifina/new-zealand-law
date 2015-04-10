@@ -16,9 +16,9 @@
 
   - **(c)** service is declared operational service under section 9 after the decision was made and, if the declaration had been made before the decision was made, it would have materially affected the decision.
 
-- **(4)** VANZ may reconsider a decision to which subsection (3)(a) or (b) applies on application by the affected person or on its own initiative.
+- **(4)** VANZ may reconsider a decision to which subsection (3)⁠(a) or (b) applies on application by the affected person or on its own initiative.
 
-- **(5)** VANZ may reconsider a decision to which subsection (3)(c) applies on application by the affected person.
+- **(5)** VANZ may reconsider a decision to which subsection (3)⁠(c) applies on application by the affected person.
 
 - **(6)** A decision by VANZ to decline to reconsider a decision under this section is not subject to review under section 215.
 

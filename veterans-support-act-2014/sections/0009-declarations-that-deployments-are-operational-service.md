@@ -14,7 +14,7 @@
 
 - **(4)** The Chief of Defence Force must advise the Minister when the deployment ends or the threats posed to members on which the Minister relied in making a declaration under subsection (3) escalate, abate, or cease.
 
-- **(5)** The Minister may, by notice in the *Gazette*, shorten or extend the period specified under subsection (3)(c) if,—
+- **(5)** The Minister may, by notice in the *Gazette*, shorten or extend the period specified under subsection (3)⁠(c) if,—
 
   - **(a)** in the case of shortening the period, the Minister is satisfied that the deployment has ceased or will cease to pose a significant risk of harm to members of the deployed force before the expiry of the period; and
 

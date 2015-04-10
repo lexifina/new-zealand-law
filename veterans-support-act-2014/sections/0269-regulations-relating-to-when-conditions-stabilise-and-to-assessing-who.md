@@ -24,4 +24,4 @@
 
 - **(3)** The Minister must not make any recommendation under subsection (1) or (2) without first consulting the persons or organisations that the Minister considers appropriate, having regard to the subject matter of the proposed regulations.
 
-- **(4)** Any material incorporated by reference under subsection (2)(a) must be incorporated in accordance with, and subject to, subpart 2 of Part 3 of the Legislation Act 2012.
+- **(4)** Any material incorporated by reference under subsection (2)⁠(a) must be incorporated in accordance with, and subject to, subpart 2 of Part 3 of the Legislation Act 2012.

@@ -10,6 +10,6 @@
 
   - **(d)** consider any comments the veteran makes to the assessor about those types of work.
 
-- **(2)** In considering the suitability of the types of work referred to in subclause (1)(c), the occupational assessor may take into account, among other things, the veteran’s earnings before the veteran’s incapacity.
+- **(2)** In considering the suitability of the types of work referred to in subclause (1)⁠(c), the occupational assessor may take into account, among other things, the veteran’s earnings before the veteran’s incapacity.
 
 - **(3)** VANZ must provide to an occupational assessor all information VANZ has that is relevant to an occupational assessment.

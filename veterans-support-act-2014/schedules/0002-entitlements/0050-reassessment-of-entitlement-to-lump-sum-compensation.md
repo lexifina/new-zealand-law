@@ -4,9 +4,9 @@
 
 - **(2)** VANZ must arrange for an assessor to reassess a veteran if—
 
-  - **(a)** the veteran was assessed after VANZ received a certificate under clause 47(1)(b) and before VANZ received a certificate under clause 47(1)(a); and
+  - **(a)** the veteran was assessed after VANZ received a certificate under clause 47(1)⁠(b) and before VANZ received a certificate under clause 47(1)⁠(a); and
 
-  - **(b)** VANZ then receives a certificate under clause 47(1)(a).
+  - **(b)** VANZ then receives a certificate under clause 47(1)⁠(a).
 
 - **(3)** A reassessment under subclause (2) is not a reassessment for the purposes of subclause (7).
 

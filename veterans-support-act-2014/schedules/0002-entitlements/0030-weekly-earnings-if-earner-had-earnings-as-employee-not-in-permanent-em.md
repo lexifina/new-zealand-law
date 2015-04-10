@@ -42,6 +42,6 @@
 
   - **(d)** any earnings in respect of any period under paragraph (a), (b), or (c).
 
-- **(4)** In item b of the formula set out in subclause (2), the expression 52 is adjusted by deducting from it any number of weekly periods that subclause (3)(a), (b), or (c) applies to.
+- **(4)** In item b of the formula set out in subclause (2), the expression 52 is adjusted by deducting from it any number of weekly periods that subclause (3)⁠(a), (b), or (c) applies to.
 
-- **(5)** For the purposes of subclause (3)(c), VANZ may determine the number of weeks that fairly and reasonably represent the period during which the veteran received earnings as a self-employed person or as a shareholder-employee.
+- **(5)** For the purposes of subclause (3)⁠(c), VANZ may determine the number of weeks that fairly and reasonably represent the period during which the veteran received earnings as a self-employed person or as a shareholder-employee.

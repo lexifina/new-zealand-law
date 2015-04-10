@@ -22,6 +22,6 @@
 
   - **(b)** what the veteran would have received under subsection (1) had the adjustment to the rate and the date of the adjustment been taken into account when the lump sum was paid.
 
-- **(6)** If a veteran who receives a lump sum payment under this section is still alive at the close of the 12-month period referred to in subsection (1)(b), the veteran is entitled to the maximum disablement pension on and from the day after the close of that period.
+- **(6)** If a veteran who receives a lump sum payment under this section is still alive at the close of the 12-month period referred to in subsection (1)⁠(b), the veteran is entitled to the maximum disablement pension on and from the day after the close of that period.
 
-- **(7)** In subsection (2)(b) and section 54, **terminal medical condition** means an advanced progressive disease likely to cause death within the 12-month period referred to in subsection (1).
+- **(7)** In subsection (2)⁠(b) and section 54, **terminal medical condition** means an advanced progressive disease likely to cause death within the 12-month period referred to in subsection (1).

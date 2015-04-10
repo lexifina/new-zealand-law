@@ -12,10 +12,10 @@
 
   - **(d)** specify which of the services identified under paragraph (c) VANZ will provide, pay for, or contribute to.
 
-- **(3)** For the purposes of subsection (2)(a), VANZ must assess a veteran's needs for—
+- **(3)** For the purposes of subsection (2)⁠(a), VANZ must assess a veteran's needs for—
 
   - **(a)** social rehabilitation under section 124 and clauses 8 to 17 of Schedule 2; and
 
   - **(b)** for vocational rehabilitation under sections 130 to 137.
 
-- **(4)** However, VANZ is not required to assess a veteran's needs under subsection (3)(b) if the veteran's needs are solely related to maintaining employment.
+- **(4)** However, VANZ is not required to assess a veteran's needs under subsection (3)⁠(b) if the veteran's needs are solely related to maintaining employment.

@@ -16,7 +16,7 @@
 
     - **(b)** is the whole number of years the person has resided in New Zealand since turning 20 years:
 
-  - **(c)** in the case of a person who is resident in a specified Pacific country and was, immediately before section 74P(1)(c) of the War Pensions Act 1954 came into force, being paid a veteran’s pension under section 17BA of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 as it was immediately before that date, the higher of—
+  - **(c)** in the case of a person who is resident in a specified Pacific country and was, immediately before section 74P(1)⁠(c) of the War Pensions Act 1954 came into force, being paid a veteran’s pension under section 17BA of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 as it was immediately before that date, the higher of—
 
     - **(i)** the amount he or she was being paid immediately before that date (subject to abatement under section 171(2) if that section applies to the person); and
 

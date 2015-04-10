@@ -6,4 +6,4 @@
 
 - **(3)** When the plan is agreed or finalised, VANZ must implement the plan.
 
-- **(4)** VANZ is responsible for funding the provision to the veteran of the services it has specified under section 118(2)(d).
+- **(4)** VANZ is responsible for funding the provision to the veteran of the services it has specified under section 118(2)⁠(d).

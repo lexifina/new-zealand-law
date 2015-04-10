@@ -20,7 +20,7 @@
 
     - **(i)** subject to paragraph (c), any expenditure on account of an employee (within the meaning of section YA 1 of the Income Tax Act 2007); and
 
-    - **(ii)** any benefit of a kind referred to in section CE 1(1)(d) of the Income Tax Act 2007; and
+    - **(ii)** any benefit of a kind referred to in section CE 1(1)⁠(d) of the Income Tax Act 2007; and
 
     - **(iii)** in the case of a person who, in the relevant period, has been provided, in respect of any office or position held by the person, with board or lodging (or the use of a house or quarters) or has been paid an allowance instead of being provided with board or lodging (or with the use of a house or quarters), the value of those benefits (and the value of the benefits is to be determined, in the case of a dispute, by VANZ); but
 
