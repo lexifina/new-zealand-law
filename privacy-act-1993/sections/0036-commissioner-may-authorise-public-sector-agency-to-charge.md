@@ -2,7 +2,7 @@
 
 - **(1)** Where a public sector agency satisfies the Commissioner that the agency is commercially disadvantaged, in comparison with any competitor in the private sector, by reason that the agency is prevented, by subsection (1) of section 35, from imposing a charge in respect of any of the matters referred to in paragraph (e) or paragraph (f) of that subsection, the Commissioner may authorise that agency to impose a charge in respect of either or both of those matters.
 
-- **(1A)** The Commissioner may authorise a public sector agency to impose a charge in respect of the matter referred to in section 35(1)(e) if the information privacy request is received from, or on behalf of, an individual who—
+- **(1A)** The Commissioner may authorise a public sector agency to impose a charge in respect of the matter referred to in section 35(1)⁠(e) if the information privacy request is received from, or on behalf of, an individual who—
 
   - **(a)** is residing outside New Zealand; and
 

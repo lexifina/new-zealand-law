@@ -8,4 +8,4 @@
 
   - **(c)** to take such further action as is contemplated by this Part.
 
-- **(2)** The Commissioner may commence an investigation under subsection (1)(a) either on complaint made to the Commissioner or on the Commissioner's own initiative.
+- **(2)** The Commissioner may commence an investigation under subsection (1)⁠(a) either on complaint made to the Commissioner or on the Commissioner's own initiative.

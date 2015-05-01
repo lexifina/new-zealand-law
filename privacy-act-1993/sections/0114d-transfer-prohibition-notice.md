@@ -20,7 +20,7 @@
 
   - **(f)** state that the agency on whom the notice is served may lodge an appeal against the notice to the Human Rights Review Tribunal, and the time within which the appeal must be lodged.
 
-- **(3)** The time when the notice takes effect under subsection (2)(d) must not be before the end of the period within which an appeal against the notice can be lodged.
+- **(3)** The time when the notice takes effect under subsection (2)⁠(d) must not be before the end of the period within which an appeal against the notice can be lodged.
 
 - **(4)** If an appeal is brought, the notice does not take effect pending the determination or withdrawal of the appeal.
 

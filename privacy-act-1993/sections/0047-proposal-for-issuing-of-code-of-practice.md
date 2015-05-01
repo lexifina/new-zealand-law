@@ -16,4 +16,4 @@
 
   - **(b)** submissions on the proposed code may be made in writing to the Commissioner within such period as is specified in the notice.
 
-- **(5)** For the purposes of section 48, the publication of a notice under subsection (4) in relation to any proposed code of practice shall be sufficient compliance with the requirements of subsection (1)(a) of that section in relation to the issuing of that code.
+- **(5)** For the purposes of section 48, the publication of a notice under subsection (4) in relation to any proposed code of practice shall be sufficient compliance with the requirements of subsection (1)⁠(a) of that section in relation to the issuing of that code.

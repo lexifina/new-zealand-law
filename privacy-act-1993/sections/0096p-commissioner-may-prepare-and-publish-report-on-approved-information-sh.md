@@ -4,9 +4,9 @@
 
 - **(2)** Without limiting subsection (1), the Commissioner may include in a report under that subsection—
 
-  - **(a)** any comment that he or she wishes to make about the consultation that the agencies carried out under section 96O(1)(a); and
+  - **(a)** any comment that he or she wishes to make about the consultation that the agencies carried out under section 96O(1)⁠(a); and
 
-  - **(b)** any submissions that he or she made to the agencies under section 96O(1)(a)(i).
+  - **(b)** any submissions that he or she made to the agencies under section 96O(1)⁠(a)⁠(i).
 
 - **(3)** The Commissioner—
 

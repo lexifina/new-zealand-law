@@ -36,7 +36,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** a lump sum payable under section 61DB or section 61DC or section 61DD of that Act:
 
-- **(c)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)(d) or (da) of that Act:
+- **(c)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)⁠(d) or (da) of that Act:
 
 - **(d)** any monetary entitlement payable under Part 4, Part 10, or Part 11 of the Accident Compensation Act 2001
 
@@ -97,10 +97,10 @@ In this Part, unless the context otherwise requires,—
 - Section 97 *adverse action* paragraph (g): replaced, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 97 *monetary payment* paragraph (c): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
 - Section 97 *monetary payment* paragraph (d): replaced, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 97 *monetary payment* paragraph (d): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 97 *monetary payment* paragraph (d): amended, on 3 March 2010, pursuant to section 5(1)⁠(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 97 *specified agency*: replaced, on 15 November 2000, by section 3(1) of the Privacy Amendment Act 2000 (2000 No 76).
 - Section 97 *specified agency* paragraph (aa): inserted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 97 *specified agency* paragraph (aa): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 97 *specified agency* paragraph (aa): amended, on 3 March 2010, pursuant to section 5(1)⁠(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 97 *specified agency* paragraph (b): amended, on 1 July 2012, by section 59(2) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 97 *specified agency* paragraph (ba): inserted, on 1 July 2006, by section 8(1) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 97 *specified agency* paragraph (bb): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

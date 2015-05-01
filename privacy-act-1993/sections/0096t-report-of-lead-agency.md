@@ -1,6 +1,6 @@
 # Section 96T: Report of lead agency
 
-- **(1)** A report prepared by a lead agency under section 96S(1)(b) must include the matters prescribed in regulations made under this Act that the Commissioner specifies to the lead agency after having regard to—
+- **(1)** A report prepared by a lead agency under section 96S(1)⁠(b) must include the matters prescribed in regulations made under this Act that the Commissioner specifies to the lead agency after having regard to—
 
   - **(a)** the costs of reporting:
 
@@ -12,7 +12,7 @@
 
   - **(a)** in the lead agency's annual report under the Public Finance Act 1989, if it is required annually; or
 
-  - **(b)** in the lead agency's annual report under the Public Finance Act 1989 that immediately follows the end of each interval specified under section 96U(1)(b).
+  - **(b)** in the lead agency's annual report under the Public Finance Act 1989 that immediately follows the end of each interval specified under section 96U(1)⁠(b).
 
 ## History
 

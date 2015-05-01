@@ -4,9 +4,9 @@
 
   - **(a)** be satisfied of the matters set out in subsection (2); and
 
-  - **(b)** have regard to any submissions made under section 96O(1)(a) in relation to the information sharing agreement that is proposed for approval by the Order in Council.
+  - **(b)** have regard to any submissions made under section 96O(1)⁠(a) in relation to the information sharing agreement that is proposed for approval by the Order in Council.
 
-- **(2)** The matters referred to in subsection (1)(a) are as follows:
+- **(2)** The matters referred to in subsection (1)⁠(a) are as follows:
 
   - **(a)** that the information sharing agreement will facilitate the provision of any public service or public services:
 

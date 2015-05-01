@@ -4,7 +4,7 @@
 
   - **(a)** against the whole or any part of the notice; or
 
-  - **(b)** if the notice contains a statement by the Commissioner in accordance with section 114D(5)(c), against the decision to include that statement in respect of all or any part of the notice; or
+  - **(b)** if the notice contains a statement by the Commissioner in accordance with section 114D(5)⁠(c), against the decision to include that statement in respect of all or any part of the notice; or
 
   - **(c)** against the decision of the Commissioner to vary the notice in accordance with section 114E(1); or
 
@@ -12,9 +12,9 @@
 
 - **(2)** An appeal under subsection (1) must be lodged,—
 
-  - **(a)** in the case of an appeal under subsection (1)(a) or (b), within 15 working days from the date on which the transfer prohibition notice was served on the agency concerned:
+  - **(a)** in the case of an appeal under subsection (1)⁠(a) or (b), within 15 working days from the date on which the transfer prohibition notice was served on the agency concerned:
 
-  - **(b)** in the case of an appeal under subsection (1)(c) or (d), within 15 working days from the date on which notice of the decision or refusal was served on the agency concerned.
+  - **(b)** in the case of an appeal under subsection (1)⁠(c) or (d), within 15 working days from the date on which notice of the decision or refusal was served on the agency concerned.
 
 - **(3)** The Tribunal must allow an appeal or substitute any other decision or notice that could have been made or served by the Commissioner if it considers that—
 
@@ -24,7 +24,7 @@
 
 - **(4)** The Tribunal may review any determination of fact on which the decision or notice in question was based.
 
-- **(5)** On any appeal under subsection (1)(b), the Tribunal may—
+- **(5)** On any appeal under subsection (1)⁠(b), the Tribunal may—
 
   - **(a)** direct—
 

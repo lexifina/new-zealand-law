@@ -20,7 +20,7 @@
 
 - **(4)** Sections 96J to 96P apply, subject to any necessary modifications, to the approval of the agreement as so amended.
 
-- **(5)** Nothing in subsection (2)(a), (3), or (4) applies if the amendment to an approved information sharing agreement relates only to—
+- **(5)** Nothing in subsection (2)⁠(a), (3), or (4) applies if the amendment to an approved information sharing agreement relates only to—
 
   - **(a)** the fees and charges payable under the agreement; or
 

@@ -81,7 +81,7 @@ The information privacy principles are as follows:
 | (1) | Where an agency holds personal information in such a way that it can readily be retrieved, the individual concerned shall be entitled— |  |  |
 |  | (a) | to obtain from the agency confirmation of whether or not the agency holds such personal information; and |  |
 |  | (b) | to have access to that information. |  |
-| (2) | Where, in accordance with subclause (1)(b), an individual is given access to personal information, the individual shall be advised that, under principle 7, the individual may request the correction of that information. |  |  |
+| (2) | Where, in accordance with subclause (1)⁠(b), an individual is given access to personal information, the individual shall be advised that, under principle 7, the individual may request the correction of that information. |  |  |
 | (3) | The application of this principle is subject to the provisions of Parts 4 and 5. |  |  |
 |  |  |  |  |
 | Principle 7 |  |  |  |
@@ -151,11 +151,11 @@ The information privacy principles are as follows:
 
 ## History
 
-- Section 6 principle 2(2)(d)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
-- Section 6 principle 3(4)(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
-- Section 6 principle 10(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 6 principle 2(2)⁠(d)⁠(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 6 principle 3(4)⁠(c)⁠(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 6 principle 10(c)⁠(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 10(d): amended, on 27 February 2013, by section 5(1) of the Privacy Amendment Act 2013 (2013 No 1).
-- Section 6 principle 11(e)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 6 principle 11(e)⁠(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 11(f): amended, on 27 February 2013, by section 5(2) of the Privacy Amendment Act 2013 (2013 No 1).
 - Section 6 principle 12(2): amended, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 6 principle 12(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

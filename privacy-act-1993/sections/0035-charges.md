@@ -28,7 +28,7 @@
 
   - **(d)** the processing of the request, including deciding whether or not the request is to be granted and, if so, in what manner.
 
-- **(3)** An agency that is not a public sector agency may require the payment, by or on behalf of any individual who wishes to make a request pursuant to subclause (1)(a) or subclause (1)(b) of principle 6 or pursuant to principle 7, of a charge in respect of—
+- **(3)** An agency that is not a public sector agency may require the payment, by or on behalf of any individual who wishes to make a request pursuant to subclause (1)⁠(a) or subclause (1)⁠(b) of principle 6 or pursuant to principle 7, of a charge in respect of—
 
   - **(a)** the making available of information in compliance, in whole or in part, with the request; or
 

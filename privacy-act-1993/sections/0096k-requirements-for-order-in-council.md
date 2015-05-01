@@ -22,7 +22,7 @@ An Order in Council must—
 
   - **(iii)** state the adverse actions that the party can reasonably be expected to take as a result of sharing personal information under the agreement; and
 
-  - **(iv)** specify the procedure that the party must follow before taking adverse action against an individual as a result of sharing personal information under the agreement if the requirement in section 96Q(1) does not apply because of section 96R(a)(ii):
+  - **(iv)** specify the procedure that the party must follow before taking adverse action against an individual as a result of sharing personal information under the agreement if the requirement in section 96Q(1) does not apply because of section 96R(a)⁠(ii):
 
 - **(f)** state how a copy of the agreement can be accessed.
 

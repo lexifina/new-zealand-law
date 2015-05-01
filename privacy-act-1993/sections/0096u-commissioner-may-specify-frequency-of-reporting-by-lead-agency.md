@@ -1,12 +1,12 @@
 # Section 96U: Commissioner may specify frequency of reporting by lead agency
 
-- **(1)** The Commissioner may require a lead agency to prepare a report under section 96S(1)(b) either—
+- **(1)** The Commissioner may require a lead agency to prepare a report under section 96S(1)⁠(b) either—
 
   - **(a)** annually; or
 
   - **(b)** at less frequent intervals that the Commissioner may specify.
 
-- **(2)** In determining the appropriate frequency in subsection (1) of a report under section 96S(1)(b), the Commissioner must have regard to—
+- **(2)** In determining the appropriate frequency in subsection (1) of a report under section 96S(1)⁠(b), the Commissioner must have regard to—
 
   - **(a)** the costs of reporting:
 

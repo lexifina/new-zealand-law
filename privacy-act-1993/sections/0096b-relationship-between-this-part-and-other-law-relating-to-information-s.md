@@ -10,7 +10,7 @@
 
     - **(ii)** in circumstances where an exemption from or a modification to any 1 or more of the information privacy principles or any code of practice is not required to make the sharing of the information lawful.
 
-- **(2)** Without limiting subsection (1)(a),—
+- **(2)** Without limiting subsection (1)⁠(a),—
 
   - **(a)** this Part does not limit section 7, 54 or 57; and
 

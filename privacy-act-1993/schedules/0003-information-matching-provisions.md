@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | Accident Compensation Act 2001 |  | Sections 246, 280, and 281 |
 | Accident Insurance Act 1998 |  | Sections 370 and 371 (as saved by section 343 of the Accident Compensation Act 2001) |
-| Births, Deaths, Marriages, and Relationships Registration Act 1995 |  | Sections 78A and 78B |
+| Births, Deaths, Marriages, and Relationships Registration Act 1995 |  | Sections 78Aand 78B |
 | Citizenship Act 1977 |  | Section 26A |
 | Corrections Act 2004 |  | Sections 180 to 180D, 181, 182, and 204 |
 | Customs and Excise Act 1996 |  | Sections 280 to 280D, 280K, 280L and 280H |
@@ -17,7 +17,7 @@
 | Immigration Act 2009 |  | Sections 294, 295, 298, 299, and 300 |
 | Motor Vehicle Sales Act 2003 |  | Sections 120 to 123 |
 | Social Security Act 1964 |  | Sections 126A, 126AB, and 126AC |
-| Social Welfare (Transitional Provisions) Act 1990 |  | Section 19D(3)(b) |
+| Social Welfare (Transitional Provisions) Act 1990 |  | Section 19D(3)⁠(b) |
 | Student Loan Scheme Act 2011 |  | Section 208 |
 | Tax Administration Act 1994 |  | Sections 46A, 82, 83, 84, 85, 85A, 85B, 85E, 85G, and 85H |
 
@@ -31,7 +31,7 @@
 
 > Schedule 3: amended, on 20 May 2010, by section 78(3) of the Education Amendment Act 2010 (2010 No 25).
 
-> Schedule 3: amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+> Schedule 3: amended, on 3 March 2010, pursuant to section 5(1)⁠(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 > Schedule 3: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
@@ -53,7 +53,7 @@
 
 > Schedule 3: amended, on 21 June 2005, by section 3 of the Privacy Amendment Act 2005 (2005 No 80).
 
-> Schedule 3: amended, on 1 June 2005, by section 205(2)(a) of the Corrections Act 2004 (2004 No 50).
+> Schedule 3: amended, on 1 June 2005, by section 205(2)⁠(a) of the Corrections Act 2004 (2004 No 50).
 
 > Schedule 3: amended, on 1 April 2005, by section 25(1) of the Taxation (Working for Families) Act 2004 (2004 No 52).
 

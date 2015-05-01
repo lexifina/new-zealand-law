@@ -12,7 +12,7 @@
 
   - **(c)** carry out any other responsibilities imposed by this Part.
 
-- **(2)** A lead agency does not need to comply with subsection (1)(a)(ii) if the relevant Minister designates an Internet site maintained by or on behalf of another public sector agency as the Internet site where a copy of the agreement is to be made accessible free of charge.
+- **(2)** A lead agency does not need to comply with subsection (1)⁠(a)⁠(ii) if the relevant Minister designates an Internet site maintained by or on behalf of another public sector agency as the Internet site where a copy of the agreement is to be made accessible free of charge.
 
 - **(3)** To avoid doubt, nothing in this section applies to a party to an information sharing agreement that is not the lead agency except as provided in subsection (2).
 

@@ -4,7 +4,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - **(a)** providing the procedure for the service of notices and documents under this Act:
 
-- **(aa)** prescribing the matters that the Commissioner may specify to a lead agency as matters that are to be included in a report by the lead agency under section 96S(1)(b):
+- **(aa)** prescribing the matters that the Commissioner may specify to a lead agency as matters that are to be included in a report by the lead agency under section 96S(1)⁠(b):
 
 - **(b)** providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
