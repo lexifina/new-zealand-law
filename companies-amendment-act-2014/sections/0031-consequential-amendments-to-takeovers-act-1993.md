@@ -18,13 +18,9 @@
 
   - **(f)** includes a person in accordance with whose directions or instructions a person referred to in paragraphs (a) to (e) may be required or is accustomed to act in respect of the performance or exercise of duties or powers as, or comparable to those of, a director
 
-  .
-
 - **(3)** Section 8(1) is amended by inserting the following paragraph after paragraph (ea):
 
   - **(eb)** to consider applications for an order under section 236(1) of the Companies Act 1993 that affects the voting rights of a code company (within the meaning of that term in section 236A of the Companies Act 1993), and to indicate whether or not it has an objection to such an order:
-
-  .
 
 - **(4)** The following section is inserted after section 23:
 

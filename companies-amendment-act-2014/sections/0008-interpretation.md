@@ -15,5 +15,3 @@ Section 2(1) is amended by inserting the following definitions in their appropri
 - **(b)** is itself not a subsidiary of any body corporate
 
 **ultimate holding company information** has the meaning set out in section 94A
-
-.

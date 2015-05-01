@@ -4,8 +4,6 @@
 
   - **(ca)** a document sent by email is deemed to have been received on the working day following the day on which it was sent:
 
-  .
-
 - **(2)** Section 392(1) is amended by adding the following paragraph:
 
   - **(f)** in proving service of a document by email, it is sufficient to prove that—

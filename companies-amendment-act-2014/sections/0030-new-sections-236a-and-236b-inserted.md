@@ -18,7 +18,7 @@ The following sections are inserted after section 236:
 
 - **(3)** The court need not approve a proposed arrangement or amalgamation merely because the Takeovers Panel has no objection to an order being made under section 236(1).
 
-- **(4)** For the purposes of subsection (2)(a), the code company's shareholders may only approve the arrangement or amalgamation in the following way:
+- **(4)** For the purposes of subsection (2)⁠(a), the code company's shareholders may only approve the arrangement or amalgamation in the following way:
 
   - **(a)** by a resolution approved by a majority of 75% of the votes of the shareholders in each interest class entitled to vote and voting on the question; and
 

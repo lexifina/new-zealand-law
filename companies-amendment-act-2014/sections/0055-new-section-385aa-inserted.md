@@ -4,7 +4,7 @@ The following section is inserted after section 385:
 
 ## 385AA: Additional power for Registrar or FMA to prohibit persons from managing companies
 
-- **(1)** This section applies in relation to a company that has been removed from the New Zealand register on any of the grounds described in section 318(1)(ba), (bb), (bc), or (bd).
+- **(1)** This section applies in relation to a company that has been removed from the New Zealand register on any of the grounds described in section 318(1)⁠(ba), (bb), (bc), or (bd).
 
 - **(2)** The Registrar or the FMA may, by notice in writing given to a person, prohibit that person from being a director or promoter of a company, or being concerned in, or taking part (whether directly or indirectly) in the management of a company, during such period not exceeding 10 years after the date of the notice as is specified in the notice.
   Every notice must be published in the *Gazette*.

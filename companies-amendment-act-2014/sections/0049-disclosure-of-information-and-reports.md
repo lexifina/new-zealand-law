@@ -6,7 +6,7 @@
 
   - **(b)** inserting , 365F, 365G, or 365H after section 365.
 
-- **(2)** Section 366(1)(g) is amended by inserting except in the case of an authorisation under section 365F, 365G, or 365H, before any person.
+- **(2)** Section 366(1)⁠(g) is amended by inserting except in the case of an authorisation under section 365F, 365G, or 365H, before any person.
 
 - **(3)** Section 366 is amended by inserting the following subsections after subsection (1):
 
@@ -72,4 +72,4 @@
 
 - **(4)** Section 366(2) and (3) are amended by inserting , 365F, 365G, or 365H after section 365.
 
-- **(5)** Section 366(3)(c) is amended by omitting (1) or subsection (2) and substituting (1), (1A), (1B), or (2).
+- **(5)** Section 366(3)⁠(c) is amended by omitting (1) or subsection (2) and substituting (1), (1A), (1B), or (2).

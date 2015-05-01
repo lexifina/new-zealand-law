@@ -9,5 +9,3 @@ The following section is inserted after section 367:
 - **(2)** The Official Information Act 1982 does not apply to director information.
 
 - **(3)** In this section, **director information** means a director's date and place of birth.
-
-.

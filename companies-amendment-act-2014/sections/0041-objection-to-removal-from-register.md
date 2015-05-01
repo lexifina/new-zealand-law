@@ -1,6 +1,6 @@
 # Section 41: Objection to removal from register
 
-- **(1)** Section 321(1)(a) is amended by—
+- **(1)** Section 321(1)⁠(a) is amended by—
 
   - **(a)** omitting still; and
 
@@ -13,7 +13,7 @@
 |  | *Grounds for removal* |  | *Grounds for objection* |
 | --- | --- | --- | --- |
 |  | The company does not comply with section 10 |  | The company complies with section 10 |
-|  | The company has failed to respond to a requirement made under section 365(1)(caaa) or (c) |  | The company has responded to the requirement made under section 365(1)(caaa) or (c) |
+|  | The company has failed to respond to a requirement made under section 365(1)⁠(caaa) or (c) |  | The company has responded to the requirement made under section 365(1)⁠(caaa) or (c) |
 |  | The Registrar has reasonable grounds to believe that the company, or 1 or more of its directors or shareholders, has failed to respond to a requirement made in relation to that or another company under section 365F or 365G |  | Information has been disclosed as required by the Registrar under section 365F or 365G (in accordance with any specification under section 365H) |
 |  | The Registrar has reasonable grounds to believe that the company, or 1 or more of its directors or shareholders, has intentionally provided the Registrar with inaccurate information |  | The company has provided accurate information or inaccurate information was provided unintentionally |
 |  | The Registrar has reasonable grounds to believe that the company, or 1 or more of its directors or shareholders, has failed to comply with duties relating to the company under this Act or the Financial Reporting Act 1993 in a serious or persistent way |  | There has been no serious or persistent failure to comply with duties relating to the company under this Act or the Financial Reporting Act 1993 |

@@ -66,7 +66,7 @@ The following sections and headings are inserted after section 365:
 
   **shareholder** means a holder of a share.
 
-- **(3)** For the purposes of subsection (1)(a), **director** means,—
+- **(3)** For the purposes of subsection (1)⁠(a), **director** means,—
 
   - **(a)** in relation to a company, any person occupying the position of a director of the company by whatever name called:
 
@@ -76,7 +76,7 @@ The following sections and headings are inserted after section 365:
 
   - **(d)** in relation to a body corporate or unincorporate other than a company, partnership, or limited partnership, any person occupying a position in the body that is comparable with that of a director of a company.
 
-- **(4)** For the purposes of subsection (1)(d), a body corporate (**A**) is **related** to another body corporate (**B**) if—
+- **(4)** For the purposes of subsection (1)⁠(d), a body corporate (**A**) is **related** to another body corporate (**B**) if—
 
   - **(a)** B is A's holding company or subsidiary; or
 
@@ -112,11 +112,11 @@ A person (*A*) does not have a control interest in a share under section 365B me
 
   - **(c)** control interests that any other person (whom the specified person must identify by name and with current contact details) has in shares of a company and of the circumstances that give rise to the other person's interests.
 
-- **(2)** However, a matter referred to in subsection (1)(c) need only be disclosed to the extent to which it is known to the specified person required to make the disclosure.
+- **(2)** However, a matter referred to in subsection (1)⁠(c) need only be disclosed to the extent to which it is known to the specified person required to make the disclosure.
 
 - **(3)** Subsection (1) applies regardless of whether the shares referred to in subsection (1) have voting rights or not or are issued or yet to be issued.
 
-- **(4)** Sections 365B to 365E apply in determining whether or not a person has a power referred to in subsection (1)(b) (and for this purpose every reference in those sections to a control interest must be read as including a reference to the power to acquire a control interest).
+- **(4)** Sections 365B to 365E apply in determining whether or not a person has a power referred to in subsection (1)⁠(b) (and for this purpose every reference in those sections to a control interest must be read as including a reference to the power to acquire a control interest).
 
 - **(5)** The person must disclose the information required under subsection (1) in accordance with any specifications under section 365H.
 
@@ -173,5 +173,3 @@ When exercising a power described in section 365F or 365G, the Registrar (or a p
 - **(c)** whether the information must be verified by the production of original documents or certified copies of original documents or by a statutory declaration.
 
 ### Other matters relating to Registrar's powers
-
-.

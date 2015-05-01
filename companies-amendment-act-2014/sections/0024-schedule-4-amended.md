@@ -7,5 +7,3 @@
   - **(ga)** if a director is resident in an enforcement country, the prescribed information in respect of the company or companies in that country of which the director is a director:
 
   - **(gb)** the company's ultimate holding company information:
-
-  .
