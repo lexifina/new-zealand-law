@@ -22,5 +22,5 @@ The purposes of the register are—
 
 ## History
 
-- Section 26(a)(ii)(B): amended, on 1 July 2014, by section 21 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 26(a)(ii)(BA): inserted, on 1 July 2010, by section 19 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 26(a)⁠(ii)⁠(B): amended, on 1 July 2014, by section 21 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 26(a)⁠(ii)⁠(BA): inserted, on 1 July 2010, by section 19 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

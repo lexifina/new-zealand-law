@@ -8,7 +8,7 @@
 
   - **(c)** a financial service provider signs a written acceptance of the certification in accordance with section 49B.
 
-- **(2)** A certification may be specific to a particular service or class of services or may be general (but is effective only in relation to services provided after all of the requirements of subsection (1)(a) to (c) are met).
+- **(2)** A certification may be specific to a particular service or class of services or may be general (but is effective only in relation to services provided after all of the requirements of subsection (1)⁠(a) to (c) are met).
 
 ## History
 

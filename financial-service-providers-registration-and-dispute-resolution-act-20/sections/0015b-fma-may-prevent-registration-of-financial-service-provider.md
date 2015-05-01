@@ -12,7 +12,7 @@
 
   - **(c)** give its reasons for that direction.
 
-- **(4)** Before giving a direction under subsection (3)(b), the FMA must—
+- **(4)** Before giving a direction under subsection (3)⁠(b), the FMA must—
 
   - **(a)** give the applicant—
 
@@ -22,9 +22,9 @@
 
     - **(iii)** a date (being not less than 10 working days after the date of the notice referred to in subparagraph (i)) by which the applicant may make written submissions to the FMA in relation to its proposed direction; and
 
-  - **(b)** consider any submissions received in accordance with paragraph (a)(iii).
+  - **(b)** consider any submissions received in accordance with paragraph (a)⁠(iii).
 
-- **(5)** The Registrar must comply with a direction given under subsection (3)(b).
+- **(5)** The Registrar must comply with a direction given under subsection (3)⁠(b).
 
 - **(6)** A provider who is not satisfied with a direction given under this section may appeal to the High Court under section 42.
 

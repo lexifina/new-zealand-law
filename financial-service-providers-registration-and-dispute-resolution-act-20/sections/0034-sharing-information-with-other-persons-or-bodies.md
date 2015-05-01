@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 34(4)(d): replaced, on 1 July 2014, by section 24 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 34(4)⁠(d): replaced, on 1 July 2014, by section 24 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

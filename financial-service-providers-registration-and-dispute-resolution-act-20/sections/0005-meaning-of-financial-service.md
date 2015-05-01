@@ -6,7 +6,7 @@
 
   - **(ab)** a broking service (including a custodial service):
 
-  - **(b)** acting as a deposit taker as defined in the Reserve Bank of New Zealand Act 1989:
+  - **(b)** being a licensed NBDT, as defined in the Non-bank Deposit Takers Act 2013:
 
   - **(c)** being a registered bank:
 
@@ -56,14 +56,15 @@
 
 ## History
 
-- Section 5(1)(ab): inserted, on 1 July 2010, by section 8(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 5(1)(ab): amended, on 1 April 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5(1)(i): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5(1)(ia): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5(1)(ib): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5(1)(ic): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5(1)(id): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5(1)(k): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5(1)(m): replaced, on 1 July 2010, by section 8(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 5(1)⁠(ab): inserted, on 1 July 2010, by section 8(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 5(1)⁠(ab): amended, on 1 April 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)⁠(b): replaced, on 1 May 2015, by section 91(2) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 5(1)⁠(i): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)⁠(ia): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)⁠(ib): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)⁠(ic): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)⁠(id): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)⁠(k): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)⁠(m): replaced, on 1 July 2010, by section 8(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 5(2): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(3): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

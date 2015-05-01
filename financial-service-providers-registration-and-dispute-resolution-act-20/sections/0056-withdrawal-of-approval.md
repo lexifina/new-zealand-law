@@ -18,7 +18,7 @@
 
     - **(ii)** any further information requested by the Minister under section 69:
 
-    - **(iii)** an independent review as required by the rule described in section 63(1)(q):
+    - **(iii)** an independent review as required by the rule described in section 63(1)⁠(q):
 
   - **(f)** the person responsible for the scheme has not notified the Minister in accordance with section 65 before changing the rules about the scheme:
 
@@ -26,7 +26,7 @@
 
   - **(h)** the scheme no longer satisfies the principles in section 52(2).
 
-- **(2)** When considering whether to withdraw an approval, the Minister must have regard to the considerations referred to in section 52(1)(a) to (g) in light of the principles listed in section 52(2).
+- **(2)** When considering whether to withdraw an approval, the Minister must have regard to the considerations referred to in section 52(1)⁠(a) to (g) in light of the principles listed in section 52(2).
 
 - **(3)** The Minister must withdraw the approval of an approved dispute resolution scheme if the person responsible for the scheme so requests, with effect from any future date requested.
 
@@ -44,6 +44,6 @@
 
 ## History
 
-- Section 56(1)(ba): inserted, on 1 July 2014, by section 33(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 56(1)(e)(iii): amended, on 1 July 2014, by section 33(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 56(1)⁠(ba): inserted, on 1 July 2014, by section 33(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 56(1)⁠(e)⁠(iii): amended, on 1 July 2014, by section 33(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 56(3A): inserted, on 1 July 2014, by section 33(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

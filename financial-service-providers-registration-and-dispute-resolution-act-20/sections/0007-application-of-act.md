@@ -33,6 +33,6 @@
 ## History
 
 - Section 7: replaced, on 1 July 2010, by section 9 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 7(2)(d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 7(2)(g): repealed, on 1 July 2014, by section 8 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 7(2)(j): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 7(2)⁠(d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 7(2)⁠(g): repealed, on 1 July 2014, by section 8 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 7(2)⁠(j): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

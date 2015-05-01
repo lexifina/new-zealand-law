@@ -12,7 +12,7 @@
 
   - **(d)** if there is a series of material complaints about a particular broker or class of broker, communicate that fact to the FMA.
 
-- **(2)** In subsection (1)(ca), **consumer credit contract**—
+- **(2)** In subsection (1)⁠(ca), **consumer credit contract**—
 
   - **(a)** has the same meaning as in section 11 of the Credit Contracts and Consumer Finance Act 2003; and
 
@@ -20,8 +20,8 @@
 
 ## History
 
-- Section 67(1)(a): amended, on 1 July 2014, by section 38(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 67(1)(ca): inserted, on 1 July 2014, by section 38(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 67(1)(d): inserted, on 1 July 2010, by section 29 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 67(1)(d): amended, on 1 July 2014, by section 38(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 67(1)⁠(a): amended, on 1 July 2014, by section 38(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 67(1)⁠(ca): inserted, on 1 July 2014, by section 38(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 67(1)⁠(d): inserted, on 1 July 2010, by section 29 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 67(1)⁠(d): amended, on 1 July 2014, by section 38(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 67(2): inserted, on 1 July 2014, by section 38(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

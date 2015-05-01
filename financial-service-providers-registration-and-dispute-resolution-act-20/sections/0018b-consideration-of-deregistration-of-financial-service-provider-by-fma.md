@@ -18,7 +18,7 @@
 
     - **(iii)** a date (being not less than 20 working days after the date of the notice referred to in subparagraph (i)) by which the applicant may make written submissions to the FMA in relation to its proposed direction; and
 
-  - **(b)** consider any submissions received in accordance with paragraph (a)(iii); and
+  - **(b)** consider any submissions received in accordance with paragraph (a)⁠(iii); and
 
   - **(c)** either,—
 
@@ -30,7 +30,7 @@
 
 - **(4)** A provider who is not satisfied with a direction given under this section may appeal to the High Court under section 42.
 
-- **(5)** Sections 19 and 20 do not apply if a financial service provider is deregistered as a result of a direction given under subsection (3)(c)(i).
+- **(5)** Sections 19 and 20 do not apply if a financial service provider is deregistered as a result of a direction given under subsection (3)⁠(c)⁠(i).
 
 ## History
 

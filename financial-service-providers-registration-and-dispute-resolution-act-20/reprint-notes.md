@@ -21,7 +21,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014
 
-Non-bank Deposit Takers Act 2013 (2013 No 104): section 91(3)
+Non-bank Deposit Takers Act 2013 (2013 No 104): section 91
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 

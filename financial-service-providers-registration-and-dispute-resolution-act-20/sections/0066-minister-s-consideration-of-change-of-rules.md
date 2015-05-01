@@ -10,7 +10,7 @@
 
     - **(ii)** the requirements of section 63.
 
-- **(2)** If subsection (1)(b) applies, the rule change must not be made.
+- **(2)** If subsection (1)⁠(b) applies, the rule change must not be made.
 
 - **(3)** The Minister must comply with subsection (1) within 45 working days of the notification of the change of rules unless the Minister, within those 45 working days,—
 

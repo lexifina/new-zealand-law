@@ -26,10 +26,10 @@
 
 ## History
 
-- Section 16(1)(a)(ii): repealed, on 1 July 2014, by section 16(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 16(1)(a)(iia): inserted, on 1 July 2010, by section 15 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 16(1)(aa): inserted, on 1 July 2014, by section 16(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 16(1)(ab): inserted, on 1 July 2014, by section 16(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 16(2): amended, on 1 July 2014, by section 16(3)(a) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 16(2): amended, on 1 July 2014, by section 16(3)(b) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 16(1)⁠(a)⁠(ii): repealed, on 1 July 2014, by section 16(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 16(1)⁠(a)⁠(iia): inserted, on 1 July 2010, by section 15 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 16(1)⁠(aa): inserted, on 1 July 2014, by section 16(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 16(1)⁠(ab): inserted, on 1 July 2014, by section 16(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 16(2): amended, on 1 July 2014, by section 16(3)⁠(a) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 16(2): amended, on 1 July 2014, by section 16(3)⁠(b) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 16(3): inserted, on 1 July 2014, by section 16(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

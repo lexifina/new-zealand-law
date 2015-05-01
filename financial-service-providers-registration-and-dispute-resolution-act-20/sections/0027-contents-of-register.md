@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 27(1)(b): amended, on 1 July 2014, by section 22(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 27(1)(ba): inserted, on 1 July 2010, by section 20 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 27(1)⁠(b): amended, on 1 July 2014, by section 22(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 27(1)⁠(ba): inserted, on 1 July 2010, by section 20 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 27(2): inserted, on 1 July 2014, by section 22(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 27(3): inserted, on 1 July 2014, by section 22(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

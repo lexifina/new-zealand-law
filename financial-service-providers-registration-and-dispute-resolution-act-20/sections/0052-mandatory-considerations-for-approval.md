@@ -48,4 +48,4 @@
 
 ## History
 
-- Section 52(1)(da): inserted, on 1 July 2014, by section 32 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 52(1)⁠(da): inserted, on 1 July 2014, by section 32 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

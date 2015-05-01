@@ -10,4 +10,4 @@
 
   - **(c)** the prescribed fee (if any).
 
-- **(3)** The Minister may request the applicant to supply further information or documentation relating to the matters referred to in subsection (2)(a) or (b).
+- **(3)** The Minister may request the applicant to supply further information or documentation relating to the matters referred to in subsection (2)⁠(a) or (b).

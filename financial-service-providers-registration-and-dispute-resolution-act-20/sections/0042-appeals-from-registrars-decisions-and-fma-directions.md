@@ -25,6 +25,6 @@
 - Section 42 heading: amended, on 1 July 2014, by section 26(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 42(1A): inserted, on 1 July 2014, by section 26(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 42(2): amended, on 1 July 2014, by section 26(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 42(3)(a): amended, on 1 July 2014, by section 26(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 42(3)(b): amended, on 1 July 2014, by section 26(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 42(3)(c): replaced, on 1 July 2014, by section 26(5) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 42(3)⁠(a): amended, on 1 July 2014, by section 26(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 42(3)⁠(b): amended, on 1 July 2014, by section 26(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 42(3)⁠(c): replaced, on 1 July 2014, by section 26(5) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
