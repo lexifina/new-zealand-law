@@ -1,0 +1,17 @@
+# Section 107: New section 403A inserted (Regulations made on recommendation of Minister)
+
+After section 403, insert:
+
+## 403A: Regulations made on recommendation of Minister
+
+- **(1)** Regulations made under this Part may be made only on the recommendation of the Minister, except as provided in subsection (2).
+
+- **(2)** Any regulations made under the following provisions may, if they relate to appeals or other matters in the Tribunal, be made only on the recommendation of the Minister for Courts, after consultation with the Minister:
+
+  - **(a)** section 400(d):
+
+  - **(b)** section 400(e):
+
+  - **(c)** section 400(f):
+
+  - **(d)** section 400(i).
