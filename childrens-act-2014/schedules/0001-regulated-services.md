@@ -24,7 +24,7 @@ The following are regulated services for the purposes of Part 3:
 
 - **(7)** services provided as part of a condition of bail made under the Bail Act 2000:
 
-- **(8)** services and facilities of the kind referred to in sections 4(a) and 7(2)(b)(i) of the Children, Young Persons, and Their Families Act 1989:
+- **(8)** services and facilities of the kind referred to in sections 4(a) and 7(2)﻿(b)﻿(i) of the Children, Young Persons, and Their Families Act 1989:
 
 - **(9)** social or support services, including (but not limited to) victim support services, drug and alcohol rehabilitation services, and childcare services:
 

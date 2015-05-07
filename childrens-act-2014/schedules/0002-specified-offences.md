@@ -8,6 +8,8 @@
 
   - **(2)** section 98AA (dealing in people under 18 for sexual exploitation):
 
+  - **(2A)** section 124A (indecent communication with young person under 16):
+
   - **(3)** section 128B (sexual violation):
 
   - **(4)** section 129 (attempted sexual violation and assault with intent to commit sexual violation):
@@ -81,6 +83,8 @@
   - **(38)** section 209 (kidnapping):
 
   - **(39)** section 210 (abduction of young person under 16).
+
+> Schedule 2 clause 1(2A): inserted, on 7 May 2015, by section 4 of the Vulnerable Children (Children’s Worker Safety Checking—Indecency Offence) Amendment Act 2015 (2015 No 46).
 
 - **(2)** An offence that is equivalent to an offence against any section of the Crimes Act 1961 referred to in clause 1, but that was committed against a provision of the Crimes Act 1961 that has been repealed, is a specified offence.
 

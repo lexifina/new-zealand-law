@@ -2,7 +2,7 @@
 
 - **(1)** This section amends the Crown Organisations (Criminal Liability) Act 2002.
 
-- **(2)** After section 6(1)(d), insert:
+- **(2)** After section 6(1)﻿(d), insert:
 
   - **(e)** an offence against Part 3 of the Vulnerable Children Act 2014.
 

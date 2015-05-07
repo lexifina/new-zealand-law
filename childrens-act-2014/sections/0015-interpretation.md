@@ -62,7 +62,7 @@
 
   - **(c)** the manager or managers of a private school that is registered under section 35A of that Act.
 
-- **(2)** The Governor-General may, by Order in Council, prescribe, for the purposes of paragraph (c)(ii) of the definition of children's services in subsection (1), classes, descriptions, or kinds of services—
+- **(2)** The Governor-General may, by Order in Council, prescribe, for the purposes of paragraph (c)﻿(ii) of the definition of children's services in subsection (1), classes, descriptions, or kinds of services—
 
   - **(a)** provided to adults living in households that include 1 or more children; and
 

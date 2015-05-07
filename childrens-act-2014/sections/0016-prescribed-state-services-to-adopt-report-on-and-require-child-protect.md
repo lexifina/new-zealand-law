@@ -10,7 +10,7 @@ The chief executive of a prescribed State service must ensure that the service,�
 
   - **(iii)** reviews the policy within 3 years of the date of its first adoption, or of its most recent review, under this section; and
 
-- **(b)** ensures that every contract, or funding arrangement, that after that commencement the chief executive or the service (in either case, acting on the Crown's behalf, or independently) enters into with an independent person requires the person as soon as is practicable to adopt (and to review in accordance with paragraph (a)(iii)) a child protection policy if, in the opinion of the chief executive of the State service,—
+- **(b)** ensures that every contract, or funding arrangement, that after that commencement the chief executive or the service (in either case, acting on the Crown's behalf, or independently) enters into with an independent person requires the person as soon as is practicable to adopt (and to review in accordance with paragraph (a)﻿(iii)) a child protection policy if, in the opinion of the chief executive of the State service,—
 
   - **(i)** the person is or becomes a provider of children's services; and
 
@@ -18,6 +18,6 @@ The chief executive of a prescribed State service must ensure that the service,�
 
 - **(c)** reports in its annual report (under section 43 of the Public Finance Act 1989 or another enactment) on whether, or on the extent to which,—
 
-  - **(i)** its operations have implemented any policy it is required to adopt under paragraph (a)(i); and
+  - **(i)** its operations have implemented any policy it is required to adopt under paragraph (a)﻿(i); and
 
   - **(ii)** its contracts and funding arrangements have complied with paragraph (b).

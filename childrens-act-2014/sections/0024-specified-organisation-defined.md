@@ -6,13 +6,13 @@
 
   - **(b)** an individual or organisation that is funded (whether wholly or partly and whether directly or indirectly) by a State service to provide regulated services:
 
-  - **(c)** on and after the date that is 2 years after the date on which this Part comes into force (or any earlier date specified in regulations made under section 33(1)(b)),—
+  - **(c)** on and after the date that is 2 years after the date on which this Part comes into force (or any earlier date specified in regulations made under section 33(1)﻿(b)),—
 
     - **(i)** local authorities; and
 
     - **(ii)** individuals and organisations that are funded (whether wholly or partly and whether directly or indirectly) by a local authority to provide regulated services.
 
-- **(2)** Despite subsection (1), an individual or organisation is not a specified organisation if it is declared by regulations made under section 33(1)(c) not to be a specified organisation for the purposes of this Part.
+- **(2)** Despite subsection (1), an individual or organisation is not a specified organisation if it is declared by regulations made under section 33(1)﻿(c) not to be a specified organisation for the purposes of this Part.
 
 - **(3)** Despite subsection (1), the following are not specified organisations:
 

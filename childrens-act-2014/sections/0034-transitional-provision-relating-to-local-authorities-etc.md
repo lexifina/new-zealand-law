@@ -2,7 +2,7 @@
 
 - **(1)** In this section,—
 
-  **original specified organisation** means an organisation referred to in section 24(1)(a) or (b) (being an organisation that is a specified organisation on the date on which this section comes into force)
+  **original specified organisation** means an organisation referred to in section 24(1)﻿(a) or (b) (being an organisation that is a specified organisation on the date on which this section comes into force)
 
   **later specified organisation** means an organisation that becomes a specified organisation at any time after this section comes into force.
 

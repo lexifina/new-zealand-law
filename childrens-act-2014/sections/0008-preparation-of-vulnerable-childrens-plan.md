@@ -1,6 +1,6 @@
 # Section 8: Preparation of vulnerable children’s plan
 
-- **(1)** The chief executives of the children’s agencies must after priorities are set or changed under section 7 work together to do both of the following no later than a date specified (under this subsection and, if applicable, section 12(1)(b)) by the responsible Minister:
+- **(1)** The chief executives of the children’s agencies must after priorities are set or changed under section 7 work together to do both of the following no later than a date specified (under this subsection and, if applicable, section 12(1)﻿(b)) by the responsible Minister:
 
   - **(a)** develop a draft vulnerable children’s plan; and
 
@@ -12,9 +12,9 @@
 
   - **(b)** refer it to the chief executives of the children’s agencies for reconsideration, together with the Minister’s reasons for referring it back to the chief executives.
 
-- **(3)** The chief executives, on receiving a referral under subsection (2)(b), must reconsider the draft plan and, as soon as practicable, submit a revised draft plan to the Minister for approval under subsection (1).
+- **(3)** The chief executives, on receiving a referral under subsection (2)﻿(b), must reconsider the draft plan and, as soon as practicable, submit a revised draft plan to the Minister for approval under subsection (1).
 
-- **(4)** The vulnerable children’s plan must, after it is approved by the responsible Minister, be published (with, or without, any related reports accompanying the draft plan submitted for approval under subsection (1)(b))—
+- **(4)** The vulnerable children’s plan must, after it is approved by the responsible Minister, be published (with, or without, any related reports accompanying the draft plan submitted for approval under subsection (1)﻿(b))—
 
   - **(a)** in the *Gazette*; or
 
