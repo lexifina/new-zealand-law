@@ -13,7 +13,7 @@
 - [Section 3A: Publication may be age-restricted if it contains highly offensive language likely to cause serious harm](sections/0003a-publication-may-be-age-restricted-if-it-contains-highly-offensive-lang.md)
 - [Section 3B: Publication may be age-restricted if likely to be injurious to public good for specified reasons](sections/0003b-publication-may-be-age-restricted-if-likely-to-be-injurious-to-public.md)
 - [Section 3C: Procedure for classification under sections 3A and 3B](sections/0003c-procedure-for-classification-under-sections-3a-and-3b.md)
-- [Section 3D: How sections 3A and 3B relate to sections 3 and 23(2)(c)](sections/0003d-how-sections-3a-and-3b-relate-to-sections-3-and-23-2-c.md)
+- [Section 3D: How sections 3A and 3B relate to sections 3 and 23(2)﻿(c)](sections/0003d-how-sections-3a-and-3b-relate-to-sections-3-and-23-2-c.md)
 - [Section 4: Classification of publications a matter of expert judgment](sections/0004-classification-of-publications-a-matter-of-expert-judgment.md)
 - [Section 5: Act to bind the Crown](sections/0005-act-to-bind-the-crown.md)
 
@@ -259,6 +259,7 @@
 - [Section 131A: Offences relating to possession of objectionable publications and involving knowledge](sections/0131a-offences-relating-to-possession-of-objectionable-publications-and-invo.md)
 - [Section 132: Exhibiting parts of a publication](sections/0132-exhibiting-parts-of-a-publication.md)
 - [Section 132A: Aggravating factor to be taken into account in sentencing, etc, for certain publications offences](sections/0132a-aggravating-factor-to-be-taken-into-account-in-sentencing-etc-for-cert.md)
+- [Section 132B: Presumption of imprisonment for repeat offenders](sections/0132b-presumption-of-imprisonment-for-repeat-offenders.md)
 
 *Miscellaneous offences*
 
@@ -277,8 +278,8 @@
 - [Section 141A: Offences punishable on conviction on indictment](sections/0141a-offences-punishable-on-conviction-on-indictment.md) *(repealed)*
 - [Section 142: Offences punishable on summary conviction](sections/0142-offences-punishable-on-summary-conviction.md) *(repealed)*
 - [Section 143: Time for filing charging document](sections/0143-time-for-filing-charging-document.md)
-- [Section 144: Leave of Attorney-General to prosecute](sections/0144-leave-of-attorney-general-to-prosecute.md)
-- [Section 145: Delegation of powers by Commissioner of Police](sections/0145-delegation-of-powers-by-commissioner-of-police.md)
+- [Section 144: Attorney-General's consent required for private prosecutions of certain publications offences](sections/0144-attorney-general-s-consent-required-for-private-prosecutions-of-certai.md)
+- [Section 145: Delegation of powers by Commissioner of Police](sections/0145-delegation-of-powers-by-commissioner-of-police.md) *(repealed)*
 - [Section 145A: Extraterritorial jurisdiction for certain offences as required by Optional Protocol](sections/0145a-extraterritorial-jurisdiction-for-certain-offences-as-required-by-opti.md)
 - [Section 145B: Attorney-General's consent required where jurisdiction claimed under section 145A](sections/0145b-attorney-general-s-consent-required-where-jurisdiction-claimed-under-s.md)
 - [Section 145C: Offences deemed to be included in extradition treaties](sections/0145c-offences-deemed-to-be-included-in-extradition-treaties.md)

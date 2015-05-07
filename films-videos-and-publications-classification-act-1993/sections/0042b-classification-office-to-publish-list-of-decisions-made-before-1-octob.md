@@ -8,7 +8,7 @@
 
   - **(c)** supply to any person on request, and on payment of a fee (if any), a copy of any such list.
 
-- **(2)** Any fee charged under subsection (1)(c) must be no more than is reasonably required to recover the cost of supplying the list.
+- **(2)** Any fee charged under subsection (1)﻿(c) must be no more than is reasonably required to recover the cost of supplying the list.
 
 ## History
 

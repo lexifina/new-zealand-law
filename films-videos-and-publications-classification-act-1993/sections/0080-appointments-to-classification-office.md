@@ -1,6 +1,6 @@
 # Section 80: Appointments to Classification Office
 
-- **(1)** The Chief Censor and the Deputy Chief Censor must be appointed under section 28(1)(b) of the Crown Entities Act 2004 by the Governor-General on the recommendation of the Minister acting with the concurrence of the Minister of Women's Affairs and the Minister of Justice.
+- **(1)** The Chief Censor and the Deputy Chief Censor must be appointed under section 28(1)﻿(b) of the Crown Entities Act 2004 by the Governor-General on the recommendation of the Minister acting with the concurrence of the Minister of Women's Affairs and the Minister of Justice.
 
 - **(2)** The Chief Censor may from time to time, under clause 2 of Schedule 1, appoint as classification officers persons to assist the Chief Censor and the Deputy Chief Censor in carrying out their functions and powers under this Act.
 

@@ -6,7 +6,7 @@
 
   - **(b)** the Secretary.
 
-- **(1A)** For the purpose of subsection (1), a decision is given when the Board gives written notice, under section 55(1)(c), of its decision and of the reasons for its decision.
+- **(1A)** For the purpose of subsection (1), a decision is given when the Board gives written notice, under section 55(1)﻿(c), of its decision and of the reasons for its decision.
 
 - **(2)** Subject to section 60, either before or immediately after the lodging of the notice of appeal the appellant shall serve a copy of the notice of appeal, either personally or by post, on every other person who would have been entitled to appeal under section 58 against the decision in respect of which the appeal has been brought.
 
@@ -29,5 +29,5 @@
 - Section 59(1): amended, on 1 October 2012, by section 18(1) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 59(1A): inserted, on 1 October 2012, by section 18(2) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 59(2): amended, on 1 October 2012, by section 18(3) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
-- Section 59(4)(a): amended, on 1 October 2012, by section 18(3) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 59(4)﻿(a): amended, on 1 October 2012, by section 18(3) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 59(5): amended, on 1 October 2012, by section 18(3) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).

@@ -2,7 +2,7 @@
 
 - **(1)** A person appointed under section 80 may be appointed for any period not exceeding 3 years, and may from time to time be reappointed for any period not exceeding 3 years.
 
-- **(2)** Subsection (1) applies despite section 32(1)(b) of the Crown Entities Act 2004.
+- **(2)** Subsection (1) applies despite section 32(1)﻿(b) of the Crown Entities Act 2004.
 
 - **(3)** Clause 2 of Schedule 5 of the Crown Entities Act 2004 does not apply.
 

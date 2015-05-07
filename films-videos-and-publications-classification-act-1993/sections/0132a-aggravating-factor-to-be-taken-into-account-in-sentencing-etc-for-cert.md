@@ -20,7 +20,7 @@
 
   - **(c)** exploits the nudity of children, or young persons, or both.
 
-- **(3)** In deciding for the purposes of subsection (2) to what extent (if any) a publication is objectionable because it does any or all of the things specified in subsection (2)(a) to (c), the court must have regard,—
+- **(3)** In deciding for the purposes of subsection (2) to what extent (if any) a publication is objectionable because it does any or all of the things specified in subsection (2)﻿(a) to (c), the court must have regard,—
 
   - **(a)** if there is a subsisting decision of the Classification Office, or of the Board, to the reasons for the decision given by the Classification Office, under section 38, or by the Board, under section 55; and
 

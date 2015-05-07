@@ -6,7 +6,7 @@
 
   - **(b)** for the time being in force between New Zealand and any foreign country that is a party to the Optional Protocol.
 
-- **(2)** A person whose surrender is sought from New Zealand in respect of an act that amounts to an offence deemed by subsection (1) to be an offence described in an extradition treaty is liable to be surrendered in accordance with the Extradition Act 1999 and the applicable extradition treaty, whether the act occurred before or after the commencement referred to in subsection (1)(a).
+- **(2)** A person whose surrender is sought from New Zealand in respect of an act that amounts to an offence deemed by subsection (1) to be an offence described in an extradition treaty is liable to be surrendered in accordance with the Extradition Act 1999 and the applicable extradition treaty, whether the act occurred before or after the commencement referred to in subsection (1)﻿(a).
 
 - **(3)** However, subsection (2) does not apply in respect of an act that, had it occurred within the jurisdiction of New Zealand, would not, at the time that it occurred, have constituted an offence under New Zealand law.
 

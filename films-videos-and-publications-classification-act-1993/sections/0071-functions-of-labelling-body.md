@@ -20,7 +20,7 @@ The functions of the labelling body are as follows:
 
   - **(i)** a film to which section 36(1) or (2) applies:
 
-  - **(ii)** a publication (other than a film) that is the subject of a condition imposed pursuant to section 27(4)(a):
+  - **(ii)** a publication (other than a film) that is the subject of a condition imposed pursuant to section 27(4)﻿(a):
 
 - **(c)** to examine, in accordance with regulations made under this Act, any film poster used or intended to be used in relation to the public supply or public exhibition of any film.
 

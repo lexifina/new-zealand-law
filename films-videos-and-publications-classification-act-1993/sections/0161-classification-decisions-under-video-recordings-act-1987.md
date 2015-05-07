@@ -16,7 +16,7 @@
 
 - **(5)** For the purposes of the application of sections 41 and 42 to any decision to which this section applies, sections 41(2), 42(1), and 42(2) shall be read as if, for the words entered in the register as they appear in each of those provisions, there were substituted in each case the word made.
 
-- **(6)** Subject to section 164, where, in respect of a decision to which this section applies (being a decision of the Authority), the period of 30 days prescribed by section 37(1)(b) of the Video Recordings Act 1987 within which an application may be made under section 36 of that Act to the Video Recordings Board of Review in respect of the video recording has not, at the date of the commencement of this section, expired, and no such application has been lodged before that date,—
+- **(6)** Subject to section 164, where, in respect of a decision to which this section applies (being a decision of the Authority), the period of 30 days prescribed by section 37(1)﻿(b) of the Video Recordings Act 1987 within which an application may be made under section 36 of that Act to the Video Recordings Board of Review in respect of the video recording has not, at the date of the commencement of this section, expired, and no such application has been lodged before that date,—
 
   - **(a)** there shall be no right to lodge an application under that section in respect of that video recording; but
 

@@ -17,6 +17,6 @@
 ## History
 
 - Section 58(1): amended, on 1 October 2012, by section 17 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
-- Section 58(2)(a): amended, on 1 October 2012, by section 17 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
-- Section 58(2)(b): amended, on 1 October 2012, by section 17 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
-- Section 58(2)(d): amended, on 1 October 2012, by section 17 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 58(2)﻿(a): amended, on 1 October 2012, by section 17 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 58(2)﻿(b): amended, on 1 October 2012, by section 17 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 58(2)﻿(d): amended, on 1 October 2012, by section 17 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).

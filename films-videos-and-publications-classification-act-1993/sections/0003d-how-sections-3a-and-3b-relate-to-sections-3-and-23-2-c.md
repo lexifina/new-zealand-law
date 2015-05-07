@@ -1,6 +1,6 @@
-# Section 3D: How sections 3A and 3B relate to sections 3 and 23(2)(c)
+# Section 3D: How sections 3A and 3B relate to sections 3 and 23(2)﻿(c)
 
-Sections 3A and 3B are not limited by section 3, and do not limit the Classification Office's power under sections 3 and 23(2)(c) to classify a publication as a restricted publication.
+Sections 3A and 3B are not limited by section 3, and do not limit the Classification Office's power under sections 3 and 23(2)﻿(c) to classify a publication as a restricted publication.
 
 ## History
 

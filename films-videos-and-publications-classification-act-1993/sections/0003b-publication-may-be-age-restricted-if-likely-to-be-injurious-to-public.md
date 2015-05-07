@@ -1,6 +1,6 @@
 # Section 3B: Publication may be age-restricted if likely to be injurious to public good for specified reasons
 
-- **(1)** A publication to which subsection (2) applies may be classified as a restricted publication under section 23(2)(c)(i).
+- **(1)** A publication to which subsection (2) applies may be classified as a restricted publication under section 23(2)﻿(c)﻿(i).
 
 - **(2)** This subsection applies to a publication that contains material specified in subsection (3) to such an extent or degree that the availability of the publication would, if not restricted to persons who have attained a specified age, be likely to be injurious to the public good for any or all of the reasons specified in subsection (4).
 

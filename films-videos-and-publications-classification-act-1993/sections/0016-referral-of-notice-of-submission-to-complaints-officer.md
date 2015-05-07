@@ -12,4 +12,4 @@
 
 - **(3)** In making a determination under subsection (2), the complaints officer shall have regard to any guidelines issued for the purpose by the Chief Censor.
 
-- **(4)** Where the Chief Censor receives a report under subsection (2)(c) in relation to a publication, the Chief Censor shall take the recommendation in that report into consideration in deciding, under section 15, whether or not to grant leave for the publication to be submitted to the Classification Office.
+- **(4)** Where the Chief Censor receives a report under subsection (2)﻿(c) in relation to a publication, the Chief Censor shall take the recommendation in that report into consideration in deciding, under section 15, whether or not to grant leave for the publication to be submitted to the Classification Office.

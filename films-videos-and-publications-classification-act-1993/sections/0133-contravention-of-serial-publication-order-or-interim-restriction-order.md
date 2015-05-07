@@ -2,7 +2,7 @@
 
 Every person commits an offence and is liable on conviction to a fine not exceeding,—
 
-- **(a)** in the case of a individual, $3,000; or
+- **(a)** in the case of an individual, $3,000; or
 
 - **(b)** in the case of a body corporate, $10,000,—
 

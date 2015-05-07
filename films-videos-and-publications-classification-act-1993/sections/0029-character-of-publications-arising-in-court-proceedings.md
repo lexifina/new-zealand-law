@@ -18,7 +18,7 @@
 
   - **(a)** is objectionable; or
 
-  - **(b)** is objectionable except in any 1 or more of the circumstances referred to in subsection (1)(b),—
+  - **(b)** is objectionable except in any 1 or more of the circumstances referred to in subsection (1)﻿(b),—
 
   the court may accept that admission and dispense with a reference to the Classification Office.
 

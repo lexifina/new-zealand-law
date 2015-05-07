@@ -4,11 +4,11 @@
 
   - **(a)** examined the publication and classified it as a restricted publication; and
 
-  - **(b)** imposed pursuant to section 27(4)(a) a condition requiring the classification given to the publication to be shown when it is on public display.
+  - **(b)** imposed pursuant to section 27(4)﻿(a) a condition requiring the classification given to the publication to be shown when it is on public display.
 
 - **(2)** If subsection (1) applies to a publication, the Classification Office must direct the labelling body to issue in respect of the publication a label that specifies the classification given to the publication.
 
-- **(3)** Where, under subsection (2), or following an order under section 55(1)(da), the Classification Office directs the labelling body to issue a label in respect of a publication, each of the following things is, for the purposes of this Act, deemed to be cancelled:
+- **(3)** Where, under subsection (2), or following an order under section 55(1)﻿(da), the Classification Office directs the labelling body to issue a label in respect of a publication, each of the following things is, for the purposes of this Act, deemed to be cancelled:
 
   - **(a)** any label previously issued in respect of the publication by the labelling body; and
 

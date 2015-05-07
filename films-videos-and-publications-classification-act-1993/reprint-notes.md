@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015
+
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): section 123
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
@@ -33,7 +35,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132): section 18
 
-Policing Act 2008 (2008 No 72): sections 116(a)(ii), 130(1)
+Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii)
 
 Films, Videos, and Publications Classification Amendment Act 2007
 
@@ -57,8 +59,8 @@ Films, Videos, and Publications Classification Amendment Act 1997
 
 Customs and Excise Act 1996 (1996 No 27): section 289(1)
 
-Department of Justice (Restructuring) Act 1995 (1995 No 39): section 3(1)(b)
+Department of Justice (Restructuring) Act 1995 (1995 No 39): section 3(1)﻿(b)
 
-Newspapers and Printers Act Repeal Act 1995 (1995 No 13): sections 3, 4(1), (4)
+Newspapers and Printers Act Repeal Act 1995 (1995 No 13): sections 3, 4(1), (4)
 
 Films, Videos, and Publications Classification Act Commencement Order 1994

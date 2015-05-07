@@ -6,7 +6,7 @@
 
   - **(b)** in accordance with the fees framework, to be reimbursed for actual and reasonable travelling and other expenses incurred in carrying out his or her office as a member.
 
-- **(2)** For the purposes of subsection (1)(b), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
+- **(2)** For the purposes of subsection (1)﻿(b), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
 
 ## History
 

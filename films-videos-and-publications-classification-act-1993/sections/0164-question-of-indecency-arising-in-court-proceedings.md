@@ -6,7 +6,7 @@
 
     - **(i)** those proceedings are pending before the Authority; or
 
-    - **(ii)** the Authority has made a decision in those proceedings but the period of 30 days prescribed by section 37(1)(b) of the Video Recordings Act 1987 within which an application may be made under section 36 of that Act to the Video Recordings Board of Review in respect of the video recording has not expired, and no such application has been lodged; or
+    - **(ii)** the Authority has made a decision in those proceedings but the period of 30 days prescribed by section 37(1)﻿(b) of the Video Recordings Act 1987 within which an application may be made under section 36 of that Act to the Video Recordings Board of Review in respect of the video recording has not expired, and no such application has been lodged; or
 
     - **(iii)** an application under section 36 of that Act in respect of that video recording is pending:
 
@@ -22,4 +22,4 @@
 
   - **(b)** except where a classification has been given to the video recording under this Act, section 161 shall apply in respect of the decision of the Authority or, as the case may be, the Video Recordings Board of Review on the matter as if it were a decision to which that section applied.
 
-- **(3)** Nothing in subsection (2)(b) shall apply in respect of a decision of the Authority in any case where that decision is superseded by a decision of the Video Recordings Board of Review in accordance with section 38(10) of the Video Recordings Act 1987.
+- **(3)** Nothing in subsection (2)﻿(b) shall apply in respect of a decision of the Authority in any case where that decision is superseded by a decision of the Video Recordings Board of Review in accordance with section 38(10) of the Video Recordings Act 1987.

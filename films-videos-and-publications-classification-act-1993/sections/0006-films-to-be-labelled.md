@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 6(1)(b): replaced, on 1 October 2012, by section 5(1) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
-- Section 6(2)(b): replaced, on 1 October 2012, by section 5(2) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 6(1)﻿(b): replaced, on 1 October 2012, by section 5(1) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 6(2)﻿(b): replaced, on 1 October 2012, by section 5(2) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).

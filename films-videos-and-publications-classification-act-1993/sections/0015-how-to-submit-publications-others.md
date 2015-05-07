@@ -1,6 +1,6 @@
 # Section 15: How to submit publications (others)
 
-- **(1)** Every person who wishes to submit a publication to the Classification Office under section 13(1)(c) shall lodge a notice of submission in the prescribed manner with the Classification Office.
+- **(1)** Every person who wishes to submit a publication to the Classification Office under section 13(1)﻿(c) shall lodge a notice of submission in the prescribed manner with the Classification Office.
 
 - **(2)** Every notice of submission shall be in the form provided for that purpose by the Chief Censor and shall be accompanied by the prescribed fee (if any).
 

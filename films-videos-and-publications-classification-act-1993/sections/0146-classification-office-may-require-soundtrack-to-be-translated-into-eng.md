@@ -18,11 +18,11 @@
 
   - **(d)** with the consent of the person who submitted that film, arrange for an English translation to be made of that soundtrack, or part of that soundtrack.
 
-- **(2)** Where the Classification Office arranges for the translation of a soundtrack, or part of a soundtrack, pursuant to subsection (1)(d), the Classification Office may require the person who submitted the film to which that soundtrack relates to meet all or part of the costs of that translation, and such costs shall be recoverable under this section as a debt due to the Classification Office.
+- **(2)** Where the Classification Office arranges for the translation of a soundtrack, or part of a soundtrack, pursuant to subsection (1)﻿(d), the Classification Office may require the person who submitted the film to which that soundtrack relates to meet all or part of the costs of that translation, and such costs shall be recoverable under this section as a debt due to the Classification Office.
 
 - **(3)** Where, in respect of any film submitted to the Classification Office under section 12 or section 42,—
 
-  - **(a)** the person who submitted that film is required, pursuant to subsection (1)(c), to supply to the Classification Office an English translation of the soundtrack, or part of the soundtrack, accompanying that film, and that person refuses or fails, within such reasonable period as the Classification Office may allow, to supply that translation; or
+  - **(a)** the person who submitted that film is required, pursuant to subsection (1)﻿(c), to supply to the Classification Office an English translation of the soundtrack, or part of the soundtrack, accompanying that film, and that person refuses or fails, within such reasonable period as the Classification Office may allow, to supply that translation; or
 
   - **(b)** the person who submitted that film is required, pursuant to subsection (2), to meet all or part of the costs of translating the soundtrack, or part of the soundtrack, accompanying that film, and that person refuses or fails, within such reasonable period as the Classification Office may allow, to comply with that requirement,—
 

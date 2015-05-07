@@ -14,13 +14,13 @@
 
   - **(e)** with the leave of the Secretary, any other person.
 
-- **(3)** Every application for the leave of the Secretary under subsection (2)(e) must—
+- **(3)** Every application for the leave of the Secretary under subsection (2)﻿(e) must—
 
   - **(a)** be made in the prescribed manner; and
 
   - **(b)** be lodged with the Secretary before the deadline specified in subsection (3A).
 
-- **(3A)** The deadline referred to in subsection (3)(b) is the end of ordinary office hours on the 20th working day after the day on which the relevant decision of the Classification Office is entered in the register in accordance with section 39.
+- **(3A)** The deadline referred to in subsection (3)﻿(b) is the end of ordinary office hours on the 20th working day after the day on which the relevant decision of the Classification Office is entered in the register in accordance with section 39.
 
 - **(4)** For the purposes of this section, a decision of the Classification Office under section 27 to impose any condition on the public display of any restricted publication, or any advertising poster or film poster relating to a restricted publication, or both, or a refusal or failure to impose any such condition, or any particular such condition, under that section, shall be deemed to be a decision with respect to the classification of that publication.
 

@@ -22,4 +22,4 @@
 
   - **(b)** except where a classification has been given to the book or sound recording under this Act, section 152 shall apply in respect of the decision of the Tribunal or, as the case may be, the High Court on the matter as if it were a decision to which that section applied.
 
-- **(3)** Nothing in subsection (2)(b) shall apply in respect of a decision of the Tribunal in any case where that decision is superseded by a decision of the High Court on an appeal against the Tribunal's decision.
+- **(3)** Nothing in subsection (2)﻿(b) shall apply in respect of a decision of the Tribunal in any case where that decision is superseded by a decision of the High Court on an appeal against the Tribunal's decision.

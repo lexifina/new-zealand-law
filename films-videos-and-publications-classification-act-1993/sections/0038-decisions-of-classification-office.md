@@ -12,11 +12,11 @@
 
   - **(d)** in the case of a film, the terms of any direction given to the labelling body under section 36 to issue a label in respect of that film:
 
-  - **(e)** in the case of a publication (other than a film) that is the subject of a condition imposed pursuant to section 27(4)(a), the terms of any direction given to the labelling body under section 36A(2) to issue a label in respect of that publication.
+  - **(e)** in the case of a publication (other than a film) that is the subject of a condition imposed pursuant to section 27(4)﻿(a), the terms of any direction given to the labelling body under section 36A(2) to issue a label in respect of that publication.
 
 - **(3)** Every person shall, on request, and on payment of such fee (if any) as the Classification Office may determine, be entitled to a copy of any notice given pursuant to this section.
 
 ## History
 
-- Section 38(2)(d): substituted, on 21 May 2005, by section 14 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 38(2)(e): added, on 21 May 2005, by section 14 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 38(2)﻿(d): substituted, on 21 May 2005, by section 14 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 38(2)﻿(e): added, on 21 May 2005, by section 14 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

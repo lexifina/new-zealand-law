@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 63(1)(b): amended, on 1 October 2012, by section 20 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
-- Section 63(1)(c): amended, on 1 October 2012, by section 20 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 63(1)﻿(b): amended, on 1 October 2012, by section 20 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 63(1)﻿(c): amended, on 1 October 2012, by section 20 of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).

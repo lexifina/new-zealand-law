@@ -14,7 +14,7 @@
 
 - **(5)** For the purposes of the application of sections 41 and 42 to any decision to which this section applies, sections 41(2), 42(1), and 42(2) shall be read as if, for the words entered in the register as they appear in each of those provisions, there were substituted in each case the word made.
 
-- **(6)** Where, in respect of a decision to which this section applies (being a decision of the Chief Censor), the period of 30 days prescribed by section 31(1)(a) of the Films Act 1983 within which an application may be made under section 30 of that Act to the Films Censorship Board of Review in respect of the film has not, at the date of the commencement of this section, expired, and no such application has been lodged before that date,—
+- **(6)** Where, in respect of a decision to which this section applies (being a decision of the Chief Censor), the period of 30 days prescribed by section 31(1)﻿(a) of the Films Act 1983 within which an application may be made under section 30 of that Act to the Films Censorship Board of Review in respect of the film has not, at the date of the commencement of this section, expired, and no such application has been lodged before that date,—
 
   - **(a)** there shall be no right to lodge an application under that section in respect of that film; but
 

@@ -1,12 +1,20 @@
 # Section 131: Offence to possess objectionable publication
 
-- **(1)** Subject to subsections (4) and (5), every person commits an offence against this Act who, without lawful authority or excuse, has in that person's possession an objectionable publication.
+- **(1)** Every person commits an offence against this Act who, without lawful authority or excuse, has in that person's possession an objectionable publication.
+
+- **(1A)** Subsection (1) is subject to subsections (4) and (5).
 
 - **(2)** Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding,—
 
   - **(a)** in the case of an individual, $2,000:
 
   - **(b)** in the case of a body corporate, $5,000.
+
+- **(2A)** A person can have an electronic publication in that person's possession for the purposes of subsection (1) even though that person's actual or potential physical custody or control of the publication is not, or does not include, that person intentionally or knowingly using a computer or other electronic device to save the publication (or a copy of it).
+
+- **(2B)** **Electronic publication**, in subsection (2A), means a thing that is a publication under paragraph (d) of the definition of publication in section 2.
+
+- **(2C)** Subsection (2A) is for the avoidance of doubt, and does not limit subsection (1).
 
 - **(3)** It shall be no defence to a charge under subsection (1) that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was objectionable.
 
@@ -56,10 +64,15 @@
 
 ## History
 
+- Section 131(1): amended, on 7 May 2015, by section 5(1) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
+- Section 131(1A): inserted, on 7 May 2015, by section 5(2) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
 - Section 131(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 131(4)(h): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 131(4)(j): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 131(4)(k): amended, on 1 February 2011, by section 18 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
-- Section 131(4)(k): amended, on 6 May 2003, by section 47 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
-- Section 131(5)(e): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 131(5)(f): amended, on 6 May 2003, by section 47 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
+- Section 131(2A): inserted, on 7 May 2015, by section 5(3) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
+- Section 131(2B): inserted, on 7 May 2015, by section 5(3) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
+- Section 131(2C): inserted, on 7 May 2015, by section 5(3) of the Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015 (2015 No 42).
+- Section 131(4)﻿(h): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 131(4)﻿(j): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 131(4)﻿(k): amended, on 1 February 2011, by section 18 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+- Section 131(4)﻿(k): amended, on 6 May 2003, by section 47 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
+- Section 131(5)﻿(e): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 131(5)﻿(f): amended, on 6 May 2003, by section 47 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).

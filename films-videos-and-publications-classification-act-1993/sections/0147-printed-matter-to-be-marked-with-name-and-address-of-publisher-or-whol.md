@@ -16,7 +16,7 @@
 
 ## History
 
-- Section 147(3)(a): amended, on 1 July 1995, pursuant to section 3(1)(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 147(3)(b): amended, on 1 July 1995, pursuant to section 3(1)(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 147(3)(b): amended, on 27 April 1995, by section 4(4) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
+- Section 147(3)﻿(a): amended, on 1 July 1995, pursuant to section 3(1)﻿(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 147(3)﻿(b): amended, on 1 July 1995, pursuant to section 3(1)﻿(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 147(3)﻿(b): amended, on 27 April 1995, by section 4(4) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
 - Section 147(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

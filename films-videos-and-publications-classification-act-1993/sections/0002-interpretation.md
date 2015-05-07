@@ -124,7 +124,7 @@ whether self-contained or not
 
 **register** means the register of classification decisions established and maintained under section 39
 
-**restricted publication** means a publication that is classified under section 23(2)(c)
+**restricted publication** means a publication that is classified under section 23(2)﻿(c)
 
 **search warrant** means a warrant issued under section 109 or section 109A or section 109B
 
@@ -152,7 +152,7 @@ whether self-contained or not
 
   - **(ii)** any club or association, whether public or private, and whether incorporated or unincorporated, that, as part of its activities, makes films available to its members; but
 
-- **(b)** does not include any supply of any film to any person who makes or distributes or supplies films, unless that person intends to supply that film to the public or, in the case of a club or association to which paragraph (a)(ii) applies, to its members;—
+- **(b)** does not include any supply of any film to any person who makes or distributes or supplies films, unless that person intends to supply that film to the public or, in the case of a club or association to which paragraph (a)﻿(ii) applies, to its members;—
 
 and **public supply** has a corresponding meaning
 
@@ -174,7 +174,7 @@ and **public supply** has a corresponding meaning
 
 ## History
 
-- Section 2 *Inspector*: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 2 *Inspector*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 2 *label*: amended, on 21 May 2005, by section 3(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2 *newspaper*: substituted, on 27 April 1995, by section 3 of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
 - Section 2 *printed matter*: substituted, on 27 April 1995, by section 4(1) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).

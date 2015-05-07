@@ -8,7 +8,7 @@
 
   - **(a)** the decision as to the publication's classification; and
 
-  - **(b)** the date on which notice of the decision was given, under section 38(1), by the Classification Office or, under section 55(1)(c), by the Board; and
+  - **(b)** the date on which notice of the decision was given, under section 38(1), by the Classification Office or, under section 55(1)﻿(c), by the Board; and
 
   - **(c)** the date of entry of the decision in the register; and
 
@@ -18,7 +18,7 @@
 
   - **(a)** in the case of a publication examined by the Classification Office, within 5 working days after the date on which, under section 38(1), the Classification Office gives notice of its decision:
 
-  - **(b)** in the case of a publication examined by the Board, within 5 working days after the date on which, under section 55(1)(c), the Board gives notice of its decision.
+  - **(b)** in the case of a publication examined by the Board, within 5 working days after the date on which, under section 55(1)﻿(c), the Board gives notice of its decision.
 
 - **(5)** The Chief Censor must take all reasonable steps to ensure that the information contained in the register is available at all reasonable times for inspection by the public.
 

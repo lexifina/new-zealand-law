@@ -69,9 +69,9 @@ The Governor-General may from time to time, by Order in Council, make regulation
 ## History
 
 - Section 149(ha): inserted, on 22 February 2005, by section 35 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 149(i)(i): amended, on 1 October 2012, by section 23(1)(a) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
-- Section 149(i)(i): amended, on 1 October 2012, by section 23(1)(b) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
-- Section 149(i)(iii): amended, on 1 October 2012, by section 23(2) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 149(i)﻿(i): amended, on 1 October 2012, by section 23(1)﻿(a) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 149(i)﻿(i): amended, on 1 October 2012, by section 23(1)﻿(b) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 149(i)﻿(iii): amended, on 1 October 2012, by section 23(2) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 149(ja): inserted, on 24 March 1999, by section 3(1) of the Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
 - Section 149(l): replaced, on 1 October 2012, by section 23(3) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 149(m): repealed, on 1 October 2012, by section 23(4) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).

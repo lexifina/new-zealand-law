@@ -1,6 +1,6 @@
 # Section 14: How to submit publications (officials)
 
-- **(1)** A publication shall be submitted to the Classification Office under subsection (1)(a) or (b) of section 13 by lodging a notice of submission in the prescribed manner with the Classification Office.
+- **(1)** A publication shall be submitted to the Classification Office under subsection (1)﻿(a) or (b) of section 13 by lodging a notice of submission in the prescribed manner with the Classification Office.
 
 - **(2)** Every notice of submission shall be in the form provided for that purpose by the Chief Censor.
 

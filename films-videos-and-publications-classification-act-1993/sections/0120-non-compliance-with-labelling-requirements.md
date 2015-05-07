@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 120(1)(b): amended, on 1 October 2012, by section 21(1) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
+- Section 120(1)﻿(b): amended, on 1 October 2012, by section 21(1) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 120(3): amended, on 1 October 2012, by section 21(2) of the Films, Videos, and Publications Classification Amendment Act 2012 (2012 No 62).
 - Section 120(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

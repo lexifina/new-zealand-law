@@ -36,9 +36,9 @@
 
 ### Indecent Publications Amendment Act 1977 (1977 No 79) (RS Vol 16, p 204)
 
-### Indecent Publications Amendment Act 1982 (1982 No 136) (RS Vol 16, p 205)
+### Indecent Publications Amendment Act 1982 (1982 No 78) (RS Vol 16, p 205)
 
-### Indecent Publications Amendment Act 1983 (1983 No 136) (RS Vol 16, p 205)
+### Indecent Publications Amendment Act 1983 (1983 No 27) (RS Vol 16, p 205)
 
 ### Indecent Publications Amendment Act 1986 (1986 No 90)
 

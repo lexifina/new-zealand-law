@@ -6,7 +6,7 @@
 
   - **(a)** the applicant for review:
 
-  - **(b)** if the applicant for review is a party to the proceeding referred to in section 47(2)(c), every other party to that proceeding:
+  - **(b)** if the applicant for review is a party to the proceeding referred to in section 47(2)﻿(c), every other party to that proceeding:
 
   - **(c)** any other person who satisfies the Board that the person is likely to be affected by the Board's decision.
 

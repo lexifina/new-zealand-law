@@ -4,7 +4,7 @@
 
   - **(a)** the Inspector believes, on reasonable grounds, that no label has been issued under this Act in respect of that film; or
 
-  - **(b)** the film is being offered for public supply, or exhibited to the public, in contravention of subsection (1)(b) or subsection (2)(b) or subsection (3) of section 120,—
+  - **(b)** the film is being offered for public supply, or exhibited to the public, in contravention of subsection (1)﻿(b) or subsection (2)﻿(b) or subsection (3) of section 120,—
 
   the Inspector may seize the film, and any cassette, case, or other container in or on which that film is kept or offered for public supply, and deliver them to the Secretary.
 

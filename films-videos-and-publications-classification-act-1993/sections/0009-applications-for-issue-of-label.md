@@ -18,4 +18,4 @@
 
   - **(b)** the fee set by the labelling body for such an application.
 
-- **(4)** The labelling body may, in accordance with regulations made under this Act, exempt any applicant from the requirements of subsection (3)(a).
+- **(4)** The labelling body may, in accordance with regulations made under this Act, exempt any applicant from the requirements of subsection (3)﻿(a).
