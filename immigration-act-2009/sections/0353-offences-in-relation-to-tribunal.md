@@ -10,9 +10,9 @@
 
 - **(2)** Every person commits an offence who—
 
-  - **(a)** intentionally obstructs or hinders the Tribunal or any member of it or any authorised person in any inspection or examination of papers, documents, records, or things under clause 10(1)(a) of Schedule 2; or
+  - **(a)** intentionally obstructs or hinders the Tribunal or any member of it or any authorised person in any inspection or examination of papers, documents, records, or things under clause 10(1)⁠(a) of Schedule 2; or
 
-  - **(b)** without sufficient cause, fails to comply with any requirement of the Tribunal or any authorised person made under clause 10(1)(b) or (c) of Schedule 2; or
+  - **(b)** without sufficient cause, fails to comply with any requirement of the Tribunal or any authorised person made under clause 10(1)⁠(b) or (c) of Schedule 2; or
 
   - **(c)** without sufficient cause, acts in contravention of or fails to comply with any order made by the Tribunal under clause 10(3) of Schedule 2 or any term or condition of the order.
 

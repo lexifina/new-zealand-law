@@ -12,22 +12,29 @@
 
 - **(3)** The Minister may provide the person or the person’s spouse or partner with such assistance as the Minister thinks fit for the purpose of reuniting the spouse, partner, or dependent child with the person in the country to which the person has been or is to be deported or repatriated, and any such assistance may include the grant of a sum out of a Crown Bank Account to meet all or part of the travelling or other costs that will be incurred in any such exercise.
 
-- **(4)** The following costs incurred by the Crown in deporting or repatriating a person are recoverable as a debt due to the Crown:
+- **(4)** The costs incurred by the Crown in deporting or repatriating a person are recoverable as a debt due to the Crown, and those costs include (without limitation) costs incurred—
 
-  - **(a)** the actual or estimated costs incurred in deporting the person that a deportation order specifies as requiring to be repaid:
+  - **(a)** in locating, detaining, transporting, and maintaining the person pending his or her deportation or repatriation; and
 
-  - **(b)** the actual costs incurred in repatriating a person:
+  - **(b)** in paying for travel for the person outside New Zealand.
 
-  - **(c)** any sum fixed by a court on application under subsection (5).
+- **(5)** The costs recoverable by the Crown may be the actual costs (determined after the deportation or repatriation has been effected), or an estimate of those costs determined by,—
 
-- **(5)** The Minister or an immigration officer may, at any time before a person is deported or repatriated from New Zealand, apply to a court of competent jurisdiction to fix a sum that in the opinion of the court represents any reasonable costs incurred or likely to be incurred by the Crown in deporting or repatriating the person, and the sum is recoverable as a debt due to the Crown by the person.
+  - **(a)** in the case of deportation costs only, an immigration officer, in which case the estimate must be noted on the deportation order along with a statement requiring those costs to be paid; or
 
-- **(6)** For the purposes of this section, the costs incurred or likely to be incurred in deporting or repatriating a person include the following costs pending the person’s deportation or repatriation from New Zealand:
+  - **(b)** in the case of either deportation costs or repatriation costs, a court of competent jurisdiction, on application by the Minister or an immigration officer.
 
-  - **(a)** the costs of locating, detaining, and maintaining the person; and
+- **(6)** Where the estimated costs of deportation or repatriation are recovered from a person, if the amount recovered exceeds the actual costs of the deportation or repatriation, the excess must, on application by the person in the prescribed manner, be refunded to the person.
 
-  - **(b)** travel costs for the person.
+- **(6A)** If the person deported or repatriated is under 18 years of age and not married or in a civil union, the costs of his or her deportation or repatriation are recoverable from the person's parent or guardian.
 
 - **(7)** Any costs recovered under this section must be paid into a Crown Bank Account.
 
 - **(8)** Nothing in this section or in section 55, 118, or 355 authorises the Crown to recover any particular cost more than once.
+
+## History
+
+- Section 398(4): replaced, on 7 May 2015, by section 101 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 398(5): replaced, on 7 May 2015, by section 101 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 398(6): replaced, on 7 May 2015, by section 101 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 398(6A): inserted, on 7 May 2015, by section 101 of the Immigration Amendment Act 2015 (2015 No 48).

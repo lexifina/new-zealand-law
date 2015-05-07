@@ -28,7 +28,7 @@
 
   - **(f)** is a person whose appeal against the decision of a refugee and protection officer to decline his or her claim for recognition as a refugee or a protected person has been determined; or
 
-  - **(g)** is a person who has been deported (whether under this Act or the former Act).
+  - **(g)** is a person who has been deported (whether under this Act or the former Act) or removed under the former Act.
 
 - **(5)** The information referred to in subsection (3) is as follows:
 
@@ -80,7 +80,7 @@
 
   - **(a)** a lump sum payable under any of sections 61DB, 61DC, and 61DD of that Act; and
 
-  - **(b)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)(d) of that Act
+  - **(b)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)⁠(d) of that Act
 
   **identifying information**, in relation to a person, includes—
 
@@ -91,3 +91,7 @@
   - **(c)** the person's date of birth:
 
   - **(d)** the person's address.
+
+## History
+
+- Section 298(4)⁠(g): amended, on 7 May 2015, by section 76 of the Immigration Amendment Act 2015 (2015 No 48).

@@ -1,6 +1,6 @@
 # Section 455: Offences
 
-- **(1)** A person commits an offence against this Act under section 343(1)(d) whether the condition concerned was—
+- **(1)** A person commits an offence against this Act under section 343(1)⁠(d) whether the condition concerned was—
 
   - **(a)** imposed (or deemed to be imposed) under this Act; or
 

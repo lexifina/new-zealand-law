@@ -38,7 +38,7 @@
 
 - **(7)** This section does not apply to a person whose deportation has been ordered under section 163.
 
-- **(8)** To avoid doubt, if a person to whom subsection (1)(c) applies makes a subsequent claim, the 6-month period must be treated as starting on the date the subsequent claim is finally determined.
+- **(8)** To avoid doubt, if a person to whom subsection (1)⁠(c) applies makes a subsequent claim, the 6-month period must be treated as starting on the date the subsequent claim is finally determined.
 
 - **(9)** In subsection (1),—
 

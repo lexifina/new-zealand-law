@@ -20,16 +20,13 @@
 
   - **(h)** any other prescribed matters.
 
-- **(3)** An infringement notice may be served—
+- **(3)** Every infringement notice must be served on the carrier, or person in charge, of the craft who appears to have committed the infringement offence.
 
-  - **(a)** by personal delivery to the carrier, or person in charge, of the craft who appears to have committed the infringement offence; or
-
-  - **(b)** by sending it by post to the last known place of residence or business of the carrier, or person in charge, of the craft.
-
-- **(4)** An infringement notice sent by post is deemed to have been served on the carrier, or the person in charge, of the craft on the date it was posted.
+- **(4)**
 
 - **(5)** If an infringement notice has been issued, proceedings in respect of the infringement offence to which the notice relates may be commenced in accordance with section 21 of the Summary Proceedings Act 1957 and, in that case, the provisions of that section apply with all necessary modifications.
 
 ## History
 
-- Section 362(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 362(3): replaced, on 7 May 2015, by section 90 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 362(4): repealed, on 7 May 2015, by section 90 of the Immigration Amendment Act 2015 (2015 No 48).

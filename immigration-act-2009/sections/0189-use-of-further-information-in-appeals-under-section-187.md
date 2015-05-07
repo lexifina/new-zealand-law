@@ -14,7 +14,7 @@
 
     - **(iii)** in all the circumstances it is fair to consider the information or evidence; or
 
-  - **(b)** the Tribunal considers that it is necessary for it to have the information or evidence for the purpose of considering whether to make a determination under section 188(1)(f).
+  - **(b)** the Tribunal considers that it is necessary for it to have the information or evidence for the purpose of considering whether to make a determination under section 188(1)⁠(f).
 
 - **(4)** The Tribunal may require the chief executive to arrange for an interview to be conducted with any specified person for any specified purpose and in any specified manner, and for the report of that interview to be provided to the Tribunal, where—
 
@@ -26,7 +26,7 @@
 
 - **(5)** An interview conducted under subsection (4) may not be conducted by any immigration officer who has previously interviewed the person.
 
-- **(6)** The Tribunal may, if it considers it fair in all the circumstances to do so, determine the appeal in the manner set out in section 188(1)(d) where—
+- **(6)** The Tribunal may, if it considers it fair in all the circumstances to do so, determine the appeal in the manner set out in section 188(1)⁠(d) where—
 
   - **(a)** it comes to the attention of the Tribunal that any particular event has occurred after the time at which the Minister or the immigration officer made the decision on the appellant’s visa application; and
 

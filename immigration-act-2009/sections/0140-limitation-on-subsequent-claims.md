@@ -21,5 +21,5 @@
 ## History
 
 - Section 140(1): amended, on 19 June 2013, by section 8(1) of the Immigration Amendment Act 2013 (2013 No 39).
-- Section 140(1)(b)(ii): amended, on 19 June 2013, by section 8(2) of the Immigration Amendment Act 2013 (2013 No 39).
-- Section 140(3)(b): replaced, on 19 June 2013, by section 8(3) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 140(1)⁠(b)⁠(ii): amended, on 19 June 2013, by section 8(2) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 140(3)⁠(b): replaced, on 19 June 2013, by section 8(3) of the Immigration Amendment Act 2013 (2013 No 39).

@@ -4,17 +4,17 @@
 
   - **(a)** an applicant for a residence class visa may appeal against—
 
-    - **(i)** a decision of an immigration officer to decline to grant the visa (including in the circumstances described in section 190(2)(b)):
+    - **(i)** a decision of an immigration officer to decline to grant the visa (including in the circumstances described in section 190(2)⁠(b)):
 
     - **(ii)** a decision by the Minister not to grant a residence class visa if classified information has been relied on in making the decision:
 
   - **(b)** a person outside New Zealand who has been granted a resident visa may appeal against a decision to cancel the visa under section 65(1):
 
-  - **(c)** a person who has been granted a resident visa may appeal against a decision to refuse to grant the person entry permission (including in the circumstances described in section 190(2)(b)).
+  - **(c)** a person who has been granted a resident visa may appeal against a decision to refuse to grant the person entry permission (including in the circumstances described in section 190(2)⁠(b)).
 
 - **(2)** However, no appeal lies under this Act in respect of—
 
-  - **(a)** a decision by the Minister not to grant a residence class visa (except in the circumstances described in subsection (1)(a)(ii)); or
+  - **(a)** a decision by the Minister not to grant a residence class visa (except in the circumstances described in subsection (1)⁠(a)⁠(ii)); or
 
   - **(b)** a refusal of the Minister or an immigration officer to grant a residence class visa or entry permission to an excluded person; or
 
@@ -30,7 +30,7 @@
 
   - **(f)** a revocation of an invitation to apply for a visa.
 
-- **(3)** Where a person to whom subsection (1)(b) or (c) applies appeals under this section, this Act applies as if the decision were a decision to decline an application for a residence class visa.
+- **(3)** Where a person to whom subsection (1)⁠(b) or (c) applies appeals under this section, this Act applies as if the decision were a decision to decline an application for a residence class visa.
 
 - **(4)** The grounds for an appeal under this section are that—
 
@@ -40,16 +40,17 @@
 
 - **(5)** An appeal under this section must be brought not later than 42 days after the date the appellant is notified of the decision appealed against.
 
-- **(6)** For the purposes of subsection (5), a written notice that is sent by post to an address supplied by the appellant under section 57(2) is treated as having been notified to him or her—
+- **(6)**
 
-  - **(a)** 7 days after the date on which the notice was posted, if the address is in New Zealand; or
-
-  - **(b)** 14 days after the date on which the notice was posted, if the address is outside New Zealand.
-
-- **(7)** Subsection (6) applies unless the appellant proves that he or she was not notified of the decision and the lack of notification did not result from any fault on his or her behalf.
+- **(7)**
 
 - **(8)** A person may bring review proceedings in a court in respect of a decision in relation to a residence class visa except if the decision is in relation to—
 
   - **(a)** the refusal or failure to grant a residence class visa to a person outside New Zealand; or
 
   - **(b)** the cancellation of a resident visa granted outside New Zealand before the holder of the visa first arrives in New Zealand as the holder of the visa.
+
+## History
+
+- Section 187(6): repealed, on 7 May 2015, by section 52 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 187(7): repealed, on 7 May 2015, by section 52 of the Immigration Amendment Act 2015 (2015 No 48).

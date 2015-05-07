@@ -6,7 +6,7 @@
 
   - **(b)** the processing of any application made by the person for a visa of a different class or type must be suspended; and
 
-  - **(c)** subject to sections 9 and 10 of the Citizenship Act 1977 and section 7(1)(b)(i) of the Citizenship (Western Samoa) Act 1982, the person may not be granted citizenship on the basis of meeting a requirement (or requirements) for the grant of New Zealand citizenship that requires the person to hold a residence class visa.
+  - **(c)** subject to sections 9 and 10 of the Citizenship Act 1977 and section 7(1)⁠(b)⁠(i) of the Citizenship (Western Samoa) Act 1982, the person may not be granted citizenship on the basis of meeting a requirement (or requirements) for the grant of New Zealand citizenship that requires the person to hold a residence class visa.
 
 - **(2)** If the Minister determines that a person has met the conditions stated by the Minister under section 172(2) for the period of the suspension, the Minister must—
 

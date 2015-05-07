@@ -61,6 +61,7 @@
 
 - [Section 28: Automated decision making in relation to visas, etc](sections/0028-automated-decision-making-in-relation-to-visas-etc.md)
 - [Section 29: Automated decision making in advance passenger processing](sections/0029-automated-decision-making-in-advance-passenger-processing.md)
+- [Section 29A: Use of automated system to confirm New Zealand citizenship](sections/0029a-use-of-automated-system-to-confirm-new-zealand-citizenship.md)
 - [Section 30: Use of biometric information in decision making](sections/0030-use-of-biometric-information-in-decision-making.md)
 - [Section 31: Collection and storage of biometric information](sections/0031-collection-and-storage-of-biometric-information.md)
 - [Section 32: Department to undertake privacy impact assessment](sections/0032-department-to-undertake-privacy-impact-assessment.md)
@@ -198,8 +199,9 @@
 - [Section 107: Effect of entry permission or refusal of entry permission](sections/0107-effect-of-entry-permission-or-refusal-of-entry-permission.md)
 - [Section 108: Decisions on entry permission in relation to residence class visa holders](sections/0108-decisions-on-entry-permission-in-relation-to-residence-class-visa-hold.md)
 - [Section 109: Decisions on entry permission in relation to temporary entry class visa holders](sections/0109-decisions-on-entry-permission-in-relation-to-temporary-entry-class-vis.md)
+- [Section 109A: Form of entry permission](sections/0109a-form-of-entry-permission.md)
 - [Section 110: Applicant for entry permission to provide address](sections/0110-applicant-for-entry-permission-to-provide-address.md)
-- [Section 111: Applicant for entry permission to allow collection of biometric information](sections/0111-applicant-for-entry-permission-to-allow-collection-of-biometric-inform.md)
+- [Section 111: Collection of biometric information](sections/0111-collection-of-biometric-information.md)
 - [Section 112: Obligation to inform of all relevant facts, including changed circumstances](sections/0112-obligation-to-inform-of-all-relevant-facts-including-changed-circumsta.md)
 - [Section 113: Revocation of entry permission for administrative error](sections/0113-revocation-of-entry-permission-for-administrative-error.md)
 
@@ -277,7 +279,7 @@
 - [Section 155: Deportation liability if person's visa granted in error](sections/0155-deportation-liability-if-person-s-visa-granted-in-error.md)
 - [Section 156: Deportation liability if visa held under false identity](sections/0156-deportation-liability-if-visa-held-under-false-identity.md)
 - [Section 157: Deportation liability of temporary entry class visa holder for cause](sections/0157-deportation-liability-of-temporary-entry-class-visa-holder-for-cause.md)
-- [Section 158: Deportation liability of residence class visa holder if visa or citizenship obtained or held by fraud, forgery, etc](sections/0158-deportation-liability-of-residence-class-visa-holder-if-visa-or-citize.md)
+- [Section 158: Deportation liability of residence class visa holder due to fraud, forgery, etc](sections/0158-deportation-liability-of-residence-class-visa-holder-due-to-fraud-forg.md)
 - [Section 159: Deportation liability of resident if visa conditions breached](sections/0159-deportation-liability-of-resident-if-visa-conditions-breached.md)
 - [Section 160: Deportation liability of residence class visa holder if new information as to character becomes available](sections/0160-deportation-liability-of-residence-class-visa-holder-if-new-informatio.md)
 - [Section 161: Deportation liability of residence class visa holder convicted of criminal offence](sections/0161-deportation-liability-of-residence-class-visa-holder-convicted-of-crim.md)
@@ -303,7 +305,8 @@
 
 *Deportation*
 
-- [Section 175: When deportation order may be served](sections/0175-when-deportation-order-may-be-served.md)
+- [Section 175: Service of deportation order](sections/0175-service-of-deportation-order.md)
+- [Section 175A: Time when deportation order may be served](sections/0175a-time-when-deportation-order-may-be-served.md)
 - [Section 176: Content of deportation order](sections/0176-content-of-deportation-order.md)
 - [Section 177: Deportation order may be cancelled](sections/0177-deportation-order-may-be-cancelled.md)
 - [Section 178: Executing deportation order](sections/0178-executing-deportation-order.md)
@@ -383,6 +386,7 @@
 - [Section 222: Procedure for determining appeals and matters generally](sections/0222-procedure-for-determining-appeals-and-matters-generally.md)
 - [Section 223: Chair to ensure appeals and matters heard expeditiously](sections/0223-chair-to-ensure-appeals-and-matters-heard-expeditiously.md)
 - [Section 224: Tribunal may dismiss frivolous or vexatious appeal](sections/0224-tribunal-may-dismiss-frivolous-or-vexatious-appeal.md)
+- [Section 224A: Annual report on performance of Tribunal's functions](sections/0224a-annual-report-on-performance-of-tribunal-s-functions.md)
 
 *Procedure for appeals and matters*
 
@@ -416,7 +420,9 @@
 - [Section 246: Appeal to Court of Appeal on point of law by leave](sections/0246-appeal-to-court-of-appeal-on-point-of-law-by-leave.md)
 - [Section 247: Special provisions relating to judicial review](sections/0247-special-provisions-relating-to-judicial-review.md)
 - [Section 248: Minister, chief executive, or refugee and protection officer may be respondent in review proceedings relating to Tribunal decision](sections/0248-minister-chief-executive-or-refugee-and-protection-officer-may-be-resp.md)
-- [Section 249: Restriction on review](sections/0249-restriction-on-review.md)
+- [Section 249: Restriction on judicial review of matters within Tribunal’s jurisdiction](sections/0249-restriction-on-judicial-review-of-matters-within-tribunals-jurisdictio.md)
+- [Section 249A: Applications for appeal and judicial review of Tribunal decision to be lodged together](sections/0249a-applications-for-appeal-and-judicial-review-of-tribunal-decision-to-be.md)
+- [Section 249B: Appeal to Court of Appeal against judicial review of matters within Tribunal’s jurisdiction](sections/0249b-appeal-to-court-of-appeal-against-judicial-review-of-matters-within-tr.md)
 - [Section 250: Certain appeals and review proceedings to be treated as priority fixture](sections/0250-certain-appeals-and-review-proceedings-to-be-treated-as-priority-fixtu.md)
 - [Section 251: Relationship with Judicature Act 1908 and Supreme Court Act 2003](sections/0251-relationship-with-judicature-act-1908-and-supreme-court-act-2003.md)
 
@@ -465,8 +471,11 @@
 *Power to require production of documents, etc*
 
 - [Section 279: Powers of immigration officer to require information and documents where offence suspected](sections/0279-powers-of-immigration-officer-to-require-information-and-documents-whe.md)
+- [Section 279A: Treatment of identity documents and other things](sections/0279a-treatment-of-identity-documents-and-other-things.md)
 - [Section 280: Power of immigration officer to request information and documents where liability for deportation or turnaround suspected](sections/0280-power-of-immigration-officer-to-request-information-and-documents-wher.md)
-- [Section 281: Powers on deportation or turnaround](sections/0281-powers-on-deportation-or-turnaround.md)
+- [Section 281: Power to require information from person liable for deportation or turnaround](sections/0281-power-to-require-information-from-person-liable-for-deportation-or-tur.md)
+- [Section 281A: Obligation of third parties to surrender identity documents](sections/0281a-obligation-of-third-parties-to-surrender-identity-documents.md)
+- [Section 281B: Power of entry and search for identity documents](sections/0281b-power-of-entry-and-search-for-identity-documents.md)
 
 *Powers at border*
 
@@ -478,17 +487,18 @@
 *Powers relating to deportation and turnaround*
 
 - [Section 286: Powers of entry and search relating to deportation](sections/0286-powers-of-entry-and-search-relating-to-deportation.md)
-- [Section 287: Special powers pending deportation or turnaround](sections/0287-special-powers-pending-deportation-or-turnaround.md)
-- [Section 288: Immigration officer may require biometric information to determine compliance with Act](sections/0288-immigration-officer-may-require-biometric-information-to-determine-com.md)
+- [Section 287: Special biometric information](sections/0287-special-biometric-information.md)
+- [Section 288: Requirement to allow collection of biometric information and special biometric information](sections/0288-requirement-to-allow-collection-of-biometric-information-and-special-b.md)
 - [Section 289: Application for order authorising collection of biometric information](sections/0289-application-for-order-authorising-collection-of-biometric-information.md)
-- [Section 290: Judge may authorise biometric information to be collected](sections/0290-judge-may-authorise-biometric-information-to-be-collected.md)
+- [Section 290: Judge may authorise biometric information and special biometric information to be collected](sections/0290-judge-may-authorise-biometric-information-and-special-biometric-inform.md)
+- [Section 290A: Obtaining biometric information by compulsion](sections/0290a-obtaining-biometric-information-by-compulsion.md)
 - [Section 291: Further applications for compulsion order](sections/0291-further-applications-for-compulsion-order.md)
 
 *Powers generally*
 
 - [Section 292: Immigration officer may have assistance](sections/0292-immigration-officer-may-have-assistance.md)
 - [Section 293: Police to have powers of immigration officers](sections/0293-police-to-have-powers-of-immigration-officers.md)
-- [Section 293A: Immigration officer may apply for search warrant](sections/0293a-immigration-officer-may-apply-for-search-warrant.md)
+- [Section 293A: Warrant to enter and search](sections/0293a-warrant-to-enter-and-search.md)
 
 *Disclosure of information to or by other agencies, bodies, or persons*
 
@@ -567,7 +577,7 @@
 
 - [Section 337: During epidemic District Court may deal with certain matters on basis of documents only](sections/0337-during-epidemic-district-court-may-deal-with-certain-matters-on-basis.md)
 - [Section 338: Modification during epidemic of requirements to bring people before District Court Judge](sections/0338-modification-during-epidemic-of-requirements-to-bring-people-before-di.md)
-- [Section 339: During epidemic certain warrants and extensions to have effect for 28 days](sections/0339-during-epidemic-certain-warrants-and-extensions-to-have-effect-for-28.md)
+- [Section 339: During epidemic certain warrants to have effect for 28 days](sections/0339-during-epidemic-certain-warrants-to-have-effect-for-28-days.md)
 - [Section 340: Application of section 320 during epidemic](sections/0340-application-of-section-320-during-epidemic.md)
 - [Section 341: Calculation of consecutive period of detention for purposes of section 323](sections/0341-calculation-of-consecutive-period-of-detention-for-purposes-of-section.md)
 
@@ -585,7 +595,7 @@
 - [Section 348: Alteration of forms](sections/0348-alteration-of-forms.md)
 - [Section 349: Offences relating to carriers, and persons in charge, of craft](sections/0349-offences-relating-to-carriers-and-persons-in-charge-of-craft.md)
 - [Section 350: Offences by employers](sections/0350-offences-by-employers.md)
-- [Section 351: Exploitation of persons not legally entitled to work](sections/0351-exploitation-of-persons-not-legally-entitled-to-work.md)
+- [Section 351: Exploitation of unlawful employees and temporary workers](sections/0351-exploitation-of-unlawful-employees-and-temporary-workers.md)
 - [Section 352: Offences by education providers](sections/0352-offences-by-education-providers.md)
 - [Section 353: Offences in relation to Tribunal](sections/0353-offences-in-relation-to-tribunal.md)
 - [Section 354: Failure to maintain confidentiality in relation to refugee or protection matters](sections/0354-failure-to-maintain-confidentiality-in-relation-to-refugee-or-protecti.md)
@@ -606,6 +616,7 @@
 - [Section 363: Reminder notices](sections/0363-reminder-notices.md)
 - [Section 364: Infringement fees](sections/0364-infringement-fees.md)
 - [Section 365: Revocation of infringement notices](sections/0365-revocation-of-infringement-notices.md)
+- [Section 365A: Service of notices](sections/0365a-service-of-notices.md)
 
 *Evidence in proceedings*
 
@@ -659,8 +670,11 @@
 
 *Notice requirements and addresses for communications*
 
-- [Section 386: Giving notice, service of notice, etc](sections/0386-giving-notice-service-of-notice-etc.md)
-- [Section 387: New Zealand address](sections/0387-new-zealand-address.md)
+- [Section 386: Serving and giving notices, etc, to Minister and officers](sections/0386-serving-and-giving-notices-etc-to-minister-and-officers.md)
+- [Section 386A: Serving and giving notices, etc, to other people](sections/0386a-serving-and-giving-notices-etc-to-other-people.md)
+- [Section 387: Address for service](sections/0387-address-for-service.md)
+- [Section 387A: Contact address](sections/0387a-contact-address.md)
+- [Section 387B: Departures from sections 386A to 387A](sections/0387b-departures-from-sections-386a-to-387a.md)
 
 *Immigration officers and refugee and protection officers*
 
@@ -689,6 +703,7 @@
 - [Section 401: Regulations relating to visas and expressions of interest](sections/0401-regulations-relating-to-visas-and-expressions-of-interest.md)
 - [Section 402: Regulations relating to procedures and requirements in relation to arrivals in and departures from New Zealand](sections/0402-regulations-relating-to-procedures-and-requirements-in-relation-to-arr.md)
 - [Section 403: Regulations in respect of refugee and protection matters](sections/0403-regulations-in-respect-of-refugee-and-protection-matters.md)
+- [Section 403A: Regulations made on recommendation of Minister](sections/0403a-regulations-made-on-recommendation-of-minister.md)
 
 ### Part 12: Repeals, transitional provisions, saving provisions, and related matters
 

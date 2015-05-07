@@ -22,11 +22,11 @@
 
   - **(h)** charge any person for the supply of forms to the person in quantity, where it is apparent that the forms are not for the person’s own personal use.
 
-- **(4)** All such charges received by the Department must be paid into a Crown Bank Account.
+- **(4)** All such charges received by the Department must be paid into a Departmental Bank Account.
 
-- **(5)** Nothing in subsection (1) or (3)(g) authorises the charging of any person who operates a place that is, or contains, an immigration control area for services provided in relation to immigration or refugee or protection matters.
+- **(5)** Nothing in subsection (1) or (3)⁠(g) authorises the charging of any person who operates a place that is, or contains, an immigration control area for services provided in relation to immigration or refugee or protection matters.
 
-- **(6)** Nothing in subsection (3)(g) affects the ability to recover costs under section 398.
+- **(6)** Nothing in subsection (3)⁠(g) affects the ability to recover costs under section 398.
 
 - **(7)** If the Department is not the department referred to in clause 5 of Schedule 2, the department that is referred to in that clause may, in relation to appeals to or matters before the Tribunal,—
 
@@ -40,4 +40,9 @@
 
   - **(e)** charge for the reasonable costs of providing any other service associated with an appeal or matter before the Tribunal.
 
-- **(8)** All charges received by a department under subsection (7) must be paid into a Crown Bank Account.
+- **(8)** All charges received by a department under subsection (7) must be paid into a Departmental Bank Account.
+
+## History
+
+- Section 394(4): amended, on 7 May 2015, by section 100(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 394(8): amended, on 7 May 2015, by section 100(2) of the Immigration Amendment Act 2015 (2015 No 48).

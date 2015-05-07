@@ -2,8 +2,14 @@
 
 - **(1)** A person who, by virtue of immigration instructions, is of a class or category of person that may apply for a visa of a particular class or type only if invited to do so by the Minister or an immigration officer may notify his or her interest in obtaining such an invitation in the prescribed manner.
 
-- **(2)** A person submitting an expression of interest must specify a physical address to which any communication relating to the expression of interest, or to which any invitation to apply made as a result of the expression of interest, may be sent, or at which any notice may be served under this Act.
+- **(2)** A person submitting an expression of interest must provide a contact address and an address for service.
 
-- **(3)** A person may at any time, by written notice to an immigration officer, substitute a different address for that specified under subsection (2).
+- **(3)**
 
-- **(4)** A person may also specify in an expression of interest an electronic address to which any communication relating to the expression of interest, or to which any invitation to apply as a result of the expression of interest, may be sent (and may substitute a different address by written notice to an immigration officer).
+- **(4)**
+
+## History
+
+- Section 92(2): replaced, on 7 May 2015, by section 26 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 92(3): repealed, on 7 May 2015, by section 26 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 92(4): repealed, on 7 May 2015, by section 26 of the Immigration Amendment Act 2015 (2015 No 48).

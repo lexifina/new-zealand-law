@@ -8,7 +8,7 @@
 
   - **(c)** the powers referred to in section 33(1) and (2) (which relate to the use of classified information); and
 
-  - **(d)** the power to make a special direction under section 69(2)(a) or (b) (which relates to waiving the requirement for classes of persons to hold a visa permitting travel to New Zealand); and
+  - **(d)** the power to make a special direction under section 69(2)⁠(a) or (b) (which relates to waiving the requirement for classes of persons to hold a visa permitting travel to New Zealand); and
 
   - **(e)** the power to make a special direction under section 86(4) in relation to transit visas; and
 

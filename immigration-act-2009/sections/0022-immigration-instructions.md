@@ -30,7 +30,7 @@
 
   - **(a)** any general or specific objectives of immigration policy:
 
-  - **(b)** any rules or criteria for determining the eligibility of a person for the grant of a visa of any class or type, or for entry permission, being rules or criteria relating to the circumstances of that person:
+  - **(b)** any rules or criteria for determining the eligibility of a person for the grant of a visa of any class or type, or for entry permission, being rules or criteria relating to the circumstances of that person or of any other person (a **third party**) whose circumstances are relevant to the person's eligibility, including (without limitation) rules and criteria about how any status or approval may be obtained or lost by the third party:
 
   - **(c)** any indicators, attributes, or other relevant information or matters that may or must be taken into account in assessing a person’s eligibility for a visa or entry permission:
 
@@ -66,11 +66,11 @@
 
     - **(ii)** stipulate any period for which an expression of interest under section 92 will remain current:
 
-    - **(iii)** set or indicate rules, criteria, or other relevant matters of the kinds specified in subsection (5)(a) to (g) that will or may apply for the purpose of determining whether an invitation to apply for a visa should be granted to any such person:
+    - **(iii)** set or indicate rules, criteria, or other relevant matters of the kinds specified in subsection (5)⁠(a) to (g) that will or may apply for the purpose of determining whether an invitation to apply for a visa should be granted to any such person:
 
     - **(iv)** stipulate any time frame, or any method for determining the time frame, within which the relevant application must be made following the issue of an invitation to apply for a visa.
 
-- **(7)** Any conditions referred to in subsection (5)(h) that relate to resident visas (other than conditions relating to travel) must specify the maximum period, not exceeding 5 years, for which they may be imposed.
+- **(7)** Any conditions referred to in subsection (5)⁠(h) that relate to resident visas (other than conditions relating to travel) must specify the maximum period, not exceeding 5 years, for which they may be imposed.
 
 - **(8)** Immigration instructions certified by the Minister under subsection (1)—
 
@@ -80,4 +80,5 @@
 
 ## History
 
-- Section 22(8)(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 22(5)⁠(b): amended, on 7 May 2015, by section 12 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 22(8)⁠(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

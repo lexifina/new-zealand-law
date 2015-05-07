@@ -14,4 +14,4 @@
 
   - **(b)** contain the information required under section 23 of the Official Information Act 1982 as if the reasons were given in response to a request to which that section applies.
 
-- **(3)** Subsection (1) is subject to section 40(3)(e) and (f).
+- **(3)** Subsection (1) is subject to section 40(3)⁠(e) and (f).

@@ -10,13 +10,13 @@
 
   - **(a)** the person may appeal to the Tribunal on humanitarian grounds not later than 42 days after first becoming unlawfully in New Zealand; and
 
-  - **(b)** if subsection (1)(b) applies, the person has 14 days from the date of service of a deportation liability notice to give good reason why the deportation should not proceed.
+  - **(b)** if subsection (1)⁠(b) applies, the person has 14 days from the date of service of a deportation liability notice to give good reason why the deportation should not proceed.
 
 - **(3)** If a person is liable for deportation under this section and the visa is a residence class visa,—
 
   - **(a)** the person may appeal to the Tribunal on humanitarian grounds not later than 42 days after first becoming unlawfully in New Zealand; and
 
-  - **(b)** if subsection (1)(b) applies, the person may, not later than 28 days after the date of service of a deportation liability notice, appeal to the Tribunal on the facts against his or her liability for deportation.
+  - **(b)** if subsection (1)⁠(b) applies, the person may, not later than 28 days after the date of service of a deportation liability notice, appeal to the Tribunal on the facts against his or her liability for deportation.
 
 - **(4)** For the purposes of subsections (2) and (3), a person to whom a visa has been granted in a false identity is deemed to have been unlawfully in New Zealand since—
 

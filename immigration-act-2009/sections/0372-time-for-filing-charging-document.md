@@ -6,7 +6,7 @@
 
   - **(b)** the date when the incident, situation, or set of circumstances to which the offence relates should reasonably have become known to an immigration officer.
 
-- **(2)** Subsection (1) does not apply to the offences set out in sections 342(1)(b), 343(1)(a), (b), or (c)(i), 345, 348, and 351.
+- **(2)** Subsection (1) does not apply to the offences set out in sections 342(1)⁠(b), 343(1)⁠(a), (b), or (c)⁠(i), 345, 348, and 351.
 
 ## History
 

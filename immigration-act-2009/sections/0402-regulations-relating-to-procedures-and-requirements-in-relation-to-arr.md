@@ -2,15 +2,19 @@
 
 Without limiting the generality of section 400, regulations made under that section may—
 
-- **(a)** prescribe the information that must be obtained for the purposes of section 96(2)(a) from every person who intends to board a commercial craft for the purposes of travelling to New Zealand:
+- **(a)** prescribe the information that must be obtained for the purposes of section 96(2)⁠(a) from every person who intends to board a commercial craft for the purposes of travelling to New Zealand:
 
-- **(b)** prescribe the information that must be provided to the chief executive for the purposes of section 96(2)(b):
+- **(b)** prescribe the information that must be provided to the chief executive for the purposes of section 96(2)⁠(b), which may include, without limitation,—
+
+  - **(i)** a description of the location of the information prescribed for the purposes of section 102(2); and
+
+  - **(ii)** if applicable, the electronic address for the information referred to in subparagraph (i):
 
 - **(c)** exempt carriers, and persons in charge, of craft from any of the obligations under section 101 in relation to craft en route to or arriving in New Zealand, and specify any requirements that apply in relation to an exemption:
 
-- **(d)** prescribe the documentation that persons en route to New Zealand must have for the purposes of section 101(1)(a):
+- **(d)** prescribe the documentation that persons en route to New Zealand must have for the purposes of section 101(1)⁠(a):
 
-- **(e)** prescribe the documents that may be required to be produced to an immigration officer under section 101(1)(b)(i):
+- **(e)** prescribe the documents that may be required to be produced to an immigration officer under section 101(1)⁠(b)⁠(i):
 
 - **(f)** prescribe the information that must be provided for the purposes of section 102(2):
 
@@ -30,10 +34,14 @@ Without limiting the generality of section 400, regulations made under that sect
 
 - **(n)** exempt carriers, and persons in charge, of craft from any of the obligations under section 118 in relation to craft leaving New Zealand, and specify any requirements that apply in relation to an exemption:
 
-- **(o)** prescribe classes of persons in respect of whom details must be reported for the purposes of section 118(1)(c):
+- **(o)** prescribe classes of persons in respect of whom details must be reported for the purposes of section 118(1)⁠(c):
 
 - **(p)** exempt persons leaving New Zealand from any of the obligations under section 119, and specify any requirements that apply in relation to an exemption:
 
 - **(q)** prescribe the place at which a person leaving New Zealand must present himself or herself:
 
 - **(r)** prescribe the information and documentation required from persons leaving New Zealand.
+
+## History
+
+- Section 402(b): replaced, on 7 May 2015, by section 105 of the Immigration Amendment Act 2015 (2015 No 48).

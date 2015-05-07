@@ -8,8 +8,8 @@
 
   - **(b)** the person is named in a deportation order under section 163.
 
-- **(3)** A deportation liability notice may be served on a person by—
+- **(3)** If a deportation liability notice is served by way of personal service, it may be served only by an immigration officer or by another person on behalf of an immigration officer.
 
-  - **(a)** personal service by an immigration officer (or by another person on behalf of an immigration officer); or
+## History
 
-  - **(b)** registered post addressed to the person's New Zealand address or an address supplied under section 57(2).
+- Section 170(3): replaced, on 7 May 2015, by section 45 of the Immigration Amendment Act 2015 (2015 No 48).

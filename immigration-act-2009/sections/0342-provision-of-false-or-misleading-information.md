@@ -14,4 +14,4 @@
 
   - **(c)** completes any document required as part of a border requirement in a manner that the person knows to be false or misleading in any particular, or fails to comply with any of his or her other responsibilities under section 103.
 
-- **(2)** To avoid doubt, no proceedings under subsection (1)(b) may be brought if the documents or information are supplied in the circumstances to which Article 31.1 of the Refugee Convention applies.
+- **(2)** To avoid doubt, no proceedings under subsection (1)⁠(b) may be brought if the documents or information are supplied in the circumstances to which Article 31.1 of the Refugee Convention applies.

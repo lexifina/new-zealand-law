@@ -4,6 +4,8 @@ In this Act, unless the context otherwise requires,—
 
 **absolute discretion** has the meaning given to it in section 11
 
+**address for service** has the meaning given to it by section 387
+
 **administrative error**, in relation to the granting of a visa or entry permission, has the meaning given to it in section 8
 
 **airport** has the meaning given to it in section 2 of the Airport Authorities Act 1966
@@ -70,7 +72,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** the chief executive of the Department:
 
-- **(b)** when used in relation to a relevant agency, the chief executive of that agency (including, where appropriate, the Commissioner of Police, the Director of Security, and the Director of the Government Communications Security Bureau)
+- **(b)** when used in relation to a relevant agency, the chief executive of that agency (including, where appropriate, the Commissioner of Police, the Director of Security, the Chief of Defence Force, the General Manager of the Aviation Security Service, and the Director of the Government Communications Security Bureau)
 
 **claim** means a claim by a person in New Zealand for recognition, as the case may be, as—
 
@@ -99,6 +101,8 @@ In this Act, unless the context otherwise requires,—
 - **(b)** provided to a person at any time during the period beginning on the person’s fifth birthday and ending on 1 January following the person’s 19th birthday
 
 **conditions** include conditions precedent as well as conditions subsequent (whether imposed by an immigration officer, the Minister, or the Tribunal)
+
+**contact address** has the meaning given to it by section 387A
 
 **Convention Against Torture** means the Convention Against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment done at New York on 10 December 1984
 
@@ -134,11 +138,13 @@ In this Act, unless the context otherwise requires,—
 
 **dependent child**, in relation to any person, means a child under 18 years of age who is not married or in a civil union and who is dependent on that person, whether or not the child is a child of that person
 
-**deportation liability notice** means a notice that states the matters referred to in section 171
+**deportation liability notice** means a notice that states the matters referred to in section 171, and, for the purposes of serving a notice, includes a copy of the notice
 
 **deportation order**—
 
 - **(a)** means an order containing the information described in section 176 that, when served on a person in accordance with section 175, authorises the person's deportation to be executed; and
+
+- **(ab)** for the purposes of serving or executing an order described in paragraph (a), includes a copy of the order; and
 
 - **(b)** includes an Order in Council made under section 163
 
@@ -234,11 +240,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** the Ross Dependency (including any ice shelf); and
 
-- **(c)** for the purposes of sections 21(a), 22(1)(c)(ii), 73(d), 74(1)(b)(ii), and 77(4)(a), the territorial sea of New Zealand; and
+- **(c)** for the purposes of sections 21(a), 22(1)⁠(c)⁠(ii), 73(d), 74(1)⁠(b)⁠(ii), 77(4)⁠(a), 277, 277A, and 382(1), the territorial sea of New Zealand; and
 
-- **(d)** for the purposes of section 283(2)(a), the area of sea adjacent to New Zealand and bounded by the outer limits of the contiguous zone of New Zealand (as defined in section 4 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
-
-**New Zealand address** has the meaning given to it in section 387
+- **(d)** for the purposes of section 283(2)⁠(a), the area of sea adjacent to New Zealand and bounded by the outer limits of the contiguous zone of New Zealand (as defined in section 4 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
 
 **New Zealand citizen** means a person who has New Zealand citizenship as provided in the Citizenship Act 1977 or the Citizenship (Western Samoa) Act 1982
 
@@ -430,7 +434,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** a mass arrival warrant issued under section 317B (in respect of all or specified members of a mass arrival group); and
 
-  - **(ii)** a further warrant of commitment issued under section 317E(1)(a) (in respect of all or specified members of a mass arrival group)
+  - **(ii)** a further warrant of commitment issued under section 317E(1)⁠(a) (in respect of all or specified members of a mass arrival group)
 
 **work**—
 
@@ -440,7 +444,14 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 4 *address for service*: inserted, on 7 May 2015, by section 4(8) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 *chief executive* paragraph (b): amended, on 7 May 2015, by section 4(1) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *compulsory education* paragraph (a): amended, on 13 June 2013, by section 45(2) of the Education Amendment Act 2013 (2013 No 34).
-- Section 4 *course of study* paragraph (a)(i): amended, on 13 June 2013, by section 45(3) of the Education Amendment Act 2013 (2013 No 34).
+- Section 4 *contact address*: inserted, on 7 May 2015, by section 4(8) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 *course of study* paragraph (a)⁠(i): amended, on 13 June 2013, by section 45(3) of the Education Amendment Act 2013 (2013 No 34).
+- Section 4 *deportation liability notice*: amended, on 7 May 2015, by section 4(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 *deportation order* paragraph (ab): inserted, on 7 May 2015, by section 4(3) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *mass arrival group*: inserted, on 19 June 2013, by section 4(1) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 4 *New Zealand* paragraph (c): amended, on 7 May 2015, by section 4(4) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 *New Zealand address*: repealed, on 7 May 2015, by section 4(7) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *warrant of commitment*: replaced, on 19 June 2013, by section 4(2) of the Immigration Amendment Act 2013 (2013 No 39).

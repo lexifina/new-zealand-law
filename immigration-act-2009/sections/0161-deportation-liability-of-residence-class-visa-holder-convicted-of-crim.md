@@ -12,7 +12,9 @@
 
   - **(b)** of an offence for which the court has the power to impose imprisonment for a term of 2 years or more, if the offence was committed not later than 5 years after the person first held a residence class visa; or
 
-  - **(c)** of an offence and sentenced to imprisonment for a term of 5 years or more (or for an indeterminate period capable of running for 5 years or more), if the offence was committed not later than 10 years after the person first held a residence class visa.
+  - **(c)** of an offence and sentenced to imprisonment for a term of 5 years or more (or for an indeterminate period capable of running for 5 years or more), if the offence was committed not later than 10 years after the person first held a residence class visa; or
+
+  - **(d)** of an offence against section 350(1)⁠(a) or 351, if the offence was committed not later than 10 years after the person first held a residence class visa, and whether that visa was granted before or after this paragraph comes into force.
 
 - **(2)** A person liable for deportation under this section may, not later than 28 days after being served with a deportation liability notice, appeal to the Tribunal—
 
@@ -20,9 +22,9 @@
 
   - **(b)** if he or she is a refugee or a protected person, against any decision of a refugee and protection officer that he or she may be deported.
 
-- **(3)** For the purposes of subsection (1)(a)(iii), (b), and (c), the periods of 2 years, 5 years, and 10 years after a person first held a residence class visa are to be determined exclusive of any time spent by the person in imprisonment following conviction for any offence.
+- **(3)** For the purposes of subsection (1)⁠(a)⁠(iii), (b), (c), and (d), the periods of 2 years, 5 years, and 10 years after a person first held a residence class visa are to be determined exclusive of any time spent by the person in imprisonment following conviction for any offence.
 
-- **(4)** Subsection (1)(c) applies—
+- **(4)** Subsection (1)⁠(c) applies—
 
   - **(a)** whether the sentence is of immediate effect or is deferred or is suspended in whole or in part:
 
@@ -51,3 +53,9 @@
   - **(a)** on the date he or she first entered New Zealand and was exempt from the requirement to hold a residence permit under the former Act; or
 
   - **(b)** on the date he or she first re-entered New Zealand and was exempt from the requirement to hold a residence permit under the former Act following a continuous period of absence from New Zealand of at least 5 years.
+
+## History
+
+- Section 161(1)⁠(c): amended, on 7 May 2015, by section 43(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 161(1)⁠(d): inserted, on 7 May 2015, by section 43(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 161(3): amended, on 7 May 2015, by section 43(3) of the Immigration Amendment Act 2015 (2015 No 48).

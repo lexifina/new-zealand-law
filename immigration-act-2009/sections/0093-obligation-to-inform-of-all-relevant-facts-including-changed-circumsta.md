@@ -18,4 +18,8 @@
 
 - **(5)** Without limiting the scope of the expression *material change in circumstances*, such a change may relate to the person submitting an expression of interest or other person included in the expression of interest, and may relate to any matter relevant to this Act or immigration instructions.
 
-- **(6)** Failure to comply with the obligation set out in subsection (4) amounts to **concealment of relevant information** for the purposes of sections 157 and 158.
+- **(6)** Failure to comply with the obligation set out in subsection (4) must be treated as concealing relevant information for the purposes of sections 157 and 158.
+
+## History
+
+- Section 93(6): amended, on 7 May 2015, by section 27 of the Immigration Amendment Act 2015 (2015 No 48).

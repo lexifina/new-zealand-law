@@ -4,7 +4,7 @@
 
   - **(a)** specify the manner in which any claim, appeal, or application is to be made:
 
-  - **(b)** provide for the manner of service of notices and documents, which may differ from the requirements of section 386, and provide for when they will be treated as having been received:
+  - **(b)**
 
   - **(c)** provide for the availability and use of interpreters:
 
@@ -34,7 +34,7 @@
 
   - **(m)** specify the procedures to be followed in relation to claims, appeals, and other matters not completed before the commencement of this section.
 
-- **(2)** No regulations may be made under section 400 in respect of the matters specified in subsection (1)(ka) of this section unless the Minister—
+- **(2)** No regulations may be made under section 400 in respect of the matters specified in subsection (1)⁠(ka) of this section unless the Minister—
 
   - **(a)** has recommended the making of the regulations to the Governor-General; and
 
@@ -44,7 +44,7 @@
 
     - **(ii)** the circumstances to which the claims to be specified in the regulations relate, or the circumstances of the claimants making those claims, are otherwise of a nature, or subject to such a degree of change or uncertainty, that determination or decision of the claims under sections 136 to 138 is unlikely to produce a robust outcome.
 
-- **(3)** Regulations made under section 400 in respect of the matters specified in subsection (1)(ka) of this section—
+- **(3)** Regulations made under section 400 in respect of the matters specified in subsection (1)⁠(ka) of this section—
 
   - **(a)** are deemed to be revoked on the date that is 6 months after their commencement or on any earlier date specified in the regulations; and
 
@@ -52,6 +52,7 @@
 
 ## History
 
-- Section 403(1)(ka): inserted, on 19 June 2013, by section 16(1) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 403(1)⁠(b): repealed, on 7 May 2015, by section 106 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 403(1)⁠(ka): inserted, on 19 June 2013, by section 16(1) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 403(2): inserted, on 19 June 2013, by section 16(2) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 403(3): inserted, on 19 June 2013, by section 16(2) of the Immigration Amendment Act 2013 (2013 No 39).

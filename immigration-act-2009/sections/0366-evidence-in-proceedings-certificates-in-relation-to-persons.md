@@ -30,6 +30,8 @@
 
   - **(13)** the person was served with a deportation liability notice on a specified date, or was deported from New Zealand on a specified date, or that there is or was, at any material time, a deportation order in force in respect of that person; or
 
+  - **(13A)** the person was removed from New Zealand on a specified date; or
+
   - **(14)** the person was, at a specified time or for a specified period, liable for deportation; or
 
   - **(15)** for the purpose of obtaining any visa, the person while outside New Zealand made any statement or supplied any information to an immigration officer that was false or misleading in any material respect, or produced or surrendered to an immigration officer any passport or certificate of identity or other document that was forged or obtained fraudulently; or
@@ -56,9 +58,9 @@
 
   - **(22)** the person did or did not travel to New Zealand before a decision was made by the chief executive under section 97(1); or
 
-  - **(23)** the person travelled to New Zealand contrary to a decision made by the chief executive under section 97(1)(b) or (c); or
+  - **(23)** the person travelled to New Zealand contrary to a decision made by the chief executive under section 97(1)⁠(b) or (c); or
 
-  - **(24)** the person did not provide or supply access to information requested by the chief executive under section 102; or
+  - **(24)** the person did not provide, or otherwise make available, to the chief executive the information prescribed for the purposes of section 102(2); or
 
   - **(25)** the person has or has not, at any material time,—
 
@@ -95,3 +97,8 @@
   - **(g)** the person has or has not been awarded a particular qualification under a particular name in a particular country; or
 
   - **(h)** the person was or was not employed in a particular position (by a particular employer if appropriate) under a particular name in a particular country.
+
+## History
+
+- Section 366(2)⁠(13A): inserted, on 7 May 2015, by section 93(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 366(2)⁠(24): replaced, on 7 May 2015, by section 93(2) of the Immigration Amendment Act 2015 (2015 No 48).

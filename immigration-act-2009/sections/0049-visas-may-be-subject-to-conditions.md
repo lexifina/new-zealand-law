@@ -10,7 +10,9 @@
 
   - **(d)** in the case of transit visas, specified in transit instructions applicable at the time the visa was granted:
 
-  - **(e)** imposed by the Minister or an immigration officer under section 50, 51, 52, 53, 54, or 55:
+  - **(e)** imposed by the Minister or an immigration officer under section 50, 51, 52, 53, or 54:
+
+  - **(ea)** imposed by section 55:
 
   - **(f)** imposed by or under any other Act.
 
@@ -21,3 +23,8 @@
   - **(b)** give permission to travel to New Zealand for or within a specified time period; or
 
   - **(c)** expressly not authorise any further travel to New Zealand.
+
+## History
+
+- Section 49(1)⁠(e): amended, on 7 May 2015, by section 14(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 49(1)⁠(ea): inserted, on 7 May 2015, by section 14(2) of the Immigration Amendment Act 2015 (2015 No 48).

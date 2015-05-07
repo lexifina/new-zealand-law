@@ -12,5 +12,8 @@
 
 - **(4)** If a claimant is aware that any member of his or her immediate family who is in New Zealand is seeking recognition as a refugee or a protected person, the claimant must, as soon as possible after making a claim, inform a refugee and protection officer and, if possible, state whether the family member's claim is on different grounds.
 
-- **(5)** A claimant must provide a refugee and protection officer with a current address in New Zealand to which communications relating to the claim may be sent and a current residential address, and must notify the officer in a timely manner of a change in either of those addresses.
-  The officer may rely on the latest address to which communications may be sent for the purpose of communications under this Part.
+- **(5)** A claimant must provide a refugee and protection officer with a contact address and an address for service.
+
+## History
+
+- Section 133(5): replaced, on 7 May 2015, by section 37 of the Immigration Amendment Act 2015 (2015 No 48).

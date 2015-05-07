@@ -14,7 +14,7 @@
 
   - **(c)** bring any appeal under section 187 to the Tribunal.
 
-- **(3)** Despite subsection (2)(a), a claimant may apply for a further temporary visa for such period as may be required for the claimant to be lawfully in New Zealand while his or her claim is determined.
+- **(3)** Despite subsection (2)⁠(a), a claimant may apply for a further temporary visa for such period as may be required for the claimant to be lawfully in New Zealand while his or her claim is determined.
 
 - **(4)** Nothing in this section prevents a person from bringing an appeal to the Tribunal under section 206.
 

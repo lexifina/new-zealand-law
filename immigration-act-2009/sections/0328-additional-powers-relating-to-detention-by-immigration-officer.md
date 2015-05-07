@@ -10,18 +10,19 @@
 
   - **(d)** to recapture the person, if the person is fleeing, having escaped from detention.
 
-- **(2)** Where an immigration officer has detained a person under section 312, an immigration officer may search that person if the officer has reasonable grounds to believe that—
+- **(2)** By virtue of section 82 of the Search and Surveillance Act 2012, sections 85 to 87 of that Act (about rub-down searches) apply to this section, and by virtue of section 89(1)⁠(e) of that Act, Part 4 of that Act (and in particular sections 124 to 126 (about searches of the person)) also applies.
 
-  - **(a)** the person has an item hidden or in clear view on or about his or her person; and
+- **(3)**
 
-  - **(b)** the item poses a threat to the safety of the officer, or any other person; and
+- **(4)**
 
-  - **(c)** there is a need to act immediately in order to address that threat.
-
-- **(3)** An immigration officer may, when carrying out a search under subsection (2), seize any item found on or about a person that the immigration officer has reasonable cause to suspect is an item that poses a threat to the safety of the officer or any other person.
-
-- **(4)** If necessary, reasonable force may be used to search a person under subsection (2) and seize any item under subsection (3).
-
-- **(5)** An immigration officer may detain and destroy any item that he or she seizes under subsection (4).
+- **(5)**
 
 - **(6)** An immigration officer who uses physical force or undertakes a search under this section must, not later than 3 working days after the use of the force or the search, give to the chief executive a written report of the use of the force or search, the circumstances in which it was used or conducted, and the matters that gave rise to the reasonable grounds to believe required by subsection (1) or (2).
+
+## History
+
+- Section 328(2): replaced, on 7 May 2015, by section 78 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 328(3): repealed, on 7 May 2015, by section 78 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 328(4): repealed, on 7 May 2015, by section 78 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 328(5): repealed, on 7 May 2015, by section 78 of the Immigration Amendment Act 2015 (2015 No 48).

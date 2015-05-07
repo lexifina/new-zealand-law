@@ -20,6 +20,10 @@
 
   - **(c)** other matters relating to character:
 
-  - **(d)** concealment of relevant information in relation to the person’s application for a visa:
+  - **(d)** concealing relevant information in relation to the person’s application for a visa:
 
   - **(e)** a situation where the person’s circumstances no longer meet the rules or criteria under which the visa was granted.
+
+## History
+
+- Section 157(5)⁠(d): amended, on 7 May 2015, by section 41 of the Immigration Amendment Act 2015 (2015 No 48).

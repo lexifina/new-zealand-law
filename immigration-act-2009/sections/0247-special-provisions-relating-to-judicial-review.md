@@ -1,13 +1,18 @@
 # Section 247: Special provisions relating to judicial review
 
-- **(1)** Any review proceedings in respect of a statutory power of decision arising out of or under this Act must be commenced not later than 28 days after the date on which the person concerned is notified of the decision, unless the High Court decides that, by reason of special circumstances, further time should be allowed.
+- **(1)** Any review proceedings in respect of a statutory power of decision arising out of or under this Act must be commenced not later than 28 days after the date on which the person concerned is notified of the decision, unless—
 
-- **(2)** Where a person intends to both appeal against a decision of the Tribunal under this Act and bring review proceedings in respect of that same decision,—
+  - **(a)** the High Court decides that, by reason of special circumstances, further time should be allowed; or
 
-  - **(a)** the person must lodge both the application for appeal and the application for judicial review together; and
+  - **(b)** leave is required, under section 249(3), before proceedings may be commenced (in which case section 249(4) applies).
 
-  - **(b)** the High Court must endeavour to hear both matters together, unless it considers it impracticable in the particular circumstances of the case to do so.
+- **(2)**
 
 - **(3)** In this section, **statutory power of decision** has the same meaning as in section 3 of the Judicature Amendment Act 1972.
 
 - **(4)** Nothing in this section limits the time for bringing review proceedings challenging the vires of any regulations made under this Act.
+
+## History
+
+- Section 247(1): replaced, on 7 May 2015, by section 62 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 247(2): repealed, on 7 May 2015, by section 62 of the Immigration Amendment Act 2015 (2015 No 48).

@@ -19,6 +19,8 @@
 
   - **(a)** he or she is not obliged to give reasons for any decision, other than the reason that this subsection applies; and
 
+  - **(ab)** privacy principle 6 (which relates to access to personal information and is set out in section 6 of the Privacy Act 1993) does not apply to any reasons for any decision relating to the purported application; and
+
   - **(b)** section 23 of the Official Information Act 1982 does not apply in respect of the decision.
 
 - **(5)** However, to the extent that an immigration officer does have regard to any international obligations, the officer is obliged to record—
@@ -26,3 +28,7 @@
   - **(a)** a description of the international obligations; and
 
   - **(b)** the facts about the person's personal circumstances.
+
+## History
+
+- Section 177(4)⁠(ab): inserted, on 7 May 2015, by section 50 of the Immigration Amendment Act 2015 (2015 No 48).

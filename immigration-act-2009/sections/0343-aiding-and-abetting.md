@@ -22,31 +22,27 @@
 
   - **(d)** aids, abets, incites, counsels, or procures any other person to be or to remain unlawfully in New Zealand or to breach any condition of a visa granted to the other person under this Act.
 
-- **(2)** In subsection (1)(a), **for a material benefit** has the same meaning as in section 2(1) of the Crimes Act 1961.
+- **(2)** In subsection (1)⁠(a), **for a material benefit** has the same meaning as in section 2(1) of the Crimes Act 1961.
 
-- **(3)** For the purposes of subsection (1)(b), a person unlawfully enters New Zealand if the person—
+- **(3)** For the purposes of subsection (1)⁠(b), a person unlawfully enters New Zealand if the person—
 
   - **(a)** arrives in New Zealand in a manner that does not comply with section 103; or
 
   - **(b)** arrives in New Zealand without holding a visa, if the person requires a visa to travel to New Zealand; or
 
-  - **(c)** arrives in New Zealand as the holder of a visa but the visa was—
+  - **(c)** arrives in New Zealand as the holder of a visa, or is granted a visa on arrival in New Zealand, but—
 
-    - **(i)** granted in a false identity; or
+    - **(i)** the visa was or is granted in a false identity; or
 
-    - **(ii)** procured through fraud, forgery, false or misleading representation, or concealment of relevant information; or
+    - **(ii)** any of the information provided in relation to the person's application for the visa was fraudulent, forged, false, or misleading, or relevant information was concealed; or
 
-  - **(d)** is granted a visa on arrival in New Zealand but the visa is—
+  - **(d)** is granted entry permission but—
 
-    - **(i)** granted in a false identity; or
+    - **(i)** the entry permission was or is granted on the basis of a visa granted in a false identity; or
 
-    - **(ii)** procured through fraud, forgery, false or misleading representation, or concealment of relevant information; or
+    - **(ii)** any of the information provided in relation to the person's application for the entry permission was fraudulent, forged, false, or misleading, or relevant information was concealed; or
 
-  - **(e)** is granted entry permission but the entry permission is—
-
-    - **(i)** granted on the basis of a visa granted in a false identity; or
-
-    - **(ii)** procured through fraud, forgery, false or misleading representation, or concealment of relevant information; or
+  - **(e)**
 
   - **(f)** enters New Zealand in any other manner and, in doing so, does not comply with the requirements of this Act.
 
@@ -54,6 +50,9 @@
 
 ## History
 
-- Section 343(1)(b): amended, on 19 June 2013, by section 15(1) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 343(1)⁠(b): amended, on 19 June 2013, by section 15(1) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 343(3): inserted, on 19 June 2013, by section 15(2) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 343(3)⁠(c): replaced, on 7 May 2015, by section 83 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 343(3)⁠(d): replaced, on 7 May 2015, by section 83 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 343(3)⁠(e): repealed, on 7 May 2015, by section 83 of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 343(4): inserted, on 19 June 2013, by section 15(2) of the Immigration Amendment Act 2013 (2013 No 39).

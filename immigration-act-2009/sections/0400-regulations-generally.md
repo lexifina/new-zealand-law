@@ -4,6 +4,8 @@ The Governor-General may, by Order in Council, make regulations for 1 or more of
 
 - **(a)** prescribing the manner of application and any procedural matters in relation to any applications for visas or other applications under this Act:
 
+- **(ab)** providing that the chief executive may require that certain applications for visas must be made electronically, in which case the chief executive must maintain a list of such requirements and the regulations must prescribe how that list is to be publicly available:
+
 - **(b)** prescribing other matters in respect of visas or expressions of interest, including matters provided for in section 401:
 
 - **(c)** prescribing requirements and procedures in respect of arrivals in and departures from New Zealand, including matters provided for in section 402:
@@ -28,14 +30,20 @@ The Governor-General may, by Order in Council, make regulations for 1 or more of
 
 - **(i)** prescribing forms for the purposes of this Act, including the form of infringement notices and infringement offence reminder notices:
 
-- **(j)** prescribing offences in respect of the contravention of, or non-compliance with, any regulations made for the purposes of this Act, and the maximum amounts of fines that may be imposed in respect of those offences (which maximum amounts may not exceed $2,000):
+- **(j)** prescribing offences in respect of the contravention of, or non-compliance with, any regulations made for the purposes of this Act, and the maximum amounts of fines that may be imposed in respect of those offences (which maximum amounts may not exceed $5,000):
 
 - **(k)** providing for transitional and related matters, as provided in section 472:
 
-- **(l)** exempting classes of persons from the requirement to allow biometric data to be collected from them:
+- **(ka)** providing requirements, which may differ from the requirements of sections 386A to 387A, for the manner of service or giving of notices and other documents in specific situations or circumstances:
+
+- **(l)** exempting classes of persons from the requirement to allow biometric information to be collected from them:
 
 - **(m)** providing for such other matters as are contemplated by or necessary for giving effect to the provisions of this Act and for its due administration.
 
 ## History
 
+- Section 400(ab): inserted, on 7 May 2015, by section 103(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 400(j): amended, on 7 May 2015, by section 103(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 400(ka): inserted, on 7 May 2015, by section 103(3) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 400(l): not yet in force.
+- Section 400(l): amended, on 7 May 2015, by section 103(4) of the Immigration Amendment Act 2015 (2015 No 48).

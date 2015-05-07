@@ -4,7 +4,7 @@
 
   - **(a)** the expiry of 72 hours after the person (including a stowaway) first reports or presents to an immigration officer after arriving in New Zealand, unless that person is sooner arrested and detained or otherwise dealt with under Part 9:
 
-  - **(b)** in the case of a person whose visa is deemed to be cancelled under section 64(1)(d)(ii), 72 hours after the time when the person is physically located by an immigration officer or a constable following the person’s leaving the immigration control area in contravention of the instruction of an immigration officer, unless the person is sooner arrested and detained or otherwise dealt with under Part 9:
+  - **(b)** in the case of a person whose visa is deemed to be cancelled under section 64(1)⁠(d)⁠(ii), 72 hours after the time when the person is physically located by an immigration officer or a constable following the person’s leaving the immigration control area in contravention of the instruction of an immigration officer, unless the person is sooner arrested and detained or otherwise dealt with under Part 9:
 
   - **(c)** the person being granted a visa and entry permission:
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 116(1)(e): inserted, on 19 June 2013, by section 17 of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 116(1)⁠(e): inserted, on 19 June 2013, by section 17 of the Immigration Amendment Act 2013 (2013 No 39).

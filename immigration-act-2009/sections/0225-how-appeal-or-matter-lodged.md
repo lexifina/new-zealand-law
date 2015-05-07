@@ -4,14 +4,17 @@
 
 - **(2)** The appellant or affected person must—
 
-  - **(a)** provide the Tribunal with—
+  - **(a)** provide the Tribunal with a contact address and an address for service; and
 
-    - **(i)** a current address in New Zealand to which communications relating to the appeal or matter may be sent or, in the case of an appeal under section 187 by a person who is outside New Zealand, an address to which communications relating to the appeal may be sent; and
+  - **(b)** notify the Tribunal in a timely manner of a change in either of those addresses.
 
-    - **(ii)** if applicable, the appellant's or the affected person's current residential address in New Zealand (if any); and
+- **(3)**
 
-  - **(b)** notify the Tribunal in a timely manner of a change in any of those addresses.
+- **(4)**
 
-- **(3)** An applicant must also provide to the Tribunal a current address in New Zealand to which communications relating to the matter may be sent.
+## History
 
-- **(4)** The Tribunal may rely on the latest address provided for the purpose of communications relating to an appeal or matter.
+- Section 225(2)⁠(a): replaced, on 7 May 2015, by section 60(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 225(2)⁠(b): amended, on 7 May 2015, by section 60(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 225(3): repealed, on 7 May 2015, by section 60(3) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 225(4): repealed, on 7 May 2015, by section 60(3) of the Immigration Amendment Act 2015 (2015 No 48).

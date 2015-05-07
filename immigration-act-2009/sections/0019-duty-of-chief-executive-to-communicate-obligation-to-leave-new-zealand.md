@@ -12,10 +12,14 @@
 
   - **(b)** on application forms for visas:
 
-  - **(c)** in immigration control areas, by way of notices that can be readily seen by all arriving entrants:
+  - **(c)** in immigration control areas, by way of notices that can be readily seen by all arriving temporary entrants:
 
   - **(d)** on informational material provided by the Department to persons who are interested in coming to New Zealand.
 
 - **(3)** The chief executive may communicate the information in 1 or more languages as he or she thinks fit.
 
 - **(4)** Any temporary entry class visa granted to any person that is evidenced by an endorsement in the holder’s passport or certificate of identity must contain words to the effect that the person must leave New Zealand before expiry of the visa, or face deportation.
+
+## History
+
+- Section 19(2)⁠(c): amended, on 7 May 2015, by section 11 of the Immigration Amendment Act 2015 (2015 No 48).

@@ -14,4 +14,4 @@
 
   - **(b)** the person leaves New Zealand during the suspension period.
 
-- **(3)** In determining whether a person has left New Zealand, the Tribunal may rely on a certificate made under section 366(2)(17).
+- **(3)** In determining whether a person has left New Zealand, the Tribunal may rely on a certificate made under section 366(2)⁠(17).

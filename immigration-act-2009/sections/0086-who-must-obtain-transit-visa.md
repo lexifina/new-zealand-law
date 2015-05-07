@@ -24,7 +24,7 @@
 
 - **(4)** The Minister may, by special direction that has effect for a period not exceeding 3 months,—
 
-  - **(a)** classify persons as persons to whom a transit visa waiver applies (whether by reference to the matters referred to in subsection (3)(a) or otherwise):
+  - **(a)** classify persons as persons to whom a transit visa waiver applies (whether by reference to the matters referred to in subsection (3)⁠(a) or otherwise):
 
   - **(b)** suspend any transit visa waiver specified in regulations for any class or classes of person.
 
@@ -52,5 +52,5 @@
 
 ## History
 
-- Section 86(5)(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 86(5)(c): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 86(5)⁠(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 86(5)⁠(c): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

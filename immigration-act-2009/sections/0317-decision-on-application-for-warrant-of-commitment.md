@@ -38,6 +38,10 @@
 
   - **(d)** the person claimed refugee or protection status only after the person was—
 
-    - **(i)** served with a deportation liability notice or deportation order; or
+    - **(i)** served with a deportation liability notice or deportation order or with a removal order under the former Act; or
 
     - **(ii)** arrested and detained for the purposes of deportation or turnaround.
+
+## History
+
+- Section 317(5)⁠(d)⁠(i): amended, on 7 May 2015, by section 77 of the Immigration Amendment Act 2015 (2015 No 48).

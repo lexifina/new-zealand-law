@@ -14,7 +14,9 @@
 
   - **(b)** the regulations may prescribe any manner in which fees may or may not be payable:
 
-  - **(c)** the regulations may prescribe to whom the fees or charges are payable and, in the case of any fees or charges payable to the Department, may provide for, or allow, the fee or charge to be payable to a third person on behalf of the Department.
+  - **(c)** the regulations may prescribe to whom the fees or charges are payable and, in the case of any fees or charges payable to the Department, may provide for, or allow, the fee or charge to be payable to a third person on behalf of the Department:
+
+  - **(d)** the regulations may prescribe fees payable by a third party (not being an applicant for, or a holder of, a visa or entry permission) in connection with a status or approval that, under the immigration instructions, the third party requires, or wishes to obtain or keep, where that status or approval is relevant to applicants for a visa or entry permission.
 
 - **(2)** Fees may apply to an individual person or application, or to a group of persons or applications, or otherwise.
 
@@ -54,4 +56,9 @@
 
 - **(9)** A fee may also be required by the regulations in question to be paid in New Zealand dollars only.
 
-- **(10)** All fees prescribed under this Act and received by the Department or any other government department must be paid into a Crown Bank Account.
+- **(10)** All fees prescribed under this Act and received by the Department or any other government department must be paid into a Departmental Bank Account.
+
+## History
+
+- Section 393(1)⁠(d): inserted, on 7 May 2015, by section 99(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 393(10): amended, on 7 May 2015, by section 99(2) of the Immigration Amendment Act 2015 (2015 No 48).

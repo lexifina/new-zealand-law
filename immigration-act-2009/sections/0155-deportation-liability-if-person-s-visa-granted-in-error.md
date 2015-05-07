@@ -21,3 +21,9 @@
   - **(a)** on the facts and on humanitarian grounds, if the person holds a residence class visa; or
 
   - **(b)** on humanitarian grounds only, in the case of a person holding a temporary visa or an interim visa.
+
+- **(5)** However, subsection (4) does not apply if the person is liable for deportation under this section because the person re-entered New Zealand while he or she was subject to a period of prohibition on entry.
+
+## History
+
+- Section 155(5): inserted, on 7 May 2015, by section 40 of the Immigration Amendment Act 2015 (2015 No 48).

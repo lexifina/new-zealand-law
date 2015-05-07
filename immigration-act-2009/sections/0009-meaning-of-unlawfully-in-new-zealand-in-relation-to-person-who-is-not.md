@@ -12,8 +12,14 @@
 
   - **(b)** as starting on the day after the date on which the person's visa expired or was cancelled without another visa being granted; or
 
+  - **(ba)** as starting on the day after the date on which a permit granted to the person under the former Act expired or was revoked without another permit being granted under that Act; or
+
   - **(c)** in accordance with sections 373 and 374, if—
 
     - **(i)** the person was born in New Zealand on or after 1 January 2006; and
 
     - **(ii)** he or she is not a New Zealand citizen.
+
+## History
+
+- Section 9(2)⁠(ba): inserted, on 7 May 2015, by section 7 of the Immigration Amendment Act 2015 (2015 No 48).

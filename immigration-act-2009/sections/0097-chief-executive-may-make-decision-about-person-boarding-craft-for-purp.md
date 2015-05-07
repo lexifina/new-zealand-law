@@ -26,7 +26,7 @@
 
     - **(iii)** is a person to whom a visa waiver applies; but
 
-  - **(b)** may not make a decision under subsection (1)(b) or (c) if the person to whom the decision relates is—
+  - **(b)** may not make a decision under subsection (1)⁠(b) or (c) if the person to whom the decision relates is—
 
     - **(i)** a New Zealand citizen who, before boarding the craft, holds and produces a New Zealand passport; or
 
@@ -42,7 +42,7 @@
 
   - **(a)** may not appeal the decision to any court, the Tribunal, the Minister, or otherwise:
 
-  - **(b)** may bring review proceedings in relation to the decision only on the grounds that he or she is a person in relation to whom that decision should not have been made because he or she is a person to whom subsection (3)(b) applies.
+  - **(b)** may bring review proceedings in relation to the decision only on the grounds that he or she is a person in relation to whom that decision should not have been made because he or she is a person to whom subsection (3)⁠(b) applies.
 
 - **(5)** The chief executive is not obliged to give reasons for a decision made under subsection (1) other than that subsection (1) applies, and section 23 of the Official Information Act 1982 does not apply in respect of the decision.
 

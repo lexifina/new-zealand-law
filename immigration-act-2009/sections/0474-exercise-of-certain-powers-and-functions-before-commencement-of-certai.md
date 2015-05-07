@@ -36,15 +36,15 @@
 
   - **(h)** to designate immigration officers under section 388(1) and authorise their functions and powers under that section and section 389:
 
-  - **(i)** to designate refugee and protection officers under section 390(1) and, for each officer, designate whether he or she is an officer for the purposes of making decisions relying on classified information under section 33(2)(b).
+  - **(i)** to designate refugee and protection officers under section 390(1) and, for each officer, designate whether he or she is an officer for the purposes of making decisions relying on classified information under section 33(2)⁠(b).
 
 - **(5)** Despite section 2(1) of this Act, on and from the commencement of this section, the chief executive referred to in clause 5(2) of Schedule 2 may approve and issue forms under section 381(3).
 
 - **(6)** Despite section 2(1) of this Act, on and from the commencement of this section, the chair of the Tribunal may undertake 1 or more of the matters described in section 220 of this Act.
 
-- **(7)** Despite section 2(1) of this Act, on and from the commencement of this section, the chair of the Tribunal and the Attorney-General may agree on any general practices and procedures that may be necessary under section 260(1)(a) of this Act.
+- **(7)** Despite section 2(1) of this Act, on and from the commencement of this section, the chair of the Tribunal and the Attorney-General may agree on any general practices and procedures that may be necessary under section 260(1)⁠(a) of this Act.
 
-- **(8)** Despite section 2(1) of this Act, on and from the commencement of this section, the Chief Justice and the Attorney-General may agree on any general practices and procedures that may be necessary under section 260(1)(b) of this Act before that section comes into force or takes effect.
+- **(8)** Despite section 2(1) of this Act, on and from the commencement of this section, the Chief Justice and the Attorney-General may agree on any general practices and procedures that may be necessary under section 260(1)⁠(b) of this Act before that section comes into force or takes effect.
 
 - **(9)** Despite section 2(1) of this Act, on and from the commencement of this section, an agency designated by the Prime Minister under section 264(1) of this Act may recognise persons as special advocates.
 

@@ -22,10 +22,14 @@
 
   - **(c)** a decision to refuse the visa holder entry permission.
 
-- **(6)** Subsection (4) does not limit or affect the right of the person to bring review proceedings.
+- **(6)** Subsection (5) does not limit or affect the right of the person to bring review proceedings.
 
 - **(7)** Nothing in this section prevents—
 
   - **(a)** the Minister or an immigration officer, in his or her discretion, from granting entry permission to the holder of a temporary entry class visa (other than a holder of a temporary entry class visa of a type subject to restricted temporary entry instructions) as an exception to temporary entry instructions:
 
   - **(b)** the Minister, in his or her absolute discretion, from granting entry permission to the holder of a temporary entry class visa of a type subject to restricted temporary entry instructions, as an exception to the restricted temporary entry instructions.
+
+## History
+
+- Section 109(6): amended, on 7 May 2015, by section 30 of the Immigration Amendment Act 2015 (2015 No 48).

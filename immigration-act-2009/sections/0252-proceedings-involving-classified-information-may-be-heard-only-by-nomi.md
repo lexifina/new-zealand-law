@@ -8,4 +8,4 @@
 
   - **(b)** a High Court Judge nominated by the Chief High Court Judge to hear and determine proceedings involving classified information.
 
-- **(3)** For the purposes of subsection (2)(b), the Chief High Court Judge may nominate a maximum of 2 High Court Judges (other than himself or herself) at any one time.
+- **(3)** For the purposes of subsection (2)⁠(b), the Chief High Court Judge may nominate a maximum of 2 High Court Judges (other than himself or herself) at any one time.

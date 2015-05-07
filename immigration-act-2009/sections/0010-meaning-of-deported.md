@@ -8,7 +8,7 @@
 
   - **(a)** the person leaves New Zealand (whether or not at the expense of the Government of New Zealand)—
 
-    - **(i)** on or after the date on which a deportation order may be served on the person under section 175; or
+    - **(i)** on or after the date on which a deportation order may be served on the person under section 175A; or
 
     - **(ii)** after a deportation order has been served on the person; or
 
@@ -17,3 +17,7 @@
   - **(b)** the person is served with a deportation order when he or she is outside New Zealand; or
 
   - **(c)** the person was deported from New Zealand under the former Act.
+
+## History
+
+- Section 10(3)⁠(a)⁠(i): amended, on 7 May 2015, by section 8 of the Immigration Amendment Act 2015 (2015 No 48).

@@ -22,14 +22,18 @@
 
   - **(c)** where a person has been convicted of 2 or more offences, and a single sentence has been imposed in respect of those offences, as if that sentence had been imposed in respect of a conviction for a single offence.
 
-- **(3)** Subsection (1)(d) does not apply to a person who—
+- **(3)** Subsection (1)⁠(d) does not apply to a person who—
 
   - **(a)** has been deported from New Zealand under section 158 of the Shipping and Seamen Act 1952; or
 
   - **(b)** was subject to a removal order under section 54 of the former Act, if the removal order has expired or been cancelled; or
 
-  - **(c)** was deported under this Act, if the relevant prohibition on entry under section 179 or 180 has expired; or
+  - **(c)** was deported under this Act but is not, or is no longer, subject to a period of prohibition on entry under section 179 or 180; or
 
   - **(d)** has been deported from New Zealand under section 20 of the Immigration Act 1964 on the grounds of being convicted of an offence against section 14(5) or 15(5) of that Act.
 
 - **(4)** This section is subject to section 17.
+
+## History
+
+- Section 15(3)⁠(c): replaced, on 7 May 2015, by section 10 of the Immigration Amendment Act 2015 (2015 No 48).

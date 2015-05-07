@@ -24,7 +24,7 @@
 
 - **(5)** Information collected or accessed by the chief executive under subsections (2) and (4) may be retained by the chief executive only if any of the following circumstances apply:
 
-  - **(a)** the chief executive decided under section 97(1)(b) that the person may not board a craft for the purpose of travelling to New Zealand:
+  - **(a)** the chief executive decided under section 97(1)⁠(b) that the person may not board a craft for the purpose of travelling to New Zealand:
 
   - **(b)** the person has been refused a visa and entry permission—
 

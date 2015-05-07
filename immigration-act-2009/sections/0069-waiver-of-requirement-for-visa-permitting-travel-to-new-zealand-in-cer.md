@@ -12,7 +12,7 @@
 
   - **(d)** suspend, in any individual case, a waiver made by regulations referred to in subsection (1).
 
-- **(3)** Any waiver or suspension of a waiver made in accordance with subsection (1) or (2)(a) or (b) may, without limiting the generality of the manner in which persons may be classified, classify persons to whom the waiver or suspension of waiver applies by reference to any or all of the following:
+- **(3)** Any waiver or suspension of a waiver made in accordance with subsection (1) or (2)⁠(a) or (b) may, without limiting the generality of the manner in which persons may be classified, classify persons to whom the waiver or suspension of waiver applies by reference to any or all of the following:
 
   - **(a)** their nationality:
 
@@ -22,7 +22,7 @@
 
   - **(d)** whether or not they hold, or are required to hold, any particular type of travel or immigration documentation, by whomever issued.
 
-- **(4)** Any special direction made under subsection (2)(a) or (b)—
+- **(4)** Any special direction made under subsection (2)⁠(a) or (b)—
 
   - **(a)** must be published in the *Gazette*, and notified in writing through diplomatic channels to any country concerned:
 
@@ -30,10 +30,10 @@
 
   - **(c)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-- **(5)** A special direction under subsection (2)(a) or (b) may not be effectively continued in force by the making of a further special direction to the same or similar effect.
+- **(5)** A special direction under subsection (2)⁠(a) or (b) may not be effectively continued in force by the making of a further special direction to the same or similar effect.
 
 - **(6)** A waiver under this section does not of itself entitle a person subject to the waiver to be granted entry permission.
 
 ## History
 
-- Section 69(4)(c): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 69(4)⁠(c): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
