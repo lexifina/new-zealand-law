@@ -22,7 +22,7 @@
 
   - **(b)** view information in accordance with subsection (5).
 
-- **(4)** However, the search may be conducted only if it can be completed within 14 days after the arrival or departure to which the information about travel within the 28-day period relates (*see* section 38H(5)(a)).
+- **(4)** However, the search may be conducted only if it can be completed within 14 days after the arrival or departure to which the information about travel within the 28-day period relates (*see* section 38H(5)⁠(a)).
 
 - **(5)** The Customs must not view information about other travel unless that information relates to the person and is found as a result of the search.
 

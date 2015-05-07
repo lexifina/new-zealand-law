@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 125(1)(c): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 125(1)⁠(c): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

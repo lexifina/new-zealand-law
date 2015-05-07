@@ -8,11 +8,11 @@
 
   - **(c)** the chief executive also considers that delaying a search and any resulting viewing until a search and viewing warrant can be obtained under section 38J would create a real risk that—
 
-    - **(i)** the countering of the risk or threat referred to in section 38J(1)(a)(i) would be frustrated; or (as the case requires)
+    - **(i)** the countering of the risk or threat referred to in section 38J(1)⁠(a)⁠(i) would be frustrated; or (as the case requires)
 
     - **(ii)** the prevention, detection, investigation, prosecution, or punishment of the relevant offence would be frustrated.
 
-- **(2)** In that situation, the chief executive may, with no further authority than this section, have the things specified in section 38J(2)(a) and (b) done as if the doing of those things were authorised by a search and viewing warrant under section 38J(4).
+- **(2)** In that situation, the chief executive may, with no further authority than this section, have the things specified in section 38J(2)⁠(a) and (b) done as if the doing of those things were authorised by a search and viewing warrant under section 38J(4).
 
 - **(3)** However, if the chief executive acts under subsection (2), he or she must within 72 hours apply under section 38J(2) for a search and viewing warrant in relation to the matter.
 

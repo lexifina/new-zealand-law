@@ -18,7 +18,7 @@
 
   - **(b)** may request the chief executive to review the decision to issue the notice.
 
-- **(4)** However, section 129(2) applies if the person to whom the penalty notice was issued requests the chief executive to review the decision to issue the notice under subsection (3)(b).
+- **(4)** However, section 129(2) applies if the person to whom the penalty notice was issued requests the chief executive to review the decision to issue the notice under subsection (3)⁠(b).
 
 - **(5)** The amount of the penalty, including any additional penalty imposed under section 128C, constitutes a debt due to the Crown and is recoverable by the chief executive in a court of competent jurisdiction.
 

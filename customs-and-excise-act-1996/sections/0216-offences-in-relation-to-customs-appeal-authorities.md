@@ -20,9 +20,9 @@
 
 - **(5)** Every person commits an offence who—
 
-  - **(a)** wilfully obstructs or hinders an Authority or any person authorised by an Authority in any inspection or examination of papers, documents, records, or things pursuant to section 261(1)(a); or
+  - **(a)** wilfully obstructs or hinders an Authority or any person authorised by an Authority in any inspection or examination of papers, documents, records, or things pursuant to section 261(1)⁠(a); or
 
-  - **(b)** without sufficient cause, fails to comply with any requirement of an Authority or any person authorised by an Authority made under section 261(1)(b); or
+  - **(b)** without sufficient cause, fails to comply with any requirement of an Authority or any person authorised by an Authority made under section 261(1)⁠(b); or
 
   - **(c)** without sufficient cause, acts in contravention of or fails to comply with any order made by an Authority under section 261(3) or any term or condition of the order.
 

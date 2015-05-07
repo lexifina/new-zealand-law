@@ -77,6 +77,6 @@ In this section and sections 282E to 282L, unless the context otherwise requires
 - Section 282D: inserted, on 6 April 2012, by section 26 of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 282D *biosecurity-related border management function*: repealed, on 24 June 2014, by section 27(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 282D *border protection purpose* paragraph (a): amended, on 24 June 2014, by section 27(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 282D *computer system*: repealed, on 24 June 2014, by section 27(3)(a) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 282D *Joint Border Management System* or *JBMS*: repealed, on 24 June 2014, by section 27(3)(b) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 282D *computer system*: repealed, on 24 June 2014, by section 27(3)⁠(a) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 282D *Joint Border Management System* or *JBMS*: repealed, on 24 June 2014, by section 27(3)⁠(b) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 282D *Ministry-related border management function*: inserted, on 24 June 2014, by section 27(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).

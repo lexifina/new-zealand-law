@@ -2,7 +2,7 @@
 
 The purpose of sections 19B to 19H is to enable an area to be licensed as a CASE so that—
 
-- **(a)** goods to be exported are (under section 20(1)(b) and (c)), from the time they are brought to the area (whether or not the goods are later transported from that area to another area of any kind, and, if the goods are so transported, during the transportation) until they are exported to a point outside New Zealand, subject to the control of the Customs:
+- **(a)** goods to be exported are (under section 20(1)⁠(b) and (c)), from the time they are brought to the area (whether or not the goods are later transported from that area to another area of any kind, and, if the goods are so transported, during the transportation) until they are exported to a point outside New Zealand, subject to the control of the Customs:
 
 - **(b)** the Customs may, as provided in section 19E, access the area under section 150:
 

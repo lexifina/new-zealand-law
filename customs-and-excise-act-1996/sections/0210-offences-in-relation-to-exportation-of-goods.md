@@ -4,7 +4,7 @@
 
   - **(a)** acts in contravention of subsection (1), (5), or (6) of section 49 (which relates to entries required):
 
-  - **(b)** fails to comply with a request made under section 49(2)(b):
+  - **(b)** fails to comply with a request made under section 49(2)⁠(b):
 
   - **(c)** fails, or is knowingly concerned in any failure, to comply with section 51 (which requires goods for export to be dealt with according to entry):
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 210(1)(a): amended, on 8 December 2009, by section 6(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 210(1)⁠(a): amended, on 8 December 2009, by section 6(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).

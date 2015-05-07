@@ -44,25 +44,25 @@
 
 - **(1A)** **Border management function Act**, in this section, means an Act that is—
 
-  - **(a)** this Act (*see* section 134B(3)(b) of this Act); or
+  - **(a)** this Act (*see* section 134B(3)⁠(b) of this Act); or
 
-  - **(b)** the Biosecurity Act 1993 (*see* section 7E(3)(b) of that Act); or
+  - **(b)** the Biosecurity Act 1993 (*see* section 7E(3)⁠(b) of that Act); or
 
-  - **(c)** an Act that is specified by regulations under section 165A of the Biosecurity Act 1993 to be an Act for the purposes of the definition of Ministry-related border management function in section 41A(1) of that Act (*see* section 7E(3)(b) of that Act); or
+  - **(c)** an Act that is specified by regulations under section 165A of the Biosecurity Act 1993 to be an Act for the purposes of the definition of Ministry-related border management function in section 41A(1) of that Act (*see* section 7E(3)⁠(b) of that Act); or
 
-  - **(d)** the Agricultural Compounds and Veterinary Medicines Act 1997 (*see* section 4B(3)(b) of that Act); or
+  - **(d)** the Agricultural Compounds and Veterinary Medicines Act 1997 (*see* section 4B(3)⁠(b) of that Act); or
 
-  - **(e)** the Animal Products Act 1999 (*see* section 6A(3)(b) of that Act); or
+  - **(e)** the Animal Products Act 1999 (*see* section 6A(3)⁠(b) of that Act); or
 
-  - **(f)** the Food Act 1981 (*see* section 8AAA(3)(b) of that Act); or
+  - **(f)** the Food Act 1981 (*see* section 8AAA(3)⁠(b) of that Act); or
 
-  - **(g)** the Hazardous Substances and New Organisms Act 1996 (*see* section 97AA(3)(b) of that Act); or
+  - **(g)** the Hazardous Substances and New Organisms Act 1996 (*see* section 97AA(3)⁠(b) of that Act); or
 
-  - **(h)** the Wine Act 2003 (*see* section 113A(3)(b) of that Act).
+  - **(h)** the Wine Act 2003 (*see* section 113A(3)⁠(b) of that Act).
 
 - **(2)** The power to prescribe forms under this section includes the power to prescribe electronic message formats to be used for the electronic transmission of data to or between computers.
 
-- **(2A)** No rule under subsection (1)(j) setting out the form and manner prescribed by or under a border management function Act (as defined in subsection (1A)) can be made unless that rule has been developed by following a process—
+- **(2A)** No rule under subsection (1)⁠(j) setting out the form and manner prescribed by or under a border management function Act (as defined in subsection (1A)) can be made unless that rule has been developed by following a process—
 
   - **(a)** agreed in writing between the chief executive and the chief executive of the department of State for the time being responsible for that Act's administration; and
 
@@ -96,19 +96,19 @@
 
 ## History
 
-- Section 288(1)(aaa): inserted, on 24 June 2014, by section 35(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 288(1)(aab): inserted, on 24 June 2014, by section 35(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 288(1)(a): amended, on 24 June 2014, by section 35(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 288(1)(a): amended, on 24 September 2009, by section 18 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
-- Section 288(1)(a): amended, on 2 July 2004, by section 45(a) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 288(1)(aa): inserted, on 24 June 2014, by section 35(3) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 288(1)(b): repealed, on 6 March 2007, by section 24(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 288(1)(ca): inserted, on 24 June 2014, by section 35(4) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 288(1)(da): inserted, on 24 June 2014, by section 35(5) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 288(1)(ha): inserted, on 24 June 2014, by section 35(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 288(1)(i): added, on 9 October 2002, by section 27 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 288(1)(i): amended, on 2 July 2004, by section 45(c) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 288(1)(j): inserted, on 24 June 2014, by section 35(7) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 288(1)⁠(aaa): inserted, on 24 June 2014, by section 35(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 288(1)⁠(aab): inserted, on 24 June 2014, by section 35(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 288(1)⁠(a): amended, on 24 June 2014, by section 35(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 288(1)⁠(a): amended, on 24 September 2009, by section 18 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 288(1)⁠(a): amended, on 2 July 2004, by section 45(a) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 288(1)⁠(aa): inserted, on 24 June 2014, by section 35(3) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 288(1)⁠(b): repealed, on 6 March 2007, by section 24(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 288(1)⁠(ca): inserted, on 24 June 2014, by section 35(4) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 288(1)⁠(da): inserted, on 24 June 2014, by section 35(5) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 288(1)⁠(ha): inserted, on 24 June 2014, by section 35(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 288(1)⁠(i): added, on 9 October 2002, by section 27 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 288(1)⁠(i): amended, on 2 July 2004, by section 45(c) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 288(1)⁠(j): inserted, on 24 June 2014, by section 35(7) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 288(1A): inserted, on 24 June 2014, by section 35(8) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 288(2A): inserted, on 24 June 2014, by section 35(9) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 288(5): amended, on 24 June 2014, by section 35(10) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).

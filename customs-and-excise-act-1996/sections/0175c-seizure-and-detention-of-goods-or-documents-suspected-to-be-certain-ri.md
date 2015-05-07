@@ -12,7 +12,7 @@
 
     - **(iii)** section 232 or 233 of the Fisheries Act 1996:
 
-    - **(iv)** section 342(1)(c) or 345(1) of the Immigration Act 2009:
+    - **(iv)** section 342(1)⁠(c) or 345(1) of the Immigration Act 2009:
 
     - **(v)** section 37 or 43 of the Medicines Act 1981:
 
@@ -24,7 +24,7 @@
 
 - **(4)** The appropriate person referred to in subsection (2) is—
 
-  - **(a)** if the Customs officer believes that subsection (1)(b)(ii), (iv), or (vi) applies to the goods or documents, a constable; and
+  - **(a)** if the Customs officer believes that subsection (1)⁠(b)⁠(ii), (iv), or (vi) applies to the goods or documents, a constable; and
 
   - **(b)** if the Customs officer believes that another provision of subsection (1) applies to the goods or documents, an appropriately authorised officer who holds office under the Act specified in that provision or is employed by the department of State that administers the Act.
 
@@ -35,10 +35,10 @@
 - Section 175C: inserted, on 6 March 2007, by section 16 of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 175C heading: amended, on 1 October 2012, by section 227(1) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 175C(1): amended, on 1 October 2012, by section 227(2) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 175C(1)(b)(iv): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 175C(1)⁠(b)⁠(iv): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 175C(2): amended, on 1 October 2012, by section 227(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 175C(3): amended, on 1 October 2012, by section 227(3) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 175C(4)(a): amended, on 1 October 2012, by section 227(3) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 175C(4)(a): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 175C(4)(b): amended, on 1 October 2012, by section 227(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 175C(4)⁠(a): amended, on 1 October 2012, by section 227(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 175C(4)⁠(a): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 175C(4)⁠(b): amended, on 1 October 2012, by section 227(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 175C(5): replaced, on 1 October 2012, by section 227(4) of the Search and Surveillance Act 2012 (2012 No 24).

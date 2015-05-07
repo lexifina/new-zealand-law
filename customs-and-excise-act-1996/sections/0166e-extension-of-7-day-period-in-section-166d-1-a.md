@@ -1,6 +1,6 @@
-# Section 166E: Extension of 7-day period in section 166D(1)(a)
+# Section 166E: Extension of 7-day period in section 166D(1)⁠(a)
 
-- **(1)** The 7-day period in section 166D(1)(a) may be extended (once only) by order of the High Court for a reasonable period up to a further 14 days if, on an application for the purpose made before the expiry of that 7-day period, that court is satisfied—
+- **(1)** The 7-day period in section 166D(1)⁠(a) may be extended (once only) by order of the High Court for a reasonable period up to a further 14 days if, on an application for the purpose made before the expiry of that 7-day period, that court is satisfied—
 
   - **(a)** that the good cause to suspect required by section 166A(c) exists; and
 

@@ -29,4 +29,4 @@
 ## History
 
 - Section 53E: inserted, on 2 July 2004, by section 19 of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 53E(1)(b): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 53E(1)⁠(b): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

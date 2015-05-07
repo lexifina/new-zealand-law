@@ -28,9 +28,9 @@
 
   - **(c)** dutiable or prohibited goods found in the possession of any person who, when questioned under section 145 or section 146, denied or failed to disclose the possession of those goods:
 
-  - **(d)** dutiable or prohibited goods found in the course of a search under section 144 or seized under section 149C(1) or section 149C(1A)(b):
+  - **(d)** dutiable or prohibited goods found in the course of a search under section 144 or seized under section 149C(1) or section 149C(1A)⁠(b):
 
-  - **(da)** dangerous items seized under section 149C(1A)(a) or section 149C(1)(b):
+  - **(da)** dangerous items seized under section 149C(1A)⁠(a)or section 149C(1)⁠(b):
 
   - **(e)** goods in respect of which an erroneous statement, declaration, certificate, or claim as to the country of which the goods are the produce or manufacture has been made or produced to any Customs officer:
 
@@ -56,7 +56,7 @@
 
   - **(o)** any goods, equipment, or apparatus used or intended for use in contravention of section 68 and any goods manufactured wholly or partly using such goods, equipment, or apparatus.
 
-- **(2)** Notwithstanding section 53, for the purposes of subsection (1)(m), goods the exportation of which is prohibited under this Act are deemed to have been exported as soon as they are placed in or on any craft for exportation.
+- **(2)** Notwithstanding section 53, for the purposes of subsection (1)⁠(m), goods the exportation of which is prohibited under this Act are deemed to have been exported as soon as they are placed in or on any craft for exportation.
 
 - **(3)** The forfeiture of goods extends to the forfeiture of the case, covering, or other enclosure, not being a bulk cargo container, pallet or a similar device, in or on which the goods are contained at the time of seizure, importation, or exportation.
 
@@ -66,16 +66,16 @@
 
 - **(6)** Without limiting subsection (5), a craft is also forfeited to the Crown if—
 
-  - **(a)** the craft is one in respect of which an offence under section 191(1)(a) or (d) is committed; and
+  - **(a)** the craft is one in respect of which an offence under section 191(1)⁠(a) or (d) is committed; and
 
   - **(b)** that offence was committed to facilitate non-compliance with a requirement in any of sections 27 to 29 by a person or persons who arrived in New Zealand having been brought (in that craft or in any other craft) from a point outside New Zealand.
 
 ## History
 
-- Section 225(1)(d): substituted (with effect on 9 October 2002), on 2 July 2004, by section 47(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 225(1)(d): amended, on 6 March 2007, by section 21(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 225(1)(da): inserted (with effect on 9 October 2002), on 2 July 2004, by section 47(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 225(1)(da): amended, on 6 March 2007, by section 21(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 225(1)(l): amended, on 9 October 2002, by section 22(1) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 225(1)(la): inserted, on 9 October 2002, by section 22(2) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 225(1)⁠(d): substituted (with effect on 9 October 2002), on 2 July 2004, by section 47(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 225(1)⁠(d): amended, on 6 March 2007, by section 21(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 225(1)⁠(da): inserted (with effect on 9 October 2002), on 2 July 2004, by section 47(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 225(1)⁠(da): amended, on 6 March 2007, by section 21(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 225(1)⁠(l): amended, on 9 October 2002, by section 22(1) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 225(1)⁠(la): inserted, on 9 October 2002, by section 22(2) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 225(6): added, on 2 July 2004, by section 42 of the Customs and Excise Amendment Act 2004 (2004 No 55).

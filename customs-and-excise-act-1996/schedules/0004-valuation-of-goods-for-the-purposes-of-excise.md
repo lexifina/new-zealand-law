@@ -6,7 +6,7 @@
 
 The value of any goods for the purposes of section 73(3) shall be the price at which the goods are sold exclusive of excise duty and goods and services tax by a person licensed under section 12 if—
 
-- **(a)** the sale is a sale in the open market as defined in clause 4(1)(c); and
+- **(a)** the sale is a sale in the open market as defined in clause 4(1)⁠(c); and
 
 - **(b)** the sale is made on or prior to the date on which the goods are removed from the manufacturing area.
 

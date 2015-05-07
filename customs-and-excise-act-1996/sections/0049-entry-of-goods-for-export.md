@@ -30,6 +30,6 @@
 
 ## History
 
-- Section 49(1)(b): substituted, on 8 December 2009, by section 6(1) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 49(1)⁠(b): substituted, on 8 December 2009, by section 6(1) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 49(5): amended, on 1 October 2004, by section 16 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 49(6): added, on 8 December 2009, by section 6(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

@@ -1,6 +1,6 @@
 # Section 50A: Fees and charges relating to exportation of goods
 
-- **(1)** The Governor-General may, on the recommendation of the Minister, make regulations under section 287(1)(a) prescribing fees or charges, or both, that are payable to the Customs to meet or assist in meeting costs and expenses incurred by the Customs in exercising functions or powers, or performing duties, or providing services, under this Act that relate to the exportation of goods.
+- **(1)** The Governor-General may, on the recommendation of the Minister, make regulations under section 287(1)⁠(a) prescribing fees or charges, or both, that are payable to the Customs to meet or assist in meeting costs and expenses incurred by the Customs in exercising functions or powers, or performing duties, or providing services, under this Act that relate to the exportation of goods.
 
 - **(2)** The provisions of Part 8 that relate to the collection and recovery of duty apply to fees and charges prescribed by regulations of the kind described in subsection (1), as if those fees and charges were a duty.
 

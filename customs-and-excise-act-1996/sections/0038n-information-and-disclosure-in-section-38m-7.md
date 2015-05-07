@@ -1,6 +1,6 @@
 # Section 38N: Information and disclosure in section 38M(7)
 
-- **(1)** Information falls within section 38M(7)(a) if it—
+- **(1)** Information falls within section 38M(7)⁠(a) if it—
 
   - **(a)** might lead to the identification of, or provide details of, the source of the information, the nature, content, or scope of the information, or the nature or type of the assistance or operational methods available to the Customs; or
 
@@ -8,7 +8,7 @@
 
   - **(c)** has been provided to the Customs by the government of another country or by an agency of a government of another country or by an international organisation, and is information that cannot be disclosed by the Customs because the government or agency or organisation by which the information has been provided will not consent to the disclosure.
 
-- **(2)** Disclosure of information falls within section 38M(7)(b) if the disclosure would be likely—
+- **(2)** Disclosure of information falls within section 38M(7)⁠(b) if the disclosure would be likely—
 
   - **(a)** to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
 

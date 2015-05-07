@@ -28,5 +28,5 @@
 
 - Section 166C: inserted, on 2 July 2004, by section 35 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 166C(3): amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 166C(4)(ba): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 166C(4)(d): substituted, on 1 December 2009, by section 181 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 166C(4)⁠(ba): inserted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 166C(4)⁠(d): substituted, on 1 December 2009, by section 181 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).

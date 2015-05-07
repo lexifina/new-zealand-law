@@ -26,7 +26,7 @@
 
     - **(iii)** 100% of the excess drawback paid or claimed, if the chief executive is satisfied that the error or omission was made knowingly.
 
-- **(4)** If the goods referred to in section 128A(1) and entered under section 39 become free of duty or subject to a lower rate of duty under Part 1 or Part 2 of the Tariff after the entry is made, the amount of the penalty must be calculated under subsection (2)(b) as if the duty liability had not changed.
+- **(4)** If the goods referred to in section 128A(1) and entered under section 39 become free of duty or subject to a lower rate of duty under Part 1 or Part 2 of the Tariff after the entry is made, the amount of the penalty must be calculated under subsection (2)⁠(b) as if the duty liability had not changed.
 
 ## History
 

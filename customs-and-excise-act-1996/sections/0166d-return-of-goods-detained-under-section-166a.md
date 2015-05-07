@@ -25,6 +25,6 @@
 ## History
 
 - Section 166D: inserted, on 2 July 2004, by section 35 of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 166D(3)(a): substituted, on 1 December 2009, by section 182 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-- Section 166D(3)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 166D(3)(b): substituted, on 1 December 2009, by section 14 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 166D(3)⁠(a): substituted, on 1 December 2009, by section 182 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 166D(3)⁠(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 166D(3)⁠(b): substituted, on 1 December 2009, by section 14 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).

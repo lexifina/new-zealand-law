@@ -46,6 +46,6 @@
 
 ## History
 
-- Section 119(1)(a): substituted, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).
-- Section 119(1)(b): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 119(1)(d): substituted, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 119(1)⁠(a): substituted, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 119(1)⁠(b): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 119(1)⁠(d): substituted, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).

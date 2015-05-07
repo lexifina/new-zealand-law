@@ -405,7 +405,7 @@
 - [Section 166B: Return of cash necessary to satisfy essential human needs](sections/0166b-return-of-cash-necessary-to-satisfy-essential-human-needs.md)
 - [Section 166C: Further provisions about detention under section 166A](sections/0166c-further-provisions-about-detention-under-section-166a.md)
 - [Section 166D: Return of goods detained under section 166A](sections/0166d-return-of-goods-detained-under-section-166a.md)
-- [Section 166E: Extension of 7-day period in section 166D(1)(a)](sections/0166e-extension-of-7-day-period-in-section-166d-1-a.md)
+- [Section 166E: Extension of 7-day period in section 166D(1)⁠(a)](sections/0166e-extension-of-7-day-period-in-section-166d-1-a.md)
 - [Section 166F: Custody of certain goods detained under section 166A](sections/0166f-custody-of-certain-goods-detained-under-section-166a.md)
 - [Section 167: Search warrants](sections/0167-search-warrants.md)
 - [Section 168: Entry and search under warrant](sections/0168-entry-and-search-under-warrant.md) *(repealed)*

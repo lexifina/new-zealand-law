@@ -8,7 +8,7 @@
 
 - **(2)** Nothing in subsection (1) requires the Customs to return any cash that the Customs is satisfied is not necessary for the purpose specified in that subsection.
 
-- **(3)** If the 7-day period referred to in section 166D(1)(a) is extended under section 166E, subsection (1) of this section applies to the extension, and the reference in subsection (1)(b) of this section to 7 days must be read as a reference to the number of days (not exceeding 21) of that 7-day period as extended.
+- **(3)** If the 7-day period referred to in section 166D(1)⁠(a) is extended under section 166E, subsection (1) of this section applies to the extension, and the reference in subsection (1)⁠(b) of this section to 7 days must be read as a reference to the number of days (not exceeding 21) of that 7-day period as extended.
 
 ## History
 

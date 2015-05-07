@@ -12,7 +12,7 @@
 
   - **(a)** must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
 
-  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)(j).
+  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)⁠(j).
 
 ## History
 

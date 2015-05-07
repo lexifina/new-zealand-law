@@ -8,7 +8,7 @@
 
   - **(c)** revoking, suspending, inserting, or amending a statistical unit in the Excise and Excise-equivalent Duties Table.
 
-- **(2)** Despite subsection (1)(c), the chief executive may, by notice in the *Gazette*, revoke, suspend, insert, or amend a statistical unit in the Excise and Excise-equivalent Duties Table.
+- **(2)** Despite subsection (1)⁠(c), the chief executive may, by notice in the *Gazette*, revoke, suspend, insert, or amend a statistical unit in the Excise and Excise-equivalent Duties Table.
 
 - **(3)** No amendment made pursuant to this section may alter the duties or exemptions from duty under this Act applicable to goods classified under an item or heading so amended.
 

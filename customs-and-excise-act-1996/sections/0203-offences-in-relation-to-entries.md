@@ -8,9 +8,9 @@
 
 - **(2)** It is a defence to a prosecution for an offence against subsection (1) if the person proves—
 
-  - **(a)** that, in the case of a prosecution for an offence against subsection (1)(a), the person took all reasonable steps to ensure that an entry was made; or
+  - **(a)** that, in the case of a prosecution for an offence against subsection (1)⁠(a), the person took all reasonable steps to ensure that an entry was made; or
 
-  - **(b)** that, in the case of a prosecution for an offence against subsection (1)(b), the person took all reasonable steps to ensure that the entry was not erroneous or defective.
+  - **(b)** that, in the case of a prosecution for an offence against subsection (1)⁠(b), the person took all reasonable steps to ensure that the entry was not erroneous or defective.
 
 - **(3)** Every person who commits an offence against subsection (1) is liable on conviction,—
 

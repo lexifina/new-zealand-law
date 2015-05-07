@@ -1,6 +1,6 @@
 # Section 148B: Detention of persons committing or about to commit certain offences
 
-- **(1)** A Customs officer and, in the case of paragraph (b), a constable may detain a person who, the Customs officer or, if applicable, the constable believes on reasonable grounds is committing, or is about to commit, an offence under section 180 or 191(1)(e) by,—
+- **(1)** A Customs officer and, in the case of paragraph (b), a constable may detain a person who, the Customs officer or, if applicable, the constable believes on reasonable grounds is committing, or is about to commit, an offence under section 180 or 191(1)⁠(e) by,—
 
   - **(a)** if a craft has arrived at a nominated Customs place or a Customs controlled area within that place under section 24, leaving or boarding the craft without the authority of a Customs officer before an inward report is made under section 26 (in contravention of section 24(2)); or
 
@@ -37,10 +37,10 @@
 - Section 148B: inserted, on 2 July 2004, by section 30 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 148B(1): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 148B(1): amended, on 17 September 2008, by section 10 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
-- Section 148B(1)(c): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 148B(1)(c): amended, on 1 October 2008, pursuant to section 116(a)(i) of the Policing Act 2008 (2008 No 72).
-- Section 148B(1)(e): amended, on 6 March 2007, by section 29(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 148B(1)(f): added, on 6 March 2007, by section 29(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 148B(1)⁠(c): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 148B(1)⁠(c): amended, on 1 October 2008, pursuant to section 116(a)⁠(i) of the Policing Act 2008 (2008 No 72).
+- Section 148B(1)⁠(e): amended, on 6 March 2007, by section 29(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 148B(1)⁠(f): added, on 6 March 2007, by section 29(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 148B(2): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 148B(3): repealed, on 6 March 2007, by section 29(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 148B(4): substituted, on 6 March 2007, by section 29(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).

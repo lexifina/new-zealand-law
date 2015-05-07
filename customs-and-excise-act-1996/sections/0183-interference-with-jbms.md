@@ -13,8 +13,8 @@
 ## History
 
 - Section 183 heading: amended, on 24 June 2014, by section 18(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 183(1)(a): amended, on 24 June 2014, by section 18(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 183(1)(b): amended, on 24 June 2014, by section 18(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 183(1)(c): amended, on 24 June 2014, by section 18(3)(a) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 183(1)(c): amended, on 24 June 2014, by section 18(3)(b) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 183(1)⁠(a): amended, on 24 June 2014, by section 18(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 183(1)⁠(b): amended, on 24 June 2014, by section 18(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 183(1)⁠(c): amended, on 24 June 2014, by section 18(3)⁠(a) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 183(1)⁠(c): amended, on 24 June 2014, by section 18(3)⁠(b) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 183(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

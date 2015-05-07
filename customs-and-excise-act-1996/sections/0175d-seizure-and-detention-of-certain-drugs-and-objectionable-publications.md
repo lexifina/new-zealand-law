@@ -16,15 +16,15 @@
 
 - **(3)** The appropriate person referred to in subsection (2) is,—
 
-  - **(a)** if the Customs officer believes that subsection (1)(a) applies, a constable; or
+  - **(a)** if the Customs officer believes that subsection (1)⁠(a) applies, a constable; or
 
-  - **(b)** if the Customs officer believes that subsection (1)(b) applies, an Inspector of Publications within the meaning of the Films, Videos, and Publications Classification Act 1993.
+  - **(b)** if the Customs officer believes that subsection (1)⁠(b) applies, an Inspector of Publications within the meaning of the Films, Videos, and Publications Classification Act 1993.
 
-- **(4)** Once goods or documents have been delivered to a person under subsection (2)(a), responsibility for those goods or documents passes to that person.
+- **(4)** Once goods or documents have been delivered to a person under subsection (2)⁠(a), responsibility for those goods or documents passes to that person.
 
 - **(5)** The provisions of subparts 1, 5, 6, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply in respect of the powers conferred by this section.
 
-- **(6)** Despite subsection (5), sections 125(4), 131(5)(f), and 133, and subpart 6 of Part 4 of the Search and Surveillance Act 2012 do not apply to any forfeited goods (within the meaning of this Act).
+- **(6)** Despite subsection (5), sections 125(4), 131(5)⁠(f), and 133, and subpart 6 of Part 4 of the Search and Surveillance Act 2012 do not apply to any forfeited goods (within the meaning of this Act).
 
 ## History
 

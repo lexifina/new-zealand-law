@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 177(1)(a): amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 177(1)(b): replaced, on 6 April 2012, by section 22 of the Customs and Excise Amendment Act 2012 (2012 No 25).
-- Section 177(1)(c): replaced, on 6 April 2012, by section 22 of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 177(1)⁠(a): amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 177(1)⁠(b): replaced, on 6 April 2012, by section 22 of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 177(1)⁠(c): replaced, on 6 April 2012, by section 22 of the Customs and Excise Amendment Act 2012 (2012 No 25).

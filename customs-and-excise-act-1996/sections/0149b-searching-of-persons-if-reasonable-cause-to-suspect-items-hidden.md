@@ -16,7 +16,7 @@
 
     - **(ii)** is about to depart from New Zealand from any place other than a Customs place; and
 
-  - **(b)** has hidden on or about his or her person any thing described in subsection (1)(a), (b), or (c).
+  - **(b)** has hidden on or about his or her person any thing described in subsection (1)⁠(a), (b), or (c).
 
 - **(3)** A Customs officer or constable may also cause a person to be detained and searched if the officer or constable has reasonable cause to believe that the person—
 
@@ -24,7 +24,7 @@
 
   - **(b)** is in a Customs place; and
 
-  - **(c)** has hidden on or about his or her person any thing described in subsection (1)(a), (b), or (c).
+  - **(c)** has hidden on or about his or her person any thing described in subsection (1)⁠(a), (b), or (c).
 
 - **(4)**
 
@@ -36,7 +36,7 @@
 
 - **(8)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3) apply in respect of the powers conferred by this section.
 
-- **(9)** Despite subsection (8), sections 125(4), 131(5)(f), and 133, and subparts 6 and 8 of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under section 225 of this Act.
+- **(9)** Despite subsection (8), sections 125(4), 131(5)⁠(f), and 133, and subparts 6 and 8 of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under section 225 of this Act.
 
 ## History
 

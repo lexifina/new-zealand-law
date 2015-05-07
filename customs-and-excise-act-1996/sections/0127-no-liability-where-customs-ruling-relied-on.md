@@ -15,4 +15,4 @@
 ## History
 
 - Section 127(1): amended, on 6 April 2012, by section 14 of the Customs and Excise Amendment Act 2012 (2012 No 25).
-- Section 127(1)(b): amended, on 6 April 2012, by section 14 of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 127(1)⁠(b): amended, on 6 April 2012, by section 14 of the Customs and Excise Amendment Act 2012 (2012 No 25).

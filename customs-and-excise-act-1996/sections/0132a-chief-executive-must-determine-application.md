@@ -12,9 +12,9 @@
 
   - **(b)** convictions for any border-related offence, dishonesty offence, or drugs offence (as those terms are defined by section 132B, or for any corresponding offence against overseas laws) entered against all or any individuals who are, or are representatives or other agents or employees of, or are concerned in the management of, the applicant entity:
 
-  - **(c)** other relevant grounds (including, without limitation, all other relevant grounds prescribed) for considering that the applicant entity (or, as the case requires, a or the nominated representative of the entity) is (in any way, and to any extent) likely to fail to comply with requirements in or under this Act, the Biosecurity Act 1993, or both (including, without limitation, the requirement to comply with conditions imposed under subsection (1)(a)).
+  - **(c)** other relevant grounds (including, without limitation, all other relevant grounds prescribed) for considering that the applicant entity (or, as the case requires, a or the nominated representative of the entity) is (in any way, and to any extent) likely to fail to comply with requirements in or under this Act, the Biosecurity Act 1993, or both (including, without limitation, the requirement to comply with conditions imposed under subsection (1)⁠(a)).
 
-- **(3)** Conditions imposed under subsection (1)(a) may, without limitation, relate to the purposes for which, or otherwise to the extent to which, the applicant entity (including every nominated representative, if any, of the entity) can access, transmit information to, or receive information from, the JBMS.
+- **(3)** Conditions imposed under subsection (1)⁠(a) may, without limitation, relate to the purposes for which, or otherwise to the extent to which, the applicant entity (including every nominated representative, if any, of the entity) can access, transmit information to, or receive information from, the JBMS.
 
 - **(4)** The chief executive must give written notice of his or her decision to the applicant entity.
 

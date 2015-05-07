@@ -29,6 +29,6 @@ For the purposes of section 97, one person is related to another person,—
 ## History
 
 - Section 96(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 96(a)(ii): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 96(d)(i): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 96(d)(iii): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 96(a)⁠(ii): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 96(d)⁠(i): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 96(d)⁠(iii): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

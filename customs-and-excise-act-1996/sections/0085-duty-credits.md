@@ -19,5 +19,5 @@
 - Section 85(1): amended, on 1 December 2001, by section 7(1) of the Customs and Excise Amendment Act 2001 (2001 No 61).
 - Section 85(2): amended, on 1 December 2001, by section 7(2) of the Customs and Excise Amendment Act 2001 (2001 No 61).
 - Section 85(3): amended, on 1 December 2001, by section 7(3) of the Customs and Excise Amendment Act 2001 (2001 No 61).
-- Section 85(3)(a): amended, on 1 December 2001, by section 7(3) of the Customs and Excise Amendment Act 2001 (2001 No 61).
-- Section 85(3)(b): amended, on 1 December 2001, by section 7(3) of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 85(3)⁠(a): amended, on 1 December 2001, by section 7(3) of the Customs and Excise Amendment Act 2001 (2001 No 61).
+- Section 85(3)⁠(b): amended, on 1 December 2001, by section 7(3) of the Customs and Excise Amendment Act 2001 (2001 No 61).

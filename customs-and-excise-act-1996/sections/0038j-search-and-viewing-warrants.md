@@ -30,9 +30,9 @@
 
   - **(b)** the search criteria specified by the Customs are reasonably related to the information available to the Customs that gives rise to those reasonable grounds to suspect.
 
-- **(5)** The warrant is sufficient authority for the doing of the things specified in subsection (2)(a) and (b).
+- **(5)** The warrant is sufficient authority for the doing of the things specified in subsection (2)⁠(a) and (b).
 
-- **(6)** In this section and section 38K, **relevant offence** means an offence described in section 38B(1)(b), or relevant to the purpose stated in section 38B(1) (except paragraph (b)).
+- **(6)** In this section and section 38K, **relevant offence** means an offence described in section 38B(1)⁠(b), or relevant to the purpose stated in section 38B(1) (except paragraph (b)).
 
 ## History
 

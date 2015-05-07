@@ -16,5 +16,5 @@
 
 - Section 76G: inserted, on 1 January 2010, by section 10 of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 76G(2): amended, on 29 April 2010, by section 8(2) of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).
-- Section 76G(4)(a): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 76G(4)(b): amended, on 29 April 2010, by section 8(2) of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).
+- Section 76G(4)⁠(a): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 76G(4)⁠(b): amended, on 29 April 2010, by section 8(2) of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).

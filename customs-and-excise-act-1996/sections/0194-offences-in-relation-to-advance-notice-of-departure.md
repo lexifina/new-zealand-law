@@ -17,5 +17,5 @@
 ## History
 
 - Section 194 heading: amended, on 24 June 2014, by section 23(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 194(1)(a): amended, on 24 June 2014, by section 23(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 194(1)(b): amended, on 24 June 2014, by section 23(3) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 194(1)⁠(a): amended, on 24 June 2014, by section 23(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 194(1)⁠(b): amended, on 24 June 2014, by section 23(3) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).

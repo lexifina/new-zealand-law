@@ -212,7 +212,7 @@
 
   - **(d)** a duty or tax imposed by section 12 of the Goods and Services Tax Act 1985:
 
-  - **(e)** levies imposed by section 213(2)(c) of the Accident Compensation Act 2001:
+  - **(e)** levies imposed by section 213(2)⁠(c) of the Accident Compensation Act 2001:
 
   - **(f)** levies imposed by the Energy (Fuels, Levies, and References) Act 1989
 
@@ -248,7 +248,7 @@
 
   - **(a)** in relation to any goods, means the arrival of the goods in New Zealand in any manner, whether lawfully or unlawfully, from a point outside New Zealand; and
 
-  - **(b)** in relation to electronic publications referred to in section 54(1)(aa), includes the arrival of the electronic publication in New Zealand by transmission by any means (other than by broadcasting) from a point outside New Zealand
+  - **(b)** in relation to electronic publications referred to in section 54(1)⁠(aa), includes the arrival of the electronic publication in New Zealand by transmission by any means (other than by broadcasting) from a point outside New Zealand
 
   **importer** means a person by or for whom goods are imported; and includes the consignee of goods and a person who is or becomes the owner of or entitled to the possession of or beneficially interested in any goods on or at any time after their importation and before they have ceased to be subject to the control of the Customs
 
@@ -302,7 +302,7 @@
 
     - **(i)** sections 23(1) and (4) and 142; and
 
-    - **(ii)** sections 22(1)(c) and (d), 28(1), 139(1) and (2), 140(1), 143(1AA), 143(1), and 149(a) and (b), in relation to a craft that is a ship, boat, or other machine or vessel, used or capable of being used for the carriage or transportation of persons or goods, or both, by water or over or under water; and
+    - **(ii)** sections 22(1)⁠(c) and (d), 28(1), 139(1) and (2), 140(1), 143(1AA), 143(1), and 149(a) and (b), in relation to a craft that is a ship, boat, or other machine or vessel, used or capable of being used for the carriage or transportation of persons or goods, or both, by water or over or under water; and
 
     - **(iii)** section 149(a) and (b) and 149B(2), in relation to a person who has entered into or has arrived in or is about to depart from New Zealand in a craft that is a ship, boat, or other machine or vessel, used or capable of being used for the carriage or transportation of persons or goods, or both, by water or over or under water; and
 
@@ -378,7 +378,7 @@
 
   - **(e)** the term **per litre**, in respect of the levying of excise-equivalent duty, for all Tariff items under the heading *Fuels* in Part B of the Excise and Excise-equivalent Duties Table, means the quantity of product expressed in litres at a temperature of 15°C.
 
-- **(3)** For the purposes of paragraph (c)(ii) of the definition of manufacture in subsection (1), the term **ancillary process**, in relation to the manufacture of goods specified in the Excise and Excise-equivalent Duties Table that are neither tobacco nor a fuel, means 1 or more of the following processes:
+- **(3)** For the purposes of paragraph (c)⁠(ii) of the definition of manufacture in subsection (1), the term **ancillary process**, in relation to the manufacture of goods specified in the Excise and Excise-equivalent Duties Table that are neither tobacco nor a fuel, means 1 or more of the following processes:
 
   - **(a)** filtering the goods, diluting the goods, or blending the goods with other goods (whether the other goods are the same as, similar to, or different from, the goods):
 
@@ -409,15 +409,15 @@
 - Section 2(1) *Customs dog*: inserted, on 6 April 2012, by section 4 of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 2(1) *Customs officer* or *officer*: substituted, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) *Customs seal*: inserted, on 2 July 2004, by section 3(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 2(1) *Customs seal*: amended, on 8 December 2009, by section 4(2)(a) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 2(1) *Customs seal*: amended, on 8 December 2009, by section 4(2)(b) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 2(1) *Customs seal*: amended, on 8 December 2009, by section 4(2)(c) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 2(1) *Customs seal* paragraph (a): amended, on 8 December 2009, by section 4(2)(d) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 2(1) *Customs seal*: amended, on 8 December 2009, by section 4(2)⁠(a) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 2(1) *Customs seal*: amended, on 8 December 2009, by section 4(2)⁠(b) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 2(1) *Customs seal*: amended, on 8 December 2009, by section 4(2)⁠(c) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 2(1) *Customs seal* paragraph (a): amended, on 8 December 2009, by section 4(2)⁠(d) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) *dangerous item*: inserted, on 6 March 2007, by section 4(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 2(1) *duty* paragraph (ba): inserted, on 12 November 2014, by section 29(2) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
 - Section 2(1) *duty* paragraph (c): amended, on 22 November 2006, by section 6(2) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
 - Section 2(1) *duty* paragraph (e): added, on 1 July 2003, by section 13(1) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
-- Section 2(1) *duty* paragraph (e): amended, on 1 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 2(1) *duty* paragraph (e): amended, on 1 March 2010, pursuant to section 5(1)⁠(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 2(1) *duty* paragraph (f): added, on 1 October 2008, by section 4(1) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - Section 2(1) *electronic publication*: substituted, on 22 February 2005, by section 39 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2(1) *excisable goods*: substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
@@ -429,19 +429,19 @@
 - Section 2(1) *Joint Border Management System* or *JBMS*: inserted, on 24 June 2014, by section 4(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 2(1) *manufacture*: substituted, on 9 October 2002, by section 3(3) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 2(1) *manufacture*: amended, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 2(1) *manufacture* paragraph (c)(ii): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 2(1) *manufacture* paragraph (c)⁠(ii): amended, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) *Minister*: amended, on 1 October 1996, by section 2(1) of the Customs and Excise Amendment Act 1996 (1996 No 80).
 - Section 2(1) *New Zealand*: substituted (with effect on 1 October 1996), on 3 June 1998, by section 2(1) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
-- Section 2(1) *New Zealand* paragraph (b)(ii): amended, on 6 March 2007, by section 4(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 2(1) *New Zealand* paragraph (b)(ii): amended (with effect on 9 October 2002), on 2 July 2004, by section 47(1)(a) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 2(1) *New Zealand* paragraph (b)(iii): amended (with effect on 9 October 2002), on 2 July 2004, by section 47(1)(b) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 2(1) *New Zealand* paragraph (b)(iv): amended, on 2 July 2004, by section 3(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) *New Zealand* paragraph (b)⁠(ii): amended, on 6 March 2007, by section 4(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 2(1) *New Zealand* paragraph (b)⁠(ii): amended (with effect on 9 October 2002), on 2 July 2004, by section 47(1)⁠(a) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) *New Zealand* paragraph (b)⁠(iii): amended (with effect on 9 October 2002), on 2 July 2004, by section 47(1)⁠(b) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) *New Zealand* paragraph (b)⁠(iv): amended, on 2 July 2004, by section 3(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) *prohibited exports*: substituted, on 22 February 2005, by section 39 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2(1) *prohibited exports*: amended, on 6 March 2007, by section 4(4) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 2(1) *prohibited imports*: substituted, on 22 February 2005, by section 39 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 2(1) *Secretary of Commerce*: repealed, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
-- Section 2(2)(d): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 2(2)(e): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 2(2)⁠(d): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 2(2)⁠(e): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(3): added, on 9 October 2002, by section 3(4) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
 - Section 2(3): amended, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(4): inserted, on 24 June 2014, by section 4(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).

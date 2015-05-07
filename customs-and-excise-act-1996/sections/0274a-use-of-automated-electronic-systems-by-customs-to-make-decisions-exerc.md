@@ -8,7 +8,7 @@
 
   - **(c)** do anything else related to making a decision, exercising a power, or complying with an obligation.
 
-- **(2)** An arrangement under subsection (1)(a) may (without limitation) involve use of an automated electronic system to make a decision by analysing the information (if any) about a person that is held by the chief executive, or to which the chief executive has access, using criteria predetermined by the chief executive.
+- **(2)** An arrangement under subsection (1)⁠(a) may (without limitation) involve use of an automated electronic system to make a decision by analysing the information (if any) about a person that is held by the chief executive, or to which the chief executive has access, using criteria predetermined by the chief executive.
 
 - **(3)** The chief executive must not under subsection (1) arrange for use of an automated electronic system in relation to a decision, power, obligation, or related action unless satisfied that—
 
@@ -34,7 +34,7 @@
 
   - **(c)** Parts 13 to 15 and 17 (offences, forfeiture and seizure, evidence, and miscellaneous provisions):
 
-  - **(d)** any other provisions of this Act (other than Part 3A) that are declared by regulations under section 286(1)(ii) to be for those purposes part of the designated border processing law.
+  - **(d)** any other provisions of this Act (other than Part 3A) that are declared by regulations under section 286(1)⁠(ii) to be for those purposes part of the designated border processing law.
 
 ## History
 
