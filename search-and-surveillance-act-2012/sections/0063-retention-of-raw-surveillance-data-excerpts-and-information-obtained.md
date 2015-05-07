@@ -14,7 +14,7 @@
 
     - **(ii)** the data is required for an ongoing investigation by the agency.
 
-- **(2)** A Judge may make an order extending by no more than a further 2 years the period for which raw surveillance data may be retained by the agency in the circumstances in subsection (1)(b)(i) and (ii) if—
+- **(2)** A Judge may make an order extending by no more than a further 2 years the period for which raw surveillance data may be retained by the agency in the circumstances in subsection (1)⁠(b)⁠(i) and (ii) if—
 
   - **(a)** the agency applies for the order before the expiry of the initial 3-year period; and
 
@@ -34,6 +34,6 @@
 
 - **(7)** This section is subject to—
 
-  - **(a)** any direction given under section 61(1)(a) or 62(1)(a); and
+  - **(a)** any direction given under section 61(1)⁠(a) or 62(1)⁠(a); and
 
   - **(b)** any enactment requiring the retention of information that is part of a court record.

@@ -6,9 +6,9 @@
 
   - **(b)** to use interception devices.
 
-- **(2)** The Minister of Justice may recommend the making of an Order in Council under subsection (1)(a), following consultation with the Minister of Police, if he or she is satisfied that it is appropriate for the agency to carry out visual trespass surveillance, and that the agency has the technical capability, and the policies and procedures in place, so that the surveillance can be carried out in a manner that ensures the safety of the people involved in the surveillance.
+- **(2)** The Minister of Justice may recommend the making of an Order in Council under subsection (1)⁠(a), following consultation with the Minister of Police, if he or she is satisfied that it is appropriate for the agency to carry out visual trespass surveillance, and that the agency has the technical capability, and the policies and procedures in place, so that the surveillance can be carried out in a manner that ensures the safety of the people involved in the surveillance.
 
-- **(3)** The Minister of Justice may recommend the making of an Order in Council under subsection (1)(b), following consultation with the Minister of Police, if he or she is satisfied that it is appropriate for the agency to use interception devices, and that the agency has—
+- **(3)** The Minister of Justice may recommend the making of an Order in Council under subsection (1)⁠(b), following consultation with the Minister of Police, if he or she is satisfied that it is appropriate for the agency to use interception devices, and that the agency has—
 
   - **(a)** the technical capability to intercept private communications in a manner that ensures the reliability of any information obtained through the use of an interception device; and
 

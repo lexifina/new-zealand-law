@@ -10,9 +10,7 @@
 
   - **(ba)** any trade name product or agricultural compound manufactured or imported in breach of the provisions of this Act:
 
-  .
-
-- **(3)** Section 69(1)(c) is amended by omitting paragraph (a) or paragraph (b) and substituting paragraph (a), (b), or (ba).
+- **(3)** Section 69(1)⁠(c) is amended by omitting paragraph (a) or paragraph (b) and substituting paragraph (a), (b), or (ba).
 
 - **(4)** Section 69 is amended by repealing subsections (2) to (4) and substituting the following subsections:
 

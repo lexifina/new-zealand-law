@@ -1,6 +1,6 @@
 # Section 157: Failure to comply with bond or conditions
 
-- **(1)** If a person to whom a seized or produced thing is released or who is given access to it under section 156 fails to comply with any bond, surety, or condition imposed under subsection (5)(b) of that section,—
+- **(1)** If a person to whom a seized or produced thing is released or who is given access to it under section 156 fails to comply with any bond, surety, or condition imposed under subsection (5)⁠(b) of that section,—
 
   - **(a)** the thing may be seized again, or required to be produced, or the ability to access the thing ended at the direction of the person who released it or provided access to it; and
 

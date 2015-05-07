@@ -10,7 +10,7 @@
 
   - **(d)** providing for any other matters contemplated by the Act, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** Regulations made under subsection (1)(a) may do any or all of the following:
+- **(2)** Regulations made under subsection (1)⁠(a) may do any or all of the following:
 
   - **(a)** prescribe different forms of warrant or order for use under different enactments:
 

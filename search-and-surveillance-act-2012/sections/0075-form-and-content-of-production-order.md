@@ -2,7 +2,7 @@
 
 - **(1)** A production order must be in the prescribed form, if any, and must require the person against whom it is made (*person A*)—
 
-  - **(a)** to give the enforcement officer who applied for the order, or a person identified in the order, any documents described in the order that are in the possession or under the control of person A, and, if section 71(2)(g)(ii) applies to the order, documents described in the order that come into the possession or under the control of person A while the order is in force; and
+  - **(a)** to give the enforcement officer who applied for the order, or a person identified in the order, any documents described in the order that are in the possession or under the control of person A, and, if section 71(2)⁠(g)⁠(ii) applies to the order, documents described in the order that come into the possession or under the control of person A while the order is in force; and
 
   - **(b)** if any of those documents are not, or are no longer, in the possession or under the control of person A, to disclose, to the best of person A's knowledge or belief, the location of those documents to the enforcement officer who applied for the order or to the person identified in the order.
 

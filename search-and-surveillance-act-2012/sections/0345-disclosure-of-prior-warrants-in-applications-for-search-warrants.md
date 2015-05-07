@@ -1,3 +1,3 @@
 # Section 345: Disclosure of prior warrants in applications for search warrants
 
-In the period commencing on the date of commencement of section 98(3)(a) and ending 3 months later, section 98(3)(a) must be read as if for the words within the previous 3 months there were substituted the words since the commencement of this subsection.
+In the period commencing on the date of commencement of section 98(3)⁠(a) and ending 3 months later, section 98(3)⁠(a) must be read as if for the words within the previous 3 months there were substituted the words since the commencement of this subsection.

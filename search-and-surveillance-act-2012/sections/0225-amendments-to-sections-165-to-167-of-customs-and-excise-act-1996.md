@@ -14,4 +14,4 @@
 
   - **(2)** The provisions of Part 4 of the Search and Surveillance Act 2012 apply.
 
-  - **(3)** Despite subsection (2), sections 125(4), 131(5)(f), and 133, and subparts 6 and 8 of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under section 225 of this Act.
+  - **(3)** Despite subsection (2), sections 125(4), 131(5)⁠(f), and 133, and subparts 6 and 8 of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under section 225 of this Act.

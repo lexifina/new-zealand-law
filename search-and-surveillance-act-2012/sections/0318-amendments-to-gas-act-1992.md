@@ -16,4 +16,4 @@
 
 - **(6)** Section 50 is amended by inserting the following subsection after subsection (1):
 
-  - **(1A)** Subparts 1, 3, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply in respect of an application for, and issue of, a warrant under subsection (1)(e).
+  - **(1A)** Subparts 1, 3, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 apply in respect of an application for, and issue of, a warrant under subsection (1)⁠(e).

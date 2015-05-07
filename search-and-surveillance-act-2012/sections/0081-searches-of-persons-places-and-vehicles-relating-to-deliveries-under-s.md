@@ -16,4 +16,4 @@
 
   - **(c)** a package in relation to which the Customs officer has replaced all or a portion of any controlled drug or precursor substance:
 
-  - **(d)** evidential material in relation to the commission of an offence under section 6(1)(a) or 12AB of the Misuse of Drugs Act 1975.
+  - **(d)** evidential material in relation to the commission of an offence under section 6(1)⁠(a) or 12AB of the Misuse of Drugs Act 1975.

@@ -2,7 +2,7 @@
 
 - **(1)** This section amends the Anti-Money Laundering and Countering Financing of Terrorism Act 2009.
 
-- **(2)** Section 114(4)(c) is amended by omitting 149C(1) and (2), and 149D and substituting and 149C(1).
+- **(2)** Section 114(4)⁠(c) is amended by omitting 149C(1) and (2), and 149D and substituting and 149C(1).
 
 - **(3)** Section 117 is amended by repealing subsection (2) and substituting the following subsection:
 
@@ -16,7 +16,7 @@
 
 - **(6)** Section 118(1) is amended by repealing paragraphs (a), (b), and (e).
 
-- **(7)** Section 118(1)(c) is amended by omitting and seize.
+- **(7)** Section 118(1)⁠(c) is amended by omitting and seize.
 
 - **(8)** Section 118(3) is repealed and the following subsection substituted:
 

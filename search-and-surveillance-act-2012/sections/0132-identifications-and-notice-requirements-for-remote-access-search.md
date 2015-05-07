@@ -12,4 +12,4 @@
 
     - **(iii)** the address of the office to which inquiries should be made.
 
-- **(2)** If the person conducting the search is unable to deliver the electronic message required by subsection (1) (or it is returned undelivered), the person must take all reasonable steps to identify the user of the thing searched and to send the information referred to in subsection (1)(a) and (b) to that person.
+- **(2)** If the person conducting the search is unable to deliver the electronic message required by subsection (1) (or it is returned undelivered), the person must take all reasonable steps to identify the user of the thing searched and to send the information referred to in subsection (1)⁠(a) and (b) to that person.

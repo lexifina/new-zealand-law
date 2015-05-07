@@ -18,9 +18,9 @@
 
   - **(f)** the seized or produced thing is disposed of under section 160.
 
-- **(2)** Once the relevant event stated in subsection (1)(a) to (e) occurs, the person in whose custody the property is must immediately release the thing in his or her custody,—
+- **(2)** Once the relevant event stated in subsection (1)⁠(a) to (e) occurs, the person in whose custody the property is must immediately release the thing in his or her custody,—
 
-  - **(a)** in the case of a subsection (1)(a), (d), or (e) event, to the owner or to a person entitled to possession; or
+  - **(a)** in the case of a subsection (1)⁠(a), (d), or (e) event, to the owner or to a person entitled to possession; or
 
   - **(b)** in the case of any other event, in the manner required by this Act.
 

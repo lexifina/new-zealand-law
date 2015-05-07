@@ -6,7 +6,7 @@
 
 - **(2)** Section 71(2) is repealed.
 
-- **(3)** Section 71(3) is amended by omitting 70(1)(f)(ii) and substituting 70(1).
+- **(3)** Section 71(3) is amended by omitting 70(1)⁠(f)⁠(ii) and substituting 70(1).
 
 - **(4)** Section 71 is amended by adding the following subsection:
 

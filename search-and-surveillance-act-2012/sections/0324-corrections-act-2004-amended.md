@@ -8,8 +8,6 @@
 
   - **(a)** section 18 of the Misuse of Drugs Act 1975 (which confers powers of search and seizure):
 
-  .
-
 - **(4)** Section 23(3) is amended by repealing paragraph (d) and substituting the following paragraphs:
 
   - **(d)** section 23 of the Search and Surveillance Act 2012 (which confers powers in relation to internal searches):

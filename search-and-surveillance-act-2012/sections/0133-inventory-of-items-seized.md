@@ -4,9 +4,9 @@
 
   - **(a)** written notice specifying what was seized; and
 
-  - **(b)** a copy of the authority referred to in section 131(1)(b).
+  - **(b)** a copy of the authority referred to in section 131(1)⁠(b).
 
-- **(2)** A written notice referred to in subsection (1)(a)—
+- **(2)** A written notice referred to in subsection (1)⁠(a)—
 
   - **(a)** must contain information about the extent to which a person from whom a thing was seized or the owner of the thing has a right to apply—
 
@@ -18,7 +18,7 @@
 
   - **(c)** need not be provided to the occupier of the place or person in charge of the vehicle or other thing from which the seizure took place, if the person who carries out the search is satisfied that none of the items seized are owned by that person.
 
-- **(3)** If the occupier of the place or person in charge of the vehicle or other thing is not present at the time of seizure, a written notice referred to in subsection (1)(a) and a copy of the authority referred to in section 131(1)(b) may be provided to that person by leaving the notice in a prominent position at the place, or in or on the vehicle or other thing.
+- **(3)** If the occupier of the place or person in charge of the vehicle or other thing is not present at the time of seizure, a written notice referred to in subsection (1)⁠(a) and a copy of the authority referred to in section 131(1)⁠(b) may be provided to that person by leaving the notice in a prominent position at the place, or in or on the vehicle or other thing.
 
 - **(4)** Subsection (1) is subject to subsections (2) and (3).
 

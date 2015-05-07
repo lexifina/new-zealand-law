@@ -8,7 +8,7 @@
 
 - **(2)** Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months who—
 
-  - **(a)** fails to comply with a requirement made by a constable under section 10(1)(a) or 32(c); and
+  - **(a)** fails to comply with a requirement made by a constable under section 10(1)⁠(a) or 32(c); and
 
   - **(b)** knows or ought reasonably to know that the person imposing the requirement is a constable.
 

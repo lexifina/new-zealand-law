@@ -8,7 +8,7 @@
 
   - **(c)** those provisions continue to apply to any other proceeding, matter, or thing commenced and not completed before the relevant commencement as if this Act (other than this section and any provisions in force immediately before the relevant commencement) had not been enacted.
 
-- **(2)** Subsection (1)(c) does not limit the provisions of the Interpretation Act 1999.
+- **(2)** Subsection (1)⁠(c) does not limit the provisions of the Interpretation Act 1999.
 
 - **(3)** In this section,—
 

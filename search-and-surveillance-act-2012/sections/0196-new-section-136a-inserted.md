@@ -56,7 +56,7 @@ The following section is inserted after section 136:
 
   - **(i)** any other matters the court considers relevant.
 
-- **(5)** If an animal is sold under the authority of an order under subsection (2)(a), the proceeds of sale (if any) must be held by the Ministry or an approved organisation (after deducting (in order) the costs of sale, any sums required to be paid to a security holder or any other person under a condition of the order for sale, and any costs incurred by the Crown or approved organisation in caring for the animal or animals or providing veterinary treatment to that animal or those animals).
+- **(5)** If an animal is sold under the authority of an order under subsection (2)⁠(a), the proceeds of sale (if any) must be held by the Ministry or an approved organisation (after deducting (in order) the costs of sale, any sums required to be paid to a security holder or any other person under a condition of the order for sale, and any costs incurred by the Crown or approved organisation in caring for the animal or animals or providing veterinary treatment to that animal or those animals).
 
 - **(6)** The Ministry or approved organisation referred to in subsection (5) must, unless the proceeds of sale are forfeited to the Crown under section 172(1) or the owner of the animal is unknown or cannot be contacted, pay the proceeds of sale to the owner as soon as practicable—
 

@@ -6,11 +6,11 @@
 
   - **(a)** whether the use of the surveillance device resulted in—
 
-    - **(i)** obtaining evidential material of the relevant offence (in the case of use of a surveillance device in a situation set out in section 48(2)(a), (d), or (e)); or
+    - **(i)** obtaining evidential material of the relevant offence (in the case of use of a surveillance device in a situation set out in section 48(2)⁠(a), (d), or (e)); or
 
-    - **(ii)** preventing the offending from being committed or continuing, or averting the emergency (in the case of use of a surveillance device in a situation set out in section 48(2)(b)); or
+    - **(ii)** preventing the offending from being committed or continuing, or averting the emergency (in the case of use of a surveillance device in a situation set out in section 48(2)⁠(b)); or
 
-    - **(iii)** facilitating the seizure of the arms (in the case of use of a surveillance device in a situation set out in section 48(2)(c)); and
+    - **(iii)** facilitating the seizure of the arms (in the case of use of a surveillance device in a situation set out in section 48(2)⁠(c)); and
 
   - **(b)** the circumstances in which the surveillance device was used.
 

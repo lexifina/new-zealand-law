@@ -8,7 +8,7 @@
 
   - **(c)** order that the subject of the surveillance be notified.
 
-- **(2)** The Judge must not make an order under subsection (1)(c) unless he or she is satisfied that—
+- **(2)** The Judge must not make an order under subsection (1)⁠(c) unless he or she is satisfied that—
 
   - **(a)** the circumstances set out in subsection (3) exist; and
 

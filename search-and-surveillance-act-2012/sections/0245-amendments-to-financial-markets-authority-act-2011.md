@@ -10,7 +10,7 @@
 
   - **(b)** omitting the Judge and substituting the issuing officer.
 
-- **(4)** Section 29(3)(b) is amended by omitting specified in the application.
+- **(4)** Section 29(3)⁠(b) is amended by omitting specified in the application.
 
 - **(5)** Section 29(4) is amended by omitting and Schedule 2.
 

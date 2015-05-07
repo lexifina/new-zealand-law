@@ -8,7 +8,7 @@
 
   - **(b)** believes that immediate action is needed to address that threat.
 
-- **(3)** If any item referred to in subsection (2)(a) is seized, it must, unless possession of the item constitutes an offence, be returned to the person from whom it was taken either—
+- **(3)** If any item referred to in subsection (2)⁠(a) is seized, it must, unless possession of the item constitutes an offence, be returned to the person from whom it was taken either—
 
   - **(a)** once the search has been completed; or
 

@@ -11,5 +11,3 @@
   - **(b)** section 4A(1) or (2) of the New Zealand Security Intelligence Service Act 1969:
 
   - **(c)** section 17 of the Government Communications Security Bureau Act 2003
-
-  .

@@ -4,7 +4,7 @@
 
 - **(2)** Section 18 is amended by adding the following subsection:
 
-  - **(3)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3) apply in respect of any entry and search conducted under subsection (1)(d).
+  - **(3)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subpart 3) apply in respect of any entry and search conducted under subsection (1)⁠(d).
 
 - **(3)** Section 18A is amended by repealing subsection (3) and substituting the following subsection:
 

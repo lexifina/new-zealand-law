@@ -6,7 +6,7 @@
 
   - **(a)** whether carrying out the activities authorised by the surveillance device warrant resulted in obtaining evidential material:
 
-  - **(b)** whether or not the evidential material obtained as a result of carrying out the activities authorised by the warrant was evidential material specified in the warrant in accordance with section 55(3)(e):
+  - **(b)** whether or not the evidential material obtained as a result of carrying out the activities authorised by the warrant was evidential material specified in the warrant in accordance with section 55(3)⁠(e):
 
   - **(c)** the circumstances in which the surveillance device was used:
 

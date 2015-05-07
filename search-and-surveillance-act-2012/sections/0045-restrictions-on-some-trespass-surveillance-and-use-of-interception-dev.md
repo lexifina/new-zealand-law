@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 45(1)(b): amended, on 18 July 2013, by section 108(2) of the Psychoactive Substances Act 2013 (2013 No 53).
-- Section 45(1)(c): inserted, on 18 July 2013, by section 108(3) of the Psychoactive Substances Act 2013 (2013 No 53).
-- Section 45(2)(b): amended, on 18 July 2013, by section 108(4) of the Psychoactive Substances Act 2013 (2013 No 53).
-- Section 45(2)(c): inserted, on 18 July 2013, by section 108(5) of the Psychoactive Substances Act 2013 (2013 No 53).
+- Section 45(1)⁠(b): amended, on 18 July 2013, by section 108(2) of the Psychoactive Substances Act 2013 (2013 No 53).
+- Section 45(1)⁠(c): inserted, on 18 July 2013, by section 108(3) of the Psychoactive Substances Act 2013 (2013 No 53).
+- Section 45(2)⁠(b): amended, on 18 July 2013, by section 108(4) of the Psychoactive Substances Act 2013 (2013 No 53).
+- Section 45(2)⁠(c): inserted, on 18 July 2013, by section 108(5) of the Psychoactive Substances Act 2013 (2013 No 53).

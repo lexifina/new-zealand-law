@@ -1,6 +1,6 @@
 # Section 232: Power of entry
 
-- **(1)** Section 14(3)(a) is amended by omitting a District Court Judge on written application on oath and substituting an issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) on application by a dog control officer in the manner provided in subpart 3 of Part 4 of the Search and Surveillance Act 2012.
+- **(1)** Section 14(3)⁠(a) is amended by omitting a District Court Judge on written application on oath and substituting an issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) on application by a dog control officer in the manner provided in subpart 3 of Part 4 of the Search and Surveillance Act 2012.
 
 - **(2)** Section 14 is amended by adding the following subsections:
 

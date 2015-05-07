@@ -40,7 +40,7 @@
 
   - **(f)** the enforcement officer has reasonable grounds—
 
-    - **(i)** to believe that a person is in possession of any 1 or more of the things described in section 81(2)(a) to (d); and
+    - **(i)** to believe that a person is in possession of any 1 or more of the things described in section 81(2)⁠(a) to (d); and
 
     - **(ii)** to believe that use of the surveillance device is necessary to facilitate the thing's seizure.
 

@@ -42,10 +42,10 @@
 
     - **(iii)** temporarily remove any vehicle or other thing from any place where it is found and return it to that place.
 
-- **(4)** Despite subsection (3)(d) and (e), if the Judge has not been provided in the application, or otherwise, with the information specified in those provisions because the applicant is unable to provide it, the warrant must instead state the details (as provided under section 52(2) or otherwise) of the circumstances in which the surveillance is to be undertaken in enough detail to identify the parameters of, and objectives to be achieved by, the use of the surveillance device.
+- **(4)** Despite subsection (3)⁠(d) and (e), if the Judge has not been provided in the application, or otherwise, with the information specified in those provisions because the applicant is unable to provide it, the warrant must instead state the details (as provided under section 52(2) or otherwise) of the circumstances in which the surveillance is to be undertaken in enough detail to identify the parameters of, and objectives to be achieved by, the use of the surveillance device.
 
-- **(5)** Despite subsection (1)(c), a Judge may issue a further surveillance device warrant in respect of the same suspected offence in regard to which the Judge, or another Judge, has previously issued a surveillance device warrant.
+- **(5)** Despite subsection (1)⁠(c), a Judge may issue a further surveillance device warrant in respect of the same suspected offence in regard to which the Judge, or another Judge, has previously issued a surveillance device warrant.
 
 ## History
 
-- Section 55(3)(g): amended, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
+- Section 55(3)⁠(g): amended, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Immigration Amendment Act 2015 (2015 No 48): section 114(2)
+
 Land Transport Amendment Act 2015 (2015 No 17): section 8
 
 New Zealand Security Intelligence Service Amendment Act 2014 (2014 No 73): section 8
