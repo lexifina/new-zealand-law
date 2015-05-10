@@ -20,8 +20,12 @@ The functions of the National Animal Welfare Advisory Committee are—
 
 - **(e)** to make recommendations to the Minister concerning the issue, amendment, suspension, revocation, and review of codes of welfare:
 
-- **(f)** to promote, and to assist other persons to promote, the development of guidelines in relation to—
+- **(f)** to develop and promote, and to assist other persons to promote, the development of guidelines in relation to—
 
   - **(i)** the use of traps or devices or both:
 
   - **(ii)** the hunting or killing of animals in a wild state.
+
+## History
+
+- Section 57(f): amended, on 10 May 2015, by section 29(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

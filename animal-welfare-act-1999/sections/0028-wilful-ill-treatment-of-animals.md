@@ -10,7 +10,7 @@
 
   - **(d)** the animal is seriously injured or impaired.
 
-- **(2)** For the purposes of subsection (1)(d), an animal is **seriously injured or impaired** if the injury or impairment—
+- **(2)** For the purposes of subsection (1)⁠(d), an animal is **seriously injured or impaired** if the injury or impairment—
 
   - **(a)** involves—
 

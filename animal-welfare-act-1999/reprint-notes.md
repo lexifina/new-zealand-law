@@ -19,9 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Animal Welfare Amendment Act 2015 (2015 No 6)
+Animal Welfare Amendment Act (No 2) 2015
 
-Game Animal Council Act 2013 (2013 No 98): section 41(2)
+Animal Welfare Amendment Act 2015
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
 
@@ -33,7 +33,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Animal Welfare Amendment Act 2010
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)⁠(ii)
 
 Veterinarians Act 2005 (2005 No 126): section 105
 

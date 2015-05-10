@@ -1,23 +1,37 @@
 # Section 169: Court may disqualify person from owning or exercising authority in respect of animals
 
-- **(1)** A court may (in addition to or in substitution for any other penalty) disqualify a person for any period that it thinks fit from being the owner of, or exercising authority in respect of, an animal or animals of a particular kind or description where the court convicts that person of an offence against—
+- **(1)** This section applies if a person is convicted of an offence against—
 
-  - **(a)** section 28 or 28A; or
+  - **(a)** any section in Part 1 or 2; or
 
-  - **(b)** any section in Part 1 or 2 and the person has previously been convicted of an offence against—
+  - **(b)** section 152(1); or
 
-    - **(i)** any section in Part 1 or 2; or
+  - **(c)** section 169B(1).
 
-    - **(ii)** any of sections 3, 4, and 16(3) of the Animals Protection Act 1960; or
+- **(2)** This section also applies if a person is charged with an offence against any enactment specified in subsection (1) and is found unfit to stand trial (under the Criminal Procedure (Mentally Impaired Persons) Act 2003).
 
-  - **(c)** any section in Part 1 or 2 and the court considers that by reason of the serious nature of the offence the person should be disqualified under this section; or
+- **(3)** If this section applies in relation to a person, the court may (in addition to or in substitution for any other penalty or order) make an order disqualifying that person for any period that it thinks fit from being the owner of, or exercising authority over, or being the person in charge of,—
 
-  - **(d)** section 152(1); or
+  - **(a)** an animal or animals of a particular kind or description; or
 
-  - **(e)** section 169B(1).
+  - **(b)** animals generally.
 
-- **(2)** In making an order under subsection (1), the court may also specify a minimum disqualification period.
+- **(4)** In considering whether to make an order under subsection (3), the court must have regard to—
+
+  - **(a)** the purposes of Parts 1 and 2; and
+
+  - **(b)** the maximum penalty specified for the charge from which the conviction arose; and
+
+  - **(c)** the seriousness of the offending, including (without limitation) the nature and gravity of the harm, the number of animals involved, and the frequency of the offending; and
+
+  - **(d)** the character of the person; and
+
+  - **(e)** the previous offending history (if any) of the person; and
+
+  - **(f)** any other circumstances of the case.
+
+- **(5)** In making an order under subsection (3), the court may also specify a minimum disqualification period.
 
 ## History
 
-- Section 169: substituted, on 7 July 2010, by section 7 of the Animal Welfare Amendment Act 2010 (2010 No 93).
+- Section 169: replaced, on 10 May 2015, by section 60 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

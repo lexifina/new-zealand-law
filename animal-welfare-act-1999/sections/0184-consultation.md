@@ -1,12 +1,44 @@
 # Section 184: Consultation
 
-- **(1)** The Minister must, before deciding whether or not to recommend the making of an Order in Council under section 2(1) (in relation to the definitions of the terms *animal*, *device*, or *trap*) or section 6 or section 16(1) or section 16(2) or section 32(1) or section 32(6) or section 78A or section 191(4) or section 200(4) or section 202(5) or the making of any regulations under section 183(1)(b) or section 183(1)(d) or section 183(1)(e), consult, to the extent that it is reasonably practicable, having regard to the circumstances of the particular case, such persons as the Minister has reason to believe are representative of interests likely to be substantially affected by the Order in Council or regulations.
+- **(1)** The Minister must consult, to the extent that is reasonably practicable, having regard to the circumstances of the particular case, the persons the Minister has reason to believe are representative of interests likely to be substantially affected by a proposed Order in Council or proposed regulations before deciding whether to recommend—
 
-- **(2)** Subsection (1) does not apply in respect of any Order in Council or regulations if the Minister considers it desirable in the public interest that the Order in Council or regulations be made urgently.
+  - **(a)** the making of an Order in Council under—
+
+    - **(i)** section 2(1) (in relation to the definitions of **animal**, **device**, or **trap**); or
+
+    - **(ii)** section 6; or
+
+    - **(iii)** section 16(1) or (2); or
+
+    - **(iv)** section 32(1) or (6); or
+
+    - **(v)** section 200(4); or
+
+    - **(vi)** section 202(5); or
+
+  - **(b)** the making of regulations under—
+
+    - **(i)** section 183(1)⁠(b), (d), or (e); or
+
+    - **(ii)** section 183A; or
+
+    - **(iii)** section 183B; or
+
+    - **(iv)** section 183C.
+
+- **(2)** Subsection (1) does not apply in respect of an Order in Council or regulations if—
+
+  - **(a)** the Minister considers it desirable in the public interest that the Order in Council or regulations be made urgently; or
+
+  - **(b)** in the case of regulations recommended by the National Animal Welfare Advisory Committee under section 74(2)⁠(d),—
+
+    - **(i)** the Committee has consulted on the subject matter of the proposed regulations under section 71(1); and
+
+    - **(ii)** the Minister has not yet issued the relevant draft code of welfare.
 
 - **(3)** A failure to comply with subsection (1) does not affect the validity of any Order in Council or regulations made under this Act.
 
 ## History
 
-- Section 184(1): amended, on 19 December 2002, by section 13(a) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 184(1): amended, on 19 December 2002, by section 13(b) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 184(1): replaced, on 10 May 2015, by section 68(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 184(2): replaced, on 10 May 2015, by section 68(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

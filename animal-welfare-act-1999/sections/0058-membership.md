@@ -10,7 +10,7 @@
 
   - **(c)** the chairperson of the National Animal Ethics Advisory Committee.
 
-- **(3)** The Minister must, in making appointments under subsection (2)(b), have regard to the need for the Committee to possess knowledge and experience in the following areas:
+- **(3)** The Minister must, in making appointments under subsection (2)⁠(b), have regard to the need for the Committee to possess knowledge and experience in the following areas:
 
   - **(a)** veterinary science:
 

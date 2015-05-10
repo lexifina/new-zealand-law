@@ -10,4 +10,4 @@
 
   - **(d)** is eligible for reappointment from time to time.
 
-- **(2)** Despite subsection (1)(b), the chairperson and every other member of the National Animal Ethics Advisory Committee, unless sooner vacating office under clause 2 of Schedule 1, continues in office until the member's successor comes into office.
+- **(2)** Despite subsection (1)⁠(b), the chairperson and every other member of the National Animal Ethics Advisory Committee, unless sooner vacating office under clause 2 of Schedule 1, continues in office until the member's successor comes into office.

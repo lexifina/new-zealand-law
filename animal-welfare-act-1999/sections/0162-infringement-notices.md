@@ -8,19 +8,13 @@
 
   - **(b)** by sending it by post addressed to the person at the person's last known place of residence or business.
 
-- **(3)** An infringement notice sent to a person by post under subsection (2)(b) is to be treated as having been served on the person when it was so posted.
+- **(3)** An infringement notice sent to a person by post under subsection (2)⁠(b) is to be treated as having been served on the person when it was so posted.
 
 - **(4)** An infringement notice must be in the prescribed form and must contain the following particulars:
 
   - **(a)** such details of the alleged infringement offence as are sufficient fairly to inform a person of the time, place, and nature of the alleged offence; and
 
-  - **(b)** the amount of the infringement fee, which amount is,—
-
-    - **(i)** in the case of an offence against section 36(2), $400; and
-
-    - **(ii)** in the case of an offence against section 157(4), $300; and
-
-    - **(iii)** in the case of an offence against any regulations made under this Act, such amount (not exceeding $200) as is specified in those regulations in relation to that offence; and
+  - **(b)** the amount of the infringement fee (being an amount not exceeding $1,000 prescribed by regulations made under this Act); and
 
   - **(c)** the address or addresses at which the infringement fee may be paid; and
 
@@ -39,3 +33,4 @@
 ## History
 
 - Section 162(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 162(4)⁠(b): replaced, on 10 May 2015, by section 59 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

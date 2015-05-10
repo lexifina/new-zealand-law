@@ -1,19 +1,7 @@
 # Section 78A: Review date may be extended
 
-- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, extend the date at or by which any particular review under section 78 must be carried out.
-
-- **(2)** In deciding whether to recommend the making of an order under subsection (1), the Minister must—
-
-  - **(a)** consult in accordance with section 184; and
-
-  - **(b)** have regard to—
-
-    - **(i)** the welfare of any affected animals; and
-
-    - **(ii)** the interests of persons involved in the commercial use of any affected animals; and
-
-    - **(iii)** any other relevant factor.
+*[repealed]*
 
 ## History
 
-- Section 78A: inserted, on 19 December 2002, by section 10 of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 78A: repealed, on 10 May 2015, by section 35(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

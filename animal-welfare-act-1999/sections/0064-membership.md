@@ -8,7 +8,7 @@
 
   - **(b)** such other members (not exceeding 9) as are appointed by the Minister in accordance with subsection (3).
 
-- **(3)** The Minister must, in making appointments under subsection (2)(b), have regard to—
+- **(3)** The Minister must, in making appointments under subsection (2)⁠(b), have regard to—
 
   - **(a)** the public interest in relation to the manipulation of animals in research, testing, and teaching; and
 

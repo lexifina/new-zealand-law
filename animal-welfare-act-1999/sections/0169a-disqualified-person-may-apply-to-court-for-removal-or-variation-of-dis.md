@@ -12,16 +12,13 @@
 
 - **(4)** In deciding an application under this section, the court may have regard to—
 
-  - **(a)** the character of the applicant; and
+  - **(a)** the matters specified in section 169(4); and
 
-  - **(b)** the applicant's conduct since the disqualification order was made; and
-
-  - **(c)** the nature of the offence of which the applicant was convicted; and
-
-  - **(d)** any other circumstance of the case.
+  - **(b)** the applicant's conduct since the disqualification order was made.
 
 - **(5)** If the court varies the disqualification or refuses the application, the person who is disqualified may not re-apply under subsection (1) before the expiry of 12 months after the date of the order of variation or the refusal.
 
 ## History
 
 - Section 169A: inserted, on 7 July 2010, by section 7 of the Animal Welfare Amendment Act 2010 (2010 No 93).
+- Section 169A(4): replaced, on 10 May 2015, by section 61 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

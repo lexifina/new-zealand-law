@@ -70,7 +70,9 @@ In this schedule, **advisory committee** means the National Animal Welfare Advis
 
 ## 6: Assent to resolution without a meeting
 
-A resolution in writing signed, or assented to by letter, facsimile, electronic mail, telegram, cable, or telex message, by all the members of an advisory committee who are for the time being in New Zealand is as valid and effectual as if it had been passed at a meeting of the advisory committee duly called and constituted.
+A resolution in writing signed, or assented to by letter, facsimile, electronic mail, telegram, cable, or telex message, by at least 6 members is as valid and effectual as if it had been passed at a meeting of the advisory committee duly called and constituted.
+
+> Schedule 1 clause 6: amended, on 10 May 2015, by section 70 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 ## 7: Teleconference meeting
 

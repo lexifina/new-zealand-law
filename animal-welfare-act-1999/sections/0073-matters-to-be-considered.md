@@ -16,20 +16,17 @@
 
   - **(d)** any other matters considered relevant by the National Animal Welfare Advisory Committee.
 
-- **(3)** Despite subsection (1), the National Animal Welfare Advisory Committee may, in exceptional circumstances, recommend minimum standards and recommendations for best practice that do not fully meet—
+- **(3)** In carrying out its functions under subsection (1), the National Animal Welfare Advisory Committee may take into account practicality and economic impact, if relevant.
 
-  - **(a)** the obligations of section 10 or section 11; or
+- **(4)** The National Animal Welfare Advisory Committee may recommend to the Minister that regulations be made under section 183A(1)⁠(a) (which relates to standards or requirements for the purposes of giving effect to Parts 1 and 2).
 
-  - **(b)** the obligations that a person would need to observe in the treatment, transport, or killing of animals if that person were to avoid committing an offence against section 12(c) or section 21(1)(b) or section 22(2) or section 23(1) or section 23(2) or section 29(a).
+- **(5)** The National Animal Welfare Advisory Committee may recommend to the Minister the making of regulations under section 183A(2) (which relates to prescribing standards or requirements that do not fully meet specified obligations).
 
-- **(4)** The National Animal Welfare Advisory Committee must, in making recommendations under subsection (3), have regard to—
-
-  - **(a)** the feasibility and practicality of effecting a transition from current practices to new practices and any adverse effects that may result from such a transition:
-
-  - **(b)** the requirements of religious practices or cultural practices or both:
-
-  - **(c)** the economic effects of any transition from current practices to new practices.
+- **(6)** Before making a recommendation under subsection (5), the National Animal Welfare Advisory Committee must consider the relevant provisions of section 183A.
 
 ## History
 
-- Section 73(3)(b): amended, on 27 September 2001, by section 3 of the Animal Welfare Amendment Act 2001 (2001 No 52).
+- Section 73(3): replaced, on 10 May 2015, by section 31 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 73(4): replaced, on 10 May 2015, by section 31 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 73(5): inserted, on 10 May 2015, by section 31 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 73(6): inserted, on 10 May 2015, by section 31 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

@@ -10,7 +10,7 @@
 
 - **(2)** The Director-General may, whether or not an application is made under section 95, suspend or revoke the approval of a code of ethical conduct if the Director-General believes, on reasonable grounds, that the code holder—
 
-  - **(a)** is no longer carrying out research, testing, or teaching; or
+  - **(a)** is no longer carrying out research, testing, or teaching or no longer wishes to enable research, testing, or teaching to be carried out by another person; or
 
   - **(b)** has been convicted of an offence against—
 
@@ -38,7 +38,7 @@
 
     - **(xii)** any Act passed in substitution for any of the Acts specified in subparagraphs (iii) to (x); or
 
-  - **(c)** no longer has the capability and skills necessary to carry out research, testing, or teaching; or
+  - **(c)** no longer has the capability and skills necessary to carry out research, testing, or teaching or to enable research, testing, or teaching to be carried out by another person; or
 
   - **(d)** has failed to comply in a material respect with this Act or any regulations made under this Act or the code of ethical conduct; or
 
@@ -56,4 +56,6 @@
 
 ## History
 
-- Section 96(2)(b)(x): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
+- Section 96(2)⁠(a): amended, on 10 May 2015, by section 40(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 96(2)⁠(b)⁠(x): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
+- Section 96(2)⁠(c): amended, on 10 May 2015, by section 40(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

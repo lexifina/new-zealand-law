@@ -26,7 +26,7 @@
 
   - **(b)** is carried out in accordance with that code of ethical conduct.
 
-- **(5)** Where a code of ethical conduct is deemed by subsection (1)(a) to have been approved by the Director-General under section 91, any person may, for the period for which the code is deemed to have been approved, carry out research, testing, or teaching without obtaining under that section approval of a code of ethical conduct and without appointing an animal ethics committee if—
+- **(5)** Where a code of ethical conduct is deemed by subsection (1)⁠(a) to have been approved by the Director-General under section 91, any person may, for the period for which the code is deemed to have been approved, carry out research, testing, or teaching without obtaining under that section approval of a code of ethical conduct and without appointing an animal ethics committee if—
 
   - **(a)** each project carried out by that person is approved by an animal ethics committee appointed by the person who is the code holder in respect of that code of ethical conduct; and
 

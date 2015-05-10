@@ -20,7 +20,7 @@
 
   - **(f)** be such as to ensure that where any member of the animal ethics committee makes a complaint, that complaint may be dealt with fairly and promptly by the animal ethics committee or the code holder; and
 
-  - **(g)** include, if necessary, the policies and procedures referred to in section 84(1)(b).
+  - **(g)** include, if necessary, the policies and procedures referred to in section 84(1)⁠(b).
 
 - **(3)** The provisions of each code of ethical conduct must—
 

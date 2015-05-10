@@ -6,6 +6,28 @@
 
   - **(b)** may take such steps as it considers necessary or desirable to prevent or mitigate any suffering of the animal.
 
+- **(1A)** Subsection (1B) applies if—
+
+  - **(a)** an owner of an animal, or a person acting as the agent of an owner of an animal, gives the animal into the temporary custody of an approved organisation; and
+
+  - **(b)** an arrangement exists for the return of the animal to the owner or the owner's agent; and
+
+  - **(c)** the owner or the owner's agent does not return to reclaim custody of that animal as agreed.
+
+- **(1B)** If this subsection applies, the approved organisation may sell, re-home, or dispose of (including destroy) the animal in any manner that an inspector or auxiliary officer acting for the organisation thinks fit if—
+
+  - **(a)** the approved organisation has taken reasonable steps to locate and contact the owner; and
+
+  - **(b)** either—
+
+    - **(i)** the approved organisation has been unable to locate or contact the owner; or
+
+    - **(ii)** the approved organisation has located and attempted to contact the owner, but the owner will not respond; and
+
+  - **(c)** the approved organisation has given the owner written notice of its intention to sell, re-home, or otherwise dispose of (including destroy) the animal in accordance with the provisions of subsection (3); and
+
+  - **(d)** the owner has not, within the period specified in the notice, reclaimed the animal and paid any costs incurred by the organisation and specified in the notice.
+
 - **(2)** Where the approved organisation cannot identify the owner of the animal, an inspector or auxiliary officer acting for the approved organisation may—
 
   - **(a)** after the animal has been in the custody of the organisation for at least 7 days,—
@@ -15,6 +37,14 @@
     - **(ii)** find a home for the animal; or
 
     - **(iii)** destroy or otherwise dispose of the animal in such manner as the inspector or auxiliary officer thinks fit:
+
+  - **(aa)** at any time, sell, re-home, or otherwise dispose of (including destroy) the animal in any manner that the inspector or auxiliary officer thinks fit if—
+
+    - **(i)** the animal is wild or unsocialised; and
+
+    - **(ii)** the animal is severely distressed; and
+
+    - **(iii)** in the opinion of a veterinarian, the animal’s distress is a direct result of being contained to the extent that it would be unreasonable and unnecessary to continue to contain the animal:
 
   - **(b)** at any time, in any case where the animal is diseased or is suspected of being diseased and the inspector or auxiliary officer has reasonable grounds to believe that the welfare of other animals in the custody of the approved organisation would be compromised if the organisation were to continue to hold that animal in custody,—
 
@@ -40,10 +70,17 @@
 
   - **(c)** destroy or otherwise dispose of the animal in such manner as the inspector or auxiliary officer thinks fit.
 
-- **(5)** Where an animal is sold under subsection (2) or subsection (4), the approved organisation must, after deducting any costs incurred by the approved organisation in caring for the animal or providing veterinary treatment to the animal, apply the proceeds of the sale towards the costs of the animal welfare work of the approved organisation.
+- **(5)** Where an animal is sold under subsection (1B), (2), or (4), the approved organisation must, after deducting any costs incurred by the approved organisation in caring for the animal or providing veterinary treatment to the animal, apply the proceeds of the sale towards the costs of the animal welfare work of the approved organisation.
 
 - **(6)** In this section, the term **animal** does not include—
 
   - **(a)** a native animal; or
 
   - **(b)** stock within the meaning of section 2(1) of the Impounding Act 1955.
+
+## History
+
+- Section 141(1A): inserted, on 10 May 2015, by section 54(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 141(1B): inserted, on 10 May 2015, by section 54(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 141(2)⁠(aa): inserted, on 10 May 2015, by section 54(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 141(5): amended, on 10 May 2015, by section 54(3) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

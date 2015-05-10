@@ -14,4 +14,4 @@
 
   - **(b)** the court has not, on the application of the defendant made not less than 7 days before the hearing, ordered, not less than 4 days before the hearing (or such lesser period as the court in the special circumstances of the case thinks fit), that the certificate should not be admissible as evidence in the proceedings.
 
-- **(4)** The court may not make an order under subsection (3)(b) unless the court is satisfied that there is a reasonable doubt as to the accuracy or validity of the relevant certificate.
+- **(4)** The court may not make an order under subsection (3)⁠(b) unless the court is satisfied that there is a reasonable doubt as to the accuracy or validity of the relevant certificate.

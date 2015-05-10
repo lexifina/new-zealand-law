@@ -32,7 +32,7 @@
 
   - **(c)** regulation 9 of the Slaughter Regulations (which relates to poultry) is excluded from the deemed code, and regulation 8 of those regulations does not apply to poultry:
 
-  - **(d)** the circular specified in subsection (2)(e) applies only to primary processors of eels or rock lobsters who are required to operate under either a registered risk management programme or a regulated control scheme under the Animal Products Act 1999.
+  - **(d)** the circular specified in subsection (2)⁠(e) applies only to primary processors of eels or rock lobsters who are required to operate under either a registered risk management programme or a regulated control scheme under the Animal Products Act 1999.
 
 - **(5)** Subsections (2) to (4) apply according to their tenor despite anything in section 13 or any other provision of the Animal Products (Ancillary and Transitional Provisions) Act 1999.
 

@@ -4,4 +4,10 @@
 
 - **(2)** No person appointed by the Director-General under this section to be an auxiliary officer is by virtue of that appointment employed in the Public Service for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956.
 
+- **(2A)** The Director-General may at any time suspend a person's appointment as an auxiliary officer.
+
 - **(3)** The Director-General may at any time revoke any appointment made under subsection (1).
+
+## History
+
+- Section 125(2A): inserted, on 10 May 2015, by section 47 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

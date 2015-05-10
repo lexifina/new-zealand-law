@@ -10,7 +10,7 @@
 
   - **(b)** if the code holder is an organisation, a senior member of the organisation appointed by the chief executive to be a member of the committee.
 
-- **(4)** Any senior member of an organisation who is appointed under subsection (3)(b) must be a person who is capable of evaluating—
+- **(4)** Any senior member of an organisation who is appointed under subsection (3)⁠(b) must be a person who is capable of evaluating—
 
   - **(a)** each proposal for a project; and
 

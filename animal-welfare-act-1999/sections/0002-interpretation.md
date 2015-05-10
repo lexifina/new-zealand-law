@@ -40,7 +40,7 @@
 
   **appointed member** means,—
 
-  - **(a)** in relation to the National Animal Welfare Advisory Committee, a member of the Committee who is appointed under section 58(2)(a) or section 58(2)(b); and
+  - **(a)** in relation to the National Animal Welfare Advisory Committee, a member of the Committee who is appointed under section 58(2)⁠(a) or section 58(2)⁠(b); and
 
   - **(b)** in relation to the National Animal Ethics Advisory Committee, any member of the Committee
 
@@ -70,9 +70,31 @@
 
   - **(b)** any other surgical procedure which is performed on an animal and which is, under section 16, declared to be a controlled surgical procedure
 
+  **cosmetic**—
+
+  - **(a)** means any finished product that is used or represented for use for the primary purpose of cleansing, improving the attractiveness of, changing the appearance of, perfuming, moisturising, or deodorising the skin, hair, nails, or other external parts of the human body, human teeth, or the mucous membranes of the human mouth, whether or not the product is or contains any substance, mixture of substances, or thing; and
+
+  - **(b)** includes any substance, mixture of substances, or thing declared to be a cosmetic by regulations made for that purpose under section 183; but
+
+  - **(c)** does not include—
+
+    - **(i)** a medicine, as defined in section 3 of the Medicines Act 1981; or
+
+    - **(ii)** a medical device, as defined in section 3A of that Act; or
+
+    - **(iii)** a related product, as defined in section 94 of that Act; or
+
+    - **(iv)** an agricultural compound or a veterinary medicine, as those terms are defined in section 2(1) of the Agricultural Compounds and Veterinary Medicines Act 1997; or
+
+    - **(v)** a food, as defined in section 9 of the Food Act 2014 or a drink within the meaning of that section; or
+
+    - **(vi)** toothpaste; or
+
+    - **(vii)** any substance, mixture of substances, or thing declared not to be a cosmetic by regulations made for that purpose under section 183
+
   **crops**, in relation to the ears of a dog, means the performance on the pinnae of the ears of the dog of a surgical procedure that is designed to make the ears of the dog stand upright
 
-  **device** means any electrical or electronic thing (not being a trap) that is used for the purpose of killing, managing, entrapping, capturing, entangling, restraining, or immobilising an animal; and includes any contraption, process, or thing that is declared by the Governor-General by Order in Council, made on the recommendation of the Minister after consultation in accordance with section 184, to be a device for the purposes of this Act
+  **device** means any explosive (not being a firearm as defined in section 2 of the Arms Act 1983), incendiary device, or electrical or electronic thing (not being a trap) that is used for the purpose of killing, managing, entrapping, capturing, entangling, restraining, or immobilising an animal; and includes any contraption, process, or thing that is declared by the Governor-General by Order in Council, made on the recommendation of the Minister after consultation in accordance with section 184, to be a device for the purposes of this Act
 
   **Director-General** means the chief executive of the Ministry
 
@@ -92,13 +114,9 @@
 
   **infringement offence** means—
 
-  - **(a)** an offence against—
+  - **(a)** an offence against section 36(3):
 
-    - **(i)** section 36(2); or
-
-    - **(ii)** section 157(4); and
-
-  - **(b)** any offence (being an offence against regulations made under this Act) that is declared, by regulations made under this Act, to be an infringement offence for the purposes of this Act
+  - **(b)** any other offence created by or under this Act that is declared by regulations made under this Act to be an infringement offence for the purposes of this Act
 
   **inspector** means an inspector appointed under section 124(1) or section 124(2); and includes every constable
 
@@ -112,7 +130,7 @@
 
     - **(ii)** Maori freehold land on which a Maori meeting house is erected; and
 
-  - **(b)** includes all buildings, such as the wharenui (meeting house), the wharekai (dining room), the ablution blocks, and other associated buildings, situated on, or adjacent to, land of the kind described in paragraph (a)(i) or paragraph (a)(ii) and used for the purposes for which the land is so set apart
+  - **(b)** includes all buildings, such as the wharenui (meeting house), the wharekai (dining room), the ablution blocks, and other associated buildings, situated on, or adjacent to, land of the kind described in paragraph (a)⁠(i) or paragraph (a)⁠(ii) and used for the purposes for which the land is so set apart
 
   **marine mammal** has the meaning given to it by section 2(1) of the Marine Mammals Protection Act 1978
 
@@ -174,9 +192,9 @@
 
   **physical, health, and behavioural needs**, in relation to an animal, has the meaning given to it by section 4
 
-  **prohibited device** means a device declared under section 32(1)(a) to be a prohibited device for the purposes of this Act
+  **prohibited device** means a device declared under section 32(1)⁠(a) to be a prohibited device for the purposes of this Act
 
-  **prohibited trap** means a trap declared under section 32(1)(a) to be a prohibited trap for the purposes of this Act
+  **prohibited trap** means a trap declared under section 32(1)⁠(a) to be a prohibited trap for the purposes of this Act
 
   **project** means—
 
@@ -205,6 +223,8 @@
   **ship** has the meaning given to it by section 2(1) of the Maritime Transport Act 1994
 
   **significant surgical procedure** has the meaning given to it by section 6
+
+  **substance**, in relation to any cosmetic, has the same meaning as in section 2(1) of the Medicines Act 1981
 
   **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
 
@@ -254,8 +274,12 @@
 
 ## History
 
+- Section 2(1) *cosmetic*: inserted, on 10 May 2015, by section 5(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 2(1) *device*: amended, on 10 May 2015, by section 5(3) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *device*: amended, on 19 December 2002, by section 3(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
-- Section 2(1) *inspector*: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *infringement offence*: replaced, on 10 May 2015, by section 5(4) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 2(1) *inspector*: amended, on 1 October 2008, pursuant to section 116(a)⁠(ii) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *substance*: inserted, on 10 May 2015, by section 5(7) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *trap*: substituted, on 19 December 2002, by section 3(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
 - Section 2(1) *veterinarian*: substituted, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).

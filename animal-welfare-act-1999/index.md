@@ -12,6 +12,7 @@
 - [Section 6: Definition of significant surgical procedure](sections/0006-definition-of-significant-surgical-procedure.md)
 - [Section 7: Notice of making of Order in Council](sections/0007-notice-of-making-of-order-in-council.md)
 - [Section 8: Act to bind the Crown](sections/0008-act-to-bind-the-crown.md)
+- [Section 8A: Transitional and savings provisions relating to amendments to Act](sections/0008a-transitional-and-savings-provisions-relating-to-amendments-to-act.md)
 
 ### Part 1: Care of animals
 
@@ -62,6 +63,8 @@
 
 ### Part 2: Conduct towards animals
 
+> Heading: inserted, on 10 May 2015, by section 20 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
 - [Section 27: Purpose](sections/0027-purpose.md)
 
 *Ill-treatment of animals*
@@ -70,6 +73,14 @@
 - [Section 28A: Reckless ill-treatment of animals](sections/0028a-reckless-ill-treatment-of-animals.md)
 - [Section 29: Further offences](sections/0029-further-offences.md)
 - [Section 30: Strict liability](sections/0030-strict-liability.md)
+
+*Ill-treating, hunting, or killing wild animals or animals in wild state*
+
+- [Section 30A: Wilful or reckless ill-treatment of wild animals or animals in wild state](sections/0030a-wilful-or-reckless-ill-treatment-of-wild-animals-or-animals-in-wild-st.md)
+- [Section 30B: Hunting or killing](sections/0030b-hunting-or-killing.md)
+- [Section 30C: Hunting in safari parks](sections/0030c-hunting-in-safari-parks.md)
+- [Section 30D: Captured animals](sections/0030d-captured-animals.md)
+- [Section 30E: Certain provisions relating to traps and devices not excluded](sections/0030e-certain-provisions-relating-to-traps-and-devices-not-excluded.md)
 
 *Animal fighting ventures*
 
@@ -84,7 +95,7 @@
 
 *Inspection of traps*
 
-- [Section 36: Obligation to inspect traps](sections/0036-obligation-to-inspect-traps.md)
+- [Section 36: Obligations relating to traps](sections/0036-obligations-relating-to-traps.md)
 
 *Penalties*
 
@@ -145,7 +156,7 @@
 - [Section 76: Amendment or revocation of code of welfare](sections/0076-amendment-or-revocation-of-code-of-welfare.md)
 - [Section 77: Availability of codes of welfare](sections/0077-availability-of-codes-of-welfare.md)
 - [Section 78: Review of code of welfare](sections/0078-review-of-code-of-welfare.md)
-- [Section 78A: Review date may be extended](sections/0078a-review-date-may-be-extended.md)
+- [Section 78A: Review date may be extended](sections/0078a-review-date-may-be-extended.md) *(repealed)*
 - [Section 79: Codes of welfare treated as legislative instruments for purposes of disallowance](sections/0079-codes-of-welfare-treated-as-legislative-instruments-for-purposes-of-di.md)
 
 ### Part 6: Use of animals in research, testing, and teaching
@@ -158,6 +169,7 @@
 - [Section 82: Restrictions on research, testing, and teaching involving use of animals](sections/0082-restrictions-on-research-testing-and-teaching-involving-use-of-animals.md)
 - [Section 83: Restrictions on carrying out of projects](sections/0083-restrictions-on-carrying-out-of-projects.md)
 - [Section 84: Power to carry out certain projects](sections/0084-power-to-carry-out-certain-projects.md)
+- [Section 84A: Prohibition on use of animals in research, testing, and teaching for making cosmetic](sections/0084a-prohibition-on-use-of-animals-in-research-testing-and-teaching-for-mak.md)
 - [Section 85: Restrictions on use of non-human hominids](sections/0085-restrictions-on-use-of-non-human-hominids.md)
 - [Section 86: Revocation of approval](sections/0086-revocation-of-approval.md)
 
@@ -211,6 +223,8 @@
 
 ### Part 7: Provisions relating to administration
 
+> Heading: inserted, on 10 May 2015, by section 55 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
 - [Section 120: Purpose](sections/0120-purpose.md)
 
 *Approved organisations, inspectors, and auxiliary officers*
@@ -218,6 +232,10 @@
 - [Section 121: Approved organisations](sections/0121-approved-organisations.md)
 - [Section 122: Criteria](sections/0122-criteria.md)
 - [Section 123: Amendment or revocation of declaration](sections/0123-amendment-or-revocation-of-declaration.md)
+- [Section 123A: Appointment of auditors](sections/0123a-appointment-of-auditors.md)
+- [Section 123B: Audits](sections/0123b-audits.md)
+- [Section 123C: Auditors' general duties](sections/0123c-auditors-general-duties.md)
+- [Section 123D: Auditors' powers](sections/0123d-auditors-powers.md)
 - [Section 124: Appointment of inspectors](sections/0124-appointment-of-inspectors.md)
 - [Section 125: Appointment of auxiliary officers](sections/0125-appointment-of-auxiliary-officers.md)
 - [Section 126: Inspectors and auxiliary officers to act under direction of Director-General](sections/0126-inspectors-and-auxiliary-officers-to-act-under-direction-of-director-g.md)
@@ -271,6 +289,18 @@
 - [Section 155: Effect of appeal](sections/0155-effect-of-appeal.md)
 - [Section 156: Rules of court](sections/0156-rules-of-court.md)
 
+*Compliance notices*
+
+- [Section 156A: Scope](sections/0156a-scope.md)
+- [Section 156B: Content](sections/0156b-content.md)
+- [Section 156C: Service](sections/0156c-service.md)
+- [Section 156D: Compliance](sections/0156d-compliance.md)
+- [Section 156E: Change or cancellation](sections/0156e-change-or-cancellation.md)
+- [Section 156F: Appeal to District Court](sections/0156f-appeal-to-district-court.md)
+- [Section 156G: Appeal to High Court, Court of Appeal, or Supreme Court](sections/0156g-appeal-to-high-court-court-of-appeal-or-supreme-court.md)
+- [Section 156H: Effect of appeal](sections/0156h-effect-of-appeal.md)
+- [Section 156I: Penalties for non-compliance with compliance notice](sections/0156i-penalties-for-non-compliance-with-compliance-notice.md)
+
 *Miscellaneous provisions*
 
 - [Section 157: Offenders to give name and address](sections/0157-offenders-to-give-name-and-address.md)
@@ -309,13 +339,15 @@
 
 ### Part 9: Miscellaneous provisions
 
+> Heading: repealed, on 10 May 2015, by section 64 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
 
 *Exceptions in relation to hunting or killing*
 
-- [Section 175: Hunting or killing](sections/0175-hunting-or-killing.md)
-- [Section 176: Hunting in safari parks](sections/0176-hunting-in-safari-parks.md)
-- [Section 177: Captured animals](sections/0177-captured-animals.md)
-- [Section 178: Certain provisions relating to traps and devices not excluded](sections/0178-certain-provisions-relating-to-traps-and-devices-not-excluded.md)
+- [Section 175: Hunting or killing](sections/0175-hunting-or-killing.md) *(repealed)*
+- [Section 176: Hunting in safari parks](sections/0176-hunting-in-safari-parks.md) *(repealed)*
+- [Section 177: Captured animals](sections/0177-captured-animals.md) *(repealed)*
+- [Section 178: Certain provisions relating to traps and devices not excluded](sections/0178-certain-provisions-relating-to-traps-and-devices-not-excluded.md) *(repealed)*
 
 *Exceptions in relation to use of animals to protect human health or safety*
 
@@ -333,6 +365,9 @@
 *Regulations*
 
 - [Section 183: Regulations](sections/0183-regulations.md)
+- [Section 183A: Regulations relating to standards of care](sections/0183a-regulations-relating-to-standards-of-care.md)
+- [Section 183B: Regulations relating to surgical and painful procedures](sections/0183b-regulations-relating-to-surgical-and-painful-procedures.md)
+- [Section 183C: Regulations relating to exporting animals](sections/0183c-regulations-relating-to-exporting-animals.md)
 
 *Consultation*
 
@@ -349,7 +384,7 @@
 - [Section 188: Transitional provisions relating to inspectors](sections/0188-transitional-provisions-relating-to-inspectors.md)
 - [Section 189: Transitional provision relating to approved organisations](sections/0189-transitional-provision-relating-to-approved-organisations.md)
 - [Section 190: Transitional provision relating to branch and member societies](sections/0190-transitional-provision-relating-to-branch-and-member-societies.md)
-- [Section 191: Deemed codes of welfare](sections/0191-deemed-codes-of-welfare.md)
+- [Section 191: Deemed codes of welfare](sections/0191-deemed-codes-of-welfare.md) *(repealed)*
 - [Section 192: Codes of ethical conduct](sections/0192-codes-of-ethical-conduct.md)
 - [Section 193: Animal ethics committees](sections/0193-animal-ethics-committees.md)
 
@@ -373,7 +408,7 @@
 - [Schedule 1: Provisions applying in respect of National Animal Welfare Advisory Committee and National Animal Ethics Advisory Committee](schedules/0001-provisions-applying-in-respect-of-national-animal-welfare-advisory-com.md)
 - [Schedule 2: Provisions applying in respect of accreditation and accredited reviewers](schedules/0002-provisions-applying-in-respect-of-accreditation-and-accredited-reviewe.md)
 - [Schedule 3: Agencies authorised to use animals in protecting human health or safety or enforcing the law](schedules/0003-agencies-authorised-to-use-animals-in-protecting-human-health-or-safet.md)
-- [Schedule 4: Codes continued in force as codes of welfare issued under this Act](schedules/0004-codes-continued-in-force-as-codes-of-welfare-issued-under-this-act.md)
+- [Schedule 4: Codes continued in force as codes of welfare issued under this Act](schedules/0004-codes-continued-in-force-as-codes-of-welfare-issued-under-this-act/index.md)
 - [Schedule 5: Enactments amended](schedules/0005-enactments-amended.md)
 - [Schedule 6: Enactments repealed](schedules/0006-enactments-repealed.md)
 - [Schedule 7: Regulations continued in force as code of welfare](schedules/0007-regulations-continued-in-force-as-code-of-welfare.md)

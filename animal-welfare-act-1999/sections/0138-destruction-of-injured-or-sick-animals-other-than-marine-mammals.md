@@ -24,10 +24,14 @@
 
   - **(b)** the owner of that animal must, without delay, destroy that animal or cause it to be destroyed.
 
-- **(4)** If the owner obtains a second opinion under subsection (1)(b), and the other veterinarian agrees that the animal should be destroyed,—
+- **(4)** If the owner obtains a second opinion under subsection (1)⁠(b), and the veterinarian giving that opinion agrees that the animal should be destroyed,—
 
   - **(a)** the inspector, auxiliary officer, or veterinarian as the case may be, must, without delay, destroy that animal or cause it to be destroyed; or
 
   - **(b)** the owner of that animal must, without delay, destroy that animal or cause it to be destroyed.
 
 - **(5)** Where, under this section, an inspector, auxiliary officer, or veterinarian destroys an animal or causes it to be destroyed, he or she may dispose of the carcass in such manner as he or she thinks fit.
+
+## History
+
+- Section 138(4): amended, on 10 May 2015, by section 53 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

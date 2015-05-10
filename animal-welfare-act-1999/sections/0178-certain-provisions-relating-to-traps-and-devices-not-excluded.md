@@ -1,3 +1,7 @@
 # Section 178: Certain provisions relating to traps and devices not excluded
 
-Sections 175 and 176 do not restrict the application of sections 34 and 36.
+*[repealed]*
+
+## History
+
+- Section 178: repealed, on 10 May 2015, by section 64 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

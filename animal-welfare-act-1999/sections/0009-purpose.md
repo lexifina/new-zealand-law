@@ -10,7 +10,7 @@
 
     - **(ii)** scientific knowledge; and
 
-  - **(b)** requires owners of ill or injured animals, and persons in charge of such animals, to ensure that the animals receive, where practicable, treatment that alleviates any unreasonable or unnecessary pain or distress from which the animals are suffering; and
+  - **(b)** requires owners of ill or injured animals, and persons in charge of such animals, to ensure that the animals receive treatment that alleviates any unreasonable or unnecessary pain or distress from which the animals are suffering; and
 
   - **(c)** imposes restrictions on the carrying out of surgical procedures on animals; and
 
@@ -19,3 +19,7 @@
   - **(e)** specifies the persons or classes of persons who may perform each class of such surgical procedures; and
 
   - **(f)** specifies certain minimum conditions that must be observed in relation to the transportation of animals.
+
+## History
+
+- Section 9(2)⁠(b): amended, on 10 May 2015, by section 11(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

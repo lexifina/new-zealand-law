@@ -2,7 +2,7 @@
 
 - **(1)** Every application under section 87 must be in writing and must contain—
 
-  - **(a)** information on the general nature and extent of the research, testing, or teaching in which the applicant is engaged or proposes to be engaged; and
+  - **(a)** information on the general nature and extent of the research, testing, or teaching to which the application relates; and
 
   - **(b)** a statement of the period in respect of which the approval is sought; and
 
@@ -46,8 +46,9 @@
 
 - **(3)** The Director-General must refer to the National Animal Ethics Advisory Committee for its comments every application made under section 87 and must consult with that Committee with regard to every such application.
 
-- **(4)** Where a person, who is deemed, by section 192(b)(ii), to be a code holder for the purposes of section 105(3), makes an application under section 87, that application is deemed for the purposes of this section to be an application relating to a second or subsequent period of research, testing, or teaching.
+- **(4)** Where a person, who is deemed, by section 192(b)⁠(ii), to be a code holder for the purposes of section 105(3), makes an application under section 87, that application is deemed for the purposes of this section to be an application relating to a second or subsequent period of research, testing, or teaching.
 
 ## History
 
-- Section 89(1)(c)(x): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
+- Section 89(1)⁠(a): amended, on 10 May 2015, by section 39 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 89(1)⁠(c)⁠(x): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
