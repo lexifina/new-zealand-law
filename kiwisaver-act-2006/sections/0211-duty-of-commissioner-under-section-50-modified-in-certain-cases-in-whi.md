@@ -13,6 +13,6 @@
 ## History
 
 - Section 211 heading: amended, on 1 December 2014, by section 95(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 211(1)(a): amended, on 1 December 2014, by section 95(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 211(1)(b): amended (with effect on 1 July 2007), on 19 December 2007, by section 90(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 211(1)﻿(a): amended, on 1 December 2014, by section 95(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 211(1)﻿(b): amended (with effect on 1 July 2007), on 19 December 2007, by section 90(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 211(2): amended (with effect on 1 July 2007), on 19 December 2007, by section 90(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

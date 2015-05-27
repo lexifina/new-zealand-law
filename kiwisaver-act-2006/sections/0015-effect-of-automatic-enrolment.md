@@ -20,7 +20,7 @@
 
   - **(d)** the date of withdrawal or transfer to a foreign scheme in the case of permanent emigration under clause 14 of the KiwiSaver scheme rules.
 
-- **(3)** The employee continues to be liable for automatic deduction of contributions in accordance with subsection (1)(a) in respect of salary or wages until the earliest of—
+- **(3)** The employee continues to be liable for automatic deduction of contributions in accordance with subsection (1)﻿(a) in respect of salary or wages until the earliest of—
 
   - **(a)** the dates referred to in subsection (2); or
 

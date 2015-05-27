@@ -10,7 +10,7 @@
 
     - **(i)** to whom the automatic enrolment rules apply; or
 
-    - **(ii)** who opted in under section 34(1)(b); and
+    - **(ii)** who opted in under section 34(1)﻿(b); and
 
   - **(d)** more than 3 months have passed since the Commissioner received the first contribution in respect of the employee; and
 

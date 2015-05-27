@@ -10,6 +10,6 @@
 
 - **(2)** This subpart applies to all payments of salary or wages—
 
-  - **(a)** after the employee starts that new employment (in a case to which subsection (1)(a) applies); or
+  - **(a)** after the employee starts that new employment (in a case to which subsection (1)﻿(a) applies); or
 
-  - **(b)** that are calculated by the employer after the employer receives that notice (in a case to which subsection (1)(b) or (c) applies).
+  - **(b)** that are calculated by the employer after the employer receives that notice (in a case to which subsection (1)﻿(b) or (c) applies).

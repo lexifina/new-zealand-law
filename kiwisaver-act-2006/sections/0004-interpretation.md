@@ -38,9 +38,9 @@
 
   **CYPFA guardian**, of a person, means any other person—
 
-  - **(a)** appointed by an order under section 110(1)(a) to (d) of the Children, Young Persons, and Their Families Act 1989 as the sole guardian, or as a guardian of the person in addition to any other guardians (whether or not guardians by virtue of that Act), of the person; or
+  - **(a)** appointed by an order under section 110(1)﻿(a) to (d) of the Children, Young Persons, and Their Families Act 1989 as the sole guardian, or as a guardian of the person in addition to any other guardians (whether or not guardians by virtue of that Act), of the person; or
 
-  - **(b)** whose sole guardianship of the person arises under section 119 of that Act (about the death of a guardian appointed under section 110(1)(e) of that Act who, on his or her death, was the person's sole guardian)
+  - **(b)** whose sole guardianship of the person arises under section 119 of that Act (about the death of a guardian appointed under section 110(1)﻿(e) of that Act who, on his or her death, was the person's sole guardian)
 
   **deduction rate** means the rate at which deductions must be made under section 66 or 66A, as the case may be
 
@@ -54,7 +54,7 @@
 
   - **(a)** the defined benefit contributions are employer’s superannuation contributions made to, or amounts credited from within, a superannuation scheme (the **contributions scheme**) to fund the agreed benefits for the employee, and—
 
-    - **(i)** the contributions scheme was registered before 17 May 2007, or the contributions scheme is one (a **succeeding scheme**) for which there is, due to all relevant members transferring to the succeeding scheme by virtue of section 9BAA of the Superannuation Schemes Act 1989, section 119G of this Act, or section 179(2)(b) of the Financial Markets Conduct Act 2013, a prior registered superannuation scheme (a **prior scheme**) and that prior scheme or another prior scheme for the contributions scheme were registered before 17 May 2007; and
+    - **(i)** the contributions scheme was registered before 17 May 2007, or the contributions scheme is one (a **succeeding scheme**) for which there is, due to all relevant members transferring to the succeeding scheme by virtue of section 9BAA of the Superannuation Schemes Act 1989, section 119G of this Act, or section 179(2)﻿(b) of the Financial Markets Conduct Act 2013, a prior registered superannuation scheme (a **prior scheme**) and that prior scheme or another prior scheme for the contributions scheme were registered before 17 May 2007; and
 
     - **(ii)** the employer provided access to eligible employees to the contributions scheme or a prior scheme for the contributions scheme before 17 May 2007; and
 
@@ -130,7 +130,7 @@
 
   - **(c)** includes any other fee or charge prescribed to be a fee for the purposes of this Act; but
 
-  - **(d)** does not include a fee referred to in section 67 of the Financial Markets Authority Act 2011 or charged under regulations made under section 228(1)(a) except in the context of those provisions
+  - **(d)** does not include a fee referred to in section 67 of the Financial Markets Authority Act 2011 or charged under regulations made under section 228(1)﻿(a) except in the context of those provisions
 
   **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
@@ -166,7 +166,7 @@
 
   - **(b)** any vested employer contributions in respect of the member; and
 
-  - **(c)** any fee subsidies paid in respect of the member under regulations made under section 228(1)(n) or (o) before the revocation of those regulations; and
+  - **(c)** any fee subsidies paid in respect of the member under regulations made under section 228(1)﻿(n) or (o) before the revocation of those regulations; and
 
   - **(d)** the Crown contribution paid in respect of the member
 
@@ -226,23 +226,23 @@
 
   **register of managed investment schemes** means the register of managed investment schemes kept under Schedule 2 of the Financial Markets Conduct Act 2013
 
-  **remittance certificate**means a PAYE payment form as defined in section YA 1 of the Income Tax Act 2007
+  **remittance certificate** means a PAYE payment form as defined in section YA 1 of the Income Tax Act 2007
 
   **restricted scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **retirement scheme** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
-  **salary or wages**, in relation to any person, means salary or wages as defined in section RD 5(1)(a) to (c) of the Income Tax Act 2007 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
+  **salary or wages**, in relation to any person, means salary or wages as defined in section RD 5(1)﻿(a) to (c) of the Income Tax Act 2007 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
 
   - **(a)** it excludes—
 
-    - **(i)** salary or wages described in section RD 5(4), (6)(b) to (bc), (6)(c), and (8) and RD 68 of the Income Tax Act 2007; and
+    - **(i)** salary or wages described in section RD 5(4), (6)﻿(b) to (bc), (6)﻿(c), and (8) and RD 68 of the Income Tax Act 2007; and
 
     - **(ia)** a payment under a Voluntary Bonding Scheme that is funded by the Ministry for Primary Industries, the Ministry of Health, or the Ministry of Education; and
 
     - **(ib)**
 
-    - **(ii)** payments that are income under section CF (1)(b) to (e), (g), or (h) of that Act; and
+    - **(ii)** payments that are income under section CF (1)﻿(b) to (e), (g), or (h) of that Act; and
 
     - **(iii)** expenditure on account of an employee and allowances calculated by reference to reasonable actual costs, if the expenditure or allowances are for accommodation overseas or other costs of living overseas; and
 
@@ -250,7 +250,7 @@
 
     - **(v)** for the purposes of subpart 3A of Part 3 of this Act,—
 
-      - **(A)** salary or wages described in section RD 5(1)(b)(iii), (6)(bd) to (bg), and (7) of the Income Tax Act 2007; and
+      - **(A)** salary or wages described in section RD 5(1)﻿(b)﻿(iii), (6)﻿(bd) to (bg), and (7) of the Income Tax Act 2007; and
 
       - **(B)** payments of weekly compensation, as defined in the Accident Compensation Act 2001, made by an employer, unless the employer chooses to not exclude the payments from this definition of salary or wages:
 
@@ -285,8 +285,8 @@
 - Section 4(1) *benefit*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *complying superannuation fund*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *Crown contribution*: substituted, on 1 July 2007, by section 58 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 4(1) *Crown contribution* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 715(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 4(1) *Crown contribution* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 715(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 4(1) *Crown contribution* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 715(2)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 4(1) *Crown contribution* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 715(2)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) *CYPFA guardian*: inserted, on 1 July 2014, by section 4(2) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 4(1) *deduction rate*: substituted, on 1 April 2008, by section 27(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *default investment product*: amended, on 1 December 2014, by section 75(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -295,12 +295,12 @@
 - Section 4(1) *default KiwiSaver scheme*: amended, on 1 December 2014, by section 75(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *defined benefit scheme member*: inserted, on 1 April 2008, by section 27(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *defined benefit scheme member* paragraph (a): amended, on 1 December 2014, by section 75(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 4(1) *defined benefit scheme member* paragraph (a)(i): amended, on 1 December 2014, by section 75(7) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 4(1) *defined benefit scheme member* paragraph (a)﻿(i): amended, on 1 December 2014, by section 75(7) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *defined contribution scheme*: repealed, on 1 December 2014, by section 75(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *department*: replaced, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *employer*: substituted (with effect on 1 July 2007), on 19 December 2007, by section 27(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *employer* paragraph (b): amended, on 1 April 2008, by section 27(5)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *employer* paragraph (c): amended, on 1 April 2008, by section 27(5)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employer* paragraph (b): amended, on 1 April 2008, by section 27(5)﻿(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employer* paragraph (c): amended, on 1 April 2008, by section 27(5)﻿(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employer contribution*: inserted, on 1 April 2008, by section 27(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employer monthly schedule*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *employer’s superannuation contribution*: inserted, on 1 April 2008, by section 27(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -342,16 +342,16 @@
 - Section 4(1) *restricted scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *retirement scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *salary or wages*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) *salary or wages* paragraph (a): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *salary or wages* paragraph (a)(i): amended (with effect on 7 December 2014), on 31 March 2015, by section 4(a) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
-- Section 4(1) *salary or wages* paragraph (a)(i): amended (with effect on 1 April 2008), on 29 August 2011, by section 210(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 4(1) *salary or wages* paragraph (a)(ia): inserted, on 17 July 2013, by section 147(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 4(1) *salary or wages* paragraph (a)(ib): repealed (with effect on 1 April 2008), on 29 August 2011, by section 210(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 4(1) *salary or wages* paragraph (a)(v)(A): amended, on 31 March 2015, by section 4(c) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
-- Section 4(1) *salary or wages* paragraph (a)(v)(A): amended (with effect on 7 December 2014), on 31 March 2015, by section 4(b) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
-- Section 4(1) *salary or wages* paragraph (a)(v)(B): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 4(1) *salary or wages* paragraph (b): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *salary or wages* paragraph (b)(ii): amended (with effect on 1 April 2013), on 17 July 2013, by section 147(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 4(1) *salary or wages* paragraph (a): substituted, on 1 April 2008, by section 27(13)﻿(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *salary or wages* paragraph (a)﻿(i): amended (with effect on 7 December 2014), on 31 March 2015, by section 4(a) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section 4(1) *salary or wages* paragraph (a)﻿(i): amended (with effect on 1 April 2008), on 29 August 2011, by section 210(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 4(1) *salary or wages* paragraph (a)﻿(ia): inserted, on 17 July 2013, by section 147(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 4(1) *salary or wages* paragraph (a)﻿(ib): repealed (with effect on 1 April 2008), on 29 August 2011, by section 210(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 4(1) *salary or wages* paragraph (a)﻿(v)﻿(A): amended, on 31 March 2015, by section 4(c) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section 4(1) *salary or wages* paragraph (a)﻿(v)﻿(A): amended (with effect on 7 December 2014), on 31 March 2015, by section 4(b) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section 4(1) *salary or wages* paragraph (a)﻿(v)﻿(B): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 4(1) *salary or wages* paragraph (b): substituted, on 1 April 2008, by section 27(13)﻿(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *salary or wages* paragraph (b)﻿(ii): amended (with effect on 1 April 2013), on 17 July 2013, by section 147(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 4(1) *scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) *SSCWT rules*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *superannuation scheme*: inserted, on 1 December 2014, by section 75(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

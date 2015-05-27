@@ -1,8 +1,8 @@
 # Section 148: How 4% minimum amount may be calculated for exempt employer defined contribution schemes
 
-- **(1)** For the purposes of section 147(1)(c),—
+- **(1)** For the purposes of section 147(1)﻿(c),—
 
-  - **(a)** the minimum amount required by section 147(1)(c) may be made up—
+  - **(a)** the minimum amount required by section 147(1)﻿(c) may be made up—
 
     - **(i)** entirely of contributions by the employee; or
 
@@ -10,21 +10,21 @@
 
     - **(iii)** partially of contributions by the employee and partially of contributions by an employer; and
 
-  - **(b)** the minimum amount required by section 147(1)(c) must be treated as satisfied if the sum of the following amounts is equal to at least 4% of annual gross base salary or wages:
+  - **(b)** the minimum amount required by section 147(1)﻿(c) must be treated as satisfied if the sum of the following amounts is equal to at least 4% of annual gross base salary or wages:
 
     - **(i)** the minimum prescribed amount that the employee must contribute:
 
     - **(ii)** the maximum prescribed amount that the employer would be required to contribute if the member were to contribute the maximum prescribed amount:
 
-  - **(c)** any amount contributed to the scheme by an employer in respect of an employee does not count towards the minimum amount required by section 147(1)(c) unless—
+  - **(c)** any amount contributed to the scheme by an employer in respect of an employee does not count towards the minimum amount required by section 147(1)﻿(c) unless—
 
     - **(i)** the employee is legally entitled to require the employer to contribute that amount on his or her behalf; and
 
-    - **(ii)** the trust deed of the scheme provides for the minimum amount required by section 147(1)(c) to vest completely in the employee no later than the time when the employee begins his or her sixth year as a member of the scheme; and
+    - **(ii)** the trust deed of the scheme provides for the minimum amount required by section 147(1)﻿(c) to vest completely in the employee no later than the time when the employee begins his or her sixth year as a member of the scheme; and
 
-  - **(d)** any amount contributed to the scheme by an employer in respect of an employee must be calculated, for the purposes of the minimum amount required by section 147(1)(c), before any ESCT payable under the ESCT rules is deducted.
+  - **(d)** any amount contributed to the scheme by an employer in respect of an employee must be calculated, for the purposes of the minimum amount required by section 147(1)﻿(c), before any ESCT payable under the ESCT rules is deducted.
 
-- **(2)** Subsection (1)(b) does not limit subsection (1)(c) or (d).
+- **(2)** Subsection (1)﻿(b) does not limit subsection (1)﻿(c) or (d).
 
 > Example
 >

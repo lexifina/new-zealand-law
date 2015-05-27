@@ -4,13 +4,13 @@
 
   - **(a)** if the person is an employee only because they are in receipt of payments of salary or wages of a type referred to in any of the following sections in the Income Tax Act 2007:
 
-    - **(i)** section RD 5(1)(b)(iii) (which relates to certain ACC payments):
+    - **(i)** section RD 5(1)﻿(b)﻿(iii) (which relates to certain ACC payments):
 
     - **(ii)** section RD 5(3) (which relates to payments to working partners):
 
     - **(iib)** section RD 5(3B) (which relates to payments to working owners):
 
-    - **(iic)** section RD 5(6)(be) to (bg) (which relate to payments made under the Veterans’ Support Act 2014):
+    - **(iic)** section RD 5(6)﻿(be) to (bg) (which relate to payments made under the Veterans’ Support Act 2014):
 
     - **(iii)** section RD 5(7) (which relates to parental leave payments paid under Part 7A of the Parental Leave and Employment Protection Act 1987):
 
@@ -24,10 +24,10 @@
 
 ## History
 
-- Section 14(1)(a): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 14(1)(a)(iib): inserted, on 1 April 2011, by section 172 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 14(1)(a)(iic): inserted, on 31 March 2015, by section 5 of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
-- Section 14(1)(b): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 14(1)(c): amended, on 21 May 2007, by section 60 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 14(1)(d): added, on 21 May 2007, by section 60 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 14(1)(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 717 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 14(1)﻿(a): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 14(1)﻿(a)﻿(iib): inserted, on 1 April 2011, by section 172 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 14(1)﻿(a)﻿(iic): inserted, on 31 March 2015, by section 5 of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section 14(1)﻿(b): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 14(1)﻿(c): amended, on 21 May 2007, by section 60 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 14(1)﻿(d): added, on 21 May 2007, by section 60 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 14(1)﻿(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 717 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

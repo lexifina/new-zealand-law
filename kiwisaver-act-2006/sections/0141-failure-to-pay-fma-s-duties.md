@@ -24,7 +24,7 @@
 
   - **(h)** show other information required by the Commissioner.
 
-- **(5)** If the employer does not pay the liable amount in the period specified in subsection (4)(c) and the employer has not appealed against the FMA's decision under subsection (1) within the time allowed under section 156, the FMA must immediately—
+- **(5)** If the employer does not pay the liable amount in the period specified in subsection (4)﻿(c) and the employer has not appealed against the FMA's decision under subsection (1) within the time allowed under section 156, the FMA must immediately—
 
   - **(a)** give to the Commissioner a notice showing the information described in subsection (6); and
 

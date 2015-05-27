@@ -20,7 +20,7 @@
 
   - **(c)** the fund must have rules that meet all the requirements set out in Schedule 28 of the Income Tax Act 2007 (requirements for complying fund rules) and do not detract from those requirements.
 
-- **(3)** The FMA must not exercise a power under subsection (1)(a), or refuse an application for a revocation made by a manager of a scheme, unless—
+- **(3)** The FMA must not exercise a power under subsection (1)﻿(a), or refuse an application for a revocation made by a manager of a scheme, unless—
 
   - **(a)** the FMA gives the manager of the scheme no less than 10 working days' written notice of the following matters before it exercises the power:
 

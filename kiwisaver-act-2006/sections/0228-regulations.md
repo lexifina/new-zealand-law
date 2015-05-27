@@ -30,7 +30,7 @@
 
   - **(k)** prescribing circumstances in which the purchase of an estate in land enables a withdrawal under clause 8 of the KiwiSaver scheme rules:
 
-  - **(l)** prescribing circumstances for the purposes of clause 8(3)(a) and (3B)(a) of the KiwiSaver scheme rules or prescribing who is a qualifying person for the purpose of clause 8(3)(c)(ii) and (3B)(c)(ii) of the KiwiSaver scheme rules:
+  - **(l)** prescribing circumstances for the purposes of clause 8(3)﻿(a) and (3B)﻿(a) of the KiwiSaver scheme rules or prescribing who is a qualifying person for the purpose of clause 8(3)﻿(c)﻿(ii) and (3B)﻿(c)﻿(ii) of the KiwiSaver scheme rules:
 
   - **(m)** prescribing matters that may be regarded as matters from which significant financial difficulties have arisen for the purposes of clause 11 of the KiwiSaver scheme rules:
 
@@ -40,7 +40,7 @@
 
 - **(2)** Regulations may be made under this section for the purpose of a matter dealt with in Part 4 only on the recommendation of the Minister.
 
-- **(3)** A provision prescribed for the purposes of subsection (1)(c) may, without limitation, do any of the following (including to supplement, or to add to, duties and powers prescribed by this Act):
+- **(3)** A provision prescribed for the purposes of subsection (1)﻿(c) may, without limitation, do any of the following (including to supplement, or to add to, duties and powers prescribed by this Act):
 
   - **(a)** specify the duties and powers of the supervisor of the scheme:
 
@@ -57,4 +57,4 @@
 ## History
 
 - Section 228: replaced, on 1 December 2014, by section 100 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 228(1)(l): replaced, on 1 April 2015, by section 6 of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section 228(1)﻿(l): replaced, on 1 April 2015, by section 6 of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).

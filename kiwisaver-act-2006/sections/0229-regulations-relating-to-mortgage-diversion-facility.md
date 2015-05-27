@@ -60,12 +60,12 @@
 
 - Section 229(1): amended, on 19 December 2007, by section 99(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 229(2): amended, on 19 December 2007, by section 99(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 229(2)(b): amended, on 19 December 2007, by section 99(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 229(2)(c)(ii): substituted, on 19 December 2007, by section 99(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 229(2)(e): amended, on 19 December 2007, by section 99(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 229(3)(eb): inserted, on 1 June 2009, by section 5 of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
-- Section 229(2)(f): amended, on 19 December 2007, by section 99(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 229(2)(i): substituted, on 19 December 2007, by section 99(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 229(2)(i): amended (with effect on 1 July 2008), on 6 October 2009, by section 732(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 229(2)(ia): inserted (with effect on 1 July 2008), on 6 October 2009, by section 732(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 229(2)(jb): inserted, on 1 July 2013, by section 188 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 229(2)﻿(b): amended, on 19 December 2007, by section 99(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 229(2)﻿(c)﻿(ii): substituted, on 19 December 2007, by section 99(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 229(2)﻿(e): amended, on 19 December 2007, by section 99(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 229(3)﻿(eb): inserted, on 1 June 2009, by section 5 of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+- Section 229(2)﻿(f): amended, on 19 December 2007, by section 99(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 229(2)﻿(i): substituted, on 19 December 2007, by section 99(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 229(2)﻿(i): amended (with effect on 1 July 2008), on 6 October 2009, by section 732(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 229(2)﻿(ia): inserted (with effect on 1 July 2008), on 6 October 2009, by section 732(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 229(2)﻿(jb): inserted, on 1 July 2013, by section 188 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

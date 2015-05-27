@@ -6,7 +6,7 @@
 
   - **(b)** the employer makes an application for revocation.
 
-- **(2)** The FMA must not exercise a power under subsection (1)(a), or refuse an application for a revocation made by an employer, unless—
+- **(2)** The FMA must not exercise a power under subsection (1)﻿(a), or refuse an application for a revocation made by an employer, unless—
 
   - **(a)** the FMA gives the employer no less than 10 working days' written notice of the following matters before it exercises the power:
 

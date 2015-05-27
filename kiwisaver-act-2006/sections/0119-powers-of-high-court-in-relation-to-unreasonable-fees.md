@@ -1,6 +1,6 @@
 # Section 119: Powers of High Court in relation to unreasonable fees
 
-- **(1)** If the High Court is satisfied, on the application of a member of a scheme or the FMA, that any of the persons referred to in section 117(1)(a) or (b) has charged a fee that is unreasonable, it may order that the fee be annulled or reduced.
+- **(1)** If the High Court is satisfied, on the application of a member of a scheme or the FMA, that any of the persons referred to in section 117(1)﻿(a) or (b) has charged a fee that is unreasonable, it may order that the fee be annulled or reduced.
 
 - **(2)** The High Court may make any other order it thinks fit for the purpose of giving effect to an order under subsection (1).
 

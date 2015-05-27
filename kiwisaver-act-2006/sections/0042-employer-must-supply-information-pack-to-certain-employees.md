@@ -4,7 +4,7 @@
 
   - **(a)** each employee who starts new employment with the employer and to whom the automatic enrolment rules apply, within 7 days of the employee starting the new employment; and
 
-  - **(b)** each employee who opts in under section 34(1)(b), within 7 days of the employee giving the employer the KiwiSaver deduction notice; and
+  - **(b)** each employee who opts in under section 34(1)﻿(b), within 7 days of the employee giving the employer the KiwiSaver deduction notice; and
 
   - **(c)** each employee who requests an information pack in contemplation of opting in.
 

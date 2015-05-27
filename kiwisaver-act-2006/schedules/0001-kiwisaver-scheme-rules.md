@@ -124,9 +124,9 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
   - **(c)** the date that is 5 years after the day on which the member first became a member of a complying superannuation fund, if the member has become a member of the KiwiSaver scheme as a result of a transfer from a complying superannuation fund.
 
-> Schedule 1 clause 4(2)(b): replaced (with effect on 1 July 2012), on 2 November 2012, by section 238(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+> Schedule 1 clause 4(2)﻿(b): replaced (with effect on 1 July 2012), on 2 November 2012, by section 238(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
-> Schedule 1 clause 4(2)(c): repealed, on 14 September 2013, by section 105(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+> Schedule 1 clause 4(2)﻿(c): repealed, on 14 September 2013, by section 105(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Schedule 1 clause 4(3): amended, on 19 December 2007, by section 102(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -134,9 +134,9 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
 > Schedule 1 clause 4(6): amended, on 14 September 2013, by section 105(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-> Schedule 1 clause 4(6)(b): amended, on 14 September 2013, by section 105(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+> Schedule 1 clause 4(6)﻿(b): amended, on 14 September 2013, by section 105(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-> Schedule 1 clause 4(6)(c): inserted, on 14 September 2013, by section 105(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+> Schedule 1 clause 4(6)﻿(c): inserted, on 14 September 2013, by section 105(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 4A: No external financial advantages from funds
 
@@ -204,11 +204,11 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
   - **(a)** at least 3 years have expired after the Commissioner received the first contribution in respect of the person (whether or not a contribution in relation to the scheme of which the member is currently a member); or
 
-  - **(ab)** the person has been a member of a complying superannuation fund for a period of 3 years or more; or
+  - **(ab)**
 
-  - **(b)** the person has been a member of 1 or more KiwiSaver schemes for a period of 3 years or more.
+  - **(b)** the person has been a member of 1 or more KiwiSaver schemes or complying superannuation funds for a combined total period of 3 years or more.
 
-- **(2)** Every amount of contribution that is deducted from salary or wages under this Act is treated, for the purpose of subclause (1)(a), as received by the Commissioner on the 15th day of the month in which the deduction is made.
+- **(2)** Every amount of contribution that is deducted from salary or wages under this Act is treated, for the purpose of subclause (1)﻿(a), as received by the Commissioner on the 15th day of the month in which the deduction is made.
 
 - **(3)** A member to whom this clause applies may make a withdrawal from the KiwiSaver scheme of which the member is currently a member for the purchase of an estate in land located in New Zealand (whether alone or as a joint tenant or tenant in common) if—
 
@@ -244,11 +244,11 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
 - **(4)** A member may not make a withdrawal under this clause of more than an amount equal to the member's accumulation, at the time of the withdrawal, less the total of the following 2 amounts:
 
-  - **(a)** the amount of the contribution made by the Crown under section 226 (disregarding any positive or negative returns for the purpose of calculating the amount of that contribution):
+  - **(a)** $1,000:
 
   - **(b)** the amount that was transferred from an Australian complying superannuation scheme (disregarding any positive or negative returns for the purpose of calculating that amount).
 
-- **(5)** If a person holds an estate in land in any of the following circumstances, that estate must be disregarded for the purposes of subclauses (3)(b)(ii) and (3B)(b)(ii):
+- **(5)** If a person holds an estate in land in any of the following circumstances, that estate must be disregarded for the purposes of subclauses (3)﻿(b)﻿(ii) and (3B)﻿(b)﻿(ii):
 
   - **(a)** the person holds the estate in land as a bare trustee:
 
@@ -276,7 +276,7 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
     - **(i)** first, from the member’s accumulation excluding the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of that contribution) paid in respect of the member; and
 
-    - **(ii)** second, from the Crown contribution excluding the amount described in subclause (4)(a); and
+    - **(ii)** second, from the Crown contribution (including any positive or negative returns for the purpose of calculating the amount of that contribution), less the amount paid under section 226; and
 
   - **(b)** any withdrawal made under the relevant provision must be paid to a practitioner (within the meaning of section 6 of the Lawyers and Conveyancers Act 2006) acting on behalf of the member; and
 
@@ -294,7 +294,9 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
 > Schedule 1 clause 8(1): substituted, on 6 October 2009, by section 733(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 1 clause 8(1)(ab): inserted, on 1 April 2015, by section 8(1) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+> Schedule 1 clause 8(1)﻿(ab): repealed (with effect on 1 April 2015), on 27 May 2015, by section 4 of the KiwiSaver (HomeStart) Amendment Act 2015 (2015 No 53).
+
+> Schedule 1 clause 8(1)﻿(b): replaced (with effect on 1 April 2015), on 27 May 2015, by section 4 of the KiwiSaver (HomeStart) Amendment Act 2015 (2015 No 53).
 
 > Schedule 1 clause 8(3): amended, on 1 April 2015, by section 8(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 
@@ -302,19 +304,21 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
 > Schedule 1 clause 8(4): replaced, on 1 July 2013, by section 189(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
-> Schedule 1 clause 8(4)(a): replaced, on 1 April 2015, by section 8(4) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+> Schedule 1 clause 8(4)﻿(a): replaced (with effect at 2 pm on 21 May 2015), on 27 May 2015, by section 7(1) of the KiwiSaver Budget Measures Act 2015 (2015 No 55).
 
 > Schedule 1 clause 8(5): amended, on 1 April 2015, by section 8(5) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 
 > Schedule 1 clause 8(5): amended (with effect on 1 July 2010), on 21 December 2010, by section 180(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
-> Schedule 1 clause 8(5)(ab): inserted (with effect on 1 July 2010), on 21 December 2010, by section 180(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+> Schedule 1 clause 8(5)﻿(ab): inserted (with effect on 1 July 2010), on 21 December 2010, by section 180(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
-> Schedule 1 clause 8(5)(ac): inserted, on 1 April 2015, by section 8(6) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+> Schedule 1 clause 8(5)﻿(ac): inserted, on 1 April 2015, by section 8(6) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 
 > Schedule 1 clause 8(6): replaced, on 1 April 2015, by section 8(7) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 
 > Schedule 1 clause 8(7): replaced, on 1 April 2015, by section 8(7) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+
+> Schedule 1 clause 8(7)﻿(a)﻿(ii): replaced (with effect at 2 pm on 21 May 2015), on 27 May 2015, by section 7(2) of the KiwiSaver Budget Measures Act 2015 (2015 No 55).
 
 > Schedule 1 clause 8(8): amended, on 1 April 2008, by section 102(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -348,7 +352,7 @@ If a member dies, the manager must,––
 
 > Schedule 1 clause 10(3): amended, on 1 December 2014, by section 108(14) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-> Schedule 1 clause 10(3)(b): amended, on 1 December 2014, by section 108(15) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+> Schedule 1 clause 10(3)﻿(b): amended, on 1 December 2014, by section 108(15) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 ## 11: Meaning of significant financial hardship
 
@@ -372,7 +376,7 @@ If a member dies, the manager must,––
 
 ## 12: Withdrawal in cases of serious illness
 
-- **(1)** In addition to a withdrawal on the grounds of serious illness under clause 11(1)(g), if the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme) is reasonably satisfied that a member is suffering from serious illness, the member may, on application to the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme) in accordance with clause 13, make a serious illness withdrawal in accordance with this clause.
+- **(1)** In addition to a withdrawal on the grounds of serious illness under clause 11(1)﻿(g), if the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme) is reasonably satisfied that a member is suffering from serious illness, the member may, on application to the manager (in the case of a restricted KiwiSaver scheme) or the supervisor (in the case of any other KiwiSaver scheme) in accordance with clause 13, make a serious illness withdrawal in accordance with this clause.
 
 - **(2)** The amount of that serious illness withdrawal may be up to the value of the member’s accumulation.
 
@@ -388,7 +392,7 @@ If a member dies, the manager must,––
 
 > Schedule 1 clause 12(2): amended, on 19 December 2007, by section 102(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Schedule 1 clause 12(3)(a): amended, on 19 December 2007, by section 102(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 12(3)﻿(a): amended, on 19 December 2007, by section 102(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 13: Application for withdrawal for significant financial hardship or serious illness
 
@@ -452,7 +456,7 @@ If a member dies, the manager must,––
 
 > Schedule 1 clause 14(3): amended, on 1 December 2014, by section 108(23) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-> Schedule 1 clause 14(3)(b): amended, on 1 December 2014, by section 108(24) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+> Schedule 1 clause 14(3)﻿(b): amended, on 1 December 2014, by section 108(24) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Schedule 1 clause 14(4): amended, on 1 December 2014, by section 108(25) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
@@ -470,7 +474,7 @@ If a member dies, the manager must,––
 
   - **(b)** proof to the satisfaction of the manager––
 
-    - **(i)** of the member's departure from New Zealand (*see*, for examples of proof: clause 14(3)(b)(i)); and
+    - **(i)** of the member's departure from New Zealand (*see*, for examples of proof: clause 14(3)﻿(b)﻿(i)); and
 
     - **(ii)** that the member has resided at an Australian address at some time following the member's departure from New Zealand.
 
@@ -486,7 +490,7 @@ If a member dies, the manager must,––
 
 > Schedule 1 clause 14B(4): amended, on 1 December 2014, by section 108(29) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
-> Schedule 1 clause 14B(4)(b): amended, on 1 December 2014, by section 108(30) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+> Schedule 1 clause 14B(4)﻿(b): amended, on 1 December 2014, by section 108(30) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 > Schedule 1 clause 14B(5): amended, on 1 December 2014, by section 108(31) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
@@ -500,13 +504,13 @@ If a member dies, the manager must,––
 
 - **(2)** The amount withdrawn under—
 
-  - **(a)** subclause (1)(a) may not exceed the lesser of—
+  - **(a)** subclause (1)﻿(a) may not exceed the lesser of—
 
     - **(i)** the member's liability for tax referred to in that paragraph:
 
     - **(ii)** the member's liability for terminal tax in the tax year to which the tax relates:
 
-  - **(b)** subclause (1)(b) may not exceed the member's repayment obligations referred to in that paragraph.
+  - **(b)** subclause (1)﻿(b) may not exceed the member's repayment obligations referred to in that paragraph.
 
 - **(3)** An amount withdrawn under subclause (1) may not exceed the value at the time of the withdrawal of the member's accumulation less the amount of the Crown contribution.
 
@@ -556,17 +560,17 @@ Despite rules 4 to 14C, the amount of the Crown contribution arising from a tax 
 
 > Schedule 1 clause 17: amended, on 27 February 2014, by section 140(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-> Schedule 1 clause 17: amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 1 clause 17: amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 1 clause 17(a): substituted (with effect on 1 July 2007), on 6 October 2009, by section 733(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 1 clause 17(a): amended, on 1 May 2011, by section 54(13) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 
-> Schedule 1 clause 17(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 1 clause 17(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 1 clause 17(b): amended, on 1 May 2011, by section 54(14) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 
-> Schedule 1 clause 17(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 1 clause 17(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 733(5)﻿(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ## History
 

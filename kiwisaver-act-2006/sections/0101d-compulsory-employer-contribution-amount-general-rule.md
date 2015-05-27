@@ -24,7 +24,7 @@
 
   - **(b)** employer’s superannuation contributions made to, or amounts credited from within, (collectively, the **contributions**) a retirement scheme (the **contributions scheme**), and—
 
-    - **(i)** the contributions scheme was registered before 17 May 2007, or the contributions scheme is one (a **succeeding scheme**) for which there is, due to all relevant members transferring to the succeeding scheme by virtue of section 9BAA of the Superannuation Schemes Act 1989 or section 119G of this Act or section 179(2)(b) of the Financial Markets Conduct Act 2013, a prior registered superannuation scheme (a **prior scheme**) and that prior scheme or another prior scheme for the contributions scheme were registered before 17 May 2007; and
+    - **(i)** the contributions scheme was registered before 17 May 2007, or the contributions scheme is one (a **succeeding scheme**) for which there is, due to all relevant members transferring to the succeeding scheme by virtue of section 9BAA of the Superannuation Schemes Act 1989 or section 119G of this Act or section 179(2)﻿(b) of the Financial Markets Conduct Act 2013, a prior registered superannuation scheme (a **prior scheme**) and that prior scheme or another prior scheme for the contributions scheme were registered before 17 May 2007; and
 
     - **(ii)** the employer provided access to eligible employees to the contributions scheme or a prior scheme for the contributions scheme before 17 May 2007; and
 
@@ -34,7 +34,7 @@
 
       - **(B)** covered by a collective agreement that is in force before 17 May 2007 and expires after 1 April 2008 under which the employer is required to make or credit the contributions to the contributions scheme or a prior scheme for the contributions scheme; or
 
-      - **(C)** one that has had contributions paid or credited to the contributions scheme or a prior scheme for the contributions scheme by a previous employer, and those contributions met the requirements described in paragraph (b)(i) to (iii); and
+      - **(C)** one that has had contributions paid or credited to the contributions scheme or a prior scheme for the contributions scheme by a previous employer, and those contributions met the requirements described in paragraph (b)﻿(i) to (iii); and
 
     - **(iv)** the contributions scheme provides that the contributions vest completely in the employee in a period starting on or after the employee first becomes a member of the contributions scheme and ending no more than 5 years later:
 
@@ -44,7 +44,7 @@
 
     - **(ii)** who is in a class of employees prescribed in regulations made under section 230A.
 
-- **(6)** **Hybrid schemes amount** is the amount given by subsection (7) for a retirement scheme, employer and employee described in subsection (5)(b)(i) to (iii)—
+- **(6)** **Hybrid schemes amount** is the amount given by subsection (7) for a retirement scheme, employer and employee described in subsection (5)﻿(b)﻿(i) to (iii)—
 
   - **(a)** which do not have an amount of other contributions for the period to which the payment of gross salary or wages relates; and
 
@@ -63,15 +63,15 @@
 ## History
 
 - Section 101D: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 101D(4)(b): replaced, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by section 234(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 101D(4)(c): replaced, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by section 234(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 101D(4)(d): repealed, on 1 April 2009, by section 48 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 101D(5)(b): amended, on 1 December 2014, by section 88(1)(a) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 101D(5)(b)(i): amended, on 1 December 2014, by section 88(1)(b) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 101D(5)(b)(i): amended, on 1 May 2011, by section 10 of the KiwiSaver Amendment Act 2011 (2011 No 8).
-- Section 101D(5)(b)(iii)(B): amended (with effect on 1 April 2008), on 6 October 2009, by section 726(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 101D(5)(b)(iii)(C): added (with effect on 1 April 2008), on 6 October 2009, by section 726(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 101D(5)(c)(i): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
+- Section 101D(4)﻿(b): replaced, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by section 234(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 101D(4)﻿(c): replaced, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by section 234(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 101D(4)﻿(d): repealed, on 1 April 2009, by section 48 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 101D(5)﻿(b): amended, on 1 December 2014, by section 88(1)﻿(a) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 101D(5)﻿(b)﻿(i): amended, on 1 December 2014, by section 88(1)﻿(b) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 101D(5)﻿(b)﻿(i): amended, on 1 May 2011, by section 10 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 101D(5)﻿(b)﻿(iii)﻿(B): amended (with effect on 1 April 2008), on 6 October 2009, by section 726(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 101D(5)﻿(b)﻿(iii)﻿(C): added (with effect on 1 April 2008), on 6 October 2009, by section 726(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 101D(5)﻿(c)﻿(i): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
 - Section 101D(6): amended, on 1 December 2014, by section 88(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 101D(8)(b): amended, on 1 December 2014, by section 88(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 101D(8)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 726(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 101D(8)﻿(b): amended, on 1 December 2014, by section 88(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 101D(8)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 726(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

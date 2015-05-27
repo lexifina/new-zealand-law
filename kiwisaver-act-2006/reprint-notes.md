@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+KiwiSaver Budget Measures Act 2015
+
+KiwiSaver (HomeStart) Amendment Act 2015
+
 Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40): sections 4–9
 
 KiwiSaver (Vulnerable Children) Amendment Act 2014
@@ -58,7 +62,7 @@ Employment Relations Amendment Act 2008 (2008 No 106): section 10
 
 Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 43–46, 48, 50
 
-Policing Act 2008 (2008 No 72): section 116(a)(vii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(vii)
 
 Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58): section 10
 

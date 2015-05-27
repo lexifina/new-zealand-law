@@ -8,7 +8,7 @@
 
 - **(1A)**
 
-- **(2)** Subsection (1)(b) does not apply if a person who may or must do something to or in relation to a provider has not been given notice of, and could not reasonably be expected to know about, the delegation.
+- **(2)** Subsection (1)﻿(b) does not apply if a person who may or must do something to or in relation to a provider has not been given notice of, and could not reasonably be expected to know about, the delegation.
 
 ## History
 

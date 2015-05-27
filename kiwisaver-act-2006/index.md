@@ -499,6 +499,7 @@
 - [Section 237: Protection from non-compliance: Taxation (Annual Rates and Budget Measures) Act 2011](sections/0237-protection-from-non-compliance-taxation-annual-rates-and-budget-measur.md) *(repealed)*
 - [Section 238: Protection from non-compliance: Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012](sections/0238-protection-from-non-compliance-taxation-annual-rates-returns-filing-an.md)
 - [Section 239: Protection from non-compliance: Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015](sections/0239-protection-from-non-compliance-taxation-kiwisaver-homestart-and-remedi.md)
+- [Section 240: Protection from non-compliance: KiwiSaver Budget Measures Act 2015](sections/0240-protection-from-non-compliance-kiwisaver-budget-measures-act-2015.md)
 
 ### Schedules
 

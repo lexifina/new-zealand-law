@@ -23,7 +23,7 @@
 ## History
 
 - Section 98(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 98(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 98(3)(c): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 98(3)(d): amended, on 1 April 2008, by section 61 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 98(3)(e): added, on 1 April 2008, by section 61 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 98(3)﻿(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 98(3)﻿(c): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 98(3)﻿(d): amended, on 1 April 2008, by section 61 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 98(3)﻿(e): added, on 1 April 2008, by section 61 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

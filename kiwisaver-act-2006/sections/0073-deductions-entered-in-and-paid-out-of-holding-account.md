@@ -14,9 +14,9 @@
 
 - **(5)** This section is subject to sections 70 and 71.
 
-- **(6)** The Commissioner is entitled, for the purpose of subsection (1)(a), to assume, in the absence of information to the contrary, that amounts entered on an employer monthly schedule have been deducted from salary or wages.
+- **(6)** The Commissioner is entitled, for the purpose of subsection (1)﻿(a), to assume, in the absence of information to the contrary, that amounts entered on an employer monthly schedule have been deducted from salary or wages.
 
 ## History
 
-- Section 73(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 73(1)﻿(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 73(3): amended (with effect on 1 July 2007), on 19 December 2007, by section 51 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

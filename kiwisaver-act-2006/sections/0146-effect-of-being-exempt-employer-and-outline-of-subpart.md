@@ -6,7 +6,7 @@
 
   - **(a)** does not prevent an employee of an exempt employer from opting in under subpart 1 of Part 2; and
 
-  - **(b)** does not prevent a person who is already a member of a KiwiSaver scheme from becoming liable for automatic deduction of contributions from the salary or wages paid in respect of employment with an exempt employer under section 15(1)(a)(ii) or 36(1)(a)(ii).
+  - **(b)** does not prevent a person who is already a member of a KiwiSaver scheme from becoming liable for automatic deduction of contributions from the salary or wages paid in respect of employment with an exempt employer under section 15(1)﻿(a)﻿(ii) or 36(1)﻿(a)﻿(ii).
 
 - **(3)** This subpart contains rules relating to exempt employers (as approved under section 30 before its repeal by the Financial Markets Conduct Act 2013) as follows:
 

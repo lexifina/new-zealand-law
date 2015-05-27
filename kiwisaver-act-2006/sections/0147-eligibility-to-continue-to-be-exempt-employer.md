@@ -12,11 +12,11 @@
 
   - **(c)** the trust deed of the scheme must provide for an amount equal to at least 4% of annual gross base salary or wages to be contributed to, or otherwise credited within, the scheme in respect of each person who becomes a permanent employee of that employer and a member of the scheme.
 
-- **(2)** However, subsection (1)(c) does not apply—
+- **(2)** However, subsection (1)﻿(c) does not apply—
 
   - **(a)** to the extent that an employee is, in accordance with the terms of the scheme, temporarily relieved from contributions at that rate (for example, in the event of financial hardship); or
 
-  - **(b)** if the scheme is a defined benefit scheme of a type that does not satisfy the 4% minimum amount rule in subsection (1)(c), and if the actuary of the scheme certifies, to the satisfaction of the FMA, that the value of each employee’s accrued benefits to be provided by the scheme is, as a matter of fact, increasing, during each membership period, by an amount at least equivalent to such minimum amount that would otherwise be required by this section and section 148.
+  - **(b)** if the scheme is a defined benefit scheme of a type that does not satisfy the 4% minimum amount rule in subsection (1)﻿(c), and if the actuary of the scheme certifies, to the satisfaction of the FMA, that the value of each employee’s accrued benefits to be provided by the scheme is, as a matter of fact, increasing, during each membership period, by an amount at least equivalent to such minimum amount that would otherwise be required by this section and section 148.
 
 - **(3)** In this section,—
 

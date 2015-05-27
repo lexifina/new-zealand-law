@@ -12,7 +12,7 @@
 
 - **(2)** The employer’s choice of KiwiSaver scheme is effective—
 
-  - **(a)** as from the date on which the notice in subsection (1)(b) is accepted by the Commissioner, or on any later date specified in the notice; and
+  - **(a)** as from the date on which the notice in subsection (1)﻿(b) is accepted by the Commissioner, or on any later date specified in the notice; and
 
   - **(b)** until the effective date of the earliest of any of the following notices:
 

@@ -6,7 +6,7 @@
 
     - **(i)** who has given notice under section 35(2) or 54(2) of the Financial Markets Conduct Act 2013; or
 
-    - **(ii)** to whom money would have had to have been repaid under section 80(1)(a) or 85(3)(a) of that Act, but for subsection (2) of this section; or
+    - **(ii)** to whom money would have had to have been repaid under section 80(1)﻿(a) or 85(3)﻿(a) of that Act, but for subsection (2) of this section; or
 
     - **(iii)** who has not confirmed that he or she still wants to acquire the financial products under section 80(2) or 85(4) of that Act; and
 

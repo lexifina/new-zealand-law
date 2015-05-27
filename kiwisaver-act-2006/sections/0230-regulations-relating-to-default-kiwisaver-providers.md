@@ -32,15 +32,15 @@
 
 - **(1A)** In this section, **default members** means members that were allocated to a scheme under sections 50 and 51 and are in a default investment product of a scheme.
 
-- **(2)** However, regulations made under subsection (1)(c)(iii) may not require a provider to report to any person or produce any papers, documents, or records, after the provider’s scheme no longer has any members who became members of the scheme under section 52.
+- **(2)** However, regulations made under subsection (1)﻿(c)﻿(iii) may not require a provider to report to any person or produce any papers, documents, or records, after the provider’s scheme no longer has any members who became members of the scheme under section 52.
 
 ## History
 
-- Section 230(1)(a): amended, on 1 December 2014, by section 101(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 230(1)(b)(iii): amended, on 1 December 2014, by section 101(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 230(1)(ba): inserted, on 14 September 2013, by section 101(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 230(1)(ba): amended, on 1 December 2014, by section 101(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 230(1)(c): amended, on 1 December 2014, by section 101(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 230(1)(c)(iii): amended, on 14 September 2013, by section 101(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 230(1)(d): amended, on 1 December 2014, by section 101(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 230(1)﻿(a): amended, on 1 December 2014, by section 101(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 230(1)﻿(b)﻿(iii): amended, on 1 December 2014, by section 101(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 230(1)﻿(ba): inserted, on 14 September 2013, by section 101(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 230(1)﻿(ba): amended, on 1 December 2014, by section 101(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 230(1)﻿(c): amended, on 1 December 2014, by section 101(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 230(1)﻿(c)﻿(iii): amended, on 14 September 2013, by section 101(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 230(1)﻿(d): amended, on 1 December 2014, by section 101(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 230(1A): inserted, on 14 September 2013, by section 101(7) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
