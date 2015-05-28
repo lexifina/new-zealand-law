@@ -18,7 +18,7 @@
 
 - **(2)** An emergency is,—
 
-  - **(a)** for the purposes of subsection (1)⁠(a), an emergency relating to—
+  - **(a)** for the purposes of subsection (1)﻿(a), an emergency relating to—
 
     - **(i)** a threat to New Zealand's interests under section 5 of the Defence Act 1990:
 
@@ -30,7 +30,7 @@
 
     - **(v)** equipment or facilities of high value:
 
-  - **(b)** for the purposes of subsection (1)⁠(b) to (g), a situation as described in paragraphs (a) and (b) of the definition of **emergency** in section 4 of the Civil Defence Emergency Management Act 2002.
+  - **(b)** for the purposes of subsection (1)﻿(b) to (g), a situation as described in paragraphs (a) and (b) of the definition of **emergency** in section 4 of the Civil Defence Emergency Management Act 2002.
 
 - **(3)** The Minister may exempt a person from a requirement in a rule, without conditions or on conditions that the Minister considers appropriate.
 

@@ -27,6 +27,6 @@
 ## History
 
 - Section 33(1): amended, on 18 September 2012, by section 28(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 33(2)⁠(b): amended, on 18 September 2012, by section 28(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 33(3)⁠(a): amended, on 18 September 2012, by section 28(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 33(3)⁠(b): amended, on 18 September 2012, by section 28(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 33(2)﻿(b): amended, on 18 September 2012, by section 28(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 33(3)﻿(a): amended, on 18 September 2012, by section 28(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 33(3)﻿(b): amended, on 18 September 2012, by section 28(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).

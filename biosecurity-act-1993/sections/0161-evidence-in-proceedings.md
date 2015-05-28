@@ -28,17 +28,17 @@
 
   - **(d)** a certificate purporting to be signed by a chief technical officer appointed under section 101(1) stating that the person specified in the certificate is—
 
-    - **(i)** an inspector or authorised person appointed under section 103(1)⁠(a); or
+    - **(i)** an inspector or authorised person appointed under section 103(1)﻿(a); or
 
-    - **(ii)** an authorised person appointed under section 103(1)⁠(b) in relation to the national pest management plan or national pathway management plan described in, or attached to, the certificate; or
+    - **(ii)** an authorised person appointed under section 103(1)﻿(b) in relation to the national pest management plan or national pathway management plan described in, or attached to, the certificate; or
 
     - **(iii)** a person accredited for a particular function under section 103(7):
 
   - **(e)** a certificate purporting to be signed by a chief technical officer appointed under section 101(2) stating that the person specified in the certificate is—
 
-    - **(i)** an inspector or authorised person appointed under section 103(2)⁠(a); or
+    - **(i)** an inspector or authorised person appointed under section 103(2)﻿(a); or
 
-    - **(ii)** an authorised person appointed under section 103(2)⁠(b) in relation to the national pest management plan or national pathway management plan described in, or attached to, the certificate; or
+    - **(ii)** an authorised person appointed under section 103(2)﻿(b) in relation to the national pest management plan or national pathway management plan described in, or attached to, the certificate; or
 
     - **(iii)** a person accredited for a particular function under section 103(7):
 
@@ -80,23 +80,23 @@
 
   - **(b)** the court has not, on the application of the defendant made not less than 7 days before the hearing, ordered, not less than 4 days before the hearing (or such lesser period as the court in the special circumstances of the case thinks fit), that the certificate should not be admissible as evidence in the proceedings.
 
-- **(5)** The court must not make an order under subsection (4)⁠(b) unless it is satisfied that there is a reasonable doubt as to the accuracy or validity of a certificate.
+- **(5)** The court must not make an order under subsection (4)﻿(b) unless it is satisfied that there is a reasonable doubt as to the accuracy or validity of a certificate.
 
 ## History
 
 - Section 161: replaced, on 26 November 1997, by section 105 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 161(2)⁠(a)⁠(i): amended, on 18 September 2012, by section 72(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 161(2)⁠(a)⁠(ii): amended, on 18 September 2012, by section 72(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 161(2)⁠(d)⁠(i): amended, on 26 March 2015, by section 8(1) of the Biosecurity Amendment Act 2015 (2015 No 8).
-- Section 161(2)⁠(d)⁠(ii): amended, on 26 March 2015, by section 8(1) of the Biosecurity Amendment Act 2015 (2015 No 8).
-- Section 161(2)⁠(d)⁠(ii): amended, on 26 March 2015, by section 8(2) of the Biosecurity Amendment Act 2015 (2015 No 8).
-- Section 161(2)⁠(d)⁠(ii): amended, on 18 September 2012, by section 72(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 161(2)⁠(d)⁠(iii): inserted, on 26 March 2015, by section 8(3) of the Biosecurity Amendment Act 2015 (2015 No 8).
-- Section 161(2)⁠(e)⁠(i): amended, on 26 March 2015, by section 8(1) of the Biosecurity Amendment Act 2015 (2015 No 8).
-- Section 161(2)⁠(e)⁠(ii): amended, on 26 March 2015, by section 8(1) of the Biosecurity Amendment Act 2015 (2015 No 8).
-- Section 161(2)⁠(e)⁠(ii): amended, on 26 March 2015, by section 8(4) of the Biosecurity Amendment Act 2015 (2015 No 8).
-- Section 161(2)⁠(e)⁠(ii): amended, on 18 September 2012, by section 72(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 161(2)⁠(e)⁠(iii): inserted, on 26 March 2015, by section 8(5) of the Biosecurity Amendment Act 2015 (2015 No 8).
-- Section 161(2)⁠(f): replaced, on 26 March 2015, by section 8(6) of the Biosecurity Amendment Act 2015 (2015 No 8).
-- Section 161(2)⁠(g): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 161(2)⁠(j): inserted, on 18 September 2012, by section 72(6) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 161(2)﻿(a)﻿(i): amended, on 18 September 2012, by section 72(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 161(2)﻿(a)﻿(ii): amended, on 18 September 2012, by section 72(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 161(2)﻿(d)﻿(i): amended, on 26 March 2015, by section 8(1) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 161(2)﻿(d)﻿(ii): amended, on 26 March 2015, by section 8(1) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 161(2)﻿(d)﻿(ii): amended, on 26 March 2015, by section 8(2) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 161(2)﻿(d)﻿(ii): amended, on 18 September 2012, by section 72(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 161(2)﻿(d)﻿(iii): inserted, on 26 March 2015, by section 8(3) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 161(2)﻿(e)﻿(i): amended, on 26 March 2015, by section 8(1) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 161(2)﻿(e)﻿(ii): amended, on 26 March 2015, by section 8(1) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 161(2)﻿(e)﻿(ii): amended, on 26 March 2015, by section 8(4) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 161(2)﻿(e)﻿(ii): amended, on 18 September 2012, by section 72(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 161(2)﻿(e)﻿(iii): inserted, on 26 March 2015, by section 8(5) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 161(2)﻿(f): replaced, on 26 March 2015, by section 8(6) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 161(2)﻿(g): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 161(2)﻿(j): inserted, on 18 September 2012, by section 72(6) of the Biosecurity Law Reform Act 2012 (2012 No 73).

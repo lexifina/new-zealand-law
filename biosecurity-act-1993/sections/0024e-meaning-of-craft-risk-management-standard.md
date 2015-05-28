@@ -49,4 +49,4 @@
 ## History
 
 - Section 24E: inserted, on 18 September 2012, by section 20 of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 24E(1)⁠(a): amended, on 26 March 2015, by section 4 of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 24E(1)﻿(a): amended, on 26 March 2015, by section 4 of the Biosecurity Amendment Act 2015 (2015 No 8).

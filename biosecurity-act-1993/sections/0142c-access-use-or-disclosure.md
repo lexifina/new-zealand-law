@@ -36,7 +36,7 @@
 
     - **(ii)** is not published in any form that could reasonably be expected to identify any person.
 
-- **(3)** The references to the Official Information Act 1982 (**OIA**) in subsection (2)⁠(c) and (d) mean that the OIA cannot be used to access information in the biosecurity database, whether or not the OIA can be used to access the same information from another source.
+- **(3)** The references to the Official Information Act 1982 (**OIA**) in subsection (2)﻿(c) and (d) mean that the OIA cannot be used to access information in the biosecurity database, whether or not the OIA can be used to access the same information from another source.
 
 - **(4)** For information in the biosecurity database that is not publicly available, the person to whom the information relates or the person's agent may give written permission for access to it and use and disclosure of it for a purpose specified in the permission.
 
@@ -70,7 +70,7 @@
 
 ### Meaning of publicly available
 
-- **(7)** In this section and section 142A(5)⁠(a), information that is **publicly available** means information that—
+- **(7)** In this section and section 142A(5)﻿(a), information that is **publicly available** means information that—
 
   - **(a)** comes directly or indirectly from a source that is, or was at the time of collection, available to the public; or
 
@@ -83,8 +83,8 @@
 - Section 142C(1): amended, on 26 March 2015, by section 7(2) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 142C(2) heading: replaced, on 26 March 2015, by section 7(3) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 142C(2): amended, on 26 March 2015, by section 7(4) of the Biosecurity Amendment Act 2015 (2015 No 8).
-- Section 142C(2)⁠(g): inserted, on 26 March 2015, by section 7(5) of the Biosecurity Amendment Act 2015 (2015 No 8).
-- Section 142C(2)⁠(h): inserted, on 26 March 2015, by section 7(5) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(2)﻿(g): inserted, on 26 March 2015, by section 7(5) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142C(2)﻿(h): inserted, on 26 March 2015, by section 7(5) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 142C(4): amended, on 26 March 2015, by section 7(4) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 142C(5): amended, on 26 March 2015, by section 7(4) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 142C(7) heading: inserted, on 26 March 2015, by section 7(6) of the Biosecurity Amendment Act 2015 (2015 No 8).

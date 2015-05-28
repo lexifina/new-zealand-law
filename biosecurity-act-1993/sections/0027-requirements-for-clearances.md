@@ -40,9 +40,9 @@
 
 - **(3)** The Director-General must ensure that the following information is available on an Internet site maintained by or on behalf of the Ministry:
 
-  - **(a)** the guidelines and directions referred to in subsection (1)⁠(b)⁠(iii) and (d)⁠(iii):
+  - **(a)** the guidelines and directions referred to in subsection (1)﻿(b)﻿(iii) and (d)﻿(iii):
 
-  - **(b)** the following details about decisions to give a clearance to goods under subsection (1)⁠(d):
+  - **(b)** the following details about decisions to give a clearance to goods under subsection (1)﻿(d):
 
     - **(i)** the goods given clearance; and
 

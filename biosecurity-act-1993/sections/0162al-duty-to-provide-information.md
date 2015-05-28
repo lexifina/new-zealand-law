@@ -1,6 +1,6 @@
 # Section 162AL: Duty to provide information
 
-Section 43(1)⁠(a) applies as if or the EEZ appeared after New Zealand.
+Section 43(1)﻿(a) applies as if or the EEZ appeared after New Zealand.
 
 ## History
 

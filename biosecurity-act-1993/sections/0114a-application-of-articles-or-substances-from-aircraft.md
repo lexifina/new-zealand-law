@@ -26,7 +26,7 @@
 
   - **(a)** the chief technical officer must notify the responsible Minister of that fact, and, unless the urgency of the situation makes it impracticable, obtain the approval of the Minister to a forgoing of the 2 weeks' notice requirement; and
 
-  - **(b)** the 2 weeks' notice requirement does not then apply, but the chief technical officer must give as much public notice of the matters specified in subsection (5)⁠(a) to (d) as is consistent with avoiding prejudice to the chances of eradicating or containing the organism; and
+  - **(b)** the 2 weeks' notice requirement does not then apply, but the chief technical officer must give as much public notice of the matters specified in subsection (5)﻿(a) to (d) as is consistent with avoiding prejudice to the chances of eradicating or containing the organism; and
 
   - **(c)** the public notice may be given by whatever means the chief technical officer considers effective and appropriate to inform the persons who may be affected (including by radio or television announcement).
 

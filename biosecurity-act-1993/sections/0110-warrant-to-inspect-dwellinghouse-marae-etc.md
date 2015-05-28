@@ -22,5 +22,5 @@
 - Section 110(1): replaced, on 1 October 2012, by section 203(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 110(1): amended, on 26 March 2015, by section 5(1) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 110(2): amended, on 1 October 2012, by section 203(3) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 110(3)⁠(a): amended, on 26 March 2015, by section 5(2) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 110(3)﻿(a): amended, on 26 March 2015, by section 5(2) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 110(4): inserted, on 1 October 2012, by section 203(4) of the Search and Surveillance Act 2012 (2012 No 24).

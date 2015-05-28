@@ -4,7 +4,7 @@
 
 - **(2)** Section 17 applies as if approved port and port or destination read approximate location.
 
-- **(3)** Section 17(2), (6)⁠(b)⁠(ii), (7), (9)⁠(c)⁠(ii), and (10) do not apply.
+- **(3)** Section 17(2), (6)﻿(b)﻿(ii), (7), (9)﻿(c)﻿(ii), and (10) do not apply.
 
 ## History
 

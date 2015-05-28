@@ -45,10 +45,10 @@
 - Section 111(1): amended, on 1 October 2012, by section 203(5) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 111(1): amended, on 26 November 1997, by section 75(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 111(2): amended, on 26 November 1997, by section 75(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 111(3)⁠(a): amended, on 1 October 2008, pursuant to section 116(a)⁠(ii) of the Policing Act 2008 (2008 No 72).
-- Section 111(3)⁠(b): amended, on 1 October 2008, pursuant to section 116(a)⁠(ii) of the Policing Act 2008 (2008 No 72).
-- Section 111(3)⁠(b): amended, on 26 November 1997, by section 75(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 111(3)⁠(c): amended, on 1 October 2008, pursuant to section 116(a)⁠(ii) of the Policing Act 2008 (2008 No 72).
-- Section 111(3)⁠(d): amended, on 1 October 2008, pursuant to section 116(a)⁠(ii) of the Policing Act 2008 (2008 No 72).
-- Section 111(3)⁠(d): amended, on 26 November 1997, by section 75(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 111(3)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 111(3)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 111(3)﻿(b): amended, on 26 November 1997, by section 75(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 111(3)﻿(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 111(3)﻿(d): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 111(3)﻿(d): amended, on 26 November 1997, by section 75(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 111(6): inserted, on 1 October 2012, by section 203(6) of the Search and Surveillance Act 2012 (2012 No 24).

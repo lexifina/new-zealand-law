@@ -27,9 +27,9 @@
 ## History
 
 - Section 144(1): amended, on 26 November 1997, by section 97(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 144(1)⁠(a)⁠(iv): amended, on 18 September 2012, by section 61(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 144(1)⁠(b): amended, on 18 September 2012, by section 61(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 144(1)⁠(b): amended, on 18 September 2012, by section 61(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 144(1)⁠(b): amended, on 26 November 1997, by section 97(2)⁠(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 144(1)⁠(b): amended, on 26 November 1997, by section 97(2)⁠(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 144(1)﻿(a)﻿(iv): amended, on 18 September 2012, by section 61(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 144(1)﻿(b): amended, on 18 September 2012, by section 61(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 144(1)﻿(b): amended, on 18 September 2012, by section 61(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 144(1)﻿(b): amended, on 26 November 1997, by section 97(2)﻿(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 144(1)﻿(b): amended, on 26 November 1997, by section 97(2)﻿(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 144(6): amended, on 18 September 2012, by section 61(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).

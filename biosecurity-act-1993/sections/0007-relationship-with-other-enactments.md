@@ -34,8 +34,8 @@
 - Section 7(2): amended, on 28 July 2014, by section 138 of the Te Urewera Act 2014 (2014 No 51).
 - Section 7(2): amended, on 28 June 2013, by section 169(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 7(2): amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
-- Section 7(2)⁠(a): amended, on 28 June 2013, by section 169(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
-- Section 7(2)⁠(a): amended, on 8 July 2003, by section 4(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 7(2)﻿(a): amended, on 28 June 2013, by section 169(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 7(2)﻿(a): amended, on 8 July 2003, by section 4(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 7(5): amended, on 28 November 2013, by section 41(2) of the Game Animal Council Act 2013 (2013 No 98).
 - Section 7(5): amended, on 8 July 2003, by section 4(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 7(6): inserted, on 8 July 2003, by section 4(3) of the Biosecurity Amendment Act 2003 (2003 No 38).

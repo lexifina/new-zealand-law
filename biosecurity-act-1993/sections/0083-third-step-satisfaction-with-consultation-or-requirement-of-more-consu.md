@@ -8,7 +8,7 @@
 
   - **(c)** that, if consultation with tangata whenua or other persons is appropriate, sufficient consultation has occurred.
 
-- **(2)** In considering whether the Minister is satisfied as required by subsection (1)⁠(c), the Minister must have regard to the following:
+- **(2)** In considering whether the Minister is satisfied as required by subsection (1)﻿(c), the Minister must have regard to the following:
 
   - **(a)** the scale of the impacts on persons who are likely to be affected by the plan; and
 

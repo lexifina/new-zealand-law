@@ -400,6 +400,8 @@
 - [Section 138: Orders to be confirmed](sections/0138-orders-to-be-confirmed.md)
 - [Section 139: Restrictions on levies](sections/0139-restrictions-on-levies.md)
 - [Section 140: Contents of levy order](sections/0140-contents-of-levy-order.md)
+- [Section 140AA: Levies for recovering border processing costs](sections/0140aa-levies-for-recovering-border-processing-costs.md)
+- [Section 140AB: Contents of border processing levy order](sections/0140ab-contents-of-border-processing-levy-order.md)
 - [Section 140A: Trust accounts for levy money payable to Director-General](sections/0140a-trust-accounts-for-levy-money-payable-to-director-general.md)
 - [Section 141: Effect of levy order](sections/0141-effect-of-levy-order.md)
 - [Section 141A: Orders to provide for records to be kept for Director-General's levy](sections/0141a-orders-to-provide-for-records-to-be-kept-for-director-general-s-levy.md)

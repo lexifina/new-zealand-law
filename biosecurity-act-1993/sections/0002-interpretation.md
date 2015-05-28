@@ -62,7 +62,7 @@
 
   **consultation** includes actions taken before the enactment of this Act in anticipation of its enactment; and **consult** has a corresponding meaning
 
-  **containment condition that is still operative**, at any time, means a condition of a kind authorised by section 13(2)⁠(ab)⁠(i) of the Animals Act 1967—
+  **containment condition that is still operative**, at any time, means a condition of a kind authorised by section 13(2)﻿(ab)﻿(i) of the Animals Act 1967—
 
   - **(a)** in the case of a condition requiring an organism to be held indefinitely, where the condition has not before that time been revoked; and
 
@@ -328,7 +328,7 @@
 
   **responsible Minister** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-  **restricted organism** means any organism for which a containment approval has been granted in accordance with the Hazardous Substances and New Organisms Act 1996 (including any approval deemed to have been granted under sections 254(1), 254(3), 254(8)⁠(a), 255(1), 255(2), 256, 258(1), and 258(3))
+  **restricted organism** means any organism for which a containment approval has been granted in accordance with the Hazardous Substances and New Organisms Act 1996 (including any approval deemed to have been granted under sections 254(1), 254(3), 254(8)﻿(a), 255(1), 255(2), 256, 258(1), and 258(3))
 
   **restricted place** means any place that an inspector or an authorised person has declared to be a restricted place under section 130
 
@@ -481,10 +481,10 @@
 - Section 2(1) *natural resources*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) *new organism*: inserted, on 29 July 1998, by section 128(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) *New Zealand territory*: amended, on 18 September 2012, by section 4(9) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 2(1) *New Zealand territory*: amended, on 26 November 1997, by section 2(3)⁠(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *New Zealand territory*: amended, on 26 November 1997, by section 2(3)﻿(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) *official*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *organic material*: replaced, on 18 September 2012, by section 4(10) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 2(1) *organism* paragraph (f): inserted, on 26 November 1997, by section 2(3)⁠(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *organism* paragraph (f): inserted, on 26 November 1997, by section 2(3)﻿(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) *pathway*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *pathway management plan*: inserted, on 18 September 2012, by section 4(16) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) *pest*: amended, on 18 September 2012, by section 4(11) of the Biosecurity Law Reform Act 2012 (2012 No 73).

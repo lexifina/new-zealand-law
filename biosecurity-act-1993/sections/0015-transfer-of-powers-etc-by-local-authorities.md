@@ -49,7 +49,7 @@
 ## History
 
 - Section 15(1): amended, on 26 November 1997, by section 9(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 15(1)⁠(a): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 15(1)⁠(b): amended, on 18 September 2012, by section 16(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 15(1)⁠(c): amended, on 18 September 2012, by section 16(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 15(2)⁠(a): amended, on 18 September 2012, by section 16(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 15(1)﻿(a): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 15(1)﻿(b): amended, on 18 September 2012, by section 16(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 15(1)﻿(c): amended, on 18 September 2012, by section 16(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 15(2)﻿(a): amended, on 18 September 2012, by section 16(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).

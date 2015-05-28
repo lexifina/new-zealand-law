@@ -39,4 +39,4 @@
 ## History
 
 - Section 142A: inserted, on 18 September 2012, by section 59 of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 142A(5)⁠(a): amended, on 26 March 2015, by section 6 of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 142A(5)﻿(a): amended, on 26 March 2015, by section 6 of the Biosecurity Amendment Act 2015 (2015 No 8).

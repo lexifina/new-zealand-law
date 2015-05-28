@@ -57,7 +57,7 @@
 ## History
 
 - Section 164A: inserted, on 26 November 1997, by section 107 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 164A(1)⁠(a)⁠(iv): amended, on 18 September 2012, by section 76(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 164A(1)⁠(b)⁠(vi): amended, on 18 September 2012, by section 76(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 164A(1)⁠(c)⁠(vi): amended, on 18 September 2012, by section 76(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 164A(1)⁠(d)⁠(iv): amended, on 18 September 2012, by section 76(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 164A(1)﻿(a)﻿(iv): amended, on 18 September 2012, by section 76(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 164A(1)﻿(b)﻿(vi): amended, on 18 September 2012, by section 76(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 164A(1)﻿(c)﻿(vi): amended, on 18 September 2012, by section 76(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 164A(1)﻿(d)﻿(iv): amended, on 18 September 2012, by section 76(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).

@@ -2,7 +2,7 @@
 
 - **(1)** A management agency must—
 
-  - **(a)** prepare an operational plan within 3 months after the commencement date specified under section 64(3)⁠(m), 73(3)⁠(m), 84(3)⁠(m), or 93(3)⁠(l); and
+  - **(a)** prepare an operational plan within 3 months after the commencement date specified under section 64(3)﻿(m), 73(3)﻿(m), 84(3)﻿(m), or 93(3)﻿(l); and
 
   - **(b)** review the operational plan annually; and
 
@@ -28,7 +28,7 @@
 
 - **(5)** A notice under subsection (4)—
 
-  - **(a)** must be given before, or within 20 working days after, the Minister or council receives a copy of the operational plan or an amended version under subsection (1)⁠(e); and
+  - **(a)** must be given before, or within 20 working days after, the Minister or council receives a copy of the operational plan or an amended version under subsection (1)﻿(e); and
 
   - **(b)** has the effect that the whole operational plan, or the part of it, is of no effect; and
 

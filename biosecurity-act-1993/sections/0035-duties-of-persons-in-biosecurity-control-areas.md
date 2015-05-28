@@ -10,7 +10,7 @@
 
   - **(d)** any other matter on which the inspector requires information.
 
-- **(2)** The purpose for which the inspector may ask for information under subsection (1)⁠(d) is to exercise a power or carry out a function or duty under this Part.
+- **(2)** The purpose for which the inspector may ask for information under subsection (1)﻿(d) is to exercise a power or carry out a function or duty under this Part.
 
 - **(3)** A person in a biosecurity control area must, if asked to do so by an inspector, provide the inspector with the person's passport or any evidence of identity that the person has that is not a passport.
 

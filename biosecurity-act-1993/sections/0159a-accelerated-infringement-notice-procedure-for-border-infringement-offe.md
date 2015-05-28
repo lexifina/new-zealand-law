@@ -49,7 +49,7 @@
 
 - **(7)** If an infringement notice has been issued and served under this section, the Summary Proceedings Act 1957 applies as if that notice were a reminder notice served under section 21(2) of that Act, and the provisions of that Act apply, with all necessary modifications, to the alleged offence as if—
 
-  - **(a)** the reference in section 21(1)⁠(b) to providing particulars of a reminder notice under that section were a reference to providing particulars of the infringement notice under subsection (6) of this section; and
+  - **(a)** the reference in section 21(1)﻿(b) to providing particulars of a reminder notice under that section were a reference to providing particulars of the infringement notice under subsection (6) of this section; and
 
   - **(b)** subsection (6) were in the place of section 21(3); and
 
@@ -57,7 +57,7 @@
 
   - **(d)** every reference in section 21(4), (4A), and (4B) to particulars of a reminder notice were a reference to the particulars of an infringement notice and every reference to the contents of a reminder notice were a reference to the contents of an infringement notice; and
 
-  - **(e)** the reference in section 21(4)⁠(a) to parts of the reminder notice were a reference to parts of the infringement notice; and
+  - **(e)** the reference in section 21(4)﻿(a) to parts of the reminder notice were a reference to parts of the infringement notice; and
 
   - **(f)** the reference in section 21(4C) to particulars of a reminder notice were a reference to particulars of an infringement notice; and
 
@@ -65,7 +65,7 @@
 
   - **(h)** the reference in section 21(5) to the verification of particulars of a reminder notice provided under section 21(3) were a reference to the verification of particulars of an infringement notice provided under subsection (6) of this section; and
 
-  - **(i)** the reference in section 21(6)⁠(b) and in section 21(10)⁠(a) to a period of 28 days after the service of a reminder notice were a reference to the period of 14 days after the service of the infringement notice; and
+  - **(i)** the reference in section 21(6)﻿(b) and in section 21(10)﻿(a) to a period of 28 days after the service of a reminder notice were a reference to the period of 14 days after the service of the infringement notice; and
 
   - **(j)** each reference in section 21A and section 78B to a reminder notice were a reference to an infringement notice and each reference in section 21A and section 78B to the reminder notice were a reference to the infringement notice; and
 
@@ -83,7 +83,7 @@
 - Section 159A(1A): inserted, on 18 September 2012, by section 70 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 159A(1A): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 159A(1B): inserted, on 18 September 2012, by section 70 of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 159A(4)⁠(b): replaced, on 22 April 2010, by section 7(3) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 159A(4)﻿(b): replaced, on 22 April 2010, by section 7(3) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 159A(6): replaced, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 159A(7): replaced, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 159A(8): repealed, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

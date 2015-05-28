@@ -58,7 +58,7 @@
 
 ### Penalty: section 157(4)
 
-- **(8)** A person commits an offence against this Act who fails to comply with section 134(1)⁠(b) or (1A).
+- **(8)** A person commits an offence against this Act who fails to comply with section 134(1)﻿(b) or (1A).
 
 - **(9)** A person commits an offence against this Act who fails to comply with a reasonable requirement made of him or her in accordance with and for the purposes of this Act by—
 
@@ -80,7 +80,7 @@
 
   - **(a)** any of sections 17, 17A, 34, 36, 51(3), 121(2), 121A(3), 132(9), and 141D(5):
 
-  - **(b)** a requirement imposed under section 100Q(2)⁠(a) or 100ZG(2)⁠(a) by an auditor acting under an authorisation:
+  - **(b)** a requirement imposed under section 100Q(2)﻿(a) or 100ZG(2)﻿(a) by an auditor acting under an authorisation:
 
   - **(c)** regulations made under section 165(1) or (2).
 
@@ -88,13 +88,13 @@
 
 - **(14)** A person commits an offence against this Act who—
 
-  - **(a)** fails to make the declaration required by section 24J(b) or 24K(8)⁠(b), if an inspector requires the person to make the declaration:
+  - **(a)** fails to make the declaration required by section 24J(b) or 24K(8)﻿(b), if an inspector requires the person to make the declaration:
 
   - **(b)** makes a false declaration under section 24J or 24K, if an inspector requires the person to make the declaration.
 
-- **(15)** A person commits an offence against this Act who fails to keep statements, accounts, or records of leviable activity carried on by the person sufficient to satisfy the requirements of an order made under any of sections 100L, 100ZB, and 137.
+- **(15)** A person commits an offence against this Act who fails to keep statements, accounts, or records of leviable activity carried on by the person sufficient to satisfy the requirements of an order made under any of sections 100L, 100ZB, 137, and 140AA.
 
-- **(16)** A person commits an offence against this Act who fails to maintain statements, accounts, or records of leviable activity carried on by the person to a sufficient standard to satisfy the requirements of an order made under any of sections 100L, 100ZB, and 137.
+- **(16)** A person commits an offence against this Act who fails to maintain statements, accounts, or records of leviable activity carried on by the person to a sufficient standard to satisfy the requirements of an order made under any of sections 100L, 100ZB, 137, and 140AA.
 
 - **(17)** A person commits an offence against this Act in the following circumstances:
 
@@ -135,4 +135,6 @@
 ## History
 
 - Section 154N: inserted, on 18 September 2012, by section 66 of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 154N(12)⁠(a): amended, on 24 June 2014, by section 11 of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 154N(12)﻿(a): amended, on 24 June 2014, by section 11 of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 154N(15): amended, on 28 May 2015, by section 10 of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).
+- Section 154N(16): amended, on 28 May 2015, by section 10 of the Biosecurity Amendment Act (No 2) 2015 (2015 No 56).

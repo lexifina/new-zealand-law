@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 43(1)⁠(a): amended, on 1 January 2005, by section 3(1) of the Biosecurity Amendment Act 2004 (2004 No 106).
-- Section 43(1)⁠(a): amended, on 26 November 1997, by section 22 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 43(2)⁠(b): amended, on 1 January 2005, by section 3(2) of the Biosecurity Amendment Act 2004 (2004 No 106).
+- Section 43(1)﻿(a): amended, on 1 January 2005, by section 3(1) of the Biosecurity Amendment Act 2004 (2004 No 106).
+- Section 43(1)﻿(a): amended, on 26 November 1997, by section 22 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 43(2)﻿(b): amended, on 1 January 2005, by section 3(2) of the Biosecurity Amendment Act 2004 (2004 No 106).

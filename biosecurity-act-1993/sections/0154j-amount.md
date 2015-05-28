@@ -34,19 +34,19 @@
 
   - **(c)** subsection (7) states the limit that applies if the court is not satisfied that the contravention occurred in the course of producing a commercial gain.
 
-- **(5)** For the purposes of subsection (4)⁠(a), the limit is the greater of—
+- **(5)** For the purposes of subsection (4)﻿(a), the limit is the greater of—
 
   - **(a)** $10,000,000; and
 
   - **(b)** 3 times the value of the commercial gain resulting from the contravention.
 
-- **(6)** For the purposes of subsection (4)⁠(b), the limit is the greater of—
+- **(6)** For the purposes of subsection (4)﻿(b), the limit is the greater of—
 
   - **(a)** $10,000,000; and
 
   - **(b)** 10% of the turnover of the body corporate and all of its interconnected bodies corporate (if any) (**interconnected** and **turnover** having the meanings they have in the Commerce Act 1986).
 
-- **(7)** For the purposes of subsection (4)⁠(c), the limit is $10,000,000.
+- **(7)** For the purposes of subsection (4)﻿(c), the limit is $10,000,000.
 
 ## History
 

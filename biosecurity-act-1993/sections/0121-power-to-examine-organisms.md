@@ -70,7 +70,7 @@
 - Section 121(1A): inserted, on 18 September 2012, by section 49(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 121(1B): inserted, on 18 September 2012, by section 49(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 121(2): amended, on 18 September 2012, by section 49(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 121(4)⁠(a): replaced, on 18 September 2012, by section 49(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 121(4)⁠(b)⁠(i): amended, on 18 September 2012, by section 49(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 121(4)⁠(b)⁠(ii): amended, on 8 July 2003, by section 19(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 121(4)﻿(a): replaced, on 18 September 2012, by section 49(3) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 121(4)﻿(b)﻿(i): amended, on 18 September 2012, by section 49(4) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 121(4)﻿(b)﻿(ii): amended, on 8 July 2003, by section 19(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 121(5): inserted, on 8 July 2003, by section 19(3) of the Biosecurity Amendment Act 2003 (2003 No 38).

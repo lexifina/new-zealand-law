@@ -2,7 +2,7 @@
 
 ### Penalty: section 157(1)
 
-- **(1)** A person commits an offence against this Act who fails to comply with any of sections 46, 52, 53, and 134(1)⁠(a).
+- **(1)** A person commits an offence against this Act who fails to comply with any of sections 46, 52, 53, and 134(1)﻿(a).
 
 - **(2)** A person commits an offence against this Act who threatens, assaults, or intentionally obstructs or hinders an official exercising a power or carrying out a function or duty under a law.
 

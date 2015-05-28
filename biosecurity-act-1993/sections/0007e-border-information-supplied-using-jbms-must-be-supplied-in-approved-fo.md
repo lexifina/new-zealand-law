@@ -20,7 +20,7 @@
 
   - **(a)** must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
 
-  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)⁠(j) of the Customs and Excise Act 1996.
+  - **(b)** may be set out, for the information of registered JBMS users, in Customs rules under section 288(1)﻿(j) of the Customs and Excise Act 1996.
 
 ## History
 

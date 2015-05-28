@@ -14,7 +14,7 @@
 
   - **(f)** extend under subsection (3) of section 152 a provisional control programme.
 
-- **(2)** A Minister must not delegate to any person the exercise of the powers specified in subsection (1)⁠(b), (d), (e), and (f).
+- **(2)** A Minister must not delegate to any person the exercise of the powers specified in subsection (1)﻿(b), (d), (e), and (f).
 
 ## History
 

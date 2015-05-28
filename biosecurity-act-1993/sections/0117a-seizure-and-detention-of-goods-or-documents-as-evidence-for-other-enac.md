@@ -28,9 +28,9 @@
 
 - **(3)** The inspector must, as soon as practicable, deliver the goods or documents into the custody of 1 of the following persons:
 
-  - **(a)** if the inspector believes that any of subsection (2)⁠(a) to (c) applies to the goods or documents, a constable:
+  - **(a)** if the inspector believes that any of subsection (2)﻿(a) to (c) applies to the goods or documents, a constable:
 
-  - **(b)** if the inspector believes that any of subsection (2)⁠(d) to (i) applies to the goods or documents, an appropriately authorised officer who—
+  - **(b)** if the inspector believes that any of subsection (2)﻿(d) to (i) applies to the goods or documents, an appropriately authorised officer who—
 
     - **(i)** holds office under the Act specified in the paragraph; or
 

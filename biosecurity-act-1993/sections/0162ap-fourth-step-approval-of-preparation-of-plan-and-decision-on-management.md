@@ -1,6 +1,6 @@
 # Section 162AP: Fourth step: approval of preparation of plan and decision on management agency
 
-Section 64(6)⁠(c) applies as if or the EEZ appeared after New Zealand in all places.
+Section 64(6)﻿(c) applies as if or the EEZ appeared after New Zealand in all places.
 
 ## History
 

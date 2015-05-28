@@ -24,7 +24,7 @@
 
   - **(c)** the earlier giving of the report is necessary to avoid or mitigate the risk.
 
-- **(4)** This section does not limit, and is not limited by, section 17(11)⁠(b)⁠(iii).
+- **(4)** This section does not limit, and is not limited by, section 17(11)﻿(b)﻿(iii).
 
 ### Persons who carry out duty to give report
 
@@ -58,7 +58,7 @@
 
 ### Cargo aggregator defined
 
-- **(11)** **Cargo aggregator**, in subsection (5)⁠(b), means a person who, for reward, aggregates cargo (being cargo to be carried for different people) for carriage together on a craft—
+- **(11)** **Cargo aggregator**, in subsection (5)﻿(b), means a person who, for reward, aggregates cargo (being cargo to be carried for different people) for carriage together on a craft—
 
   - **(a)** in bulk cargo containers, or otherwise; and
 

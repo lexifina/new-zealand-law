@@ -8,9 +8,9 @@
 
   - **(b)** a resolution of the House of Representatives.
 
-- **(3)** If a declaration is extended under subsection (2)⁠(a), subsection (1) applies to it.
+- **(3)** If a declaration is extended under subsection (2)﻿(a), subsection (1) applies to it.
 
-- **(4)** If a declaration is extended under subsection (2)⁠(b), it is extended for the period stated in the resolution.
+- **(4)** If a declaration is extended under subsection (2)﻿(b), it is extended for the period stated in the resolution.
 
 - **(5)** Before a declaration ceases to have effect, it may be revoked by—
 
@@ -20,7 +20,7 @@
 
 - **(6)** A resolution revoking a declaration has effect from the time of the resolution or a later time specified in the resolution.
 
-- **(7)** An extension under subsection (2)⁠(b) or a revocation under subsection (5)⁠(b) must be published as provided in section 47 of the Legislation Act 2012.
+- **(7)** An extension under subsection (2)﻿(b) or a revocation under subsection (5)﻿(b) must be published as provided in section 47 of the Legislation Act 2012.
 
 ## History
 

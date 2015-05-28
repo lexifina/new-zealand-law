@@ -29,11 +29,11 @@
 ## History
 
 - Section 13: replaced, on 26 November 1997, by section 8 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 13(1)⁠(a): replaced, on 18 September 2012, by section 14(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 13(1)⁠(b): replaced, on 18 September 2012, by section 14(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 13(1)⁠(c): replaced, on 18 September 2012, by section 14(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 13(1)⁠(d): replaced, on 18 September 2012, by section 14(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 13(1)⁠(e): replaced, on 18 September 2012, by section 14(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 13(1)⁠(f): replaced, on 18 September 2012, by section 14(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 13(1)⁠(fa): inserted, on 18 September 2012, by section 14(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 13(1)﻿(a): replaced, on 18 September 2012, by section 14(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 13(1)﻿(b): replaced, on 18 September 2012, by section 14(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 13(1)﻿(c): replaced, on 18 September 2012, by section 14(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 13(1)﻿(d): replaced, on 18 September 2012, by section 14(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 13(1)﻿(e): replaced, on 18 September 2012, by section 14(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 13(1)﻿(f): replaced, on 18 September 2012, by section 14(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 13(1)﻿(fa): inserted, on 18 September 2012, by section 14(1) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 13(2): replaced, on 18 September 2012, by section 14(2) of the Biosecurity Law Reform Act 2012 (2012 No 73).
