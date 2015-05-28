@@ -2,7 +2,7 @@
 
 - **(1)** HNZ—
 
-  - **(a)** may not delegate a power under section 78(1)⁠(b), (2), or (3), except to the Corporation, the agency, the chief executive of the agency, or to an employee of HNZ or the Corporation; and
+  - **(a)** may not delegate a power under section 78(1)﻿(b), (2), or (3), except to the Corporation, the agency, the chief executive of the agency, or to an employee of HNZ or the Corporation; and
 
   - **(b)** may not delegate any other power under this Part except to—
 
@@ -20,7 +20,7 @@
 
 - **(4)** The agency or the chief executive of the agency to whom a power has been delegated by HNZ in accordance with subsection (1), may with the consent of HNZ, subdelegate that power to an employee of the agency.
 
-- **(5)** If HNZ delegates a power under this Part (not being a power referred to in subsection (1)⁠(a)) to a body corporate engaged by HNZ or the Corporation under a contract for services,—
+- **(5)** If HNZ delegates a power under this Part (not being a power referred to in subsection (1)﻿(a)) to a body corporate engaged by HNZ or the Corporation under a contract for services,—
 
   - **(a)** the body corporate cannot subdelegate the power except to a person who is an employee of the body corporate; and
 

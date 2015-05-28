@@ -16,11 +16,11 @@
 
   - **(a)** any person whose circumstances it may investigate—
 
-    - **(i)** fails or refuses to answer (or, in HNZ's opinion, fails or refuses to answer fully) any question asked under subsection (1)⁠(a); or
+    - **(i)** fails or refuses to answer (or, in HNZ's opinion, fails or refuses to answer fully) any question asked under subsection (1)﻿(a); or
 
-    - **(ii)** fails or refuses to verify any information by statutory declaration when asked to do so under subsection (1)⁠(b); or
+    - **(ii)** fails or refuses to verify any information by statutory declaration when asked to do so under subsection (1)﻿(b); or
 
-  - **(b)** it believes on reasonable grounds that any person whose circumstances it may investigate under section 77 has deliberately given a false or misleading answer to any question asked under subsection (1)⁠(a).
+  - **(b)** it believes on reasonable grounds that any person whose circumstances it may investigate under section 77 has deliberately given a false or misleading answer to any question asked under subsection (1)﻿(a).
 
 - **(3)** The actions are to—
 

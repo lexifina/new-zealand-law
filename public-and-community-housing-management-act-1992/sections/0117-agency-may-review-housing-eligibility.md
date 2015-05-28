@@ -6,9 +6,9 @@
 
   - **(b)** subject to and in accordance with any directions given under section 102(3), at any time, on its own motion or on the application of a social housing provider, review the continued eligibility of a tenant for social housing.
 
-- **(2)** The agency must conduct a review under subsection (1)⁠(a) in accordance with directions given under section 102(2).
+- **(2)** The agency must conduct a review under subsection (1)﻿(a) in accordance with directions given under section 102(2).
 
-- **(3)** The agency must conduct a review under subsection (1)⁠(b) in accordance with directions (if any) given under section 102(2)⁠(b).
+- **(3)** The agency must conduct a review under subsection (1)﻿(b) in accordance with directions (if any) given under section 102(2)﻿(b).
 
 - **(4)** Nothing in this section limits or affects any power of the agency to conduct a review under any other enactment.
 

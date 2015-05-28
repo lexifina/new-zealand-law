@@ -18,7 +18,7 @@
 
 - **(4)** The effect of registration is that the community housing provider is, depending on the class or classes of registration it has obtained, eligible to receive any 1 or more of the following, on terms and conditions set by the joint Ministers:
 
-  - **(a)** income-related rent subsidies from the Crown:
+  - **(a)** funding by way of payments under reimbursement agreements and tailored agreements:
 
   - **(b)** Crown grants:
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 166: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 166(4)﻿(a): replaced, on 28 May 2015, by section 11 of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).

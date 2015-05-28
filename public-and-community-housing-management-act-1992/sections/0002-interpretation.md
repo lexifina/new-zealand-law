@@ -154,6 +154,8 @@
 
   **registered community housing provider** means a community housing provider that is registered by the authority under Part 10 as a community housing provider
 
+  **reimbursement agreement** means an agreement referred to in section 85(1) or an agreement under section 98(1)
+
   **rent period**, in relation to any social housing, means a period in respect of which the tenant is required by the tenancy agreement to pay rent for the housing
 
   **rights** includes powers, privileges, interests, licences, approvals, consents, benefits, and equities of any kind, whether actual, contingent, or prospective
@@ -181,6 +183,8 @@
   **statement of corporate intent** means the current statement of corporate intent for the company prepared pursuant to section 15
 
   **study grant** means a basic grant or independent circumstances grant under regulations under section 303 of the Education Act 1989 (or an allowance, award, bursary, grant, or scholarship that the agency considers to have been established under that section in place of a basic grant or independent circumstances grant)
+
+  **tailored agreement** means an agreement under section 137A
 
   **tenant**,—
 
@@ -227,6 +231,7 @@
 - Section 2(1) ***partner***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***prospective tenant***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***registered community housing provider***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 2(1) *reimbursement agreement*: inserted, on 28 May 2015, by section 4 of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 - Section 2(1) ***rent period***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) *responsible Minister*: repealed, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2(1) *rules*: repealed, on 28 November 2013, by section 4(2) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
@@ -236,5 +241,6 @@
 - Section 2(1) ***standard tax***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) ***study grant***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) *subsidiary*: repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) *tailored agreement*: inserted, on 28 May 2015, by section 4 of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 - Section 2(1) ***tenant***: inserted, on 14 April 2014, by section 19(1) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(4): inserted, on 28 November 2013, by section 4(3) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).

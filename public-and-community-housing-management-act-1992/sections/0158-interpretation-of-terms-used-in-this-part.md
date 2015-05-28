@@ -6,9 +6,9 @@ In this Part, unless the context otherwise requires,—
 
 **prescribed** means prescribed in regulations made under section 190
 
-**prescribed eligibility criteria** means the eligibility criteria prescribed under section 190(1)⁠(d) that a community housing provider must meet to be registered or obtain registration of a specified class
+**prescribed eligibility criteria** means the eligibility criteria prescribed under section 190(1)﻿(d) that a community housing provider must meet to be registered or obtain registration of a specified class
 
-**prescribed performance standards** means the performance standards prescribed under section 190(1)⁠(e) that a community housing provider must meet to maintain registration or registration of a specified class
+**prescribed performance standards** means the performance standards prescribed under section 190(1)﻿(e) that a community housing provider must meet to maintain registration or registration of a specified class
 
 **register** means the register of community housing providers established under section 172.
 

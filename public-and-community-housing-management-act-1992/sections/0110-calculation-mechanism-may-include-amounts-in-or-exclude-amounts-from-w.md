@@ -6,9 +6,9 @@
 
   - **(b)** does not include any amount or payment (or, as the case requires, the appropriate weekly proportion of any amount or payment) of a prescribed description.
 
-- **(2)** Subsection (1)⁠(a) does not limit section 108.
+- **(2)** Subsection (1)﻿(a) does not limit section 108.
 
-- **(3)** Subsection (1)⁠(b) overrides sections 108 and 109(1).
+- **(3)** Subsection (1)﻿(b) overrides sections 108 and 109(1).
 
 ## History
 

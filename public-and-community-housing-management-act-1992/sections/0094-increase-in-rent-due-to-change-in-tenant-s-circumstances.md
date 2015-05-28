@@ -14,11 +14,11 @@
 
   - **(b)** the income-related rent applying to that period that the agency had calculated for the tenant for the housing and set out in its previous notification.
 
-- **(3)** The income-related rent notified under subsection (1)⁠(a) for the housing must not exceed its market rent for the time being.
+- **(3)** The income-related rent notified under subsection (1)﻿(a) for the housing must not exceed its market rent for the time being.
 
 - **(4)** A registered community housing provider must change the rent charged following receipt of a notification from the agency unless, in the provider’s opinion, it would not result in a material difference to the rent charged for the housing concerned.
 
-- **(5)** Section 24(1)⁠(c) to (h) and 24(1A) and (2) of the Residential Tenancies Act 1986 do not apply to the increase in rent.
+- **(5)** Section 24(1)﻿(c) to (h) and 24(1A) and (2) of the Residential Tenancies Act 1986 do not apply to the increase in rent.
 
 - **(6)** Amounts recoverable under subsection (2) are not rent in arrear for the purposes of the Residential Tenancies Act 1986.
 

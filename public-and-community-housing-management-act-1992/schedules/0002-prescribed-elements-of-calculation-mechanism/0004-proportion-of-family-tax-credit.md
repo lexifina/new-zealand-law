@@ -1,6 +1,6 @@
 # Clause 4: Proportion of family tax credit
 
-The proportion of 25% is prescribed for the purposes of sections 107(2)⁠(c) and 107(3)⁠(b).
+The proportion of 25% is prescribed for the purposes of sections 107(2)﻿(c) and 107(3)﻿(b).
 
 ## History
 

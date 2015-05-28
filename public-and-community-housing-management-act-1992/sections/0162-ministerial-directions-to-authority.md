@@ -2,13 +2,13 @@
 
 - **(1)** The joint Ministers and, if applicable, any other Minister responsible for the authority may give to the authority—
 
-  - **(a)** directions specifying how registered community housing providers may be eligible for the income-related rent subsidy, including,—
+  - **(a)** directions specifying how registered community housing providers may be eligible for the funding by way of payments under reimbursement agreements and tailored agreements, including,—
 
-    - **(i)** the type of housing units that may be funded through the subsidy during any specified period of time; and
+    - **(i)** the type of housing units that may be funded during any specified period of time; and
 
-    - **(ii)** the number of housing units that may be funded through the subsidy during any specified period of time; and
+    - **(ii)** the number of housing units that may be funded during any specified period of time; and
 
-    - **(iii)** the location of housing units that may be funded through the subsidy during any specified period of time:
+    - **(iii)** the location of housing units that may be funded during any specified period of time:
 
   - **(b)** directions stating the terms and conditions on which Crown grants are to be made available to registered community housing providers:
 
@@ -20,7 +20,7 @@
 
   - **(b)** any social housing provider that, in the Minister's opinion, will be materially affected by the direction.
 
-- **(3)** The requirement in subsection (2)⁠(b) does not apply to the first directions to be made under this section.
+- **(3)** The requirement in subsection (2)﻿(b) does not apply to the first directions to be made under this section.
 
 - **(4)** The authority must, in carrying out functions under this Act, give effect to any directions that are given to it under this section and that are signed by the joint Ministers and if applicable, any other Minister responsible for the authority.
 
@@ -35,3 +35,7 @@
 ## History
 
 - Section 162: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 162(1)﻿(a): amended, on 28 May 2015, by section 10(a) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 162(1)﻿(a)﻿(i): amended, on 28 May 2015, by section 10(b) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 162(1)﻿(a)﻿(ii): amended, on 28 May 2015, by section 10(b) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 162(1)﻿(a)﻿(iii): amended, on 28 May 2015, by section 10(b) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).

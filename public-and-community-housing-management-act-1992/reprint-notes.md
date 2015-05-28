@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015
+
 Veterans' Support Act 2014 (2014 No 56): section 278
 
 Companies Amendment Act 2013 (2013 No 111): section 14
@@ -29,7 +31,7 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Legislation Act 2012 (2012 No 119): section 77(3)
 
-Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)⁠(b)
+Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)﻿(b)
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): section 295
 
@@ -51,7 +53,7 @@ New Zealand Superannuation Act 2001 (2001 No 84): section 77
 
 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): sections 337(1), 339(1)
 
-Housing Corporation Amendment Act 2001 (2001 No 37): sections 24(1), 25(1)⁠(c)
+Housing Corporation Amendment Act 2001 (2001 No 37): sections 24(1), 25(1)﻿(c)
 
 Housing Restructuring (Income-Related Rents) Amendment Act 2000
 

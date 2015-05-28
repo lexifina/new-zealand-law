@@ -6,7 +6,7 @@
 
   - **(b)** in relation to the registration of community housing providers, specify different classes of registration for different purposes, including for the purposes of receiving—
 
-    - **(i)** income-related rent subsidies from the Crown:
+    - **(i)** funding by way of payments under reimbursement agreements and tailored agreements:
 
     - **(ii)** Crown grants:
 
@@ -58,12 +58,14 @@
 
     - **(ii)** an income-related rent will be available to some or all tenants of registered community housing providers:
 
-  - **(i)** specifying the type or types of registered community housing providers to whom the income-related subsidy may or may not be made available:
+  - **(i)** specifying the type or types of registered community housing providers to whom funding by way of payments under reimbursement agreements and tailored agreements may or may not be made available:
 
   - **(j)** providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** Any fee prescribed under subsection (1)⁠(c) must be reasonable, having regard to the need to recover the costs incurred by the authority in performing its functions under this Part.
+- **(2)** Any fee prescribed under subsection (1)﻿(c) must be reasonable, having regard to the need to recover the costs incurred by the authority in performing its functions under this Part.
 
 ## History
 
 - Section 190: inserted, on 28 November 2013, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 190(1)﻿(b)﻿(i): replaced, on 28 May 2015, by section 14(1) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
+- Section 190(1)﻿(i): amended, on 28 May 2015, by section 14(2) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).

@@ -1,6 +1,6 @@
 # Section 186: Where appeal body established by regulations
 
-If regulations under section 187(1)⁠(a) establish a body to dispose of appeals under sections 183 to 188, any party to an appeal to the body who is dissatisfied with any determination of the body may appeal to a District Court and in that case,—
+If regulations under section 187(1)﻿(a) establish a body to dispose of appeals under sections 183 to 188, any party to an appeal to the body who is dissatisfied with any determination of the body may appeal to a District Court and in that case,—
 
 - **(a)** within 14 days after the date of the determination, the appellant must—
 

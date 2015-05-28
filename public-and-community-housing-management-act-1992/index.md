@@ -19,7 +19,7 @@
 
 ### Part 2: Acquisition by the Crown of shares in company
 
-> Part 2: repealed, on 1 July 2001, pursuant to section 25(1)⁠(c) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+> Part 2: repealed, on 1 July 2001, pursuant to section 25(1)﻿(c) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 - [Section 9: Acquisition by the Crown of shares in company](sections/0009-acquisition-by-the-crown-of-shares-in-company.md) *(repealed)*
 - [Section 10: Application of Companies Act 1955](sections/0010-application-of-companies-act-1955.md) *(repealed)*
@@ -30,7 +30,7 @@
 
 ### Part 3: Accountability
 
-> Part 3: repealed, on 1 July 2001, pursuant to section 25(1)⁠(c) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+> Part 3: repealed, on 1 July 2001, pursuant to section 25(1)﻿(c) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 - [Section 15: Statement of corporate intent](sections/0015-statement-of-corporate-intent.md) *(repealed)*
 - [Section 16: Annual report, accounts, and dividend](sections/0016-annual-report-accounts-and-dividend.md) *(repealed)*
@@ -230,7 +230,7 @@
 
 *Reimbursement*
 
-- [Section 85: Reimbursement of HNZ](sections/0085-reimbursement-of-hnz.md)
+- [Section 85: Reimbursement agreements with HNZ](sections/0085-reimbursement-agreements-with-hnz.md)
 
 *Code of conduct*
 
@@ -251,7 +251,7 @@
 - [Section 95: Placement in community housing](sections/0095-placement-in-community-housing.md)
 - [Section 96: Registered community housing provider may review placement](sections/0096-registered-community-housing-provider-may-review-placement.md)
 - [Section 97: Limits on obligations of registered community housing provider](sections/0097-limits-on-obligations-of-registered-community-housing-provider.md)
-- [Section 98: Reimbursement of registered community housing providers](sections/0098-reimbursement-of-registered-community-housing-providers.md)
+- [Section 98: Reimbursement agreements with registered community housing providers](sections/0098-reimbursement-agreements-with-registered-community-housing-providers.md)
 
 ### Part 9: Social housing agency
 
@@ -282,6 +282,8 @@
 > Heading: inserted, on 28 November 2013, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 > Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+
+> Heading: inserted, on 28 May 2015, by section 9 of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015 (2015 No 50).
 
 > Heading: inserted, on 14 April 2014, by section 21 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
@@ -369,6 +371,10 @@
 *Delegations*
 
 - [Section 137: Delegation of powers under this Part](sections/0137-delegation-of-powers-under-this-part.md)
+
+*Flexible purchasing*
+
+- [Section 137A: Tailored agreements with social housing providers](sections/0137a-tailored-agreements-with-social-housing-providers.md)
 
 *Code of conduct*
 

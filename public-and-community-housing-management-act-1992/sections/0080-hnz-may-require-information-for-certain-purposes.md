@@ -8,7 +8,7 @@
 
   - **(c)** for the purpose of determining and detecting the cost of fraud under section 82 or 83:
 
-  - **(d)** for the purpose of ascertaining whether a person has failed or refused to answer fully, or has deliberately given a false or misleading answer, to any question asked under section 78(1)⁠(a).
+  - **(d)** for the purpose of ascertaining whether a person has failed or refused to answer fully, or has deliberately given a false or misleading answer, to any question asked under section 78(1)﻿(a).
 
 - **(2)** HNZ when requiring any information under subsection (1) must do so in accordance with the code of conduct.
 
@@ -38,7 +38,7 @@
 
   - **(b)** is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared by or kept in connection with a trust account of the lawyer.
 
-- **(8)** If a person refuses to disclose any information or document on the ground that it is privileged under subsection (6)⁠(a) or (b),—
+- **(8)** If a person refuses to disclose any information or document on the ground that it is privileged under subsection (6)﻿(a) or (b),—
 
   - **(a)** HNZ or that person or any other person to whom the information or document relates may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid; and
 

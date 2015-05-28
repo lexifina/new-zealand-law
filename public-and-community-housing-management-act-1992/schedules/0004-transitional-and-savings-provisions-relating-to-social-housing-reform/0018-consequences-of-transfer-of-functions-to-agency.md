@@ -12,4 +12,4 @@
 
   **relevant thing** means any thing that relates to a function or power of HNZ or the Corporation that, on the commencement of Part 7, is a function or power of the agency.
 
-- **(3)** The transfer of information from HNZ or the Corporation to the agency under subclause (1)⁠(a) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
+- **(3)** The transfer of information from HNZ or the Corporation to the agency under subclause (1)﻿(a) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.

@@ -1,6 +1,6 @@
 # Clause 5: Prescribed amount of family tax credit
 
-The maximum rate of family tax credit payable under subparts MA to MF and MZ of the Income Tax Act 2007 in respect of an eldest dependent child who is under 16 is prescribed for the purposes of sections 107(2)⁠(c)⁠(ii) and 107(3)⁠(b)⁠(ii).
+The maximum rate of family tax credit payable under subparts MA to MF and MZ of the Income Tax Act 2007 in respect of an eldest dependent child who is under 16 is prescribed for the purposes of sections 107(2)﻿(c)﻿(ii) and 107(3)﻿(b)﻿(ii).
 
 ## History
 

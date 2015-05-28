@@ -1,6 +1,6 @@
 # Section 69: Information and details to be disclosed
 
-Examples of the information and details referred to in section 68(1)⁠(a) and (b) are, for every tenant or former tenant,—
+Examples of the information and details referred to in section 68(1)﻿(a) and (b) are, for every tenant or former tenant,—
 
 - **(a)** his or her full name, any other names used by him or her, and his or her date of birth; and
 

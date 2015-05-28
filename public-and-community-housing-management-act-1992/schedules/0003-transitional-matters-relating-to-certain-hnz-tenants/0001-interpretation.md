@@ -18,7 +18,7 @@ In this schedule, unless the context otherwise requires,—
 
 **affected tenant** means a tenant of HNZ housing to whom this schedule (by virtue of section 156(1)) applies
 
-**special transfer allowance** means an amount payable by way of special assistance under the special transfer allowance programme approved under section 124(1)⁠(d) of the Social Security Act 1964
+**special transfer allowance** means an amount payable by way of special assistance under the special transfer allowance programme approved under section 124(1)﻿(d) of the Social Security Act 1964
 
 **tenure protection allowance** means the tenure protection allowance formerly payable under the sections 61FC and 61FD of the Social Security Act 1964.
 
