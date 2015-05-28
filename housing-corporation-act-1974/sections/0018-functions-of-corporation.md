@@ -36,9 +36,9 @@
 
     - **(iii)** a plan under section 20A:
 
-  - **(j)** conducting research into, and monitoring trends in, housing and services related to housing:
+  - **(j)** conducting research into, and monitoring trends in, housing and services related to housing (but not for the purpose of advising the Minister of Housing on those matters):
 
-  - **(k)** advising the Minister of Housing on housing and services related to housing:
+  - **(k)**
 
   - **(l)** any other functions conferred on it by this Act or any other enactment.
 
@@ -49,3 +49,5 @@
 ## History
 
 - Section 18: replaced, on 1 July 2001, by section 7 of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 18(2)⁠(j): amended, on 28 May 2015, by section 5(1) of the Housing Corporation (Social Housing Reform) Amendment Act 2015 (2015 No 52).
+- Section 18(2)⁠(k): repealed, on 28 May 2015, by section 5(2) of the Housing Corporation (Social Housing Reform) Amendment Act 2015 (2015 No 52).

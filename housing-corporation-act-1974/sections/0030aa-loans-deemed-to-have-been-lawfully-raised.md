@@ -23,6 +23,6 @@ So far as concerns any lender or holder,—
 - Section 30AA(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 30AA(c): amended, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 30AA(c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 30AA(c)(i): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 30AA(c)(ii): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 30AA(c)⁠(i): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 30AA(c)⁠(ii): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 30AA(d): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

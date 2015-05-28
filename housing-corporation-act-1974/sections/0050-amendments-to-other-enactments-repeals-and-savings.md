@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 50(3)(a): amended, on 1 July 2001, by section 24(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 50(3)(b): amended, on 1 July 2001, by section 24(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 50(3)(b): amended, on 1 May 1993, by section 15 of the Housing Corporation Amendment Act 1992 (1992 No 78).
+- Section 50(3)⁠(a): amended, on 1 July 2001, by section 24(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 50(3)⁠(b): amended, on 1 July 2001, by section 24(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 50(3)⁠(b): amended, on 1 May 1993, by section 15 of the Housing Corporation Amendment Act 1992 (1992 No 78).
 - Section 50(4): amended, on 1 July 2001, by section 24(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).

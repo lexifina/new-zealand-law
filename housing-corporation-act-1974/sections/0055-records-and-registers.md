@@ -1,6 +1,6 @@
 # Section 55: Records and registers
 
-- **(1)** Except as provided in section 53(1)(c), neither the Registrar-General of Land nor any other person charged with the keeping of any records or registers is obliged solely by reason of any provision of this Part to change any name in those records or registers or in any document.
+- **(1)** Except as provided in section 53(1)⁠(c), neither the Registrar-General of Land nor any other person charged with the keeping of any records or registers is obliged solely by reason of any provision of this Part to change any name in those records or registers or in any document.
 
 - **(2)** An order under section 53 is sufficient notice to all persons of its effect (and of any effect of section 54); and no specific notice needs to be given to any person or authority.
 

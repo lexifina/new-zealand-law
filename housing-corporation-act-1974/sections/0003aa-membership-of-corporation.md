@@ -1,6 +1,6 @@
 # Section 3AA: Membership of Corporation
 
-- **(1)** The Corporation must have at least 2, but no more than 8, members appointed under section 28(1)(a) of the Crown Entities Act 2004.
+- **(1)** The Corporation must have at least 2, but no more than 8, members appointed under section 28(1)⁠(a) of the Crown Entities Act 2004.
 
 - **(2)** A person who is employed by a department of State responsible for advising the Minister on the Corporation's performance is disqualified from being a member.
 

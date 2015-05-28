@@ -2,7 +2,7 @@
 
 - **(1)** Sections 114 and 115 of the Crown Entities Act 2004 apply to a direction under section 20.
 
-- **(2)** When complying with section 115(2) of the Crown Entities Act 2004 in respect of a direction under section 20(1)(b), the Minister must also publish in the *Gazette* and present to the House of Representatives a copy of the agreement entered into with the Corporation in accordance with the direction.
+- **(2)** When complying with section 115(2) of the Crown Entities Act 2004 in respect of a direction under section 20(1)⁠(b), the Minister must also publish in the *Gazette* and present to the House of Representatives a copy of the agreement entered into with the Corporation in accordance with the direction.
 
 - **(3)** The Corporation must prepare, and give to the Minister for approval a draft plan stating how it proposes to give effect to the policy of the Government if,—
 
@@ -18,5 +18,5 @@
 - Section 20A heading: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 20A(1): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 20A(2): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 20A(3)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 20A(3)(b): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 20A(3)⁠(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 20A(3)⁠(b): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
