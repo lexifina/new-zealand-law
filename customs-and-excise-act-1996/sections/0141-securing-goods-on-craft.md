@@ -1,6 +1,6 @@
 # Section 141: Securing goods on craft
 
-For the purpose of performing any function or exercising any power that the Customs is required, authorised, or empowered to perform or exercise under this Act, a Customs officer may at any time while boarding or searching any craft under section 139(1)⁠(a) to (c) or 140(1)⁠(a) to (c),—
+For the purpose of performing any function or exercising any power that the Customs is required, authorised, or empowered to perform or exercise under this Act, a Customs officer may at any time while boarding or searching any craft under section 139(1)﻿(a) to (c) or 140(1)﻿(a) to (c),—
 
 - **(a)** secure, by appropriate means, goods on board that craft; or
 

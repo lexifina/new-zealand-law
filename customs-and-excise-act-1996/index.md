@@ -405,7 +405,7 @@
 - [Section 166B: Return of cash necessary to satisfy essential human needs](sections/0166b-return-of-cash-necessary-to-satisfy-essential-human-needs.md)
 - [Section 166C: Further provisions about detention under section 166A](sections/0166c-further-provisions-about-detention-under-section-166a.md)
 - [Section 166D: Return of goods detained under section 166A](sections/0166d-return-of-goods-detained-under-section-166a.md)
-- [Section 166E: Extension of 7-day period in section 166D(1)⁠(a)](sections/0166e-extension-of-7-day-period-in-section-166d-1-a.md)
+- [Section 166E: Extension of 7-day period in section 166D(1)﻿(a)](sections/0166e-extension-of-7-day-period-in-section-166d-1-a.md)
 - [Section 166F: Custody of certain goods detained under section 166A](sections/0166f-custody-of-certain-goods-detained-under-section-166a.md)
 - [Section 167: Search warrants](sections/0167-search-warrants.md)
 - [Section 168: Entry and search under warrant](sections/0168-entry-and-search-under-warrant.md) *(repealed)*
@@ -598,6 +598,10 @@
 
 > Heading: inserted, on 6 April 2012, by section 26 of the Customs and Excise Amendment Act 2012 (2012 No 25).
 
+> Heading: inserted, on 28 May 2015, by section 4 of the Customs and Excise Amendment Act 2015 (2015 No 57).
+
+> Heading: inserted, on 28 May 2015, by section 4 of the Customs and Excise Amendment Act 2015 (2015 No 57).
+
 > Heading: repealed, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).
 
 - [Section 274A: Use of automated electronic systems by Customs to make decisions, exercise powers, comply with obligations, and take related actions](sections/0274a-use-of-automated-electronic-systems-by-customs-to-make-decisions-exerc.md)
@@ -663,6 +667,20 @@
 - [Section 287F: Application of Regulations (Disallowance) Act 1989 to provisions incorporated by reference](sections/0287f-application-of-regulations-disallowance-act-1989-to-provisions-incorpo.md) *(repealed)*
 - [Section 288: Chief executive may make rules for certain purposes](sections/0288-chief-executive-may-make-rules-for-certain-purposes.md)
 - [Section 288A: Use of reasonable force must be reported](sections/0288a-use-of-reasonable-force-must-be-reported.md)
+
+*Levies for recovering border processing costs*
+
+- [Section 288B: Levies for recovering border processing costs](sections/0288b-levies-for-recovering-border-processing-costs.md)
+- [Section 288C: Contents of border processing levy order](sections/0288c-contents-of-border-processing-levy-order.md)
+- [Section 288D: Trust accounts for levy money payable to chief executive](sections/0288d-trust-accounts-for-levy-money-payable-to-chief-executive.md)
+- [Section 288E: Effect of levy order](sections/0288e-effect-of-levy-order.md)
+- [Section 288F: Compliance audits](sections/0288f-compliance-audits.md)
+- [Section 288G: Auditors](sections/0288g-auditors.md)
+- [Section 288H: Offences in relation to levy orders](sections/0288h-offences-in-relation-to-levy-orders.md)
+- [Section 288I: Section 288H strict liability offences](sections/0288i-section-288h-strict-liability-offences.md)
+
+*Consequential amendments, revocations, and repeals*
+
 - [Section 289: Acts and regulations amended](sections/0289-acts-and-regulations-amended.md)
 - [Section 290: Repeals and revocations](sections/0290-repeals-and-revocations.md)
 

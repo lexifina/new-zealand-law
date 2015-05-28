@@ -10,10 +10,10 @@
 
   - **(d)** are or are not, as the case may be, subject to a specified duty concession under Part 2 of the Tariff.
 
-- **(2)** Subject to section 125, a Customs ruling in respect of a particular matter in respect of which a ruling has been given under section 120(1)⁠(b) is conclusive evidence for the purposes of this Act and, where applicable, the Tariff Act 1988, of the application of the regulation or regulations on which the ruling was made in relation to that matter.
+- **(2)** Subject to section 125, a Customs ruling in respect of a particular matter in respect of which a ruling has been given under section 120(1)﻿(b) is conclusive evidence for the purposes of this Act and, where applicable, the Tariff Act 1988, of the application of the regulation or regulations on which the ruling was made in relation to that matter.
 
 ## History
 
-- Section 122(1)⁠(a): substituted, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).
-- Section 122(1)⁠(b): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 122(1)⁠(d): substituted, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 122(1)﻿(a): substituted, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 122(1)﻿(b): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 122(1)﻿(d): substituted, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).

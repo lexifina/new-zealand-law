@@ -1,6 +1,6 @@
 # Section 34A: Fees and charges relating to granting certificate of clearance
 
-- **(1)** The Governor-General may, on the recommendation of the Minister, make regulations under section 287(1)⁠(a) prescribing fees or charges, or both, that are payable to the Customs to meet or assist in meeting costs and expenses incurred by the Customs in granting a certificate of clearance (for example, the costs and expenses incurred by the Customs in determining whether a person in charge of a craft that is departing New Zealand has complied with the requirements stated or referred to in or imposed under section 34).
+- **(1)** The Governor-General may, on the recommendation of the Minister, make regulations under section 287(1)﻿(a) prescribing fees or charges, or both, that are payable to the Customs to meet or assist in meeting costs and expenses incurred by the Customs in granting a certificate of clearance (for example, the costs and expenses incurred by the Customs in determining whether a person in charge of a craft that is departing New Zealand has complied with the requirements stated or referred to in or imposed under section 34).
 
 - **(2)** No fees or charges prescribed by regulations of the kind described in subsection (1) may meet or assist in meeting costs or expenses that are—
 

@@ -8,9 +8,9 @@
 
   - **(b)** in the case of a company, the date of the notice in the *Gazette* of the commencement of the liquidation, or of the appointment of a receiver, as the case may be; or
 
-  - **(c)** in the case of an unincorporated body of persons described in subsection (1)⁠(d) of section 98, the date of the notice in the *Gazette* of the commencement of the liquidation; or
+  - **(c)** in the case of an unincorporated body of persons described in subsection (1)﻿(d) of section 98, the date of the notice in the *Gazette* of the commencement of the liquidation; or
 
-  - **(d)** in the case of an unincorporated body of persons described in subsection (1)⁠(e) of section 98, the date of the notice in the *Gazette* of the appointment of a receiver—
+  - **(d)** in the case of an unincorporated body of persons described in subsection (1)﻿(e) of section 98, the date of the notice in the *Gazette* of the appointment of a receiver—
 
   or, if there is a dispute as to whether section 97(3) applies, within 30 days after the dispute is resolved or determined.
 
@@ -24,7 +24,7 @@
 
   - **(d)** surrender the charge to the Official Assignee or the liquidator or the receiver, as the case may be, for the general benefit of creditors and claim in the bankruptcy, liquidation, or receivership, as the case may be, in accordance with the provisions of section 101, for the whole debt.
 
-- **(4)** If the chief executive values the property subject to the charge and claims for the balance of unpaid duty (if any) in accordance with subsection (3)⁠(b), the valuation and claim must—
+- **(4)** If the chief executive values the property subject to the charge and claims for the balance of unpaid duty (if any) in accordance with subsection (3)﻿(b), the valuation and claim must—
 
   - **(a)** contain full particulars of the valuation and claim; and
 
@@ -48,11 +48,11 @@
 
 - **(8)** Where the Official Assignee, liquidator, or receiver, as the case may be,—
 
-  - **(a)** accepts a valuation and claim under subsection (7)⁠(a); or
+  - **(a)** accepts a valuation and claim under subsection (7)﻿(a); or
 
-  - **(b)** accepts a revised valuation and claim under subsection (7)⁠(b)⁠(i); or
+  - **(b)** accepts a revised valuation and claim under subsection (7)﻿(b)﻿(i); or
 
-  - **(c)** accepts a valuation and claim on revoking or amending a decision to reject a claim under subsection (7)⁠(b)⁠(ii),—
+  - **(c)** accepts a valuation and claim on revoking or amending a decision to reject a claim under subsection (7)﻿(b)﻿(ii),—
 
   the Official Assignee, liquidator, or receiver, as the case may be, may, unless the chief executive has realised the property, at any time, redeem the charge on payment of the assessed value.
 
@@ -68,9 +68,9 @@
 
   - **(b)** having been required to make an election in accordance with subsection (9), the chief executive fails to do so within the time specified in that subsection,—
 
-  the chief executive shall be taken to have surrendered the charge to the Official Assignee, or liquidator, or receiver, as the case may be, under subsection (3)⁠(d) for the general benefit of creditors and the chief executive may claim in the bankruptcy, liquidation, or receivership, as the case may be, in accordance with the provisions of section 101.
+  the chief executive shall be taken to have surrendered the charge to the Official Assignee, or liquidator, or receiver, as the case may be, under subsection (3)﻿(d) for the general benefit of creditors and the chief executive may claim in the bankruptcy, liquidation, or receivership, as the case may be, in accordance with the provisions of section 101.
 
-- **(11)** Where the chief executive has surrendered a charge under subsection (3)⁠(d) or is taken as having surrendered a charge under subsection (10), the chief executive may, with the leave of the court or the Official Assignee or the liquidator or the receiver, as the case may be, and subject to such terms and conditions as the court or the Official Assignee or the liquidator or the receiver, as the case may be, thinks fit, at any time before the Official Assignee, liquidator, or receiver, as the case may be, has realised the property charged,—
+- **(11)** Where the chief executive has surrendered a charge under subsection (3)﻿(d) or is taken as having surrendered a charge under subsection (10), the chief executive may, with the leave of the court or the Official Assignee or the liquidator or the receiver, as the case may be, and subject to such terms and conditions as the court or the Official Assignee or the liquidator or the receiver, as the case may be, thinks fit, at any time before the Official Assignee, liquidator, or receiver, as the case may be, has realised the property charged,—
 
   - **(a)** withdraw the surrender and rely on the charge; or
 
@@ -78,4 +78,4 @@
 
 ## History
 
-- Section 99(2)⁠(b): amended, on 26 April 1999, by section 19 of the Companies Amendment Act 1999 (1999 No 19).
+- Section 99(2)﻿(b): amended, on 26 April 1999, by section 19 of the Companies Amendment Act 1999 (1999 No 19).

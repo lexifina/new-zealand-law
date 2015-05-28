@@ -20,7 +20,7 @@
 
   - **(b)** on arriving within New Zealand, proceed directly to that Customs place, unless directed elsewhere by a Customs officer.
 
-- **(2)** The information referred to in subsection (1)⁠(a)—
+- **(2)** The information referred to in subsection (1)﻿(a)—
 
   - **(a)** may be provided, on behalf of the person in charge of the craft, by—
 
@@ -32,7 +32,7 @@
 
 ## History
 
-- Section 21(1)⁠(a): substituted, on 1 October 2004, by section 10 of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 21(1)⁠(a)⁠(v): repealed, on 24 June 2014, by section 6(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 21(1)⁠(a)⁠(vi): repealed, on 24 June 2014, by section 6(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 21(1)﻿(a): substituted, on 1 October 2004, by section 10 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 21(1)﻿(a)﻿(v): repealed, on 24 June 2014, by section 6(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 21(1)﻿(a)﻿(vi): repealed, on 24 June 2014, by section 6(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 21(2): replaced, on 24 June 2014, by section 6(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).

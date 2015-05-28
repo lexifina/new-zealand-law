@@ -27,8 +27,8 @@
 ## History
 
 - Section 151(4): substituted, on 2 July 2004, by section 34(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 151(4)⁠(b): amended, on 6 April 2012, by section 20 of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 151(4)﻿(b): amended, on 6 April 2012, by section 20 of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 151(6): added, on 27 September 2001, by section 9 of the Customs and Excise Amendment Act 2001 (2001 No 61).
 - Section 151(7): added, on 2 July 2004, by section 34(4) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 151(7)⁠(b): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 151(7)﻿(b): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 151(8): added, on 2 July 2004, by section 34(4) of the Customs and Excise Amendment Act 2004 (2004 No 55).

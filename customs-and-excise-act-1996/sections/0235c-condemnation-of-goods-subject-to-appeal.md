@@ -6,9 +6,9 @@ The goods that are the subject of an appeal under section 235B are condemned to 
 
 - **(b)** the decision of the Customs Appeal Authority on the appeal neither—
 
-  - **(i)** disallows the seizure of the goods under section 233(1)⁠(b) (as applied by section 255(1)); nor
+  - **(i)** disallows the seizure of the goods under section 233(1)﻿(b) (as applied by section 255(1)); nor
 
-  - **(ii)** grants relief under section 233(1)⁠(c) (as applied by section 255(1)).
+  - **(ii)** grants relief under section 233(1)﻿(c) (as applied by section 255(1)).
 
 ## History
 

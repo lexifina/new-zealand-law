@@ -37,4 +37,4 @@
 - Section 280H: inserted, on 28 March 2007, by section 41 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 280H heading: amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 280H(1): replaced, on 30 March 2013, by section 48(1) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 280H(4)⁠(e): inserted, on 30 March 2013, by section 48(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 280H(4)﻿(e): inserted, on 30 March 2013, by section 48(2) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).

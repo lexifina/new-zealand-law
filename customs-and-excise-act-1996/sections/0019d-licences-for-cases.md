@@ -4,7 +4,7 @@
 
 - **(2)** Section 14 (revocation or suspension of licence) applies to a licence for a CASE that is granted under section 12(1) (as applied by section 19C(2)) as if it were a licence for a Customs controlled area.
 
-- **(3)** However, for the purposes of subsection (2), section 14(1)⁠(b) must be read as if for the words any of the purposes described in paragraphs (a) to (f) of section 10 for which the area is licensed there were substituted the words the purpose in section 19B (whether or not it is used for any other purpose).
+- **(3)** However, for the purposes of subsection (2), section 14(1)﻿(b) must be read as if for the words any of the purposes described in paragraphs (a) to (f) of section 10 for which the area is licensed there were substituted the words the purpose in section 19B (whether or not it is used for any other purpose).
 
 ## History
 

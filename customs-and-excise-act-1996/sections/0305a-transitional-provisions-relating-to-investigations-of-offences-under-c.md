@@ -8,7 +8,7 @@
 
   - **(b)** in relation to goods in section 160(1):
 
-  - **(c)** in relation to a thing in section 167(1)⁠(c),—
+  - **(c)** in relation to a thing in section 167(1)﻿(c),—
 
   is taken to include a reference to the Customs Act 1966.
 

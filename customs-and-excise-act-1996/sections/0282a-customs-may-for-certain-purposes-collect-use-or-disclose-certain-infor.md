@@ -38,7 +38,7 @@
 
   - **(d)** the protection of the health and safety of members of the public.
 
-- **(5)** Nothing in this section limits section 38L(3)⁠(a) or section 38O.
+- **(5)** Nothing in this section limits section 38L(3)﻿(a) or section 38O.
 
 ## History
 

@@ -20,7 +20,7 @@
 
   - **(db)** prescribing the deadline before which outward cargo reports must (under section 37A(2)) be given to the Customs under this Act:
 
-  - **(e)** prescribing the time within which inward reports must (under section 26(2)⁠(a)) be delivered under this Act:
+  - **(e)** prescribing the time within which inward reports must (under section 26(2)﻿(a)) be delivered under this Act:
 
   - **(f)** prescribing the persons or classes of persons who are exempted from the requirements of sections 28, 29, 30, and 32:
 
@@ -34,7 +34,7 @@
 
   - **(h)** prescribing the time within which goods to which section 39(1) applies must be entered:
 
-  - **(i)** prescribing the time within which goods must be claimed for the purposes of section 39(4)⁠(b):
+  - **(i)** prescribing the time within which goods must be claimed for the purposes of section 39(4)﻿(b):
 
   - **(j)** prescribing the circumstances in which goods subject to the control of the Customs may be unloaded:
 
@@ -62,7 +62,7 @@
 
   - **(t)** prescribing the conditions subject to which drawbacks of duty may be allowed, and the amounts of drawback that may be allowed:
 
-  - **(u)** prescribing the times within which Customs rulings must be made by the chief executive, which time shall, in the case of a ruling described in section 119(1)⁠(c), not exceed 150 days after the requirements specified in section 120(2) have been met:
+  - **(u)** prescribing the times within which Customs rulings must be made by the chief executive, which time shall, in the case of a ruling described in section 119(1)﻿(c), not exceed 150 days after the requirements specified in section 120(2) have been met:
 
   - **(v)** providing for the manner of taking, use, and disposal of samples of goods taken by Customs officers for the purpose of section 151:
 
@@ -74,11 +74,11 @@
 
   - **(y)**
 
-  - **(ya)** prescribing, for the purposes of section 132A(2)⁠(c), 1 or more other relevant grounds for considering that an applicant entity is likely to fail to comply with requirements in or under this Act, the Biosecurity Act 1993, or both:
+  - **(ya)** prescribing, for the purposes of section 132A(2)﻿(c), 1 or more other relevant grounds for considering that an applicant entity is likely to fail to comply with requirements in or under this Act, the Biosecurity Act 1993, or both:
 
-  - **(yb)** prescribing, for the purposes of section 135(1)⁠(d), 1 or more other grounds on which a registered JBMS user (or, as the case requires, a or the nominated representative of a registered JBMS user) may be considered unfit to continue to be (or, as the case requires, to be a or the nominated representative of) a registered JBMS user:
+  - **(yb)** prescribing, for the purposes of section 135(1)﻿(d), 1 or more other grounds on which a registered JBMS user (or, as the case requires, a or the nominated representative of a registered JBMS user) may be considered unfit to continue to be (or, as the case requires, to be a or the nominated representative of) a registered JBMS user:
 
-  - **(yc)** prescribing for the purposes of section 136(2)⁠(b) a period other than that specified in section 136(2)⁠(a) for which records of transmissions to or from the JBMS must be kept by the Customs:
+  - **(yc)** prescribing for the purposes of section 136(2)﻿(b) a period other than that specified in section 136(2)﻿(a) for which records of transmissions to or from the JBMS must be kept by the Customs:
 
   - **(z)** prescribing the documents that a Customs officer may require and the form of declaration to be completed under section 147(2):
 
@@ -100,7 +100,7 @@
 
   - **(ii)** providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
-- **(1A)** Without limiting subsection (1)⁠(a), any regulations made under that provision prescribing areas used for the manufacture or processing of goods (other than tobacco) that are exempted from the requirement of section 10 to be licensed as a Customs controlled area may impose conditions—
+- **(1A)** Without limiting subsection (1)﻿(a), any regulations made under that provision prescribing areas used for the manufacture or processing of goods (other than tobacco) that are exempted from the requirement of section 10 to be licensed as a Customs controlled area may impose conditions—
 
   - **(a)** as to the nature of the goods being manufactured or processed:
 
@@ -112,28 +112,28 @@
 
   - **(e)** limiting the quantity of goods that may be produced by any measure or other form of description.
 
-- **(2)** Different dates for the payment of excise duty may be prescribed in accordance with subsection (1)⁠(m) in respect of different classes of goods subject to excise duty, or different classes of persons, or on any other differential basis.
+- **(2)** Different dates for the payment of excise duty may be prescribed in accordance with subsection (1)﻿(m) in respect of different classes of goods subject to excise duty, or different classes of persons, or on any other differential basis.
 
 ## History
 
-- Section 286(1)⁠(a): substituted, on 1 October 2008, by section 6 of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
-- Section 286(1)⁠(b): repealed, on 24 June 2014, by section 33(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 286(1)⁠(ba): repealed, on 24 June 2014, by section 33(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 286(1)⁠(da): inserted, on 24 June 2014, by section 33(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 286(1)⁠(db): inserted, on 24 June 2014, by section 33(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 286(1)⁠(e): amended, on 24 June 2014, by section 33(3) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 286(1)⁠(ga): substituted, on 24 September 2009, by section 17(1) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
-- Section 286(1)⁠(ga): amended, on 24 June 2014, by section 33(4) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 286(1)⁠(gb): inserted, on 1 October 2004, by section 44(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 286(1)⁠(gc): inserted, on 1 October 2004, by section 44(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 286(1)⁠(ja): inserted, on 24 June 2014, by section 33(5) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 286(1)⁠(o): amended, on 9 October 2002, by section 26 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 286(1)⁠(pa): inserted, on 1 October 2004, by section 44(4) of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 286(1)⁠(x): repealed, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 286(1)⁠(xa): repealed, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 286(1)⁠(y): repealed, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 286(1)⁠(ya): inserted, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 286(1)⁠(yb): inserted, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 286(1)⁠(yc): inserted, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 286(1)⁠(aa): repealed, on 1 October 2012, by section 229(1) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 286(1)﻿(a): substituted, on 1 October 2008, by section 6 of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+- Section 286(1)﻿(b): repealed, on 24 June 2014, by section 33(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)﻿(ba): repealed, on 24 June 2014, by section 33(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)﻿(da): inserted, on 24 June 2014, by section 33(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)﻿(db): inserted, on 24 June 2014, by section 33(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)﻿(e): amended, on 24 June 2014, by section 33(3) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)﻿(ga): substituted, on 24 September 2009, by section 17(1) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 286(1)﻿(ga): amended, on 24 June 2014, by section 33(4) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)﻿(gb): inserted, on 1 October 2004, by section 44(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 286(1)﻿(gc): inserted, on 1 October 2004, by section 44(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 286(1)﻿(ja): inserted, on 24 June 2014, by section 33(5) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)﻿(o): amended, on 9 October 2002, by section 26 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 286(1)﻿(pa): inserted, on 1 October 2004, by section 44(4) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 286(1)﻿(x): repealed, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)﻿(xa): repealed, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)﻿(y): repealed, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)﻿(ya): inserted, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)﻿(yb): inserted, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)﻿(yc): inserted, on 24 June 2014, by section 33(6) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286(1)﻿(aa): repealed, on 1 October 2012, by section 229(1) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 286(1A): inserted, on 24 September 2009, by section 17(2) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).

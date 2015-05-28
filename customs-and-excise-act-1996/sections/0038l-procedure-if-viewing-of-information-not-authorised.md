@@ -6,7 +6,7 @@
 
   - **(b)** the application required by section 38K(3) is made but, in response to it, either no warrant is granted under section 38J(4), or a warrant is granted under section 38J(4) authorising the doing of some only of the things done in reliance on section 38K(2).
 
-- **(2)** In a situation to which subsection (1) applies, things done in reliance on section 38K(2) must, to the extent that the doing of those things is not authorised by a warrant granted under section 38J(4), be treated for the purposes only of the countering of the risk or threat referred to in section 38J(1)⁠(a)⁠(i) or (as the case requires) of the prevention, detection, investigation, prosecution, or punishment of the relevant offence, as if they were done without the authority of section 38K or of a warrant granted under section 38J(4).
+- **(2)** In a situation to which subsection (1) applies, things done in reliance on section 38K(2) must, to the extent that the doing of those things is not authorised by a warrant granted under section 38J(4), be treated for the purposes only of the countering of the risk or threat referred to in section 38J(1)﻿(a)﻿(i) or (as the case requires) of the prevention, detection, investigation, prosecution, or punishment of the relevant offence, as if they were done without the authority of section 38K or of a warrant granted under section 38J(4).
 
 - **(3)** In a situation to which subsection (1) applies,—
 

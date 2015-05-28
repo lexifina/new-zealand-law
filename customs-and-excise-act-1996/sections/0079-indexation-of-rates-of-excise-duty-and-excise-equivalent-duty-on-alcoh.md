@@ -50,8 +50,8 @@
 
 - Section 79(1): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 79(1A): inserted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 79(2)⁠(b): amended, on 6 March 2007, by section 10(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 79(2)⁠(c): amended, on 6 March 2007, by section 10(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 79(2)﻿(b): amended, on 6 March 2007, by section 10(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 79(2)﻿(c): amended, on 6 March 2007, by section 10(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 79(3): amended, on 6 March 2007, by section 10(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 79(3A): inserted, on 24 October 2012, by section 5(1) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012 (2012 No 77).
 - Section 79(4): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

@@ -18,7 +18,7 @@
 
 - **(3)** A demand under paragraph (b) or (c) of subsection (2) may be made of a person only for the purpose of enabling the Customs officer to establish that person's identity or that person's travel movements or that person's entitlement to air or sea travel for a domestic sector, or all of those.
 
-- **(4)** A document produced by a person to a Customs officer under subsection (2)⁠(b) shall be either—
+- **(4)** A document produced by a person to a Customs officer under subsection (2)﻿(b) shall be either—
 
   - **(a)** inspected immediately and returned to the person as soon as the inspection has concluded; or
 

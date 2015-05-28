@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 178(1)⁠(a): amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 178(1)﻿(a): amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).

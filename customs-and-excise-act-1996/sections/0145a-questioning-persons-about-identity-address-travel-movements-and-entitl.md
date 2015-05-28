@@ -12,9 +12,9 @@
 
 - **(2)** This section and sections 147A and 148A do not apply,—
 
-  - **(a)** in the case of a person referred to in subsection (1)⁠(a), to a person whose actions are authorised by another section of this Act; and
+  - **(a)** in the case of a person referred to in subsection (1)﻿(a), to a person whose actions are authorised by another section of this Act; and
 
-  - **(b)** in the case of a person referred to in subsection (1)⁠(b), to a person who is complying with an exemption prescribed by regulations made under this Act or whose actions are authorised by the Customs.
+  - **(b)** in the case of a person referred to in subsection (1)﻿(b), to a person who is complying with an exemption prescribed by regulations made under this Act or whose actions are authorised by the Customs.
 
 - **(3)** A Customs officer may question a person to whom this section applies as to any 1 or more of the following matters:
 
@@ -40,9 +40,9 @@
 
     - **(ii)** on which the person attempted to depart, or is suspected of attempting to depart, from New Zealand.
 
-- **(4)** A question under subsection (3)⁠(f) may, but need not, relate to the craft's voyage and any persons or goods carried by the craft.
+- **(4)** A question under subsection (3)﻿(f) may, but need not, relate to the craft's voyage and any persons or goods carried by the craft.
 
-- **(5)** Section 185(3) does not apply in respect of a question asked under this section (and so it is a reasonable excuse for the purposes of section 185(1)⁠(a) if a person fails or refuses to answer the question on the basis that the person's answer would incriminate or tend to incriminate the person).
+- **(5)** Section 185(3) does not apply in respect of a question asked under this section (and so it is a reasonable excuse for the purposes of section 185(1)﻿(a) if a person fails or refuses to answer the question on the basis that the person's answer would incriminate or tend to incriminate the person).
 
 ## History
 

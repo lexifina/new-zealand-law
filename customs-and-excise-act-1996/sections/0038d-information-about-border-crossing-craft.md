@@ -6,7 +6,7 @@
 
   - **(b)** that the person holds (whether in New Zealand or overseas) or has access to about any border-crossing craft.
 
-- **(2)** The information referred to in subsection (1)⁠(a) is information about the border-crossing craft, about what it is carrying or transporting, about its journey to or from New Zealand, and about its arrival at, or departure from, New Zealand, whether that journey or arrival or departure has occurred, is occurring, or will occur.
+- **(2)** The information referred to in subsection (1)﻿(a) is information about the border-crossing craft, about what it is carrying or transporting, about its journey to or from New Zealand, and about its arrival at, or departure from, New Zealand, whether that journey or arrival or departure has occurred, is occurring, or will occur.
 
 - **(3)** That information may include, but is not limited to, the following information about the border-crossing craft:
 

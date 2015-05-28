@@ -8,7 +8,7 @@
 
   - **(b)** goods the importation of which is prohibited by an Order in Council made under subsection (2).
 
-- **(1A)** Electronic publications the importation of which is prohibited by subsection (1)⁠(aa) must be treated as if they were goods for the purposes of this Act (except for section 12 of the Goods and Services Tax Act 1985 which is deemed by section 1(3) of that Act to be part of this Act).
+- **(1A)** Electronic publications the importation of which is prohibited by subsection (1)﻿(aa) must be treated as if they were goods for the purposes of this Act (except for section 12 of the Goods and Services Tax Act 1985 which is deemed by section 1(3) of that Act to be part of this Act).
 
 - **(2)** The Governor-General may from time to time, by Order in Council, prohibit the importation into New Zealand of—
 
@@ -46,5 +46,5 @@
 
 ## History
 
-- Section 54(1)⁠(aa): substituted, on 22 February 2005, by section 40 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 54(1)﻿(aa): substituted, on 22 February 2005, by section 40 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 54(1A): inserted, on 9 October 2002, by section 5(2) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).

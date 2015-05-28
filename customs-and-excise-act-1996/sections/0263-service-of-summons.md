@@ -8,8 +8,8 @@
 
 - **(2)** The summons shall—
 
-  - **(a)** where it is served under subsection (1)⁠(a), be served at least 24 hours before the attendance of the witness is required:
+  - **(a)** where it is served under subsection (1)﻿(a), be served at least 24 hours before the attendance of the witness is required:
 
-  - **(b)** where it is served under subsection (1)⁠(b), be served at least 10 days before the date on which the attendance of the witness is required.
+  - **(b)** where it is served under subsection (1)﻿(b), be served at least 10 days before the date on which the attendance of the witness is required.
 
-- **(3)** If the summons is posted by registered letter it shall be deemed for the purposes of subsection (2)⁠(b) to have been served at the time when the letter would be delivered in the ordinary course of post.
+- **(3)** If the summons is posted by registered letter it shall be deemed for the purposes of subsection (2)﻿(b) to have been served at the time when the letter would be delivered in the ordinary course of post.

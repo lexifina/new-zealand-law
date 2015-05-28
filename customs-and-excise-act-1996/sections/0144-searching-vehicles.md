@@ -34,13 +34,13 @@
 
 - **(6)** The provisions of Part 4 of the Search and Surveillance Act 2012 (except subparts 2 and 3) apply in respect of a search undertaken under this section.
 
-- **(7)** Despite subsection (5), sections 125(4), 131(5)⁠(f), and 133, and subparts 6 and 8 of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under section 225 of this Act.
+- **(7)** Despite subsection (5), sections 125(4), 131(5)﻿(f), and 133, and subparts 6 and 8 of Part 4 of the Search and Surveillance Act 2012 do not apply to any goods forfeited to the Crown under section 225 of this Act.
 
 ## History
 
-- Section 144(1)⁠(a): amended, on 2 July 2004, by section 24(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 144(1)﻿(a): amended, on 2 July 2004, by section 24(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 144(2): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 144(2)⁠(a): amended, on 2 July 2004, by section 24(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 144(2)﻿(a): amended, on 2 July 2004, by section 24(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 144(3): added, on 2 July 2004, by section 24(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 144(4): added, on 2 July 2004, by section 24(3) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 144(4): amended, on 8 December 2009, by section 4(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

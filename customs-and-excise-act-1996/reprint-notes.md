@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Customs and Excise Amendment Act 2015
+
 Customs and Excise (Objectionable Publications) Amendment Act 2015
 
 Customs and Excise Amendment Act 2014
@@ -59,7 +61,7 @@ Limitation Act 2010 (2010 No 110): section 58
 
 Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23): sections 8, 9, 10
 
-Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)⁠(b)
+Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)﻿(b)
 
 Tariff Amendment Act 2009 (2009 No 62): section 9(6)
 
@@ -77,7 +79,7 @@ Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9): section 1
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): sections 180–182
 
-Policing Act 2008 (2008 No 72): section 116(a)⁠(i)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(i)
 
 Customs and Excise Amendment Act (No 3) 2008
 

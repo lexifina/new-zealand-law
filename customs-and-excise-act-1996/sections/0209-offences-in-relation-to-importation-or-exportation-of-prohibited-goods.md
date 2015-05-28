@@ -8,7 +8,7 @@
 
   - **(c)** is knowingly concerned in any importation, exportation, transportation, shipment, unshipment, or landing of goods (other than objectionable publications) to which paragraph (a) or (b) applies; or
 
-  - **(ca)** fails, in breach of section 56(2F), to inform the Secretary of Foreign Affairs and Trade that any goods or electronic publications he or she wishes to export are intended for or may have any of the uses described in an order made under section 56(2)⁠(c); or
+  - **(ca)** fails, in breach of section 56(2F), to inform the Secretary of Foreign Affairs and Trade that any goods or electronic publications he or she wishes to export are intended for or may have any of the uses described in an order made under section 56(2)﻿(c); or
 
   - **(d)** without lawful justification or excuse, removes from a Customs controlled area imported goods the importation of which is prohibited by or under section 54; or
 
@@ -46,7 +46,7 @@
 
 - **(4)** It is not a defence in a prosecution for an offence referred to in subsection (3) that the defendant had no knowledge or no reasonable cause to believe that the goods in respect of which the offence was committed were prohibited imports or prohibited exports, as the case may be.
 
-- **(4A)** However, it is a defence in a prosecution for an offence relating to an export of goods prohibited by or under section 56(1)⁠(c) if the defendant proves that, through no fault of the relevant exporter, the relevant exporter did not actually receive the Secretary's notice of the prohibition sent under section 56(2D).
+- **(4A)** However, it is a defence in a prosecution for an offence relating to an export of goods prohibited by or under section 56(1)﻿(c) if the defendant proves that, through no fault of the relevant exporter, the relevant exporter did not actually receive the Secretary's notice of the prohibition sent under section 56(2D).
 
 - **(5)** Every person who commits an offence against subsection (1A) is liable on conviction,—
 
@@ -62,24 +62,24 @@
 
     - **(i)** it is committed before or after the commencement of section 132B of that Act; and
 
-    - **(ii)** the publication that was the subject of the offence is objectionable (within the meaning of that Act) because it does (to any extent) any or all of the things specified in section 132A(2)⁠(a) to (c) of that Act; and
+    - **(ii)** the publication that was the subject of the offence is objectionable (within the meaning of that Act) because it does (to any extent) any or all of the things specified in section 132A(2)﻿(a) to (c) of that Act; and
 
   - **(c)** is a **relevant offence** as defined in section 145A(1) of that Act (which relates to extraterritorial jurisdiction).
 
 ## History
 
-- Section 209(1)⁠(a): amended, on 22 February 2005, by section 42(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 209(1)⁠(b): amended, on 22 February 2005, by section 42(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 209(1)⁠(c): amended, on 22 February 2005, by section 42(4) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 209(1)⁠(ca): inserted, on 6 March 2007, by section 20(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 209(1)⁠(d): amended, on 22 February 2005, by section 42(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 209(1)⁠(e): amended, on 22 February 2005, by section 42(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 209(1)⁠(e): amended, on 22 February 2005, by section 42(4) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(1)﻿(a): amended, on 22 February 2005, by section 42(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(1)﻿(b): amended, on 22 February 2005, by section 42(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(1)﻿(c): amended, on 22 February 2005, by section 42(4) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(1)﻿(ca): inserted, on 6 March 2007, by section 20(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 209(1)﻿(d): amended, on 22 February 2005, by section 42(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(1)﻿(e): amended, on 22 February 2005, by section 42(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(1)﻿(e): amended, on 22 February 2005, by section 42(4) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(1A): substituted, on 17 September 2008, by section 12 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Section 209(1B): inserted, on 22 February 2005, by section 42(3) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(3): amended, on 6 March 2007, by section 20(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 209(4A): inserted, on 6 March 2007, by section 20(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 209(5): added, on 22 February 2005, by section 42(5) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 209(5)⁠(a): amended, on 7 May 2015, by section 4(1) of the Customs and Excise (Objectionable Publications) Amendment Act 2015 (2015 No 43).
+- Section 209(5)﻿(a): amended, on 7 May 2015, by section 4(1) of the Customs and Excise (Objectionable Publications) Amendment Act 2015 (2015 No 43).
 - Section 209(6): replaced, on 7 May 2015, by section 4(2) of the Customs and Excise (Objectionable Publications) Amendment Act 2015 (2015 No 43).

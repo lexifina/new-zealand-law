@@ -10,8 +10,8 @@
 
   - **(d)** by a Customs officer in the performance of his or her duties under this Act.
 
-- **(2)** The chief executive may, by notice in writing, vary or revoke any conditions to which a permit granted by the chief executive under subsection (1)⁠(c) is subject, or may revoke those conditions and impose new conditions or may revoke the permit completely.
+- **(2)** The chief executive may, by notice in writing, vary or revoke any conditions to which a permit granted by the chief executive under subsection (1)﻿(c) is subject, or may revoke those conditions and impose new conditions or may revoke the permit completely.
 
-- **(3)** Notwithstanding subsection (1)⁠(b), while goods remain subject to the control of the Customs, the chief executive may revoke any notice of delivery given in respect of those goods.
+- **(3)** Notwithstanding subsection (1)﻿(b), while goods remain subject to the control of the Customs, the chief executive may revoke any notice of delivery given in respect of those goods.
 
-- **(4)** A person who is dissatisfied with a decision of the chief executive under subsection (1)⁠(c) or subsection (2) may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
+- **(4)** A person who is dissatisfied with a decision of the chief executive under subsection (1)﻿(c) or subsection (2) may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.

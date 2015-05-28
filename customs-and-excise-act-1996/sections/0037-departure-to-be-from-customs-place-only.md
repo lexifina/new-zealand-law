@@ -22,12 +22,12 @@
 
 - **(3)** The provisions of section 25(1A) to (1C) apply with any necessary modifications in respect of—
 
-  - **(a)** any authorisation given by the chief executive under subsection (2)⁠(b); and
+  - **(a)** any authorisation given by the chief executive under subsection (2)﻿(b); and
 
   - **(b)** any departure from a place in New Zealand (other than a Customs place) in reliance on such an authorisation.
 
 ## History
 
-- Section 37(1)⁠(b): substituted, on 2 July 2004, by section 14 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 37(1)﻿(b): substituted, on 2 July 2004, by section 14 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 37(2): substituted, on 24 September 2009, by section 7 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Section 37(3): added, on 24 September 2009, by section 7 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).

@@ -4,7 +4,7 @@
 
   - **(a)** a lump sum payable under section 61DA or section 61DC or section 61DD of that Act:
 
-  - **(b)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)⁠(d) or (da) of that Act:
+  - **(b)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)﻿(d) or (da) of that Act:
 
   - **(c)** an allowance established by regulations made under section 303 of the Education Act 1989.
 
@@ -20,9 +20,9 @@
 
 - **(4)** Nothing in subsection (3) applies in respect of persons who are exempted by regulations or a special direction made under the Immigration Act 2009 from, as the case may require, the requirement to—
 
-  - **(a)** apply for a visa or entry permission in the prescribed manner under section 103(1)⁠(b), (c), and (d) of that Act; or
+  - **(a)** apply for a visa or entry permission in the prescribed manner under section 103(1)﻿(b), (c), and (d) of that Act; or
 
-  - **(b)** complete documentation on departure from New Zealand under section 119(1)⁠(c) of that Act.
+  - **(b)** complete documentation on departure from New Zealand under section 119(1)﻿(c) of that Act.
 
 - **(5)** The information referred to in subsection (3) is as follows:
 
@@ -50,7 +50,7 @@
 
 - Section 280: substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 280 heading: amended, on 9 April 2008, by section 5(1) of the Customs and Excise (Social Assistance) Amendment Act 2008 (2008 No 25).
-- Section 280(1)⁠(b): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
-- Section 280(1)⁠(c): added, on 6 March 2007, by section 22 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 280(1)﻿(b): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 280(1)﻿(c): added, on 6 March 2007, by section 22 of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 280(2): substituted, on 9 April 2008, by section 5(2) of the Customs and Excise (Social Assistance) Amendment Act 2008 (2008 No 25).
 - Section 280(4): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

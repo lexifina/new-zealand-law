@@ -20,9 +20,9 @@
 
 - **(2A)** For the purposes of subsection (2), the chief executive may indicate to the person at the time of the commission of the alleged offence or as soon as practicable after that whether the chief executive considers that the offence is an offence to which this section applies.
 
-- **(2B)** The amount referred to in subsection (2)⁠(c) must not exceed one-third of the maximum total monetary penalty to which the person would be liable if the person were convicted of the offence by a court.
+- **(2B)** The amount referred to in subsection (2)﻿(c) must not exceed one-third of the maximum total monetary penalty to which the person would be liable if the person were convicted of the offence by a court.
 
-- **(3)** If the chief executive accepts payment of an amount under subsection (2)⁠(c), the offender is not liable to be prosecuted for the offence in respect of which the payment was made.
+- **(3)** If the chief executive accepts payment of an amount under subsection (2)﻿(c), the offender is not liable to be prosecuted for the offence in respect of which the payment was made.
 
 - **(4)** If the chief executive declines to exercise his or her power under subsection (2), the admission in writing made by the offender is not admissible as evidence in any prosecution for that offence.
 

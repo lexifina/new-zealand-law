@@ -6,7 +6,7 @@
 
   - **(a)** shall, in addition to the matters referred to in subsection (1), inform the appellant of the provisions of subsections (5) and (6); and
 
-  - **(b)** shall be served on the appellant by personal service or by post in accordance with section 284(4)⁠(b).
+  - **(b)** shall be served on the appellant by personal service or by post in accordance with section 284(4)﻿(b).
 
 - **(3)** At the hearing of an appeal before an Authority the appellant and the chief executive may call evidence and shall be given an opportunity to be heard either in person or by a person authorised by the appellant or the chief executive, as the case may be, in that behalf whether or not that person is a barrister or solicitor of the High Court.
 

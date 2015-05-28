@@ -8,9 +8,9 @@
 
 - **(2)** The chief executive may at any time impose such conditions as he or she thinks fit in respect of goods or a class of goods to which an Order in Council made for the purposes of this section relates.
 
-- **(3)** An approval that was given by the Minister under subsection (1)⁠(a) (as in force before the commencement of this subsection) and that was in force immediately before that commencement continues in force after that commencement as if it had been given (and may be amended, revoked, or revoked and replaced) by the chief executive under subsection (1)⁠(a) (as in force after that commencement).
+- **(3)** An approval that was given by the Minister under subsection (1)﻿(a) (as in force before the commencement of this subsection) and that was in force immediately before that commencement continues in force after that commencement as if it had been given (and may be amended, revoked, or revoked and replaced) by the chief executive under subsection (1)﻿(a) (as in force after that commencement).
 
 ## History
 
-- Section 81(1)⁠(a): amended, on 24 June 2014, by section 13(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 81(1)﻿(a): amended, on 24 June 2014, by section 13(1) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 81(3): inserted, on 24 June 2014, by section 13(2) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).

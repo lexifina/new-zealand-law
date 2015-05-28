@@ -18,7 +18,7 @@
 
   - **(b)** comply with any Customs direction as to the movement of the craft within the Customs place, and as to the unloading of goods or the disembarkation of crew or passengers from the craft.
 
-- **(3)** The particulars and supporting documents referred to in subsection (2)⁠(a) need not include information that has already been supplied to the Customs in any form and manner approved in writing by the chief executive under section 21(1)⁠(a) or otherwise.
+- **(3)** The particulars and supporting documents referred to in subsection (2)﻿(a) need not include information that has already been supplied to the Customs in any form and manner approved in writing by the chief executive under section 21(1)﻿(a) or otherwise.
 
 ## History
 

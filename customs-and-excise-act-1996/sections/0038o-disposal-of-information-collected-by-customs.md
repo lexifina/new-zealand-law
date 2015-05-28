@@ -8,7 +8,7 @@
 
 - **(2)** The Customs must, at least once every 6 months after this section comes into force, determine whether the retention of the information by the Customs continues to be necessary for that purpose and, if it is not, must dispose of the information promptly.
 
-- **(3)** This section does not limit section 38L(3)⁠(a).
+- **(3)** This section does not limit section 38L(3)﻿(a).
 
 ## History
 

@@ -1,6 +1,6 @@
 # Section 235: Determinations where relief granted
 
-- **(1)** If the chief executive decides, under section 233(1)⁠(c), to grant relief, the chief executive may do so by making any of the following determinations:
+- **(1)** If the chief executive decides, under section 233(1)﻿(c), to grant relief, the chief executive may do so by making any of the following determinations:
 
   - **(a)** that the goods be given to the applicant or to another person who, but for the seizure, is entitled to their possession:
 

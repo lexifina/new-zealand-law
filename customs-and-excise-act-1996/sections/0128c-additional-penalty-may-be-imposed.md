@@ -1,6 +1,6 @@
 # Section 128C: Additional penalty may be imposed
 
-- **(1)** The additional penalties specified in subsection (2) are imposed (as the case may be) on a person to whom a penalty notice is issued under section 128A(1) if the penalty remains unpaid by the due date referred to in section 128A(3), unless the chief executive decides that the notice should not have been issued following a request for review under section 128A(3)⁠(b).
+- **(1)** The additional penalties specified in subsection (2) are imposed (as the case may be) on a person to whom a penalty notice is issued under section 128A(1) if the penalty remains unpaid by the due date referred to in section 128A(3), unless the chief executive decides that the notice should not have been issued following a request for review under section 128A(3)﻿(b).
 
 - **(2)** The additional penalties are—
 

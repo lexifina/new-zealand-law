@@ -20,7 +20,7 @@
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $25,000.
 
-- **(2A)** Every person who commits an offence against subsection (1)⁠(b), (c), or (d) involving goods that are tobacco is liable on conviction,—
+- **(2A)** Every person who commits an offence against subsection (1)﻿(b), (c), or (d) involving goods that are tobacco is liable on conviction,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $20,000, or to both; or
 
@@ -34,7 +34,7 @@
 
   - **(c)** in either case, to a fine of an amount not exceeding 3 times the value of the goods to which the offence relates.
 
-- **(4)** Every person who commits an offence against subsection (1)⁠(e) involving goods that are tobacco is liable on conviction,—
+- **(4)** Every person who commits an offence against subsection (1)﻿(e) involving goods that are tobacco is liable on conviction,—
 
   - **(a)** in the case of an individual, to a term of imprisonment not exceeding 6 months or to a fine not exceeding $20,000, or to both; or
 
@@ -44,8 +44,8 @@
 
 ## History
 
-- Section 200(1)⁠(a): substituted, on 2 July 2004, by section 38 of the Customs and Excise Amendment Act 2004 (2004 No 55).
-- Section 200(1)⁠(ab): inserted, on 2 July 2004, by section 38 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 200(1)﻿(a): substituted, on 2 July 2004, by section 38 of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 200(1)﻿(ab): inserted, on 2 July 2004, by section 38 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 200(2): amended, on 24 September 2009, by section 11(1) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Section 200(2A): inserted, on 24 September 2009, by section 11(2) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Section 200(3): amended, on 24 September 2009, by section 11(3) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).

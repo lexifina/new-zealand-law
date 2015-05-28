@@ -10,7 +10,7 @@
 
   - **(a)** section 11(2) and (3) (which relates to an application for a licence); and
 
-  - **(b)** section 12 (except subsections (3)⁠(c), (4), and (5)) (which relates to the grant or refusal of a licence).
+  - **(b)** section 12 (except subsections (3)﻿(c), (4), and (5)) (which relates to the grant or refusal of a licence).
 
 ## History
 

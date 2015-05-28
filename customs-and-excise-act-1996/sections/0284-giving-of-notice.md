@@ -54,15 +54,15 @@
 
 ## History
 
-- Section 284(1)⁠(a): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 284(1)⁠(g): substituted, on 3 June 1998, by section 8(1) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
-- Section 284(1)⁠(g): amended, on 24 June 2014, by section 31(1)⁠(a) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 284(1)⁠(g): amended, on 24 June 2014, by section 31(1)⁠(b) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 284(2)⁠(f): substituted, on 3 June 1998, by section 8(2) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
-- Section 284(2)⁠(f): amended, on 24 June 2014, by section 31(2)⁠(a) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 284(2)⁠(f): amended, on 24 June 2014, by section 31(2)⁠(b) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 284(3)⁠(e): substituted, on 3 June 1998, by section 8(3) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
-- Section 284(3)⁠(e): amended, on 24 June 2014, by section 31(3)⁠(a) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 284(3)⁠(e): amended, on 24 June 2014, by section 31(3)⁠(b) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 284(4)⁠(d): amended, on 24 June 2014, by section 31(4)⁠(a) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 284(4)⁠(d): amended, on 24 June 2014, by section 31(4)⁠(b) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 284(1)﻿(a): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 284(1)﻿(g): substituted, on 3 June 1998, by section 8(1) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
+- Section 284(1)﻿(g): amended, on 24 June 2014, by section 31(1)﻿(a) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 284(1)﻿(g): amended, on 24 June 2014, by section 31(1)﻿(b) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 284(2)﻿(f): substituted, on 3 June 1998, by section 8(2) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
+- Section 284(2)﻿(f): amended, on 24 June 2014, by section 31(2)﻿(a) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 284(2)﻿(f): amended, on 24 June 2014, by section 31(2)﻿(b) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 284(3)﻿(e): substituted, on 3 June 1998, by section 8(3) of the Customs and Excise Amendment Act (No 2) 1998 (1998 No 38).
+- Section 284(3)﻿(e): amended, on 24 June 2014, by section 31(3)﻿(a) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 284(3)﻿(e): amended, on 24 June 2014, by section 31(3)﻿(b) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 284(4)﻿(d): amended, on 24 June 2014, by section 31(4)﻿(a) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 284(4)﻿(d): amended, on 24 June 2014, by section 31(4)﻿(b) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).

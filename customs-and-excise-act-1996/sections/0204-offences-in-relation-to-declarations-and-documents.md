@@ -12,7 +12,7 @@
 
   - **(a)** that the declaration, statement, or document, as the case may be, was not erroneous; or
 
-  - **(b)** in the case of a prosecution for an offence against subsection (1)⁠(b), that the document was genuine.
+  - **(b)** in the case of a prosecution for an offence against subsection (1)﻿(b), that the document was genuine.
 
 - **(3)** Every person who commits an offence against subsection (1) is liable on conviction,—
 
