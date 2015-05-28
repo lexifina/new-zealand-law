@@ -42,13 +42,13 @@
 
 ## History
 
-- Section 51(1)(a): amended, on 30 March 2009, by section 27 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section 51(1)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 26(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 51(1)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 26(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 51(1)(c): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 109(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 51(1)(d): amended, on 1 July 2003, by section 160 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 51(1)(e): added, on 1 July 2003, by section 160 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 51(1)(e): amended, on 25 November 2003, by section 162 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 51(4)(a): amended, on 1 April 2014, by section 137 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 51(4)(b): amended, on 24 March 1988 (applying to every person who becomes liable to be registered under this Act on or after 24 March 1988), by section 15(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 51(1)﻿(a): amended, on 30 March 2009, by section 27 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section 51(1)﻿(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 26(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 51(1)﻿(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 26(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 51(1)﻿(c): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 109(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 51(1)﻿(d): amended, on 1 July 2003, by section 160 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 51(1)﻿(e): added, on 1 July 2003, by section 160 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 51(1)﻿(e): amended, on 25 November 2003, by section 162 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 51(4)﻿(a): amended, on 1 April 2014, by section 137 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 51(4)﻿(b): amended, on 24 March 1988 (applying to every person who becomes liable to be registered under this Act on or after 24 March 1988), by section 15(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 51(7): added, on 19 December 1989, by section 14 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).

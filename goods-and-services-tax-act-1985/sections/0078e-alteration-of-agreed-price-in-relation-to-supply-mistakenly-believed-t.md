@@ -2,11 +2,11 @@
 
 Where—
 
-- **(a)** a supplier and a recipient have agreed in writing that a supply is the supply of a going concern, and the supplier has accordingly treated the supply as being chargeable with tax at the rate of 0% under section 11(1)(m); and
+- **(a)** a supplier and a recipient have agreed in writing that a supply is the supply of a going concern, and the supplier has accordingly treated the supply as being chargeable with tax at the rate of 0% under section 11(1)﻿(m); and
 
-- **(b)** the contract or agreement for the supply contains no provision for an increase to the agreed price arising in the event that the supply is not a supply that comes within the provisions of section 11(1)(m), or does not otherwise contemplate or provide for the consequences if tax is not chargeable at the rate of 0%; and
+- **(b)** the contract or agreement for the supply contains no provision for an increase to the agreed price arising in the event that the supply is not a supply that comes within the provisions of section 11(1)﻿(m), or does not otherwise contemplate or provide for the consequences if tax is not chargeable at the rate of 0%; and
 
-- **(c)** the supply does not come within the provisions of section 11(1)(m),—
+- **(c)** the supply does not come within the provisions of section 11(1)﻿(m),—
 
 the supplier may increase the consideration for the supply by an amount equal to the agreed price in the contract or agreement multiplied by a percentage equal to the percentage specified in section 8(1) applicable to that supply.
 

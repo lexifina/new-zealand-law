@@ -22,9 +22,9 @@
 
 ## History
 
-- Section 85(1) *non-reviewable contract*: amended (with effect on 3 December 1985), on 8 August 1986, by section 37(1)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 85(1) *non-reviewable contract* paragraph (a): amended (with effect on 3 December 1985), on 8 August 1986, by section 37(1)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 85(1) *non-reviewable contract* paragraph (b): amended (with effect on 3 December 1985), on 8 August 1986, by section 37(1)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 85(1) *non-reviewable contract* paragraph (c): amended (with effect on 3 December 1985), on 8 August 1986, by section 37(1)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 85(1) *non-reviewable contract* paragraph (c): amended (with effect on 3 December 1985), on 8 August 1986, by section 37(1)(c) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 85(1) *non-reviewable contract*: amended (with effect on 3 December 1985), on 8 August 1986, by section 37(1)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 85(1) *non-reviewable contract* paragraph (a): amended (with effect on 3 December 1985), on 8 August 1986, by section 37(1)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 85(1) *non-reviewable contract* paragraph (b): amended (with effect on 3 December 1985), on 8 August 1986, by section 37(1)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 85(1) *non-reviewable contract* paragraph (c): amended (with effect on 3 December 1985), on 8 August 1986, by section 37(1)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 85(1) *non-reviewable contract* paragraph (c): amended (with effect on 3 December 1985), on 8 August 1986, by section 37(1)﻿(c) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 85(1) *reviewable contract*: substituted (with effect on 3 December 1985), on 8 August 1986, by section 37(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).

@@ -50,12 +50,12 @@
 
 - Section 60(1): substituted (with effect on 3 December 1985), on 8 August 1986, by section 31(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 60(1B): inserted, on 17 July 2013, by section 143 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 60(2) proviso: amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 60(3): amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 60(2) proviso: amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 60(3): amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 60(6): added (with effect on 3 December 1985), on 8 August 1986, by section 31(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 60(6): amended, on 1 July 2003, by section 161 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 60(6): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 113(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 60(6)(a): amended, on 25 November 2003, by section 167(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 60(6)﻿(a): amended, on 25 November 2003, by section 167(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 60(7): added, on 10 October 2000 (applying on and after 10 October 2000), by section 113(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 60(7)(a): amended, on 25 November 2003, by section 167(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 60(7)(b): amended, on 25 November 2003, by section 167(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 60(7)﻿(a): amended, on 25 November 2003, by section 167(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 60(7)﻿(b): amended, on 25 November 2003, by section 167(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

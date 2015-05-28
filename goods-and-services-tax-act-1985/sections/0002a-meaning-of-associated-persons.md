@@ -58,9 +58,9 @@
 
     - **(ii)** person C is associated with person A under any one of paragraphs (a) to (h).
 
-- **(2)** For the purpose of subsection (1)(a), **group of persons** has the meaning set out in section YA 1 of the Income Tax Act 2007.
+- **(2)** For the purpose of subsection (1)﻿(a), **group of persons** has the meaning set out in section YA 1 of the Income Tax Act 2007.
 
-- **(3)** For the purpose of subsection (1)(a) and (1)(b)—
+- **(3)** For the purpose of subsection (1)﻿(a) and (1)﻿(b)—
 
   - **(a)** **market value circumstance** has the meaning set out in section YA 1 of the Income Tax Act 2007, as if the reference to this Act in paragraph (e) of the definition were to the Goods and Services Tax Act 1985:
 
@@ -68,11 +68,11 @@
 
   - **(c)** **voting interest** has the meaning set out in paragraph (a) of the definition of *voting interest* in section YA 1 of the Income Tax Act 2007.
 
-- **(4)** For the purpose of subsection (1)(a) and (1)(b), if a person (person A) and another person (person B) are **associated persons** under any of subsection (1)(c) to (1)(i), person A is treated as holding anything held by person B.
+- **(4)** For the purpose of subsection (1)﻿(a) and (1)﻿(b), if a person (person A) and another person (person B) are **associated persons** under any of subsection (1)﻿(c) to (1)﻿(i), person A is treated as holding anything held by person B.
 
 - **(5)**
 
-- **(6)** For the purpose of subsection (1)(c)—
+- **(6)** For the purpose of subsection (1)﻿(c)—
 
   - **(a)** persons are connected by blood relationship if they are within the second degree of relationship:
 
@@ -80,26 +80,26 @@
 
   - **(c)** persons are connected by adoption if one has been adopted as the child of the other or as a child of a person who is within the first degree of relationship to the other.
 
-- **(7)** For the purpose of subsection (1)(g) and (1)(h), **settlor** has the meaning set out in section YA 1 of the Income Tax Act 2007.
+- **(7)** For the purpose of subsection (1)﻿(g) and (1)﻿(h), **settlor** has the meaning set out in section YA 1 of the Income Tax Act 2007.
 
-- **(8)** Subsection (1)(i) does not apply if 2 persons (persons A and B) are both associated with a third person (person C) under subsection (1)(c).
+- **(8)** Subsection (1)﻿(i) does not apply if 2 persons (persons A and B) are both associated with a third person (person C) under subsection (1)﻿(c).
 
 ## History
 
 - Section 2A: inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 83(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 2A(1)(bb): inserted, on 1 January 2005, by section 141 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 2A(1)(c): substituted, on 26 April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
-- Section 2A(1)(c)(iv): repealed, on 18 December 2006, by section 211(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 2A(1)(cb): inserted, on 18 December 2006, by section 211(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 2A(1)(f): substituted, on 8 December 2009, by section 145(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 2A(1)(g): substituted, on 27 March 2001 (applying on and after 10 October 2000), by section 61(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 2A(1)(h): substituted, on 8 December 2009, by section 145(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 2A(1)﻿(bb): inserted, on 1 January 2005, by section 141 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 2A(1)﻿(c): substituted, on 26 April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
+- Section 2A(1)﻿(c)﻿(iv): repealed, on 18 December 2006, by section 211(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 2A(1)﻿(cb): inserted, on 18 December 2006, by section 211(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 2A(1)﻿(f): substituted, on 8 December 2009, by section 145(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 2A(1)﻿(g): substituted, on 27 March 2001 (applying on and after 10 October 2000), by section 61(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 2A(1)﻿(h): substituted, on 8 December 2009, by section 145(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 2A(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2A(3)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2A(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 2A(3)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 2A(3)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2A(3)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2A(3)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 2A(3)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2A(3)﻿(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2A(5): repealed, on 26 April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(6): amended, on 26 April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
-- Section 2A(6)(b): substituted, on 1 April 2007, by section 3(2) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
+- Section 2A(6)﻿(b): substituted, on 1 April 2007, by section 3(2) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Section 2A(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

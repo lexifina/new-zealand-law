@@ -34,13 +34,13 @@
 
 - **(1B)** The following supplies are excluded from the exemption under subsection (1):
 
-  - **(a)** a supply of financial services that, in the absence of subsection (1)(a), would be charged with tax at the rate of 0% under section 11A:
+  - **(a)** a supply of financial services that, in the absence of subsection (1)﻿(a), would be charged with tax at the rate of 0% under section 11A:
 
   - **(b)** a supply described in paragraph (b) of the definition of associated supply:
 
-  - **(c)** a supply of goods and services which (although being part of a supply of goods and services which, but for this paragraph, would be an exempt supply under subsection (1)(a)) is not in itself, as between the supplier of that first-mentioned supply and the recipient, a supply of financial services in respect of which subsection (1)(a) applies.
+  - **(c)** a supply of goods and services which (although being part of a supply of goods and services which, but for this paragraph, would be an exempt supply under subsection (1)﻿(a)) is not in itself, as between the supplier of that first-mentioned supply and the recipient, a supply of financial services in respect of which subsection (1)﻿(a) applies.
 
-- **(2)** A supplier and a recipient may agree, in writing, that a supply under subsection (1)(cb) is not an exempt supply if—
+- **(2)** A supplier and a recipient may agree, in writing, that a supply under subsection (1)﻿(cb) is not an exempt supply if—
 
   - **(a)** the lease was entered into before 16 May 2000; and
 
@@ -60,16 +60,16 @@
 
 ## History
 
-- Section 14(1)(a): substituted, on 19 December 1989 (applying to supplies made on or after 19 December 1989), by section 8(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 14(1)(a): amended, on 3 April 2006, by section 289(1)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 14(1)(a)(i): repealed, on 3 April 2006, by section 289(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 14(1)(a)(ii): repealed, on 3 April 2006, by section 289(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 14(1)(c): substituted, on 1 August 1990 (applying to supplies made on or after 1 August 1990), by section 6(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Section 14(1)(ca): inserted (with effect on 3 December 1985), on 8 August 1986, by section 12(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 14(1)(cb): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 92(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 14(1)(d): substituted, on 1 August 1990 (applying to supplies made on or after 1 August 1990), by section 6(2) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Section 14(1)(e): added (with effect on 3 December 1985), on 8 August 1986, by section 12(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 14(1)(e): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 92(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 14(1B): inserted, on 3 April 2006 (applying in relation to the insertion of section 14(1B)(b) for supplies of financial services that are made on or after 3 April 2006), by section 289(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 14(1)﻿(a): substituted, on 19 December 1989 (applying to supplies made on or after 19 December 1989), by section 8(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 14(1)﻿(a): amended, on 3 April 2006, by section 289(1)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 14(1)﻿(a)﻿(i): repealed, on 3 April 2006, by section 289(1)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 14(1)﻿(a)﻿(ii): repealed, on 3 April 2006, by section 289(1)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 14(1)﻿(c): substituted, on 1 August 1990 (applying to supplies made on or after 1 August 1990), by section 6(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 14(1)﻿(ca): inserted (with effect on 3 December 1985), on 8 August 1986, by section 12(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 14(1)﻿(cb): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 92(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 14(1)﻿(d): substituted, on 1 August 1990 (applying to supplies made on or after 1 August 1990), by section 6(2) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 14(1)﻿(e): added (with effect on 3 December 1985), on 8 August 1986, by section 12(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 14(1)﻿(e): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 92(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 14(1B): inserted, on 3 April 2006 (applying in relation to the insertion of section 14(1B)﻿(b) for supplies of financial services that are made on or after 3 April 2006), by section 289(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 14(2): added, on 10 October 2000 (applying on and after 10 October 2000), by section 92(5) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 14(3): substituted, on 25 November 2003 (applying to an amount of penalty, interest, charge or fee that is imposed on or after 1 July 2003), by section 152(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

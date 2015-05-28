@@ -16,4 +16,4 @@
 
 - Section 56(6): amended, on 1 October 2007, by section 296(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 56(6): amended, on 1 April 1991, by section 5(8) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 56(6): amended (with effect on 17 March 1988), on 24 March 1988, by section 2(7)(b) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
+- Section 56(6): amended (with effect on 17 March 1988), on 24 March 1988, by section 2(7)﻿(b) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).

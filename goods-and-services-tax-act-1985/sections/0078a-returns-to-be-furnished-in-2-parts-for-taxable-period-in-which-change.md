@@ -28,6 +28,6 @@
 
 - Section 78A: inserted, on 28 July 1988, by section 4(1) of the Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
 - Section 78A(1): amended, on 23 March 1989, by section 21(1) of the Finance Act 1989 (1989 No 13).
-- Section 78A(4): amended, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by section 297(1)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 78A(4): amended, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by section 297(1)﻿(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 78A(5): added, on 23 March 1989, by section 21(2) of the Finance Act 1989 (1989 No 13).
-- Section 78A(5): amended, on 1 April 2008, by section 297(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 78A(5): amended, on 1 April 2008, by section 297(1)﻿(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

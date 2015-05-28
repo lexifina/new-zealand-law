@@ -37,7 +37,7 @@
 - Section 48A(1): substituted (with effect on 1 February 2004), on 21 December 2004 (applying for the 2003–04 and subsequent income years), by section 156(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 48A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 48A(2): amended (with effect on 4 November 1988), on 19 December 1989, by section 13(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 48A(2)(c)(ii): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 108(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 48A(2)﻿(c)﻿(ii): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 108(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 48A(3): amended, on 1 April 2008, by section 278(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48A(3)(a): amended, on 1 April 2008, by section 278(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48A(3)(b)(i): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 108(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 48A(3)﻿(a): amended, on 1 April 2008, by section 278(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48A(3)﻿(b)﻿(i): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 108(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

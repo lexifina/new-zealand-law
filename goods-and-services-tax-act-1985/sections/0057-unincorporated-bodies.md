@@ -38,7 +38,7 @@
 
 - Section 57(1): repealed, on 10 October 2000 (applying on 10 October 2000), by section 111(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 57(2): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 111(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 57(2)(e): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 111(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 57(2)﻿(e): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 111(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 57(3): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 111(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 57(3A): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 111(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 57(3B): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 111(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

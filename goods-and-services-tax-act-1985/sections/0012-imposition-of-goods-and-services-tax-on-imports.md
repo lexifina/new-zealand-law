@@ -77,12 +77,12 @@
 - Section 12: substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 12(1): amended, on 20 May 2010 (applying to the importation of goods on or after 1 October 2010), by section 47(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 12(1A): inserted, on 27 September 2001, by section 3 of the Goods and Services Tax Amendment Act 2001 (2001 No 68).
-- Section 12(2)(c): amended, on 1 January 2013, by section 103 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 12(2)(d): inserted, on 1 January 2013, by section 103 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 12(4)(a): amended, on 10 October 2000 (applying on and after 1 October 1996), by section 91(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 12(4)(c): amended, on 1 October 1996, by section 53(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
-- Section 12(4)(c) proviso: amended, on 10 October 2000 (applying on and after 10 October 2000), by section 91(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 12(4)(d): amended, on 1 October 1996, by section 53(2) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
-- Section 12(4)(d)(ii): amended, on 21 June 2005, by section 156 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 12(4)(e): substituted, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).
-- Section 12(4)(f): repealed, on 10 October 2000 (applying on and after 10 October 2000), by section 91(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 12(2)﻿(c): amended, on 1 January 2013, by section 103 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 12(2)﻿(d): inserted, on 1 January 2013, by section 103 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 12(4)﻿(a): amended, on 10 October 2000 (applying on and after 1 October 1996), by section 91(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 12(4)﻿(c): amended, on 1 October 1996, by section 53(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 12(4)﻿(c) proviso: amended, on 10 October 2000 (applying on and after 10 October 2000), by section 91(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 12(4)﻿(d): amended, on 1 October 1996, by section 53(2) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 12(4)﻿(d)﻿(ii): amended, on 21 June 2005, by section 156 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 12(4)﻿(e): substituted, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 12(4)﻿(f): repealed, on 10 October 2000 (applying on and after 10 October 2000), by section 91(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

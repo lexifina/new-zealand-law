@@ -21,13 +21,13 @@
 
   - **(b)** if no input tax was deducted under section 20(3) in relation to the goods or services, the person must apply the new apportionment rules set out in sections 21 to 21G and subsection (2C).
 
-- **(2C)** For the purpose of subsection (2B)(b), the first adjustment period is treated as beginning on the date of acquisition of the goods or services and ending on the date that is the first balance date falling after the later of—
+- **(2C)** For the purpose of subsection (2B)﻿(b), the first adjustment period is treated as beginning on the date of acquisition of the goods or services and ending on the date that is the first balance date falling after the later of—
 
   - **(a)** the date on which the goods or services were first used for making taxable supplies:
 
   - **(b)** the date on which the person becomes a registered person.
 
-- **(3)** Subsection (2)(a) to (c) do not apply to a supply that wholly or partly consists of land.
+- **(3)** Subsection (2)﻿(a) to (c) do not apply to a supply that wholly or partly consists of land.
 
 ## History
 

@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if a registered person, who qualifies under section 15,—
 
-  - **(a)** applies under section 15B(5)(b) or 15C to change the basis on which the person's taxable period is set; or
+  - **(a)** applies under section 15B(5)﻿(b) or 15C to change the basis on which the person's taxable period is set; or
 
   - **(b)** is required because of section 39B of the Tax Administration Act 1994 to change the basis on which the person's taxable period is set.
 
@@ -15,5 +15,5 @@
 ## History
 
 - Section 15D: inserted, on 1 October 2007, by section 291(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 15D(1)(a): amended, on 1 October 2007, by section 215(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 15D(1)﻿(a): amended, on 1 October 2007, by section 215(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 15D(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

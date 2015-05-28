@@ -14,7 +14,7 @@
 
 - **(1AA)** Subsection (1) also applies if a registered person sells a debt to a third party and then reacquires the debt.
 
-- **(1AB)** A registered person who is required to account for tax payable on a payments basis under either section 19 or section 19A must apply this section only to supplies made by the person to which any one of sections 9(2)(b), 9(3)(b) and 26A applies.
+- **(1AB)** A registered person who is required to account for tax payable on a payments basis under either section 19 or section 19A must apply this section only to supplies made by the person to which any one of sections 9(2)﻿(b), 9(3)﻿(b) and 26A applies.
 
 - **(1A)** Where a registered person has, in respect of the supply by that registered person of any contract of insurance (being a supply charged with tax pursuant to section 8(1)),—
 
@@ -28,7 +28,7 @@
 
 - **(2)** Where any amount in respect of which a deduction has been made in accordance with subsection (1) is at any time wholly or partly recovered by the registered person, that portion of the amount of the deduction allowable under subsection (1) as the amount of the bad debt recovered bears to the bad debt written off shall be deemed to be the tax charged in relation to a taxable supply made during the taxable period in which the bad debt is wholly or partly recovered.
 
-- **(3)** This section does not apply when the taxable supply is one made by a principal to an agent as described in section 60(1B)(a) if the agent has been paid for the supply described in section 60(1B)(b).
+- **(3)** This section does not apply when the taxable supply is one made by a principal to an agent as described in section 60(1B)﻿(a) if the agent has been paid for the supply described in section 60(1B)﻿(b).
 
 ## History
 

@@ -8,9 +8,9 @@
 
   - **(b)** they are acquiring the goods with the intention of using them for making taxable supplies; and
 
-  - **(c)** they do not intend to use the land as a principal place of residence for them or a person associated with them under section 2A(1)(c).
+  - **(c)** they do not intend to use the land as a principal place of residence for them or a person associated with them under section 2A(1)﻿(c).
 
-- **(2B)** For the purposes of subsection (2)(a), a recipient who is a registered person, or who expects to be a registered person, must provide their registration number to the supplier at or before the date of settlement.
+- **(2B)** For the purposes of subsection (2)﻿(a), a recipient who is a registered person, or who expects to be a registered person, must provide their registration number to the supplier at or before the date of settlement.
 
 - **(3)** The supplier may rely on the information provided as required by subsection (2) in determining the tax treatment of the supply.
 
@@ -28,7 +28,7 @@
 
   - **(b)** is acquiring the goods or services with the intention of using them for making taxable supplies; and
 
-  - **(c)** does not intend to use the land as a principal place of residence for them or a person associated with them under section 2A(1)(c).
+  - **(c)** does not intend to use the land as a principal place of residence for them or a person associated with them under section 2A(1)﻿(c).
 
 - **(7)** When a supply is made to a person who is, for the purposes of the supply, an agent acting on behalf of an undisclosed principal, the agent must provide their registration number to the supplier at or before the date of settlement.
   If the agent does not have a registration number, their tax file number may be provided in its place.

@@ -12,7 +12,7 @@
 
     - **(ii)** the value of the consideration agreed by the supplier and the recipient, if subsection (2B) applies.
 
-- **(2B)** The value of consideration for a supply of goods and services is determined under subsection (2)(b)(ii) if—
+- **(2B)** The value of consideration for a supply of goods and services is determined under subsection (2)﻿(b)﻿(ii) if—
 
   - **(a)** the supply is of a right to receive a specified number of emissions units at a future date; and
 
@@ -38,7 +38,7 @@
 
   - **(b)** the recipient is entitled to make a deduction under section 20(3) in respect of the supply, or would be entitled to make such a deduction if—
 
-    - **(i)** the amount of the deduction were determined under section 3A(3)(e) instead of under section 3A(3)(a):
+    - **(i)** the amount of the deduction were determined under section 3A(3)﻿(e) instead of under section 3A(3)﻿(a):
 
     - **(ii)** there were consideration for the supply:
 
@@ -52,7 +52,7 @@
 
   - **(b)** from the time of the supply, applies the goods and services for the purpose of making taxable supplies.
 
-- **(3B)** If a supply of financial services is charged with tax at a rate of 0% under section 11A(1)(q) or (r) or gives rise to a deduction for the supplier under section 20C—
+- **(3B)** If a supply of financial services is charged with tax at a rate of 0% under section 11A(1)﻿(q) or (r) or gives rise to a deduction for the supplier under section 20C—
 
   - **(a)** subsection (3) does not apply to the supply; and
 
@@ -188,22 +188,22 @@
 
 ## History
 
-- Section 10(2)(b): substituted (with effect on 1 July 2010), on 29 August 2011, by section 237(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 10(2)﻿(b): substituted (with effect on 1 July 2010), on 29 August 2011, by section 237(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 10(2B): inserted (with effect on 1 July 2010), on 29 August 2011, by section 237(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 10(3): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 89(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 10(3): amended, on 3 April 2006 (applying for supplies made on or after 1 October 1986), by section 287(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 10(3): amended, on 1 January 2005, by section 148(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(3)(b): substituted, on 3 April 2006, by section 287(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 10(3)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3)﻿(b): substituted, on 3 April 2006, by section 287(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 10(3)﻿(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3A): substituted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 10(3AB): inserted, on 3 April 2006 (applying for supplies made on or after 1 October 1986), by section 287(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 10(3B): inserted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 10(3C): inserted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(3C)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(3C)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3C)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3C)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3D): inserted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 10(3D)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(3D)(b)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3D)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3D)﻿(b)﻿(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(3E): inserted, on 1 January 2005, by section 148(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 10(4): substituted (with effect on 3 December 1985), on 8 August 1986, by section 8(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 10(4): amended, on 6 October 2009, by section 708 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -219,15 +219,15 @@
 - Section 10(6) proviso: amended, on 20 May 2010 (applying to supplies made on or after 1 October 2010), by section 46(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 10(6) proviso: amended, on 1 July 1989 (applying to supplies made on and after 1 July 1989), by section 16(1) of the Finance Act 1989 (1989 No 13).
 - Section 10(7): substituted, on 18 December 2006 (applying for fringe benefits provided or granted on or after 18 December 2006), by section 213(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 10(7)(a): amended, on 1 April 2008, by section 272(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 10(7)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(7)﻿(a): amended, on 1 April 2008, by section 272(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 10(7)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(7A): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 89(6) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 10(7A): amended, on 1 April 2014, by section 124 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 10(7B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 9(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 10(8): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 9(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 10(8): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 89(7) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 10(8)(a): amended, on 12 December 1995, by section 4(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
-- Section 10(8)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 8(7)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 10(8)﻿(a): amended, on 12 December 1995, by section 4(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 10(8)﻿(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 8(7)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 10(10): substituted, on 10 April 1995, by section 5(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 10(12): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 10(12A): repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
@@ -238,8 +238,8 @@
 - Section 10(15B): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 10(15C): inserted, on 1 January 2005, by section 148(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 10(15C): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(15C)(a)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 10(15C)(b)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(15C)﻿(a)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(15C)﻿(b)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(16): repealed, on 10 October 2000 (applying on 10 October 2000), by section 89(9) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 10(16A): repealed, on 10 October 2000 (applying on 10 October 2000), by section 89(9) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 10(17): repealed, on 10 October 2000 (applying on 10 October 2000), by section 89(9) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

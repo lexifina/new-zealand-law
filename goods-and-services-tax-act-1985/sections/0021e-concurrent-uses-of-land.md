@@ -7,9 +7,7 @@
 
 - **(3)** The extent to which the land is used for making taxable supplies is calculated as a percentage using the formula—
 
-|  | consideration for taxable supply | × 100 |
-| --- | --- | --- |
-| total consideration for supply |  |  |
+> (consideration for taxable supply ÷ total consideration for supply) × 100.
 
 - **(4)** In the formula in subsection (3),—
 
@@ -25,15 +23,13 @@
 
     - **(ii)** if no rental income is paid or payable in relation to the non-taxable use of the land, the market value of rental income that would have been paid or payable since the land was acquired if the land had been used for this purpose.
 
-- **(5)** For the purposes of subsection (4), if the person disposes of the land to an associated person, or if the amount of rental income is not an arm's length amount, subsection (4)(a)(i) and (b)(i) do not apply, and the amount of the consideration is measured under subsection (4)(a)(ii) and (b)(ii).
+- **(5)** For the purposes of subsection (4), if the person disposes of the land to an associated person, or if the amount of rental income is not an arm's length amount, subsection (4)﻿(a)﻿(i) and (b)﻿(i) do not apply, and the amount of the consideration is measured under subsection (4)﻿(a)﻿(ii) and (b)﻿(ii).
 
-- **(6)** For the purposes of subsection (4)(a)(ii) and (b)(ii), if the market value of the land or the market value of rental income is not readily identifiable, the person may use another method to provide a fair and reasonable estimate of the market value.
+- **(6)** For the purposes of subsection (4)﻿(a)﻿(ii) and (b)﻿(ii), if the market value of the land or the market value of rental income is not readily identifiable, the person may use another method to provide a fair and reasonable estimate of the market value.
 
 - **(7)** If a person is required to estimate the extent of taxable use of the land under this section and the land has at any time been used in a month solely for making non-taxable supplies, the person must calculate the percentage use for the adjustment period on a month by month basis, calculated using the formula—
 
-|  | months | × result under subsection (3) |
-| --- | --- | --- |
-| total months |  |  |
+> (months ÷ total months) × result under subsection (3).
 
 - **(8)** In the formula in subsection (7),—
 

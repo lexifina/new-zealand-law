@@ -18,7 +18,7 @@
 
     - **(ii)** in a 12-month period that includes the time, make a total value of taxable supplies to persons other than the companies that is at least 75% of the total value of all supplies made in that period by the companies to persons other than the companies.
 
-- **(1B)** Despite subsections (1) and (4)(a), a person registered under section 54B may not apply to be a member of a group of companies or for a further company to be a member of a group of companies, if the resulting group would have both resident and non-resident persons as members.
+- **(1B)** Despite subsections (1) and (4)﻿(a), a person registered under section 54B may not apply to be a member of a group of companies or for a further company to be a member of a group of companies, if the resulting group would have both resident and non-resident persons as members.
 
 - **(2)** Where 2 or more companies apply to be members of a group of companies for the purposes of this section, and the Commissioner is satisfied that they are eligible to be members of a group of companies pursuant to subsection (1), they shall be members of a group of companies from the beginning of such taxable period as is determined by the Commissioner.
 
@@ -46,7 +46,7 @@
 
 - **(5)** Where any member of a group of companies has ceased to be eligible to be a member of that group, and—
 
-  - **(a)** that member or the representative member of that group of companies notifies the Commissioner of that cessation pursuant to section 53(1)(d); or
+  - **(a)** that member or the representative member of that group of companies notifies the Commissioner of that cessation pursuant to section 53(1)﻿(d); or
 
   - **(b)** the Commissioner is otherwise satisfied that any member of a group of companies has ceased to be so eligible,—
 
@@ -58,7 +58,7 @@
 
   - **(a)** any taxable activity carried on by a member of the group shall be deemed to be carried on by the representative member and not to be carried on by any other member of the group; and
 
-  - **(b)** all members of the group shall have the same taxable period pursuant to sections 15 to 15E and the same accounting basis pursuant to section 19or section 19A; and
+  - **(b)** all members of the group shall have the same taxable period pursuant to sections 15 to 15E and the same accounting basis pursuant to section 19 or section 19A; and
 
   - **(c)** subject to paragraphs (db) and (dc), any taxable supply of goods and services by a member of the group to another member of the group may be disregarded; and
 
@@ -101,33 +101,33 @@
 ## History
 
 - Section 55(1): substituted (with effect on 1 October 2007), on 19 December 2007, by section 279(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 55(1)(a): amended, on 1 April 2008, by section 279(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 55(1)(a)(iii): amended (with effect on 1 April 2011), on 2 November 2012, by section 223(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 55(1)(a)(iv): added, on 29 August 2011, by section 242 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 55(1)﻿(a): amended, on 1 April 2008, by section 279(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 55(1)﻿(a)﻿(iii): amended (with effect on 1 April 2011), on 2 November 2012, by section 223(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 55(1)﻿(a)﻿(iv): added, on 29 August 2011, by section 242 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 55(1B): inserted, on 1 April 2014, by section 142 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 55(3): substituted (with effect on 1 October 2001), on 18 December 2006, by section 218(3) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 55(4): amended, on 18 December 2006, by section 218(6)(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 55(4)(d): amended, on 18 December 2006, by section 218(6)(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 55(4): amended, on 18 December 2006, by section 218(6)﻿(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 55(4)﻿(d): amended, on 18 December 2006, by section 218(6)﻿(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 55(4AA): repealed, on 18 December 2006, by section 218(7) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 55(4A): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 110(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 55(5)(a): substituted, on 23 September 1997, by section 115 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 55(5)﻿(a): substituted, on 23 September 1997, by section 115 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 55(7): amended, on 1 January 2005, by section 164(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(b): amended, on 1 October 2007, by section 295 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 55(7)(b): amended, on 1 April 1991, by section 5(7) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 55(7)(c): substituted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 10(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
-- Section 55(7)(d): amended, on 1 January 2005, by section 164(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(da): inserted (with effect on 3 December 1985), on 8 August 1986, by section 29(3) of the Goods and Services Act Amendment Act 1986 (1986 No 43).
-- Section 55(7)(dab): inserted, on 1 January 2005, by section 164(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(db): inserted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 10(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
-- Section 55(7)(db): amended, on 25 November 2003, by section 164(4)(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(db): amended, on 25 November 2003, by section 164(4)(b) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(db): amended, on 25 November 2003, by section 164(4)(c) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(dc): inserted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 10(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
-- Section 55(7)(dc): amended, on 25 November 2003, by section 164(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(dc): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 110(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 55(7)(dd): inserted (with effect on 1 April 2011), on 2 November 2012, by section 223(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 55(7)(de): inserted (with effect on 1 April 2011), on 2 November 2012, by section 223(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 55(7)﻿(b): amended, on 1 October 2007, by section 295 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 55(7)﻿(b): amended, on 1 April 1991, by section 5(7) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 55(7)﻿(c): substituted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 10(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 55(7)﻿(d): amended, on 1 January 2005, by section 164(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 55(7)﻿(da): inserted (with effect on 3 December 1985), on 8 August 1986, by section 29(3) of the Goods and Services Act Amendment Act 1986 (1986 No 43).
+- Section 55(7)﻿(dab): inserted, on 1 January 2005, by section 164(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 55(7)﻿(db): inserted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 10(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 55(7)﻿(db): amended, on 25 November 2003, by section 164(4)﻿(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 55(7)﻿(db): amended, on 25 November 2003, by section 164(4)﻿(b) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 55(7)﻿(db): amended, on 25 November 2003, by section 164(4)﻿(c) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 55(7)﻿(dc): inserted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 10(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 55(7)﻿(dc): amended, on 25 November 2003, by section 164(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 55(7)﻿(dc): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 110(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 55(7)﻿(dd): inserted (with effect on 1 April 2011), on 2 November 2012, by section 223(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 55(7)﻿(de): inserted (with effect on 1 April 2011), on 2 November 2012, by section 223(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 55(7B): inserted, on 1 January 2005, by section 164(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 55(8): amended (with effect on 1 July 1994), on 14 September 1994, by section 7 of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 55(8): amended (with effect on 3 December 1985), on 8 August 1986, by section 29(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 55(8)(c): amended, on 1 August 1990, by section 14 of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 55(8)﻿(c): amended, on 1 August 1990, by section 14 of the Goods and Services Tax Amendment Act 1990 (1990 No 64).

@@ -12,9 +12,9 @@ A registered person who receives a supply of services that is treated by section
 
 - **(e)** the time by which payment of the consideration for the supply is required:
 
-- **(f)** the amount of the consideration for the supply that the registered person has treated as not affecting the value of the supply in reliance on section 10(15C)(a):
+- **(f)** the amount of the consideration for the supply that the registered person has treated as not affecting the value of the supply in reliance on section 10(15C)﻿(a):
 
-- **(g)** the amount of the consideration for the supply that the registered person has treated as not affecting the value of the supply in reliance on section 10(15C)(b).
+- **(g)** the amount of the consideration for the supply that the registered person has treated as not affecting the value of the supply in reliance on section 10(15C)﻿(b).
 
 ## History
 

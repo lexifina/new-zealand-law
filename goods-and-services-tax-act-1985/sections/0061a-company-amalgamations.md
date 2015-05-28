@@ -58,12 +58,12 @@
 
   the deduction shall be available to, or tax will be charged to, the amalgamated company.
 
-- **(6)** Where an amalgamating company ceases to exist on an amalgamation, section 51(1)(a) shall apply as if all supplies made by the amalgamating company had been made by the amalgamated company.
+- **(6)** Where an amalgamating company ceases to exist on an amalgamation, section 51(1)﻿(a) shall apply as if all supplies made by the amalgamating company had been made by the amalgamated company.
 
 ## History
 
 - Section 61A: inserted (with effect on 1 July 1994), on 14 September 1994, by section 8 of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 61A(1): substituted, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 61A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 61A(2)(f): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 115(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 61A(4)(b): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 115(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 61A(2)﻿(f): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 115(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 61A(4)﻿(b): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 115(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

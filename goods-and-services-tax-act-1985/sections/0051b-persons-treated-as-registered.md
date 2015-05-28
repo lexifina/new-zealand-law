@@ -8,7 +8,7 @@
 
     - **(i)** the person selling the goods, if subparagraph (ii) does not apply; or
 
-    - **(ii)** the person whose goods are sold, if the person supplies a written statement under section 5(2)(a) to the person selling the goods and the Commissioner considers that the written statement is incorrect:
+    - **(ii)** the person whose goods are sold, if the person supplies a written statement under section 5(2)﻿(a) to the person selling the goods and the Commissioner considers that the written statement is incorrect:
 
   - **(c)** a person whose registration has been cancelled under section 52(5) with effect from the original date of registration:
 
@@ -16,15 +16,15 @@
 
 - **(2)** If a person referred to in subsection (1) represents that tax is being charged on a supply that they make in a taxable period, the person is liable to pay the amount of the tax.
 
-- **(3)** If a person is treated by subsection (1)(c) as being a registered person, the person is treated as being registered from the original date of registration to the date when the Commissioner cancels the registration.
+- **(3)** If a person is treated by subsection (1)﻿(c) as being a registered person, the person is treated as being registered from the original date of registration to the date when the Commissioner cancels the registration.
 
-- **(4)** For the purposes of this Act, in relation to a supply to which section 11(1)(mb) applies, a recipient who is treated as a supplier under section 5(23)—
+- **(4)** For the purposes of this Act, in relation to a supply to which section 11(1)﻿(mb) applies, a recipient who is treated as a supplier under section 5(23)—
 
   - **(a)** is treated as registered from the date of the supply under section 5(23); and
 
   - **(b)** must apply under section 51(2) to the Commissioner for registration.
 
-- **(5)** A person who is treated as registered under subsection (4)(b) may ask the Commissioner to cancel their registration under section 52(2) once they have accounted for output tax as required under section 5(23).
+- **(5)** A person who is treated as registered under subsection (4)﻿(b) may ask the Commissioner to cancel their registration under section 52(2) once they have accounted for output tax as required under section 5(23).
 
 - **(6)** For the purposes of subsection (5), section 5(3) does not apply if—
 
@@ -35,7 +35,7 @@
 ## History
 
 - Section 51B: inserted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by section 158(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 51B(1)(d): inserted, on 1 April 2014, by section 138 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 51B(1)﻿(d): inserted, on 1 April 2014, by section 138 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 51B(4): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51B(5): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51B(6): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

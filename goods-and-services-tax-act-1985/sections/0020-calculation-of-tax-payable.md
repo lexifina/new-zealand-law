@@ -2,7 +2,7 @@
 
 - **(1)** In respect of each taxable period every registered person shall calculate the amount of tax payable by that registered person in accordance with the provisions of this section.
 
-- **(2)** Notwithstanding any other provision in this Act, no deduction of input tax and no deduction calculated under section 25(2)(b) or (5) shall be made in respect of a supply, unless—
+- **(2)** Notwithstanding any other provision in this Act, no deduction of input tax and no deduction calculated under section 25(2)﻿(b) or (5) shall be made in respect of a supply, unless—
 
   - **(a)** a tax invoice or debit note or credit note, in relation to that supply, has been provided in accordance with sections 24, 24BA, and 25 and is held by the registered person making that deduction at the time that any return in respect of that supply is furnished; or
 
@@ -20,23 +20,23 @@
 
   - **(a)** in the case of a registered person who is required to account for tax payable on an invoice basis pursuant to section 19, the amount of the following:
 
-    - **(i)** input tax in relation to the supply of goods and services (not being a supply of secondhand goods to which section 3A(1)(c) of the input tax definition applies), made to that registered person during that taxable period:
+    - **(i)** input tax in relation to the supply of goods and services (not being a supply of secondhand goods to which section 3A(1)﻿(c) of the input tax definition applies), made to that registered person during that taxable period:
 
-    - **(ia)** input tax in relation to the supply of secondhand goods to which section 3A(1)(c) of the input tax definition applies, to the extent that a payment in respect of that supply has been made during that taxable period:
+    - **(ia)** input tax in relation to the supply of secondhand goods to which section 3A(1)﻿(c) of the input tax definition applies, to the extent that a payment in respect of that supply has been made during that taxable period:
 
     - **(ii)** input tax invoiced or paid, whichever is the earlier, pursuant to section 12 during that taxable period:
 
-    - **(iii)** any amount calculated in accordance with any one of sections 25(2)(b), 25(5), 25AA(2)(b) or 25AA(3)(b); and
+    - **(iii)** any amount calculated in accordance with any one of sections 25(2)﻿(b), 25(5), 25AA(2)﻿(b) or 25AA(3)﻿(b); and
 
   - **(b)** in the case of a registered person who is required to account for tax payable on a payments basis or a hybrid basis pursuant to section 19, the amount of the following:
 
-    - **(i)** input tax in relation to the supply of goods and services made to that registered person, being a supply of goods and services which is deemed to take place pursuant to section 9(1) or section 9(3)(a) or section 9(3)(aa) or section 9(6), to the extent that a payment in respect of that supply has been made during the taxable period:
+    - **(i)** input tax in relation to the supply of goods and services made to that registered person, being a supply of goods and services which is deemed to take place pursuant to section 9(1) or section 9(3)﻿(a) or section 9(3)﻿(aa) or section 9(6), to the extent that a payment in respect of that supply has been made during the taxable period:
 
     - **(ii)** input tax paid pursuant to section 12 during that taxable period:
 
     - **(iii)** input tax in relation to the supply of goods and services made during that taxable period to that registered person, not being a supply of goods and services to which subparagraph (i) applies:
 
-    - **(iv)** any amount calculated in accordance with any one of sections 25(2)(b), 25(5), 25AA(2)(b) or 25AA(3)(b), to the extent that a payment has been made in respect of that amount; and
+    - **(iv)** any amount calculated in accordance with any one of sections 25(2)﻿(b), 25(5), 25AA(2)﻿(b) or 25AA(3)﻿(b), to the extent that a payment has been made in respect of that amount; and
 
   - **(c)**
 
@@ -62,7 +62,7 @@
 
   - **(db)** an amount equal to the tax fraction of the payment of a recovered amount to which section 5(13B) applies; and
 
-  - **(e)** any amount calculated under sections 21D(1) and (3)(a), and 21F; and
+  - **(e)** any amount calculated under sections 21D(1) and (3)﻿(a), and 21F; and
 
   - **(ea)**
 
@@ -102,9 +102,9 @@
 
 - **(3C)** For the purposes of subsection (3), and if subsections (3D) or (3L) do not apply,—
 
-  - **(a)** input tax as defined in section 3A(1)(a) or (c) may be deducted to the extent to which the goods or services are used for, or are available for use in, making taxable supplies:
+  - **(a)** input tax as defined in section 3A(1)﻿(a) or (c) may be deducted to the extent to which the goods or services are used for, or are available for use in, making taxable supplies:
 
-  - **(b)** input tax as defined in section 3A(1)(b) may be deducted to the extent to which the goods are used for, or are available for use in, making taxable supplies other than—
+  - **(b)** input tax as defined in section 3A(1)﻿(b) may be deducted to the extent to which the goods are used for, or are available for use in, making taxable supplies other than—
 
     - **(i)** the delivery of the goods to a person in New Zealand:
 
@@ -131,15 +131,15 @@
 
 - **(3H)** The extent to which a deduction for input tax is allowed is calculated using the formula—
 
-> full input tax deduction × percentage intended use
+> full input tax deduction × percentage intended use.
 
 - **(3I)** In the formula in subsection (3H),—
 
   - **(a)** **full input tax deduction** is the total amount of input tax on the supply:
 
-  - **(b)** **percentage intended use** has the meaning set out in section 21G(1)(b).
+  - **(b)** **percentage intended use** has the meaning set out in section 21G(1)﻿(b).
 
-- **(3J)** For a supply to which section 11(1)(mb) applies, the recipient must,—
+- **(3J)** For a supply to which section 11(1)﻿(mb) applies, the recipient must,—
 
   - **(a)** on acquisition,—
 
@@ -184,15 +184,15 @@
 
   - **(b)** in the case of a registered person who is required to account for tax payable on a payments basis under section 19—
 
-    - **(i)** to the extent that payment for the supply has been received during the taxable period, if the supply is a supply of goods and services which is deemed to take place under any one of sections 9(1), 9(3)(a), 9(3)(aa), 9(6), 9(8), 25(2)(a), 25(4) and is not treated by section 8(4B) as being made in New Zealand; or
+    - **(i)** to the extent that payment for the supply has been received during the taxable period, if the supply is a supply of goods and services which is deemed to take place under any one of sections 9(1), 9(3)﻿(a), 9(3)﻿(aa), 9(6), 9(8), 25(2)﻿(a), 25(4) and is not treated by section 8(4B) as being made in New Zealand; or
 
-    - **(ib)** to the extent that payment for the supply has been made during the taxable period, if the supply is a supply of services that is treated as being made in New Zealand by section 8(4B) together with any one of sections 9(1), 9(3)(a), 9(3)(aa), 9(6), 9(8), 25AA(2)(a) or 25AA(3)(a); or
+    - **(ib)** to the extent that payment for the supply has been made during the taxable period, if the supply is a supply of services that is treated as being made in New Zealand by section 8(4B) together with any one of sections 9(1), 9(3)﻿(a), 9(3)﻿(aa), 9(6), 9(8), 25AA(2)﻿(a) or 25AA(3)﻿(a); or
 
     - **(ii)** if the supply of goods and services is made during the taxable period by the registered person and neither of subparagraphs (i) and (ib) applies; or
 
-  - **(c)** in the case of a registered person who is required to account for tax payable under section 21D(1) and (3)(b), for the relevant adjustment period.
+  - **(c)** in the case of a registered person who is required to account for tax payable under section 21D(1) and (3)﻿(b), for the relevant adjustment period.
 
-- **(4B)** A person who is treated under section 5(23) as a supplier of goods under section 11(1)(mb) is denied a deduction under subsection (3) in relation to the supply.
+- **(4B)** A person who is treated under section 5(23) as a supplier of goods under section 11(1)﻿(mb) is denied a deduction under subsection (3) in relation to the supply.
   However, this subsection does not apply to a person required to account for tax under section 5(23) who is either a registered person or later becomes a registered person and uses the relevant goods for making taxable supplies.
 
 - **(5)** If, in relation to any taxable period and any registered person, the total amount that may be deducted under subsection (3) exceeds the aggregate amount of the output tax of that registered person attributable to that taxable period, the amount of the excess shall, subject to this Act, be refunded to that registered person by the Commissioner pursuant to section 46.
@@ -200,58 +200,58 @@
 ## History
 
 - Section 20(2): amended, on 25 November 2003, by section 154(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(2)(a): amended, on 19 December 2007, by section 276 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 20(2)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 20(2)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 20(2)(c): added (with effect on 3 December 1985), on 8 August 1986, by section 17(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 20(2)(c): amended, on 1 January 2005, by section 154(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(2)(d): added, on 1 January 2005, by section 154(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(2)(d): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(2)(e): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(3)(a): amended, on 25 November 2003, by section 154(3)(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(3)(a)(i): amended, on 25 November 2003, by section 154(3)(b) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(3)(a)(i): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 99(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 20(3)(a)(i): amended, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 6(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
-- Section 20(3)(a)(ia): inserted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 6(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
-- Section 20(3)(a)(ia): amended, on 25 November 2003, by section 154(3)(c) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(3)(a)(ia): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 99(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 20(3)(a)(ii): amended, on 25 November 2003, by section 154(3)(d) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(3)(a)(ii): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 20(3)(a)(ii): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(4)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 20(3)(a)(ii): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(4)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 20(3)(a)(iii): substituted, on 25 November 2003, by section 154(3)(e) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(3)(b): amended, on 25 November 2003, by section 154(4)(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(3)(b): amended, on 1 April 1991, by section 4(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 20(3)(b)(i): amended, on 25 November 2003, by section 154(4)(b) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(3)(b)(i): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 20(3)(b)(ii): amended, on 25 November 2003, by section 154(4)(c) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(3)(b)(ii): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 20(3)(b)(iii): amended, on 25 November 2003, by section 154(4)(d) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(3)(b)(iii): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(7) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 20(3)(b)(iv): substituted, on 25 November 2003, by section 154(4)(e) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(3)(c): repealed (with effect on 3 December 1985), on 8 August 1986, by section 17(9)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 20(3)(d): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 99(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 20(3)(d) proviso subparagraph (i): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(9)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 20(3)(d) proviso subparagraph (iii): added (with effect on 3 December 1985), on 8 August 1986, by section 17(10) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 20(3)(d) proviso subparagraph (iii): amended, on 25 November 2003, by section 154(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(3)(d) proviso subparagraph (iii): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 99(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 20(3)(d) proviso subparagraph (iv): added (with effect on 3 December 1985), on 8 August 1986, by section 17(10) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 20(3)(d) proviso subparagraph (iva): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 99(5) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 20(3)(d) proviso subparagraph (iva): amended, on 25 November 2003, by section 154(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(3)(d) proviso subparagraph (v): substituted, on 19 December 1998, by section 416(1) of the Accident Insurance Act 1998 (1998 No 114).
-- Section 20(3)(d) proviso subparagraph (v): amended (with effect on 1 January 2005), on 2 November 2012, by section 214(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 20(3)(d) proviso subparagraph (v): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 20(3)(d) proviso subparagraph (v): amended, on 1 April 2002, by section 338 of the Accident Compensation Act 2001 (2001 No 49).
-- Section 20(3)(d) proviso subparagraph (vi): inserted (with effect on 1 January 2005), on 2 November 2012, by section 214(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 20(3)(da): repealed, on 1 August 1990, by section 8(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Section 20(3)(db): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 99(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 20(3)(e): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(3)(ea): repealed, on 10 October 2000 (applying on 10 October 2000), by section 99(7) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 20(3)(g): added, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 11(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
-- Section 20(3)(g): amended, on 25 November 2003, by section 154(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(3)(h): added, on 25 November 2003, by section 154(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(3)(hb): inserted (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 130(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 20(3)(i): added, on 25 November 2003, by section 154(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(2)﻿(a): amended, on 19 December 2007, by section 276 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 20(2)﻿(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(2)﻿(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(2)﻿(c): added (with effect on 3 December 1985), on 8 August 1986, by section 17(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(2)﻿(c): amended, on 1 January 2005, by section 154(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(2)﻿(d): added, on 1 January 2005, by section 154(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(2)﻿(d): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(2)﻿(e): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3)﻿(a): amended, on 25 November 2003, by section 154(3)﻿(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)﻿(a)﻿(i): amended, on 25 November 2003, by section 154(3)﻿(b) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)﻿(a)﻿(i): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 99(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3)﻿(a)﻿(i): amended, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 6(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 20(3)﻿(a)﻿(ia): inserted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 6(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 20(3)﻿(a)﻿(ia): amended, on 25 November 2003, by section 154(3)﻿(c) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)﻿(a)﻿(ia): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 99(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3)﻿(a)﻿(ii): amended, on 25 November 2003, by section 154(3)﻿(d) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)﻿(a)﻿(ii): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 20(3)﻿(a)﻿(ii): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(4)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(3)﻿(a)﻿(ii): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(4)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(3)﻿(a)﻿(iii): substituted, on 25 November 2003, by section 154(3)﻿(e) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)﻿(b): amended, on 25 November 2003, by section 154(4)﻿(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)﻿(b): amended, on 1 April 1991, by section 4(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 20(3)﻿(b)﻿(i): amended, on 25 November 2003, by section 154(4)﻿(b) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)﻿(b)﻿(i): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(3)﻿(b)﻿(ii): amended, on 25 November 2003, by section 154(4)﻿(c) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)﻿(b)﻿(ii): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 20(3)﻿(b)﻿(iii): amended, on 25 November 2003, by section 154(4)﻿(d) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)﻿(b)﻿(iii): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(7) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(3)﻿(b)﻿(iv): substituted, on 25 November 2003, by section 154(4)﻿(e) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)﻿(c): repealed (with effect on 3 December 1985), on 8 August 1986, by section 17(9)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(3)﻿(d): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 99(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3)﻿(d) proviso subparagraph (i): amended (with effect on 3 December 1985), on 8 August 1986, by section 17(9)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(3)﻿(d) proviso subparagraph (iii): added (with effect on 3 December 1985), on 8 August 1986, by section 17(10) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(3)﻿(d) proviso subparagraph (iii): amended, on 25 November 2003, by section 154(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)﻿(d) proviso subparagraph (iii): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 99(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3)﻿(d) proviso subparagraph (iv): added (with effect on 3 December 1985), on 8 August 1986, by section 17(10) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 20(3)﻿(d) proviso subparagraph (iva): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 99(5) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3)﻿(d) proviso subparagraph (iva): amended, on 25 November 2003, by section 154(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)﻿(d) proviso subparagraph (v): substituted, on 19 December 1998, by section 416(1) of the Accident Insurance Act 1998 (1998 No 114).
+- Section 20(3)﻿(d) proviso subparagraph (v): amended (with effect on 1 January 2005), on 2 November 2012, by section 214(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 20(3)﻿(d) proviso subparagraph (v): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 20(3)﻿(d) proviso subparagraph (v): amended, on 1 April 2002, by section 338 of the Accident Compensation Act 2001 (2001 No 49).
+- Section 20(3)﻿(d) proviso subparagraph (vi): inserted (with effect on 1 January 2005), on 2 November 2012, by section 214(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 20(3)﻿(da): repealed, on 1 August 1990, by section 8(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 20(3)﻿(db): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 99(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3)﻿(e): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3)﻿(ea): repealed, on 10 October 2000 (applying on 10 October 2000), by section 99(7) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3)﻿(g): added, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 11(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 20(3)﻿(g): amended, on 25 November 2003, by section 154(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)﻿(h): added, on 25 November 2003, by section 154(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(3)﻿(hb): inserted (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 130(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 20(3)﻿(i): added, on 25 November 2003, by section 154(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3) proviso: substituted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by section 149(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 20(3) second proviso: repealed (with effect on 1 April 1988), on 24 March 1988 (applying to supplies made on or after 1 April 1988), by section 10(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 20(3) third proviso: repealed (with effect on 1 April 1988), on 24 March 1988 (applying to supplies made on or after 1 April 1988), by section 10(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
@@ -267,8 +267,8 @@
 - Section 20(3H): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3I): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3J): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(3J)(a)(iii): amended (with effect on 1 April 2011), on 2 November 2012, by section 214(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 20(3J)(b): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 130(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 20(3J)﻿(a)﻿(iii): amended (with effect on 1 April 2011), on 2 November 2012, by section 214(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 20(3J)﻿(b): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 130(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 20(3JB): inserted (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 130(4) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 20(3K): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3K): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by section 190(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -278,11 +278,11 @@
 - Section 20(3LC): inserted (with effect on 1 April 2014), on 30 June 2014, by section 190(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 20(3M): inserted, on 1 April 2014, by section 130(6) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 20(4): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 99(8) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 20(4)(b)(i): amended, on 25 November 2003, by section 154(7)(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(4)(b)(ib): inserted, on 25 November 2003, by section 154(7)(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(4)(b)(ii): substituted, on 25 November 2003, by section 154(7)(b) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 20(4)(b)(ii): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 20(4)(c): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(4)﻿(b)﻿(i): amended, on 25 November 2003, by section 154(7)﻿(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(4)﻿(b)﻿(ib): inserted, on 25 November 2003, by section 154(7)﻿(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(4)﻿(b)﻿(ii): substituted, on 25 November 2003, by section 154(7)﻿(b) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(4)﻿(b)﻿(ii): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(4)﻿(c): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(4B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(4B): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by section 190(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 20(5): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 99(9) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

@@ -34,7 +34,7 @@
 
   - **(g)** if the supply is treated as having been made under section 5(11B) at the time a casino count takes place:
 
-  - **(h)** if section 8(4B)(b)(ii) applies, the supply is treated as having been made on the last day in the adjustment period when the percentage actual use of the services falls below 95%.
+  - **(h)** if section 8(4B)﻿(b)﻿(ii) applies, the supply is treated as having been made on the last day in the adjustment period when the percentage actual use of the services falls below 95%.
 
 - **(2A)** Despite subsection (1), a supply to which section 5(11G) applies is treated as taking place at the time the token, stamp or voucher is redeemed.
 
@@ -64,11 +64,11 @@
 
 - **(5)**
 
-- **(6)** Subject to subsection (2)(a), where goods are supplied under an agreement, other than an agreement to hire (as defined in subsection (3)(c)), and the goods or part of them are appropriated under that agreement by the recipient in circumstances where the whole of the consideration is not determined at the time they are appropriated, that supply shall be deemed to take place when and to the extent that any payment under the agreement is due or is received or an invoice relating to the supply is issued by the supplier or the recipient, whichever is the earlier.
+- **(6)** Subject to subsection (2)﻿(a), where goods are supplied under an agreement, other than an agreement to hire (as defined in subsection (3)﻿(c)), and the goods or part of them are appropriated under that agreement by the recipient in circumstances where the whole of the consideration is not determined at the time they are appropriated, that supply shall be deemed to take place when and to the extent that any payment under the agreement is due or is received or an invoice relating to the supply is issued by the supplier or the recipient, whichever is the earlier.
 
 - **(7)** Notwithstanding anything in this section, where any public authority is deemed to have supplied goods and services pursuant to section 5(6), the supply shall, to the extent that the supply is brought to charge as revenue from the Crown, be deemed to take place in the taxable period in which the bringing to charge applies.
 
-- **(8)** Despite subsection (1), if a local authority makes a supply to which section 5(7)(a) applies, the supply is treated as taking place on the earlier of the following dates:
+- **(8)** Despite subsection (1), if a local authority makes a supply to which section 5(7)﻿(a) applies, the supply is treated as taking place on the earlier of the following dates:
 
   - **(a)** the date on which an instalment notice is issued if the instalment notice requires payment of an instalment by a particular date:
 
@@ -88,28 +88,28 @@
 ## History
 
 - Section 9(1): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 6(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
-- Section 9(2)(a): amended, on 3 April 2006, by section 286 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 9(2)(a)(iii): amended, on 1 January 2005, by section 147 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 9(2)(a)(iv): added, on 1 January 2005, by section 147 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 9(2)(b): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
-- Section 9(2)(c) proviso: amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
-- Section 9(2)(d): substituted (with effect on 3 December 1985), on 8 August 1986, by section 7(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(2)(e): replaced, on 17 July 2013, by section 122 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 9(2)(g): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 9(2)(g): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 8(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 9(2)(h): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 8(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 9(2)(h): amended (with effect on 1 April 2011), on 2 November 2012, by section 211(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 9(2)(h): amended (with effect on 1 April 2011), on 2 November 2012, by section 211(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 9(2)﻿(a): amended, on 3 April 2006, by section 286 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 9(2)﻿(a)﻿(iii): amended, on 1 January 2005, by section 147 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 9(2)﻿(a)﻿(iv): added, on 1 January 2005, by section 147 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 9(2)﻿(b): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 9(2)﻿(c) proviso: amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 9(2)﻿(d): substituted (with effect on 3 December 1985), on 8 August 1986, by section 7(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(2)﻿(e): replaced, on 17 July 2013, by section 122 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 9(2)﻿(g): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 9(2)﻿(g): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 8(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 9(2)﻿(h): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 8(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 9(2)﻿(h): amended (with effect on 1 April 2011), on 2 November 2012, by section 211(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 9(2)﻿(h): amended (with effect on 1 April 2011), on 2 November 2012, by section 211(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 9(2A): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 88(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 9(2B): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 88(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 9(3)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 7(2)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 7(2)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(aa): inserted (with effect on 3 December 1985), on 8 August 1986, by section 7(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(aa)(ii): amended, on 19 December 1989, by section 5 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 9(3)(b): amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 9(3)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 7(4)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(c)(i): amended (with effect on 3 December 1985), on 8 August 1986, by section 7(4)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(c)(ii): amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 9(3)﻿(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 7(2)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)﻿(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 7(2)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)﻿(aa): inserted (with effect on 3 December 1985), on 8 August 1986, by section 7(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)﻿(aa)﻿(ii): amended, on 19 December 1989, by section 5 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 9(3)﻿(b): amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 9(3)﻿(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 7(4)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)﻿(c)﻿(i): amended (with effect on 3 December 1985), on 8 August 1986, by section 7(4)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)﻿(c)﻿(ii): amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 9(4): repealed (with effect on 3 December 1985), on 8 August 1986, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 9(5): repealed (with effect on 3 December 1985), on 8 August 1986, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 9(6): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 8(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

@@ -1,6 +1,6 @@
 # Section 21G: Definitions and requirements for apportioned supplies and adjustment periods
 
-- **(1)** For the purposes of this section and sections 8(4B)(b), 9(2)(h), 20(3H), 20G, 21 to 21F, and 21H,—
+- **(1)** For the purposes of this section and sections 8(4B)﻿(b), 9(2)﻿(h), 20(3H), 20G, 21 to 21F, and 21H,—
 
   - **(a)** **percentage actual use**, for a registered person and an adjustment period,—
 
@@ -32,7 +32,7 @@
 
     - **(ii)** ends on the last day of the equivalent taxable period in which the first adjustment period ended.
 
-- **(3)** For the purposes of subsection (2)(b), a registered person who chooses under section 38(1) of the Tax Administration Act 1994 to change their balance date at some time in an income year may realign their subsequent adjustment periods with the new balance date.
+- **(3)** For the purposes of subsection (2)﻿(b), a registered person who chooses under section 38(1) of the Tax Administration Act 1994 to change their balance date at some time in an income year may realign their subsequent adjustment periods with the new balance date.
   However, an affected adjustment period must be of at least 12 months duration and, if the new balance date causes an adjustment period to be shorter than 12 months, the relevant period is extended to the balance date of the following income year.
 
 - **(4)** The number of adjustment periods in which a registered person must determine whether an adjustment is required under sections 20G and 21A, as applicable, may, as the person chooses, be limited to—
@@ -53,13 +53,13 @@
 
 - **(7)** Despite subsection (4) if, after making adjustments for goods or services for the number of adjustment periods, the person subsequently disposes, or is treated as disposing, of the relevant asset, they must make a final adjustment under section 21F in the taxable period in which the disposal occurs.
 
-- **(7B)** If a person disposes, or is treated as disposing, of an asset before the last required adjustment period under subsection (4), then for the purposes of subsection (2)(a)(ii) and (b)(ii), the current adjustment period is treated as—
+- **(7B)** If a person disposes, or is treated as disposing, of an asset before the last required adjustment period under subsection (4), then for the purposes of subsection (2)﻿(a)﻿(ii) and (b)﻿(ii), the current adjustment period is treated as—
 
   - **(a)** ending immediately before the date of the disposal; and
 
   - **(b)** the final adjustment period.
 
-- **(8)** If a person does not choose the number of adjustment periods for an apportioned supply, the limits set out in subsection (4)(a) apply.
+- **(8)** If a person does not choose the number of adjustment periods for an apportioned supply, the limits set out in subsection (4)﻿(a) apply.
 
 ## History
 

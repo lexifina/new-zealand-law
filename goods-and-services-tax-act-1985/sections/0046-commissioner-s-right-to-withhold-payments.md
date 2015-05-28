@@ -14,7 +14,7 @@
 
     - **(ii)** is satisfied that the registered person has complied with the person's tax obligations.
 
-- **(1B)** For the purposes of subsections (1)(a), (4)(a), and (5), for a non-resident person who is registered under section 54B, the reference to a 15-day period is treated as a reference to a 90-day period following the day on which the registered person's return was received by the Commissioner.
+- **(1B)** For the purposes of subsections (1)﻿(a), (4)﻿(a), and (5), for a non-resident person who is registered under section 54B, the reference to a 15-day period is treated as a reference to a 90-day period following the day on which the registered person's return was received by the Commissioner.
 
 - **(2)** If the Commissioner is not satisfied with a return made by a registered person, the Commissioner—
 
@@ -44,7 +44,7 @@
 
   within 15 working days following the day on which the return is received by the Commissioner.
 
-- **(6)** If, but for this subsection, a registered person would be entitled to an amount as a refund under section 19C(8) or 20(5) or 45 or 78B(5)(c) or under the Tax Administration Act 1994, or as a payment of interest under Part 7 of the Tax Administration Act 1994, the Commissioner may apply the amount, in accordance with a request under section 173T of the Tax Administration Act 1994 or in the absence of a request in such order or manner as the Commissioner may determine, in payment of—
+- **(6)** If, but for this subsection, a registered person would be entitled to an amount as a refund under section 19C(8) or 20(5) or 45 or 78B(5)﻿(c) or under the Tax Administration Act 1994, or as a payment of interest under Part 7 of the Tax Administration Act 1994, the Commissioner may apply the amount, in accordance with a request under section 173T of the Tax Administration Act 1994 or in the absence of a request in such order or manner as the Commissioner may determine, in payment of—
 
   - **(a)** tax that is payable by the person:
 

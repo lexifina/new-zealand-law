@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 4(1)(b): substituted (with effect on 3 December 1985), on 8 August 1986, by section 4 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 4(1)﻿(b): substituted (with effect on 3 December 1985), on 8 August 1986, by section 4 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 4(3): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 3 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).

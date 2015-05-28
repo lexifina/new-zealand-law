@@ -22,7 +22,7 @@
 
 - **(4)** Despite section 8(1), subsection (5) applies to a supply of goods that are personal property by a registered person under an agreement if—
 
-  - **(a)** section 9(3)(a) applies to the supply; and
+  - **(a)** section 9(3)﻿(a) applies to the supply; and
 
   - **(b)** the recipient of the supply makes periodic payments to the registered person during the term of the agreement; and
 
@@ -72,11 +72,11 @@
 
   - **(d)** the registered person elects that subsection (9) apply to the supply by treating the supply in that way in a return provided to the Commissioner.
 
-- **(9)** The supply is treated as being made on the day of the date of the invoice, despite section 9(3)(a) if that provision would otherwise apply.
+- **(9)** The supply is treated as being made on the day of the date of the invoice, despite section 9(3)﻿(a) if that provision would otherwise apply.
 
-- **(10)** Despite section 9(1), (2)(a), and (3), subsection (11) applies to a supply by a registered person under an agreement if—
+- **(10)** Despite section 9(1), (2)﻿(a), and (3), subsection (11) applies to a supply by a registered person under an agreement if—
 
-  - **(a)** section 9(3)(a) would apply to the supply in the absence of this subsection; and
+  - **(a)** section 9(3)﻿(a) would apply to the supply in the absence of this subsection; and
 
   - **(b)** the term of the agreement begins before the rate change day and ends after the rate change day; and
 
@@ -92,7 +92,7 @@
 
   - **(b)** the registered person is treated as issuing a tax invoice as required by section 24 for the supply on the day before the rate change day.
 
-- **(12)** Despite section 25(3) and (3C), and section 143A(1)(f) of the Tax Administration Act 1994, subsection (13) applies to a supply by a registered person who has provided a tax invoice in relation to the supply if—
+- **(12)** Despite section 25(3) and (3C), and section 143A(1)﻿(f) of the Tax Administration Act 1994, subsection (13) applies to a supply by a registered person who has provided a tax invoice in relation to the supply if—
 
   - **(a)** the rate change day occurs after the registered person provides the tax invoice for the supply; and
 
@@ -110,7 +110,7 @@
 
   - **(b)** debit note for a supply, the registered person may provide a replacement tax invoice for the supply.
 
-- **(14)** Despite section 5(13)(a), a supply of services under section 5(13) by a registered person who receives a payment under a contract of insurance on or after the rate change day is treated as being made on the day before the rate change day if—
+- **(14)** Despite section 5(13)﻿(a), a supply of services under section 5(13) by a registered person who receives a payment under a contract of insurance on or after the rate change day is treated as being made on the day before the rate change day if—
 
   - **(a)** the payment is made before the rate change day; and
 

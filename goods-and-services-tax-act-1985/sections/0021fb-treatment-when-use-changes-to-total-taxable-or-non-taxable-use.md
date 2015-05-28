@@ -12,18 +12,17 @@
 
     - **(ii)** the adjustment period following the period in which the use was changed.
 
-- **(2)** If the use changes to total taxable use, the person's adjustment for the adjustment period referred to in subsection (1)(c)(ii) is an amount of input tax calculated using the formula—
+- **(2)** If the use changes to total taxable use, the person's adjustment for the adjustment period referred to in subsection (1)﻿(c)﻿(ii) is an amount of input tax calculated using the formula—
 
-| full input tax deduction − actual deduction. |
-| --- |
+> full input tax deduction − actual deduction.
 
 - **(3)** In the formula,—
 
-  - **(a)** **full input tax deduction** is the total amount of input tax on the supply, after taking into account any nominal GST component chargeable under section 20(3J)(a)(i):
+  - **(a)** **full input tax deduction** is the total amount of input tax on the supply, after taking into account any nominal GST component chargeable under section 20(3J)﻿(a)﻿(i):
 
-  - **(b)** **actual deduction** is the amount of deduction already claimed, taking into account adjustments made up to the end of the adjustment period referred to in subsection (1)(c)(ii).
+  - **(b)** **actual deduction** is the amount of deduction already claimed, taking into account adjustments made up to the end of the adjustment period referred to in subsection (1)﻿(c)﻿(ii).
 
-- **(4)** If the use changes to total non-taxable use, the person's adjustment for the adjustment period referred to in subsection (1)(c)(ii) is an amount of output tax that is equal to the amount of the person's actual deduction as described in subsection (3)(b).
+- **(4)** If the use changes to total non-taxable use, the person's adjustment for the adjustment period referred to in subsection (1)﻿(c)﻿(ii) is an amount of output tax that is equal to the amount of the person's actual deduction as described in subsection (3)﻿(b).
 
 ## History
 

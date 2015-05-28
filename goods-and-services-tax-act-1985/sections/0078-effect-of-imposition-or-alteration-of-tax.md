@@ -35,17 +35,17 @@
 ## History
 
 - Section 78(2): amended, on 20 May 2010, by section 52 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 78(2): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(1)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 78(2): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(1)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(2) first proviso: substituted, on 23 March 1989, by section 20 of the Finance Act 1989 (1989 No 13).
 - Section 78(2) second proviso: added, on 23 March 1989, by section 20 of the Finance Act 1989 (1989 No 13).
 - Section 78(3): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 78(3): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 78(3): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(3) first proviso: added (with effect on 3 December 1985), on 8 August 1986, by section 34(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(3) second proviso: added (with effect on 3 December 1985), on 8 August 1986, by section 34(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(3) second proviso: amended (with effect on 1 October 2010), on 21 December 2010, by section 22 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 78(3)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 78(3)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 78(3)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 78(3)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 78(3)﻿(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 78(3)﻿(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 78(3)﻿(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 78(3)﻿(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(5): substituted (with effect on 3 December 1985), on 8 August 1986, by section 34(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(6): added, on 25 November 2003, by section 168 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

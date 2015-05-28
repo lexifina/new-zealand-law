@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, other than in section 12, unless the context otherwise requires,—
 
-  **adjustment period**, for a supply of goods or services to which sections 8(4B)(b), 9(2)(h), 20(3C) to (3J), and 21 to 21H apply, means a first or subsequent adjustment period referred to in section 21G(2)
+  **adjustment period**, for a supply of goods or services to which sections 8(4B)﻿(b), 9(2)﻿(h), 20(3C) to (3J), and 21 to 21H apply, means a first or subsequent adjustment period referred to in section 21G(2)
 
   **associated supply** means—
 
@@ -42,7 +42,7 @@
 
     - **(i)** a hospital except to the extent to which the hospital is a residential establishment:
 
-    - **(ii)** a dwelling referred to in paragraph (b)(iii) of the definition of **dwelling**
+    - **(ii)** a dwelling referred to in paragraph (b)﻿(iii) of the definition of **dwelling**
 
   **Commissioner** means the Commissioner of Inland Revenue as defined in the Tax Administration Act 1994
 
@@ -54,11 +54,11 @@
 
   **content** means the signals, writing, images, sounds or information of any kind that are transmitted, emitted or received by a telecommunications service
 
-  **credit note** means a document provided pursuant to section 25(3)(a), and includes a document deemed to be a credit note under section 25(3A)
+  **credit note** means a document provided pursuant to section 25(3)﻿(a), and includes a document deemed to be a credit note under section 25(3A)
 
   **dealer in fine metal** means any person who satisfies the Commissioner that a principal part of that person's business is the regular purchase and supply, for use as an investment item, of any fine metal
 
-  **debit note** means a document provided pursuant to section 25(3)(b), and includes a document deemed to be a debit note under section 25(3A)
+  **debit note** means a document provided pursuant to section 25(3)﻿(b), and includes a document deemed to be a debit note under section 25(3A)
 
   **document** means a document as defined in the Tax Administration Act 1994
 
@@ -84,11 +84,11 @@
 
   - **(b)** includes—
 
-    - **(i)** accommodation provided to a person who is occupying the same premises, or part of the same premises, as the supplier of the accommodation and who meets the requirements of paragraph (a)(i):
+    - **(i)** accommodation provided to a person who is occupying the same premises, or part of the same premises, as the supplier of the accommodation and who meets the requirements of paragraph (a)﻿(i):
 
     - **(ii)** any appurtenances belonging to or used with the premises:
 
-    - **(iii)** despite paragraph (a)(ii), a residential unit in a retirement village or rest home when the consideration paid or payable for the supply of accommodation in the unit is for the right to occupy the unit; and
+    - **(iii)** despite paragraph (a)﻿(ii), a residential unit in a retirement village or rest home when the consideration paid or payable for the supply of accommodation in the unit is for the right to occupy the unit; and
 
   - **(c)** excludes a commercial dwelling
 
@@ -234,15 +234,15 @@
 
   **partnership** and **partner** have the meanings set out in the Partnership Act 1908
 
-  **percentage actual use** is defined in section 21G(1)(a) for the purposes of sections 8(4B)(b), 9(2)(h), and 21 to 21H
+  **percentage actual use** is defined in section 21G(1)﻿(a) for the purposes of sections 8(4B)﻿(b), 9(2)﻿(h), and 21 to 21H
 
-  **percentage difference** is defined in section 21G(1)(c) for the purposes of sections 21 to 21H
+  **percentage difference** is defined in section 21G(1)﻿(c) for the purposes of sections 21 to 21H
 
-  **percentage intended use** is defined in section 21G(1)(b) for the purposes of sections 8(4B)(b), 20(3H), and 21 to 21H
+  **percentage intended use** is defined in section 21G(1)﻿(b) for the purposes of sections 8(4B)﻿(b), 20(3H), and 21 to 21H
 
   **person** includes a company, an unincorporated body of persons, a public authority, and a local authority
 
-  **previous actual use** has the meaning given in section 21C(b)(i)
+  **previous actual use** has the meaning given in section 21C(b)﻿(i)
 
   **principal place of residence**, in the definition of **dwelling** means a place that a person occupies as their main residence for the period to which the agreement for the supply of accommodation relates
 
@@ -322,6 +322,8 @@
 
   **tax fraction** means the fraction calculated in accordance with the following formula:
 
+> a ÷ (100 + a)
+
   where—
 
   - **(a)** is the rate of tax specified in section 8(1)
@@ -364,7 +366,7 @@
 
   - **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year
 
-  **zero-rating of land rules** means sections 5(24), 11(1)(mb), 60B(6), 75(3B), and 78F.
+  **zero-rating of land rules** means sections 5(24), 11(1)﻿(mb), 60B(6), 75(3B), and 78F.
 
 - **(2)** For the purposes of this Act, a reference to goods and services includes a reference to goods or services.
 
@@ -378,7 +380,7 @@
 - Section 2(1) *balance date*: substituted, on 1 October 2007, by section 283(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *challenge*: inserted, on 1 October 1996 (applying on and after 1 October 1996 (unless necessary for the enforcement of other provisions in this Act)), by section 2(2) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *commercial dwelling*: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 2(1) *commercial dwelling* paragraph (b)(ii): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2011 to 31 March 2015 and relating to tax treatment of a residential unit in a rest home or retirement village and relying on the definitions of commercial dwelling and dwelling as they were before the amendments made by section 185(1) and (2)), on 30 June 2014, by section 185(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 2(1) *commercial dwelling* paragraph (b)﻿(ii): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2011 to 31 March 2015 and relating to tax treatment of a residential unit in a rest home or retirement village and relying on the definitions of commercial dwelling and dwelling as they were before the amendments made by section 185(1) and (2)), on 30 June 2014, by section 185(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 2(1) *Commissioner*: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) *company*: amended, on 1 April 2008, by section 30 of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section 2(1) *consideration*: amended, on 1 October 1988 (applying with respect to payments made on or after 1 October 1988), by section 2(1) of the Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
@@ -388,11 +390,11 @@
 - Section 2(1) *dealer in fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *debit note*: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 2(1) *District Commissioner*: repealed (with effect on 1 April 1995), on 2 September 1996, by section 51(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
-- Section 2(1) *document*: substituted, on 29 August 2011, by section 235(1)(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 2(1) *document*: substituted, on 29 August 2011, by section 235(1)﻿(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 2(1) *due date*: substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *dwelling*: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 2(1) *dwelling* paragraph (b)(ii): amended (with effect on 1 April 2011), on 30 June 2014, by section 185(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 2(1) *dwelling* paragraph (b)(iii): inserted (with effect on 1 April 2011 and applying for the 2011–12 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2011 to 31 March 2015 and relating to tax treatment of a residential unit in a rest home or retirement village and relying on the definitions of commercial dwelling and dwelling as they were before the amendments made by section 185(1) and (2)), on 30 June 2014, by section 185(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 2(1) *dwelling* paragraph (b)﻿(ii): amended (with effect on 1 April 2011), on 30 June 2014, by section 185(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 2(1) *dwelling* paragraph (b)﻿(iii): inserted (with effect on 1 April 2011 and applying for the 2011–12 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2011 to 31 March 2015 and relating to tax treatment of a residential unit in a rest home or retirement village and relying on the definitions of commercial dwelling and dwelling as they were before the amendments made by section 185(1) and (2)), on 30 June 2014, by section 185(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 2(1) *emissions unit*: substituted (with effect on 1 January 2009), on 6 October 2009, by section 704(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *going concern*: inserted, on 10 April 1995 (applying with respect to supplies made pursuant to a contract or agreement entered into on or after 10 April 1995), by section 2(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
@@ -404,15 +406,15 @@
 - Section 2(1) *income year*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *input tax*: repealed, on 10 October 2000 (applying on 10 October 2000), by section 82(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *land*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 2(1) *land*: amended (with effect on 1 April 2011), on 2 November 2012, by section 207(2)(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 2(1) *land* paragraph (b)(iii): repealed (with effect on 1 April 2011), on 2 November 2012, by section 207(2)(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 2(1) *land*: amended (with effect on 1 April 2011), on 2 November 2012, by section 207(2)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 2(1) *land* paragraph (b)﻿(iii): repealed (with effect on 1 April 2011), on 2 November 2012, by section 207(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) *late payment penalty*: inserted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 2(3) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *licence to occupy*: inserted, on 1 August 1990 (applying to supplies made on or after 1 August 1990), by section 2(2) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *local authority* paragraph (b)(vii): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 2(1) *local authority* paragraph (b)(viii): added, on 1 July 2004, by section 47 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
-- Section 2(1) *local authority* paragraph (b)(viii): amended (with effect on 1 November 2010), on 2 November 2012, by section 207(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 2(1) *local authority* paragraph (b)(ix): inserted (with effect on 1 November 2010), on 2 November 2012, by section 207(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 2(1) *local authority* paragraph (b)﻿(vii): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 2(1) *local authority* paragraph (b)﻿(viii): added, on 1 July 2004, by section 47 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+- Section 2(1) *local authority* paragraph (b)﻿(viii): amended (with effect on 1 November 2010), on 2 November 2012, by section 207(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 2(1) *local authority* paragraph (b)﻿(ix): inserted (with effect on 1 November 2010), on 2 November 2012, by section 207(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) *loyalty programme*: inserted, on 6 October 2009, by section 704(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *member*: inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 82(5) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *name*: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
@@ -431,12 +433,12 @@
 - Section 2(1) *percentage intended use*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *previous actual use*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *principal place of residence*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(7) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 2(1) *principal place of residence*: amended (with effect from 1 April 2011), on 29 August 2011, by section 235(1)(c) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 2(1) *principal place of residence*: amended (with effect from 1 April 2011), on 29 August 2011, by section 235(1)﻿(c) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 2(1) *prize competition*: inserted, on 17 July 2013, by section 120(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) *provisional tax*: inserted, on 1 October 2007, by section 283(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *provisional tax*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *public authority*: amended (with effect in relation to the Parliamentary Service on 1 October 1986 and in relation to the Office of the Clerk of the House of Representatives on 1 August 1988), on 6 October 2009, by section 704(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 2(1) *public authority*: amended, on 10 April 1995, by section 2(2)(a) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 2(1) *public authority*: amended, on 10 April 1995, by section 2(2)﻿(a) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 2(1) *Railways assets and liabilities, Railways assets*, and *Railways liabilities*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 120(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) *Railways vesting*: inserted (with effect on 31 December 2012), on 17 July 2013, by section 120(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) *refiner of fine metal*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -448,7 +450,7 @@
 - Section 2(1) *residential establishment*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *return of income*: inserted, on 1 October 2007, by section 283(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *revenue from the Crown*: substituted (with effect on 1 July 1989), on 19 December 1989 (applying to supplies made on or after 1 July 1989), by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 2(1) *revenue from the Crown*: amended, on 10 April 1995, by section 2(2)(b) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 2(1) *revenue from the Crown*: amended, on 10 April 1995, by section 2(2)﻿(b) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 2(1) *secondhand goods*: substituted, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 2(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 2(1) *secondhand goods* paragraph (b): amended, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 2(4) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
 - Section 2(1) *secondhand goods* paragraph (c): added, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 2(4) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
@@ -471,7 +473,7 @@
 - Section 2(1) *Taxation Review Authority*: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) *telecommunications services*: inserted, on 1 July 2003, by section 152(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 2(1) *telecommunications supplier*: inserted, on 1 July 2003, by section 152(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 2(1) *trustee*: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 2(1) *trustee*: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 2(1) *trustee*: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 2(1) *unconditional gift*: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *unconditional gift*: amended (with effect on 3 December 1985), on 22 June 1987 (applying to supplies made on or after 3 December 1985), by section 2(1) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).

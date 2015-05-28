@@ -27,9 +27,9 @@
 ## History
 
 - Section 16: substituted, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by section 292(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 16(2)(a): substituted, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by section 216(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 16(2)(b): substituted, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by section 216(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 16(2)(c): added, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by section 216(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 16(5)(a): substituted, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by section 216(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 16(5)(b): substituted, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by section 216(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 16(5)(c): added, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by section 216(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 16(2)﻿(a): substituted, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by section 216(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 16(2)﻿(b): substituted, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by section 216(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 16(2)﻿(c): added, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by section 216(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 16(5)﻿(a): substituted, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by section 216(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 16(5)﻿(b): substituted, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by section 216(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 16(5)﻿(c): added, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by section 216(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

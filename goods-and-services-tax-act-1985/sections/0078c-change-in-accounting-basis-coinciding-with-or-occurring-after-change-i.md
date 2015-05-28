@@ -16,11 +16,11 @@
 
   the provisions of sections 19 to 19C (except section 19B(2)) shall have effect in respect of that registered person as if each of the periods for which a Part 1 return or a Part 2 return is required to be made were a separate taxable period, and the Commissioner's direction shall have effect from the commencement of the period for which a Part 2 return is required to be furnished.
 
-- **(2)** Where the Commissioner directs a change in accounting basis for any registered person pursuant to section 19or section 19A at any time after a new rate of tax comes into force,—
+- **(2)** Where the Commissioner directs a change in accounting basis for any registered person pursuant to section 19 or section 19A at any time after a new rate of tax comes into force,—
 
   - **(a)** for the purpose of determining under section 19C the amount of any input tax deducted and output tax accounted for, and any input tax that would have been deducted and output tax that would have been accounted for if the person had been accounting for tax payable on a different basis,—
 
-    - **(i)** the amount of any such input tax in respect of any taxable supply, or any supply of secondhand goods to which section 3A(1)(c) of the input tax definition applies, shall be deemed to be an amount equal to the new tax fraction (being the tax fraction as calculated in accordance with section 2 immediately after the coming into force of the new rate of tax) of the consideration in money for the supply or for the secondhand goods; and
+    - **(i)** the amount of any such input tax in respect of any taxable supply, or any supply of secondhand goods to which section 3A(1)﻿(c) of the input tax definition applies, shall be deemed to be an amount equal to the new tax fraction (being the tax fraction as calculated in accordance with section 2 immediately after the coming into force of the new rate of tax) of the consideration in money for the supply or for the secondhand goods; and
 
     - **(ii)** the amount of any such output tax in respect of any taxable supply shall be deemed to be an amount equal to that new tax fraction of the consideration in money for the supply,—
 
@@ -33,10 +33,10 @@
 ## History
 
 - Section 78C: inserted, on 23 March 1989, by section 23 of the Finance Act 1989 (1989 No 13).
-- Section 78C(1): amended, on 1 April 1991, by section 7(2)(a) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 78C(1)(c): substituted, on 1 April 1991, by section 7(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 78C(2): amended, on 1 April 1991, by section 7(2)(b) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 78C(2)(a): amended, on 1 April 1991, by section 7(2)(c) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 78C(2)(a)(i): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 118(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 78C(2)(b): amended (with effect on 1 July 1989), on 19 December 1989, by section 18(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 78C(2)(c): added (with effect on 1 July 1989), on 19 December 1989, by section 18(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 78C(1): amended, on 1 April 1991, by section 7(2)﻿(a) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 78C(1)﻿(c): substituted, on 1 April 1991, by section 7(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 78C(2): amended, on 1 April 1991, by section 7(2)﻿(b) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 78C(2)﻿(a): amended, on 1 April 1991, by section 7(2)﻿(c) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 78C(2)﻿(a)﻿(i): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 118(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 78C(2)﻿(b): amended (with effect on 1 July 1989), on 19 December 1989, by section 18(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 78C(2)﻿(c): added (with effect on 1 July 1989), on 19 December 1989, by section 18(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).

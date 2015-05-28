@@ -1,10 +1,8 @@
 # Section 20G: Treatment of supplies of certain assets
 
-- **(1)** A registered person who uses an asset described in section DG 3 of the Income Tax Act 2007 for making taxable supplies has a deduction under section 20(3)(hb) of an amount calculated using the formula—
+- **(1)** A registered person who uses an asset described in section DG 3 of the Income Tax Act 2007 for making taxable supplies has a deduction under section 20(3)﻿(hb) of an amount calculated using the formula—
 
-| input tax for asset |  | × |  | total income-earning days |
-| --- | --- | --- | --- | --- |
-|  |  | total income-earning days + total private days. |  |  |
+> input tax for asset × total income-earning days ÷ (total income-earning days + total private days).
 
 - **(2)** In the formula,—
 
@@ -24,7 +22,7 @@
 
   - **(c)** *total private days* is the total number of days in the period on which the asset is in active use as described in section DG 3(7) of that Act and the day is not an income-earning day as described in paragraph (b).
 
-- **(3)** A unit of measurement of time other than days, whether relating to hours, or nights, or anything else is to be used in the formula and in subsection (2)(b) and (c), if the use of the unit provides a fair and reasonable result.
+- **(3)** A unit of measurement of time other than days, whether relating to hours, or nights, or anything else is to be used in the formula and in subsection (2)﻿(b) and (c), if the use of the unit provides a fair and reasonable result.
   For this purpose, the same unit must be used in relation to both total income-earning days and total private days.
 
 - **(4)** The person must ascertain at the end of an adjustment period whether an adjustment is required to be made for any percentage difference in a supply of the asset for the period in relation to the actual use of the asset for making taxable supplies.
@@ -37,7 +35,7 @@
 
   - **(c)** if a percentage difference arises, make an adjustment for any percentage difference for the adjustment period, applying section 21D(3) to the resulting amount.
 
-- **(6)** For the purposes of subsection (5), all expenditure incurred in relation to the use of the asset is aggregated and included in the relevant adjustment unless section 21(2)(c) or (d) applies to the aggregated amount.
+- **(6)** For the purposes of subsection (5), all expenditure incurred in relation to the use of the asset is aggregated and included in the relevant adjustment unless section 21(2)﻿(c) or (d) applies to the aggregated amount.
 
 - **(7)** Sections 8 and 21F apply to the disposal of the asset, treating the disposal as in the course or furtherance of a taxable activity.
 

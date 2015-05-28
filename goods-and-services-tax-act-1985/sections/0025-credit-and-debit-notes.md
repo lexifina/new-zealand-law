@@ -6,7 +6,7 @@
 
   - **(aa)** the nature of that supply of goods and services has been fundamentally varied or altered; or
 
-  - **(ab)** section 11(1)(mb) was incorrectly applied to the treatment of the supply, so that the supply was either zero-rated when it should not have been, or not zero-rated when it should have been; or
+  - **(ab)** section 11(1)﻿(mb) was incorrectly applied to the treatment of the supply, so that the supply was either zero-rated when it should not have been, or not zero-rated when it should have been; or
 
   - **(b)** the previously agreed consideration for that supply of goods and services has been altered, whether due to the offer of a discount or otherwise; or
 
@@ -18,13 +18,13 @@
 
   - **(e)** furnished a return in relation to the taxable period for which output tax on that supply is attributable and, as a result of any 1 or more of the above events, has accounted for an incorrect amount of output tax on that supply.
 
-- **(2)** Where a supplier has accounted for an incorrect amount of output tax as specified in subsection (1)(e), that supplier shall make an adjustment in calculating the tax payable by that supplier in the return for the taxable period during which it has become apparent that the output tax is incorrect, and if—
+- **(2)** Where a supplier has accounted for an incorrect amount of output tax as specified in subsection (1)﻿(e), that supplier shall make an adjustment in calculating the tax payable by that supplier in the return for the taxable period during which it has become apparent that the output tax is incorrect, and if—
 
   - **(a)** the output tax properly charged in relation to that supply exceeds the output tax actually accounted for by the supplier, the amount of that excess shall be deemed to be tax charged on a taxable supply made by that supplier and be attributable to the taxable period in which the adjustment is to be made, and not attributable to any prior taxable period:
 
   - **(b)** the output tax actually accounted for exceeds the output tax properly charged in relation to that supply, that supplier shall make a deduction under section 20(3) of the amount of that excess.
 
-- **(3)** Subject to this section, where a tax invoice has been provided as specified in subsection (1)(d), and—
+- **(3)** Subject to this section, where a tax invoice has been provided as specified in subsection (1)﻿(d), and—
 
   - **(a)** the amount shown as tax charged on that tax invoice exceeds the actual tax charged in respect of that supply, the supplier shall provide the recipient with a credit note, containing the following particulars:
 
@@ -74,7 +74,7 @@
 
   - **(e)** a supplier shall not be required to provide a recipient with a credit note pursuant to paragraph (a) in any case where and to the extent that the amount of the excess referred to in that paragraph arises as a result of the recipient taking up a prompt payment discount offered by the supplier and that the terms of the prompt payment discount offer are clearly stated on the face of the tax invoice:
 
-  - **(f)** in the case of a supply to which subsection (1)(ab) applies, a credit note may not be issued after 7 years from the date of settlement of the transaction relating to the supply.
+  - **(f)** in the case of a supply to which subsection (1)﻿(ab) applies, a credit note may not be issued after 7 years from the date of settlement of the transaction relating to the supply.
 
 - **(3A)** Where a recipient, being a registered person, creates a document containing the particulars specified in this section and purporting to be a credit note or a debit note in respect of a supply of goods and services made to the recipient by a supplier, being a registered person, that document shall be deemed to be a credit note or, as the case may be, a debit note provided by the supplier under subsection (3) where—
 
@@ -104,9 +104,9 @@
 
   the Commissioner may determine in respect of any recipient, or class or classes of recipients, that, subject to any conditions that the Commissioner may consider necessary, the supplier may issue 1 credit note or debit note to each recipient with respect to those tax invoices.
 
-- **(4)** Where any recipient, being a registered person, has been issued with a credit note pursuant to subsection (3)(a), or has written or other notice or otherwise knows that any tax invoice which that registered person holds is incorrect as a result of any 1 or more of the events specified in any of paragraphs (a), (aa), (ab), (b), and (c) of subsection (1), and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which the credit note or that notice or other knowledge, as the case may be, relates, the amount of the excess referred to in subsection (3)(a) shall be deemed to be tax charged in relation to a taxable supply made by the recipient attributable to the taxable period in which the credit note was issued, or that notice or, as the case may be, other knowledge was received, to the extent that the input tax deducted exceeds the output tax properly charged.
+- **(4)** Where any recipient, being a registered person, has been issued with a credit note pursuant to subsection (3)﻿(a), or has written or other notice or otherwise knows that any tax invoice which that registered person holds is incorrect as a result of any 1 or more of the events specified in any of paragraphs (a), (aa), (ab), (b), and (c) of subsection (1), and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which the credit note or that notice or other knowledge, as the case may be, relates, the amount of the excess referred to in subsection (3)﻿(a) shall be deemed to be tax charged in relation to a taxable supply made by the recipient attributable to the taxable period in which the credit note was issued, or that notice or, as the case may be, other knowledge was received, to the extent that the input tax deducted exceeds the output tax properly charged.
 
-- **(5)** Where any recipient, being a registered person, has been issued with a debit note pursuant to subsection (3)(b), and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which that debit note relates, the recipient shall make a deduction undersection 20(3) of the amount of the excess referred to in subsection (3)(b) in the taxable period in which the debit note is issued, to the extent that the output tax properly charged exceeds the input tax deducted.
+- **(5)** Where any recipient, being a registered person, has been issued with a debit note pursuant to subsection (3)﻿(b), and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which that debit note relates, the recipient shall make a deduction under section 20(3) of the amount of the excess referred to in subsection (3)﻿(b) in the taxable period in which the debit note is issued, to the extent that the output tax properly charged exceeds the input tax deducted.
 
 - **(6)** Where any amount of tax charged is required to be shown on any credit note or debit note, and that amount consists of any number of dollars and cents together with any fraction or part of a cent, that fraction or part of that cent,—
 
@@ -116,20 +116,20 @@
 
 ## History
 
-- Section 25(1)(aa): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 25(1)(ab): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 17(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 25(2)(a): amended, on 21 June 2005, by section 157 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 25(2)(b): amended, on 25 November 2003, by section 159(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 25(3)(a)(ii): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 12 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
-- Section 25(3)(a)(v): substituted (with effect on 3 December 1985), on 8 August 1986, by section 20(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 25(3)(a)(vi): repealed (with effect on 3 December 1985), on 8 August 1986, by section 20(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 25(3)(b)(ii): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 12 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
-- Section 25(3)(b)(v): substituted (with effect on 3 December 1985), on 8 August 1986, by section 20(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 25(3)(b)(vi): repealed (with effect on 3 December 1985), on 8 August 1986, by section 20(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 25(3)(c): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 25(3)(d): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 25(3)(e): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 25(3)(f): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 17(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 25(1)﻿(aa): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(1)﻿(ab): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 17(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 25(2)﻿(a): amended, on 21 June 2005, by section 157 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 25(2)﻿(b): amended, on 25 November 2003, by section 159(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 25(3)﻿(a)﻿(ii): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 12 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 25(3)﻿(a)﻿(v): substituted (with effect on 3 December 1985), on 8 August 1986, by section 20(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3)﻿(a)﻿(vi): repealed (with effect on 3 December 1985), on 8 August 1986, by section 20(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3)﻿(b)﻿(ii): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 12 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 25(3)﻿(b)﻿(v): substituted (with effect on 3 December 1985), on 8 August 1986, by section 20(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3)﻿(b)﻿(vi): repealed (with effect on 3 December 1985), on 8 August 1986, by section 20(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3)﻿(c): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3)﻿(d): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3)﻿(e): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(3)﻿(f): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 17(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 25(3A): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(7) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(3B): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(7) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(3C): inserted, on 19 December 1989, by section 12 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).

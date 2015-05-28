@@ -66,7 +66,7 @@
 
   - **(b)** a tax invoice is not required to be issued.
 
-- **(6A)** Any tax invoice issued pursuant to subsection (6)(a) shall contain the words modified tax invoice—IRD approved in a prominent place.
+- **(6A)** Any tax invoice issued pursuant to subsection (6)﻿(a) shall contain the words modified tax invoice—IRD approved in a prominent place.
 
 - **(7)** Notwithstanding anything in this section, where a supplier makes a supply, not being a taxable supply, of secondhand goods to a recipient, being a registered person, the recipient shall maintain sufficient records to enable the following particulars to be ascertained:
 
@@ -100,24 +100,24 @@
 
 - **(9)** Where approval has been granted by the Commissioner to issue tax invoices pursuant to subsection (2), that approval may be withdrawn at any time where the Commissioner is satisfied that the conditions of that approval have not been complied with.
 
-- **(10)** Where the Commissioner has determined that a tax invoice may be issued pursuant to subsection (6)(a), or is not required to be issued pursuant to subsection (6)(b), that determination may be revoked where the Commissioner is satisfied that any conditions specified have not been complied with.
+- **(10)** Where the Commissioner has determined that a tax invoice may be issued pursuant to subsection (6)﻿(a), or is not required to be issued pursuant to subsection (6)﻿(b), that determination may be revoked where the Commissioner is satisfied that any conditions specified have not been complied with.
 
 ## History
 
-- Section 24(2): amended, on 19 December 1989, by section 11(1)(a) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 24(2)(a): amended, on 19 December 1989, by section 11(1)(b) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 24(2)(b): amended, on 19 December 1989, by section 11(1)(c) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 24(2)(c): substituted, on 19 December 1989, by section 11(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 24(2)(d): added, on 19 December 1989, by section 11(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 24(2) proviso: amended, on 19 December 1989, by section 11(1)(d) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(2): amended, on 19 December 1989, by section 11(1)﻿(a) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(2)﻿(a): amended, on 19 December 1989, by section 11(1)﻿(b) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(2)﻿(b): amended, on 19 December 1989, by section 11(1)﻿(c) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(2)﻿(c): substituted, on 19 December 1989, by section 11(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(2)﻿(d): added, on 19 December 1989, by section 11(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 24(2) proviso: amended, on 19 December 1989, by section 11(1)﻿(d) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 24(2A): inserted, on 19 December 1989, by section 11(3) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 24(2B): substituted, on 23 September 1997, by section 112 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 24(3)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(1)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 24(3)(d): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(1)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 24(3)﻿(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(1)﻿(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 24(3)﻿(d): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(1)﻿(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(4): amended, on 10 October 2000 (applying on and after 1 October 2000), by section 102(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 24(4) proviso: amended, on 1 July 2003, by section 159 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 24(4) proviso: amended, on 10 October 2000 (applying on and after 10 October 2000), by section 102(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 24(5): amended, on 8 August 1990 (applying with respect to taxable supplies made on or after 1 October 1990), by section 7(1)(b) of the Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93).
+- Section 24(5): amended, on 8 August 1990 (applying with respect to taxable supplies made on or after 1 October 1990), by section 7(1)﻿(b) of the Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93).
 - Section 24(6): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(6A): inserted, on 19 December 1989, by section 11(4) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 24(7): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).

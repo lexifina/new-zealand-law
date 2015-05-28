@@ -16,7 +16,7 @@
 
     - **(ii)** by other means that the Commissioner is able to verify.
 
-- **(2D)** For the purposes of subsection (2C)(b), the amount of the consideration must be—
+- **(2D)** For the purposes of subsection (2C)﻿(b), the amount of the consideration must be—
 
   - **(a)** calculated for each of the person's taxable periods that fall in the transitional period:
 
@@ -36,7 +36,7 @@
 
 - **(4)** Despite subsection (3), if a supplier who is a non-resident supplies goods and services, to which subsection (3) would apply but for this subsection, to a registered person for the purposes of carrying on the registered person's taxable activity, the goods and services are treated as being supplied outside New Zealand unless the supplier and the recipient of the supply agree that this subsection will not apply to the supply.
 
-- **(4B)** Despite subsection (2), a supply of services that is not treated as being made in New Zealand by subsections (3)(b) and (4) is treated as being made in New Zealand if—
+- **(4B)** Despite subsection (2), a supply of services that is not treated as being made in New Zealand by subsections (3)﻿(b) and (4) is treated as being made in New Zealand if—
 
   - **(a)** the services are supplied by a non-resident to a resident; and
 
@@ -48,7 +48,7 @@
 
   - **(c)** the supply would be a taxable supply if made in New Zealand by a registered person in the course or furtherance of a taxable activity carried on by the registered person.
 
-- **(4C)** An allocation of costs by a non-resident to a resident is treated as being a supply of services that satisfies section 8(4B)(a) and (c), and the amount provided to the non-resident by the resident under the allocation is treated as being the consideration for the supply.
+- **(4C)** An allocation of costs by a non-resident to a resident is treated as being a supply of services that satisfies section 8(4B)﻿(a) and (c), and the amount provided to the non-resident by the resident under the allocation is treated as being the consideration for the supply.
 
 - **(5)** Subsections (3), (4) and (4B) do not apply to supplies of telecommunications services.
 
@@ -86,8 +86,8 @@
 - Section 8(4): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(4): amended, on 25 November 2003, by section 146(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(4B): inserted, on 1 January 2005, by section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 8(4B)(b): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 7(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 8(4B)(b)(ii): amended (with effect on 1 April 2011), on 2 November 2012, by section 210 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 8(4B)﻿(b): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 7(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 8(4B)﻿(b)﻿(ii): amended (with effect on 1 April 2011), on 2 November 2012, by section 210 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 8(4C): inserted, on 1 January 2005, by section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(5): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(5): amended, on 1 January 2005, by section 146(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

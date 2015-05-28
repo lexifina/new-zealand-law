@@ -20,9 +20,9 @@
 
   - **(c)** the goods acquired by the person for making taxable supplies are either—
 
-    - **(i)** not charged with tax at the rate of 0% under section 11A(1)(q) or (r); or
+    - **(i)** not charged with tax at the rate of 0% under section 11A(1)﻿(q) or (r); or
 
-    - **(ii)** charged with tax at the rate of 0% under section 11A(1)(q) or (r) and, before the acquisition, have never been owned or used by the person or an associated person.
+    - **(ii)** charged with tax at the rate of 0% under section 11A(1)﻿(q) or (r) and, before the acquisition, have never been owned or used by the person or an associated person.
 
 - **(3)** The amount of input tax is—
 
@@ -58,9 +58,9 @@
 
   - **(e)** in all other cases, the tax fraction of the consideration in money for the supply.
 
-- **(3B)** Despite subsection (3)(a), if a supply wholly or partly consists of land, and is part of an arrangement involving more than 2 associated parties and more than 1 supply, the amount of input tax for the supply must not be more than the amount accounted for as output tax for all supplies that are part of the arrangement.
+- **(3B)** Despite subsection (3)﻿(a), if a supply wholly or partly consists of land, and is part of an arrangement involving more than 2 associated parties and more than 1 supply, the amount of input tax for the supply must not be more than the amount accounted for as output tax for all supplies that are part of the arrangement.
 
-- **(3C)** For a supply of goods or services meeting the requirements of section 21B(1)(a)(i) and (b), when the goods or services have been acquired from an associated person, the amount of input tax must not be more than the amount accounted for as output tax by the supplier of the goods or services.
+- **(3C)** For a supply of goods or services meeting the requirements of section 21B(1)﻿(a)﻿(i) and (b), when the goods or services have been acquired from an associated person, the amount of input tax must not be more than the amount accounted for as output tax by the supplier of the goods or services.
 
 - **(4)**
 
@@ -71,10 +71,10 @@
 ## History
 
 - Section 3A: inserted, on 10 October 2000 (applying to supplies made on and after 10 October 2000), by section 85(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 3A(1)(a): substituted, on 1 April 2011, by section 5(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 3A(1)(b): substituted, on 1 April 2011, by section 5(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 3A(2)(b): replaced (with effect on 14 September 2011), on 2 November 2012, by section 208(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 3A(2)(c): substituted, on 1 April 2011, by section 5(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 3A(1)﻿(a): substituted, on 1 April 2011, by section 5(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 3A(1)﻿(b): substituted, on 1 April 2011, by section 5(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 3A(2)﻿(b): replaced (with effect on 14 September 2011), on 2 November 2012, by section 208(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 3A(2)﻿(c): substituted, on 1 April 2011, by section 5(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(3B): inserted, on 1 April 2011, by section 5(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(3C): inserted, on 1 April 2011, by section 5(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(3C): amended (with effect on 1 April 2011), on 2 November 2012, by section 208(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
