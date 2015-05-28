@@ -10,7 +10,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 - **(ca)** prescribing the form in which a civil infringement notice must be served under section 156D:
 
-- **(cb)** prescribing the amount of the pecuniary penalty that must be specified in a civil infringement notice under section 156D(2)(b) (which may not exceed $2,000):
+- **(cb)** prescribing the amount of the pecuniary penalty that must be specified in a civil infringement notice under section 156D(2)﻿(b) (which may not exceed $2,000):
 
 - **(cc)** prescribing the time within and the manner in which a written objection to a civil infringement notice must be made under section 156E and the information to be included in that written objection:
 

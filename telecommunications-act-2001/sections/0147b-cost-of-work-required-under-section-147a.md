@@ -28,7 +28,7 @@
 
   - **(b)** if, as a consequence of the requirement, the network operator elects to fix or install any lines, cabinets, wireless works, or other appliances over, under, or through any roading structure (being a bridge, underpass, overpass, culvert, or tunnel) that is being, or is to be, constructed or altered, and if the cost of constructing or altering the roading structure is thereby increased, then the network operator must pay the increase in cost:
 
-  - **(c)** if, as a consequence of the requirement, the network operator relocates the lines, cabinets, wireless works, or other similar appliances and reconstructs them to specifications different from those of the original lines, cabinets, wireless works, or other appliances, then, if the costs described in paragraph (d)(i) are less than the costs described in paragraph (d)(ii), the network operator is liable to pay the difference:
+  - **(c)** if, as a consequence of the requirement, the network operator relocates the lines, cabinets, wireless works, or other similar appliances and reconstructs them to specifications different from those of the original lines, cabinets, wireless works, or other appliances, then, if the costs described in paragraph (d)﻿(i) are less than the costs described in paragraph (d)﻿(ii), the network operator is liable to pay the difference:
 
   - **(d)** the costs referred to in paragraph (c) are—
 
@@ -52,7 +52,7 @@
 
 - Section 147B: inserted, on 6 August 2010, by section 12 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 147B(2): amended, on 1 July 2011, by section 26(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 147B(4)(a): amended, on 1 July 2011, by section 26(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 147B(4)(b): amended, on 1 July 2011, by section 26(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 147B(4)(c): amended, on 1 July 2011, by section 26(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 147B(4)(d)(i): amended, on 1 July 2011, by section 26(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 147B(4)﻿(a): amended, on 1 July 2011, by section 26(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 147B(4)﻿(b): amended, on 1 July 2011, by section 26(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 147B(4)﻿(c): amended, on 1 July 2011, by section 26(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 147B(4)﻿(d)﻿(i): amended, on 1 July 2011, by section 26(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

@@ -12,13 +12,13 @@
 
   - **(a)** the nature and extent of any commercial gain; and
 
-  - **(b)** if subsection (1)(ab) applies, the size of the service provider.
+  - **(b)** if subsection (1)﻿(ab) applies, the size of the service provider.
 
 - **(3)** The amount of any pecuniary penalty for each act or omission must not exceed—
 
-  - **(a)** $10 million for a breach referred to in subsection (1)(a); and
+  - **(a)** $10 million for a breach referred to in subsection (1)﻿(a); and
 
-  - **(ab)** $10 million for a breach referred to in subsection (1)(ab) (Part 4AA undertakings—UFB and RBI); and
+  - **(ab)** $10 million for a breach referred to in subsection (1)﻿(ab) (Part 4AA undertakings—UFB and RBI); and
 
   - **(b)** $10 million for a breach referred to in section 69L (failure to comply with or amend sharing arrangements); and
 
@@ -43,12 +43,12 @@
 ## History
 
 - Section 156L: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 156L(1)(a): amended, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 65(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156L(1)(ab): inserted, on 1 July 2011, by section 83(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156L(1)﻿(a): amended, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 65(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156L(1)﻿(ab): inserted, on 1 July 2011, by section 83(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 156L(2): substituted, on 1 July 2011, by section 83(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156L(3)(ab): inserted, on 1 July 2011, by section 83(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156L(3)(b): substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 65(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156L(3)(ba): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 65(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156L(3)(bb): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 65(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156L(3)(bc): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 65(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 156L(3)(bd): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 65(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156L(3)﻿(ab): inserted, on 1 July 2011, by section 83(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156L(3)﻿(b): substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 65(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156L(3)﻿(ba): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 65(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156L(3)﻿(bb): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 65(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156L(3)﻿(bc): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 65(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156L(3)﻿(bd): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 65(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

@@ -6,7 +6,7 @@
 
   - **(b)** any further period that the Commission and the relevant access provider may agree.
 
-- **(2)** The Commission must consult with every person who has a material interest in the matter before agreeing to a further period under subclause (1)(b).
+- **(2)** The Commission must consult with every person who has a material interest in the matter before agreeing to a further period under subclause (1)﻿(b).
 
 - **(3)** Despite subclause (1), the Commission may make a recommendation in the final report to the Minister that, having regard to the matters specified in subclause (4), the registration of an undertaking should expire earlier than the 5-year period referred to in subclause (1).
 

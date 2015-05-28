@@ -28,4 +28,4 @@
 - Schedule 2 clause 4(3): substituted, on 22 December 2006, by section 57 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Schedule 2 clause 4(3A): inserted, on 22 December 2006, by section 57 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Schedule 2 clause 4(4): substituted, on 22 December 2006, by section 57 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Schedule 2 clause 4(4)(a): amended, on 1 July 2011, by section 26(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Schedule 2 clause 4(4)﻿(a): amended, on 1 July 2011, by section 26(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

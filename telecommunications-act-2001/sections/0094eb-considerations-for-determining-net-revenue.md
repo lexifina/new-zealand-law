@@ -10,7 +10,7 @@
 
   - **(c)** must consider the purpose set out in section 18.
 
-- **(3)** In calculating net revenue under section 94EA, the TSO provider must comply with any requirements of the Commission relating to the application of subsection (2)(a) to (c).
+- **(3)** In calculating net revenue under section 94EA, the TSO provider must comply with any requirements of the Commission relating to the application of subsection (2)﻿(a) to (c).
 
 - **(4)** In this section, **established telecommunications services** and **new telecommunications services** have the same meanings as in section 94E.
 

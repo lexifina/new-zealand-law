@@ -104,7 +104,7 @@ In this Act, unless the context otherwise requires,—
 
 **Forum** means the Telecommunications Industry Forum, which is a group that consists of at least 75% of all persons who are, for the time being, registered with the Commission for the purpose of voting on a draft code under clause 4 of Schedule 2
 
-**liability allocation determination** means a determination of the Commission prepared in accordance with section 87(1)(a)
+**liability allocation determination** means a determination of the Commission prepared in accordance with section 87(1)﻿(a)
 
 **liable person** means a person who provides a telecommunications service in New Zealand by means of some component of a PTN that is operated by the person
 
@@ -158,11 +158,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** any consideration that in effect relates to the acquisition of goods or services or the acquisition or disposition of any interest in land, even though it ostensibly relates to any other matter or thing
 
-**proposed addition** has the meaning set out in clause 8(1)(b) of Schedule 3
+**proposed addition** has the meaning set out in clause 8(1)﻿(b) of Schedule 3
 
 **proposed alteration** has the meaning set out in clause 1(1) of Schedule 3
 
-**proposed omission** has the meaning set out in clause 8(1)(a) of Schedule 3
+**proposed omission** has the meaning set out in clause 8(1)﻿(a) of Schedule 3
 
 **PSTN** or **public switched telephone network** means a dial-up telephone network used, or intended for use, in whole or in part, by the public for the purposes of providing telecommunication between telephone devices
 
@@ -236,7 +236,7 @@ In this Act, unless the context otherwise requires,—
 
 **TSO cost allocation determination** means a determination prepared by the Commission in accordance with sections 87 to 91
 
-**TSO cost calculation determination** means a determination of the Commission prepared in accordance with section 94J(1)(a)
+**TSO cost calculation determination** means a determination of the Commission prepared in accordance with section 94J(1)﻿(a)
 
 **TSO instrument** or **telecommunications service obligation instrument** means—
 

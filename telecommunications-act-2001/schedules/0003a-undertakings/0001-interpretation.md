@@ -12,11 +12,11 @@ In this schedule, unless the context otherwise requires,—
 
   - **(ii)** as the case may be, an undertaking
 
-**proposed addition** has the meaning set out in clause 8(1)(b) of Schedule 3
+**proposed addition** has the meaning set out in clause 8(1)﻿(b) of Schedule 3
 
 **proposed alteration** has the meaning set out in clause 1(1) of Schedule 3
 
-**proposed omission** has the meaning set out in clause 8(1)(a) of Schedule 3
+**proposed omission** has the meaning set out in clause 8(1)﻿(a) of Schedule 3
 
 **proposed regulatory change** means—
 

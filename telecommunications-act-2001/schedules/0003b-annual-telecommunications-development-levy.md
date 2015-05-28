@@ -11,14 +11,17 @@
 | 2013/14 |  | 50 million |
 | 2014/15 |  | 50 million |
 | 2015/16 |  | 50 million |
-| 2016/17 |  | 10 million |
-| 2017/18 and each subsequent financial year |  | the inflation-adjusted specified telecommunications development levy |
+| 2016/17 |  | 50 million |
+| 2017/18 |  | 50 million |
+| 2018/19 |  | 50 million |
+| 2019/20 |  | 10 million |
+| 2020/21 and each subsequent financial year |  | the inflation-adjusted specified telecommunications development levy |
 
 The inflation-adjusted specified telecommunications development levy must be calculated in accordance with the following formula:
 
-|  | a |  | × | c |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| b |  |  |  |  |  |  |
+|  | a | × c |  |
+| --- | --- | --- | --- |
+|  | b |  |  |
 
 where—
 
@@ -27,6 +30,8 @@ where—
 - **(b)** is the CPI index number for the last quarter of the financial year that is 1 year before the financial year preceding the relevant financial year
 
 - **(c)** is the telecommunications development levy for the financial year preceding the relevant financial year.
+
+> Schedule 3B table: amended, on 28 May 2015, by section 4 of the Telecommunications (Development Levy) Amendment Act 2015 (2015 No 54).
 
 ## History
 

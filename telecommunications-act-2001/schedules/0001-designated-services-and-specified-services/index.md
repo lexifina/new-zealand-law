@@ -47,8 +47,6 @@
 | *Access principles:* |  | The standard access principles set out in clause 5 |
 | *Limits on access principles:* |  | The limits set out in clause 6 |
 | *Initial pricing principle:* |  | The wholesale price for the retail service is—ain the case of Telecom's price-capped residential access and calling service, the amount calculated using the following formula:where—ais the imputed retail price for the service. The imputed retail price must—ibe based on the observed discount of the bundle relative to the total price of the services offered separately; andiitake into account any price difference that arises from the lower cost of providing the services as a bundle, the lower cost of quantity supply, any difference in the cost of providing the services between different markets, and from any other difference in costbis a 2% discountcis the wholesale pricebin the case of any other telecommunications service offered by Telecom in a bundle of retail services by means of its fixed telecommunications network, the amount calculated using the following formula:where—ais the imputed retail price for the service. The imputed retail price must—ibe based on the observed discount of the bundle relative to the total price of the services offered separately; andiitake into account any price difference that arises from the lower cost of providing the services as a bundle, the lower cost of quantity supply, any difference in the cost of providing the services between different markets, and from any other difference in costbis the discount (as a percentage) off the imputed retail price for the service. The discount must be benchmarked against discounts applied to comparable retail services in comparable countries that apply retail price minus avoided costs saved or equivalent pricingcis the wholesale price |
-|  |  |  |
-|  |  |  |
 | *Final pricing principle:* |  | The wholesale price for the retail service is the amount calculated using the following formula:a − b = cwhere—ais the imputed retail price for the service. The imputed retail price must—abe based on the observed discount of the bundle relative to the total price of the services offered separately; andbtake into account any price difference that arises from the lower cost of providing the services as a bundle, the lower cost of quantity supply, any difference in the cost of providing the services between different markets, and from any other difference in costbis the discount off the imputed retail price for the service. The discount must be determined by using,—ain the case of a non price-capped service offered by Telecom in markets in which Telecom faces limited, or is likely to face lessened, competition for that service, avoided costs saved pricing; orbin the case of Telecom's price-capped residential access and calling service in which Telecom faces limited, or is likely to face lessened, competition for that service, actual costs saved pricingcis the wholesale price |
 | *Requirement referred to in section 45 for final pricing principle:* |  | Nil |
 | *Additional matters that must be considered regarding application of section 18:* |  | Nil |
@@ -160,16 +158,8 @@
 | *Conditions:* |  | Nil |
 | *Access provider:* |  | Every person who operates—aa PSTN to which numbers have been allocated; andba telephone service that relates to that number portability service |
 | *Access seeker:* |  | Any person who—aoperates a PSTN to which numbers have been allocated; andboperates a telephone service that relates to that number portability service; andcseeks access to that number portability service |
-| *National toll-free telephone number portability service* |  |  |
-| *Description of service:* |  | A service that enables an end-user of a national toll-free telephone service to change providers of that service but to retain the same telephone number (including the same national toll-free access code) |
-| *Conditions:* |  | Nil |
-| *Access provider:* |  | Every person who operates—aa PSTN to which numbers have been allocated; andba telephone service that relates to that number portability service |
-| *Access seeker:* |  | Any person who—aoperates a PSTN to which numbers have been allocated; andboperates a telephone service that relates to that number portability service; andcseeks access to that number portability service |
-| *Telecom's fixed PSTN to mobile carrier pre-selection service* |  |  |
-| *Description of service:* |  | A service that enables an end-user who makes a telephone call originating on Telecom's fixed PSTN to an end-user on a cellular telephone network to use a service provider other than Telecom for a part of the fixed network segment of the telephone call without having to enter an additional number or prefix |
-| *Conditions:* |  | Nil |
-| *Access provider:* |  | Telecom |
-| *Access seeker:* |  | A service provider who seeks access to the service |
+| *National toll-free telephone number portability service**[Expired]* |  |  |
+| *Telecom's fixed PSTN to mobile carrier pre-selection service**[Expired]* |  |  |
 
 > Schedule 1 *Access to, and interconnection with, Telecom's fixed PDN*: repealed, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
@@ -177,7 +167,11 @@
 
 > Schedule 1 *Interconnection with fixed PSTN other than Telecom's*: amended, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
+> Schedule 1 *National toll-free telephone number portability service*: expired, on 21 December 2006, by section 65(1)﻿(a).
+
 > Schedule 1 *Telecom's fixed PDN backhaul*: repealed, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Schedule 1 *Telecom's fixed PSTN to mobile carrier pre-selection service*: expired, on 21 December 2006, by section 65(1)﻿(a).
 
 > Schedule 1 *Telecom's unbundled bitstream access*: inserted, on 22 December 2006, by section 56 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
@@ -208,14 +202,9 @@
 | *Access principles:* |  | The standard access principles set out in clause 5 |
 | *Limits on access principles:* |  | The limits set out in clause 6 and additional limits, which must be set by taking the following matters into account:athe access provider's current and reasonable forecast requirements for capacity on the relevant facilities:bthe management of existing or potential radio spectrum interference arising from use of the relevant facilities:call relevant requirements under the Resource Management Act 1991:dall relevant health and safety requirements under any enactment:eall existing contractual obligations to third parties, including lessors of land on which relevant facilities are located:fthe interests of third parties who use the relevant facilities |
 | *Additional matters that must be considered regarding application of section 18:* |  | Nil |
-| *Co-location of equipment for fixed telecommunications services at sites used by Broadcast Communications Limited* |  |  |
-| *Description of service:* |  | A service that enables a telecommunications network operator to co-locate transmission and reception equipment (including any necessary supporting equipment), used to provide fixed telecommunications links directly to several end-users of fixed telecommunications services, on or with the following facilities (**relevant facilities**):aany towers, poles, masts, or other similar structures—ithat are used for the transmission or reception of radiocommunications (as defined in section 2(1) of the Radiocommunications Act 1989); andiithat are owned, managed, or leased by the access provider:ball sites, buildings, or utility services that are associated with the kinds of structures referred to in paragraph (a) |
-| *Conditions:* |  | Nil |
-| *Access provider:* |  | Broadcast Communications Limited or any of its subsidiaries |
-| *Access seeker:* |  | Any person who—aoperates, or is likely to operate, a radio based fixed telecommunications network that offers data transmission capability in excess of voice band capacity to serval end-users of fixed telecommunications services; andbseeks access to the service |
-| *Access principles:* |  | The standard access principles set out in clause 5 |
-| *Limits on access principles:* |  | The limits set out in clause 6 and additional limits, which are to be set by taking the following matters into account:athe access provider's current and reasonable forecast requirements for capacity on the relevant facilities:bthe management of existing or potential radio spectrum interference arising from use of the relevant facilities:call relevant requirements under the Resource Management Act 1991:dall relevant health and safety requirements under any enactment:eall existing contractual obligations to third parties, including lessors of land on which relevant facilities are located:fthe interests of third parties who use the relevant facilities |
-| *Additional matters that must be considered regarding application of section 18:* |  | Nil |
+| *Co-location of equipment for fixed telecommunications services at sites used by Broadcast Communications Limited**[Expired]* |  |  |
+
+> Schedule 1 *Co-location of equipment for fixed telecommunications services at sites used by Broadcast Communications Limited*: expired, on 21 December 2006, by section 65(1)﻿(a).
 
 > Schedule 1 *National Roaming*: substituted, on 11 September 2008, by clause 3 of the Telecommunications (National Roaming) Order 2008 (SR 2008/251).
 

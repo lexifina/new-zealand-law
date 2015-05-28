@@ -6,9 +6,9 @@
 
   - **(b)** the amount of the telecommunications development levy payable by each liable person for the financial year, calculated in accordance with the following formula:
 
-|  | a |  | × | c |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| b |  |  |  |  |  |  |
+|  | a | × c |  |
+| --- | --- | --- | --- |
+|  | b |  |  |
 
     where—
 
@@ -22,7 +22,7 @@
 
   - **(d)** the reasons for the determination.
 
-- **(2)** To avoid doubt, the Commission may determine what revenue basis to use for the purposes of subsection (1)(a) (for example, a net revenue basis).
+- **(2)** To avoid doubt, the Commission may determine what revenue basis to use for the purposes of subsection (1)﻿(a) (for example, a net revenue basis).
 
 ## History
 

@@ -18,7 +18,7 @@
 
   - **(c)** must consider the purpose set out in section 18.
 
-- **(4)** In calculating the net cost under section 94D, the TSO provider must comply with any requirements of the Commission relating to the application of subsection (3)(a) to (c).
+- **(4)** In calculating the net cost under section 94D, the TSO provider must comply with any requirements of the Commission relating to the application of subsection (3)﻿(a) to (c).
 
 - **(5)** In this section,—
 

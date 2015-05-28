@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 106(4)(b): amended, on 1 July 2011, by section 26(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 106(4)﻿(b): amended, on 1 July 2011, by section 26(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

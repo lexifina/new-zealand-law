@@ -6,13 +6,13 @@
 
   - **(b)** in the case of a declaration made by the Minister, by the Minister by notice in the *Gazette*.
 
-- **(2)** The Minister must make a recommendation under subsection (1)(a) or revoke a declaration under subsection (1)(b) (as the case may be) if the Minister is satisfied that the network operator has ceased to provide—
+- **(2)** The Minister must make a recommendation under subsection (1)﻿(a) or revoke a declaration under subsection (1)﻿(b) (as the case may be) if the Minister is satisfied that the network operator has ceased to provide—
 
   - **(a)** facilities for telecommunication between 10 or more other persons that enable at least 10 of those persons to communicate with each other; or
 
   - **(b)** facilities for broadcasting to 500 or more other persons that enable programmes to be transmitted along a line or lines to each of those persons.
 
-- **(3)** A notice in the *Gazette* under subsection (1)(b) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)** A notice in the *Gazette* under subsection (1)﻿(b) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 

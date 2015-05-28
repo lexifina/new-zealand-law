@@ -1,6 +1,6 @@
 # Section 119: Criteria for setting reasonable conditions
 
-- **(1)** In setting, varying, or revoking reasonable conditions under section 135(2) or section 142(2)(b), the local authority or other person who has jurisdiction over the road concerned may consider all or any of the following matters:
+- **(1)** In setting, varying, or revoking reasonable conditions under section 135(2) or section 142(2)﻿(b), the local authority or other person who has jurisdiction over the road concerned may consider all or any of the following matters:
 
   - **(a)** the safe and efficient flow of traffic (whether pedestrian or vehicular):
 
@@ -18,7 +18,7 @@
 
   - **(h)** the need of a network operator to establish a telecommunications network in a timely manner.
 
-- **(2)** Nothing in subsection (1) limits a local authority's or other person's ability to impose reasonable conditions under section 135(2) or section 142(2)(b).
+- **(2)** Nothing in subsection (1) limits a local authority's or other person's ability to impose reasonable conditions under section 135(2) or section 142(2)﻿(b).
 
 - **(3)** However, a condition requiring a network operator to increase amenity values (rather than to merely maintain them) must not be imposed unless the work to be done is in an area identified in a district plan as an area in relation to which, under the district plan, there are particular considerations, or rules or requirements, relating to amenity values.
 

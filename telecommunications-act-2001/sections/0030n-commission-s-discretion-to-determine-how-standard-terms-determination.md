@@ -10,7 +10,7 @@
 
   - **(b)** a separate standard terms determination for each designated access service or specified service.
 
-- **(2)** Instead of preparing a standard terms determination in each case, the Commission may also comply with section 30M(a) by adding a separate schedule that contains terms of specific application to a particular designated access service or specified service to an existing standard terms determination of the kind referred to in subsection (1)(a).
+- **(2)** Instead of preparing a standard terms determination in each case, the Commission may also comply with section 30M(a) by adding a separate schedule that contains terms of specific application to a particular designated access service or specified service to an existing standard terms determination of the kind referred to in subsection (1)﻿(a).
 
 ## History
 

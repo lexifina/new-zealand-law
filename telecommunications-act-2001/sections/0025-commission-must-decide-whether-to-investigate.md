@@ -10,4 +10,4 @@
 
   - **(d)** request the parties to the determination to make submissions on the matter by written notice to the Commission not later than 10 working days after receipt of the notice from the Commission.
 
-- **(2)** Subsection (1)(d) applies only if the Commission has decided under subsection (1)(a) to investigate the matter.
+- **(2)** Subsection (1)﻿(d) applies only if the Commission has decided under subsection (1)﻿(a) to investigate the matter.

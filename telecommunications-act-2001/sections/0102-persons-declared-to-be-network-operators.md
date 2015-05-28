@@ -16,7 +16,7 @@
 
   - **(e)** a third person owns or controls shares in each of them that carry the right to exercise or control the exercise of 20% or more of the voting power at meetings of each of them.
 
-- **(4)** For the purposes of subsection (3)(c), a body corporate is an associate of another if that body corporate is able, whether directly or indirectly, to exert a substantial degree of influence over the activities of the other.
+- **(4)** For the purposes of subsection (3)﻿(c), a body corporate is an associate of another if that body corporate is able, whether directly or indirectly, to exert a substantial degree of influence over the activities of the other.
 
 - **(5)** A body corporate is not able to exert a substantial degree of influence over another body corporate for the purposes of subsection (4) just because—
 

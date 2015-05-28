@@ -6,7 +6,7 @@
 
   - **(b)** any further statements, reports, agreements, particulars, and other information requested in writing by the Commission for the purpose of monitoring the person's compliance with the requirements made under this Part.
 
-- **(2)** Every person to whom a request is made under subsection (1)(b) must comply with that request within the period specified by the Commission.
+- **(2)** Every person to whom a request is made under subsection (1)﻿(b) must comply with that request within the period specified by the Commission.
 
 - **(3)** The Commission may require all or any statements, reports, agreements, particulars, and other information supplied under subsection (1) to be either or both—
 

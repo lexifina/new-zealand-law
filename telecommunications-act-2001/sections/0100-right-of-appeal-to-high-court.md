@@ -6,7 +6,7 @@
 
   - **(b)** a TSO provider, against a direction of the Commission under section 94A(1) or 94B(3):
 
-  - **(c)** a liable person, TSO provider, or the Crown, against a determination of the Commission in respect of a matter referred to in section 94K(1)(a) to (g).
+  - **(c)** a liable person, TSO provider, or the Crown, against a determination of the Commission in respect of a matter referred to in section 94K(1)﻿(a) to (g).
 
 - **(2)** An appeal under subsection (1) may be on a question of law only.
 

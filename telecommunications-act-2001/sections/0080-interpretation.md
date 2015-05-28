@@ -8,7 +8,7 @@ In this subpart, unless the context otherwise requires,—
 
 - **(b)** if section 79 applies, means a consolidated statement of financial performance of the 2 or more bodies corporate required by that section to be treated as 1 person, prepared in accordance with generally accepted accounting practice, as defined in section 8 of the Financial Reporting Act 2013
 
-**minimum telecommunications revenue** means $10 million, or such other amount, as may be prescribed by regulations made under section 101(1)(a), of gross revenue (as may be determined in accordance with any specifications set by the Commission) that a liable person receives during a financial year for supplying either or both of the following (excluding any amount paid to a liable person by the Crown as compensation for the cost of complying with a TSO instrument that contains a specified amount):
+**minimum telecommunications revenue** means $10 million, or such other amount, as may be prescribed by regulations made under section 101(1)﻿(a), of gross revenue (as may be determined in accordance with any specifications set by the Commission) that a liable person receives during a financial year for supplying either or both of the following (excluding any amount paid to a liable person by the Crown as compensation for the cost of complying with a TSO instrument that contains a specified amount):
 
 - **(a)** telecommunications services by means of its PTN:
 

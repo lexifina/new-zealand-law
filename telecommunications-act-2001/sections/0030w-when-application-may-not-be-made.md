@@ -18,7 +18,7 @@
 
   - **(e)** the applicable conditions in relation to the service (if any) have not been met.
 
-- **(2)** However, subsection (1)(d) does not prevent an access seeker from applying for a residual terms determination at any time before the access provider begins to supply the service on the terms specified in a standard terms determination in accordance with a request made by the access seeker under section 30S(1).
+- **(2)** However, subsection (1)﻿(d) does not prevent an access seeker from applying for a residual terms determination at any time before the access provider begins to supply the service on the terms specified in a standard terms determination in accordance with a request made by the access seeker under section 30S(1).
 
 ## History
 

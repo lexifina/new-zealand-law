@@ -2,7 +2,7 @@
 
 - **(1)** If a determination is made under section 27 or section 30M regarding the price payable for a designated access service, a party to the determination may apply for a review of that part of the determination that relates to the price to be paid for the service.
 
-- **(1A)** However, subsection (1) does not apply in relation to a determination made under section 30M if the price to be paid for the service was included in that determination under section 30P(1)(a).
+- **(1A)** However, subsection (1) does not apply in relation to a determination made under section 30M if the price to be paid for the service was included in that determination under section 30P(1)﻿(a).
 
 - **(2)** A determination made under section 27 or section 30M continues to have effect and is enforceable pending the making of a pricing review determination.
 

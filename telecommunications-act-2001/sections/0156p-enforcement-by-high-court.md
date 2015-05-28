@@ -17,4 +17,4 @@
 ## History
 
 - Section 156P: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 156P(2)(b): amended, on 1 July 2011, by section 87 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156P(2)﻿(b): amended, on 1 July 2011, by section 87 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

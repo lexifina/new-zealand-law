@@ -6,7 +6,7 @@
 
 - **(3)** Subject to subsection (4), the Telecommunications Commissioner must be appointed by the Governor-General on the recommendation of the Minister.
 
-- **(3A)** Subsection (3) applies despite section 28(1)(b) of the Crown Entities Act 2004.
+- **(3A)** Subsection (3) applies despite section 28(1)﻿(b) of the Crown Entities Act 2004.
 
 - **(4)** No person may be recommended for appointment as the Telecommunications Commissioner unless, in the opinion of the Minister, that person is qualified for appointment, having regard to the functions and powers of the Commission, whether under this Act or any other enactment.
 

@@ -34,15 +34,15 @@
 
 - **(3)** The chairperson of the Commission is responsible for determining which members of the Commission, other than the Telecommunications Commissioner, must perform the functions referred to in subsection (1).
 
-- **(4)** The quorum requirements in section 15(4) of the Commerce Act 1986 do not apply if the Telecommunications Commissioner is performing functions alone under section 10(1)(c)(i).
+- **(4)** The quorum requirements in section 15(4) of the Commerce Act 1986 do not apply if the Telecommunications Commissioner is performing functions alone under section 10(1)﻿(c)﻿(i).
 
 ## History
 
-- Section 10(1)(a): substituted, on 1 July 2011, by section 5 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 10(1)(ab): inserted, on 1 July 2011, by section 5 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 10(1)(b): substituted, on 1 July 2011, by section 5 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 10(1)(c)(ii): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 10(2)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 10(2)(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 10(1)﻿(a): substituted, on 1 July 2011, by section 5 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 10(1)﻿(ab): inserted, on 1 July 2011, by section 5 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 10(1)﻿(b): substituted, on 1 July 2011, by section 5 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 10(1)﻿(c)﻿(ii): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 10(2)﻿(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 10(2)﻿(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 10(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 10(4): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

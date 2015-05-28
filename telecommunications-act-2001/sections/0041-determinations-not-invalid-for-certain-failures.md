@@ -8,6 +8,6 @@
 
   - **(b)** to provide a copy of an application for a determination to an access provider under section 34(b):
 
-  - **(c)** to give a copy of the draft determination to a party to the determination under section 36(1)(b):
+  - **(c)** to give a copy of the draft determination to a party to the determination under section 36(1)﻿(b):
 
   - **(d)** to give a copy of the determination to a party under section 39(b).

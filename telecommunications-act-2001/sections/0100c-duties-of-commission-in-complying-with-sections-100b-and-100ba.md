@@ -12,7 +12,7 @@
 
   - **(c)** the inclusion of that information does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
 
-- **(2)** However, if the Commission considers that compliance with subsection (1)(a) will, or is likely to, prejudice compliance with subsection (1)(b) or (c), the Commission—
+- **(2)** However, if the Commission considers that compliance with subsection (1)﻿(a) will, or is likely to, prejudice compliance with subsection (1)﻿(b) or (c), the Commission—
 
   - **(a)** may aggregate the information before it is included under section 100B; and
 

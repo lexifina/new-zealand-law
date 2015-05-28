@@ -8,7 +8,7 @@
 
   - **(c)** promptly give written notice of its decision and the reasons for its decision to the person who made the objection.
 
-- **(2)** If the Commission refuses the objection, the notice under subsection (1)(c) must also contain the following particulars:
+- **(2)** If the Commission refuses the objection, the notice under subsection (1)﻿(c) must also contain the following particulars:
 
   - **(a)** the address at which the pecuniary penalty may be paid or an explanation of how payment of the pecuniary penalty is to be made, or both:
 
@@ -18,7 +18,7 @@
 
   - **(d)** a statement of the person's right to appeal, under section 156I, against the Commission's decision to refuse the objection.
 
-- **(3)** If the Commission accepts the objection, the notice under subsection (1)(c) must also contain a statement that the civil infringement notice has been withdrawn.
+- **(3)** If the Commission accepts the objection, the notice under subsection (1)﻿(c) must also contain a statement that the civil infringement notice has been withdrawn.
 
 ## History
 

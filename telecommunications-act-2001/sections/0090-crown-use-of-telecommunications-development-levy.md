@@ -10,7 +10,7 @@
 
   - **(d)** any other purpose that the Minister considers will facilitate the supply of certain telecommunications services to groups of end-users within New Zealand to whom those telecommunications services may not otherwise be supplied on a commercial basis or at a price that is considered by the Minister to be affordable to those groups of end-users.
 
-- **(2)** The telecommunications development levy must not be used for a purpose under subsection (1)(d) unless the Minister has first consulted liable persons and any persons and organisations that the Minister considers appropriate having regard to the proposed use of the levy.
+- **(2)** The telecommunications development levy must not be used for a purpose under subsection (1)﻿(d) unless the Minister has first consulted liable persons and any persons and organisations that the Minister considers appropriate having regard to the proposed use of the levy.
 
 - **(3)** To avoid doubt, except as provided in section 94L, nothing in this section requires the Crown to use any amount paid by liable persons under section 89 within any particular time.
 

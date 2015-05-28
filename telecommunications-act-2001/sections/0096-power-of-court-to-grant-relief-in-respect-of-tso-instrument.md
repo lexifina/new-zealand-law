@@ -19,6 +19,6 @@
 ## History
 
 - Section 96(1): amended, on 22 December 2006, by section 47 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 96(1)(a)(i): amended, on 22 December 2006, by section 47 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 96(1)(a)(ii): amended, on 22 December 2006, by section 47 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 96(1)(a)(iii): amended, on 22 December 2006, by section 47 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 96(1)﻿(a)﻿(i): amended, on 22 December 2006, by section 47 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 96(1)﻿(a)﻿(ii): amended, on 22 December 2006, by section 47 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 96(1)﻿(a)﻿(iii): amended, on 22 December 2006, by section 47 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

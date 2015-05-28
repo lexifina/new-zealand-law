@@ -27,6 +27,6 @@
 ## History
 
 - Section 100B: inserted, on 22 December 2006, by section 50 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 100B(1)(a): amended, on 1 July 2011, by section 18(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
-- Section 100B(1)(b): amended, on 1 July 2011, by section 18(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 100B(1)﻿(a): amended, on 1 July 2011, by section 18(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 100B(1)﻿(b): amended, on 1 July 2011, by section 18(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 100B(3): amended, on 1 July 2011, by section 18(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

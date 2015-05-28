@@ -6,11 +6,11 @@
 
   - **(b)** give public notice of that requirement.
 
-- **(2)** The Commission may include in the written notice under subsection (1)(a) any additional requirements that it thinks fit to specify, having regard to any relevant matters (for example, the terms and conditions of any commercial agreement or regulated terms for any service in New Zealand or overseas).
+- **(2)** The Commission may include in the written notice under subsection (1)﻿(a) any additional requirements that it thinks fit to specify, having regard to any relevant matters (for example, the terms and conditions of any commercial agreement or regulated terms for any service in New Zealand or overseas).
 
-- **(3)** An access provider of the designated access service or specified service to whom written notice is given under subsection (1)(a) must comply with the requirement or requirements contained in that notice.
+- **(3)** An access provider of the designated access service or specified service to whom written notice is given under subsection (1)﻿(a) must comply with the requirement or requirements contained in that notice.
 
-- **(4)** The written notice under subsection (1)(a) must be accompanied by a copy of—
+- **(4)** The written notice under subsection (1)﻿(a) must be accompanied by a copy of—
 
   - **(a)** section 30G; and
 

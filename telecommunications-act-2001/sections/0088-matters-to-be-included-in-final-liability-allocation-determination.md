@@ -4,7 +4,7 @@ A final liability allocation determination must include—
 
 - **(a)** the amount of each liable person's qualified revenue; and
 
-- **(b)** the amount of the telecommunications development levy payable by each liable person, calculated in accordance with the formula set out in section 85(1)(b); and
+- **(b)** the amount of the telecommunications development levy payable by each liable person, calculated in accordance with the formula set out in section 85(1)﻿(b); and
 
 - **(c)** the methodology applied by the Commission in preparing the determination; and
 

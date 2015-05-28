@@ -1,6 +1,6 @@
 # Section 30M: Standard terms determination
 
-- **(1)** As soon as practicable after completing any consultation or conferences under section 30L, or if there is no consultation or there are no conferences, after the closing date for submissions under section 30K(1)(e), the Commission must—
+- **(1)** As soon as practicable after completing any consultation or conferences under section 30L, or if there is no consultation or there are no conferences, after the closing date for submissions under section 30K(1)﻿(e), the Commission must—
 
   - **(a)** prepare a standard terms determination; and
 

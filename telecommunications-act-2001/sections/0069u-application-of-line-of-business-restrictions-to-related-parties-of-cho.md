@@ -22,7 +22,7 @@
 
     - **(ii)** one of them supplies goods or services to the other.
 
-- **(3)** Any sharing of assets, services, and systems between Chorus and Telecom must be disregarded for the purposes of applying subsection (1) to the extent that it is provided for in a sharing arrangement of which a copy has been provided to the Commission under section 69F(1)(a) or (b)(ii).
+- **(3)** Any sharing of assets, services, and systems between Chorus and Telecom must be disregarded for the purposes of applying subsection (1) to the extent that it is provided for in a sharing arrangement of which a copy has been provided to the Commission under section 69F(1)﻿(a) or (b)﻿(ii).
 
 - **(4)** Without limiting section 69O, Chorus is deemed to participate in the supply of a telecommunications service if a related party of Chorus participates in the supply of the telecommunications service.
 

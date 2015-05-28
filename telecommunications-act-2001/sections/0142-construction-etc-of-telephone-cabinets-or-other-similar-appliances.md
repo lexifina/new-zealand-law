@@ -14,8 +14,8 @@
 
   - **(c)** not intentionally place the cabinet or appliance on the road so that it interferes with the ordinary traffic.
 
-- **(3)** Every notice under subsection (2)(a) must specify where the cabinet or appliance is to be placed on the road and the reasons for it.
+- **(3)** Every notice under subsection (2)﻿(a) must specify where the cabinet or appliance is to be placed on the road and the reasons for it.
 
 ## History
 
-- Section 142(2)(a): substituted, on 6 August 2010, by section 9 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 142(2)﻿(a): substituted, on 6 August 2010, by section 9 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).

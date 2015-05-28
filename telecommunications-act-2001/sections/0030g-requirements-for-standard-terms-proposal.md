@@ -18,7 +18,7 @@
 
   - **(f)** comply with any additional requirements that the Commission has specified under section 30F(2).
 
-- **(2)** The terms referred to in subsection (1)(a)—
+- **(2)** The terms referred to in subsection (1)﻿(a)—
 
   - **(a)** must include the price payable for the supply of the service if that price has been determined in accordance with the applicable initial pricing principle or the applicable final pricing principle in a previous determination made under section 27; or
 

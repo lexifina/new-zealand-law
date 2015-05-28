@@ -8,15 +8,15 @@
 
 - **(2)** On separation day,—
 
-  - **(a)** all the rights and responsibilities of Telecom in relation to the designations listed in a *Gazette* notice under subsection (1)(a), as they existed immediately before separation day, are transferred to Chorus for the purposes of section 180 of the Resource Management Act 1991; and
+  - **(a)** all the rights and responsibilities of Telecom in relation to the designations listed in a *Gazette* notice under subsection (1)﻿(a), as they existed immediately before separation day, are transferred to Chorus for the purposes of section 180 of the Resource Management Act 1991; and
 
-  - **(b)** the designations listed in a *Gazette* notice under subsection (1)(b), as they existed immediately before separation day, are (in addition to being transferred to Chorus) granted back to Telecom, with the effect that, subject to subsection (3), Telecom continues to have the same rights and responsibilities as Chorus in relation to the designations.
+  - **(b)** the designations listed in a *Gazette* notice under subsection (1)﻿(b), as they existed immediately before separation day, are (in addition to being transferred to Chorus) granted back to Telecom, with the effect that, subject to subsection (3), Telecom continues to have the same rights and responsibilities as Chorus in relation to the designations.
 
 - **(3)** For the purposes of section 177 of the Resource Management Act 1991,—
 
-  - **(a)** the designations transferred to Chorus under subsection (2)(a) are treated as earlier designations; and
+  - **(a)** the designations transferred to Chorus under subsection (2)﻿(a) are treated as earlier designations; and
 
-  - **(b)** the additional designations granted to Telecom under subsection (2)(b) are treated as later designations.
+  - **(b)** the additional designations granted to Telecom under subsection (2)﻿(b) are treated as later designations.
 
 - **(4)** Part 8 of the Resource Management 1991 applies with necessary modifications as if the designations had been transferred or made under that Part.
 

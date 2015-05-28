@@ -6,7 +6,7 @@
 
   - **(b)** prepare a draft standard terms determination under section 30K even though it has not received a standard terms proposal from an access provider or an access seeker of the service.
 
-- **(2)** The written notice under subsection (1)(a) must be accompanied by a copy of—
+- **(2)** The written notice under subsection (1)﻿(a) must be accompanied by a copy of—
 
   - **(a)** section 30G; and
 

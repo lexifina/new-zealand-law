@@ -10,7 +10,7 @@
 
     - **(i)** no earlier than 10 working days after the earlier of—
 
-      - **(A)** the expiration of the 20-working-day period referred to in section 155F(2)(d) (or any longer period agreed between the service provider and the owner); or
+      - **(A)** the expiration of the 20-working-day period referred to in section 155F(2)﻿(d) (or any longer period agreed between the service provider and the owner); or
 
       - **(B)** the date of notification by the owner that the owner consents to the work as proposed in the preliminary notice; and
 

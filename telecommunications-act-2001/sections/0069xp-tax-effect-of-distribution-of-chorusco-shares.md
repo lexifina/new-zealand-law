@@ -24,17 +24,17 @@
 
   - **(c)** having paid the amount given by subsection (5) for the acquisition of the Telecom Corporation of New Zealand Limited share or shares.
 
-- **(4)** For the purposes of subsection (3)(b), the amount paid for the acquisition is calculated using the following formula:
+- **(4)** For the purposes of subsection (3)﻿(b), the amount paid for the acquisition is calculated using the following formula:
 
-|  | pre-calculation amount paid |  | × |  | Chorus mv |
-| --- | --- | --- | --- | --- | --- |
-|  | combined mv |  |  |  |  |
+|  | pre-calculation amount paid | × Chorus mv |  |
+| --- | --- | --- | --- |
+|  | combined mv |  |  |
 
-- **(5)** For the purposes of subsection (3)(c), the amount paid for the acquisition is calculated using the following formula:
+- **(5)** For the purposes of subsection (3)﻿(c), the amount paid for the acquisition is calculated using the following formula:
 
-|  | pre-calculation amount paid |  | × |  | Telecom mv |
-| --- | --- | --- | --- | --- | --- |
-|  | combined mv |  |  |  |  |
+|  | pre-calculation amount paid | × Telecom mv |  |
+| --- | --- | --- | --- |
+|  | combined mv |  |  |
 
 - **(6)** In the formulas in subsections (4) and (5),––
 

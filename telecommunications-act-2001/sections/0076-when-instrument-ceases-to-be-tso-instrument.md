@@ -8,7 +8,7 @@
 
   - **(c)** if the instrument is terminated in accordance with its terms.
 
-- **(2)** The Minister must not make a recommendation under subsection (1)(a) or (b) unless,—
+- **(2)** The Minister must not make a recommendation under subsection (1)﻿(a) or (b) unless,—
 
   - **(a)** in the case of an instrument that is declared to be a TSO instrument under section 70, the service provider to whom that instrument applies agrees to the revocation of the declaration; or
 

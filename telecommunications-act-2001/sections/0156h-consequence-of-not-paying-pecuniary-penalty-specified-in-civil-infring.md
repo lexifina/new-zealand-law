@@ -4,7 +4,7 @@
 
   - **(a)** is served with a civil infringement notice; and
 
-  - **(b)** fails to pay the whole, or any part, of the pecuniary penalty on or before the later of the time specified in that notice or in the notice under section 156F(1)(c).
+  - **(b)** fails to pay the whole, or any part, of the pecuniary penalty on or before the later of the time specified in that notice or in the notice under section 156F(1)﻿(c).
 
 - **(2)** The consequence is that the Commission may recover from the person, as a debt due to the Commission, in a District Court,—
 

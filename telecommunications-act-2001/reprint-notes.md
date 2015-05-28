@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Telecommunications (Development Levy) Amendment Act 2015
+
 Telecommunications Amendment Act 2013
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
@@ -60,3 +62,5 @@ Supreme Court Act 2003 (2003 No 53): section 48(2)
 Crimes Amendment Act 2003 (2003 No 39): section 35
 
 Local Government Act 2002 (2002 No 84): section 262
+
+Telecommunications Act 2001 (2001 No 103): section 65(1)﻿(a)

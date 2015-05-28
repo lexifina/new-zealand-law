@@ -8,6 +8,6 @@
 
   - **(c)** consider those submissions.
 
-- **(2)** The closing date for submissions must not be earlier than 10 working days after the date on which public notice is given under subclause (1)(a).
+- **(2)** The closing date for submissions must not be earlier than 10 working days after the date on which public notice is given under subclause (1)﻿(a).
 
 - **(3)** Before determining the application, the Commission must give the access provider who made the application a reasonable opportunity to amend it in light of any submissions received by the Commission under this clause.

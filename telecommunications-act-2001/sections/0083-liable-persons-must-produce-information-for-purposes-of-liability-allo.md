@@ -10,7 +10,7 @@
 
   - **(a)** it is prepared by a qualified auditor; and
 
-  - **(b)** it includes a statement of the extent to which the information provided by the liable person under subsection (1)(a) is correct and complete.
+  - **(b)** it includes a statement of the extent to which the information provided by the liable person under subsection (1)﻿(a) is correct and complete.
 
 ## History
 

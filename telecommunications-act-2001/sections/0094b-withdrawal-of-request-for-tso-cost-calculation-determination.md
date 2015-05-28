@@ -2,7 +2,7 @@
 
 - **(1)** A TSO provider who notifies the Commission under section 94 may subsequently withdraw its request for a TSO cost calculation determination.
 
-- **(2)** The withdrawal must be made by submitting a notice in writing to the Commission before the Commission publicly notifies its final TSO cost calculation determination under section 94J(1)(b).
+- **(2)** The withdrawal must be made by submitting a notice in writing to the Commission before the Commission publicly notifies its final TSO cost calculation determination under section 94J(1)﻿(b).
 
 - **(3)** A TSO provider who withdraws a request for a TSO cost calculation determination must pay the costs of the Commission (including the costs of any expert advice) relating to as much of the procedure in sections 94F to 94K as has been undertaken in preparing the determination before the withdrawal, as directed by the Commission in writing.
 

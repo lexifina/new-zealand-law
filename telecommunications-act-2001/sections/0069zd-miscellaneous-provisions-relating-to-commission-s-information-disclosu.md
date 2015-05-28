@@ -24,7 +24,7 @@
 
   - **(k)** make requirements in respect of all or part of the relevant business.
 
-- **(2)** Subsection (1)(j) does not limit section 16 of the Interpretation Act 1999.
+- **(2)** Subsection (1)﻿(j) does not limit section 16 of the Interpretation Act 1999.
 
 ## History
 
