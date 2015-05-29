@@ -8,8 +8,6 @@ Insert after paragraph (d):
 
 - **(da)** by any person for the purpose of determining whether the Registrar has inserted a note of warning in relation to a limited partnership:
 
-.
-
 ### Section 90
 
 Add:

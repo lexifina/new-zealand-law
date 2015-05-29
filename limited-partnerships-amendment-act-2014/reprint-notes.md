@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Limited Partnerships Amendment Act 2014 Commencement Order 2015
+
 Limited Partnerships Amendment Act 2014 Commencement Order 2014

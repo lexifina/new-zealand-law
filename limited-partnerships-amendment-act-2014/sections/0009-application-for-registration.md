@@ -12,12 +12,8 @@
 
   - **(da)** in relation to every proposed general partner who is not a natural person, state the general partner's name and address; and
 
-  .
-
 - **(2)** Section 52(1) is amended by repealing paragraph (e) and substituting the following paragraphs:
 
   - **(e)** contain a list of the full names, residential addresses, and dates and places of birth of the proposed limited partners who are natural persons; and
 
   - **(ea)** contain a list of the names and addresses of the proposed limited partners who are not natural persons; and
-
-  .

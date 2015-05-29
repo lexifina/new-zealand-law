@@ -11,5 +11,3 @@ Section 74(1) is amended by repealing paragraph (c) and substituting the followi
 - **(ca)** the name and address of each current partner who is not a natural person:
 
 - **(cb)** the last known names and addresses required by paragraphs (c) and (ca) in respect of each person who has ceased to be a partner within the last 7 years:
-
-.

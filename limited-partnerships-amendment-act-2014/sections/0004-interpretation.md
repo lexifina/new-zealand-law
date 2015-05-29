@@ -9,5 +9,3 @@ Section 4 is amended by inserting the following definitions in their appropriate
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
 **overseas company** has the meaning set out in section 2(1) of the Companies Act 1993
-
-.

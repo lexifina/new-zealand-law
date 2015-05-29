@@ -4,8 +4,6 @@
 
   - **(aaa)** ascertaining whether information provided to the Registrar is correct; or
 
-  .
-
 - **(2)** Section 78(1) is amended by adding ; or and also by adding the following paragraph:
 
   - **(c)** detecting offences against this Act.
@@ -17,8 +15,6 @@
     - **(i)** confirm that the information is correct; or
 
     - **(ii)** correct the information:
-
-  .
 
 - **(4)** Section 78 is amended by inserting the following subsection after subsection (2):
 

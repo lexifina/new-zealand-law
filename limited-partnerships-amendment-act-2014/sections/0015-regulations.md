@@ -9,5 +9,3 @@ Section 116(1) is amended by inserting the following paragraphs after paragraph 
 - **(gc)** prescribing countries, States, or territories outside New Zealand for the purposes of section 19A(2)﻿(h):
 
 - **(gd)** prescribing information required for the purposes of section 52(1)﻿(d)﻿(iii) and paragraphs (h) and (n) of Schedule 2:
-
-.

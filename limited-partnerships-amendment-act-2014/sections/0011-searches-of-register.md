@@ -10,8 +10,6 @@
 
   - **(ga)** the name and address of a general partner who is not a natural person:
 
-  .
-
 - **(2)** Section 64(3)﻿(c) is amended by inserting and place after date.
 
 - **(3)** Section 64(3) is amended by repealing paragraph (d) and substituting the following paragraph:

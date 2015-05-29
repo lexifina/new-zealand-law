@@ -12,4 +12,5 @@
 
 ## History
 
-- Section 2(1): this Act (except for sections 8, 17, and 31) brought into force, on 1 September 2014, by the Limited Partnerships Amendment Act 2014 Commencement Order 2014 (LI 2014/251).
+- Section 2(1): this Act (except sections 8, 17, and 31) brought into force, on 1 September 2014, by the Limited Partnerships Amendment Act 2014 Commencement Order 2014 (LI 2014/251).
+- Section 2(2): sections 8, 17, and 31 brought into force, on 29 May 2015, by the Limited Partnerships Amendment Act 2014 Commencement Order 2015 (LI 2015/118).

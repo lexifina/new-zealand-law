@@ -195,5 +195,3 @@ If a person acts in contravention of a notice under section 103D or 103E, he or 
 - **(a)** a liquidator of the limited partnership for every unpaid debt incurred by the limited partnership; and
 
 - **(b)** a creditor of the limited partnership for a debt to that creditor incurred by the limited partnership.
-
-.

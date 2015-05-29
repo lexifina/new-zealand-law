@@ -179,5 +179,3 @@ When exercising a power described in section 78F or 78G, the Registrar (or a per
 - **(c)** whether the information must be verified by the production of original documents or certified copies of original documents or by a statutory declaration.
 
 ### Other matters relating to Registrar's powers
-
-.
