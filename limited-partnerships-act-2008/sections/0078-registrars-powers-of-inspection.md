@@ -24,7 +24,7 @@
 
   - **(c)** taking possession of relevant documents and retaining them for a reasonable time, for the purpose of taking copies.
 
-- **(2A)** When exercising the powers described in subsection (2)(aaa), the Registrar may specify—
+- **(2A)** When exercising the powers described in subsection (2)﻿(aaa), the Registrar may specify—
 
   - **(a)** a particular form in which the confirmation or correction must be provided; and
 
@@ -38,7 +38,7 @@
 
 - **(5)** Any person who fails to comply with a requirement under subsection (2) or acts in contravention of subsection (4) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
-- **(6)** In this section, *relevant document*, in relation to a limited partnership, means a document that contains information relating to—
+- **(6)** In this section, **relevant document**, in relation to a limited partnership, means a document that contains information relating to—
 
   - **(a)** the limited partnership; or
 
@@ -46,9 +46,9 @@
 
 ## History
 
-- Section 78(1)(aaa): inserted, on 1 September 2014, by section 24(1) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
-- Section 78(1)(b): amended, on 1 September 2014, by section 24(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
-- Section 78(1)(c): inserted, on 1 September 2014, by section 24(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
-- Section 78(2)(aaa): inserted, on 1 September 2014, by section 24(3) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 78(1)﻿(aaa): inserted, on 1 September 2014, by section 24(1) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 78(1)﻿(b): amended, on 1 September 2014, by section 24(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 78(1)﻿(c): inserted, on 1 September 2014, by section 24(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 78(2)﻿(aaa): inserted, on 1 September 2014, by section 24(3) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 78(2A): inserted, on 1 September 2014, by section 24(4) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 78(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

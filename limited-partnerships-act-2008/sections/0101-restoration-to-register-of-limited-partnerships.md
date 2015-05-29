@@ -1,6 +1,6 @@
 # Section 101: Restoration to register of limited partnerships
 
-Sections 328 (except section 328(3)(a)) and 329 of the Companies Act 1993 apply, with all necessary modifications, to a limited partnership as if references to—
+Sections 328 (except section 328(3)﻿(a)) and 329 of the Companies Act 1993 apply, with all necessary modifications, to a limited partnership as if references to—
 
 - **(a)** a company were references to a limited partnership:
 
@@ -12,4 +12,4 @@ Sections 328 (except section 328(3)(a)) and 329 of the Companies Act 1993 apply,
 
 - **(e)** the Companies Act 1993 or regulations made under that Act were references to this Act or regulations made under this Act:
 
-- **(f)** section 318(1)(d) of the Companies Act 1993 were references to section 98(2) of this Act.
+- **(f)** section 318(1)﻿(d) of the Companies Act 1993 were references to section 98(2) of this Act.

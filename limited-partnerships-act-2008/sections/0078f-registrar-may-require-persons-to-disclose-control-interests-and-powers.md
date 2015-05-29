@@ -8,11 +8,11 @@
 
   - **(c)** control interests that any other person (who the specified person must identify by name and with current contact details) has in partnership interests of a limited partnership and of the circumstances that give rise to the other person's control interests.
 
-- **(2)** However, a matter referred to in subsection (1)(c) need only be disclosed to the extent to which it is known to the specified person required to make the disclosure.
+- **(2)** However, a matter referred to in subsection (1)﻿(c) need only be disclosed to the extent to which it is known to the specified person required to make the disclosure.
 
 - **(3)** Subsection (1) applies regardless of whether the partnership interests referred to in subsection (1) have voting rights or not or are issued or yet to be issued.
 
-- **(4)** Sections 78B to 78E apply in determining whether or not a person has a power referred to in subsection (1)(b) (and for this purpose every reference in those sections to a control interest must be read as including a reference to the power to acquire a control interest).
+- **(4)** Sections 78B to 78E apply in determining whether or not a person has a power referred to in subsection (1)﻿(b) (and for this purpose every reference in those sections to a control interest must be read as including a reference to the power to acquire a control interest).
 
 - **(5)** The person must disclose the information required under subsection (1) in accordance with any specifications under section 78H.
 

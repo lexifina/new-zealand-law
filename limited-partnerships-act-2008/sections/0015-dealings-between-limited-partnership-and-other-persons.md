@@ -22,8 +22,8 @@
 
   - **(e)** a document issued on behalf of a limited partnership by a general partner, employee, or agent of the limited partnership with actual or usual authority to issue the document is not valid or not genuine.
 
-- **(2)** A person dealing with the limited partnership or a person who has acquired property, rights, or interests from the limited partnership may not rely on any of subsection (1)(a) to (e) if that person has, or ought to have, by virtue of his or her position with, or relationship to, the limited partnership, knowledge of the relevant matter referred to in the paragraph in question.
+- **(2)** A person dealing with the limited partnership or a person who has acquired property, rights, or interests from the limited partnership may not rely on any of subsection (1)﻿(a) to (e) if that person has, or ought to have, by virtue of his or her position with, or relationship to, the limited partnership, knowledge of the relevant matter referred to in the paragraph in question.
 
-- **(3)** Subsection (1) of this section applies even though a person of the kind referred to in subsection (1)(b) to (e) acts fraudulently or forges a document that appears to have been signed on behalf of the limited partnership, unless the person dealing with the limited partnership or with a person who has acquired property, rights, or interests from the limited partnership has actual knowledge of the fraud or forgery.
+- **(3)** Subsection (1) of this section applies even though a person of the kind referred to in subsection (1)﻿(b) to (e) acts fraudulently or forges a document that appears to have been signed on behalf of the limited partnership, unless the person dealing with the limited partnership or with a person who has acquired property, rights, or interests from the limited partnership has actual knowledge of the fraud or forgery.
 
 - **(4)** Nothing in this section applies in relation to the acts of a limited partner.

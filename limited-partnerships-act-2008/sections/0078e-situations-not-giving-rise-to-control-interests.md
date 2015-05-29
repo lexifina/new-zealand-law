@@ -1,6 +1,6 @@
 # Section 78E: Situations not giving rise to control interests
 
-A person (*A*) does not have a control interest in a partnership interest under section 78B merely because—
+A person (**A**) does not have a control interest in a partnership interest under section 78B merely because—
 
 - **(a)** the ordinary business of A consists of, or includes, the lending of money or the provision of financial services, or both, and A has the control interest only as security given for the purposes of a transaction entered into in the ordinary course of the business of A; or
 

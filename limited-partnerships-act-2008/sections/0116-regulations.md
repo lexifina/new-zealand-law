@@ -6,15 +6,15 @@
 
     - **(i)** a change of name under section 35:
 
-    - **(ii)** registration under section 52(1)(a):
+    - **(ii)** registration under section 52(1)﻿(a):
 
   - **(b)** prescribing reasons for refusal by the Registrar under section 55(2) of access to the registers:
 
-  - **(c)** prescribing any further information that must be entered on the register of limited partnerships (*see* section 57(1)(i)) or the register of overseas limited partnerships (*see* section 57(3)(g)):
+  - **(c)** prescribing any further information that must be entered on the register of limited partnerships (*see* section 57(1)﻿(i)) or the register of overseas limited partnerships (*see* section 57(3)﻿(g)):
 
   - **(d)** regulating the search of the registers (*see* section 64(1)):
 
-  - **(e)** prescribing any further search criteria under section 64(2)(i):
+  - **(e)** prescribing any further search criteria under section 64(2)﻿(i):
 
   - **(f)** prescribing fees to be paid under this Act or regulations made under this Act, and the method of their payment:
 
@@ -30,19 +30,19 @@
 
   - **(ga)** prescribing a country, State, or territory outside New Zealand as an enforcement country for the purposes of section 8(4) if the country, State, or territory has an agreement with New Zealand that allows for the recognition and enforcement there of New Zealand judgments imposing regulatory regime criminal fines:
 
-  - **(gb)** prescribing countries, States, or territories outside New Zealand for the purposes of section 19A(2)(g):
+  - **(gb)** prescribing countries, States, or territories outside New Zealand for the purposes of section 19A(2)﻿(g):
 
-  - **(gc)** prescribing countries, States, or territories outside New Zealand for the purposes of section 19A(2)(h):
+  - **(gc)** prescribing countries, States, or territories outside New Zealand for the purposes of section 19A(2)﻿(h):
 
-  - **(gd)** prescribing information required for the purposes of section 52(1)(d)(iii) and paragraphs (h) and (n) of Schedule 2:
+  - **(gd)** prescribing information required for the purposes of section 52(1)﻿(d)﻿(iii) and paragraphs (h) and (n) of Schedule 2:
 
   - **(h)** providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
 
-- **(2)** In subsection (1)(a) and (g), **prescribing the form** includes specifying the content, means of communication, or any other requirement of an application without necessarily specifying the use of a particular form.
+- **(2)** In subsection (1)﻿(a) and (g), **prescribing the form** includes specifying the content, means of communication, or any other requirement of an application without necessarily specifying the use of a particular form.
 
 ## History
 
-- Section 116(1)(ga): inserted, on 1 September 2014, by section 15 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
-- Section 116(1)(gb): inserted, on 1 September 2014, by section 15 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
-- Section 116(1)(gc): inserted, on 1 September 2014, by section 15 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
-- Section 116(1)(gd): inserted, on 1 September 2014, by section 15 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 116(1)﻿(ga): inserted, on 1 September 2014, by section 15 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 116(1)﻿(gb): inserted, on 1 September 2014, by section 15 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 116(1)﻿(gc): inserted, on 1 September 2014, by section 15 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 116(1)﻿(gd): inserted, on 1 September 2014, by section 15 of the Limited Partnerships Amendment Act 2014 (2014 No 47).

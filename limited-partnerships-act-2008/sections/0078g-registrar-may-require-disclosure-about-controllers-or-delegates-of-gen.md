@@ -12,7 +12,7 @@
 
   **control information**, in relation to the limited partnership to which the requirement under subsection (1) relates, means—
 
-  - **(a)** any directions or instructions relating to the management and administration of the limited partnership given to a specified person (*A*) (or any other person who is responsible for the management and administration of the limited partnership) by another person (*B*); or
+  - **(a)** any directions or instructions relating to the management and administration of the limited partnership given to a specified person (**A**) (or any other person who is responsible for the management and administration of the limited partnership) by another person (**B**); or
 
   - **(b)** any delegation of powers relating to the management and administration of the limited partnership by a specified person to another person
 

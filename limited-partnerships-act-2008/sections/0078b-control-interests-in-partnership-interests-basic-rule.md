@@ -1,6 +1,6 @@
 # Section 78B: Control interests in partnership interests (basic rule)
 
-- **(1)** In sections 78D to 78F, a person has a *control interest* in a partnership interest if the person—
+- **(1)** In sections 78D to 78F, a person has a **control interest** in a partnership interest if the person—
 
   - **(a)** is a partner; or
 

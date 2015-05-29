@@ -14,13 +14,13 @@
 
   - **(a)** is registered under this Act; or
 
-  - **(b)** has given public notice of an intention to cease to carry on business in New Zealand in accordance with section 113(1)(a); or
+  - **(b)** has given public notice of an intention to cease to carry on business in New Zealand in accordance with section 113(1)﻿(a); or
 
-  - **(c)** has given notice to the Registrar of the date on which it will cease to carry on business in New Zealand in accordance with section 113(1)(b); or
+  - **(c)** has given notice to the Registrar of the date on which it will cease to carry on business in New Zealand in accordance with section 113(1)﻿(b); or
 
   - **(d)** has been dissolved, or otherwise ceased to exist as a limited partnership, under or by virtue of the laws of any other country.
 
-- **(3)** Section 257 of the Companies Act 1993 applies to the liquidation of an overseas limited partnership, but instead of making the statement required by section 257(1)(a)(ii)(C), the liquidator must state that the overseas limited partnership has ceased to carry on business in New Zealand and is ready to be removed from the register established under section 54(1)(b).
+- **(3)** Section 257 of the Companies Act 1993 applies to the liquidation of an overseas limited partnership, but instead of making the statement required by section 257(1)﻿(a)﻿(ii)﻿(C), the liquidator must state that the overseas limited partnership has ceased to carry on business in New Zealand and is ready to be removed from the register established under section 54(1)﻿(b).
 
 - **(4)** Nothing in the Companies Act 1993 as applied to overseas limited partnerships by this section excludes the right of a creditor of an overseas limited partnership to which a liquidator has been appointed—
 

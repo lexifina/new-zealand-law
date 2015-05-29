@@ -12,6 +12,6 @@
 
   - **(e)** the partnership agreement has lapsed for 10 working days or more.
 
-- **(2)** A general partner or, if there is no general partner, a limited partner, may apply to the Court for an order extending the period of 10 working days referred to in subsection (1)(c) to (e).
+- **(2)** A general partner or, if there is no general partner, a limited partner, may apply to the Court for an order extending the period of 10 working days referred to in subsection (1)﻿(c) to (e).
 
 - **(3)** The Court may extend the period even though the period has expired.

@@ -24,15 +24,15 @@
 
   - **(k)** the limited partnership, or 1 or more of its general partners, has failed to comply with duties relating to the company under this Act in a persistent or serious way.
 
-- **(2)** In subsection (1)(c), a general partner is incapacitated if he or she is a person—
+- **(2)** In subsection (1)﻿(c), a general partner is incapacitated if he or she is a person—
 
   - **(a)** who is subject to a compulsory treatment order under the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
 
-  - **(b)** who is subject to an order under section 10(1)(i) or 31 of the Protection of Personal and Property Rights Act 1988; or
+  - **(b)** who is subject to an order under section 10(1)﻿(i) or 31 of the Protection of Personal and Property Rights Act 1988; or
 
   - **(c)** whose property is managed by a trustee corporation under section 32 or 33 of the Protection of Personal and Property Rights Act 1988.
 
 ## History
 
-- Section 90(1)(j): inserted, on 1 September 2014, by section 32 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
-- Section 90(1)(k): inserted, on 1 September 2014, by section 32 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 90(1)﻿(j): inserted, on 1 September 2014, by section 32 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 90(1)﻿(k): inserted, on 1 September 2014, by section 32 of the Limited Partnerships Amendment Act 2014 (2014 No 47).

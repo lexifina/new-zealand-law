@@ -1,6 +1,6 @@
 # Section 91: Meaning of inability to pay debts
 
-For the purposes of section 90(1)(h), a limited partnership is unable to pay its debts—
+For the purposes of section 90(1)﻿(h), a limited partnership is unable to pay its debts—
 
 - **(a)** if—
 

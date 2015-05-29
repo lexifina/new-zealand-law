@@ -8,6 +8,6 @@
 
 - **(2)** The Registrar must remove an overseas limited partnership from the register of overseas limited partnerships as soon as practicable after—
 
-  - **(a)** the date specified in the notice given in accordance with subsection (1)(b); or
+  - **(a)** the date specified in the notice given in accordance with subsection (1)﻿(b); or
 
-  - **(b)** receipt of a notice given by a liquidator in accordance with section 257(1)(a)(ii)(C) of the Companies Act 1993 as modified by section 114(3).
+  - **(b)** receipt of a notice given by a liquidator in accordance with section 257(1)﻿(a)﻿(ii)﻿(C) of the Companies Act 1993 as modified by section 114(3).

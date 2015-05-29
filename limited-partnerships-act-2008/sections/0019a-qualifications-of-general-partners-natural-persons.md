@@ -14,7 +14,7 @@
 
   - **(e)** a person who is prohibited from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership under section 103A, 103B, 103D, or 103E of this Act:
 
-  - **(f)** a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the Securities Act 1978, the Securities Markets Act 1988, or the Takeovers Act 1993:
+  - **(f)** a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the Financial Markets Conduct Act 2013 or the Takeovers Act 1993:
 
   - **(g)** a person who is prohibited from 1 or more of the following under an order made, or a notice given, under a law of a prescribed country, State, or territory outside New Zealand:
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section 19A: inserted, on 1 September 2014, by section 7 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 19A(2)﻿(f): amended, on 29 May 2015, by section 8 of the Limited Partnerships Amendment Act 2014 (2014 No 47).

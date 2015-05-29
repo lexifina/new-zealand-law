@@ -88,12 +88,12 @@
 
 ## History
 
-- Section 79(1): amended, on 1 September 2014, by section 26(1)(a) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
-- Section 79(1): amended, on 1 September 2014, by section 26(1)(b) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 79(1): amended, on 1 September 2014, by section 26(1)﻿(a) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 79(1): amended, on 1 September 2014, by section 26(1)﻿(b) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 79(1A): inserted, on 1 September 2014, by section 26(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 79(1B): inserted, on 1 September 2014, by section 26(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 79(2): amended, on 1 September 2014, by section 26(3) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 79(2): amended, on 25 February 2012, by section 5 of the Limited Partnerships Amendment Act 2012 (2012 No 12).
 - Section 79(3): amended, on 1 September 2014, by section 26(3) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
-- Section 79(3)(a): amended, on 1 September 2014, by section 26(4) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 79(3)﻿(a): amended, on 1 September 2014, by section 26(4) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 79(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

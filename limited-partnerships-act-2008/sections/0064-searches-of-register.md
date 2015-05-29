@@ -44,7 +44,7 @@
 
 ## History
 
-- Section 64(2)(g): replaced, on 1 September 2014, by section 11(1) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
-- Section 64(2)(ga): inserted, on 1 September 2014, by section 11(1) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
-- Section 64(3)(c): amended, on 1 September 2014, by section 11(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
-- Section 64(3)(d): replaced, on 1 September 2014, by section 11(3) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 64(2)﻿(g): replaced, on 1 September 2014, by section 11(1) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 64(2)﻿(ga): inserted, on 1 September 2014, by section 11(1) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 64(3)﻿(c): amended, on 1 September 2014, by section 11(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 64(3)﻿(d): replaced, on 1 September 2014, by section 11(3) of the Limited Partnerships Amendment Act 2014 (2014 No 47).

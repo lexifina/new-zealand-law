@@ -32,7 +32,7 @@
 
   - **(i)** any other prescribed information.
 
-- **(2)** The information in subsection (1)(f), (g), and (ga) must not be able to be searched under section 64 except by the Registrar.
+- **(2)** The information in subsection (1)﻿(f), (g), and (ga) must not be able to be searched under section 64 except by the Registrar.
 
 - **(3)** The register of overseas limited partnerships must contain, in respect of each overseas limited partnership, the following information:
 
@@ -52,9 +52,9 @@
 
 ## History
 
-- Section 57(1)(e): replaced, on 1 September 2014, by section 10(1) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
-- Section 57(1)(ea): inserted, on 1 September 2014, by section 10(1) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
-- Section 57(1)(f): replaced, on 1 September 2014, by section 10(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
-- Section 57(1)(g): replaced, on 1 September 2014, by section 10(3) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
-- Section 57(1)(ga): inserted, on 1 September 2014, by section 10(3) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 57(1)﻿(e): replaced, on 1 September 2014, by section 10(1) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 57(1)﻿(ea): inserted, on 1 September 2014, by section 10(1) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 57(1)﻿(f): replaced, on 1 September 2014, by section 10(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 57(1)﻿(g): replaced, on 1 September 2014, by section 10(3) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 57(1)﻿(ga): inserted, on 1 September 2014, by section 10(3) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 57(2): amended, on 1 September 2014, by section 10(4) of the Limited Partnerships Amendment Act 2014 (2014 No 47).

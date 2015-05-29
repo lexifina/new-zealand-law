@@ -36,9 +36,21 @@ The information is—
 
 - **(l)** the full name, address, and date and place of birth of every limited partner who is a natural person and who has ceased to be a limited partner since the last annual return:
 
+- **(la)** a statement as to whether the limited partnership at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products under a regulated offer (as defined in section 41 of the Financial Markets Conduct Act 2013):
+
+- **(lb)** a statement as to whether the limited partnership at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products for which a disclosure document was required to be provided under clause 26 of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, the exclusion under that schedule that the offeror relied on:
+
+- **(lc)** a statement as to whether the limited partnership at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products and has knowingly relied on an exclusion under clause 3(2)﻿(b) or (3), 4(3), 8, 10, 11, 12, 15, 16, or 19 of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, which of those exclusions the offeror relied on:
+
 - **(m)** the name and address of every limited partner who is not a natural person and who has ceased to be a limited partner since the last annual return:
 
 - **(n)** any other prescribed information.
+
+> Schedule 2 clause (la): inserted, on 29 May 2015, by section 17 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+
+> Schedule 2 clause (lb): inserted, on 29 May 2015, by section 17 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+
+> Schedule 2 clause (lc): inserted, on 29 May 2015, by section 17 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 
 ## History
 

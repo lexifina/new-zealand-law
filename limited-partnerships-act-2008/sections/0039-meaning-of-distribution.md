@@ -1,6 +1,6 @@
 # Section 39: Meaning of distribution
 
-In this Act, unless the context otherwise requires, *distribution*—
+In this Act, unless the context otherwise requires, **distribution**—
 
 - **(a)** means—
 

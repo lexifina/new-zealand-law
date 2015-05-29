@@ -1,6 +1,6 @@
 # Section 78D: Extension of basic rule to interests held by other persons under control or acting jointly
 
-- **(1)** A person (*A*) has a control interest in a partnership interest that another person (*B*) has if—
+- **(1)** A person (**A**) has a control interest in a partnership interest that another person (**B**) has if—
 
   - **(a)** B or B's directors are accustomed or under an obligation (whether legally enforceable or not) to act in accordance with A's directions, instructions, or wishes in relation to a power or control referred to in section 78B; or
 
@@ -26,7 +26,7 @@
 
   **shareholder** means a holder of a share.
 
-- **(3)** For the purposes of subsection (1)(a), **director** means,—
+- **(3)** For the purposes of subsection (1)﻿(a), **director** means,—
 
   - **(a)** in relation to a company, any person occupying the position of a director of the company by whatever name called:
 
@@ -36,7 +36,7 @@
 
   - **(d)** in relation to a body corporate or unincorporate other than a company, partnership, or limited partnership, any person occupying a position in the body that is comparable with that of a director of a company.
 
-- **(4)** For the purposes of subsection (1)(d), a body corporate (**A**) is **related** to another body corporate (**B**) if—
+- **(4)** For the purposes of subsection (1)﻿(d), a body corporate (**A**) is **related** to another body corporate (**B**) if—
 
   - **(a)** B is A's holding company or subsidiary; or
 

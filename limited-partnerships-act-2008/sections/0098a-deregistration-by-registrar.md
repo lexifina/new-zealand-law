@@ -10,7 +10,7 @@
 
     - **(ii)** there is no proper reason for the limited partnership to continue in existence; or
 
-  - **(c)** the limited partnership has failed to respond to a requirement made under section 78(2)(aaa) or (a); or
+  - **(c)** the limited partnership has failed to respond to a requirement made under section 78(2)﻿(aaa) or (a); or
 
   - **(d)** the Registrar has reasonable grounds to believe that the limited partnership, or 1 or more of its general partners, has failed to respond to a requirement made in relation to that or another limited partnership under section 78F, 78G, or 78H; or
 
@@ -18,7 +18,7 @@
 
   - **(f)** the Registrar has reasonable grounds to believe that the limited partnership, or 1 or more of its general partners, has failed to comply with duties relating to the limited partnership under this Act in a persistent or serious way.
 
-- **(2)** The Registrar may choose not to proceed with a deregistration despite subsection (1)(e) or (f) applying.
+- **(2)** The Registrar may choose not to proceed with a deregistration despite subsection (1)﻿(e) or (f) applying.
 
 - **(3)** Sections 318(4) and (4A), 319, and 321 to 323 of the Companies Act 1993 apply, with such modifications as may be necessary, to the deregistration of a limited partnership under this section as if references to—
 

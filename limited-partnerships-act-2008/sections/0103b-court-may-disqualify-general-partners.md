@@ -12,7 +12,7 @@
 
   - **(c)** a person who has, while a director of a company and whether convicted or not,—
 
-    - **(i)** persistently failed to comply with the Companies Act 1993 or the Companies Act 1955, the Securities Act 1978, the Securities Markets Act 1988, the Takeovers Act 1993, or the takeovers code in force under that Act or, if the company has failed to so comply, persistently failed to take reasonable steps to obtain compliance with those Acts or the code; or
+    - **(i)** persistently failed to comply with the Companies Act 1993, the Financial Markets Conduct Act 2013, the Takeovers Act 1993, or the takeovers code in force under that Act or, if the company has failed to so comply, persistently failed to take reasonable steps to obtain compliance with those Acts or the code; or
 
     - **(ii)** been guilty of fraud in relation to the company or of a breach of duty to the company or a shareholder; or
 
@@ -48,7 +48,7 @@
 
 - **(8)** An order may be made under this section even though the person concerned may be criminally liable in respect of the matters on the ground of which the order is to be made.
 
-- **(9)** If conduct by a person constitutes grounds for making an order under any 1 or more of this section, section 43F of the Securities Markets Act 1988, section 44F of the Takeovers Act 1993, and section 60A of the Securities Act 1978, proceedings may be brought against that person under any 1 or more of those provisions, but no person is liable to more than 1 order under those provisions for the same conduct.
+- **(9)** If conduct by a person constitutes grounds for making an order under any 1 or more of this section, section 44F of the Takeovers Act 1993, and subpart 6 of Part 8 of the Financial Markets Conduct Act 2013, proceedings may be brought against that person under any 1 or more of those provisions, but no person is liable to more than 1 order under those provisions for the same conduct.
 
 - **(10)** The Registrar of the court must, as soon as practicable after the making of an order under this section, give notice to the Registrar that the order has been made and the Registrar must give notice in the *Gazette* of the name of the person against whom the order is made.
 
@@ -59,3 +59,5 @@
 ## History
 
 - Section 103B: inserted, on 1 September 2014, by section 30 of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 103B(3)﻿(c)﻿(i): amended, on 29 May 2015, by section 31(1) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 103B(9): amended, on 29 May 2015, by section 31(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).

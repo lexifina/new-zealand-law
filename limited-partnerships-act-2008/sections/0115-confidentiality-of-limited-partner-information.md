@@ -6,12 +6,12 @@
 
 - **(3)** In this section, **limited partner information** means—
 
-  - **(a)** any information relating to limited partners prescribed under section 52(1)(b); and
+  - **(a)** any information relating to limited partners prescribed under section 52(1)﻿(b); and
 
-  - **(b)** the information referred to in section 52(1)(e); and
+  - **(b)** the information referred to in section 52(1)﻿(e); and
 
-  - **(c)** the information referred to in section 57(1)(g); and
+  - **(c)** the information referred to in section 57(1)﻿(g); and
 
   - **(d)** any details relating to a limited partner notified under section 59(1); and
 
-  - **(e)** the information referred to in section 76(2)(g) and (h).
+  - **(e)** the information referred to in section 76(2)﻿(g) and (h).
