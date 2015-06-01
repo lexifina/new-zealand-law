@@ -280,15 +280,25 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
   - **(b)** any withdrawal made under the relevant provision must be paid to a practitioner (within the meaning of section 6 of the Lawyers and Conveyancers Act 2006) acting on behalf of the member; and
 
-  - **(c)** the manager may require from that practitioner, before payment of the withdrawal,—
+  - **(c)** the manager must require from that practitioner, before payment of the withdrawal,—
 
     - **(i)** a copy of an agreement for the sale and purchase (the *agreement*) of the estate in land or of the interest in a dwellinghouse on Maori land, showing the member as purchaser; and
 
     - **(ii)** for an interest in a dwellinghouse on Maori land, evidence of the member’s right to occupy the Maori land; and
 
-    - **(iii)** an undertaking that the agreement is unconditional at the time the manager makes the request; and
+    - **(iii)** an undertaking that the agreement is unconditional at the time the manager makes the request or, if the agreement is conditional, an undertaking that—
 
-    - **(iv)** an undertaking that the funds will be paid to the vendors as part of the purchase price or will be repaid to the manager on account of the member if settlement of the agreement is not completed by the due date or any extended date.
+      - **(A)** payment of any amount of the withdrawal will be held by a stakeholder; and
+
+      - **(B)** the stakeholder is obliged to hold the amount while the agreement is conditional; and
+
+    - **(iv)** if the agreement is unconditional at the time the manager makes the request, an undertaking that the amount will be paid to the vendors as part of the purchase price or will be repaid to the manager on account of the member if settlement of the agreement is not completed in accordance with the agreement by the due date or any extended date; and
+
+    - **(v)** if the agreement is conditional at the time the manager makes the request, an undertaking that—
+
+      - **(A)** the stakeholder is obliged to repay the amount to the practitioner if settlement of the agreement is not completed in accordance with the agreement by the due date or any extended date (*non-completion*), but excepting non-completion due to the purchaser’s default; and
+
+      - **(B)** the practitioner will repay the amount that the practitioner receives from the stakeholder to the manager on account of the member.
 
 - **(8)** This clause is subject to the terms of any participation agreement that restricts or prevents the withdrawal of employer vested contributions that are not compulsory employer contributions in relation to the member.
 
@@ -319,6 +329,8 @@ A manager may reasonably require a member who applies to make a permitted withdr
 > Schedule 1 clause 8(7): replaced, on 1 April 2015, by section 8(7) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 
 > Schedule 1 clause 8(7)﻿(a)﻿(ii): replaced (with effect at 2 pm on 21 May 2015), on 27 May 2015, by section 7(2) of the KiwiSaver Budget Measures Act 2015 (2015 No 55).
+
+> Schedule 1 clause 8(7)﻿(c): replaced, on 1 June 2015, by section 9 of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 
 > Schedule 1 clause 8(8): amended, on 1 April 2008, by section 102(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 

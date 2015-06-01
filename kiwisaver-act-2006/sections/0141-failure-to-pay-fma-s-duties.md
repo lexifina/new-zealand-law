@@ -8,7 +8,7 @@
 
 - **(4)** A notice under subsection (3) must—
 
-  - **(a)** require the payment of the amount (the *liable amount*) that the FMA has decided, under subsection (1), that an employer has failed to pay to the provider; and
+  - **(a)** require the payment of the amount (the **liable amount**) that the FMA has decided, under subsection (1), that an employer has failed to pay to the provider; and
 
   - **(b)** specify the relevant calendar months and related amounts; and
 

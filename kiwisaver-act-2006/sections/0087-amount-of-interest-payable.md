@@ -2,9 +2,7 @@
 
 The amount of interest payable by the Commissioner in respect of a person is calculated in accordance with the following formula:
 
-|  | (interest rate × contribution) × | *interest period* |  |
-| --- | --- | --- | --- |
-|  | 365 |  |  |
+> interest rate × contribution × interest period ÷ 365
 
 where—
 

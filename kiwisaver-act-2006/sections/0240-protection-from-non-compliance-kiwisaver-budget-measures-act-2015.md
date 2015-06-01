@@ -1,6 +1,6 @@
 # Section 240: Protection from non-compliance: KiwiSaver Budget Measures Act 2015
 
-Non-compliance with either *financial markets legislation*, as defined in section 6(1) of the Financial Markets Conduct Act 2013, or the Fair Trading Act 1986 is ignored if the non-compliance results from the enactment of the KiwiSaver Budget Measures Act 2015 and either the non-compliance does not continue on or after 22 July 2015 or the non-compliance––
+Non-compliance with either **financial markets legislation**, as defined in section 6(1) of the Financial Markets Conduct Act 2013, or the Fair Trading Act 1986 is ignored if the non-compliance results from the enactment of the KiwiSaver Budget Measures Act 2015 and either the non-compliance does not continue on or after 22 July 2015 or the non-compliance––
 
 - **(a)** relates to a prospectus that is registered under the Securities Act 1978 and,—
 

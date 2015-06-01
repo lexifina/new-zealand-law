@@ -1,10 +1,10 @@
 # Section 144: Reduction of scheme insurance upon transfer out of complying superannuation fund
 
-- **(1)** This section applies to a complying superannuation fund (*scheme A*) if—
+- **(1)** This section applies to a complying superannuation fund (**scheme A**) if—
 
-  - **(a)** scheme A provides or facilitates the provision of insurance (the *scheme insurance*) to a member or other beneficiary (the *person*); and
+  - **(a)** scheme A provides or facilitates the provision of insurance (the **scheme insurance**) to a member or other beneficiary (the **person**); and
 
-  - **(b)** the benefit of the scheme insurance is calculated by reference to contributions for the person held by a complying superannuation fund (the *contributions*); and
+  - **(b)** the benefit of the scheme insurance is calculated by reference to contributions for the person held by a complying superannuation fund (the **contributions**); and
 
   - **(c)** an amount of contributions is transferred out of the complying superannuation fund to a complying superannuation fund or KiwiSaver scheme (other than scheme A).
 

@@ -8,9 +8,7 @@
 
 - **(2)** For the purposes of this subpart, the amount of employer contribution (gross of any ESCT) that the Commissioner is treated as receiving for any one employee is given by the following formula:
 
-| *a × b* |
-| --- |
-| c |
+> a × b ÷ c
 
   where—
 

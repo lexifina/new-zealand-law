@@ -14,7 +14,7 @@
 
   - **(b)** pay the amount of the member's accumulation, less the amount that was transferred from an Australian complying superannuation scheme, for the person to the Commissioner, if the provider has not already done so; and
 
-  - **(c)** pay the amount that was transferred from an Australian complying superannuation scheme (the *transferor scheme*) or the amount of the member's accumulation (whichever amount is smaller), for the person to––
+  - **(c)** pay the amount that was transferred from an Australian complying superannuation scheme (the **transferor scheme**) or the amount of the member's accumulation (whichever amount is smaller), for the person to––
 
     - **(i)** the transferor scheme; or
 
