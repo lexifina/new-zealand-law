@@ -97,18 +97,18 @@
 - Section 2(1) *cash price* paragraph (b): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
 - Section 2(1) *consumer goods*: inserted, on 1 May 2002, by section 3(1) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
 - Section 2(1) *credit agreement*: repealed, on 1 May 2002, by section 3(2) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
-- Section 2(1) *creditor* paragraph (a)(i): substituted, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 2(1) *creditor* paragraph (a)(ii): substituted, on 1 May 2002, by section 3(3) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
-- Section 2(1) *creditor* paragraph (a)(iii): repealed, on 1 May 2002, by section 3(3) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
+- Section 2(1) *creditor* paragraph (a)﻿(i): substituted, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 2(1) *creditor* paragraph (a)﻿(ii): substituted, on 1 May 2002, by section 3(3) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
+- Section 2(1) *creditor* paragraph (a)﻿(iii): repealed, on 1 May 2002, by section 3(3) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
 - Section 2(1) *creditor’s agent*: amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
-- Section 2(1) *debtor* paragraph (a)(i): substituted, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 2(1) *debtor* paragraph (a)(ii): substituted, on 1 May 2002, by section 3(4) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
-- Section 2(1) *debtor* paragraph (a)(iii): repealed, on 1 May 2002, by section 3(4) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
+- Section 2(1) *debtor* paragraph (a)﻿(i): substituted, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 2(1) *debtor* paragraph (a)﻿(ii): substituted, on 1 May 2002, by section 3(4) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
+- Section 2(1) *debtor* paragraph (a)﻿(iii): repealed, on 1 May 2002, by section 3(4) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
 - Section 2(1) *default*: amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
 - Section 2(1) *goods*: substituted, on 1 May 2002, by section 3(5) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
 - Section 2(1) *guarantor* paragraph (a): amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 2(1) *guarantor* paragraph (b)(i): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
-- Section 2(1) *guarantor* paragraph (b)(ii): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
+- Section 2(1) *guarantor* paragraph (b)﻿(i): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
+- Section 2(1) *guarantor* paragraph (b)﻿(ii): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
 - Section 2(1) *hire purchase agreement*: repealed, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 2(1) *instrument by way of security*: repealed, on 1 May 2002, by section 3(6) of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
 - Section 2(1) *net balance due*: repealed, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).

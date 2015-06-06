@@ -23,7 +23,7 @@
 ## History
 
 - Section 28(1): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
-- Section 28(2)(a)(i): amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 28(2)(a)(i): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
-- Section 28(2)(a)(ii): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
-- Section 28(2)(b): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
+- Section 28(2)﻿(a)﻿(i): amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 28(2)﻿(a)﻿(i): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
+- Section 28(2)﻿(a)﻿(ii): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
+- Section 28(2)﻿(b): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).

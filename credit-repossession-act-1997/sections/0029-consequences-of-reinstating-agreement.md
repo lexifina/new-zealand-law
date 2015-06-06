@@ -6,7 +6,7 @@
 
   - **(b)** the debtor is deemed to receive and hold the returned consumer goods pursuant to the terms of the security agreement as if the default had not occurred and the creditor had not taken possession of the consumer goods.
 
-- **(2)** Where the consumer goods are returned to the debtor pursuant to subsection (1)(a) and a particular default has not been remedied, the creditor does not have any right, arising out of that default, to take possession of the consumer goods unless,—
+- **(2)** Where the consumer goods are returned to the debtor pursuant to subsection (1)﻿(a) and a particular default has not been remedied, the creditor does not have any right, arising out of that default, to take possession of the consumer goods unless,—
 
   - **(a)** by notice in writing served on the debtor at the time of the return of the consumer goods, the creditor specifies the default and requires it to be remedied; and
 
@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 29(1)(a): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
-- Section 29(1)(b): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
+- Section 29(1)﻿(a): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
+- Section 29(1)﻿(b): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
 - Section 29(2): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
-- Section 29(2)(a): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
+- Section 29(2)﻿(a): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).

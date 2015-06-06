@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 15(3)(b): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
+- Section 15(3)﻿(b): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).

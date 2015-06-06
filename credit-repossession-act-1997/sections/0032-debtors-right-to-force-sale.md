@@ -10,7 +10,7 @@
 
 - **(3)** Upon application under this section, the court may make such order as it thinks fit.
 
-- **(4)** The following rules apply to a sale required under subsection (1)(b):
+- **(4)** The following rules apply to a sale required under subsection (1)﻿(b):
 
   - **(a)** the debtor must require the sale by notice in writing to the creditor, signed by the debtor or the debtor’s agent; and
 
@@ -27,6 +27,6 @@
 ## History
 
 - Section 32(1): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
-- Section 32(1)(a): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
-- Section 32(1)(b): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
+- Section 32(1)﻿(a): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
+- Section 32(1)﻿(b): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
 - Section 32(2): amended, on 1 May 2002, by section 11 of the Credit (Repossession) Amendment Act 1999 (1999 No 127).
