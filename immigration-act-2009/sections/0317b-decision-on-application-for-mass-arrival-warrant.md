@@ -10,11 +10,11 @@
 
   - **(a)** the application relates to a mass arrival group; and
 
-  - **(b)** the warrant is necessary for 1 or more of the reasons stated in section 317A(1)⁠(a); and
+  - **(b)** the warrant is necessary for 1 or more of the reasons stated in section 317A(1)﻿(a); and
 
   - **(c)** 1 or more of the circumstances described in paragraphs (a) to (d) of section 316(1) will apply in respect of each member of the mass arrival group; and
 
-  - **(d)** the requirements of section 317A(2)⁠(a) to (c) have been met.
+  - **(d)** the requirements of section 317A(2)﻿(a) to (c) have been met.
 
 - **(3)** The Judge must issue the warrant in the prescribed form authorising the detention of each member of the mass arrival group in a place or the places named in the warrant—
 
@@ -22,7 +22,7 @@
 
   - **(b)** for a specified shorter period, if he or she is satisfied that, after the expiry of the shorter period,—
 
-    - **(i)** the reasons for the necessity of the warrant in terms of section 317A(1)⁠(a) will no longer apply; or
+    - **(i)** the reasons for the necessity of the warrant in terms of section 317A(1)﻿(a) will no longer apply; or
 
     - **(ii)** the circumstances described in paragraphs (a) to (d) of section 316(1) will no longer apply in respect of each member of the mass arrival group.
 

@@ -4,4 +4,4 @@
 
 - **(2)** A person designated as a refugee and protection officer may perform all the functions and exercise all the powers of a refugee and protection officer.
 
-- **(3)** Subsection (2) is subject to section 33(2)⁠(b).
+- **(3)** Subsection (2) is subject to section 33(2)﻿(b).

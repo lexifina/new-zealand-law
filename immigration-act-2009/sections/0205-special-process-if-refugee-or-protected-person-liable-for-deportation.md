@@ -6,7 +6,7 @@
 
   - **(b)** a refugee and protection officer has determined that the deportation of the person is not prohibited under section 164; and
 
-  - **(c)** the person appeals against that determination under section 161(2)⁠(b).
+  - **(c)** the person appeals against that determination under section 161(2)﻿(b).
 
 - **(2)** The Tribunal must—
 

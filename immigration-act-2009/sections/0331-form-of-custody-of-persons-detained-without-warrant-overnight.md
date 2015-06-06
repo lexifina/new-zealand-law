@@ -17,4 +17,4 @@ Every person who is placed in custody under section 313 and is to be detained ov
 ## History
 
 - Section 331(a): amended, on 7 May 2015, by section 80(1) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 331(a)⁠(ii): amended, on 7 May 2015, by section 80(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 331(a)﻿(ii): amended, on 7 May 2015, by section 80(2) of the Immigration Amendment Act 2015 (2015 No 48).

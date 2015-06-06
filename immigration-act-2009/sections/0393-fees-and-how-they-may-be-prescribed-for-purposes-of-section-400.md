@@ -60,5 +60,5 @@
 
 ## History
 
-- Section 393(1)⁠(d): inserted, on 7 May 2015, by section 99(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 393(1)﻿(d): inserted, on 7 May 2015, by section 99(1) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 393(10): amended, on 7 May 2015, by section 99(2) of the Immigration Amendment Act 2015 (2015 No 48).

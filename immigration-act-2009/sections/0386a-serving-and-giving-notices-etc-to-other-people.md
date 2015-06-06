@@ -28,7 +28,7 @@
 
     - **(i)** the holder of a residence class visa; or
 
-    - **(ii)** a person described in section 187(1)⁠(a) to (c); or
+    - **(ii)** a person described in section 187(1)﻿(a) to (c); or
 
   - **(b)** the address to which the notice or document was sent is an address outside New Zealand.
 

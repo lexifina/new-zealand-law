@@ -4,7 +4,7 @@
 
   - **(a)** that the person named in the order is ordered to be deported from New Zealand; and
 
-  - **(b)** that any visa held by the person has been, or will be, cancelled in accordance with section 64(1)⁠(ab); and
+  - **(b)** that any visa held by the person has been, or will be, cancelled in accordance with section 64(1)﻿(ab); and
 
   - **(c)** the provision of this Act under which the person became liable for deportation; and
 
@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 176(1)⁠(b): replaced, on 7 May 2015, by section 49(1) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 176(1)⁠(g): replaced, on 7 May 2015, by section 49(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 176(1)﻿(b): replaced, on 7 May 2015, by section 49(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 176(1)﻿(g): replaced, on 7 May 2015, by section 49(2) of the Immigration Amendment Act 2015 (2015 No 48).

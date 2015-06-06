@@ -24,9 +24,9 @@
 
 - **(4)** All such charges received by the Department must be paid into a Departmental Bank Account.
 
-- **(5)** Nothing in subsection (1) or (3)⁠(g) authorises the charging of any person who operates a place that is, or contains, an immigration control area for services provided in relation to immigration or refugee or protection matters.
+- **(5)** Nothing in subsection (1) or (3)﻿(g) authorises the charging of any person who operates a place that is, or contains, an immigration control area for services provided in relation to immigration or refugee or protection matters.
 
-- **(6)** Nothing in subsection (3)⁠(g) affects the ability to recover costs under section 398.
+- **(6)** Nothing in subsection (3)﻿(g) affects the ability to recover costs under section 398.
 
 - **(7)** If the Department is not the department referred to in clause 5 of Schedule 2, the department that is referred to in that clause may, in relation to appeals to or matters before the Tribunal,—
 

@@ -80,7 +80,7 @@
 
   - **(a)** a lump sum payable under any of sections 61DB, 61DC, and 61DD of that Act; and
 
-  - **(b)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)⁠(d) of that Act
+  - **(b)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)﻿(d) of that Act
 
   **identifying information**, in relation to a person, includes—
 
@@ -94,4 +94,4 @@
 
 ## History
 
-- Section 298(4)⁠(g): amended, on 7 May 2015, by section 76 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 298(4)﻿(g): amended, on 7 May 2015, by section 76 of the Immigration Amendment Act 2015 (2015 No 48).

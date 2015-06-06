@@ -18,7 +18,7 @@
 
   - **(h)** determine the claim or matter on the basis of the information, evidence, and submissions provided by the person.
 
-- **(2)** A person who is requested to produce a document under subsection (1)⁠(d) is not entitled to refuse to comply with the request by reason only that the person concerned has a lien over the document.
+- **(2)** A person who is requested to produce a document under subsection (1)﻿(d) is not entitled to refuse to comply with the request by reason only that the person concerned has a lien over the document.
 
 - **(3)** If a claimant, or a person whose recognition as a refugee or a protected person is being investigated, is detained in custody, a refugee and protection officer may require the person having custody of that person to—
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 149(1)⁠(d): amended, on 7 May 2015, by section 38 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 149(1)﻿(d): amended, on 7 May 2015, by section 38 of the Immigration Amendment Act 2015 (2015 No 48).

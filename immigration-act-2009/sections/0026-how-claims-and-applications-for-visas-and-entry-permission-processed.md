@@ -51,5 +51,5 @@
 ## History
 
 - Section 26(3A): inserted, on 19 June 2013, by section 6(1) of the Immigration Amendment Act 2013 (2013 No 39).
-- Section 26(10)⁠(b): amended, on 19 June 2013, by section 6(2) of the Immigration Amendment Act 2013 (2013 No 39).
-- Section 26(10)⁠(c): inserted, on 19 June 2013, by section 6(3) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 26(10)﻿(b): amended, on 19 June 2013, by section 6(2) of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 26(10)﻿(c): inserted, on 19 June 2013, by section 6(3) of the Immigration Amendment Act 2013 (2013 No 39).

@@ -11,6 +11,6 @@
 
 - **(3)** Where a case before the Tribunal relates to a refugee or a claimant for refugee status,—
 
-  - **(a)** the ex officio member referred to in section 219(1)⁠(c) may hear and be involved in the determination of the case; but
+  - **(a)** the ex officio member referred to in section 219(1)﻿(c) may hear and be involved in the determination of the case; but
 
   - **(b)** this is in addition to the other member or members of the Tribunal required under subsection (1) or (2).

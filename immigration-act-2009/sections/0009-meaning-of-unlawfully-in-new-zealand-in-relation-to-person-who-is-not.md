@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 9(2)⁠(ba): inserted, on 7 May 2015, by section 7 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 9(2)﻿(ba): inserted, on 7 May 2015, by section 7 of the Immigration Amendment Act 2015 (2015 No 48).

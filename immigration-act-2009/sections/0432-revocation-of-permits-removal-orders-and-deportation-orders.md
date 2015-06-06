@@ -22,7 +22,7 @@
 
   - **(b)** the person has not yet lodged an appeal.
 
-- **(5)** If a person to whom subsection (1)⁠(b) or (c) applies does not lodge an appeal, or is unsuccessful on appeal, the person may be removed or deported (as the case may be) from New Zealand, and—
+- **(5)** If a person to whom subsection (1)﻿(b) or (c) applies does not lodge an appeal, or is unsuccessful on appeal, the person may be removed or deported (as the case may be) from New Zealand, and—
 
   - **(a)** the removal or deportation must be effected as if it were a deportation being executed under this Act, and this Act applies accordingly with any necessary modifications; and
 

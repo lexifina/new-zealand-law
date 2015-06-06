@@ -19,4 +19,4 @@ Every person who is to be detained in custody under a warrant of commitment must
 ## History
 
 - Section 332(a): amended, on 7 May 2015, by section 81(1) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 332(a)⁠(ii): amended, on 7 May 2015, by section 81(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 332(a)﻿(ii): amended, on 7 May 2015, by section 81(2) of the Immigration Amendment Act 2015 (2015 No 48).

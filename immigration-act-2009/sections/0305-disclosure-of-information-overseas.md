@@ -14,13 +14,13 @@
 
   - **(b)** in accordance with subsection (7).
 
-- **(3)** The chief executive must not enter into an agreement for the purposes of subsection (2)⁠(a) unless satisfied that it is justified to help prevent, identify, or respond to violations of New Zealand law or,—
+- **(3)** The chief executive must not enter into an agreement for the purposes of subsection (2)﻿(a) unless satisfied that it is justified to help prevent, identify, or respond to violations of New Zealand law or,—
 
   - **(a)** in the case of an agreement with an international agency or body, to help prevent, identify, or respond to the kinds of actions that the agency or body has a function of preventing, identifying, or responding to; or
 
   - **(b)** in any other case, to help prevent, identify, or respond to violations of the law of the state concerned.
 
-- **(4)** For the purposes of subsection (2)⁠(a), an agreement—
+- **(4)** For the purposes of subsection (2)﻿(a), an agreement—
 
   - **(a)** must be in writing; and
 
@@ -52,7 +52,7 @@
 
   - **(c)** as soon as practicable after conducting a review required to be undertaken under paragraph (b), must report the result to the Privacy Commissioner.
 
-- **(6)** The Privacy Commissioner must not require the chief executive to undertake a review of an agreement under subsection (5)⁠(b) within 12 months of last doing so.
+- **(6)** The Privacy Commissioner must not require the chief executive to undertake a review of an agreement under subsection (5)﻿(b) within 12 months of last doing so.
 
 - **(7)** The chief executive may disclose information to an overseas agency, body, or person if—
 

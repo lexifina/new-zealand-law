@@ -8,21 +8,21 @@ Section 21: omit Immigration Act 1987 and substitute Immigration Act 2009.
 
 ### Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16)
 
-Section 9(1)⁠(b): omit Immigration Act 1987 and substitute Immigration Act 2009.
+Section 9(1)﻿(b): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
 Paragraph (b) of the definition of **eligible person** in section 21: omit Immigration Act 1987 and substitute Immigration Act 2009.
 
-Paragraph (a)⁠(iii) of the definition of **eligible adult** in section 27A: omit Immigration Act 1987 and substitute Immigration Act 2009.
+Paragraph (a)﻿(iii) of the definition of **eligible adult** in section 27A: omit Immigration Act 1987 and substitute Immigration Act 2009.
 
-Paragraph (a)⁠(iii) of the definition of **eligible child** in section 27A: omit Immigration Act 1987 and substitute Immigration Act 2009.
+Paragraph (a)﻿(iii) of the definition of **eligible child** in section 27A: omit Immigration Act 1987 and substitute Immigration Act 2009.
 
-Section 78D(4)⁠(b): omit Immigration Act 1987 and substitute Immigration Act 2009.
+Section 78D(4)﻿(b): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
 Item relating to Department of Labour in Schedule 1A: omit from the item relating to Death information limited term permits or and substitute temporary entry class.
 
 ### Care of Children Act 2004 (2004 No 90)
 
-Section 106(2)⁠(a): omit political refugees or political asylum and substitute refugees or protected persons.
+Section 106(2)﻿(a): omit political refugees or political asylum and substitute refugees or protected persons.
 
 ### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
 
@@ -34,19 +34,19 @@ Nothing in sections 214 to 243 limits or affects any provision of the Immigratio
 
 ### Citizenship Act 1977 (1977 No 61)
 
-Section 3(2B)⁠(a) and (b): omit Immigration Act 1987 and substitute Immigration Act 2009 in each case.
+Section 3(2B)﻿(a) and (b): omit Immigration Act 1987 and substitute Immigration Act 2009 in each case.
 
-Section 6(1)⁠(b)⁠(ii) and (6)⁠(b): omit Immigration Act 1987 and substitute Immigration Act 2009 in each case.
+Section 6(1)﻿(b)﻿(ii) and (6)﻿(b): omit Immigration Act 1987 and substitute Immigration Act 2009 in each case.
 
-Section 8(2)⁠(a) and (b): omit Immigration Act 1987 and substitute Immigration Act 2009 in each case.
+Section 8(2)﻿(a) and (b): omit Immigration Act 1987 and substitute Immigration Act 2009 in each case.
 
-Section 8(3)⁠(a): repeal and substitute:
+Section 8(3)﻿(a): repeal and substitute:
 
 - **(a)** conditions have been imposed under the Immigration Act 2009 on the person’s entitlement to reside in New Zealand indefinitely; and
 
-Section 8(3)⁠(b): omit requirements and substitute conditions.
+Section 8(3)﻿(b): omit requirements and substitute conditions.
 
-Section 8(7)⁠(a)⁠(ii): omit Immigration Act 1987 and substitute Immigration Act 2009.
+Section 8(7)﻿(a)﻿(ii): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
 Section 26B(1): omit Department of Labour and substitute department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Immigration Act 2009.
 
@@ -54,27 +54,27 @@ Section 26B(1): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
 ### Citizenship Amendment Act 2005 (2005 No 43)
 
-Section 17(2)⁠(d)⁠(i): repeal and substitute:
+Section 17(2)﻿(d)﻿(i): repeal and substitute:
 
 - **(i)** includes time spent in New Zealand before the commencement of the Immigration Act 2009 while holding a valid immigration permit or being exempt from the requirement to hold a permit, and time spent in New Zealand after the commencement of that Act while holding a valid visa; but
 
-Section 17(3)⁠(b): repeal and substitute:
+Section 17(3)﻿(b): repeal and substitute:
 
 - **(b)** became so entitled on or after the date of commencement of this Act pursuant to an application made under the Immigration Act 1987 or the Immigration Act 2009.
 
 ### Citizenship (Western Samoa) Act 1982 (1982 No 11)
 
-Section 7(1)⁠(b)⁠(ii): omit Immigration Act 1987 and substitute Immigration Act 2009.
+Section 7(1)﻿(b)﻿(ii): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
 Section 8(2): omit section 7 of the Immigration Act 1987 and substitute section 15 of the Immigration Act 2009.
 
 ### Civil Aviation Act 1990 (1990 No 98)
 
-Section 53A(1)⁠(b): omit a permanent resident of and substitute normally resident in.
+Section 53A(1)﻿(b): omit a permanent resident of and substitute normally resident in.
 
 ### Corrections Act 2004 (2004 No 50)
 
-Section 3(1): omit Immigration Act 1987 from paragraph (c)⁠(ii) of the definition of **offender** and substitute Immigration Act 2009.
+Section 3(1): omit Immigration Act 1987 from paragraph (c)﻿(ii) of the definition of **offender** and substitute Immigration Act 2009.
 
 Section 66(1) and (2): omit Immigration Act 1987 and substitute Immigration Act 2009 in each case.
 
@@ -98,17 +98,17 @@ Section 16: omit Immigration Act 1987 from paragraph (g) of the definition of **
 
 Section 32B: omit Immigration Act 1987 in each place where it appears and substitute in each case Immigration Act 2009.
 
-Section 175C(1)⁠(b)⁠(iv): repeal and substitute:
+Section 175C(1)﻿(b)﻿(iv): repeal and substitute:
 
-- **(iv)** section 342(1)⁠(c) or 345(1) of the Immigration Act 2009:
+- **(iv)** section 342(1)﻿(c) or 345(1) of the Immigration Act 2009:
 
 Section 280(4): repeal and substitute:
 
 - **(4)** Nothing in subsection (3) applies in respect of persons who are exempted by regulations or a special direction made under the Immigration Act 2009 from, as the case may require, the requirement to—
 
-  - **(a)** apply for a visa or entry permission in the prescribed manner under section 103(1)⁠(b), (c), and (d) of that Act; or
+  - **(a)** apply for a visa or entry permission in the prescribed manner under section 103(1)﻿(b), (c), and (d) of that Act; or
 
-  - **(b)** complete documentation on departure from New Zealand under section 119(1)⁠(c) of that Act.
+  - **(b)** complete documentation on departure from New Zealand under section 119(1)﻿(c) of that Act.
 
 ### Education Act 1964 (1964 No 135)
 
@@ -146,7 +146,7 @@ Section 60: repeal the definition of **foreign student** and substitute:
 
 - **(c)** treated for the purposes of that Act as being unlawfully in New Zealand
 
-Section 103(1)⁠(e): repeal and substitute:
+Section 103(1)﻿(e): repeal and substitute:
 
 - **(e)** is not a New Zealand citizen, and is—
 
@@ -198,7 +198,7 @@ Section 263A: repeal and substitute:
 
     - **(ii)** any person who is lawfully in New Zealand but only by virtue of being the holder of a temporary entry class visa of whatever type; and
 
-  - **(b)** information that, in relation to any person described in paragraph (a)⁠(i) or (ii), is as follows:
+  - **(b)** information that, in relation to any person described in paragraph (a)﻿(i) or (ii), is as follows:
 
     - **(i)** the person’s full name:
 
@@ -256,7 +256,7 @@ Section 94(3): repeal and substitute:
 
 Section 94(4): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
-Section 94(5)⁠(a): omit permit and substitute visa.
+Section 94(5)﻿(a): omit permit and substitute visa.
 
 Section 96(8): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
@@ -266,7 +266,7 @@ Section 107: omit Immigration Act 1987 and substitute Immigration Act 2009.
 
 ### Fisheries Act 1996 (1996 No 88)
 
-Section 57G(1)⁠(e): repeal and substitute:
+Section 57G(1)﻿(e): repeal and substitute:
 
 - **(e)** none of the individuals with control of the relevant overseas person are individuals of the kind referred to in section 15 or 16 of the Immigration Act 2009 (which list certain persons not eligible for visas or entry permission under that Act):
 
@@ -274,9 +274,9 @@ Section 57I: omit *Immigration Act 1987* and substitute *Immigration Act 2009* i
 
 Section 57I(2): repeal and substitute:
 
-- **(2)** For the purposes of section 57G(1)⁠(e), an individual is not an individual of the kind referred to in section 15 or 16 of the Immigration Act 2009 if a special direction referred to in section 17(1)⁠(a) of that Act has been made permitting a visa and entry permission to be granted to that individual under that Act.
+- **(2)** For the purposes of section 57G(1)﻿(e), an individual is not an individual of the kind referred to in section 15 or 16 of the Immigration Act 2009 if a special direction referred to in section 17(1)﻿(a) of that Act has been made permitting a visa and entry permission to be granted to that individual under that Act.
 
-Section 103(5)⁠(a): omit a work permit under the Immigration Act 1987 and substitute a temporary entry class visa with conditions that allow the person to work under the Immigration Act 2009.
+Section 103(5)﻿(a): omit a work permit under the Immigration Act 1987 and substitute a temporary entry class visa with conditions that allow the person to work under the Immigration Act 2009.
 
 ### Government Communications Security Bureau Act 2003 (2003 No 9)
 
@@ -292,7 +292,7 @@ Section 8(c): repeal and substitute:
 
 ### Health Act 1956 (1956 No 65)
 
-Section 99(1)⁠(b): omit Immigration Act 1987 and substitute Immigration Act 2009.
+Section 99(1)﻿(b): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
 ### Immigration Advisers Licensing Act 2007 (2007 No 15)
 
@@ -322,7 +322,7 @@ Section 5: repeal the definition of **visa** and substitute:
 
 **visa** means a visa granted under the Immigration Act 2009
 
-Section 7(b)⁠(ii): repeal and substitute:
+Section 7(b)﻿(ii): repeal and substitute:
 
 - **(ii)** directing a person to the Minister or the Department, or to an immigration officer or a refugee and protection officer (within the meaning of the Immigration Act 2009), or to a list of licensed immigration advisers; or
 
@@ -336,7 +336,7 @@ Section 11(h): omit and substitute:
 
   - **(ii)** advice only in respect of applications for temporary entry class visas with conditions authorising study in New Zealand:
 
-Section 15(1)⁠(c) and (d): repeal and substitute:
+Section 15(1)﻿(c) and (d): repeal and substitute:
 
 - **(c)** has been convicted of an offence against the Immigration Act 2009, the Immigration Act 1987, or the Immigration Act 1964; or
 
@@ -358,7 +358,7 @@ Paragraph (c) of the definition of *New Zealand resident* in section MA 8: repea
 
 ### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
 
-Section 17(1)⁠(b): repeal and substitute:
+Section 17(1)﻿(b): repeal and substitute:
 
 - **(b)** is in 1 of the following categories:
 
@@ -372,7 +372,7 @@ Section 17(5): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
 Section 127(2): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
-Section 286(5)⁠(g): repeal and substitute:
+Section 286(5)﻿(g): repeal and substitute:
 
 - **(g)** Immigration Act 2009:
 
@@ -384,7 +384,7 @@ Section 150(3): repeal and substitute:
 
 Section 150(4): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
-Section 151(a)⁠(i): omit and substitute:
+Section 151(a)﻿(i): omit and substitute:
 
 - **(i)** the Minister of Immigration declines to grant a visa under the Immigration Act 2009; and
 
@@ -402,7 +402,7 @@ Section 56CA: repeal.
 
 ### KiwiSaver Act 2006 (2006 No 40)
 
-Section 6(1)⁠(b): omit Immigration Act 1987 and substitute Immigration Act 2009.
+Section 6(1)﻿(b): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
 ### Lawyers and Conveyancers Act 2006 (2006 No 1)
 
@@ -410,7 +410,7 @@ Section 335(b) and (c): omit Immigration Act 1987 and substitute Immigration Act
 
 ### Legal Services Act 2000 (2000 No 42)
 
-Section 7(1)⁠(j), (k), (l), and (m): repeal and substitute:
+Section 7(1)﻿(j), (k), (l), and (m): repeal and substitute:
 
 - **(j)** proceedings before the Immigration and Protection Tribunal, as established by the Immigration Act 2009, in respect of appeals against decisions to decline to grant recognition as a refugee or a protected person, or decisions to cease to recognise a person as a refugee or a protected person, as provided in sections 194(1) and 195 of that Act, or against liability for deportation arising under section 162 of that Act:
 
@@ -422,7 +422,7 @@ Section 7(1)⁠(j), (k), (l), and (m): repeal and substitute:
 
 - **(ma)** any proceedings or application under or in relation to the Immigration Act 1987 for which legal aid could have been granted under any of paragraphs (j), (k), (l), and (m) of this subsection as in force before their repeal by the Immigration Act 2009:
 
-Section 7(4)⁠(f) and (g): repeal and substitute:
+Section 7(4)﻿(f) and (g): repeal and substitute:
 
 - **(f)** any appeal to the Immigration and Protection Tribunal against a decision concerning a residence class visa under section 187 of the Immigration Act 2009 (or any appeal to the Residence Appeal Authority under section 18C of the Immigration Act 1987):
 
@@ -452,9 +452,9 @@ Section 10(1) and (2): repeal and substitute:
 
 - **(2)** Subsection (1) does not apply in respect of—
 
-  - **(a)** proceedings referred to in subsection (1)⁠(b) for which a person was granted legal aid before the date fixed under section 2(1) of the Immigration Act 2009 for the coming into force of that Act; or
+  - **(a)** proceedings referred to in subsection (1)﻿(b) for which a person was granted legal aid before the date fixed under section 2(1) of the Immigration Act 2009 for the coming into force of that Act; or
 
-  - **(b)** proceedings specified in section 7(1)⁠(j) to (ma) of this Act.
+  - **(b)** proceedings specified in section 7(1)﻿(j) to (ma) of this Act.
 
 ### Lincoln University Act 1961 (1961 No 52)
 
@@ -478,7 +478,7 @@ This Act does not limit the Immigration Act 2009.
 
 ### Maritime Security Act 2004 (2004 No 16)
 
-Section 59(1)⁠(a)⁠(ii)⁠(D): repeal and substitute:
+Section 59(1)﻿(a)﻿(ii)﻿(D): repeal and substitute:
 
 - **(D)** the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the Immigration Act 2009; and
 
@@ -506,7 +506,7 @@ Section 2: repeal the definition of **permanent resident** and substitute:
 
 **permanent resident** means a person who is in New Zealand and who is the holder, or is deemed to be the holder, of a residence class visa under the Immigration Act 2009
 
-Section 4(1)⁠(bc): omit Immigration Act 1987 and substitute Immigration Act 2009.
+Section 4(1)﻿(bc): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
 ### Official Information Act 1982 (1982 No 156)
 
@@ -526,15 +526,15 @@ Section 2: repeal the definition of **permanent resident of New Zealand** and su
 
 ### Overseas Investment Act 2005 (2005 No 82)
 
-Section 6(2)⁠(a): repeal and substitute:
+Section 6(2)﻿(a): repeal and substitute:
 
 - **(a)** holds a residence class visa granted under the Immigration Act 2009; and
 
-Section 16(1)⁠(d): repeal and substitute:
+Section 16(1)﻿(d): repeal and substitute:
 
 - **(d)** the relevant overseas person is not, or (if that person is not an individual) each individual with control of the relevant overseas person is not, an individual of a kind referred to in section 15 or 16 of the Immigration Act 2009 (which sections list certain persons not eligible for visas or entry permission under that Act):
 
-Section 18(1)⁠(d): repeal and substitute:
+Section 18(1)﻿(d): repeal and substitute:
 
 - **(d)** the relevant overseas person is not, or (if that person is not an individual) each individual with control of the relevant overseas person is not, an individual of a kind referred to in section 15 or 16 of the Immigration Act 2009 (which sections list certain persons not eligible for visas or entry permission under that Act).
 
@@ -542,7 +542,7 @@ Section 19: omit *Immigration Act 1987* and substitute *Immigration Act 2009* in
 
 Section 19(2): repeal and substitute:
 
-- **(2)** For the purposes of sections 16(1)⁠(d) and 18(1)⁠(d), an individual is not an individual of a kind referred to in section 15 or 16 of the Immigration Act 2009 if a special direction referred to in section 17(1)⁠(a) of that Act has been made permitting a visa or entry permission to be granted to that individual.
+- **(2)** For the purposes of sections 16(1)﻿(d) and 18(1)﻿(d), an individual is not an individual of a kind referred to in section 15 or 16 of the Immigration Act 2009 if a special direction referred to in section 17(1)﻿(a) of that Act has been made permitting a visa or entry permission to be granted to that individual.
 
 ### Parole Act 2002 (2002 No 10)
 
@@ -671,15 +671,15 @@ Section 13: repeal and substitute:
 
   - **(b)** the holder of the visa is determined to be liable for deportation under section 157(1) of the Immigration Act 2009 (as applied by section 10 of this Act).
 
-- **(2)** In the situation in subsection (1)⁠(a), the notice specifying an earlier expiry date for the visa may, despite section 84(2) of the Immigration Act 2009, specify an earlier expiry date that is a date (for example, the date upon which the notice is given to the holder) sooner than 14 days after the notice is given to the holder.
+- **(2)** In the situation in subsection (1)﻿(a), the notice specifying an earlier expiry date for the visa may, despite section 84(2) of the Immigration Act 2009, specify an earlier expiry date that is a date (for example, the date upon which the notice is given to the holder) sooner than 14 days after the notice is given to the holder.
 
-- **(3)** In the situation in subsection (1)⁠(b), the deportation liability notice given under section 170 of the Immigration Act 2009 must notify the holder that the holder is immediately liable for deportation.
+- **(3)** In the situation in subsection (1)﻿(b), the deportation liability notice given under section 170 of the Immigration Act 2009 must notify the holder that the holder is immediately liable for deportation.
 
-Section 14(1)⁠(b): repeal and substitute:
+Section 14(1)﻿(b): repeal and substitute:
 
 - **(b)** Immigration Act 2009:
 
-Section 62(5)⁠(b) and (7): omit Immigration Act 1987 and substitute in each case Immigration Act 2009.
+Section 62(5)﻿(b) and (7): omit Immigration Act 1987 and substitute in each case Immigration Act 2009.
 
 Section 66(4) and (5): omit Immigration Act 1987 in each place where it appears and substitute in each case Immigration Act 2009.
 
@@ -730,7 +730,7 @@ Section 19: repeal and substitute:
 
   - **(c)** invest in a New Zealand business of prostitution.
 
-- **(3)** It is sufficient reason for the Minister of Immigration or an immigration officer to determine that a temporary entry class visa holder is liable for deportation under section 157 of the Immigration Act 2009 if the Minister or the officer believes, on reasonable grounds, that the holder is engaged in any of the things listed in subsection (2)⁠(a) to (c) of this section.
+- **(3)** It is sufficient reason for the Minister of Immigration or an immigration officer to determine that a temporary entry class visa holder is liable for deportation under section 157 of the Immigration Act 2009 if the Minister or the officer believes, on reasonable grounds, that the holder is engaged in any of the things listed in subsection (2)﻿(a) to (c) of this section.
 
 - **(4)** Any conditions of a resident visa are deemed not to have been met and the resident is liable for deportation under section 159 of the Immigration Act 2009 if the Minister of Immigration or an immigration officer determines that the holder of a resident visa acts as an operator of, or invests in, a New Zealand business of prostitution.
 
@@ -738,7 +738,7 @@ Section 19: repeal and substitute:
 
 ### Ship Registration Act 1992 (1992 No 89)
 
-Section 8(2)⁠(ba) and (c): omit Immigration Act 1987 and substitute Immigration Act 2009 in each case.
+Section 8(2)﻿(ba) and (c): omit Immigration Act 1987 and substitute Immigration Act 2009 in each case.
 
 ### Social Security Act 1964 (1964 No 136)
 
@@ -768,7 +768,7 @@ Section 74A(1): repeal and substitute:
 
   - **(c)** a person applying for a residence class visa under the Immigration Act 2009 who is compelled to remain in New Zealand because of unforeseen circumstances.
 
-Section 74A(3)⁠(b)⁠(ii): omit one of the permits listed in paragraph (b) of subsection (1) and substitute holding a temporary entry class visa.
+Section 74A(3)﻿(b)﻿(ii): omit one of the permits listed in paragraph (b) of subsection (1) and substitute holding a temporary entry class visa.
 
 Section 74A(4): omit any of paragraphs (c), (d), or (e) of subsection (1) and substitute subsection (1A).
 
@@ -778,10 +778,10 @@ Schedule 1, Part 2: omit the item relating to the Immigration Act 1987 and subst
 
 | *Title of Act* | *Section of Act* | *Offence* |
 | --- | --- | --- |
-| Immigration Act 2009 | 342(1)⁠(b) | Using false or misleading document or information |
-|  | 343(1)⁠(a) | Assisting person to be or remain unlawfully in New Zealand, or breach visa conditions |
-|  | 343(1)⁠(b) | Assisting person to unlawfully enter New Zealand |
-|  | 343(1)⁠(c) | Assisting completion of arrival document in false or misleading manner |
+| Immigration Act 2009 | 342(1)﻿(b) | Using false or misleading document or information |
+|  | 343(1)﻿(a) | Assisting person to be or remain unlawfully in New Zealand, or breach visa conditions |
+|  | 343(1)﻿(b) | Assisting person to unlawfully enter New Zealand |
+|  | 343(1)﻿(c) | Assisting completion of arrival document in false or misleading manner |
 |  | 345 | Improper use of document relating to another person or forged or fraudulently obtained |
 |  | 348 | Modifying form after completion and signing |
 
@@ -867,7 +867,7 @@ Section 39: repeal and substitute:
 
     - **(ii)** has not been forwarded by the specified person under section 33.
 
-- **(3)** Each specified person must, as soon as practicable after receiving a request under subsection (2)⁠(b), consider, respond to, and, if possible, comply with that request.
+- **(3)** Each specified person must, as soon as practicable after receiving a request under subsection (2)﻿(b), consider, respond to, and, if possible, comply with that request.
 
 - **(4)** For the purposes of subsection (2), each of the following persons is a specified person:
 
@@ -883,7 +883,7 @@ Section 39: repeal and substitute:
 
   - **(b)** if a deportation liability notice has been served and the offender concerned appeals against that liability for deportation on humanitarian grounds under section 206 of that Act, the chief executive must give the victim’s address to the Immigration and Protection Tribunal, and that Tribunal must give the victim prior notice of the hearing of the appeal.
 
-- **(6)** Failure to comply with subsection (2) or (5) does not invalidate any decision of the kind referred to in subsection (5)⁠(a) or a decision on an appeal of the kind referred to in subsection (5)⁠(b).
+- **(6)** Failure to comply with subsection (2) or (5) does not invalidate any decision of the kind referred to in subsection (5)﻿(a) or a decision on an appeal of the kind referred to in subsection (5)﻿(b).
 
 Section 48: repeal and substitute:
 

@@ -18,7 +18,7 @@
 
 - **(2)** An immigration officer may at any reasonable time, without a warrant or any other authority than this section, do either or both of the following:
 
-  - **(a)** enter and search a place referred to in subsection (1)⁠(d):
+  - **(a)** enter and search a place referred to in subsection (1)﻿(d):
 
   - **(b)** seize any identity document that a person has been required to produce or surrender and that is found at the place.
 

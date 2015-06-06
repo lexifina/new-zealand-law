@@ -1,6 +1,6 @@
 # Section 190: Procedure where appeal successful or Tribunal makes recommendation
 
-- **(1)** The Minister or an immigration officer must grant a residence class visa (and if necessary grant entry permission) to the appellant where the Tribunal reverses a decision under section 188(1)⁠(b) or (c).
+- **(1)** The Minister or an immigration officer must grant a residence class visa (and if necessary grant entry permission) to the appellant where the Tribunal reverses a decision under section 188(1)﻿(b) or (c).
 
 - **(2)** However, nothing in subsection (1) requires a residence class visa or entry permission to be granted to a person—
 
@@ -16,11 +16,11 @@
 
     - **(ii)** the residence instructions currently applicable.
 
-- **(3)** Where, in reliance on subsection (2)⁠(a), a residence class visa is not immediately granted to a person who is already in New Zealand, the Minister or an immigration officer must grant a temporary visa to the person, being a visa that is current for a period of not less than 6 months.
+- **(3)** Where, in reliance on subsection (2)﻿(a), a residence class visa is not immediately granted to a person who is already in New Zealand, the Minister or an immigration officer must grant a temporary visa to the person, being a visa that is current for a period of not less than 6 months.
 
-- **(4)** The Minister must not impose any conditions on a resident visa granted under subsection (1), unless the Tribunal has directed the Minister to do so under section 188(2)⁠(b).
+- **(4)** The Minister must not impose any conditions on a resident visa granted under subsection (1), unless the Tribunal has directed the Minister to do so under section 188(2)﻿(b).
 
-- **(5)** Where the Tribunal makes a recommendation under section 188(1)⁠(f), the Minister—
+- **(5)** Where the Tribunal makes a recommendation under section 188(1)﻿(f), the Minister—
 
   - **(a)** must consider whether a residence class visa should be granted to the appellant as an exception to residence instructions; and
 

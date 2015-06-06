@@ -4,4 +4,4 @@ The Minister must make any decision about a person's immigration status if the T
 
 - **(a)** the person is a protected person; and
 
-- **(b)** there are serious reasons under section 198(1)⁠(c) for considering that the person has committed a crime, or been guilty of any act, described in that paragraph.
+- **(b)** there are serious reasons under section 198(1)﻿(c) for considering that the person has committed a crime, or been guilty of any act, described in that paragraph.

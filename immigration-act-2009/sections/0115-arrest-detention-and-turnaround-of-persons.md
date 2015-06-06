@@ -8,7 +8,7 @@
 
   - **(c)** holds a visa but—
 
-    - **(i)** the visa is subsequently cancelled under section 64(1)⁠(b), (c), (d), or (e); or
+    - **(i)** the visa is subsequently cancelled under section 64(1)﻿(b), (c), (d), or (e); or
 
     - **(ii)** the visa is cancelled under section 67 while the person is in an immigration control area (unless some other visa is granted to the person or the person is a New Zealand citizen); or
 

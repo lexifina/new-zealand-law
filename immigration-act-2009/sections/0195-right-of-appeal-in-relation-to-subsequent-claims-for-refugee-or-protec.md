@@ -24,7 +24,7 @@
 
   - **(b)** would be entitled to a humanitarian appeal in respect of his or her liability for deportation, if he or she became liable for deportation.
 
-- **(7)** The person must lodge a humanitarian appeal at the same time as lodging an appeal under this section (and, in respect of a person to whom subsection (6)⁠(b) applies, the humanitarian appeal must be conducted as if he or she were a person liable for deportation).
+- **(7)** The person must lodge a humanitarian appeal at the same time as lodging an appeal under this section (and, in respect of a person to whom subsection (6)﻿(b) applies, the humanitarian appeal must be conducted as if he or she were a person liable for deportation).
   If the person is—
 
   - **(a)** successful on the appeal under this section, and the Tribunal goes on to consider the claim and grants the person recognition, it must dispense with its consideration of the person's humanitarian appeal:
@@ -47,4 +47,4 @@
 
 ## History
 
-- Section 195(1)⁠(a): amended, on 19 June 2013, by section 17 of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 195(1)﻿(a): amended, on 19 June 2013, by section 17 of the Immigration Amendment Act 2013 (2013 No 39).

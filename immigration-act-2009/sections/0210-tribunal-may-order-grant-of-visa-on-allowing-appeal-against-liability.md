@@ -6,7 +6,7 @@
 
   - **(b)** a temporary visa for a period not exceeding 12 months subject to such conditions (if any) as the Tribunal determines.
 
-- **(2)** If a temporary visa is granted following an order made under subsection (1)⁠(b), no further appeal against liability for deportation may be brought by the holder upon the expiry of the visa or upon the holder earlier becoming liable for deportation.
+- **(2)** If a temporary visa is granted following an order made under subsection (1)﻿(b), no further appeal against liability for deportation may be brought by the holder upon the expiry of the visa or upon the holder earlier becoming liable for deportation.
 
 - **(3)** The Tribunal may order the imposition of any condition on the grant of a resident visa that it thinks fit, having regard to the reasons why the appellant was able to demonstrate exceptional circumstances of a humanitarian nature or why it was not contrary to the public interest to allow the appellant to remain in New Zealand, whether or not the condition is of a kind authorised by residence instructions.
 

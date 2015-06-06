@@ -12,7 +12,7 @@
 
     - **(ii)** identity information (within the meaning of section 317A(6)) in respect of each person to be included in the warrant; and
 
-    - **(iii)** a statement of how section 317A(1)⁠(c) relates to each person to be included in the warrant.
+    - **(iii)** a statement of how section 317A(1)﻿(c) relates to each person to be included in the warrant.
 
 - **(3)** On an application under this section, a District Court Judge must,—
 

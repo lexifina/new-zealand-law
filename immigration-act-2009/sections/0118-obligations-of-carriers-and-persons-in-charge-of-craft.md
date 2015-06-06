@@ -32,7 +32,7 @@
 
 - **(3)** Subsections (1) and (2) are subject to any applicable special direction or to regulations made under section 400.
 
-- **(4)** The responsibility of the carrier and person in charge under subsection (1)⁠(a) is not affected by the class or type of seat available on the craft, but is subject to—
+- **(4)** The responsibility of the carrier and person in charge under subsection (1)﻿(a) is not affected by the class or type of seat available on the craft, but is subject to—
 
   - **(a)** the safety of the craft; and
 
@@ -42,4 +42,4 @@
 
 ## History
 
-- Section 118(2)⁠(a)⁠(i): replaced, on 7 May 2015, by section 36 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 118(2)﻿(a)﻿(i): replaced, on 7 May 2015, by section 36 of the Immigration Amendment Act 2015 (2015 No 48).

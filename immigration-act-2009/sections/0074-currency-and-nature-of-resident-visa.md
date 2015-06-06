@@ -16,4 +16,4 @@
 
     - **(iii)** to study in New Zealand.
 
-- **(2)** Subsection (1)⁠(a) applies only if the visa holder's travel to New Zealand is consistent with the conditions of the visa relating to travel.
+- **(2)** Subsection (1)﻿(a) applies only if the visa holder's travel to New Zealand is consistent with the conditions of the visa relating to travel.

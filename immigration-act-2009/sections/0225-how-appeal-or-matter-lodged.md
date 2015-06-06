@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 225(2)⁠(a): replaced, on 7 May 2015, by section 60(1) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 225(2)⁠(b): amended, on 7 May 2015, by section 60(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 225(2)﻿(a): replaced, on 7 May 2015, by section 60(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 225(2)﻿(b): amended, on 7 May 2015, by section 60(2) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 225(3): repealed, on 7 May 2015, by section 60(3) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 225(4): repealed, on 7 May 2015, by section 60(3) of the Immigration Amendment Act 2015 (2015 No 48).

@@ -4,11 +4,11 @@ The Tribunal must allow an appeal against liability for deportation on the facts
 
 - **(a)** in the case of an appellant liable for deportation under section 155, the Tribunal is satisfied, on the balance of probabilities, that the resident visa or permanent resident visa was not granted as a result of an administrative error:
 
-- **(b)** in the case of an appellant liable for deportation under section 156(1)⁠(b), the Tribunal is satisfied, on the balance of probabilities, that the resident visa or permanent resident visa was not granted to the person in a false identity:
+- **(b)** in the case of an appellant liable for deportation under section 156(1)﻿(b), the Tribunal is satisfied, on the balance of probabilities, that the resident visa or permanent resident visa was not granted to the person in a false identity:
 
-- **(c)** in the case of an appellant liable for deportation under section 158(1)⁠(b)⁠(i), the Tribunal is satisfied, on the balance of probabilities, that none of the information provided in relation to the person's application, or purported application, for a residence class visa or entry permission was fraudulent, forged, false, or misleading, and no relevant information was concealed:
+- **(c)** in the case of an appellant liable for deportation under section 158(1)﻿(b)﻿(i), the Tribunal is satisfied, on the balance of probabilities, that none of the information provided in relation to the person's application, or purported application, for a residence class visa or entry permission was fraudulent, forged, false, or misleading, and no relevant information was concealed:
 
-- **(ca)** in the case of an appellant liable for deportation under section 158(1)⁠(b)⁠(ii), the Tribunal is satisfied, on the balance of probabilities, that none of the information provided in relation to the person's, or any other person’s, application, or purported application, for a visa on the basis of which the residence class visa was granted was fraudulent, forged, false, or misleading, and no relevant information was concealed:
+- **(ca)** in the case of an appellant liable for deportation under section 158(1)﻿(b)﻿(ii), the Tribunal is satisfied, on the balance of probabilities, that none of the information provided in relation to the person's, or any other person’s, application, or purported application, for a visa on the basis of which the residence class visa was granted was fraudulent, forged, false, or misleading, and no relevant information was concealed:
 
 - **(d)** in the case of an appellant liable for deportation under section 159, the Tribunal is satisfied, on the balance of probabilities, that—
 

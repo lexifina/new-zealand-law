@@ -34,4 +34,4 @@
 
   - **(b)** the chief executive of the relevant agency adds to or updates the classified information that will be relied on in making the decision.
 
-- **(6)** An updated summary must be prepared in the same way as if it were a summary prepared under subsection (2)⁠(a).
+- **(6)** An updated summary must be prepared in the same way as if it were a summary prepared under subsection (2)﻿(a).

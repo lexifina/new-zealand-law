@@ -16,7 +16,7 @@
 
   - **(c)** the reasons why it is considered necessary to obtain a compulsion order in relation to the person, including the facts relied on to show that there are reasonable grounds to believe that biometric information collected from the person would tend to confirm whether or not any matter in section 288(2) applies to him or her.
 
-- **(3)** For the purposes of subsection (1)⁠(a), it is sufficient if (but not essential that) an immigration officer includes a copy of a deportation liability notice or deportation order with the application.
+- **(3)** For the purposes of subsection (1)﻿(a), it is sufficient if (but not essential that) an immigration officer includes a copy of a deportation liability notice or deportation order with the application.
 
 - **(4)** If an application is made under this section,—
 

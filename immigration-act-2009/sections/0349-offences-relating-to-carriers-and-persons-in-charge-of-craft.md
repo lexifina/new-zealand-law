@@ -6,19 +6,19 @@
 
   - **(b)** allows a person to travel to New Zealand before a decision has been made by the chief executive under section 97(1); or
 
-  - **(c)** having been notified under section 97(2) of a decision made by the chief executive under section 97(1)⁠(b) or (c), without reasonable excuse fails to ensure that the person to whom the decision relates complies with it; or
+  - **(c)** having been notified under section 97(2) of a decision made by the chief executive under section 97(1)﻿(b) or (c), without reasonable excuse fails to ensure that the person to whom the decision relates complies with it; or
 
-  - **(d)** fails without reasonable excuse to provide the chief executive with information under section 102(2)⁠(a); or
+  - **(d)** fails without reasonable excuse to comply with any of the carrier’s or the person’s obligations under section 102(2), (4), or (5).
 
-  - **(e)** fails without reasonable excuse to ensure the chief executive has access to information under section 102(2)⁠(b).
+  - **(e)**
 
 - **(2)** Every carrier, or person in charge, of a craft commits an offence who fails without reasonable excuse to comply with any of the requirements of—
 
-  - **(a)** section 101(1)⁠(a); or
+  - **(a)** section 101(1)﻿(a); or
 
-  - **(b)** section 118(1)⁠(a); or
+  - **(b)** section 118(1)﻿(a); or
 
-  - **(c)** sections 101(1)⁠(b), (c), and (d), 101(2), and 118(1)⁠(b) and (c).
+  - **(c)** sections 101(1)﻿(b), (c), and (d), 101(2), and 118(1)﻿(b) and (c).
 
 - **(3)** Every person in charge of a craft commits an offence who fails without reasonable excuse to comply with section 101(3).
 
@@ -29,3 +29,8 @@
   - **(a)** against the carrier, or the person in charge, of the craft, but not both:
 
   - **(b)** whether the offence occurred in or outside New Zealand.
+
+## History
+
+- Section 349(1)﻿(d): replaced, on 6 June 2015, by section 85 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 349(1)﻿(e): repealed, on 6 June 2015, by section 85 of the Immigration Amendment Act 2015 (2015 No 48).

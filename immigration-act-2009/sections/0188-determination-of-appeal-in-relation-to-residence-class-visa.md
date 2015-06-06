@@ -18,7 +18,7 @@
 
   - **(f)** confirm the decision as having been correct in terms of the residence instructions applicable at the time the visa application was made, but recommend that the special circumstances of the applicant are such as to warrant consideration by the Minister as an exception to those instructions.
 
-- **(2)** Where the Tribunal determines to reverse a decision to refuse a visa under subsection (1)⁠(b) or (c), the Tribunal must—
+- **(2)** Where the Tribunal determines to reverse a decision to refuse a visa under subsection (1)﻿(b) or (c), the Tribunal must—
 
   - **(a)** consider whether it is appropriate that conditions should be imposed in accordance with section 50 when a resident visa is granted to the appellant; and
 
@@ -26,7 +26,7 @@
 
   - **(c)** notify the appellant in writing of any conditions imposed.
 
-- **(3)** Where the Tribunal refers an application back to the Minister or the chief executive under subsection (1)⁠(e), the Tribunal may give him or her the directions it thinks fit as to how a correct assessment of the application should be carried out.
+- **(3)** Where the Tribunal refers an application back to the Minister or the chief executive under subsection (1)﻿(e), the Tribunal may give him or her the directions it thinks fit as to how a correct assessment of the application should be carried out.
 
 - **(4)** The Tribunal must, as soon as practicable, notify the appellant in writing of its decision on the appeal and the reasons for that decision.
 

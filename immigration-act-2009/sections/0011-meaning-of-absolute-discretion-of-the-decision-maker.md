@@ -20,9 +20,9 @@
 
     - **(ii)** section 27 of this Act and section 23 of the Official Information Act 1982 do not apply in respect of the purported application.
 
-- **(2)** Subsection (1)⁠(c)⁠(ia) applies to any decision made in relation to a purported application, whether the decision was made before or after the commencement of that subsection.
+- **(2)** Subsection (1)﻿(c)﻿(ia) applies to any decision made in relation to a purported application, whether the decision was made before or after the commencement of that subsection.
 
 ## History
 
-- Section 11(1)⁠(c)⁠(ia): inserted, on 7 May 2015, by section 9(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 11(1)﻿(c)﻿(ia): inserted, on 7 May 2015, by section 9(1) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 11(2): inserted, on 7 May 2015, by section 9(2) of the Immigration Amendment Act 2015 (2015 No 48).

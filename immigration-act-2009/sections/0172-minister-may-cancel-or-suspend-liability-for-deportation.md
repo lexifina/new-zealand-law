@@ -10,7 +10,7 @@
 
 - **(2A)** The Minister may exercise his or her powers under this section whether or not the person who is liable for deportation—
 
-  - **(a)** has given good reason under section 155(2), 156(2)⁠(b), or 157(2) why the person should not be deported; or
+  - **(a)** has given good reason under section 155(2), 156(2)﻿(b), or 157(2) why the person should not be deported; or
 
   - **(b)** has purported to apply to the Minister for any other reason.
 
@@ -20,7 +20,7 @@
 
   - **(b)** subject to section 175A(4), the person has 28 days from the date the deportation liability notice is served to leave New Zealand.
 
-- **(4)** In the case of a person who has appealed against his or her liability for deportation, the Minister must notify the Tribunal if the person’s liability for deportation is cancelled, suspended, or reactivated under subsection (1), (2), or (3)⁠(a).
+- **(4)** In the case of a person who has appealed against his or her liability for deportation, the Minister must notify the Tribunal if the person’s liability for deportation is cancelled, suspended, or reactivated under subsection (1), (2), or (3)﻿(a).
 
 - **(5)** The decision to cancel or suspend a person’s liability for deportation is in the absolute discretion of the Minister.
 
@@ -31,4 +31,4 @@
 ## History
 
 - Section 172(2A): inserted, on 7 May 2015, by section 47(1) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 172(3)⁠(b): amended, on 7 May 2015, by section 47(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 172(3)﻿(b): amended, on 7 May 2015, by section 47(2) of the Immigration Amendment Act 2015 (2015 No 48).

@@ -8,7 +8,7 @@
 
   - **(c)** collect, as soon as practicable, the required biometric information from the person, by force if necessary.
 
-- **(2)** If force is used under subsection (1)⁠(c), it must be reasonable and no more than is necessary to collect the required biometric information from the person.
+- **(2)** If force is used under subsection (1)﻿(c), it must be reasonable and no more than is necessary to collect the required biometric information from the person.
 
 - **(3)** The person must be released from detention as soon as the required biometric information has been collected, unless the person's continued detention is authorised under any other provision of this or any other Act.
 

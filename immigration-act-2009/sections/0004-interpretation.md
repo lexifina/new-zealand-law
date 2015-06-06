@@ -240,9 +240,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** the Ross Dependency (including any ice shelf); and
 
-- **(c)** for the purposes of sections 21(a), 22(1)⁠(c)⁠(ii), 73(d), 74(1)⁠(b)⁠(ii), 77(4)⁠(a), 277, 277A, and 382(1), the territorial sea of New Zealand; and
+- **(c)** for the purposes of sections 21(a), 22(1)﻿(c)﻿(ii), 73(d), 74(1)﻿(b)﻿(ii), 77(4)﻿(a), 277, 277A, and 382(1), the territorial sea of New Zealand; and
 
-- **(d)** for the purposes of section 283(2)⁠(a), the area of sea adjacent to New Zealand and bounded by the outer limits of the contiguous zone of New Zealand (as defined in section 4 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
+- **(d)** for the purposes of section 283(2)﻿(a), the area of sea adjacent to New Zealand and bounded by the outer limits of the contiguous zone of New Zealand (as defined in section 4 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
 
 **New Zealand citizen** means a person who has New Zealand citizenship as provided in the Citizenship Act 1977 or the Citizenship (Western Samoa) Act 1982
 
@@ -434,7 +434,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** a mass arrival warrant issued under section 317B (in respect of all or specified members of a mass arrival group); and
 
-  - **(ii)** a further warrant of commitment issued under section 317E(1)⁠(a) (in respect of all or specified members of a mass arrival group)
+  - **(ii)** a further warrant of commitment issued under section 317E(1)﻿(a) (in respect of all or specified members of a mass arrival group)
 
 **work**—
 
@@ -448,7 +448,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *chief executive* paragraph (b): amended, on 7 May 2015, by section 4(1) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *compulsory education* paragraph (a): amended, on 13 June 2013, by section 45(2) of the Education Amendment Act 2013 (2013 No 34).
 - Section 4 *contact address*: inserted, on 7 May 2015, by section 4(8) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 4 *course of study* paragraph (a)⁠(i): amended, on 13 June 2013, by section 45(3) of the Education Amendment Act 2013 (2013 No 34).
+- Section 4 *course of study* paragraph (a)﻿(i): amended, on 13 June 2013, by section 45(3) of the Education Amendment Act 2013 (2013 No 34).
 - Section 4 *deportation liability notice*: amended, on 7 May 2015, by section 4(2) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *deportation order* paragraph (ab): inserted, on 7 May 2015, by section 4(3) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *mass arrival group*: inserted, on 19 June 2013, by section 4(1) of the Immigration Amendment Act 2013 (2013 No 39).

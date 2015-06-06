@@ -14,7 +14,7 @@
 
 - **(5)** A person is not entitled to an appeal under subsection (2) if—
 
-  - **(a)** the person is unlawfully in New Zealand following the cancellation of the person's visa under section 64(1)⁠(ab); or
+  - **(a)** the person is unlawfully in New Zealand following the cancellation of the person's visa under section 64(1)﻿(ab); or
 
   - **(b)** the person has already had an opportunity (whether exercised or not) to appeal against his or her liability for deportation.
 

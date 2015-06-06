@@ -26,7 +26,7 @@
 
   - **(g)** to comply with any other directions of an immigration officer while in an immigration control area.
 
-- **(2)** However, the obligation in subsection (1)⁠(e) does not apply if the person, before arriving in New Zealand, has already complied with those requirements in accordance with section 99.
+- **(2)** However, the obligation in subsection (1)﻿(e) does not apply if the person, before arriving in New Zealand, has already complied with those requirements in accordance with section 99.
 
 - **(3)** Where a person arriving in New Zealand is, by reason of age or disability, incapable of complying with any of the requirements of subsection (1), it is the responsibility of the parent or guardian or other person for the time being having the care of that person to comply with those requirements on that person’s behalf.
 
@@ -40,4 +40,4 @@
 
 ## History
 
-- Section 103(1)⁠(da): inserted, on 7 May 2015, by section 29(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 103(1)﻿(da): inserted, on 7 May 2015, by section 29(2) of the Immigration Amendment Act 2015 (2015 No 48).

@@ -18,7 +18,7 @@
 
   - **(b)** if granted entry permission, is entitled, in accordance with the conditions of the visa (if any), to stay in New Zealand during the currency of the visa.
 
-- **(3)** Subsection (2)⁠(a) applies only if the visa holder's travel to New Zealand is consistent with the conditions of the visa relating to travel.
+- **(3)** Subsection (2)﻿(a) applies only if the visa holder's travel to New Zealand is consistent with the conditions of the visa relating to travel.
 
 - **(4)** The holder of a temporary entry class visa may—
 

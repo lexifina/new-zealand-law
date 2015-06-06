@@ -32,9 +32,9 @@
 
 - **(3)** A person liable for deportation under this section may, not later than 28 days after the date of service of a deportation liability notice, appeal to the Tribunal against his or her liability for deportation—
 
-  - **(a)** on humanitarian grounds only, if subsection (1)⁠(a) or (2) applies:
+  - **(a)** on humanitarian grounds only, if subsection (1)﻿(a) or (2) applies:
 
-  - **(b)** on the facts and on humanitarian grounds, if subsection (1)⁠(b) applies.
+  - **(b)** on the facts and on humanitarian grounds, if subsection (1)﻿(b) applies.
 
 - **(4)** If section 156 also applies to a person to whom this section applies, the person's deportation liability must be determined under section 156 and not this section.
 

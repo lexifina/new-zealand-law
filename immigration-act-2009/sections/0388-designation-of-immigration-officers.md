@@ -42,11 +42,11 @@
 
 - **(8)** An immigration officer (including a constable exercising the powers of an immigration officer) who, in exercising a power described in subsection (3), orally makes a request, requirement, or demand of a person must also produce his or her warrant of designation if called upon to do so by the person.
 
-- **(9)** It is sufficient compliance with subsections (7)⁠(a) and (8) if, in the case of a constable, he or she is in uniform or produces his or her badge or other evidence of being a constable.
+- **(9)** It is sufficient compliance with subsections (7)﻿(a) and (8) if, in the case of a constable, he or she is in uniform or produces his or her badge or other evidence of being a constable.
 
 ## History
 
-- Section 388(3)⁠(b): amended, on 7 May 2015, by section 98(1) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 388(3)⁠(c): amended, on 7 May 2015, by section 98(2) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 388(3)⁠(d): amended, on 7 May 2015, by section 98(3) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 388(3)⁠(f): replaced, on 7 May 2015, by section 98(4) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 388(3)﻿(b): amended, on 7 May 2015, by section 98(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 388(3)﻿(c): amended, on 7 May 2015, by section 98(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 388(3)﻿(d): amended, on 7 May 2015, by section 98(3) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 388(3)﻿(f): replaced, on 7 May 2015, by section 98(4) of the Immigration Amendment Act 2015 (2015 No 48).

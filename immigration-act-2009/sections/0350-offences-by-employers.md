@@ -6,15 +6,15 @@
 
   - **(b)** allows a person who is not entitled under this Act to work in the employer’s service to do that work.
 
-- **(2)** Subsection (1)⁠(a) applies whether the person commenced work in the employer’s service before or after the commencement of this section.
+- **(2)** Subsection (1)﻿(a) applies whether the person commenced work in the employer’s service before or after the commencement of this section.
 
-- **(3)** It is a defence to a charge under subsection (1)⁠(b) that the employer—
+- **(3)** It is a defence to a charge under subsection (1)﻿(b) that the employer—
 
   - **(a)** did not know that the person was not entitled to do the work; and
 
   - **(b)** took reasonable precautions and exercised due diligence to ascertain whether the person was entitled to do the work.
 
-- **(4)** Except as provided in subsection (3), it is not a defence to a charge under subsection (1)⁠(b) that the employer did not know that the person was not entitled under this Act to do that work.
+- **(4)** Except as provided in subsection (3), it is not a defence to a charge under subsection (1)﻿(b) that the employer did not know that the person was not entitled under this Act to do that work.
 
 - **(5)** A charge alleging an offence against this section may specify any day on which it is alleged the person was working for the employer, and need not state the day on which that work is alleged to have commenced.
 

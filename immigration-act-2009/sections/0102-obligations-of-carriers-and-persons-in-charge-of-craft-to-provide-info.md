@@ -8,36 +8,22 @@
 
   - **(c)** the protection of border security.
 
-- **(2)** If the circumstances in subsection (3) exist, a person to whom section 96 applies must—
+- **(2)** A person (being a carrier, or a person in charge, of a craft) to whom section 96 applies must provide the chief executive with the information prescribed for the purposes of this subsection about every person who intended to board the craft for the purpose of travelling to New Zealand, including persons who did not in fact board the craft for any reason (including because of a decision made by the chief executive under section 97).
 
-  - **(a)** provide the chief executive with information of the prescribed kind about a person who intended to board a craft for the purpose of travelling to New Zealand, whether or not he or she did in fact board the craft (including, but not limited to, if he or she did not board the craft as a result of a decision made by the chief executive under section 97); and
+- **(3)** The chief executive may, in writing, exempt a person to whom section 96 applies from providing some or all of the information required under subsection (2) in all or any specified circumstances.
 
-  - **(b)** ensure that the chief executive has access to the information described in paragraph (a).
+- **(4)** A person granted an exemption under subsection (3) must, despite that exemption, comply with any request made by the chief executive, not more than 14 days before or after the arrival of a craft in New Zealand, for some or all of the information prescribed for the purposes of subsection (2).
 
-- **(3)** The circumstances are that the chief executive has made the request for the information not more than 14 days before or after the arrival in New Zealand of the craft on which the person to whom the information relates intended to, or did, travel to New Zealand.
+- **(5)** Information required under subsection (2) or (4) must be provided, or otherwise made available,—
 
-- **(4)** A person to whom subsection (2) applies must ensure that the chief executive has access to the information—
+  - **(a)** in a form and manner approved by the chief executive; and
 
-  - **(a)** in an approved form and manner and on the date specified by the chief executive; and
+  - **(b)** on the date, or at the time, specified by the chief executive; and
 
-  - **(b)** for the period from the date specified by the chief executive until 14 days after the arrival in New Zealand of the craft on which the person to whom the information relates intended to, or did, travel to New Zealand.
+  - **(c)** for the period, if any, specified by the chief executive.
 
-- **(5)** Information collected or accessed by the chief executive under subsections (2) and (4) may be retained by the chief executive only if any of the following circumstances apply:
+- **(6)** Information provided or otherwise made available to the chief executive under this section may be retained by the chief executive for any of the purposes listed in subsection (1).
 
-  - **(a)** the chief executive decided under section 97(1)⁠(b) that the person may not board a craft for the purpose of travelling to New Zealand:
+## History
 
-  - **(b)** the person has been refused a visa and entry permission—
-
-    - **(i)** on arrival; or
-
-    - **(ii)** in a place designated by the chief executive under section 383:
-
-  - **(c)** the information needs to be retained as part of a record of a particular action having been taken in relation to the person to whom it relates (for example, a record that a person was interviewed on arrival):
-
-  - **(d)** the information gives the chief executive good cause to suspect that an offence against this Act is being, or may have been, committed:
-
-  - **(e)** the information gives the chief executive good cause to suspect that a risk to border security exists.
-
-- **(6)** In this section, **approved form and manner** means a form and manner (for example, an electronic form and manner) approved by the chief executive for the purpose of providing him or her with access to information under subsection (2).
-
-- **(7)** To avoid doubt, information retained under subsection (5) may be further dealt with as permitted under the Privacy Act 1993.
+- Section 102: replaced, on 6 June 2015, by section 28 of the Immigration Amendment Act 2015 (2015 No 48).

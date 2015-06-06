@@ -16,7 +16,7 @@
 
     - **(ii)** on the holder failing to comply with the instruction of an immigration officer to remain in the area:
 
-  - **(e)** if the holder arrived at a place other than an immigration control area, on failing to present himself or herself in the prescribed manner and within the prescribed time as required under section 103(1)⁠(b):
+  - **(e)** if the holder arrived at a place other than an immigration control area, on failing to present himself or herself in the prescribed manner and within the prescribed time as required under section 103(1)﻿(b):
 
   - **(f)** on the start date of a further visa granted to its holder:
 
@@ -26,11 +26,11 @@
 
   - **(i)** on the issue of an evidentiary certificate under section 21 of the Citizenship Act 1977 that confirms the holder is a New Zealand citizen.
 
-- **(2)** Despite subsection (1)⁠(f), the grant of a temporary entry class visa to the holder of a residence class visa does not cancel the residence class visa unless the grant of the temporary entry class visa was made under section 68.
+- **(2)** Despite subsection (1)﻿(f), the grant of a temporary entry class visa to the holder of a residence class visa does not cancel the residence class visa unless the grant of the temporary entry class visa was made under section 68.
 
-- **(3)** To avoid doubt, if a person’s visa is cancelled under subsection (1)⁠(ab), the grant of a new visa to the person does not cancel the person’s liability for deportation.
+- **(3)** To avoid doubt, if a person’s visa is cancelled under subsection (1)﻿(ab), the grant of a new visa to the person does not cancel the person’s liability for deportation.
 
 ## History
 
-- Section 64(1)⁠(ab): inserted, on 7 May 2015, by section 20(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 64(1)﻿(ab): inserted, on 7 May 2015, by section 20(1) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 64(3): inserted, on 7 May 2015, by section 20(2) of the Immigration Amendment Act 2015 (2015 No 48).

@@ -8,13 +8,13 @@
 
 - **(2)** The Minister may give in writing a special direction—
 
-  - **(a)** waiving the requirement to hold a visa permitting travel to New Zealand in relation to any class of persons, in accordance with section 69(2)⁠(a):
+  - **(a)** waiving the requirement to hold a visa permitting travel to New Zealand in relation to any class of persons, in accordance with section 69(2)﻿(a):
 
-  - **(b)** suspending, under section 69(2)⁠(b), a visa waiver made in accordance with section 69(1):
+  - **(b)** suspending, under section 69(2)﻿(b), a visa waiver made in accordance with section 69(1):
 
-  - **(c)** classifying persons to whom a transit visa waiver applies, in accordance with section 86(4)⁠(a):
+  - **(c)** classifying persons to whom a transit visa waiver applies, in accordance with section 86(4)﻿(a):
 
-  - **(d)** suspending, under section 86(4)⁠(b), a transit visa waiver made in accordance with section 86(2)⁠(a).
+  - **(d)** suspending, under section 86(4)﻿(b), a transit visa waiver made in accordance with section 86(2)﻿(a).
 
 - **(3)** A special direction comes into force on the day on which it is made, or any later date specified in the direction.
 

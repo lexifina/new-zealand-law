@@ -8,4 +8,4 @@
 
 - **(2)** A person may not challenge any finding of credibility or fact that may be relied on by the Tribunal under subsection (1).
 
-- **(3)** For the purposes of subsection (1)⁠(b), **matter** includes an application by a refugee status officer under section 129L(1)⁠(f) of the former Act.
+- **(3)** For the purposes of subsection (1)﻿(b), **matter** includes an application by a refugee status officer under section 129L(1)﻿(f) of the former Act.

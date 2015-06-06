@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 157(5)⁠(d): amended, on 7 May 2015, by section 41 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 157(5)﻿(d): amended, on 7 May 2015, by section 41 of the Immigration Amendment Act 2015 (2015 No 48).

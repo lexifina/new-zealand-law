@@ -12,7 +12,7 @@ Regulation 184: omit Immigration Act 1987 and substitute Immigration Act 2009.
 
 Regulation 188(2): omit Immigration Act 1987 and substitute Immigration Act 2009.
 
-Regulation 193(1)⁠(c) and (2): omit Immigration Act 1987 and substitute in each case Immigration Act 2009.
+Regulation 193(1)﻿(c) and (2): omit Immigration Act 1987 and substitute in each case Immigration Act 2009.
 
 ### Customs and Excise Regulations 1996 (SR 1996/232)
 
@@ -50,7 +50,7 @@ Regulation 27: omit Immigration Act 1964 and substitute Immigration Act 2009.
 
 ### Land Transport (Driver Licensing) Rule 1999 (SR 1999/100)
 
-Rule 10(1)⁠(f): omit section 2(1) of the Immigration Act 1987 and substitute section 4 of the Immigration Act 2009.
+Rule 10(1)﻿(f): omit section 2(1) of the Immigration Act 1987 and substitute section 4 of the Immigration Act 2009.
 
 ### Land Transport Rule 32006/1: Frontal Impact 2001
 
@@ -94,11 +94,11 @@ Regulation 10A: revoke and substitute:
 
 - **(1)** Subclause (2) applies, instead of regulation 10(3), when calculating under regulation 10(1) the amount of temporary additional support that may be granted per week to a person who the chief executive is satisfied is—
 
-  - **(a)** a person of the kind referred to in section 74A(1)⁠(c) of the Act (a person lawfully present in New Zealand awaiting the outcome of his or her claim for recognition as a refugee or a protected person in New Zealand); or
+  - **(a)** a person of the kind referred to in section 74A(1)﻿(c) of the Act (a person lawfully present in New Zealand awaiting the outcome of his or her claim for recognition as a refugee or a protected person in New Zealand); or
 
-  - **(b)** a person referred to in section 74A(1)⁠(d) of the Act (a person who is recognised as a refugee or a protected person in New Zealand); or
+  - **(b)** a person referred to in section 74A(1)﻿(d) of the Act (a person who is recognised as a refugee or a protected person in New Zealand); or
 
-  - **(c)** a person referred to in section 74A(1)⁠(e) of the Act (a person applying for a residence class visa under the Immigration Act 2009 who is compelled to remain in New Zealand through some unforeseen circumstances).
+  - **(c)** a person referred to in section 74A(1)﻿(e) of the Act (a person applying for a residence class visa under the Immigration Act 2009 who is compelled to remain in New Zealand through some unforeseen circumstances).
 
 - **(2)** The **upper limit** is the higher of—
 
@@ -108,7 +108,7 @@ Regulation 10A: revoke and substitute:
 
 ### Student Allowances Regulations 1998 (SR 1998/277)
 
-Regulation 12(1)⁠(a): revoke and substitute:
+Regulation 12(1)﻿(a): revoke and substitute:
 
 - **(a)** he or she—
 

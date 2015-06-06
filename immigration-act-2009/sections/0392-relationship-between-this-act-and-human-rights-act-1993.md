@@ -20,8 +20,8 @@
 
   - **(b)** the Human Rights Commission may not, in relation to any matter referred to in paragraph (a),—
 
-    - **(i)** bring any proceedings of a kind referred to in section 5(2)⁠(i) of the Human Rights Act 1993; or
+    - **(i)** bring any proceedings of a kind referred to in section 5(2)﻿(i) of the Human Rights Act 1993; or
 
-    - **(ii)** exercise in relation to any proceedings the powers conferred by section 5(2)⁠(j) of that Act (which relates to applications to a court or tribunal to be appointed as intervener or counsel, or taking part in proceedings in any other way).
+    - **(ii)** exercise in relation to any proceedings the powers conferred by section 5(2)﻿(j) of that Act (which relates to applications to a court or tribunal to be appointed as intervener or counsel, or taking part in proceedings in any other way).
 
 - **(3)** This section recognises that immigration matters inherently involve different treatment on the basis of personal characteristics.

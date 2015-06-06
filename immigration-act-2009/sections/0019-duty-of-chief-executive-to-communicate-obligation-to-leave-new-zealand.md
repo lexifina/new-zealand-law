@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 19(2)⁠(c): amended, on 7 May 2015, by section 11 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 19(2)﻿(c): amended, on 7 May 2015, by section 11 of the Immigration Amendment Act 2015 (2015 No 48).

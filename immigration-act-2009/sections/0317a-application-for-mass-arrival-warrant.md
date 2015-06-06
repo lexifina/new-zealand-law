@@ -32,9 +32,9 @@
 
   - **(c)** include a statement of—
 
-    - **(i)** why the warrant is necessary in terms of subsection (1)⁠(a); and
+    - **(i)** why the warrant is necessary in terms of subsection (1)﻿(a); and
 
-    - **(ii)** how subsection (1)⁠(c) relates to each person to whom the warrant is to apply.
+    - **(ii)** how subsection (1)﻿(c) relates to each person to whom the warrant is to apply.
 
 - **(3)** An application under this section may, but is not required to, include any other supporting evidence or information relating to the members of the mass arrival group.
 
@@ -42,7 +42,7 @@
 
 - **(5)** Nothing in this section permits an immigration officer to include a person under 18 years of age in an application for a mass arrival warrant unless the person has a parent, guardian, or relative who is a member of the mass arrival group.
 
-- **(6)** In subsection (2)⁠(b)⁠(ii), **identity information** means 1 or more of the following:
+- **(6)** In subsection (2)﻿(b)﻿(ii), **identity information** means 1 or more of the following:
 
   - **(a)** a name of the person (which may be the name that the person is known by or a name assigned to the person):
 

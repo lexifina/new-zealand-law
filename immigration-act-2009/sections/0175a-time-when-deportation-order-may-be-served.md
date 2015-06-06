@@ -36,7 +36,7 @@
 
 - **(4)** Where a person has breached the conditions stated in a notice or order suspending his or her liability for deportation under section 172(2) or 212(1), the first day on which a deportation order may be served on the person is the later of—
 
-  - **(a)** the day that is 28 days after service of a deportation liability notice on the person under section 172(3) or 212(3)⁠(a), as the case may be; and
+  - **(a)** the day that is 28 days after service of a deportation liability notice on the person under section 172(3) or 212(3)﻿(a), as the case may be; and
 
   - **(b)** any applicable day determined under subsection (2).
 

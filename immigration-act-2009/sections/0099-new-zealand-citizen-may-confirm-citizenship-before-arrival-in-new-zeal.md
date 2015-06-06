@@ -2,7 +2,7 @@
 
 - **(1)** A New Zealand citizen who intends entering New Zealand as a New Zealand citizen may, before boarding a craft for the purpose of travelling to New Zealand, comply with any requirements prescribed for the purpose of confirming a person's status as a New Zealand citizen.
 
-- **(2)** Otherwise, the person must fulfil the corresponding responsibility under section 103(1)⁠(e) on his or her arrival in New Zealand.
+- **(2)** Otherwise, the person must fulfil the corresponding responsibility under section 103(1)﻿(e) on his or her arrival in New Zealand.
 
 - **(3)** Subsections (4) and (5) apply to a person who—
 

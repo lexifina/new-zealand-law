@@ -21,4 +21,4 @@
 ## History
 
 - Section 117(4): amended, on 19 June 2013, by section 17 of the Immigration Amendment Act 2013 (2013 No 39).
-- Section 117(4)⁠(c): inserted, on 19 June 2013, by section 17 of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 117(4)﻿(c): inserted, on 19 June 2013, by section 17 of the Immigration Amendment Act 2013 (2013 No 39).

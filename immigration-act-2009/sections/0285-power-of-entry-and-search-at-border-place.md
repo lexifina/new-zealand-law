@@ -10,7 +10,7 @@
 
   - **(a)** has good cause to suspect that an offence against this Act is likely to be, or is being, committed; or
 
-  - **(b)** believes on reasonable grounds that a person to whom subsection (1)⁠(b) applies is in the place.
+  - **(b)** believes on reasonable grounds that a person to whom subsection (1)﻿(b) applies is in the place.
 
 - **(3)** In subsection (2), **border place** means—
 
@@ -25,5 +25,5 @@
 ## History
 
 - Section 285(2): amended, on 7 May 2015, by section 70(1) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 285(2)⁠(a): replaced, on 7 May 2015, by section 70(2) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 285(2)⁠(b): replaced, on 7 May 2015, by section 70(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 285(2)﻿(a): replaced, on 7 May 2015, by section 70(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 285(2)﻿(b): replaced, on 7 May 2015, by section 70(2) of the Immigration Amendment Act 2015 (2015 No 48).

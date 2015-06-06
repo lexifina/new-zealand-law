@@ -10,7 +10,7 @@
 
   - **(d)** to recapture the person, if the person is fleeing, having escaped from detention.
 
-- **(2)** By virtue of section 82 of the Search and Surveillance Act 2012, sections 85 to 87 of that Act (about rub-down searches) apply to this section, and by virtue of section 89(1)⁠(e) of that Act, Part 4 of that Act (and in particular sections 124 to 126 (about searches of the person)) also applies.
+- **(2)** By virtue of section 82 of the Search and Surveillance Act 2012, sections 85 to 87 of that Act (about rub-down searches) apply to this section, and by virtue of section 89(1)﻿(e) of that Act, Part 4 of that Act (and in particular sections 124 to 126 (about searches of the person)) also applies.
 
 - **(3)**
 

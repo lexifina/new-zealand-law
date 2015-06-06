@@ -1,6 +1,6 @@
 # Section 320: Court may instead release person on conditions
 
-- **(1)** Where a District Court Judge orders a person’s release under section 317(1)⁠(b)⁠(ii), 318(3)⁠(b), 323(3), or 324A(6)⁠(b) on conditions, the conditions imposed on release may be any conditions that the Judge thinks fit to impose in the circumstances, including all or any of the following:
+- **(1)** Where a District Court Judge orders a person’s release under section 317(1)﻿(b)﻿(ii), 318(3)﻿(b), 323(3), or 324A(6)﻿(b) on conditions, the conditions imposed on release may be any conditions that the Judge thinks fit to impose in the circumstances, including all or any of the following:
 
   - **(a)** a condition that the released person must reside at a specified place:
 
@@ -28,7 +28,7 @@
 
   - **(b)** by consent between the released person and an immigration officer, if—
 
-    - **(i)** the conditions imposed relate to the matters described in subsection (1)⁠(a) or (b); or
+    - **(i)** the conditions imposed relate to the matters described in subsection (1)﻿(a) or (b); or
 
     - **(ii)** the order imposing the conditions allows the variation.
 

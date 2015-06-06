@@ -4,7 +4,7 @@
 
   - **(a)** a mass arrival warrant issued under section 317B (in respect of all or specified members of a mass arrival group); or
 
-  - **(b)** a further warrant of commitment issued under section 317E(1)⁠(a) (in respect of all or specified members of a mass arrival group).
+  - **(b)** a further warrant of commitment issued under section 317E(1)﻿(a) (in respect of all or specified members of a mass arrival group).
 
 - **(1)** At any stage during the currency of a warrant of commitment an immigration officer may apply to a District Court Judge for—
 

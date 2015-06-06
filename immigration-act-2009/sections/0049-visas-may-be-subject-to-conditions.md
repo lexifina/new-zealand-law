@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 49(1)⁠(e): amended, on 7 May 2015, by section 14(1) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 49(1)⁠(ea): inserted, on 7 May 2015, by section 14(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 49(1)﻿(e): amended, on 7 May 2015, by section 14(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 49(1)﻿(ea): inserted, on 7 May 2015, by section 14(2) of the Immigration Amendment Act 2015 (2015 No 48).

@@ -26,9 +26,9 @@
 
   - **(b)** the Minister may, by special direction, impose further conditions on the visa, or vary or cancel any conditions that would otherwise apply to the visa.
 
-- **(6)** The Minister's or immigration officer's decision under subsection (4)⁠(a) or (5)⁠(a) must be made, and any discretion exercised, in terms of the residence instructions applicable at the time the person applied for the visa.
+- **(6)** The Minister's or immigration officer's decision under subsection (4)﻿(a) or (5)﻿(a) must be made, and any discretion exercised, in terms of the residence instructions applicable at the time the person applied for the visa.
 
-- **(7)** For the purposes of subsections (4) and (5), the following matters are matters for the discretion of the Minister or immigration officer, as the case may be, and, subject to section 187(1)⁠(c), no appeal lies against his or her decision, whether to a court, the Tribunal, the Minister, or otherwise:
+- **(7)** For the purposes of subsections (4) and (5), the following matters are matters for the discretion of the Minister or immigration officer, as the case may be, and, subject to section 187(1)﻿(c), no appeal lies against his or her decision, whether to a court, the Tribunal, the Minister, or otherwise:
 
   - **(a)** a decision to grant the visa holder entry permission:
 

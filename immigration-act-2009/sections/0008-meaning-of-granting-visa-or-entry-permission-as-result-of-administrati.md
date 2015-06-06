@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, a visa is granted as a result of an administrative error if—
 
-  - **(a)** it is granted to a New Zealand citizen (unless the person is a New Zealand citizen entering New Zealand in the circumstances described in section 13(4)⁠(b)); or
+  - **(a)** it is granted to a New Zealand citizen (unless the person is a New Zealand citizen entering New Zealand in the circumstances described in section 13(4)﻿(b)); or
 
   - **(b)** it is granted to an excluded person (unless section 17 applies); or
 
@@ -22,7 +22,7 @@
 
 - **(2)** In this Act, entry permission is granted as a result of an administrative error if—
 
-  - **(a)** it is granted to a New Zealand citizen (unless the person is a New Zealand citizen entering New Zealand in the circumstances described in section 13(4)⁠(b)); or
+  - **(a)** it is granted to a New Zealand citizen (unless the person is a New Zealand citizen entering New Zealand in the circumstances described in section 13(4)﻿(b)); or
 
   - **(b)** it is granted to an excluded person (unless section 17 applies); or
 
@@ -42,4 +42,4 @@
 
 ## History
 
-- Section 8(1)⁠(d): amended, on 7 May 2015, by section 6 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 8(1)﻿(d): amended, on 7 May 2015, by section 6 of the Immigration Amendment Act 2015 (2015 No 48).

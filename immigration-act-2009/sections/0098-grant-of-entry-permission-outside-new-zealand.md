@@ -8,4 +8,4 @@
 
   - **(c)** has applied for entry permission in the prescribed manner.
 
-- **(2)** If a person outside New Zealand does not apply for entry permission under subsection (1)⁠(c), section 103 applies to the person on his or her arrival in New Zealand.
+- **(2)** If a person outside New Zealand does not apply for entry permission under subsection (1)﻿(c), section 103 applies to the person on his or her arrival in New Zealand.

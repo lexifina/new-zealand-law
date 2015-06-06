@@ -28,7 +28,7 @@
 
 - **(3)** An immigration officer may—
 
-  - **(a)** enter any part of the employer’s premises in which the officer reasonably believes a wages and time record, or any other document referred to in subsection (2)⁠(a)⁠(ii), is kept; and
+  - **(a)** enter any part of the employer’s premises in which the officer reasonably believes a wages and time record, or any other document referred to in subsection (2)﻿(a)﻿(ii), is kept; and
 
   - **(b)** require the employer or the person appearing to have the record or document under that person's control to produce that record or document for inspection; and
 
@@ -40,7 +40,7 @@
 
 ## History
 
-- Section 277(1)⁠(b): amended, on 7 May 2015, by section 65(1) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 277(1)⁠(d): inserted, on 7 May 2015, by section 65(2) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 277(2)⁠(a): amended, on 7 May 2015, by section 65(3) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 277(1)﻿(b): amended, on 7 May 2015, by section 65(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 277(1)﻿(d): inserted, on 7 May 2015, by section 65(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 277(2)﻿(a): amended, on 7 May 2015, by section 65(3) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 277(5): inserted, on 7 May 2015, by section 65(4) of the Immigration Amendment Act 2015 (2015 No 48).

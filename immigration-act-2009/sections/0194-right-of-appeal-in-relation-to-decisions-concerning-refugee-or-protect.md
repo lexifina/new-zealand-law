@@ -24,22 +24,22 @@
 
 - **(3)** The Tribunal may, however, extend the time for lodging an appeal if satisfied that special circumstances warrant an extension.
 
-- **(4)** To avoid doubt, an appeal right arises under subsection (1)⁠(c) if a person's claim is declined on the grounds that the person has the protection of another country or has been recognised as a refugee by another country and can be received back and protected there without risk of being returned to a country where he or she would be at risk of circumstances that would give rise to grounds for his or her recognition as a refugee or a protected person in New Zealand.
+- **(4)** To avoid doubt, an appeal right arises under subsection (1)﻿(c) if a person's claim is declined on the grounds that the person has the protection of another country or has been recognised as a refugee by another country and can be received back and protected there without risk of being returned to a country where he or she would be at risk of circumstances that would give rise to grounds for his or her recognition as a refugee or a protected person in New Zealand.
 
-- **(5)** Subsection (6) applies to a person who is entitled to an appeal under subsection (1)⁠(a), (b), or (c) and who either—
+- **(5)** Subsection (6) applies to a person who is entitled to an appeal under subsection (1)﻿(a), (b), or (c) and who either—
 
   - **(a)** is liable for deportation and is entitled to a humanitarian appeal in respect of that liability; or
 
   - **(b)** would be entitled to a humanitarian appeal in respect of his or her liability for deportation, if he or she became liable for deportation.
 
-- **(6)** The person must lodge a humanitarian appeal at the same time as lodging an appeal under this section (and, in respect of a person to whom subsection (5)⁠(b) applies, the humanitarian appeal must be conducted as if he or she were a person liable for deportation).
+- **(6)** The person must lodge a humanitarian appeal at the same time as lodging an appeal under this section (and, in respect of a person to whom subsection (5)﻿(b) applies, the humanitarian appeal must be conducted as if he or she were a person liable for deportation).
   If the person is—
 
   - **(a)** successful on the appeal under this section, the Tribunal must dispense with its consideration of the person's humanitarian appeal:
 
   - **(b)** unsuccessful on the appeal under this section, the Tribunal must consider the person's humanitarian appeal.
 
-- **(6A)** If the Tribunal dispenses (under subsection (6)⁠(a)) with the consideration of a person's humanitarian appeal lodged at the same time as an appeal under subsection (1)⁠(a) or (b), the person may subsequently lodge a humanitarian appeal only if it is lodged, as required by subsection (6), at the same time as an appeal under subsection (1)⁠(c).
+- **(6A)** If the Tribunal dispenses (under subsection (6)﻿(a)) with the consideration of a person's humanitarian appeal lodged at the same time as an appeal under subsection (1)﻿(a) or (b), the person may subsequently lodge a humanitarian appeal only if it is lodged, as required by subsection (6), at the same time as an appeal under subsection (1)﻿(c).
 
 - **(7)** If the person does not lodge a humanitarian appeal in accordance with subsection (6), the person is not entitled to a humanitarian appeal against his or her liability for deportation, whether the liability currently exists or may arise in the future.
 
@@ -65,7 +65,7 @@
 
 ## History
 
-- Section 194(1)⁠(e): amended, on 7 May 2015, by section 53(1) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 194(6)⁠(a): amended, on 7 May 2015, by section 53(2) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 194(1)﻿(e): amended, on 7 May 2015, by section 53(1) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 194(6)﻿(a): amended, on 7 May 2015, by section 53(2) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 194(6A): inserted, on 7 May 2015, by section 53(3) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 194(9)⁠(ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 194(9)﻿(ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

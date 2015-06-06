@@ -4,17 +4,17 @@
 
   - **(a)** an applicant for a residence class visa may appeal against—
 
-    - **(i)** a decision of an immigration officer to decline to grant the visa (including in the circumstances described in section 190(2)⁠(b)):
+    - **(i)** a decision of an immigration officer to decline to grant the visa (including in the circumstances described in section 190(2)﻿(b)):
 
     - **(ii)** a decision by the Minister not to grant a residence class visa if classified information has been relied on in making the decision:
 
   - **(b)** a person outside New Zealand who has been granted a resident visa may appeal against a decision to cancel the visa under section 65(1):
 
-  - **(c)** a person who has been granted a resident visa may appeal against a decision to refuse to grant the person entry permission (including in the circumstances described in section 190(2)⁠(b)).
+  - **(c)** a person who has been granted a resident visa may appeal against a decision to refuse to grant the person entry permission (including in the circumstances described in section 190(2)﻿(b)).
 
 - **(2)** However, no appeal lies under this Act in respect of—
 
-  - **(a)** a decision by the Minister not to grant a residence class visa (except in the circumstances described in subsection (1)⁠(a)⁠(ii)); or
+  - **(a)** a decision by the Minister not to grant a residence class visa (except in the circumstances described in subsection (1)﻿(a)﻿(ii)); or
 
   - **(b)** a refusal of the Minister or an immigration officer to grant a residence class visa or entry permission to an excluded person; or
 
@@ -30,7 +30,7 @@
 
   - **(f)** a revocation of an invitation to apply for a visa.
 
-- **(3)** Where a person to whom subsection (1)⁠(b) or (c) applies appeals under this section, this Act applies as if the decision were a decision to decline an application for a residence class visa.
+- **(3)** Where a person to whom subsection (1)﻿(b) or (c) applies appeals under this section, this Act applies as if the decision were a decision to decline an application for a residence class visa.
 
 - **(4)** The grounds for an appeal under this section are that—
 

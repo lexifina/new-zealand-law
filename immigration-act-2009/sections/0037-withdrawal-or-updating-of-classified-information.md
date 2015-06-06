@@ -14,7 +14,7 @@
 
     - **(i)** the Tribunal or court must treat the new or updated information in the same way as classified information originally provided to it under section 241(1) or 259(1); and
 
-    - **(ii)** the Tribunal must determine in relation to the new or updated information the matters set out in section 243(1)⁠(a), (b), and (c).
+    - **(ii)** the Tribunal must determine in relation to the new or updated information the matters set out in section 243(1)﻿(a), (b), and (c).
 
 - **(4)** If the chief executive of the relevant agency withdraws any classified information,—
 

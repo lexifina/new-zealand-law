@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 322(1)⁠(a): amended, on 19 June 2013, by section 17 of the Immigration Amendment Act 2013 (2013 No 39).
+- Section 322(1)﻿(a): amended, on 19 June 2013, by section 17 of the Immigration Amendment Act 2013 (2013 No 39).

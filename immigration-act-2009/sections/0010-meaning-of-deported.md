@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 10(3)⁠(a)⁠(i): amended, on 7 May 2015, by section 8 of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 10(3)﻿(a)﻿(i): amended, on 7 May 2015, by section 8 of the Immigration Amendment Act 2015 (2015 No 48).

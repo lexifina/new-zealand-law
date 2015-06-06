@@ -6,4 +6,4 @@
 
   - **(b)** that a temporary entry class visa, valid for a period not exceeding 12 months, commencing on the date of the Tribunal's decision, be granted to the appellant.
 
-- **(2)** If the Tribunal orders the grant of a visa under subsection (1)⁠(b), no further appeal against liability for deportation may be brought by the holder upon the expiry of the visa or upon the holder earlier becoming liable for deportation.
+- **(2)** If the Tribunal orders the grant of a visa under subsection (1)﻿(b), no further appeal against liability for deportation may be brought by the holder upon the expiry of the visa or upon the holder earlier becoming liable for deportation.

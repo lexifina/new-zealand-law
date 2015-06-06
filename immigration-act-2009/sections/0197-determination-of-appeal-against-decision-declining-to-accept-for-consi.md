@@ -1,6 +1,6 @@
 # Section 197: Determination of appeal against decision declining to accept for consideration certain claims for recognition as refugee
 
-- **(1)** Where an appeal is brought under section 194(1)⁠(b), the Tribunal must—
+- **(1)** Where an appeal is brought under section 194(1)﻿(b), the Tribunal must—
 
   - **(a)** determine the matter de novo; and
 
@@ -18,7 +18,7 @@
 
   - **(a)** it must refer the claim back to a refugee and protection officer for consideration; and
 
-  - **(b)** if the appeal relates to a person to whom section 194(5) applies, it must, in accordance with section 194(6)⁠(a), dispense with its consideration of any humanitarian appeal lodged by the person.
+  - **(b)** if the appeal relates to a person to whom section 194(5) applies, it must, in accordance with section 194(6)﻿(a), dispense with its consideration of any humanitarian appeal lodged by the person.
 
 - **(5)** To avoid doubt, nothing in subsection (1) requires the Tribunal to seek any information, evidence, or submissions further to those provided by the appellant.
 
@@ -26,4 +26,4 @@
 
 - Section 197(3): amended, on 7 May 2015, by section 55(1) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 197(4): amended, on 7 May 2015, by section 55(2) of the Immigration Amendment Act 2015 (2015 No 48).
-- Section 197(4)⁠(b): amended, on 7 May 2015, by section 55(3) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 197(4)﻿(b): amended, on 7 May 2015, by section 55(3) of the Immigration Amendment Act 2015 (2015 No 48).

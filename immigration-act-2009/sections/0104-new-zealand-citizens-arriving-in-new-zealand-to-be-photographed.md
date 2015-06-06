@@ -30,7 +30,7 @@
 
 - **(6)** The obligation in subsection (2)—
 
-  - **(a)** is in addition to any requirements prescribed for the purposes of section 103(1)⁠(e) that may apply; but
+  - **(a)** is in addition to any requirements prescribed for the purposes of section 103(1)﻿(e) that may apply; but
 
   - **(b)** is subject to any prescribed exemptions made in accordance with section 402(l).
 
