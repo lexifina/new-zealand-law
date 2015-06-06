@@ -16,15 +16,15 @@
 
   - **(g)** in payment to any secured party or secured parties of the applicable default balance or the applicable default balances certified under section 100K and deducted under paragraph (c):
 
-  - **(h)** in payment of any fees and accident insurance levies prescribed under section 242(2)(b) of the Land Transport Act 1998 that are outstanding in respect of the vehicle:
+  - **(h)** in payment of any fees and accident insurance levies prescribed under section 242(2)﻿(b) of the Land Transport Act 1998 that are outstanding in respect of the vehicle:
 
   - **(i)** in payment of any road user charges under Road User Charges Act 2012 that are outstanding in respect of the vehicle:
 
   - **(j)** to the defendant or, as the case requires, to the substitute for the defendant.
 
-- **(2)** If any proceeds of sale are required to be applied to 2 or more security interests under subsection (1)(c), those proceeds must be applied in the order of the priority determined for those security interests by Part 7 or 8 of the Personal Property Securities Act 1999.
+- **(2)** If any proceeds of sale are required to be applied to 2 or more security interests under subsection (1)﻿(c), those proceeds must be applied in the order of the priority determined for those security interests by Part 7 or 8 of the Personal Property Securities Act 1999.
 
-- **(3)** If any proceeds of sale are required to be applied to 2 or more default balances under subsection (1)(g), those proceeds must be applied to those default balances in the order of the priority determined for the applicable security interests by Part 7 or 8 of the Personal Property Securities Act 1999.
+- **(3)** If any proceeds of sale are required to be applied to 2 or more default balances under subsection (1)﻿(g), those proceeds must be applied to those default balances in the order of the priority determined for the applicable security interests by Part 7 or 8 of the Personal Property Securities Act 1999.
 
 - **(4)** If the proceeds arise out of the sale of a motor vehicle owned by a substitute for the defendant or in which the substitute had an interest, the proceeds must be applied in the manner and order of priority specified in subsection (1), except that the payments described in paragraphs (d) to (f) of that subsection are limited to amounts imposed in respect of traffic offences committed by the defendant in a motor vehicle that, at the time of the commission of the offence, was owned by the substitute or in which the substitute had an interest.
 

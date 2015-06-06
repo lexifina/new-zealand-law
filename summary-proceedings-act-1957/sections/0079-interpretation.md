@@ -44,7 +44,7 @@
 
   - **(a)** an order made under section 106, 108, or 110 of the Sentencing Act 2002; or
 
-  - **(b)** an order made in respect of a child, or any parent or guardian of that child, under section 84(1)(b) of the Children, Young Persons, and Their Families Act 1989; or
+  - **(b)** an order made in respect of a child, or any parent or guardian of that child, under section 84(1)﻿(b) of the Children, Young Persons, and Their Families Act 1989; or
 
   - **(c)** an order made in respect of a young person, or any parent or guardian of that young person, under section 283(f) or (g) of the Children, Young Persons, and Their Families Act 1989; or
 
@@ -70,17 +70,17 @@
 
     - **(i)** by an arrangement under any of sections 81, 86, and 86C; or
 
-    - **(ii)** by a deduction notice issued under section 83(1B)(b), 83(2)(c), 87(2)(c), 87B(1A), or 88AE(1)(a); or
+    - **(ii)** by a deduction notice issued under section 83(1B)﻿(b), 83(2)﻿(c), 87(2)﻿(c), 87B(1A), or 88AE(1)﻿(a); or
 
-    - **(iii)** by an attachment order issued under section 87(2)(b) or 88AE(1)(a); or
+    - **(iii)** by an attachment order issued under section 87(2)﻿(b) or 88AE(1)﻿(a); or
 
-    - **(iv)** in accordance with a direction given under section 88AE(1)(h); or
+    - **(iv)** in accordance with a direction given under section 88AE(1)﻿(h); or
 
   - **(b)** the defendant is currently subject to a substituted sentence in respect of that fine; or
 
-  - **(c)** the fine may not be further enforced because of a direction given under section 88AE(1)(i); or
+  - **(c)** the fine may not be further enforced because of a direction given under section 88AE(1)﻿(i); or
 
-  - **(d)** the order to pay the fine is set aside under section 78B(2)(d) or the fine otherwise ceases to be payable as a result of an appeal
+  - **(d)** the order to pay the fine is set aside under section 78B(2)﻿(d) or the fine otherwise ceases to be payable as a result of an appeal
 
   **salary or wages** includes—
 
@@ -102,7 +102,7 @@
 
   **security interest** has the same meaning as in section 17 of the Personal Property Securities Act 1999, but does not include a lease
 
-  **substituted sentence** means a warrant of commitment issued under section 83(2)(a) or 88AE(1)(b) or any sentence imposed under section 88AE(1)(c) to (e)
+  **substituted sentence** means a warrant of commitment issued under section 83(2)﻿(a) or 88AE(1)﻿(b) or any sentence imposed under section 88AE(1)﻿(c) to (e)
 
   **traffic fine** means a fine payable in respect of a traffic offence
 

@@ -1,6 +1,6 @@
-# Section 88AB: Provisions for defendant arrested under warrant for arrest issued for purpose of section 88(2)(a)
+# Section 88AB: Provisions for defendant arrested under warrant for arrest issued for purpose of section 88(2)﻿(a)
 
-If a defendant is arrested under a warrant for arrest issued for the purpose of section 88(2)(a), the following provisions apply:
+If a defendant is arrested under a warrant for arrest issued for the purpose of section 88(2)﻿(a), the following provisions apply:
 
 - **(a)** the defendant must be brought before the Registrar:
 

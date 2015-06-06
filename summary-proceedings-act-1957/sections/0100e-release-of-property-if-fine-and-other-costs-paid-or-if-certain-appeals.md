@@ -10,11 +10,11 @@
 
 - **(2)** Subsection (1) applies even though claims under any of sections 100F, 100H, and 100J are pending in respect of the property.
 
-- **(3)** If the property is a motor vehicle that has been seized from a substitute for the defendant, the only type of fines required to be paid under subsection (1)(a) are ones imposed in respect of traffic offences committed by the defendant in a motor vehicle that, at the time of the commission of the offence, was owned by the substitute or in which the substitute had an interest.
+- **(3)** If the property is a motor vehicle that has been seized from a substitute for the defendant, the only type of fines required to be paid under subsection (1)﻿(a) are ones imposed in respect of traffic offences committed by the defendant in a motor vehicle that, at the time of the commission of the offence, was owned by the substitute or in which the substitute had an interest.
 
 - **(4)** If the property is a motor vehicle that has been seized while impounded under section 96 or 96A of the Land Transport Act 1998, the motor vehicle may not be released under subsection (1) before the day after the close of the 28-day period for which the vehicle would otherwise be required to be impounded under that Act.
 
-- **(5)** Subsection (4) is subject to section 100L(1)(a) and (3).
+- **(5)** Subsection (4) is subject to section 100L(1)﻿(a) and (3).
 
 - **(6)** If an appeal under section 102 or 110 of the Land Transport Act 1998 against the impoundment of the motor vehicle is allowed before the expiry of the 28-day period for which the motor vehicle would otherwise be required to be impounded under section 96 or 96A of that Act,—
 
@@ -26,7 +26,7 @@
 
   - **(a)** applies despite subsection (1) and sections 100F to 100J, 100L, and 100P; but
 
-  - **(b)** does not apply if the motor vehicle has already been released to a lessor or secured party under section 100H or 100L(1)(a) or been sold by the court under section 100P.
+  - **(b)** does not apply if the motor vehicle has already been released to a lessor or secured party under section 100H or 100L(1)﻿(a) or been sold by the court under section 100P.
 
 ## History
 

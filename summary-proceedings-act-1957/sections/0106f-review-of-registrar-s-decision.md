@@ -16,13 +16,13 @@
 
   - **(a)** is entitled to—
 
-    - **(i)** the return of the property if the property has been retained in accordance with subsection (3)(a); or
+    - **(i)** the return of the property if the property has been retained in accordance with subsection (3)﻿(a); or
 
-    - **(ii)** the proceeds of any sale if the proceeds have been retained in accordance with subsection (3)(b); and
+    - **(ii)** the proceeds of any sale if the proceeds have been retained in accordance with subsection (3)﻿(b); and
 
   - **(b)** is not liable for any fees and costs payable under an enactment in respect of the property.
 
-- **(6)** On a review of a Registrar's decision to issue a warrant to seize property, the Judge may, subject to subsection (5)(b), make any order on any matter (including costs) that the Judge thinks just, having regard to all the circumstances of the case.
+- **(6)** On a review of a Registrar's decision to issue a warrant to seize property, the Judge may, subject to subsection (5)﻿(b), make any order on any matter (including costs) that the Judge thinks just, having regard to all the circumstances of the case.
 
 ## History
 

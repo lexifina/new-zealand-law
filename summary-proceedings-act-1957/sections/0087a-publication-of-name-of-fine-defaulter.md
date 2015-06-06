@@ -8,7 +8,7 @@
 
   - **(c)** the defendant owes not less than $500 in 1 or more unpaid fines; and
 
-  - **(d)** either the fine is not subject to any arrangement under section 81(1)(a) or 86 or 86C allowing payment of the fine over a specified period or the fine is subject to such an arrangement but the defendant is not for the time being observing the terms of the arrangement; and
+  - **(d)** either the fine is not subject to any arrangement under section 81(1)﻿(a) or 86 or 86C allowing payment of the fine over a specified period or the fine is subject to such an arrangement but the defendant is not for the time being observing the terms of the arrangement; and
 
   - **(e)** no name suppression order was made in respect of the defendant in the proceedings in which the fine was imposed; and
 
@@ -32,7 +32,7 @@
 
 - Section 87A: inserted, on 1 April 1996, by section 12 of the Summary Proceedings Amendment Act 1995 (1995 No 64).
 - Section 87A heading: amended, on 13 February 2012, by section 46 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 87A(1)(c): amended, on 13 February 2012, by section 46 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 87A(1)(d): amended, on 13 February 2012, by section 21 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87A(1)﻿(c): amended, on 13 February 2012, by section 46 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87A(1)﻿(d): amended, on 13 February 2012, by section 21 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87A(2): amended, on 13 February 2012, by section 46 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87A(2): amended, on 9 October 2006, by section 14 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

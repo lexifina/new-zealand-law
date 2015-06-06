@@ -16,7 +16,7 @@
 
     - **(v)** the defendant reasonably believed that he or she had been advised by the informant that action would not be taken under section 21(3); or
 
-    - **(vi)** the defendant reasonably believed that he or she had been advised by the informant that further time for requesting a hearing would be allowed under section 21(6)(b), but action was taken under section 21(3) before that further time had expired; or
+    - **(vi)** the defendant reasonably believed that he or she had been advised by the informant that further time for requesting a hearing would be allowed under section 21(6)﻿(b), but action was taken under section 21(3) before that further time had expired; or
 
     - **(vii)** the defendant—
 
@@ -32,7 +32,7 @@
 
   - **(b)** the informant applies to a District Court Judge or Registrar to withdraw the reminder notice filed or deemed to have been filed under section 21.
 
-- **(1A)** No more than 1 application, made in reliance on the ground stated in subsection (1)(a)(ii), may be granted in respect of the same defendant for the same infringement offence.
+- **(1A)** No more than 1 application, made in reliance on the ground stated in subsection (1)﻿(a)﻿(ii), may be granted in respect of the same defendant for the same infringement offence.
 
 - **(1B)** An application under subsection (1) may be made—
 
@@ -58,9 +58,9 @@
 
   - **(e)** make any other order as to costs or otherwise that the Judge or Registrar considers appropriate in the circumstances.
 
-- **(3)** If a Registrar considering an application under subsection (1)(a) is satisfied that any of subparagraphs (i) or (iv) to (vii) of subsection (1)(a) applies, the Registrar must not exercise the power conferred by subsection (2)(a) or (b) except with the consent of the informant.
+- **(3)** If a Registrar considering an application under subsection (1)﻿(a) is satisfied that any of subparagraphs (i) or (iv) to (vii) of subsection (1)﻿(a) applies, the Registrar must not exercise the power conferred by subsection (2)﻿(a) or (b) except with the consent of the informant.
 
-- **(4)** A Registrar may not exercise the power conferred by subsection (2)(d) except where the application is made under subsection (1)(a)(viii) or (1)(b).
+- **(4)** A Registrar may not exercise the power conferred by subsection (2)﻿(d) except where the application is made under subsection (1)﻿(a)﻿(viii) or (1)﻿(b).
 
 - **(4A)** A Judge or Registrar must deal with an application under subsection (1) on the papers unless the Judge or Registrar considers that a hearing is necessary.
 
@@ -82,37 +82,37 @@
 
   - **(a)** is entitled to—
 
-    - **(i)** the return of the property if the property has been retained in accordance with subsection (4C)(a); or
+    - **(i)** the return of the property if the property has been retained in accordance with subsection (4C)﻿(a); or
 
-    - **(ii)** the proceeds of any sale if the proceeds have been retained in accordance with subsection (4C)(b); and
+    - **(ii)** the proceeds of any sale if the proceeds have been retained in accordance with subsection (4C)﻿(b); and
 
   - **(b)** is not liable for any fees and costs payable under an enactment in respect of the property.
 
-- **(4F)** In any case where a Judge or Registrar gives a direction authorising the service of a reminder notice or a copy of a reminder notice under subsection (2)(a) or (b) (a **new reminder notice**) in replacement of, or by reference to, a previous reminder notice, then—
+- **(4F)** In any case where a Judge or Registrar gives a direction authorising the service of a reminder notice or a copy of a reminder notice under subsection (2)﻿(a) or (b) (a **new reminder notice**) in replacement of, or by reference to, a previous reminder notice, then—
 
-  - **(a)** section 21(3)(b), (3D)(b), and (10)(a), if applicable to the case, apply as if the reference to the date of service of the reminder notice were a reference to the date of the direction by the Judge or Registrar; and
+  - **(a)** section 21(3)﻿(b), (3D)﻿(b), and (10)﻿(a), if applicable to the case, apply as if the reference to the date of service of the reminder notice were a reference to the date of the direction by the Judge or Registrar; and
 
-  - **(b)** section 21(3B), (5)(a), (5A)(a), and (8)(d), if applicable to the case, apply as if the reference to the time when the offence is alleged to have been committed were a reference to the date of the direction by the Judge or Registrar.
+  - **(b)** section 21(3B), (5)﻿(a), (5A)﻿(a), and (8)﻿(d), if applicable to the case, apply as if the reference to the time when the offence is alleged to have been committed were a reference to the date of the direction by the Judge or Registrar.
 
-- **(4G)** If, under subsection (2)(b), a Judge or Registrar authorises the informant to serve on the defendant a new reminder notice, the defendant may not give notice requesting a hearing in respect of the infringement offence to which the notice relates if the Registrar is satisfied that the notice was filed following the defendant's default in paying 1 or more instalments under an arrangement entered into under section 21(3A) or (3C)(a).
+- **(4G)** If, under subsection (2)﻿(b), a Judge or Registrar authorises the informant to serve on the defendant a new reminder notice, the defendant may not give notice requesting a hearing in respect of the infringement offence to which the notice relates if the Registrar is satisfied that the notice was filed following the defendant's default in paying 1 or more instalments under an arrangement entered into under section 21(3A) or (3C)﻿(a).
 
-- **(4H)** If, under subsection (2)(d), an order is set aside following an application made by the informant under subsection (1)(b), the setting aside is not a bar to any other proceedings in the same matter.
+- **(4H)** If, under subsection (2)﻿(d), an order is set aside following an application made by the informant under subsection (1)﻿(b), the setting aside is not a bar to any other proceedings in the same matter.
 
-- **(5)** If a Judge or Registrar exercises a power under subsection (2)(a), (b), or (c), the order made or deemed to have been made against the defendant ceases to have effect and the Registrar must take appropriate steps to ensure that the order is not acted on.
+- **(5)** If a Judge or Registrar exercises a power under subsection (2)﻿(a), (b), or (c), the order made or deemed to have been made against the defendant ceases to have effect and the Registrar must take appropriate steps to ensure that the order is not acted on.
 
 - **(6)** If a defendant granted a hearing or rehearing under this section does not appear, the court may, if it thinks fit, without hearing or rehearing the matter, direct that the original order be restored.
 
 ## History
 
 - Section 78B: replaced, on 9 October 2006, by section 9 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 78B(1)(a): amended, on 1 August 2012, by section 8(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78B(1)(a)(ii): replaced, on 1 August 2012, by section 8(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78B(1)(a)(iia): inserted, on 1 August 2012, by section 8(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78B(1)(a)(viii): inserted, on 1 August 2012, by section 8(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(1)﻿(a): amended, on 1 August 2012, by section 8(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(1)﻿(a)﻿(ii): replaced, on 1 August 2012, by section 8(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(1)﻿(a)﻿(iia): inserted, on 1 August 2012, by section 8(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(1)﻿(a)﻿(viii): inserted, on 1 August 2012, by section 8(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 78B(1A): inserted, on 1 August 2012, by section 8(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 78B(1B): inserted, on 1 August 2012, by section 8(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 78B(1C): inserted, on 1 August 2012, by section 8(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 78B(2)(c): amended, on 1 August 2012, by section 8(5) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 78B(2)﻿(c): amended, on 1 August 2012, by section 8(5) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 78B(4): replaced, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 78B(4A): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 78B(4B): inserted, on 1 August 2012, by section 8(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).

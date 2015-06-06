@@ -1,6 +1,6 @@
 # Section 92: Effect of warrant of commitment
 
-A warrant of commitment issued under section 83(2)(b) or section 88AE(1)(b) shall require that the defendant be imprisoned in some prison for such time as the District Court Judge considers appropriate (not exceeding the appropriate maximum period specified in section 90, or section 19 of the Crimes Act 1961, as the case may be) unless the fine or any lesser amount directed by the Judge under section 88AE(1)(f) is sooner paid.
+A warrant of commitment issued under section 83(2)﻿(b) or section 88AE(1)﻿(b) shall require that the defendant be imprisoned in some prison for such time as the District Court Judge considers appropriate (not exceeding the appropriate maximum period specified in section 90, or section 19 of the Crimes Act 1961, as the case may be) unless the fine or any lesser amount directed by the Judge under section 88AE(1)﻿(f) is sooner paid.
 
 ## History
 

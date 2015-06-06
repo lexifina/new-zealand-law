@@ -10,7 +10,7 @@
 
 - **(2)** A credit reporter may only disclose the information contained in a fine status response to the subscriber who requested the information, and only if the disclosure is made not later than 24 hours after receipt, under section 92E, of that response.
 
-- **(3)** A person who contravenes this section or who discloses or uses information in contravention of any regulations made under section 92I is, for the purposes of Part 8 of the Privacy Act 1993, taken to have breached an information privacy principle under section 66(1)(a)(i) of that Act.
+- **(3)** A person who contravenes this section or who discloses or uses information in contravention of any regulations made under section 92I is, for the purposes of Part 8 of the Privacy Act 1993, taken to have breached an information privacy principle under section 66(1)﻿(a)﻿(i) of that Act.
 
 ## History
 

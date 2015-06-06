@@ -22,7 +22,7 @@
 
 - **(4)** If a default is made in the payment of any instalment in respect of a fine that may be paid by instalments, proceedings may be taken as if default had been made in the payment of all instalments that remain unpaid.
 
-- **(5)** Subsection (2)(a) does not apply if the only amount in default is an offender levy.
+- **(5)** Subsection (2)﻿(a) does not apply if the only amount in default is an offender levy.
 
 - **(6)** The powers conferred by this section may not be exercised by a Registrar who is a constable.
 

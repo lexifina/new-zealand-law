@@ -38,12 +38,12 @@
 
   - **(b)** be satisfied that the proposed regulations are consistent with the purpose stated in section 92B(1) and the legislative framework described in section 92B(2).
 
-- **(3)** Subsection (1)(f) does not apply unless the definition of credit information in the credit reporting code of practice includes driver licence numbers and driver licence card numbers.
+- **(3)** Subsection (1)﻿(f) does not apply unless the definition of credit information in the credit reporting code of practice includes driver licence numbers and driver licence card numbers.
 
 - **(4)** This section does not limit section 212.
 
 ## History
 
 - Section 92I: inserted, on 23 July 2011, by section 31 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 92I(1)(n): amended, on 26 March 2015, by section 9(a) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
-- Section 92I(1)(n): amended, on 26 March 2015, by section 9(b) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
+- Section 92I(1)﻿(n): amended, on 26 March 2015, by section 9(a) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
+- Section 92I(1)﻿(n): amended, on 26 March 2015, by section 9(b) of the Summary Proceedings Amendment Act 2015 (2015 No 35).

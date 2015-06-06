@@ -24,11 +24,11 @@
 
   - **(d)** if authorised by regulations made under section 212, by the Registrar or the chief executive conveying, in accordance with those regulations, the contents of the document to the recipient orally (including by telephone).
 
-- **(2)** However, a District Court Judge or Justice or Community Magistrate or the Registrar may, if he or she thinks fit, direct that a document must be served in accordance with subsection (1)(a)(i).
+- **(2)** However, a District Court Judge or Justice or Community Magistrate or the Registrar may, if he or she thinks fit, direct that a document must be served in accordance with subsection (1)﻿(a)﻿(i).
 
 - **(3)** For recipients to whom section 79B applies, subsection (1) is modified to the extent provided by that section.
 
-- **(4)** Despite subsection (1), a written caution under section 93 must be served by an authorised process server in accordance with paragraph (a) of that subsection or, where applicable, section 79B(2)(b) or (4).
+- **(4)** Despite subsection (1), a written caution under section 93 must be served by an authorised process server in accordance with paragraph (a) of that subsection or, where applicable, section 79B(2)﻿(b) or (4).
 
 - **(5)** In this section and in section 79B,—
 

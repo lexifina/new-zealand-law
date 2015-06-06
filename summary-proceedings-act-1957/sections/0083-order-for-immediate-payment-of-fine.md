@@ -26,7 +26,7 @@
 
   - **(b)** issue a deduction notice requiring a bank to deduct the amount due from a sum payable or to become payable to the defendant; or
 
-  - **(c)** refer the matter to a District Court Judge for the Judge to consider whether a warrant of commitment should be issued under subsection (2)(b) (which applies with any necessary modifications).
+  - **(c)** refer the matter to a District Court Judge for the Judge to consider whether a warrant of commitment should be issued under subsection (2)﻿(b) (which applies with any necessary modifications).
 
 - **(2)** Where any order to pay a fine immediately is not complied with, the court may—
 
@@ -36,9 +36,9 @@
 
   - **(c)** direct that the Registrar issue a deduction notice requiring a bank to deduct the amount due from a sum payable or to become payable to the defendant.
 
-- **(2A)** Subsection (2)(a) and (b) do not apply if the only amount payable under the order is an offender levy.
+- **(2A)** Subsection (2)﻿(a) and (b) do not apply if the only amount payable under the order is an offender levy.
 
-- **(3)** Any warrant of commitment directed to be issued under subsection (2)(b) may be issued by any District Court Judge and may be withdrawn at any time by any District Court Judge.
+- **(3)** Any warrant of commitment directed to be issued under subsection (2)﻿(b) may be issued by any District Court Judge and may be withdrawn at any time by any District Court Judge.
 
 - **(3A)** A District Court Judge shall not issue a warrant of commitment under this section unless—
 
@@ -55,11 +55,11 @@
 - Section 83(1A): replaced, on 13 February 2012, by section 15(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 83(1B): inserted, on 13 February 2012, by section 15(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 83(2): amended, on 13 February 2012, by section 15(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 83(2)(a): amended, on 13 February 2012, by section 15(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 83(2)(b): amended, on 1 November 1998, by section 15 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 83(2)(b): amended, on 1 September 1993, by section 13(2) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Section 83(2)(c): inserted, on 1 November 1998, by section 15 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 83(2)﻿(a): amended, on 13 February 2012, by section 15(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 83(2)﻿(b): amended, on 1 November 1998, by section 15 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 83(2)﻿(b): amended, on 1 September 1993, by section 13(2) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 83(2)﻿(c): inserted, on 1 November 1998, by section 15 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 83(2A): inserted, on 13 February 2012, by section 15(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 83(3A): inserted, on 1 September 1993, by section 13(3) of the Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Section 83(3A)(a): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 83(3A)﻿(a): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 83(4): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).

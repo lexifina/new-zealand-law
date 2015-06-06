@@ -26,7 +26,7 @@
 
     - **(ii)** the bailiff contacts the representative but is unable to reach an agreement with the representative as to how the subsequent fine is to be paid.
 
-- **(4)** If subsection (1), (2)(b)(ii), or (3)(b)(ii) applies, the bailiff must, before he or she makes a determination in relation to the arrangement,—
+- **(4)** If subsection (1), (2)﻿(b)﻿(ii), or (3)﻿(b)﻿(ii) applies, the bailiff must, before he or she makes a determination in relation to the arrangement,—
 
   - **(a)** notify the defendant or, as the case requires, the representative—
 
@@ -40,9 +40,9 @@
 
   - **(b)** consider any—
 
-    - **(i)** oral submission made in accordance with paragraph (a)(iii); and
+    - **(i)** oral submission made in accordance with paragraph (a)﻿(iii); and
 
-    - **(ii)** written submissions received within the 10-day period referred to in paragraph (a)(iv).
+    - **(ii)** written submissions received within the 10-day period referred to in paragraph (a)﻿(iv).
 
 - **(5)** Any written submissions that may be made under subsection (4) may be made electronically.
 

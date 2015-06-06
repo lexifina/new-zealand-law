@@ -10,7 +10,7 @@
 
   - **(d)** whether the requirements to pay the amounts referred to in paragraphs (a) and (b) arose before or after the commencement of this section.
 
-- **(2)** For the purpose of subsection (1), it does not matter whether or not the offence referred to in subsection (1)(b) is of the same kind as the offence referred to in subsection (1)(a).
+- **(2)** For the purpose of subsection (1), it does not matter whether or not the offence referred to in subsection (1)﻿(b) is of the same kind as the offence referred to in subsection (1)﻿(a).
 
 - **(3)** Any payments received from the liable person must, in respect of 1 or more amounts of reparation imposed on the same day in respect of different offences committed by the liable person, be applied (in accordance with section 86F if applicable)—
 

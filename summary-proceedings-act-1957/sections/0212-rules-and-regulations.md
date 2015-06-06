@@ -14,9 +14,9 @@
 
   - **(d)**
 
-  - **(daa)** providing for documents to be sent in electronic form under section 24(1)(e) or 79A(1)(c), including (without limitation) provisions for the retention of records that evidence the fact that, and the date and time when, such documents were sent to electronic addresses:
+  - **(daa)** providing for documents to be sent in electronic form under section 24(1)﻿(e) or 79A(1)﻿(c), including (without limitation) provisions for the retention of records that evidence the fact that, and the date and time when, such documents were sent to electronic addresses:
 
-  - **(dab)** specifying, for the purposes of section 79A(1)(d), the kinds of documents that may be served by communicating their contents orally, and prescribing any conditions and restrictions for such communications and the ways in which such communications must be made, including any provisions for the recording of such communications and for the retention, custody, disclosure, use, and destruction of such recordings:
+  - **(dab)** specifying, for the purposes of section 79A(1)﻿(d), the kinds of documents that may be served by communicating their contents orally, and prescribing any conditions and restrictions for such communications and the ways in which such communications must be made, including any provisions for the recording of such communications and for the retention, custody, disclosure, use, and destruction of such recordings:
 
   - **(da)** prescribing requirements or other matters in relation to the provision of particulars of reminder notices in electronic form under section 21, and any matters in relation to the verification or processing of those particulars:
 
@@ -51,17 +51,17 @@
 ## History
 
 - Section 212(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 212(2)(b): amended, on 9 October 2006, by section 30(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 212(2)(c): repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 212(2)(ca): inserted, on 23 July 2011, by section 45(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 212(2)(d): repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 212(2)(daa): inserted, on 23 July 2011, by section 45(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 212(2)(dab): inserted, on 23 July 2011, by section 45(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 212(2)(da): inserted, on 9 October 2006, by section 30(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 212(2)(db): inserted, on 9 October 2006, by section 30(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 212(2)(e): repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 212(2)(ea): inserted, on 23 November 1973, by section 25 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Section 212(2)(eb): repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 212(2)(ec): repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 212(2)(ed): repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 212(2)﻿(b): amended, on 9 October 2006, by section 30(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 212(2)﻿(c): repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 212(2)﻿(ca): inserted, on 23 July 2011, by section 45(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 212(2)﻿(d): repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 212(2)﻿(daa): inserted, on 23 July 2011, by section 45(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 212(2)﻿(dab): inserted, on 23 July 2011, by section 45(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 212(2)﻿(da): inserted, on 9 October 2006, by section 30(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 212(2)﻿(db): inserted, on 9 October 2006, by section 30(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 212(2)﻿(e): repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 212(2)﻿(ea): inserted, on 23 November 1973, by section 25 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 212(2)﻿(eb): repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 212(2)﻿(ec): repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 212(2)﻿(ed): repealed, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 212(3): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

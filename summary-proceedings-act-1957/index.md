@@ -228,10 +228,10 @@
 - [Section 87J: Giving of notices](sections/0087j-giving-of-notices.md) *(repealed)*
 - [Section 88: Actions if fine remains unpaid](sections/0088-actions-if-fine-remains-unpaid.md)
 - [Section 88AA: Form and execution of warrant for arrest](sections/0088aa-form-and-execution-of-warrant-for-arrest.md)
-- [Section 88AB: Provisions for defendant arrested under warrant for arrest issued for purpose of section 88(2)(a)](sections/0088ab-provisions-for-defendant-arrested-under-warrant-for-arrest-issued-for.md)
+- [Section 88AB: Provisions for defendant arrested under warrant for arrest issued for purpose of section 88(2)﻿(a)](sections/0088ab-provisions-for-defendant-arrested-under-warrant-for-arrest-issued-for.md)
 - [Section 88AC: Provisions for defendant arrested under warrant for arrest issued for purpose of section 88(3)](sections/0088ac-provisions-for-defendant-arrested-under-warrant-for-arrest-issued-for.md)
 - [Section 88AD: Powers of Registrar in relation to defendant brought before Registrar](sections/0088ad-powers-of-registrar-in-relation-to-defendant-brought-before-registrar.md)
-- [Section 88AE: Powers of District Court Judge or Community Magistrate after considering report of Registrar under section 88(2)(b) or 88AD(2)(c)](sections/0088ae-powers-of-district-court-judge-or-community-magistrate-after-consideri.md)
+- [Section 88AE: Powers of District Court Judge or Community Magistrate after considering report of Registrar under section 88(2)﻿(b) or 88AD(2)﻿(c)](sections/0088ae-powers-of-district-court-judge-or-community-magistrate-after-consideri.md)
 - [Section 88AF: Further provisions relating to powers of District Court Judge or Community Magistrate in section 88AE](sections/0088af-further-provisions-relating-to-powers-of-district-court-judge-or-commu.md)
 - [Section 88AG: Power of District Court Judge or Community Magistrate to order return of defendant](sections/0088ag-power-of-district-court-judge-or-community-magistrate-to-order-return.md)
 - [Section 88A: Civil enforcement of fines](sections/0088a-civil-enforcement-of-fines.md)

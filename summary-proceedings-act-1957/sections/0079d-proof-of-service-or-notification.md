@@ -8,7 +8,7 @@
 
   - **(c)** in any manner prescribed by regulations.
 
-- **(2)** An endorsement under subsection (1)(b) must be signed by the person who served the document or who made the notification.
+- **(2)** An endorsement under subsection (1)﻿(b) must be signed by the person who served the document or who made the notification.
 
 - **(3)** Every person who wilfully endorses any false statement of the fact, date, time, or mode of service on a copy of any document or on a computer printout commits an offence, and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $2,000 or to both.
 

@@ -18,7 +18,7 @@
 
   - **(a)** the Judge must cancel the written caution served on the applicant:
 
-  - **(b)** if the ground for cancelling the applicant's written caution is that stated in subsection (1)(a) or (d), the Judge must also cancel the written caution served on any other person under the same order that required service of the written caution on the applicant:
+  - **(b)** if the ground for cancelling the applicant's written caution is that stated in subsection (1)﻿(a) or (d), the Judge must also cancel the written caution served on any other person under the same order that required service of the written caution on the applicant:
 
   - **(c)** the Registrar must notify every person (including the applicant) whose written caution is cancelled of that outcome:
 

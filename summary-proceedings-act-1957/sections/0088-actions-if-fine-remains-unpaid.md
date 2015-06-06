@@ -20,7 +20,7 @@
 
 - **(3)** If the Registrar refers a matter to a District Court Judge or Community Magistrate, the Registrar may order that the defendant be brought before the Judge or Community Magistrate.
 
-- **(4)** For the purposes of subsection (2)(a) or (3), the Registrar may, if necessary, issue a warrant for the arrest of the defendant.
+- **(4)** For the purposes of subsection (2)﻿(a) or (3), the Registrar may, if necessary, issue a warrant for the arrest of the defendant.
 
 - **(5)** Despite subsection (1), this section does not apply if the only amount that remains unpaid is an offender levy.
 

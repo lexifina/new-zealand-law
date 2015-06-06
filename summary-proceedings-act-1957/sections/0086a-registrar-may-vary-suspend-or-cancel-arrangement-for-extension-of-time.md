@@ -36,7 +36,7 @@
 
   - **(b)** the defendant defaults in the payment of the subsequent fine.
 
-- **(5)** If subsection (1)(a) or (b), (2)(b)(ii), or (3)(b)(ii) applies, the Registrar must, before he or she makes a determination in relation to the arrangement,—
+- **(5)** If subsection (1)﻿(a) or (b), (2)﻿(b)﻿(ii), or (3)﻿(b)﻿(ii) applies, the Registrar must, before he or she makes a determination in relation to the arrangement,—
 
   - **(a)** notify the defendant or, as the case requires, the defendant's representative—
 
@@ -50,9 +50,9 @@
 
   - **(b)** consider any—
 
-    - **(i)** oral submission made in accordance with paragraph (a)(iii); and
+    - **(i)** oral submission made in accordance with paragraph (a)﻿(iii); and
 
-    - **(ii)** written submissions received within the 10-day period referred to in paragraph (a)(iv).
+    - **(ii)** written submissions received within the 10-day period referred to in paragraph (a)﻿(iv).
 
 - **(6)** Any written submissions that may be made under subsection (5) may be made electronically.
 
@@ -60,15 +60,15 @@
 
 - **(8)** A determination under this section takes effect on the following dates:
 
-  - **(a)** where subsection (1)(a) or (b), (2)(b)(ii), or (3)(b)(ii) applies,—
+  - **(a)** where subsection (1)﻿(a) or (b), (2)﻿(b)﻿(ii), or (3)﻿(b)﻿(ii) applies,—
 
-    - **(i)** if the Registrar receives neither a request to make an oral submission nor a written submission within the 10-day period referred to in subsection (5)(a)(iii) or (iv), on the date on which that period expires; or
+    - **(i)** if the Registrar receives neither a request to make an oral submission nor a written submission within the 10-day period referred to in subsection (5)﻿(a)﻿(iii) or (iv), on the date on which that period expires; or
 
-    - **(ii)** if after hearing an oral submission in accordance with subsection (5)(a)(iii), or considering a written submission received within the 10-day period referred to in subsection (5)(a)(iv), the Registrar decides to proceed with the proposed determination, on a specified date that the Registrar notifies to the defendant or, as the case requires, the defendant's representative:
+    - **(ii)** if after hearing an oral submission in accordance with subsection (5)﻿(a)﻿(iii), or considering a written submission received within the 10-day period referred to in subsection (5)﻿(a)﻿(iv), the Registrar decides to proceed with the proposed determination, on a specified date that the Registrar notifies to the defendant or, as the case requires, the defendant's representative:
 
-  - **(b)** where subsection (2)(a) or (3)(a) applies, on the date that the Registrar obtains the agreement of the defendant or, as the case requires, the defendant's representative under either of those subsections:
+  - **(b)** where subsection (2)﻿(a) or (3)﻿(a) applies, on the date that the Registrar obtains the agreement of the defendant or, as the case requires, the defendant's representative under either of those subsections:
 
-  - **(c)** where subsection (1)(c) or (d), (2)(b)(i), (3)(b)(i), or (4) applies, on a date specified by the Registrar.
+  - **(c)** where subsection (1)﻿(c) or (d), (2)﻿(b)﻿(i), (3)﻿(b)﻿(i), or (4) applies, on a date specified by the Registrar.
 
 - **(9)** In this section and sections 86C, 86D, 87, and 87AA, **arrangement extending the time to pay a fine** means an arrangement that—
 

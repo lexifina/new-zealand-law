@@ -4,7 +4,7 @@
 
   - **(a)** the Registrar is—
 
-    - **(i)** considering whether to make an attachment order under section 87(2)(b) in respect of salary or wages payable or to become payable to a defendant; or
+    - **(i)** considering whether to make an attachment order under section 87(2)﻿(b) in respect of salary or wages payable or to become payable to a defendant; or
 
     - **(ia)** considering whether an arrangement extending the time to pay a fine or an attachment order is to be varied, suspended, or cancelled under section 86A or 86D; or
 
@@ -52,24 +52,24 @@
 
 - **(3A)** If the defendant has died and the chief executive is aware of that fact, the chief executive must advise the Registrar accordingly on receipt of a requirement under subsection (1).
 
-- **(4)** This section does not apply if the Registrar is directed under section 88AE(1)(a) to issue a warrant to seize property or to make an attachment order or to issue a deduction notice.
+- **(4)** This section does not apply if the Registrar is directed under section 88AE(1)﻿(a) to issue a warrant to seize property or to make an attachment order or to issue a deduction notice.
 
 ## History
 
 - Section 87AA: inserted, on 1 November 1998, by section 21 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 87AA(1): amended, on 13 February 2012, by section 20(4) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87AA(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 87AA(1)(a)(i): amended, on 13 February 2012, by section 20(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 87AA(1)(a)(ia): replaced, on 13 February 2012, by section 20(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 87AA(1)(a)(ii): amended, on 13 February 2012, by section 20(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 87AA(2)(e): inserted, on 9 October 2006, by section 13(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 87AA(2)(e): amended, on 13 February 2012, by section 20(5) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 87AA(2)(f): inserted, on 9 October 2006, by section 13(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 87AA(2)(g): inserted, on 9 October 2006, by section 13(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 87AA(2)(g): amended, on 13 February 2012, by section 20(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 87AA(3): amended, on 13 February 2012, by section 20(7)(a) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(1)﻿(a)﻿(i): amended, on 13 February 2012, by section 20(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(1)﻿(a)﻿(ia): replaced, on 13 February 2012, by section 20(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(1)﻿(a)﻿(ii): amended, on 13 February 2012, by section 20(3) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(2)﻿(e): inserted, on 9 October 2006, by section 13(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87AA(2)﻿(e): amended, on 13 February 2012, by section 20(5) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(2)﻿(f): inserted, on 9 October 2006, by section 13(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87AA(2)﻿(g): inserted, on 9 October 2006, by section 13(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87AA(2)﻿(g): amended, on 13 February 2012, by section 20(6) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(3): amended, on 13 February 2012, by section 20(7)﻿(a) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87AA(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 87AA(3)(b): amended, on 13 February 2012, by section 20(7)(b) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87AA(3)﻿(b): amended, on 13 February 2012, by section 20(7)﻿(b) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87AA(3AA): inserted, on 13 February 2012, by section 20(8) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87AA(3A): inserted, on 9 October 2006, by section 13(3) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 87AA(3A): amended, on 13 February 2012, by section 20(9) of the Summary Proceedings Amendment Act 2011 (2011 No 32).

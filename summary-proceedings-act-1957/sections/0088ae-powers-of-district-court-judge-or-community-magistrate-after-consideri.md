@@ -1,6 +1,6 @@
-# Section 88AE: Powers of District Court Judge or Community Magistrate after considering report of Registrar under section 88(2)(b) or 88AD(2)(c)
+# Section 88AE: Powers of District Court Judge or Community Magistrate after considering report of Registrar under section 88(2)﻿(b) or 88AD(2)﻿(c)
 
-- **(1)** After considering the report of the Registrar prepared under section 88(2)(b) or 88AD(2)(c) and the defendant's financial position (whether determined from a declaration of financial capacity prepared by the defendant or from other sources), a District Court Judge or Community Magistrate may—
+- **(1)** After considering the report of the Registrar prepared under section 88(2)﻿(b) or 88AD(2)﻿(c) and the defendant's financial position (whether determined from a declaration of financial capacity prepared by the defendant or from other sources), a District Court Judge or Community Magistrate may—
 
   - **(a)** refer the matter to the Registrar with a direction that 1 or more of the enforcement actions referred to in section 87(2), as specified in the direction, be invoked; or
 
@@ -24,9 +24,9 @@
 
 - **(2)** A Community Magistrate may not—
 
-  - **(a)** direct the issue of a warrant of commitment under subsection (1)(b):
+  - **(a)** direct the issue of a warrant of commitment under subsection (1)﻿(b):
 
-  - **(b)** sentence a defendant to a sentence of home detention under subsection (1)(c).
+  - **(b)** sentence a defendant to a sentence of home detention under subsection (1)﻿(c).
 
 - **(3)** If a Community Magistrate considers that the issue of a warrant of commitment or a sentence of home detention is appropriate in any case, the Community Magistrate must refer the matter to a District Court Judge (in which case sections 167 to 170 of the Criminal Procedure Act 2011, to the extent that they are applicable and with the necessary modifications, apply).
 

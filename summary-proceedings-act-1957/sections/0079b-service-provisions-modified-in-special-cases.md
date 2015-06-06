@@ -4,7 +4,7 @@
 
 - **(2)** If the recipient is a body corporate or a Crown organisation, a document may be served—
 
-  - **(a)** if it may be sent under section 79A(1)(b) or (c) by being sent, in accordance with either of those paragraphs, to the body corporate or Crown organisation for the attention of an officer or employee of that body or organisation:
+  - **(a)** if it may be sent under section 79A(1)﻿(b) or (c) by being sent, in accordance with either of those paragraphs, to the body corporate or Crown organisation for the attention of an officer or employee of that body or organisation:
 
   - **(b)** by an authorised process server delivering the document to an officer or employee of the body corporate or Crown organisation at its head office, principal place of business, or registered office, or bringing it to the officer's notice or the employee's notice if that person refuses to accept it.
 

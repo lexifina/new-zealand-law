@@ -16,9 +16,9 @@
 
   - **(a)** is entitled to—
 
-    - **(i)** the return of the property if the property has been retained in accordance with subsection (1)(b)(i); or
+    - **(i)** the return of the property if the property has been retained in accordance with subsection (1)﻿(b)﻿(i); or
 
-    - **(ii)** the proceeds of any sale if the proceeds have been retained in accordance with subsection (1)(b)(ii); and
+    - **(ii)** the proceeds of any sale if the proceeds have been retained in accordance with subsection (1)﻿(b)﻿(ii); and
 
   - **(b)** is not liable for any fees and costs payable under an enactment in respect of the property.
 

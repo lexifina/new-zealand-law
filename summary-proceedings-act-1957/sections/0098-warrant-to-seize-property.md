@@ -1,12 +1,12 @@
 # Section 98: Warrant to seize property
 
-- **(1)** If any warrant to seize property is issued under section 83(2)(a), 87(2)(a), or 88AE(1)(a), the warrant applies so as to authorise the seizure of—
+- **(1)** If any warrant to seize property is issued under section 83(2)﻿(a), 87(2)﻿(a), or 88AE(1)﻿(a), the warrant applies so as to authorise the seizure of—
 
   - **(a)** any property that is apparently the property of the defendant:
 
   - **(b)** any motor vehicle that is apparently the property of the substitute if the warrant is issued for a traffic fine and there is a substitute for the defendant.
 
-- **(2)** Every warrant to seize property of the kind described in subsection (1)(a) or (b), or both, must—
+- **(2)** Every warrant to seize property of the kind described in subsection (1)﻿(a) or (b), or both, must—
 
   - **(a)** be in a form approved under section 209A; and
 

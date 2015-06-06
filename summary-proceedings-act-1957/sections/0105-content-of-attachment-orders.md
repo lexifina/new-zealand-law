@@ -38,7 +38,7 @@
 
   - **(a)** 60% of net earnings for the earnings period; and
 
-  - **(b)** the amount or percentage stated under subsection (1)(c).
+  - **(b)** the amount or percentage stated under subsection (1)﻿(c).
 
 ## History
 

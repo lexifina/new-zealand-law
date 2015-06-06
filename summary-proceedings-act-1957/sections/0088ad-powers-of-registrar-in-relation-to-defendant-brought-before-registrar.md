@@ -1,6 +1,6 @@
 # Section 88AD: Powers of Registrar in relation to defendant brought before Registrar
 
-- **(1)** If a defendant is brought before a Registrar under section 88(2)(a), the Registrar may examine the defendant as to the defendant's financial position.
+- **(1)** If a defendant is brought before a Registrar under section 88(2)﻿(a), the Registrar may examine the defendant as to the defendant's financial position.
 
 - **(2)** The Registrar may also—
 

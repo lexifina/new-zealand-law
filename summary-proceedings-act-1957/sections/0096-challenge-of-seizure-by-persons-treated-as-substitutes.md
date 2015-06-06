@@ -20,7 +20,7 @@
 
 - **(4)** The Judge may order the return of the motor vehicle if satisfied that—
 
-  - **(a)** a ground stated in subsection (1)(a) or (d) applies; or
+  - **(a)** a ground stated in subsection (1)﻿(a) or (d) applies; or
 
   - **(b)** another ground stated in subsection (1) applies to the applicant and to every other person who is treated as a substitute for the defendant; or
 

@@ -52,13 +52,13 @@
 
 - **(3C)** If the informant has entered into an arrangement under subsection (3A), and default is made in the payment of any instalment, the informant may,—
 
-  - **(a)** despite subsection (3B)(a), enter into another arrangement under subsection (3A) allowing the infringement fee to be paid to the informant by instalments; or
+  - **(a)** despite subsection (3B)﻿(a), enter into another arrangement under subsection (3A) allowing the infringement fee to be paid to the informant by instalments; or
 
   - **(b)** serve on the defendant or 1 of the defendants served with the infringement notice, or a copy of the infringement notice, a reminder notice in the prescribed form containing the same or substantially the same particulars as the infringement notice.
 
 - **(3D)** The informant may provide particulars of the reminder notice in accordance with subsections (4) and (4A) if—
 
-  - **(a)** a reminder notice has been served under subsection (3C)(b); and
+  - **(a)** a reminder notice has been served under subsection (3C)﻿(b); and
 
   - **(b)** on the expiration of 28 days from the date of service of that notice, the infringement fee for the infringement offence has not been paid to the informant at the address specified in the notice.
 
@@ -76,9 +76,9 @@
 
   - **(b)** once provided, must, for the purposes of any enactment or rule of law, be treated as information held in a court in relation to its judicial functions.
 
-- **(4B)** Particulars of a reminder notice provided under subsection (3) or subsection (3D), and in accordance with subsection (4A), must be verified by the Ministry of Justice to ensure they contain the particulars described in subsection (4)(a) and (b), in accordance with a procedure approved by the chief executive of the Ministry of Justice.
+- **(4B)** Particulars of a reminder notice provided under subsection (3) or subsection (3D), and in accordance with subsection (4A), must be verified by the Ministry of Justice to ensure they contain the particulars described in subsection (4)﻿(a) and (b), in accordance with a procedure approved by the chief executive of the Ministry of Justice.
 
-- **(4C)** When particulars of a reminder notice provided under subsection (3) or subsection (3D) are verified under subsection (4B) as containing the particulars described in subsection (4)(a) and (b), the reminder notice is deemed to have been filed in the court appointed for the exercise of the criminal jurisdiction which is the nearest by the most practicable route to the place where the offence was alleged to have been committed.
+- **(4C)** When particulars of a reminder notice provided under subsection (3) or subsection (3D) are verified under subsection (4B) as containing the particulars described in subsection (4)﻿(a) and (b), the reminder notice is deemed to have been filed in the court appointed for the exercise of the criminal jurisdiction which is the nearest by the most practicable route to the place where the offence was alleged to have been committed.
 
 - **(5)** If,—
 
@@ -98,7 +98,7 @@
 
 - **(5AB)** An order under subsection (5) or subsection (5A) is deemed to have been made on the date that the relevant reminder notice is deemed to have been filed under subsection (4C).
 
-- **(5B)** If the informant has entered into an arrangement under subsection (3A) or subsection (3C)(a), no defendant may give notice requesting a hearing in respect of the infringement offence to which the arrangement applies.
+- **(5B)** If the informant has entered into an arrangement under subsection (3A) or subsection (3C)﻿(a), no defendant may give notice requesting a hearing in respect of the infringement offence to which the arrangement applies.
 
 - **(6)** A notice requesting a hearing in respect of an infringement offence must—
 
@@ -138,7 +138,7 @@
 
   - **(b)** it shall not be a defence that the infringement fee for the offence has been paid otherwise than as referred to in paragraph (a).
 
-- **(11)** Where an infringement fee is paid to the informant at the address specified in the infringement notice but not within the time referred to in subsection (10)(a), the amount paid may be held and applied towards any fine or costs that the defendant may become liable to pay in respect of the offence.
+- **(11)** Where an infringement fee is paid to the informant at the address specified in the infringement notice but not within the time referred to in subsection (10)﻿(a), the amount paid may be held and applied towards any fine or costs that the defendant may become liable to pay in respect of the offence.
 
 - **(12)** In any proceedings for an infringement offence for which an infringement notice has been issued it shall be presumed, unless the contrary is proved, that—
 
@@ -148,14 +148,14 @@
 
   - **(c)** the infringement fee for the offence has not been paid as required under this section.
 
-- **(13)** If the informant has entered into an arrangement under subsection (3A) or subsection (3C)(a), and default is made in the payment of any instalment, proceedings may be taken as if default had been made in the payment of all instalments then remaining unpaid.
+- **(13)** If the informant has entered into an arrangement under subsection (3A) or subsection (3C)﻿(a), and default is made in the payment of any instalment, proceedings may be taken as if default had been made in the payment of all instalments then remaining unpaid.
 
 ## History
 
 - Section 21: replaced, on 1 November 1987, by section 5 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 21 heading: amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 21(1)(a): replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 21(1)(b): amended, on 1 March 2007, by section 6(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(1)﻿(a): replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 21(1)﻿(b): amended, on 1 March 2007, by section 6(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(2): amended, on 9 October 2006, by section 5(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(2AA): inserted, on 9 October 2006, by section 5(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(2A): inserted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
@@ -163,11 +163,11 @@
 - Section 21(3): replaced, on 1 March 2007, by section 6(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(3A): inserted, on 1 November 1998, by section 3(1) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 21(3A): amended, on 1 August 2012, by section 5(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 21(3A)(a): amended, on 1 March 2007, by section 6(3) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 21(3A)(b): amended, on 1 August 2012, by section 5(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 21(3A)﻿(a): amended, on 1 March 2007, by section 6(3) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(3A)﻿(b): amended, on 1 August 2012, by section 5(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 21(3B): inserted, on 1 November 1998, by section 3(1) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 21(3C): inserted, on 1 November 1998, by section 3(1) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 21(3C)(a): amended, on 1 August 2012, by section 5(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 21(3C)﻿(a): amended, on 1 August 2012, by section 5(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 21(3D): replaced, on 1 March 2007, by section 6(4) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(4): replaced, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(4A): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -179,5 +179,5 @@
 - Section 21(5A): amended, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 21(5AB): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 21(5B): inserted, on 1 November 1998, by section 3(2) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 21(8)(d): replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 21(8)﻿(d): replaced, on 1 July 2013, by section 7(2) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 21(13): inserted, on 1 November 1998, by section 3(3) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).

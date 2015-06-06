@@ -1,6 +1,6 @@
 # Section 100N: Application of proceeds of sale by secured party
 
-- **(1)** A person to whom property is released under section 100L(1)(a) must, on selling the property,—
+- **(1)** A person to whom property is released under section 100L(1)﻿(a) must, on selling the property,—
 
   - **(a)** account to the Registrar for the proceeds of the sale:
 
@@ -10,7 +10,7 @@
 
     - **(ii)** the amount of the costs and expenses of, and incidental to, the sale.
 
-- **(2)** The Registrar must then apply the balance remaining in accordance with section 100R(1)(c) to (j) and (2), with all necessary modifications.
+- **(2)** The Registrar must then apply the balance remaining in accordance with section 100R(1)﻿(c) to (j) and (2), with all necessary modifications.
 
 ## History
 

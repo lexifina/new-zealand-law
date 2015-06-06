@@ -1,6 +1,6 @@
 # Section 103: Effect of attachment order
 
-- **(1)** An attachment order under section 87(2)(b) or section 88AE(1)(a) shall be in a form approved under section 209A and shall be dealt with and have effect as provided in sections 104 to 106B.
+- **(1)** An attachment order under section 87(2)﻿(b) or section 88AE(1)﻿(a) shall be in a form approved under section 209A and shall be dealt with and have effect as provided in sections 104 to 106B.
 
 - **(2)**
 

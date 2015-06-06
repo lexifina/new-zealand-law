@@ -14,7 +14,7 @@
 
   - **(e)** inform the defendant that a Registrar or bailiff may enter into an arrangement with the defendant for an extension of time to pay, whether by instalments or otherwise:
 
-  - **(f)** inform the defendant that if the fine is not paid within 28 days after the day on which it was imposed, and no order has been made under section 81(1)(a) and no arrangement has been entered into under section 86 or 86C, the following kinds of enforcement may be taken (which must be explained in general terms):
+  - **(f)** inform the defendant that if the fine is not paid within 28 days after the day on which it was imposed, and no order has been made under section 81(1)﻿(a) and no arrangement has been entered into under section 86 or 86C, the following kinds of enforcement may be taken (which must be explained in general terms):
 
     - **(i)** a warrant to seize property:
 
@@ -36,7 +36,7 @@
 
   - **(a)** a fine is paid in full; or
 
-  - **(b)** an order is made under section 81(1)(a) or 83(1); or
+  - **(b)** an order is made under section 81(1)﻿(a) or 83(1); or
 
   - **(c)** an arrangement is entered into under section 86 or 86C.
 

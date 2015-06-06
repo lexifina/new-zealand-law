@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 70: repealed, on 1 January 1962, by section 4(1)(d) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 70: repealed, on 1 January 1962, by section 4(1)﻿(d) of the Summary Proceedings Amendment Act 1961 (1961 No 44).

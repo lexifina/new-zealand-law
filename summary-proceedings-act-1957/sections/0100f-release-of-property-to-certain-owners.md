@@ -24,7 +24,7 @@
 
     - **(ii)** any impoundment costs have been paid into court within 7 days after the close of that period or within any longer period specified by the Registrar in writing; and
 
-  - **(b)** may be sold under section 100P if those costs are not paid in accordance with paragraph (a)(ii).
+  - **(b)** may be sold under section 100P if those costs are not paid in accordance with paragraph (a)﻿(ii).
 
 ## History
 

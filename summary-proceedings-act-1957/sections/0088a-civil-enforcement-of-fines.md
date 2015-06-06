@@ -1,6 +1,6 @@
 # Section 88A: Civil enforcement of fines
 
-- **(1)** If, under section 88AE(1)(g), a District Court Judge gives a direction in relation to 1 or more fines, the District Court is deemed to have made, in its civil jurisdiction, an order that the defendant pay the Registrar the total amount of that fine or those fines.
+- **(1)** If, under section 88AE(1)﻿(g), a District Court Judge gives a direction in relation to 1 or more fines, the District Court is deemed to have made, in its civil jurisdiction, an order that the defendant pay the Registrar the total amount of that fine or those fines.
 
 - **(2)** The order deemed to have been made under subsection (1) may be enforced as if that order were a final order for the payment of money and as if the Registrar were the relevant judgment creditor.
 

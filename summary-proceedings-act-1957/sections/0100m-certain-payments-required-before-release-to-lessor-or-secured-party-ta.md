@@ -1,6 +1,6 @@
 # Section 100M: Certain payments required before release to lessor or secured party takes effect
 
-- **(1)** An order for the release of property under section 100H(3) or 100L(1)(a) does not take effect unless the following costs have been paid into court:
+- **(1)** An order for the release of property under section 100H(3) or 100L(1)﻿(a) does not take effect unless the following costs have been paid into court:
 
   - **(a)** if the property is a motor vehicle that has been impounded under section 96 or 96A of the Land Transport Act 1998, any impoundment costs:
 

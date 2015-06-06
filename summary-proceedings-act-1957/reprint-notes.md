@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Summary Proceedings Amendment Act 2015
 
+Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): section 82
+
 Fair Trading Amendment Act 2013 (2013 No 143): section 30
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
@@ -85,7 +87,7 @@ Electoral Amendment Act 2009 (2009 No 1): section 16
 
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): section 56
 
-Policing Act 2008 (2008 No 72): sections 116(a)(ii), (vii), (d), 130(1)
+Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), (vii), (d), 130(1)
 
 Real Estate Agents Act 2008 (2008 No 66): section 173
 
@@ -331,7 +333,7 @@ Summary Proceedings Amendment Act 1982 (1982 No 47)
 
 Summary Offences Act 1981 (1981 No 113): section 48(2)
 
-Credit Contracts Act 1981 (1981 No 27): section 48(1)(i)
+Credit Contracts Act 1981 (1981 No 27): section 48(1)﻿(i)
 
 Transport Amendment Act 1980 (1980 No 96): sections 15–18
 

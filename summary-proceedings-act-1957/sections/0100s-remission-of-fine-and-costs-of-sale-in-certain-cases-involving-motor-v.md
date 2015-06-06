@@ -4,7 +4,7 @@
 
 - **(2)** The Registrar must—
 
-  - **(a)** remit the impoundment costs and the costs of the sale of the motor vehicle (as those costs are described in section 100R(1)(a) and (b)); and
+  - **(a)** remit the impoundment costs and the costs of the sale of the motor vehicle (as those costs are described in section 100R(1)﻿(a) and (b)); and
 
   - **(b)** remit—
 
@@ -19,7 +19,7 @@
 > This leaves a balance of $50 to be deducted from the fine.
 > However, the Registrar must remit a further $50 of the fine in order to comply with the requirement for $100 to be deducted from the fine.
 
-- **(3)** The reference to **fine** in subsection (2)(b) excludes—
+- **(3)** The reference to **fine** in subsection (2)﻿(b) excludes—
 
   - **(a)** any reparation that the defendant is liable to pay, other than court costs and other costs that have been added to that reparation; and
 
