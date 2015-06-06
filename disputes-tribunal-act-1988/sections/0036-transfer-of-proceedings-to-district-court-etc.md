@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 36(3)(a): repealed, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
-- Section 36(3)(b): amended, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
+- Section 36(3)﻿(a): repealed, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
+- Section 36(3)﻿(b): amended, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 36(4): substituted, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).

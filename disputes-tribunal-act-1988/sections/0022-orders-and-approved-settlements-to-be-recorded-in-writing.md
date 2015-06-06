@@ -4,9 +4,9 @@
 
   - **(a)** every agreed settlement approved by it under section 18(3):
 
-  - **(b)** every order made by it under section 18(8) or section 34(1) or section 46(2) or section 47(3)(b):
+  - **(b)** every order made by it under section 18(8) or section 34(1) or section 46(2) or section 47(3)﻿(b):
 
-  - **(c)** every variation of a term of an agreed settlement under section 47(3)(a).
+  - **(c)** every variation of a term of an agreed settlement under section 47(3)﻿(a).
 
 - **(2)** The Tribunal shall, at the conclusion of the hearing, provide every party to the proceedings who is present at the hearing with a copy of every record made under subsection (1) in those proceedings.
 

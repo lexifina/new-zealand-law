@@ -6,7 +6,7 @@
 
   - **(b)** appoint an assessment panel for the purpose of assessing the candidates for appointment or reappointment as Referees.
 
-- **(2)** Every assessment panel appointed under subsection (1)(b) shall consist of—
+- **(2)** Every assessment panel appointed under subsection (1)﻿(b) shall consist of—
 
   - **(a)** a Registrar of a District Court; and
 
@@ -14,7 +14,7 @@
 
   - **(c)** not more than 2 other persons, who shall be appointed to the panel by the chief executive of the responsible department by reason of their expertise, training, and experience.
 
-- **(3)** Every assessment panel appointed under subsection (1)(b) shall, in accordance with the criteria and procedures prescribed in rules made under this Act, assess the candidates for the appointment or reappointment in respect of which that panel was appointed, and shall—
+- **(3)** Every assessment panel appointed under subsection (1)﻿(b) shall, in accordance with the criteria and procedures prescribed in rules made under this Act, assess the candidates for the appointment or reappointment in respect of which that panel was appointed, and shall—
 
   - **(a)** advise the Minister of the name of the person that it recommends for appointment or reappointment as a Referee; or
 
@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 8(1): amended, on 1 July 1995, pursuant to section 3(1)(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 8(1)(a): amended, on 1 July 1995, pursuant to section 3(1)(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 8(2)(c): amended, on 1 July 1995, pursuant to section 3(1)(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 8(1): amended, on 1 July 1995, pursuant to section 3(1)﻿(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 8(1)﻿(a): amended, on 1 July 1995, pursuant to section 3(1)﻿(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 8(2)﻿(c): amended, on 1 July 1995, pursuant to section 3(1)﻿(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).

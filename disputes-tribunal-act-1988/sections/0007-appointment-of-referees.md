@@ -30,4 +30,4 @@
 
 - Section 7(3): amended, on 5 December 2013, by section 4 of the Disputes Tribunals Amendment Act 2013 (2013 No 113).
 - Section 7(4): amended, on 3 July 1998, by section 4 of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
-- Section 7(6)(b): amended, on 1 July 1995, pursuant to section 3(1)(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 7(6)﻿(b): amended, on 1 July 1995, pursuant to section 3(1)﻿(b) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): section 82
+
 Disputes Tribunals Amendment Act 2013
 
 Patents Act 2013 (2013 No 68): section 249
@@ -57,7 +59,7 @@ Credit Contracts Amendment Act 1999 (1999 No 2): section 3
 
 Disputes Tribunals Amendment Act 1998
 
-Department of Justice (Restructuring) Act 1995 (1995 No 39): sections 3(1)(b), 10(1)
+Department of Justice (Restructuring) Act 1995 (1995 No 39): sections 3(1)﻿(b), 10(1)
 
 Disputes Tribunals Amendment Act 1995 (1995 No 8)
 

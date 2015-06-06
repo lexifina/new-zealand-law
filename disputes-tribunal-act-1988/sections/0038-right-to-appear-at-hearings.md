@@ -24,7 +24,7 @@
 
 - **(7)** A Tribunal shall not—
 
-  - **(a)** appoint under section 27(2)(a); or
+  - **(a)** appoint under section 27(2)﻿(a); or
 
   - **(b)** approve as a representative under subsection (2) or subsection (3); or
 
@@ -36,4 +36,4 @@
 
   - **(e)** the party seeking to be represented is a company and the person proposed for approval under subsection (3) is the majority shareholder of the company.
 
-- **(8)** Where a Tribunal appoints any person under section 27(2)(a) or approves any person under subsection (2) or subsection (3) or subsection (5) of this section, the Tribunal may impose in respect of any such appointment or approval such conditions as it considers necessary to ensure that any other party to the proceedings is not substantially disadvantaged by that appointment or approval.
+- **(8)** Where a Tribunal appoints any person under section 27(2)﻿(a) or approves any person under subsection (2) or subsection (3) or subsection (5) of this section, the Tribunal may impose in respect of any such appointment or approval such conditions as it considers necessary to ensure that any other party to the proceedings is not substantially disadvantaged by that appointment or approval.

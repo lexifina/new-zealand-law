@@ -20,8 +20,6 @@ Consumer Guarantees Act 1993
 
 Credit Contracts and Consumer Finance Act 2003
 
-Credit (Repossession) Act 1997
-
 Fair Trading Act 1986
 
 Fencing Act 1978
@@ -31,6 +29,8 @@ Friendly Societies and Credit Unions Act 1982
 Minors' Contracts Act 1969
 
 Motor Vehicle Securities Act 1989
+
+> Schedule 1 Part 2: amended, on 6 June 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 
 > Schedule 1 Part 2: amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 

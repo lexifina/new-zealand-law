@@ -4,7 +4,7 @@
 
   - **(a)** the Tribunal may order a party to the proceedings to pay money to any other party:
 
-  - **(b)** the Tribunal may make an order declaring that a person is not liable to another in respect of a claim or demand described in section 10(1)(b):
+  - **(b)** the Tribunal may make an order declaring that a person is not liable to another in respect of a claim or demand described in section 10(1)﻿(b):
 
   - **(c)** the Tribunal may order a party to deliver specific property to another party to the proceedings:
 
@@ -16,7 +16,7 @@
 
   - **(g)** the Tribunal may make an order dismissing the claim.
 
-- **(1A)** The Tribunal may record in an order made under subsection (1)(a) (a **money order**) that the parties have agreed to enforce the payment of the amount specified in that order by way of an attachment order made under the District Courts Act 1947 if—
+- **(1A)** The Tribunal may record in an order made under subsection (1)﻿(a) (a **money order**) that the parties have agreed to enforce the payment of the amount specified in that order by way of an attachment order made under the District Courts Act 1947 if—
 
   - **(a)** the money order was made at a hearing at which both parties were present; and
 
@@ -38,7 +38,7 @@
 
   - **(f)** that the attachment order is to remain in force until the amount specified in the money order has been paid in full or, if the attachment order is to remain in force for a fixed period, that period.
 
-- **(1C)** Nothing in subsection (1B)(d) allows the parties to agree on a net amount to be paid for an earnings period that would otherwise derogate from section 84I(3) of the District Courts Act 1947.
+- **(1C)** Nothing in subsection (1B)﻿(d) allows the parties to agree on a net amount to be paid for an earnings period that would otherwise derogate from section 84I(3) of the District Courts Act 1947.
 
 - **(1D)** If subsection (1B) is complied with, the money order may be filed in any District Court and, if so filed, sections 79(5C) and 84F to 84N of the District Courts Act 1947 apply to the extent they are applicable and subject to any necessary modifications.
 
@@ -46,17 +46,17 @@
 
 - **(2)** Any order made by a Tribunal may be unconditional, or subject to such conditions (whether as to the time for, or mode of, compliance, or otherwise) as the Tribunal thinks fit to impose.
 
-- **(3)** Where a Tribunal makes a work order against a party, it shall, where the order is made under section 18(8) or section 46(2), at the same time make an order under subsection (1)(a) of this section to be complied with as an alternative to compliance with the work order.
+- **(3)** Where a Tribunal makes a work order against a party, it shall, where the order is made under section 18(8) or section 46(2), at the same time make an order under subsection (1)﻿(a) of this section to be complied with as an alternative to compliance with the work order.
 
 - **(4)** Subject to section 20, a Tribunal shall not make an order under this Act that exceeds any of the monetary restrictions specified in subsection (5), and any order that exceeds any such restriction shall be entirely of no effect.
 
 - **(5)** Subject to subsection (7), the monetary restrictions that apply for the purposes of subsection (4) are as follows:
 
-  - **(a)** an order under subsection (1)(a) or under section 47(3)(b) shall not require payment of money exceeding $15,000:
+  - **(a)** an order under subsection (1)﻿(a) or under section 47(3)﻿(b) shall not require payment of money exceeding $15,000:
 
-  - **(b)** a declaration under subsection (1)(b) shall not relate to a claim or demand exceeding $15,000:
+  - **(b)** a declaration under subsection (1)﻿(b) shall not relate to a claim or demand exceeding $15,000:
 
-  - **(c)** an order under subsection (1)(c) shall not relate to any property exceeding $15,000 in value:
+  - **(c)** an order under subsection (1)﻿(c) shall not relate to any property exceeding $15,000 in value:
 
   - **(d)** the work to be done or matters to be attended to under a work order shall not exceed $15,000 in value:
 
@@ -75,11 +75,11 @@
 - Section 19(1C): inserted, on 14 April 2014, by section 5 of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
 - Section 19(1D): inserted, on 14 April 2014, by section 5 of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
 - Section 19(1E): inserted, on 14 April 2014, by section 5 of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
-- Section 19(5)(a): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 19(5)(b): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 19(5)(c): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 19(5)(d): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
-- Section 19(5)(e): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)﻿(a): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)﻿(b): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)﻿(c): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)﻿(d): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(5)﻿(e): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 19(6): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 19(7): amended, on 1 August 2009, by section 7(1) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 19(7): amended, on 1 August 2009, by section 7(2) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).

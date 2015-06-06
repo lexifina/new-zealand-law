@@ -1,6 +1,6 @@
 # Section 50: Appeals
 
-- **(1)** Any party to proceedings before a Tribunal may appeal to a District Court against an order made by the Tribunal under section 18(8) or section 46(2) or section 47(3)(b), or against the approval by the Tribunal of an agreed settlement under section 18(3), or against the variation of a term of an agreed settlement under section 47(3)(a), on the grounds that—
+- **(1)** Any party to proceedings before a Tribunal may appeal to a District Court against an order made by the Tribunal under section 18(8) or section 46(2) or section 47(3)﻿(b), or against the approval by the Tribunal of an agreed settlement under section 18(3), or against the variation of a term of an agreed settlement under section 47(3)﻿(a), on the grounds that—
 
   - **(a)** the proceedings were conducted by the Referee; or
 

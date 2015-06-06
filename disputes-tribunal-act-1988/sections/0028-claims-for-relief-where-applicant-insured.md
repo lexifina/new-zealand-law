@@ -4,7 +4,7 @@
 
 - **(2)** Where, in any proceedings lodged in a Tribunal, or transferred to a Tribunal under section 24(3) or (4) or section 37, the applicant makes a claim for relief to which this section applies, the applicant shall, at the time when the claim is lodged, or, in the case of a claim that is transferred to the Tribunal, as soon as practicable after the claim is transferred, notify the Registrar of the name and address of the applicant's insurer.
 
-- **(3)** Subject to sections 25(4) and 29(3), where, in any proceedings before a Tribunal, a Registrar receives notice of the name and address of the applicant's insurer under subsection (2), the Registrar shall give notice of the proceedings to that insurer in accordance with section 25(1)(b)(ii).
+- **(3)** Subject to sections 25(4) and 29(3), where, in any proceedings before a Tribunal, a Registrar receives notice of the name and address of the applicant's insurer under subsection (2), the Registrar shall give notice of the proceedings to that insurer in accordance with section 25(1)﻿(b)﻿(ii).
 
 - **(4)** Where, pursuant to subsection (3), an insurer receives notice of any proceedings before a Tribunal, that insurer shall be deemed, for the purposes of this Act, to be a party to those proceedings.
 

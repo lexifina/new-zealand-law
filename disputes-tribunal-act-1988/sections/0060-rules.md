@@ -60,5 +60,5 @@
 
 ## History
 
-- Section 60(2)(a): amended, on 3 July 1998, by section 9 of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
-- Section 60(2)(ga): inserted, on 30 March 1995, by section 2 of the Disputes Tribunals Amendment Act 1995 (1995 No 8).
+- Section 60(2)﻿(a): amended, on 3 July 1998, by section 9 of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
+- Section 60(2)﻿(ga): inserted, on 30 March 1995, by section 2 of the Disputes Tribunals Amendment Act 1995 (1995 No 8).

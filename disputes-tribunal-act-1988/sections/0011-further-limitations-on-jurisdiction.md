@@ -1,6 +1,6 @@
 # Section 11: Further limitations on jurisdiction
 
-- **(1)** A debt or liquidated demand may be the subject of a declaration under section 10(1)(b), but, subject to subsection (2) of this section, a claim for a debt or liquidated demand is not within the jurisdiction conferred by section 10(1)(a) unless—
+- **(1)** A debt or liquidated demand may be the subject of a declaration under section 10(1)﻿(b), but, subject to subsection (2) of this section, a claim for a debt or liquidated demand is not within the jurisdiction conferred by section 10(1)﻿(a) unless—
 
   - **(a)** the applicant satisfies the Registrar, before the claim is lodged in the Tribunal, that the claim, or a part of the claim, is in dispute; or
 
@@ -18,7 +18,7 @@
 
   - **(a)** where a respondent raises a debt or liquidated demand as a defence by way of set-off, give effect to that defence:
 
-  - **(b)** where it dismisses a claim for a declaration under section 10(1)(b) in respect of a debt or liquidated demand, make an order under section 19(1)(a) requiring the applicant to pay the debt or liquidated demand, or part of the debt or liquidated demand, to the respondent.
+  - **(b)** where it dismisses a claim for a declaration under section 10(1)﻿(b) in respect of a debt or liquidated demand, make an order under section 19(1)﻿(a) requiring the applicant to pay the debt or liquidated demand, or part of the debt or liquidated demand, to the respondent.
 
 - **(3)** Subject to subsection (4), no claim shall be heard and determined under this Act in respect of the destruction or loss of any property, or any damage or injury to any property, where any offender has been sentenced, under section 32 of the Sentencing Act 2002, to make reparation to the applicant in respect of that destruction, loss, damage, or injury.
 
@@ -40,13 +40,13 @@
 
     - **(iv)** any trade secret or other intellectual property.
 
-- **(6)** In subsection (5) *land* does not include fixtures.
+- **(6)** In subsection (5) **land** does not include fixtures.
 
 - **(7)** Without limiting section 10(1A) or (2), nothing in subsection (1) of that section in so far as it confers jurisdiction in quasi-contract on a Tribunal shall be construed as authorising a claim in respect of money due under any enactment.
 
 - **(8)** In subsection (7) **enactment** means a provision of any Act or of any other instrument that has legislative effect and that is authorised by or pursuant to any Act.
 
-- **(9)** A Tribunal may hear and determine a claim in the nature of a counterclaim to which subsection (1)(b) applies notwithstanding that the original claim is withdrawn, abandoned, or struck out.
+- **(9)** A Tribunal may hear and determine a claim in the nature of a counterclaim to which subsection (1)﻿(b) applies notwithstanding that the original claim is withdrawn, abandoned, or struck out.
 
 ## History
 

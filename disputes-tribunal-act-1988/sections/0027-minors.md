@@ -18,7 +18,7 @@
 
   after proceedings have been commenced in a Tribunal.
 
-- **(5)** In this section *proceedings in a Tribunal* means—
+- **(5)** In this section **proceedings in a Tribunal** means—
 
   - **(a)** proceedings in a Tribunal or on appeal from a Tribunal:
 

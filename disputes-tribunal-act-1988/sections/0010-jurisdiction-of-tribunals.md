@@ -35,7 +35,7 @@
 ## History
 
 - Section 10(1A): inserted, on 19 December 2002, by section 3(1) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
-- Section 10(1A)(b): amended, on 1 August 2009, by section 4 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 10(1A)﻿(b): amended, on 1 August 2009, by section 4 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 10(2): amended, on 19 December 2002, by section 3(2) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
 - Section 10(3): amended, on 1 August 2009, by section 4 of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 10(5): substituted, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).

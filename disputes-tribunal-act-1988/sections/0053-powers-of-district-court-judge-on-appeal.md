@@ -8,6 +8,6 @@
 
   - **(c)** dismiss the appeal.
 
-- **(2)** In ordering a rehearing under subsection (1)(a), the Judge may give to the Tribunal such directions as the Judge thinks fit as to the conduct of the rehearing.
+- **(2)** In ordering a rehearing under subsection (1)﻿(a), the Judge may give to the Tribunal such directions as the Judge thinks fit as to the conduct of the rehearing.
 
 - **(3)** An appeal under this section shall be heard by a District Court Judge in chambers and, subject to this Act and to any rules made under this Act, the procedure at any such hearing shall be such as the Judge may determine.
