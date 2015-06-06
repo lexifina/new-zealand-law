@@ -1,4 +1,4 @@
-# Section 74: Notice of intention to recommend revocation of appointment as reserve scheme under section 73(2)⁠(a) or (b)
+# Section 74: Notice of intention to recommend revocation of appointment as reserve scheme under section 73(2)﻿(a) or (b)
 
 *[repealed]*
 

@@ -6,9 +6,9 @@
 
   - **(b)** revoke an appointment made under paragraph (a).
 
-- **(2)** The Minister may recommend an Order in Council for the purpose described in subsection (1)⁠(a) only after complying with section 79(1B).
+- **(2)** The Minister may recommend an Order in Council for the purpose described in subsection (1)﻿(a) only after complying with section 79(1B).
 
-- **(3)** The Minister may recommend an Order in Council for the purpose described in subsection (1)⁠(b) if the Minister is satisfied that the scheme is no longer required.
+- **(3)** The Minister may recommend an Order in Council for the purpose described in subsection (1)﻿(b) if the Minister is satisfied that the scheme is no longer required.
 
 ## History
 

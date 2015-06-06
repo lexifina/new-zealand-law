@@ -6,7 +6,7 @@
 
 - **(3)** However, this obligation does not apply to—
 
-  - **(a)** a financial service provider in relation to providing a financial service referred to in section 5(1)⁠(i) or (ia)⁠(i) if providing that service is not the provider's only or principal business; or
+  - **(a)** a financial service provider in relation to providing a financial service referred to in section 5(1)﻿(i) or (ia)﻿(i) if providing that service is not the provider's only or principal business; or
 
   - **(b)** a financial service provider in relation to the financial service of operating a financial product market (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013); or
 

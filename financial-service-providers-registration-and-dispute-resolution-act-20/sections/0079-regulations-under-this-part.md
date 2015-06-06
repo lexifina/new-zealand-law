@@ -10,7 +10,7 @@
 
   - **(c)** prescribing processes for applications for the approval of dispute resolution schemes:
 
-  - **(ca)** prescribing matters for the purposes of section 63(1)⁠(g)⁠(ii) and (s):
+  - **(ca)** prescribing matters for the purposes of section 63(1)﻿(g)﻿(ii) and (s):
 
   - **(cb)** prescribing provisions to be implied into rules about approved dispute resolution schemes:
 
@@ -26,13 +26,13 @@
 
   - **(g)** providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
-- **(1A)** The Minister must not recommend the making of regulations under subsection (1)⁠(a), unless the Minister is satisfied that—
+- **(1A)** The Minister must not recommend the making of regulations under subsection (1)﻿(a), unless the Minister is satisfied that—
 
   - **(a)** the exemption is consistent with the purposes of this Act; and
 
   - **(b)** the costs of compliance with the obligation would be unreasonable or not justified by the benefits of compliance.
 
-- **(1B)** The Minister must not recommend the making of regulations under subsection (1)⁠(aa) unless the Minister—
+- **(1B)** The Minister must not recommend the making of regulations under subsection (1)﻿(aa) unless the Minister—
 
   - **(a)** is satisfied that—
 
@@ -46,9 +46,9 @@
 
   - **(b)** has consulted the FMA and any other persons that the Minister considers are likely to be substantially affected by the establishment of an interim dispute resolution scheme.
 
-- **(1C)** The Minister must not recommend the making of regulations under subsection (1)⁠(ca) or (cb) unless the Minister has consulted the FMA and any other persons that the Minister considers are likely to be substantially affected by the regulations.
+- **(1C)** The Minister must not recommend the making of regulations under subsection (1)﻿(ca) or (cb) unless the Minister has consulted the FMA and any other persons that the Minister considers are likely to be substantially affected by the regulations.
 
-- **(1D)** However, a failure to consult with the persons referred to in subsection (1B)⁠(b) or (1C) does not affect the validity of the regulations.
+- **(1D)** However, a failure to consult with the persons referred to in subsection (1B)﻿(b) or (1C) does not affect the validity of the regulations.
 
 - **(2)** The Minister may refuse to make a decision under this Part until the prescribed fee is paid.
 
@@ -63,11 +63,11 @@
 ## History
 
 - Section 79(1): amended, on 1 July 2010, by section 35(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 79(1)⁠(a): replaced, on 1 July 2010, by section 35(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 79(1)⁠(a): amended, on 7 June 2014, by section 43(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 79(1)⁠(aa): inserted, on 7 June 2014, by section 43(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 79(1)⁠(ca): inserted, on 7 June 2014, by section 43(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 79(1)⁠(cb): inserted, on 7 June 2014, by section 43(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(1)﻿(a): replaced, on 1 July 2010, by section 35(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 79(1)﻿(a): amended, on 7 June 2014, by section 43(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(1)﻿(aa): inserted, on 7 June 2014, by section 43(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(1)﻿(ca): inserted, on 7 June 2014, by section 43(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79(1)﻿(cb): inserted, on 7 June 2014, by section 43(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1A): inserted, on 1 July 2010, by section 35(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 79(1B): inserted, on 7 June 2014, by section 43(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 79(1C): inserted, on 7 June 2014, by section 43(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

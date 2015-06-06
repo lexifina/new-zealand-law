@@ -11,5 +11,5 @@
 ## History
 
 - Section 78 heading: amended, on 1 July 2014, by section 41(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 78(1)⁠(a): replaced, on 1 July 2014, by section 41(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 78(1)﻿(a): replaced, on 1 July 2014, by section 41(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 78(2): repealed, on 1 July 2014, by section 41(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

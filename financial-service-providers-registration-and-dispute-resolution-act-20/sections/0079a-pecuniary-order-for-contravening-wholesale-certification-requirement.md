@@ -22,4 +22,4 @@
 
 - Section 79A: inserted, on 1 July 2010, by section 36 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 79A(1): amended, on 1 July 2014, by section 45(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 79A(3)⁠(b): amended, on 1 July 2014, by section 45(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 79A(3)﻿(b): amended, on 1 July 2014, by section 45(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

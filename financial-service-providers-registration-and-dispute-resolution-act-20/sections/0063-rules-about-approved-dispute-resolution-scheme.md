@@ -62,7 +62,7 @@
 
   - **(s)** any other prescribed matters.
 
-- **(2)** The compensation referred to in subsection (1)⁠(i) that the scheme can impose on a member must be able to include, in the case of a complaint relating to a repossession under Part 3A of the Credit Contracts and Consumer Finance Act 2003, compensation for non-financial loss, stress, humiliation, and inconvenience up to a certain amount stated in the rules.
+- **(2)** The compensation referred to in subsection (1)﻿(i) that the scheme can impose on a member must be able to include, in the case of a complaint relating to a repossession under Part 3A of the Credit Contracts and Consumer Finance Act 2003, compensation for non-financial loss, stress, humiliation, and inconvenience up to a certain amount stated in the rules.
 
 - **(3)** The rules about an approved dispute resolution scheme must be treated as containing any provision that is implied into those rules by regulations made under this Act.
 
@@ -70,12 +70,12 @@
 
 ## History
 
-- Section 63(1)⁠(a): amended, on 1 July 2014, by section 36(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 63(1)⁠(aa): inserted, on 1 July 2014, by section 36(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 63(1)⁠(ba): inserted, on 1 July 2014, by section 36(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 63(1)⁠(g): replaced, on 1 July 2014, by section 36(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 63(1)⁠(k): repealed, on 1 July 2014, by section 36(5) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
-- Section 63(1)⁠(s): inserted, on 1 July 2014, by section 36(6) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 63(1)﻿(a): amended, on 1 July 2014, by section 36(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 63(1)﻿(aa): inserted, on 1 July 2014, by section 36(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 63(1)﻿(ba): inserted, on 1 July 2014, by section 36(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 63(1)﻿(g): replaced, on 1 July 2014, by section 36(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 63(1)﻿(k): repealed, on 1 July 2014, by section 36(5) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 63(1)﻿(s): inserted, on 1 July 2014, by section 36(6) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 63(2): inserted, on 1 July 2014, by section 36(7) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 63(3): inserted, on 1 July 2014, by section 36(7) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 63(4): inserted, on 1 July 2014, by section 36(7) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).

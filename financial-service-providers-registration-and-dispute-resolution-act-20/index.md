@@ -188,7 +188,7 @@
 - [Section 72: Appointment of reserve scheme](sections/0072-appointment-of-reserve-scheme.md) *(repealed)*
 - [Section 72A: Reserve scheme: rules about fees and charges](sections/0072a-reserve-scheme-rules-about-fees-and-charges.md) *(repealed)*
 - [Section 73: Revocation of appointment as reserve scheme](sections/0073-revocation-of-appointment-as-reserve-scheme.md) *(repealed)*
-- [Section 74: Notice of intention to recommend revocation of appointment as reserve scheme under section 73(2)⁠(a) or (b)](sections/0074-notice-of-intention-to-recommend-revocation-of-appointment-as-reserve.md) *(repealed)*
+- [Section 74: Notice of intention to recommend revocation of appointment as reserve scheme under section 73(2)﻿(a) or (b)](sections/0074-notice-of-intention-to-recommend-revocation-of-appointment-as-reserve.md) *(repealed)*
 - [Section 75: Objection to intended recommendation for revocation](sections/0075-objection-to-intended-recommendation-for-revocation.md) *(repealed)*
 - [Section 76: Duty to co-operate and communicate information in certain circumstances](sections/0076-duty-to-co-operate-and-communicate-information-in-certain-circumstance.md) *(repealed)*
 
