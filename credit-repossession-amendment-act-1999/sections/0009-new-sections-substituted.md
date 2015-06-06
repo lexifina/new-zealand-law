@@ -16,7 +16,7 @@ The principal Act is amended by repealing section 34, and substituting the follo
 
   - **(c)** The debtor.
 
-- **(2)** The security interests to which subsection (1)(a) applies must be paid in the order of their priority as determined by Part 7 or Part 8 of the Personal Property Securities Act 1999.
+- **(2)** The security interests to which subsection (1)﻿(a) applies must be paid in the order of their priority as determined by Part 7 or Part 8 of the Personal Property Securities Act 1999.
 
 - **(3)** Subsection (1) applies despite the extinguishment of a security interest under section 32B.
 
