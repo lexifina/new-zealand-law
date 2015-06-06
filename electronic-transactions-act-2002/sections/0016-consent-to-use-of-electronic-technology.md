@@ -8,4 +8,4 @@
 
   - **(b)** consent may be inferred from a person's conduct.
 
-- **(3)** Subsections (1) and (2)(a) are for the avoidance of doubt.
+- **(3)** Subsections (1) and (2)﻿(a) are for the avoidance of doubt.

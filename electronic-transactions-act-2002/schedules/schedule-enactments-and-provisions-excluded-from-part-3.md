@@ -1,6 +1,6 @@
 # Schedule: Enactments and provisions excluded from Part 3
 
-*Made under s 14(2)(b), (c), (d), and (e)*
+*Made under s 14(2)﻿(b), (c), (d), and (e)*
 
 ### Part 1: Enactments
 
@@ -28,15 +28,15 @@ Regulation 10
 
 ### Civil Aviation Act 1990 (1990 No 98)
 
-Section 11(2) and (6)(b)
+Section 11(2) and (6)﻿(b)
 
 ### Corrections Regulations 2005 (SR 2005/53)
 
 Regulation 133
 
-### Credit (Repossession) Act 1997 (1997 No 85)
+### Credit Contracts and Consumer Finance Act 2003 (2003 No 52)
 
-Sections 8, 9, 17, 20, 21, 29(2)(a), 33, and 38
+Section 83O
 
 ### Disabled Persons Community Welfare Act 1975 (1975 No 122)
 
@@ -58,39 +58,43 @@ Section 13C
 
 Section 12
 
-> Schedule Part 2 Citizenship Regulations 1978: repealed, on 21 November 2003, by clause 3(1)(a) of the Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
+> Schedule Part 2 Citizenship Regulations 1978: repealed, on 21 November 2003, by clause 3(1)﻿(a) of the Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
 
-> Schedule Part 2 Citizenship Regulations 2002: inserted, on 21 November 2003, by clause 3(1)(a) of the Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
+> Schedule Part 2 Citizenship Regulations 2002: inserted, on 21 November 2003, by clause 3(1)﻿(a) of the Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
 
 > Schedule Part 2 Corrections Regulations 2005: inserted, on 6 June 2008, by clause 4(2) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
-> Schedule Part 2 Criminal Justice Regulations 1985: repealed, on 21 November 2003, by clause 3(1)(b) of the Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
+> Schedule Part 2 Credit Contracts and Consumer Finance Act 2003: inserted, on 6 June 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 
-> Schedule Part 2 Dental Act 1988: repealed, on 6 June 2008, by clause 4(1)(a) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+> Schedule Part 2 Credit (Repossession) Act 1997: repealed, on 6 June 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 
-> Schedule Part 2 Dieticians Act 1950: repealed, on 6 June 2008, by clause 4(1)(b) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+> Schedule Part 2 Criminal Justice Regulations 1985: repealed, on 21 November 2003, by clause 3(1)﻿(b) of the Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
+
+> Schedule Part 2 Dental Act 1988: repealed, on 6 June 2008, by clause 4(1)﻿(a) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 2 Dieticians Act 1950: repealed, on 6 June 2008, by clause 4(1)﻿(b) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
 > Schedule Part 2 Door to Door Sales Act 1967 : repealed, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
 
-> Schedule Part 2 Health Act 1956: repealed, on 6 June 2008, by clause 4(1)(c) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+> Schedule Part 2 Health Act 1956: repealed, on 6 June 2008, by clause 4(1)﻿(c) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
-> Schedule Part 2 Human Tissue Act 1964: repealed, on 6 June 2008, by clause 4(1)(d) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+> Schedule Part 2 Human Tissue Act 1964: repealed, on 6 June 2008, by clause 4(1)﻿(d) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
-> Schedule Part 2 Medical Practitioners Act 1995: repealed, on 6 June 2008, by clause 4(1)(e) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+> Schedule Part 2 Medical Practitioners Act 1995: repealed, on 6 June 2008, by clause 4(1)﻿(e) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
-> Schedule Part 2 Mental Health (Compulsory Assessment and Treatment) Act 1992: repealed, on 6 June 2008, by clause 4(1)(f) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+> Schedule Part 2 Mental Health (Compulsory Assessment and Treatment) Act 1992: repealed, on 6 June 2008, by clause 4(1)﻿(f) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
-> Schedule Part 2 Occupational Therapy Act 1949: repealed, on 6 June 2008, by clause 4(1)(g) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+> Schedule Part 2 Occupational Therapy Act 1949: repealed, on 6 June 2008, by clause 4(1)﻿(g) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
-> Schedule Part 2 Penal Institutions Regulations 2000: repealed, on 6 June 2008, by clause 4(1)(h) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+> Schedule Part 2 Penal Institutions Regulations 2000: repealed, on 6 June 2008, by clause 4(1)﻿(h) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
-> Schedule Part 2 Pharmacy Act 1970: repealed, on 6 June 2008, by clause 4(1)(i) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+> Schedule Part 2 Pharmacy Act 1970: repealed, on 6 June 2008, by clause 4(1)﻿(i) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
-> Schedule Part 2 Physiotherapy Act 1949: repealed, on 6 June 2008, by clause 4(1)(j) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+> Schedule Part 2 Physiotherapy Act 1949: repealed, on 6 June 2008, by clause 4(1)﻿(j) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
-> Schedule Part 2 Tuberculosis Act 1948: repealed, on 6 June 2008, by clause 4(1)(k) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+> Schedule Part 2 Tuberculosis Act 1948: repealed, on 6 June 2008, by clause 4(1)﻿(k) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
-> Schedule Part 2 Venereal Diseases Regulations 1982: repealed, on 6 June 2008, by clause 4(1)(l) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+> Schedule Part 2 Venereal Diseases Regulations 1982: repealed, on 6 June 2008, by clause 4(1)﻿(l) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
 ### Part 3: Descriptions of provisions of enactments
 
