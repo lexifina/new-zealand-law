@@ -41,7 +41,7 @@
 ## History
 
 - Section CB 26: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 8(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CB 26(1)(ab): inserted, on 30 June 2014, by section 8(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CB 26(1)(b)(ii): amended (with effect on 1 April 2012), on 17 July 2013, by section 4 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section CB 26(1)(c): inserted (with effect on 1 April 2012), on 17 July 2013, by section 4 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CB 26(1)﻿(ab): inserted, on 30 June 2014, by section 8(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CB 26(1)﻿(b)﻿(ii): amended (with effect on 1 April 2012), on 17 July 2013, by section 4 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CB 26(1)﻿(c): inserted (with effect on 1 April 2012), on 17 July 2013, by section 4 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CB 26 list of defined terms *listed PIE*: inserted, on 30 June 2014, by section 8(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

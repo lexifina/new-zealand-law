@@ -8,9 +8,7 @@
 
 - **(2)** The person’s credit is limited to an amount calculated using the formula—
 
-| partner's income |  | × |  | partnership FDP credits − partner's supplementary dividend. |
-| --- | --- | --- | --- | --- |
-| partnership income |  |  |  |  |
+> (partner's income ÷ partnership income)× (partnership FDP credits − partner's supplementary dividend).
 
 ### Definition of items in formula
 

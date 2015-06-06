@@ -50,12 +50,12 @@
 
 ## History
 
-- Section EX 58(1)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 180(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 58(1)(ab): inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 97(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 58(1)(b): amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 39(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 58(3)(b): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), by section 97(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 58(4)(b): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), by section 97(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 58(4)(c): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), by section 97(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 58(1)﻿(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 180(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 58(1)﻿(ab): inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 97(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 58(1)﻿(b): amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 39(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 58(3)﻿(b): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), by section 97(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 58(4)﻿(b): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), by section 97(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 58(4)﻿(c): replaced (with effect on 1 April 2014 and applying for the 2014–15 and later income years), by section 97(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 58(5) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 39(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 58(5): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 49(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 58(6) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 180(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

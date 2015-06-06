@@ -38,7 +38,7 @@
 
 ### Meaning of higher credit value
 
-- **(4)** For the purposes of subsection (3)(c), a dividend has a **higher credit value** than another dividend if any of the following applies:
+- **(4)** For the purposes of subsection (3)﻿(c), a dividend has a **higher credit value** than another dividend if any of the following applies:
 
   - **(a)** the dividend has an attached imputation credit and the other dividend does not:
 

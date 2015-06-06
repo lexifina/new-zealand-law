@@ -24,9 +24,7 @@
 
 - **(3)** If the person is denied a deduction under this section for 1 or both of the 2 income years preceding the current income year, the amount of the deduction under subsection (2) is calculated using the formula—
 
-| replacement expenditure |  | × |  | 7.5% |
-| --- | --- | --- | --- | --- |
-|  |  | fraction. |  |  |
+> replacement expenditure × 7.5% ÷ fraction.
 
 ### Definition of items in formula
 
@@ -48,9 +46,7 @@
 
 - **(6)** The first amount is calculated using the formula—
 
-| replacement expenditure |  | × |  | 7.5% |
-| --- | --- | --- | --- | --- |
-|  |  | fraction. |  |  |
+> replacement expenditure × 7.5% ÷ fraction.
 
 ### Definition of items in formula
 
@@ -64,9 +60,7 @@
 
 - **(8)** The second amount is calculated using the formula—
 
-| replacement expenditure |  | × |  | 15% − earlier fraction − later fraction |
-| --- | --- | --- | --- | --- |
-|  |  | replaced area fraction. |  |  |
+> replacement expenditure × (15% − earlier fraction − later fraction)÷ replaced area fraction.
 
 ### Definition of items in formula
 

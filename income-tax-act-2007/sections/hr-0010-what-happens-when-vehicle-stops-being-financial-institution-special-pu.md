@@ -14,11 +14,11 @@
 
 ### Property transferred: market value
 
-- **(2)** The disposition of property in subsection (1)(a) and the acquisition of property in subsection (1)(b) are treated as occurring with a single third party for a payments equal to the property's market value.
+- **(2)** The disposition of property in subsection (1)﻿(a) and the acquisition of property in subsection (1)﻿(b) are treated as occurring with a single third party for a payments equal to the property's market value.
 
 ### Parties reconstituted: consideration
 
-- **(3)** At the time the financial institution or the vehicle becomes a party to an arrangement under subsection (1)(c) or (d), the market value, at that time, of consideration that has been paid, or is or will be payable, to or by the financial institution or vehicle (as applicable) for or under the arrangement, ignoring section HR 9(c), is treated as consideration that has been paid, or is or will be payable, to or by the financial institution or vehicle for or under the arrangement.
+- **(3)** At the time the financial institution or the vehicle becomes a party to an arrangement under subsection (1)﻿(c) or (d), the market value, at that time, of consideration that has been paid, or is or will be payable, to or by the financial institution or vehicle (as applicable) for or under the arrangement, ignoring section HR 9(c), is treated as consideration that has been paid, or is or will be payable, to or by the financial institution or vehicle for or under the arrangement.
 
 ### Definition
 
@@ -36,16 +36,16 @@
 
 - Section HR 10: added (with effect on 1 April 2008), on 6 October 2009, by section 294(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 10 heading: amended (with effect on 1 June 2010), on 7 September 2010, by section 79(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10(1): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10(1)(a): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10(1)(a): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)(c) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10(1)(b): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)(c) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10(1)(c): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10(1)(c): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)(c) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10(1)(d): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)(c) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)﻿(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1)﻿(a): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)﻿(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1)﻿(a): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)﻿(c) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1)﻿(b): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)﻿(c) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1)﻿(c): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)﻿(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1)﻿(c): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)﻿(c) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10(1)﻿(d): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(2)﻿(c) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HR 10(3): amended (with effect on 1 June 2010), on 7 September 2010, by section 79(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HR 10(4): substituted (with effect on 1 June 2010), on 7 September 2010, by section 79(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10 list of defined terms *financial institution*: inserted (with effect on 1 June 2010), on 7 September 2010, by section 79(5)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10 list of defined terms *financial institution special purpose vehicle*: inserted (with effect on 1 June 2010), on 7 September 2010, by section 79(5)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10 list of defined terms *registered bank*: repealed (with effect on 1 June 2010), on 7 September 2010, by section 79(5)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 10 list of defined terms *RMBS special purpose vehicle*: repealed (with effect on 1 June 2010), on 7 September 2010, by section 79(5)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10 list of defined terms *financial institution*: inserted (with effect on 1 June 2010), on 7 September 2010, by section 79(5)﻿(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10 list of defined terms *financial institution special purpose vehicle*: inserted (with effect on 1 June 2010), on 7 September 2010, by section 79(5)﻿(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10 list of defined terms *registered bank*: repealed (with effect on 1 June 2010), on 7 September 2010, by section 79(5)﻿(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 10 list of defined terms *RMBS special purpose vehicle*: repealed (with effect on 1 June 2010), on 7 September 2010, by section 79(5)﻿(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

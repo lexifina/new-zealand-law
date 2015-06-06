@@ -8,9 +8,7 @@
 
 - **(2)** A dividend with combined credits attached has a combined imputation and FDP ratio calculated using the formula—
 
-| combined credits attached |
-| --- |
-| net dividends. |
+> combined credits attached ÷ net dividends.
 
 ### Definition of items in formula
 

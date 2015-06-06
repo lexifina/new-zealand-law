@@ -18,7 +18,7 @@
 
 ### Schedular payments
 
-- **(2)** For the purposes of subsection (1)(b), regulations may be made under this Act or the Tax Administration Act 1994 in relation to schedular payments for the following purposes:
+- **(2)** For the purposes of subsection (1)﻿(b), regulations may be made under this Act or the Tax Administration Act 1994 in relation to schedular payments for the following purposes:
 
   - **(a)** to set the amount of tax for a particular schedular payment or particular class of schedular payment:
 

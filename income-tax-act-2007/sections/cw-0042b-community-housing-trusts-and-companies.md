@@ -34,19 +34,19 @@
 
 ### Control over activities
 
-- **(4)** For the purposes of subsection (2)(c), for an income year, a person is treated as having some control over the activities, and as being able to direct or divert amounts from the activities to their own benefit or advantage if, in the tax year, they are described in section CW 42(5)(a) and (b) and (6) (Charities: business income).
+- **(4)** For the purposes of subsection (2)﻿(c), for an income year, a person is treated as having some control over the activities, and as being able to direct or divert amounts from the activities to their own benefit or advantage if, in the tax year, they are described in section CW 42(5)﻿(a) and (b) and (6) (Charities: business income).
 
 ### No control
 
-- **(5)** For the purposes of subsection (2)(c), a person described in section CW 42(7)(a) and (b) is not treated as having some control merely because of the factors in section CW 42(7)(a) and (b).
+- **(5)** For the purposes of subsection (2)﻿(c), a person described in section CW 42(7)﻿(a) and (b) is not treated as having some control merely because of the factors in section CW 42(7)﻿(a) and (b).
 
 ### Benefit or advantage
 
-- **(6)** For the purposes of subsection (2)(c), a benefit or advantage to a person includes a benefit or advantage included under section CW 42(8).
+- **(6)** For the purposes of subsection (2)﻿(c), a benefit or advantage to a person includes a benefit or advantage included under section CW 42(8).
 
 *Defined in this Act: amount, charitable purpose, community housing entity, exempt income, income, income year, tax charity*
 
 ## History
 
 - Section CW 42B: inserted (with effect on 14 April 2014), on 30 June 2014, by section 32(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CW 42B(2)(aa): inserted (with effect on 14 April 2014), on 30 June 2014, by section 32(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 42B(2)﻿(aa): inserted (with effect on 14 April 2014), on 30 June 2014, by section 32(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

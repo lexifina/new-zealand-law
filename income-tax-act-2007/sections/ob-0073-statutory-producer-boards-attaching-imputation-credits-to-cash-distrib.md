@@ -28,9 +28,7 @@
 
 - **(4)** The total amount of imputation credit attached to the distribution is calculated using the formula—
 
-| total net dividend |  | × |  | tax rate |
-| --- | --- | --- | --- | --- |
-|  |  | 1 − tax rate. |  |  |
+> total net dividend × tax rate ÷ (1 − tax rate).
 
 ### Definition of items in formula
 
@@ -44,9 +42,7 @@
 
 - **(6)** The amount of a member’s share of an imputation credit attached under subsection (4) is calculated using the formula—
 
-| member's distribution |  | × |  | total imputation credit attached. |
-| --- | --- | --- | --- | --- |
-| total distribution |  |  |  |  |
+> (member's distribution ÷ total distribution) × total imputation credit attached.
 
 ### Definition of items in formula
 
@@ -70,6 +66,6 @@
 
 ## History
 
-- Section OB 73(5)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 73(5)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 73(9) heading: added, on 1 April 2008, by section 500 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 73(9): added, on 1 April 2008, by section 500 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

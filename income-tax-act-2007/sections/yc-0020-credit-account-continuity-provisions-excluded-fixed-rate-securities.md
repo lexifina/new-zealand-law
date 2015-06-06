@@ -8,7 +8,7 @@
 
 - **(2)** Section YC 6 applies as if—
 
-  - **(a)** section YC 6(1)(a) were omitted; and
+  - **(a)** section YC 6(1)﻿(a) were omitted; and
 
   - **(b)** each other reference to excluded fixed rate security were omitted.
 

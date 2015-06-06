@@ -16,11 +16,11 @@
 
     - **(i)** their first business day occurs in the period that starts 30 days before the date of instalment C and ends at the end of the corresponding income year; or
 
-    - **(ii)** they meet the requirements of paragraph (b)(i) and (ii) as if the reference to instalment D in paragraph (b)(i) were a reference to instalment C.
+    - **(ii)** they meet the requirements of paragraph (b)﻿(i) and (ii) as if the reference to instalment D in paragraph (b)﻿(i) were a reference to instalment C.
 
 ### When instalment payable
 
-- **(2)** For the purposes of section RC 9(9)(c), the instalment is payable on the date of instalment F for the person’s corresponding income year.
+- **(2)** For the purposes of section RC 9(9)﻿(c), the instalment is payable on the date of instalment F for the person’s corresponding income year.
 
 ### Amount of instalment
 

@@ -33,8 +33,6 @@ Section 3(1), definition of **combined tax and earner premium deduction** or **c
 
 - **(b)** is defined in section 167(4) of this Act for the purposes of that section
 
-.
-
 Section 3(1), definition of **commercial production**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
 Section 3(1), definition of **consideration**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
@@ -48,8 +46,6 @@ Section 3(1), definition of **disposition**: paragraph (d) of the definition of 
 Section 3(1), after the definition of **disqualifying penalty**: insert the following:
 
 **dividend treated as interest**, in sections 25 and 51 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
-
-.
 
 Section 3(1), definition of **employer**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
@@ -65,14 +61,12 @@ Section 3(1), definition of **first PAYE period**: replace by the following:
 
 **first payment period**, in section 47 and 173 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-.
-
 Section 3(1), definition of **fringe benefit**:
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 Section 3(1), definition of **gift-exempt body**, paragraph (a): any of the paragraphs of section KC 5(1) of the Income Tax Act 2004 is replaced by schedule 32 of the Income Tax Act 2007.
 
-Section 3(1), definition of **gift-exempt body**, paragraph (b): a certificate of exemption in accordance with section NF 9 of that Act as a result of an application made in which application the basis for exemption claimed is that set out in subsection (1)(i) or subsection (1)(j) of that section is replaced by an RWT exemption certificate under section 32E as a result of an application made claiming the basis for exemption set out in section 32E(2)(k) or (l).
+Section 3(1), definition of **gift-exempt body**, paragraph (b): a certificate of exemption in accordance with section NF 9 of that Act as a result of an application made in which application the basis for exemption claimed is that set out in subsection (1)﻿(i) or subsection (1)﻿(j) of that section is replaced by an RWT exemption certificate under section 32E as a result of an application made claiming the basis for exemption set out in section 32E(2)﻿(k) or (l).
 
 Section 3(1), definition of **gift-exempt body**, paragraph (b): such a certificate of exemption is replaced by the certificate.
 
@@ -91,13 +85,9 @@ Section 3(1), after the definition of **life insurer**: insert the following:
 
 **Maori authority distribution penalty tax** means tax payable under section 140CB
 
-.
-
 Section 3(1), after the definition of **Minister**: insert the following:
 
 **new provisional taxpayer** means a person who has an initial provisional tax liability as described in section YA 1 of the Income Tax Act 2007
-
-.
 
 Section 3(1), definition of **PAYE period**: has the same meaning as in section NC 15(8) of the Income Tax Act 2004 is replaced by means **first payment period** or **second payment period**, as applicable.
 
@@ -122,27 +112,21 @@ Section 3(1), after the definition of **prescribed**: insert the following:
 
 - **(c)** the payment is derived in the pay period and is of the same amount as another payment that the employee chooses, if the employee derives payments in the period from 2 or more employers and 2 or more of the payments are of the same amount
 
-.
-
 Section 3(1), definition of **property**: paragraph (d) of the definition of that term in section OB 1 of the Income Tax Act 2004 is replaced by paragraph (b) of the definition of that term in section YA 1 of the Income Tax Act 2007.
 
 Section 3(1), definition of **provisional taxpayer**: replace by the following:
 
 **provisional taxpayer** means a person who is liable to pay provisional tax under section RC 3 of the Income Tax Act 2007
 
-.
-
 Section 3(1), definition of *qualifying person*: section 84(6) for the purposes of that section is replaced by sections 83(7), 84(6), and 85G(6) for the purposes of those sections.
 
-Section 3(1), definition of **qualifying resident foreign trustee**, paragraph (b)(i): section OE 1 of the Income Tax Act 2004 is replaced by section YD 1 of the Income Tax Act 2007.
+Section 3(1), definition of **qualifying resident foreign trustee**, paragraph (b)﻿(i): section OE 1 of the Income Tax Act 2004 is replaced by section YD 1 of the Income Tax Act 2007.
 
 Section 3(1), definition of **ratio instalment date**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
 Section 3(1), before the definition of **record**: insert the following:
 
 **reconciliation statement** means a reconciliation statement under section 49
-
-.
 
 Section 3(1), definition of **relinquishment**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
@@ -154,11 +138,9 @@ Section 3(1), after the definition of **return period**: insert the following:
 
 **RWT exemption certificate** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-.
-
 Section 3(1), definition of **second PAYE period**: replace by the following:
 
-**second payment period**, in sections 47 and 173(1)(b) of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
+**second payment period**, in sections 47 and 173(1)﻿(b) of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
 **secondary employment earnings**, for an employee and for a pay period, means a PAYE income payment that—
 
@@ -172,8 +154,6 @@ Section 3(1), definition of **second PAYE period**: replace by the following:
 
   - **(iii)** an extra pay
 
-.
-
 Section 3(1), definition of **settlement**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
 Section 3(1), definition of **settlor**: has the same meaning as in paragraphs (a) and (b) of the definition of that term in section OB 1 of the Income Tax Act 2004 is replaced by is defined in section HC 27 of the Income Tax Act 2007.
@@ -184,15 +164,13 @@ Section 3(1), after the definition of **shortfall penalty**: insert the followin
 
 **special tax code certificate** means a special tax code certificate under section 24F
 
-.
-
 Section 3(1), definition of **specified dividends**: repeal.
 
-Section 3(1), definition of **tax**, paragraphs (a)(iii)(A) and (d)(iii)(A): a dividend withholding payment is replaced by FDP in each place where it appears.
+Section 3(1), definition of **tax**, paragraphs (a)﻿(iii)﻿(A) and (d)﻿(iii)﻿(A): a dividend withholding payment is replaced by FDP in each place where it appears.
 
-Section 3(1), definition of **tax**, paragraphs (a)(xi) and (ca)(iii): rebate is replaced by tax credit in each place where it appears.
+Section 3(1), definition of **tax**, paragraphs (a)﻿(xi) and (ca)﻿(iii): rebate is replaced by tax credit in each place where it appears.
 
-Section 3(1), definition of **tax**, paragraph (a)(xiii): section NBB 6 of the Income Tax Act 2004 is replaced by section RP 4 of the Income Tax Act 2007.
+Section 3(1), definition of **tax**, paragraph (a)﻿(xiii): section NBB 6 of the Income Tax Act 2004 is replaced by section RP 4 of the Income Tax Act 2007.
 
 Section 3(1), definition of **tax**, paragraph (ab): section CV 4 of the Income Tax Act 2004 is replaced by section CV 8 of the Income Tax Act 2007.
 
@@ -200,15 +178,11 @@ Section 3(1), definition of **tax**, after paragraph (ca): insert the following:
 
 - **(cb)** for the purposes of sections 156 to 165, includes a combined tax and earner-related payment:
 
-.
-
 Section 3(1), after the definition of **tax agent**: insert the following:
 
 **tax code certificate** means a tax code certificate under section 24I(2)
 
 **tax code notification** means a tax code notification under section 24I(1)
-
-.
 
 Section 3(1), definition of **tax deduction**: repeal.
 
@@ -216,13 +190,9 @@ Section 3(1), definition of **tax position**, paragraph (h): replace by the foll
 
 - **(h)** the availability of a tax loss component or loss balance, or the use of a tax loss component or loss balance:
 
-.
-
 Section 3(1), definition of **tax position**, paragraph (j): replace by the following:
 
 - **(j)** the balance of a tax account or memorandum account of any type or description, or a debit or credit to such an account:
-
-.
 
 Section 3(1), definition of **tax position**, paragraph (n): rebate is replaced by tax credit.
 
@@ -235,13 +205,11 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 ### Section 4A
 
-Section 4A(1)(b)(ii): replace by the following:
+Section 4A(1)﻿(b)﻿(ii): replace by the following:
 
 - **(ii)** paying, deducting, or withholding, or not paying, not deducting, or not withholding, an amount of tax; or
 
-.
-
-Section 4A(2)(a) to (bb): replace by the following:
+Section 4A(2)﻿(a) to (bb): replace by the following:
 
 - **(a)** a company is deemed to withhold FDP when a foreign dividend is paid to the company:
 
@@ -249,15 +217,11 @@ Section 4A(2)(a) to (bb): replace by the following:
 
 - **(bb)** a contribution deduction under the KiwiSaver Act 2006 is deemed to be made when payment is made of the net amount of a PAYE income payment:
 
-.
-
-Section 4A(2)(c) and (d): of a deduction is replaced by withheld or deducted in each place where it appears.
+Section 4A(2)﻿(c) and (d): of a deduction is replaced by withheld or deducted in each place where it appears.
 
 Section 4A(3), words before paragraph (a): replace by the following:
 
 - **(3)** References in this Act to tax liabilities for withholding or deducting an amount of tax, or making or accounting for amounts deducted or amounts withheld, under the PAYE rules, to the extent necessary, are also to be construed as including references to liabilities for withholding, deducting, making, or accounting for,—
-
-.
 
 Section 4A(4), words before paragraph (a):
 Where a taxpayer required to provide a return under any of sections NC 15, NF 4, NG 11, and NH 3 of the Income Tax Act 2004 is replaced by When a taxpayer has an obligation under any of sections RA 5, RA 6, RA 10, RA 15 to RA 19, RD 2, RD 4, RD 22, RE 20, RE 21, RF 13, RG 3, or RG 6 of the Income Tax Act 2007.
@@ -273,44 +237,38 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 ### Section 17
 
-Section 17(1C)(a)(ii): section OD 7, interpreted as if **relative** had the meaning set out in paragraph (b) of the definition in section OB 1, or OD 8(3) of the Income Tax Act 2004 is replaced by subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions), interpreted as if *relative* had the meaning set out in paragraph (b) of the definition in section YA 1, or the rules for the 1988 version provisions of that Act.
+Section 17(1C)﻿(a)﻿(ii): section OD 7, interpreted as if **relative** had the meaning set out in paragraph (b) of the definition in section OB 1, or OD 8(3) of the Income Tax Act 2004 is replaced by subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions), interpreted as if *relative* had the meaning set out in paragraph (b) of the definition in section YA 1, or the rules for the 1988 version provisions of that Act.
 
 ### Section 22
 
-Section 22(1)(c)(iii) and (iv): section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007 in each place where it appears.
+Section 22(1)﻿(c)﻿(iii) and (iv): section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007 in each place where it appears.
 
-Section 22(1)(c)(v):
+Section 22(1)﻿(c)﻿(v):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-Section 22(2)(c):
+Section 22(2)﻿(c):
 SSCWT rules apply and who makes any specified superannuation contribution is replaced by ESCT rules apply and who makes an employer’s superannuation contribution.
 
-Section 22(2)(f): replace by the following:
+Section 22(2)﻿(f): replace by the following:
 
 - **(f)** is a company that is an ICA company, a FDPA company, a BETA company, a BETA person, a PCA company, or a PCA person:
 
-.
+Section 22(2)﻿(j): foreign withholding payment dividend is replaced by foreign dividend.
 
-Section 22(2)(j): foreign withholding payment dividend is replaced by foreign dividend.
-
-Section 22(2)(k) and (kb): replace by the following:
+Section 22(2)﻿(k) and (kb): replace by the following:
 
 - **(k)** every credit and debit to the person’s memorandum accounts (other than a CTR account and an ASC account), and the amount of a credit attached to a dividend or distribution paid by the person:
 
-.
-
-Section 22(2)(l): specified superannuation contribution is replaced by employer’s superannuation contribution in each place where it appears.
+Section 22(2)﻿(l): specified superannuation contribution is replaced by employer’s superannuation contribution in each place where it appears.
 
 Section 22(2), words after the paragraphs:
 (for paragraphs (k) and (kb)) imputation year is replaced by (for paragraph (k)) the tax or income year (as applicable).
 
-Section 22(3) and (6)(b): deducted is replaced by withheld or deducted in each place where it appears.
+Section 22(3) and (6)﻿(b): deducted is replaced by withheld or deducted in each place where it appears.
 
-Section 22(7)(c): replace by the following:
+Section 22(7)﻿(c): replace by the following:
 
 - **(c)** accounts (whether contained in a manual, mechanical, or electronic format) to be maintained under the imputation rules, the FDP rules, or section OA 3 for accounts under subparts OE and OJ, and sections OP 97 to OP 108 of the Income Tax Act 2007, and any statement to be retained under section 31 or 71 of this Act:
-
-.
 
 ### Section 22A
 
@@ -544,8 +502,6 @@ An employee who wishes to have a tax code for their employment as a private dome
 
 The Commissioner may vary the requirements set out in sections 24B, 24H, and 24I for a person or a class of persons.
 
-.
-
 ### Section 25
 
 Section 25, heading and subsection (1): replace by the following:
@@ -562,9 +518,9 @@ Section 25, heading and subsection (1): replace by the following:
 
 - **(1B)** The person must prepare an RWT withholding certificate that contains the information set out in subsection (6).
 
-Section 25(2), (6)(a), (7), and (9): resident withholding income is replaced by resident passive income in each place where it appears.
+Section 25(2), (6)﻿(a), (7), and (9): resident withholding income is replaced by resident passive income in each place where it appears.
 
-Section 25(2)(a) and (b): that resident withholding tax deduction certificate is replaced by the RWT withholding certificate in each place where it appears.
+Section 25(2)﻿(a) and (b): that resident withholding tax deduction certificate is replaced by the RWT withholding certificate in each place where it appears.
 
 Section 25(2), (3), and (10): a resident withholding tax deduction certificate is replaced by an RWT withholding certificate in each place where it appears.
 
@@ -573,14 +529,14 @@ Every resident withholding tax deduction certificate shall is replaced by An RWT
 
 Section 25(9): resident withholding tax deduction certificate is replaced by RWT withholding certificate.
 
-Section 25(2), (2)(a) and (b), and (9):
+Section 25(2), (2)﻿(a) and (b), and (9):
 (in the case of a deduction of resident withholding tax made in accordance with section NF 3 of the Income Tax Act 2004) is replaced by (as applicable) in each place where it appears.
 
 Section 25(3): any deduction of resident withholding tax made during that year if the financial arrangement in relation to which the deduction of resident withholding tax was made is replaced by RWT withheld during that year for resident passive income that relates to a financial arrangement, if the financial arrangement.
 
 Section 25(3): tax deduction certificate is replaced by withholding certificate.
 
-Section 25(4)(a): make any resident withholding tax deductions is replaced by withhold RWT.
+Section 25(4)﻿(a): make any resident withholding tax deductions is replaced by withhold RWT.
 
 Section 25(4) and (5): a valid certificate of exemption is replaced by an RWT exemption certificate in each place where it appears.
 
@@ -604,15 +560,13 @@ Section 25(6) and (6A): replace by the following:
 
 Section 25(7): a resident withholding tax certificate with respect to any interest from which the person has in any tax year made a deduction of resident withholding tax is replaced by an RWT withholding certificate relating to any interest from which the person has in a tax year withheld RWT.
 
-Section 25(7)(b): replace by the following:
+Section 25(7)﻿(b): replace by the following:
 
 - **(b)** the RWT withheld was from resident passive income that is interest, and the amount was required to be withheld by the person under section RE 7 or RE 8 of the Income Tax Act 2007, and the total amount of the resident passive income, being interest, paid by the person in that tax year to the recipient of the interest is no more than $50,—
 
-.
-
 Section 25(11): replace by the following:
 
-- **(11)** In this section, a dividend that is resident passive income paid by an RWT proxy as described in section RE 3(1)(c) of the Income Tax Act 2007 is treated as being interest.
+- **(11)** In this section, a dividend that is resident passive income paid by an RWT proxy as described in section RE 3(1)﻿(c) of the Income Tax Act 2007 is treated as being interest.
 
 ### Section 26
 
@@ -622,7 +576,7 @@ Section 26(1): to make payments of resident withholding tax in relation to resid
 
 Section 26(1): each such amount of resident withholding income is replaced by each amount of resident passive income.
 
-Section 26(1)(a) to (d): replace by the following:
+Section 26(1)﻿(a) to (d): replace by the following:
 
 - **(a)** the amount of the resident passive income before withholding RWT:
 
@@ -632,15 +586,13 @@ Section 26(1)(a) to (d): replace by the following:
 
 - **(d)** the full name and last known address of the recipient of the payment or the person deriving the resident passive income, as applicable:
 
-.
-
 Section 26(2): in accordance with the Income Tax Act 2004 to pay resident withholding tax in relation to any amount paid to or derived (in the case of a deduction of resident withholding tax made in accordance with section NF 3 of that Act) is replaced by under the Income Tax Act 2007 to pay RWT for an amount of resident passive income paid to or derived (as applicable).
 
-Section 26(2): a valid certificate of exemption issued under section NF 9(1)(i) and (j) is replaced by an RWT exemption certificate given under section RE 27.
+Section 26(2): a valid certificate of exemption issued under section NF 9(1)﻿(i) and (j) is replaced by an RWT exemption certificate given under section RE 27.
 
-Section 26(2)(a): a resident withholding tax payment is replaced by the payment of RWT.
+Section 26(2)﻿(a): a resident withholding tax payment is replaced by the payment of RWT.
 
-Section 26(3) and (3)(a): specified dividends is replaced by dividends treated as interest in each place where it appears.
+Section 26(3) and (3)﻿(a): specified dividends is replaced by dividends treated as interest in each place where it appears.
 
 ### Section 27
 
@@ -663,22 +615,20 @@ A person who receives from a payment of resident passive income, that is interes
 Section 29(1):
 (not being a specified dividend) from which resident withholding tax has been deducted, or a dividend with an imputation credit or a dividend withholding payment credit attached or a conduit tax relief credit attached is replaced by (not being a dividend treated as interest) from which RWT has been withheld, or a dividend with an imputation credit, an FDP credit, or a CTR credit attached.
 
-Section 29(1)(d) and (e): replace by the following:
+Section 29(1)﻿(d) and (e): replace by the following:
 
 - **(d)** the amount of RWT withheld, if any:
 
 - **(e)** the amount of NRWT withheld, if any:
 
-.
+Section 29(1)﻿(i): a dividend withholding payment credit is replaced by an FDP credit.
 
-Section 29(1)(i): a dividend withholding payment credit is replaced by an FDP credit.
-
-Section 29(1)(ia): conduit tax relief credit is replaced by CTR credit.
+Section 29(1)﻿(ia): conduit tax relief credit is replaced by CTR credit.
 
 Section 29(1B):
 Australian imputation credit account company is replaced by Australian ICA company.
 
-Section 29(1C)(b): date of the emigration time, if the company is treated under section FCB 2 of the Income Tax Act 2004 is replaced by time of emigration, if the company is treated under section FL 2 of the Income Tax Act 2007.
+Section 29(1C)﻿(b): date of the emigration time, if the company is treated under section FCB 2 of the Income Tax Act 2004 is replaced by time of emigration, if the company is treated under section FL 2 of the Income Tax Act 2007.
 
 ### Section 30
 
@@ -698,7 +648,7 @@ Section 30A, words before paragraph (a): conduit tax relief company is replaced 
 
 Section 30A, words before paragraph (a): section MI 7 of the Income Tax Act 2004 is replaced by section OD 20 of the Income Tax Act 2007.
 
-Section 30A(b) and (c)(ii): conduit tax relief additional dividend is replaced by CTR additional dividend in each place where it appears.
+Section 30A(b) and (c)﻿(ii): conduit tax relief additional dividend is replaced by CTR additional dividend in each place where it appears.
 
 Section 30A(b): section LG 1 of the Income Tax Act 2004 is replaced by section LQ 5 of the Income Tax Act 2007.
 
@@ -714,11 +664,11 @@ Section 30B(g): section NF 8B of the Income Tax Act 2004 is replaced by section 
 
 ### Section 30C
 
-Section 30C(2)(b) and (c): dividend withholding payment credit is replaced by FDP credit in each place where it appears.
+Section 30C(2)﻿(b) and (c): dividend withholding payment credit is replaced by FDP credit in each place where it appears.
 
 ### Section 31
 
-Section 31(1)(e): section NF 8B of the Income Tax Act 2004 is replaced by section RE 24 of the Income Tax Act 2007.
+Section 31(1)﻿(e): section NF 8B of the Income Tax Act 2004 is replaced by section RE 24 of the Income Tax Act 2007.
 
 ### Section 32A
 
@@ -729,24 +679,22 @@ Section 32A(1): specified superannuation contributions is replaced by employer�
 
 ### Section 32B
 
-Section 32B, heading and subsections (1)(m) and (4):
+Section 32B, heading and subsections (1)﻿(m) and (4):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
 
-Section 32B(1)(a), (c), (k), and (l): specified superannuation contributions is replaced by employer’s superannuation contributions in each place where it appears.
+Section 32B(1)﻿(a), (c), (k), and (l): specified superannuation contributions is replaced by employer’s superannuation contributions in each place where it appears.
 
-Section 32B(1)(b): replace by the following:
+Section 32B(1)﻿(b): replace by the following:
 
 - **(b)** the amount of employer’s superannuation contributions for which ESCT has been withheld at the rate specified in schedule 1, part D, clause 1 of the Income Tax Act 2007:
 
-.
-
-Section 32B(1)(c): section NE 2A of the Income Tax Act 2004 is replaced by section RD 68 of the Income Tax Act 2007.
+Section 32B(1)﻿(c): section NE 2A of the Income Tax Act 2004 is replaced by section RD 68 of the Income Tax Act 2007.
 
 ### Section 32C
 
-Section 32C(1)(a) and (d), and (4):
+Section 32C(1)﻿(a) and (d), and (4):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
-Section 32C(1)(b): employer contributions to superannuation savings is replaced by employer-sourced superannuation savings.
+Section 32C(1)﻿(b): employer contributions to superannuation savings is replaced by employer-sourced superannuation savings.
 
 ### Section 32D
 
@@ -812,7 +760,7 @@ After section 32D: insert the following:
 
 ## 32F: Calculation of annual gross income when threshold met
 
-For the purposes of section 32E(2)(i), when the person is part of a group of companies, the person’s annual gross income is determined by—
+For the purposes of section 32E(2)﻿(i), when the person is part of a group of companies, the person’s annual gross income is determined by—
 
 - **(a)** including the total annual gross income in the tax year of other group companies; and
 
@@ -820,25 +768,25 @@ For the purposes of section 32E(2)(i), when the person is part of a group of com
 
 ## 32G: Evidence of annual gross income and consequences of failure to meet threshold
 
-- **(1)** This section applies when a person’s application for an RWT exemption certificate is based on their meeting the requirements in section 32E(2)(j).
+- **(1)** This section applies when a person’s application for an RWT exemption certificate is based on their meeting the requirements in section 32E(2)﻿(j).
 
 - **(2)** The person must provide evidence to satisfy the Commissioner of their annual gross income for the accounting year.
   They must provide the evidence within the 3-month period after the end of the accounting year.
 
 - **(3)** For the purposes of subsection (2), the Commissioner may require further evidence, and also for the purposes of section 32L.
 
-- **(4)** If the person’s annual gross income for the tax year referred to in section 32E(2)(j) is less than $2,000,000, they are liable for late payment penalties in relation to an amount received or derived by them that would have been withheld under the RWT rules, had they not held an RWT exemption certificate.
+- **(4)** If the person’s annual gross income for the tax year referred to in section 32E(2)﻿(j) is less than $2,000,000, they are liable for late payment penalties in relation to an amount received or derived by them that would have been withheld under the RWT rules, had they not held an RWT exemption certificate.
   Section 139B applies to the person as if—
 
   - **(a)** they had failed to withhold an amount of tax; and
 
   - **(b)** the default occurred on each day on which they received or derived a payment from which RWT would otherwise have been withheld.
 
-- **(5)** In the calculation of estimated annual gross income of a company that anticipates that it will be part of a group of companies for the tax year referred to in section 32E(2)(j), the estimated annual gross income of all other group companies is included.
+- **(5)** In the calculation of estimated annual gross income of a company that anticipates that it will be part of a group of companies for the tax year referred to in section 32E(2)﻿(j), the estimated annual gross income of all other group companies is included.
 
 - **(6)** Despite subsection (5), in the calculation of the annual gross income of a company for the purposes of this section, an amount of income derived by them or another company in the same group of companies from a transaction or series of related or connected transactions with another company in the group is excluded.
 
-- **(7)** Despite subsections (2) and (4), the Commissioner may provide an RWT exemption certificate to, or allow it to be retained by, a person who does not meet the requirements of section 32E(2)(j) if the Commissioner considers that the failure is solely a consequence of extraordinary circumstances that are—
+- **(7)** Despite subsections (2) and (4), the Commissioner may provide an RWT exemption certificate to, or allow it to be retained by, a person who does not meet the requirements of section 32E(2)﻿(j) if the Commissioner considers that the failure is solely a consequence of extraordinary circumstances that are—
 
   - **(a)** beyond the person’s reasonable control; and
 
@@ -911,7 +859,7 @@ For the purposes of section 32E(2)(i), when the person is part of a group of com
 
   - **(c)** the person should not have been provided with the certificate; or
 
-  - **(d)** the person’s exemption was based on a ground set out in section 32E(2)(i) or (j), and the evidence provided under section 32G—
+  - **(d)** the person’s exemption was based on a ground set out in section 32E(2)﻿(i) or (j), and the evidence provided under section 32G—
 
     - **(i)** shows the person did not meet the threshold; or
 
@@ -924,7 +872,7 @@ For the purposes of section 32E(2)(i), when the person is part of a group of com
 - **(2)** If the Commissioner cancels a certificate under subsection (1), the Commissioner must notify the person who must deliver the certificate to the Commissioner within a period of 5 days after the date of notification.
   The person must also comply with a request under section 32K(3) if asked by the Commissioner.
 
-- **(3)** Despite subsection (1), if the Commissioner considers that a person referred to in subsection (1)(a) to (d) is a person to whom section 32G applies and who has a further basis of exemption apart from that set out in the certificate, the Commissioner must not cancel the certificate except to provide a substitute certificate that has immediate effect.
+- **(3)** Despite subsection (1), if the Commissioner considers that a person referred to in subsection (1)﻿(a) to (d) is a person to whom section 32G applies and who has a further basis of exemption apart from that set out in the certificate, the Commissioner must not cancel the certificate except to provide a substitute certificate that has immediate effect.
 
 - **(4)** A person who receives a notice under subsection (2) must, within a period of 5 days after the date of receipt, notify all persons to whom they have shown the certificate for the purposes of obtaining an exemption under the RWT rules and from whom they expect to receive further payments of resident passive income of the cancellation.
 
@@ -983,8 +931,6 @@ For the purposes of section 32E(2)(i), when the person is part of a group of com
 
 - **(4)** If the company does not provide the information required under this section, the Commissioner may recover an amount equal to the amount of the foreign withholding tax as if it were income tax payable by the company.
 
-.
-
 ### Section 33
 
 Section 33(1B): section CW 34 or CW 35 of the Income Tax Act 2004 is replaced by section CW 41 or CW 42 of the Income Tax Act 2007.
@@ -996,41 +942,35 @@ Section 33: add the following:
 
 ### Section 33A
 
-Section 33A(1)(b)(iv): replace by the following:
+Section 33A(1)﻿(b)﻿(iv): replace by the following:
 
-- **(iv)** interest or a dividend that is resident passive income to which section RE 3(1)(c) of the Income Tax Act 2007 applies (other than interest for which an RWT withholding certificate did not have to be prepared under section 25(7)), from which RWT has been withheld at a rate other than that specified in—
+- **(iv)** interest or a dividend that is resident passive income to which section RE 3(1)﻿(c) of the Income Tax Act 2007 applies (other than interest for which an RWT withholding certificate did not have to be prepared under section 25(7)), from which RWT has been withheld at a rate other than that specified in—
 
   - **(A)** schedule 1, part D, table 1, row 3 of the Income Tax Act 2007 if that person’s annual gross income is more than $38,000 but not more than $60,000; or
 
   - **(B)** schedule 1, part D, table 1, row 4 or 5 of the Income Tax Act 2007 if that person’s annual gross income is more than $60,000; and
 
-.
+Section 33A(1)﻿(b)﻿(v)﻿(A): schedule 19, clause 8(b) of the Income Tax Act 2004 is replaced by schedule 2, part B, table 1, row 2 of the Income Tax Act 2007.
 
-Section 33A(1)(b)(v)(A): schedule 19, clause 8(b) of the Income Tax Act 2004 is replaced by schedule 2, part B, table 1, row 2 of the Income Tax Act 2007.
+Section 33A(1)﻿(b)﻿(v)﻿(B): schedule 19, clause 8(c) of the Income Tax Act 2004 is replaced by schedule 2, part B, table 1, row 3 of the Income Tax Act 2007.
 
-Section 33A(1)(b)(v)(B): schedule 19, clause 8(c) of the Income Tax Act 2004 is replaced by schedule 2, part B, table 1, row 3 of the Income Tax Act 2007.
+Section 33A(1)﻿(b)﻿(vi)﻿(A): schedule 19, clause 5A of the Income Tax Act 2004 is replaced by schedule 2, part A, clause 5 of the Income Tax Act 2007.
 
-Section 33A(1)(b)(vi)(A): schedule 19, clause 5A of the Income Tax Act 2004 is replaced by schedule 2, part A, clause 5 of the Income Tax Act 2007.
+Section 33A(1)﻿(b)﻿(vi)﻿(B): schedule 19, clause 5B of the Income Tax Act 2004 is replaced by schedule 2, part A, clause 6 of the Income Tax Act 2007.
 
-Section 33A(1)(b)(vi)(B): schedule 19, clause 5B of the Income Tax Act 2004 is replaced by schedule 2, part A, clause 6 of the Income Tax Act 2007.
+Section 33A(1)﻿(b)﻿(x)﻿(B): replace by the following:
 
-Section 33A(1)(b)(x)(B): replace by the following:
+- **(B)** was not resident passive income to which section RE 3(1)﻿(c) of the Income Tax Act 2007 applies; and
 
-- **(B)** was not resident passive income to which section RE 3(1)(c) of the Income Tax Act 2007 applies; and
-
-.
-
-Section 33A(1)(c): replace by the following:
+Section 33A(1)﻿(c): replace by the following:
 
 - **(c)** does not receive income from employment from which an amount of tax is withheld or deducted and the amount is determined in whole or in part by a special tax code certificate issued under section 24F; and
 
-.
+Section 33A(1)﻿(d) and (e): family certificate of entitlement is replaced by family notice of entitlement in each place where it appears.
 
-Section 33A(1)(d) and (e): family certificate of entitlement is replaced by family notice of entitlement in each place where it appears.
+Section 33A(1)﻿(f): department for the time being responsible for the administration of the Social Security Act 1964 a subpart KD credit under section KD 2 of the Income Tax Act 2004 for which the amount of family credit abatement under that section is greater than nil is replaced by administering department a family assistance credit for which the amount of family credit abatement under section MD 13 of the Income Tax Act 2007 is greater than zero.
 
-Section 33A(1)(f): department for the time being responsible for the administration of the Social Security Act 1964 a subpart KD credit under section KD 2 of the Income Tax Act 2004 for which the amount of family credit abatement under that section is greater than nil is replaced by administering department a family assistance credit for which the amount of family credit abatement under section MD 13 of the Income Tax Act 2007 is greater than zero.
-
-Section 33A(2)(cb) to (m): replace by the following:
+Section 33A(2)﻿(cb) to (m): replace by the following:
 
 - **(d)** received total income of more than $200 that included—
 
@@ -1045,8 +985,6 @@ Section 33A(2)(cb) to (m): replace by the following:
 - **(g)** has carried forward to the income year a tax credit under section LE 3 of the Income Tax Act 2007; or
 
 - **(h)** held an RWT exemption certificate under section 32E at any time in the tax year; or
-
-.
 
 ### Section 36
 
@@ -1074,9 +1012,7 @@ Section 39: add the following:
 
 - **(5)** For the tax year corresponding to the income year or years in which the change of balance date occurs, the basic tax rate for the purposes of the Income Tax Act 2007 and this Act is the rate that would apply if the person’s taxable income for the tax year were calculated using the formula—
 
-| 365 |
-| --- |
-| income year days × taxable income. |
+> 365 ÷ (income year days × taxable income).
 
 - **(6)** In the formula,—
 
@@ -1086,17 +1022,17 @@ Section 39: add the following:
 
 ### Section 39B
 
-Section 39B(2)(b): sections MB 19 to MB 23, as relevant, and schedule 13, part B of the Income Tax Act 2004 is replaced by sections RC 20 to RC 25, as relevant, and schedule 3, part B of the Income Tax Act 2007.
+Section 39B(2)﻿(b): sections MB 19 to MB 23, as relevant, and schedule 13, part B of the Income Tax Act 2004 is replaced by sections RC 20 to RC 25, as relevant, and schedule 3, part B of the Income Tax Act 2007.
 
-Section 39B(4)(b): sections MB 20 to MB 23, as relevant, and schedule 13, part B of the Income Tax Act 2004 is replaced by sections RC 21 to RC 25, as relevant, and schedule 3, part B of the Income Tax Act 2007.
+Section 39B(4)﻿(b): sections MB 20 to MB 23, as relevant, and schedule 13, part B of the Income Tax Act 2004 is replaced by sections RC 21 to RC 25, as relevant, and schedule 3, part B of the Income Tax Act 2007.
 
 ### Section 41
 
-Section 41, heading, and subsections (3)(b) and (4)(a): subpart KD credit is replaced by family assistance credit in each place where it appears.
+Section 41, heading, and subsections (3)﻿(b) and (4)﻿(a): subpart KD credit is replaced by family assistance credit in each place where it appears.
 
-Section 41(1) and (3)(a): subpart KD of the Income Tax Act 2004 is replaced by subparts MA to MF and MZ of the Income Tax Act 2007 in each place where it appears.
+Section 41(1) and (3)﻿(a): subpart KD of the Income Tax Act 2004 is replaced by subparts MA to MF and MZ of the Income Tax Act 2007 in each place where it appears.
 
-Section 41(3)(a): family certificate of entitlement is replaced by family notice of entitlement.
+Section 41(3)﻿(a): family certificate of entitlement is replaced by family notice of entitlement.
 
 After section 41(5): insert the following:
 
@@ -1114,7 +1050,7 @@ After section 41(5): insert the following:
 
     - **(iii)** the date allowed by the Commissioner on application.
 
-- **(8)** An application under subsection (7)(b)(iii) for an extension of time to make an election is treated as if it were an application under section 37 in relation to a return of income for the later of the tax years referred to in subsection (7)(b)(i) and (ii).
+- **(8)** An application under subsection (7)﻿(b)﻿(iii) for an extension of time to make an election is treated as if it were an application under section 37 in relation to a return of income for the later of the tax years referred to in subsection (7)﻿(b)﻿(i) and (ii).
 
 ### Section 41A
 
@@ -1163,19 +1099,19 @@ Section 41A: replace by the following:
 
 ### Section 43A
 
-Section 43A(2)(d)(iii) and (6)(b)(i): dividend withholding payment is replaced by FDP in each place where it appears.
+Section 43A(2)﻿(d)﻿(iii) and (6)﻿(b)﻿(i): dividend withholding payment is replaced by FDP in each place where it appears.
 
 Section 43A(4) and (5): imputation year is replaced by tax year in each place where it appears.
 
-Section 43A(6)(b)(i): net loss available is replaced by loss balance.
+Section 43A(6)﻿(b)﻿(i): net loss available is replaced by loss balance.
 
-Section 43A(6)(b)(iii): net loss is replaced by tax loss or loss balance.
+Section 43A(6)﻿(b)﻿(iii): net loss is replaced by tax loss or loss balance.
 
 Section 43A(7): imputation return is replaced by annual ICA return.
 
 ### Section 44A
 
-Section 44A, heading, and subsections (1)(a) to (d) and (2):
+Section 44A, heading, and subsections (1)﻿(a) to (d) and (2):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
 
 ### Section 44B
@@ -1211,7 +1147,7 @@ After section 44C: insert the following:
 
 ### Section 46
 
-Section 46(5)(f): paid under subpart KD of the Income Tax Act 2004 is replaced by paid under subparts MA to MF and MZ of the Income Tax Act 2007.
+Section 46(5)﻿(f): paid under subpart KD of the Income Tax Act 2004 is replaced by paid under subparts MA to MF and MZ of the Income Tax Act 2007.
 
 Section 46(7): section OB 2(2) of the Income Tax Act 2004, be a source deduction payment is replaced by section RD 3(2) to (4) of the Income Tax Act 2007, be a PAYE income payment.
 
@@ -1219,7 +1155,7 @@ Section 46(7): section OB 2(2) of the Income Tax Act 2004, be a source deduction
 
 Section 46A(5), definition of **child tax credit**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
-Section 46A(5), definition of **weekly compensation**: paragraph (b)(ix) or (x) of the definition of **salary or wages** in section OB 1 of the Income Tax Act 2004 is replaced by section RD 5(6)(b) and (7) of the Income Tax Act 2007.
+Section 46A(5), definition of **weekly compensation**: paragraph (b)﻿(ix) or (x) of the definition of **salary or wages** in section OB 1 of the Income Tax Act 2004 is replaced by section RD 5(6)﻿(b) and (7) of the Income Tax Act 2007.
 
 ### New sections 46B to 46E
 
@@ -1242,7 +1178,7 @@ After section 46A: insert the following:
 
   - **(a)** for a return for each of the first 3 quarters of a tax year, 20 days after the end of the quarter:
 
-  - **(b)** for a return for the final quarter of a tax year, 31 May after the end of the quarter, unless subsection (4)(a) applies.
+  - **(b)** for a return for the final quarter of a tax year, 31 May after the end of the quarter, unless subsection (4)﻿(a) applies.
 
 - **(4)** If an employer chooses to pay FBT under sections RD 50 and RD 53 of the Income Tax Act 2007, and the result of the calculation is—
 
@@ -1285,8 +1221,6 @@ After section 46A: insert the following:
 
 - **(2)** The employer must provide the information within 2 months after notifying the Commissioner that an assessment for the final quarter or year has been made.
 
-.
-
 ### Section 47
 
 Section 47: replace by the following:
@@ -1301,7 +1235,7 @@ Section 47: replace by the following:
 
   - **(b)** when the employer or PAYE intermediary has withheld the ESCT during the second payment period, no later than the 5th of the month following the month in which the ESCT was withheld:
 
-  - **(c)** despite paragraphs (a) and (b), if the employer or PAYE intermediary is required to pay an amount of tax to the Commissioner under section RD 4(1)(a) of the Income Tax Act 2007, no later than the 20th of the following month in which the amount was withheld.
+  - **(c)** despite paragraphs (a) and (b), if the employer or PAYE intermediary is required to pay an amount of tax to the Commissioner under section RD 4(1)﻿(a) of the Income Tax Act 2007, no later than the 20th of the following month in which the amount was withheld.
 
 ### Section 48
 
@@ -1328,9 +1262,9 @@ Section 49, heading and subsection (1): replace by the following:
 
 Section 49(2): non-resident withholding tax deduction certificate is replaced by NRWT withholding certificate.
 
-Section 49(2)(a): making the deduction or payment is replaced by withholding or paying the NRWT.
+Section 49(2)﻿(a): making the deduction or payment is replaced by withholding or paying the NRWT.
 
-Section 49(2)(d) to (g): replace by the following:
+Section 49(2)﻿(d) to (g): replace by the following:
 
 - **(d)** the year in which the NRWT to which the certificate relates was withheld:
 
@@ -1340,15 +1274,13 @@ Section 49(2)(d) to (g): replace by the following:
 
 - **(g)** the amount of NRWT paid:
 
-.
+Section 49(4)﻿(a): make any deductions on account of non-resident withholding tax is replaced by withhold NRWT.
 
-Section 49(4)(a): make any deductions on account of non-resident withholding tax is replaced by withhold NRWT.
-
-Section 49(4), words after the paragraphs, and subsection (4B)(a): non-resident withholding tax deduction certificates is replaced by NRWT withholding certificates in each place where it appears.
+Section 49(4), words after the paragraphs, and subsection (4B)﻿(a): non-resident withholding tax deduction certificates is replaced by NRWT withholding certificates in each place where it appears.
 
 Section 49(4B): section FCB 2 of the Income Tax Act 2004 is replaced by section FL 2(1) of the Income Tax Act 2007.
 
-Section 49(4B) and (4C)(c): date of the emigration time is replaced by time of emigration in each place where it appears.
+Section 49(4B) and (4C)﻿(c): date of the emigration time is replaced by time of emigration in each place where it appears.
 
 Section 49(4C): tax deduction certificates is replaced by withholding certificates.
 
@@ -1374,7 +1306,7 @@ Section 51, heading and subsection (1): replace by the following:
 
 Section 51(2), words before paragraph (a): a deduction of resident withholding tax is replaced by RWT withheld.
 
-Section 51(2)(d) to (g): replace by the following:
+Section 51(2)﻿(d) to (g): replace by the following:
 
 - **(d)** whether the resident passive income is interest, a dividend treated as interest, or a dividend to which section RE 9(2) of the Income Tax Act 2007 applies; and
 
@@ -1384,22 +1316,18 @@ Section 51(2)(d) to (g): replace by the following:
 
 - **(g)** the tax rate for RWT that applied to the resident passive income; and
 
-.
-
 Section 51(2A):
 If the person has paid interest or specified dividends to another person (the **recipient**) and has not deducted resident withholding tax because the recipient holds a valid certificate of exemption is replaced by If the person has paid interest, a dividend treated as interest, or a dividend to which section RE 9(2) of the Income Tax Act 2007 applies to another person (the **recipient**) and has not withheld RWT because the person holds an RWT exemption certificate.
 
-Section 51(2A)(b) and (c): replace by the following:
+Section 51(2A)﻿(b) and (c): replace by the following:
 
 - **(b)** the total interest, dividends treated as interest, or dividends to which section RE 9(2) of the Income Tax Act 2007 applies that are paid to the recipient; and
 
-- **(c)** the recipient’s tax file number, unless the recipient is, at the time of payment, a person to whom any of section 32E(2)(a) to (c) applies; and
+- **(c)** the recipient’s tax file number, unless the recipient is, at the time of payment, a person to whom any of section 32E(2)﻿(a) to (c) applies; and
 
-.
+Section 51(4)﻿(a) and (5): a valid certificate of exemption is replaced by an RWT exemption certificate in each place where it appears.
 
-Section 51(4)(a) and (5): a valid certificate of exemption is replaced by an RWT exemption certificate in each place where it appears.
-
-Section 51(4)(a): deduct resident withholding tax is replaced by withhold RWT.
+Section 51(4)﻿(a): deduct resident withholding tax is replaced by withhold RWT.
 
 Section 51(5): make resident withholding tax deductions is replaced by withhold RWT.
 
@@ -1407,9 +1335,9 @@ Section 51(5B): section FCB 2 of the Income Tax Act 2004 is replaced by section 
 
 Section 51(5B): emigration time is replaced by time of emigration.
 
-Section 51(5C)(c): date of the emigration time is replaced by time of emigration.
+Section 51(5C)﻿(c): date of the emigration time is replaced by time of emigration.
 
-Section 51(7): is resident withholding income under section NF 2(1A)(b) of the Income Tax Act 2004 is replaced by to which section RE 3(c) of the Income Tax Act 2007 applies.
+Section 51(7): is resident withholding income under section NF 2(1A)﻿(b) of the Income Tax Act 2004 is replaced by to which section RE 3(c) of the Income Tax Act 2007 applies.
 
 ### Section 52
 
@@ -1429,19 +1357,17 @@ A person who in a year pays an amount of resident passive income that is interes
 
 - **(c)** that is paid to a person other than a person who holds an RWT exemption certificate,—
 
-.
-
 Section 52(e): resident withholding income is replaced by resident passive income.
 
 ### Section 53
 
-Section 53(1)(a) and (c): a certificate of exemption is replaced by an RWT exemption certificate in each place where it appears.
+Section 53(1)﻿(a) and (c): a certificate of exemption is replaced by an RWT exemption certificate in each place where it appears.
 
-Section 53(1)(b)(iv): a valid certificate of exemption is replaced by an RWT exemption certificate.
+Section 53(1)﻿(b)﻿(iv): a valid certificate of exemption is replaced by an RWT exemption certificate.
 
-Section 53(1)(c): resident withholding tax is replaced by RWT.
+Section 53(1)﻿(c): resident withholding tax is replaced by RWT.
 
-Section 53(1)(d): no deduction of resident withholding tax has been made under section NF 2(8) of the Income Tax Act 2004 is replaced by RWT has not been withheld under section RE 6 of the Income Tax Act 2007.
+Section 53(1)﻿(d): no deduction of resident withholding tax has been made under section NF 2(8) of the Income Tax Act 2004 is replaced by RWT has not been withheld under section RE 6 of the Income Tax Act 2007.
 
 ### Section 54
 
@@ -1449,11 +1375,9 @@ Section 54, heading: *resident withholding income* is replaced by *resident pass
 
 Section 54(1): to make a deduction of resident withholding tax in respect of any amount of resident withholding income paid to or derived (in the case of a deduction of resident withholding tax made in accordance with section NF 3 of the Income Tax Act 2004) is replaced by to withhold RWT for an amount of resident passive income paid to or derived (as applicable).
 
-Section 54(1)(b): replace by the following:
+Section 54(1)﻿(b): replace by the following:
 
 - **(b)** the total resident passive income of the recipient in the tax year for which RWT was required to be withheld by the payer:
-
-.
 
 ### Section 56
 
@@ -1468,12 +1392,12 @@ HH 7 of the Income Tax Act 2004 is replaced by 93B in each place where it appear
 
 ### Section 61
 
-Section 61(1)(b) and proviso:
+Section 61(1)﻿(b) and proviso:
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
 
 ### Section 64
 
-Section 64: a determination in respect of a notional distribution under section ME 35(1)(b) of the Income Tax Act 2004 is replaced by an election in relation to a notional distribution under section OB 79 of the Income Tax Act 2007.
+Section 64: a determination in respect of a notional distribution under section ME 35(1)﻿(b) of the Income Tax Act 2004 is replaced by an election in relation to a notional distribution under section OB 79 of the Income Tax Act 2007.
 
 Section 64(b): section CD 24(2) of the Income Tax Act 2004 is replaced by section CD 33(2) of the Income Tax Act 2007.
 
@@ -1489,15 +1413,15 @@ Section 66(1), (4), and (5): policyholder credit account person is replaced by P
 
 Section 66(1), (4), and (5): policyholder credit account return is replaced by PCA return in each place where it appears.
 
-Section 66(2)(b): section ME 23 of the Income Tax Act 2004 is replaced by sections OJ 12 to OJ 18 of the Income Tax Act 2007.
+Section 66(2)﻿(b): section ME 23 of the Income Tax Act 2004 is replaced by sections OJ 12 to OJ 18 of the Income Tax Act 2007.
 
 ### Section 67
 
 Section 67, heading and subsection (1): imputation credit account company is replaced by ICA company in each place where it appears.
 
-Section 67(1)(c): section CD 6 or CD 7 of the Income Tax Act 2004 is replaced by section CD 7 or CD 8 of the Income Tax Act 2007.
+Section 67(1)﻿(c): section CD 6 or CD 7 of the Income Tax Act 2004 is replaced by section CD 7 or CD 8 of the Income Tax Act 2007.
 
-Section 67(1)(eb):
+Section 67(1)﻿(eb):
 Australian imputation credit account company is replaced by Australian ICA company.
 
 Section 67(2): imputation year corresponding with that income year is replaced by tax year.
@@ -1532,7 +1456,7 @@ If a CTR company attaches a CTR credit to a dividend, the company must include t
 
 ### Section 68B
 
-Section 68B(1)(d): base ratio is replaced by Maori authority credit ratio.
+Section 68B(1)﻿(d): base ratio is replaced by Maori authority credit ratio.
 
 ### Section 69
 
@@ -1554,7 +1478,7 @@ Section 69: replace by the following:
 
     - **(i)** the opening balance and closing balance of the company’s branch equivalent tax account for the tax year:
 
-    - **(ii)** the amount and source of all credits and debits to the company’s branch equivalent tax account for the tax year that have arisen as described in sections OA 5(5)(a) and OA 6(5)(a) of that Act:
+    - **(ii)** the amount and source of all credits and debits to the company’s branch equivalent tax account for the tax year that have arisen as described in sections OA 5(5)﻿(a) and OA 6(5)﻿(a) of that Act:
 
   - **(f)** when the company is a conduit tax relief (CTR) company for the tax year,—
 
@@ -1566,7 +1490,7 @@ Section 69: replace by the following:
 
     - **(i)** the opening balance and closing balance of the company’s policyholder credit account for the tax year:
 
-    - **(ii)** the amount and source of all credits and debits to the company’s policyholder credit account for the tax year that have arisen as described in sections OA 5(7)(a) and OA 6(7)(a) of that Act:
+    - **(ii)** the amount and source of all credits and debits to the company’s policyholder credit account for the tax year that have arisen as described in sections OA 5(7)﻿(a) and OA 6(7)﻿(a) of that Act:
 
   - **(h)** when the company is a public unit trust or a group investment fund that derives category A income—
 
@@ -1586,11 +1510,11 @@ Section 69: replace by the following:
 
 Section 69B(1): the imputation year that corresponds with is omitted.
 
-Section 69B(2)(a) to (d): imputation year is replaced by tax year in each place where it appears.
+Section 69B(2)﻿(a) to (d): imputation year is replaced by tax year in each place where it appears.
 
-Section 69B(2)(b): sections MK 4 and MK 5 of the Income Tax Act 2004 is replaced by sections OK 2 to OK 18 of the Income Tax Act 2007.
+Section 69B(2)﻿(b): sections MK 4 and MK 5 of the Income Tax Act 2004 is replaced by sections OK 2 to OK 18 of the Income Tax Act 2007.
 
-Section 69B(2)(c): section MK 8 of the Income Tax Act 2004 is replaced by sections OK 21 and OK 22 of that Act.
+Section 69B(2)﻿(c): section MK 8 of the Income Tax Act 2004 is replaced by sections OK 21 and OK 22 of that Act.
 
 ### Section 70
 
@@ -1602,9 +1526,9 @@ Section 70(2B) and (4): an imputation year is replaced by a tax year in each pla
 
 Section 70(2), (2B), and (3): imputation year is replaced by tax year in each place where it appears.
 
-Section 70(2B): section ME 5(2)(eb) or ME 12(2)(da) of the Income Tax Act 2004 is replaced by section OB 34, OB 35, OP 32, or OP 33 of the Income Tax Act 2007.
+Section 70(2B): section ME 5(2)﻿(eb) or ME 12(2)﻿(da) of the Income Tax Act 2004 is replaced by section OB 34, OB 35, OP 32, or OP 33 of the Income Tax Act 2007.
 
-Section 70(2B)(b): section MD 2 of the Income Tax Act 2004 is replaced by sections RM 13 to RM 17, RM 32, and RZ 6 of the Income Tax Act 2007.
+Section 70(2B)﻿(b): section MD 2 of the Income Tax Act 2004 is replaced by sections RM 13 to RM 17, RM 32, and RZ 6 of the Income Tax Act 2007.
 
 ### Section 70B
 
@@ -1654,8 +1578,6 @@ A foreign dividend payment (FDPA) company must, not later than the time allowed 
 
   - **(b)** notify the Commissioner that payment of some or all of the FDP is satisfied by reducing the tax loss.
 
-.
-
 ### Section 72
 
 Section 72, heading: *Dividend withholding payment account* is replaced by *Annual FDPA*.
@@ -1679,9 +1601,9 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 Section 74, heading and subsection (2): imputation return is replaced by ICA return in each place where it appears.
 
-Section 74(1)(b): imputation credit account company is replaced by ICA company.
+Section 74(1)﻿(b): imputation credit account company is replaced by ICA company.
 
-Section 74(1)(c):
+Section 74(1)﻿(c):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 Section 74(2): an imputation year if the group has no liability to make a payment under section ME 14(3) of the Income Tax Act 2004 for the imputation year is replaced by a tax year if the group has no liability to make a payment under section OP 6 of the Income Tax Act 2007 for the tax year.
@@ -1700,7 +1622,7 @@ Section 78, heading: *branch equivalent tax account persons* is replaced by *BET
 
 Section 78(1), (4), and (5): branch equivalent tax account is replaced by BETA in each place where it appears.
 
-Section 78(2)(b): in accordance with section MF 13 of the Income Tax Act 2004 is replaced by as described in sections OA 5(5) and OA 6(5) of the Income Tax Act 2007.
+Section 78(2)﻿(b): in accordance with section MF 13 of the Income Tax Act 2004 is replaced by as described in sections OA 5(5) and OA 6(5) of the Income Tax Act 2007.
 
 ### New sections 78B to 78F
 
@@ -1755,8 +1677,6 @@ A taxpayer who has a tax credit for an amount of underlying foreign tax must pro
 
 - **(b)** a further time that the Commissioner may allow, having regard to the time allowed for applications under section 78B.
 
-.
-
 ### Section 79
 
 Section 79:
@@ -1773,13 +1693,13 @@ Section 80C(1A): resident withholding income that had insufficient resident with
 
 ### Section 80D
 
-Section 80D(1)(c)(iii): section NC 16 of the Income Tax Act 2004 to furnish the Commissioner with an employer monthly schedule relating to a source deduction payment is replaced by section RD 4(2) of the Income Tax Act 2007 to provide to the Commissioner an employer monthly schedule relating to a PAYE income payment.
+Section 80D(1)﻿(c)﻿(iii): section NC 16 of the Income Tax Act 2004 to furnish the Commissioner with an employer monthly schedule relating to a source deduction payment is replaced by section RD 4(2) of the Income Tax Act 2007 to provide to the Commissioner an employer monthly schedule relating to a PAYE income payment.
 
 ### Section 80E
 
-Section 80E(2)(c): source deductions or withholding deductions is replaced by tax withheld for PAYE income payments and other income.
+Section 80E(2)﻿(c): source deductions or withholding deductions is replaced by tax withheld for PAYE income payments and other income.
 
-Section 80E(2)(ea): certificate of entitlement has been issued under section KD 5 of the Income Tax Act 2004 is replaced by notice of entitlement has been given under section 80KD.
+Section 80E(2)﻿(ea): certificate of entitlement has been issued under section KD 5 of the Income Tax Act 2004 is replaced by notice of entitlement has been given under section 80KD.
 
 ### Section 80F
 
@@ -1788,7 +1708,7 @@ RWT deduction certificate is replaced by RWT withholding certificate.
 
 ### Section 80H
 
-Section 80H(3)(c) and (d): section MD 1(1A) of the Income Tax Act 2004 is replaced by section RM 5 of the Income Tax Act 2007 in each place where it appears.
+Section 80H(3)﻿(c) and (d): section MD 1(1A) of the Income Tax Act 2004 is replaced by section RM 5 of the Income Tax Act 2007 in each place where it appears.
 
 ### New Part 3B
 
@@ -1848,9 +1768,9 @@ After section 80I: insert the following:
 
   - **(d)** in the case of a child that has died or is given up for adoption, a birth certificate or other evidence verifying the birth or existence of the child for whom an entitlement to a tax credit arises.
 
-- **(3)** Subsection (2)(a) does not apply if the Commissioner considers that the Commissioner has enough evidence of a signatory’s income from employment.
+- **(3)** Subsection (2)﻿(a) does not apply if the Commissioner considers that the Commissioner has enough evidence of a signatory’s income from employment.
 
-- **(4)** Subsection (2)(d) does not apply to an application made by a person who is an adoptive parent, as that term is defined in the Adoption Act 1955.
+- **(4)** Subsection (2)﻿(d) does not apply to an application made by a person who is an adoptive parent, as that term is defined in the Adoption Act 1955.
 
 ## 80KC: When tax file number of child does not accompany application
 
@@ -2008,9 +1928,9 @@ A notice of entitlement issued under section 80KD—
 
     - **(ii)** a period of not more than 56 days, starting on the first day referred to in paragraph (a).
 
-- **(4)** Subsection (5) applies when the chief executive pays the family support for part of the 56-day period referred to in subsection (3)(b)(ii).
+- **(4)** Subsection (5) applies when the chief executive pays the family support for part of the 56-day period referred to in subsection (3)﻿(b)﻿(ii).
 
-- **(5)** The period referred to in subsection (3)(b)(ii) is reduced by the period for which the chief executive paid the family support.
+- **(5)** The period referred to in subsection (3)﻿(b)﻿(ii) is reduced by the period for which the chief executive paid the family support.
 
 ## 80KL: Payment of instalments into accounts
 
@@ -2133,7 +2053,7 @@ In determining the amount of family assistance credit that is payable under sect
 
 - **(4)** The chief executive must, not later than 31 May in the tax year in which the summary is provided under subsection (3), give the Commissioner—
 
-  - **(a)** a copy of every summary given by the chief executive under subsection (3)(a); and
+  - **(a)** a copy of every summary given by the chief executive under subsection (3)﻿(a); and
 
   - **(b)** any other information required by the Commissioner.
 
@@ -2197,9 +2117,7 @@ In determining the amount of family assistance credit that is payable under sect
 
 - **(3)** The person is entitled to a tax credit for the tax year of an amount calculated using the formula—
 
-| tax credit |  | + |  | ( | (final instalment |  | − |  | parental tax credit) |  | × |  | 13 |  | ) | . |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 14 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 
 - **(4)** In the formula in subsection (3),—
 
@@ -2221,9 +2139,7 @@ In determining the amount of family assistance credit that is payable under sect
 
 - **(6)** The person is entitled to a tax credit for the tax year equal to an amount calculated using the formula—
 
-| tax credit |  | + |  | total amount of instalments |
-| --- | --- | --- | --- | --- |
-|  |  | 53. |  |  |
+> tax credit + (total amount of instalments ÷ 53).
 
 - **(7)** In the formula in subsection (6),—
 
@@ -2235,13 +2151,11 @@ In determining the amount of family assistance credit that is payable under sect
 
   - **(b)** **total amount of instalments** is the total amount of the instalments received by the person in the tax year.
 
-.
-
 ### Section 81
 
-Section 81(4)(lb): section MBA 5 of the Income Tax Act 2004 is replaced by section RP 18 of the Income Tax Act 2007.
+Section 81(4)﻿(lb): section MBA 5 of the Income Tax Act 2004 is replaced by section RP 18 of the Income Tax Act 2007.
 
-Section 81(4)(lb): associated is replaced by connected in each place where it appears.
+Section 81(4)﻿(lb): associated is replaced by connected in each place where it appears.
 
 ### Section 83
 
@@ -2253,19 +2167,15 @@ Section 83(7), after the definition of **entitlement card**: add the following:
 
 ### Section 84
 
-Section 84(1)(a) and (4): subpart KD credit is replaced by family assistance credit in each place where it appears.
+Section 84(1)﻿(a) and (4): subpart KD credit is replaced by family assistance credit in each place where it appears.
 
 Section 84(6), before the definition of **qualifying person**: insert the following:
 
 **family assistance credit** means an interim instalment of a family assistance credit
 
-.
-
 Section 84(6), definition of **qualifying person**: replace by the following:
 
 **qualifying person** means a person who meets the requirements of sections MC 3 to MC 6(a) of the Income Tax Act 2007, and includes a person entitled to a tax credit under section MD 10 or ME 1 of that Act
-
-.
 
 Section 84(6), definition of **subpart KD credit**: repeal.
 
@@ -2275,15 +2185,15 @@ Section 85F(3), definitions of **company** and **large budget screen production 
 
 ### Section 85G
 
-Section 85G(1)(a), (4)(a) and (b): subpart KD credit is replaced by family assistance credit in each place where it appears.
+Section 85G(1)﻿(a), (4)﻿(a) and (b): subpart KD credit is replaced by family assistance credit in each place where it appears.
 
-Section 85G(1)(a): a specified benefit, or as the case may be, cease to be entitled to: omit.
+Section 85G(1)﻿(a): a specified benefit, or as the case may be, cease to be entitled to: omit.
 
-Section 85G(1)(a): section KD 6(1) of the Income Tax Act 2004 is replaced by section 80KN.
+Section 85G(1)﻿(a): section KD 6(1) of the Income Tax Act 2004 is replaced by section 80KN.
 
-Section 85G(1)(b): section KD 2 or sections KD 2 and KD 3 is replaced by sections MD 1, or MD 1 and ME 1.
+Section 85G(1)﻿(b): section KD 2 or sections KD 2 and KD 3 is replaced by sections MD 1, or MD 1 and ME 1.
 
-Section 85G(1)(c): section KD 5(10) is replaced by section 80KH.
+Section 85G(1)﻿(c): section KD 5(10) is replaced by section 80KH.
 
 Section 85G(4): subpart KD of the Income Tax Act 2004 is replaced by subparts MA to MF and MZ of the Income Tax Act 2007.
 
@@ -2291,13 +2201,9 @@ Section 85G(6), before the definition of **qualifying person**: insert the follo
 
 **family assistance credit** means an interim instalment of a family assistance credit
 
-.
-
 Section 85G(6), definition of **qualifying person**: replace by the following:
 
 **qualifying person** means a person who meets the requirements in sections MC 3 to MC 6(a) of the Income Tax Act 2007, and includes a person entitled to a tax credit under section MD 10 or ME 1 of that Act
-
-.
 
 Section 85G(6), definitions of **specified benefit** and **subpart KD credit**: repeal.
 
@@ -2311,33 +2217,31 @@ Section 89C(i): replace by the following:
 
 - **(i)** the assessment is made following the failure by a taxpayer to withhold or deduct an amount required to be withheld or deducted by a tax law or to account for an amount withheld or deducted in the manner required by a tax law; or
 
-.
-
 Section 89C(m): rebate of income tax under subpart KD of the Income Tax Act 2004 is replaced by tax credit identified in subparts MA to MF and MZ of the Income Tax Act 2007.
 
 ### Section 89N
 
-Section 89N(1)(c)(iii) and (v): section OD 8(3) of the Income Tax Act 2004 is replaced by the 1988 version provisions in subpart YB of the Income Tax Act 2007 in each place where it appears.
+Section 89N(1)﻿(c)﻿(iii) and (v): section OD 8(3) of the Income Tax Act 2004 is replaced by the 1988 version provisions in subpart YB of the Income Tax Act 2007 in each place where it appears.
 
 ### Section 90
 
-Section 90(1)(a): section EZ 32(2) (except the proviso) of the Income Tax Act 2004 is replaced by section EZ 35(2) (except the proviso) of the Income Tax Act 2007.
+Section 90(1)﻿(a): section EZ 32(2) (except the proviso) of the Income Tax Act 2004 is replaced by section EZ 35(2) (except the proviso) of the Income Tax Act 2007.
 
-Section 90(1)(b): section EZ 32(3) of the Income Tax Act 2004 is replaced by section EZ 35(3) of that Act.
+Section 90(1)﻿(b): section EZ 32(3) of the Income Tax Act 2004 is replaced by section EZ 35(3) of that Act.
 
-Section 90(1)(c): section EZ 32(6) (except the proviso) of the Income Tax Act 2004 is replaced by section EZ 35(6) (except the proviso) of that Act.
+Section 90(1)﻿(c): section EZ 32(6) (except the proviso) of the Income Tax Act 2004 is replaced by section EZ 35(6) (except the proviso) of that Act.
 
-Section 90(1)(c): section EZ 32(2) is replaced by section EZ 35(2).
+Section 90(1)﻿(c): section EZ 32(2) is replaced by section EZ 35(2).
 
-Section 90(1)(d): section EZ 32 of the Income Tax Act 2004 is replaced by section EZ 35 of that Act.
+Section 90(1)﻿(d): section EZ 32 of the Income Tax Act 2004 is replaced by section EZ 35 of that Act.
 
-Section 90(1)(e): section EZ 32(7) of the Income Tax Act 2004 is replaced by section EZ 35(7) of that Act.
+Section 90(1)﻿(e): section EZ 32(7) of the Income Tax Act 2004 is replaced by section EZ 35(7) of that Act.
 
-Section 90(1)(f): section EZ 32(8) of the Income Tax Act 2004 is replaced by section EZ 35(8) of that Act.
+Section 90(1)﻿(f): section EZ 32(8) of the Income Tax Act 2004 is replaced by section EZ 35(8) of that Act.
 
-Section 90(1)(j): section FD 10(4) of the Income Tax Act 2004 is replaced by sections FM 18 to FM 20 of that Act.
+Section 90(1)﻿(j): section FD 10(4) of the Income Tax Act 2004 is replaced by sections FM 18 to FM 20 of that Act.
 
-Section 90(1)(j): section EZ 35 is replaced by section EZ 38.
+Section 90(1)﻿(j): section EZ 35 is replaced by section EZ 38.
 
 Section 90(1), proviso: section EZ 32(2) or (6) of the Income Tax Act 2004 is replaced by section EZ 35(2) or (6) of that Act.
 
@@ -2351,10 +2255,10 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it ap
 Section 90AC, words before paragraph (a):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-Section 90AC(1)(a) to (g), (i) and (k):
+Section 90AC(1)﻿(a) to (g), (i) and (k):
 Income Tax Act 2004 is replaced by that Act in each place where it appears.
 
-Section 90AC(1)(j): section FD 10(4) of the Income Tax Act 2004 is replaced by sections FM 18 to FM 20 of that Act.
+Section 90AC(1)﻿(j): section FD 10(4) of the Income Tax Act 2004 is replaced by sections FM 18 to FM 20 of that Act.
 
 Section 90AC(4):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
@@ -2418,13 +2322,13 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it ap
 
 ### Section 91AA
 
-Section 91AA(2)(a): section CW 49 of the Income Tax Act 2004 is replaced by section CW 61 of the Income Tax Act 2007.
+Section 91AA(2)﻿(a): section CW 49 of the Income Tax Act 2004 is replaced by section CW 61 of the Income Tax Act 2007.
 
 ### Section 91AAB
 
 Section 91AAB(1): sections DO 4B to DO 4E of the Income Tax Act 2004 is replaced by sections DO 5 to DO 9 of the Income Tax Act 2007.
 
-Section 91AAB(1)(b): schedule 11, column 1 of the Income Tax Act 2004 is replaced by schedule 12, column 1 of that Act.
+Section 91AAB(1)﻿(b): schedule 11, column 1 of the Income Tax Act 2004 is replaced by schedule 12, column 1 of that Act.
 
 ### Section 91AAC
 
@@ -2443,23 +2347,23 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it ap
 
 ### Section 91AAF
 
-Section 91AAF(1) and (4)(b): section EE 25B, EE 25C, EE 25E, or EZ 21B of the Income Tax Act 2004 is replaced by section EE 27, EE 28, EE 30, or EZ 23 of the Income Tax Act 2007 in each place where it appears.
+Section 91AAF(1) and (4)﻿(b): section EE 25B, EE 25C, EE 25E, or EZ 21B of the Income Tax Act 2004 is replaced by section EE 27, EE 28, EE 30, or EZ 23 of the Income Tax Act 2007 in each place where it appears.
 
 Section 91AAF(5): section EE 25B, EE 25C, or EE 25E of the Income Tax Act 2004 is replaced by section EE 27, EE 28, or EE 30 of the Income Tax Act 2007.
 
 ### Section 91AAG
 
-Section 91AAG(3)(a): section EE 25B is replaced by section EE 27 of the Income Tax Act 2007.
+Section 91AAG(3)﻿(a): section EE 25B is replaced by section EE 27 of the Income Tax Act 2007.
 
-Section 91AAG(3)(b): section EE 25C is replaced by section EE 28 of that Act.
+Section 91AAG(3)﻿(b): section EE 25C is replaced by section EE 28 of that Act.
 
-Section 91AAG(3)(c): section EE 25E is replaced by section EE 30 of that Act.
+Section 91AAG(3)﻿(c): section EE 25E is replaced by section EE 30 of that Act.
 
-Section 91AAG(4)(b): schedule 11 or schedule 11B of the Income Tax Act 2004 is replaced by schedule 11 or 12 of the Income Tax Act 2007.
+Section 91AAG(4)﻿(b): schedule 11 or schedule 11B of the Income Tax Act 2004 is replaced by schedule 11 or 12 of the Income Tax Act 2007.
 
 ### Section 91AAH
 
-Section 91AAH(2)(a): schedule 11 of the Income Tax Act 2004 is replaced by schedule 12 of the Income Tax Act 2007.
+Section 91AAH(2)﻿(a): schedule 11 of the Income Tax Act 2004 is replaced by schedule 12 of the Income Tax Act 2007.
 
 ### Section 91AAN
 
@@ -2467,19 +2371,19 @@ Section 91AAN(1): section DB 37 of the Income Tax Act 2004 is replaced by sectio
 
 Section 91AAN(2): schedule 6B, part A of the Income Tax Act 2004 is replaced by schedule 19, part A of the Income Tax Act 2007.
 
-Section 91AAN(2): section DB 37(4)(c) of that Act is replaced by section DB 46(4)(c) of that Act.
+Section 91AAN(2): section DB 37(4)﻿(c) of that Act is replaced by section DB 46(4)﻿(c) of that Act.
 
-Section 91AAN(2)(a): column 1 of schedule 11 of the Income Tax Act 2004 is replaced by schedule 12, column 1 of that Act.
+Section 91AAN(2)﻿(a): column 1 of schedule 11 of the Income Tax Act 2004 is replaced by schedule 12, column 1 of that Act.
 
-Section 91AAN(2)(b): column 2 of schedule 11 of the Income Tax Act 2004 is replaced by schedule 12, column 2 of that Act.
+Section 91AAN(2)﻿(b): column 2 of schedule 11 of the Income Tax Act 2004 is replaced by schedule 12, column 2 of that Act.
 
-Section 91AAN(3)(b): schedule 6B of the Income Tax Act 2004 is replaced by schedule 19 of the Income Tax Act 2007.
+Section 91AAN(3)﻿(b): schedule 6B of the Income Tax Act 2004 is replaced by schedule 19 of the Income Tax Act 2007.
 
 ### Section 91C
 
-Section 91C(1)(eb): except to the extent to which the matter in question is or could be is replaced by on an application to which section ZA 4(1)(a)(i) of the Income Tax Act 2007 applies, except to the extent to which the matter in question is or could be.
+Section 91C(1)﻿(eb): except to the extent to which the matter in question is or could be is replaced by on an application to which section ZA 4(1)﻿(a)﻿(i) of the Income Tax Act 2007 applies, except to the extent to which the matter in question is or could be.
 
-Section 91C(1)(eb): insert the following:
+Section 91C(1)﻿(eb): insert the following:
 
 - **(ec)** the Income Tax Act 2007, except to the extent to which the matter in question is or could be the subject of a determination of the Commissioner under—
 
@@ -2495,9 +2399,7 @@ Section 91C(1)(eb): insert the following:
 
   - **(vi)** section EA 3(8) of the Income Tax Act 2007 in relation to accrual expenditure; or
 
-.
-
-Section 91C(1)(f)(ii): regulation 5(1A) of the Income Tax (Withholding Payments) Regulations 1979 (which relates to exemption certificates for non-resident contractors) or any successor to that regulation is replaced by section RD 24 of the Income Tax Act 2007.
+Section 91C(1)﻿(f)﻿(ii): regulation 5(1A) of the Income Tax (Withholding Payments) Regulations 1979 (which relates to exemption certificates for non-resident contractors) or any successor to that regulation is replaced by section RD 24 of the Income Tax Act 2007.
 
 ### Section 91E
 
@@ -2505,9 +2407,9 @@ Section 91E(4A): section FB 2 or GD 13 of the Income Tax Act 2004 is replaced by
 
 ### Section 92
 
-Section 92(5)(a): rebate of income tax allowed under subpart KD of the Income Tax Act 2004 is replaced by tax credit identified in subparts MA to MF and MZ of the Income Tax Act 2007.
+Section 92(5)﻿(a): rebate of income tax allowed under subpart KD of the Income Tax Act 2004 is replaced by tax credit identified in subparts MA to MF and MZ of the Income Tax Act 2007.
 
-Section 92(5)(b): rebate is replaced by tax credit.
+Section 92(5)﻿(b): rebate is replaced by tax credit.
 
 Section 92: add the following:
 
@@ -2542,11 +2444,9 @@ The Commissioner must make an income tax assessment for a tax year for a taxpaye
 
 - **(5)** An assessment of the company or the person does not prevent an assessment of the other.
 
-.
-
 ### Section 93
 
-Section 93, heading, subsections (1), and (2)(a) and (b): fringe benefit tax is replaced by FBT in each place where it appears.
+Section 93, heading, subsections (1), and (2)﻿(a) and (b): fringe benefit tax is replaced by FBT in each place where it appears.
 
 Section 93(3):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
@@ -2577,8 +2477,6 @@ After section 93: insert the following:
 
 - **(2)** The Commissioner must amend the assessment for the income year to reflect the amount of the credit.
 
-.
-
 ### Section 94
 
 Section 94(1): section HG 12 of the Income Tax Act 2004 is replaced by section HA 42 of the Income Tax Act 2007.
@@ -2606,7 +2504,7 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 ### Section 98
 
-Section 98, heading, subsections (1), and (2)(a) and (b): specified superannuation contribution withholding tax is replaced by ESCT in each place where it appears.
+Section 98, heading, subsections (1), and (2)﻿(a) and (b): specified superannuation contribution withholding tax is replaced by ESCT in each place where it appears.
 
 Section 98(1): section NE 2 of the Income Tax Act 2004, make an assessment of the amount of the specified superannuation contribution is replaced by section RD 67 of the Income Tax Act 2007, make an assessment of the amount of the employer’s superannuation contribution.
 
@@ -2617,14 +2515,14 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 Section 99, heading: *resident withholding tax deductions* is replaced by *RWT*.
 
-Section 99(2)(a): resident withholding income is replaced by resident passive income.
+Section 99(2)﻿(a): resident withholding income is replaced by resident passive income.
 
 Section 99(3):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 ### Section 100
 
-Section 100, heading, subsections (1), and (3)(a) and (b): non-resident withholding tax is replaced by NRWT in each place where it appears.
+Section 100, heading, subsections (1), and (3)﻿(a) and (b): non-resident withholding tax is replaced by NRWT in each place where it appears.
 
 Section 100(1): section NG 2 of the Income Tax Act 2004 is replaced by section RF 3 of the Income Tax Act 2007.
 
@@ -2647,32 +2545,32 @@ Section 101B(1) and (3): section ME 9C of the Income Tax Act 2004 is replaced by
 
 ### Section 102
 
-Section 102, heading and subsections (1), and (2)(a) and (b): dividend withholding payment is replaced by FDP in each place where it appears.
+Section 102, heading and subsections (1), and (2)﻿(a) and (b): dividend withholding payment is replaced by FDP in each place where it appears.
 
 Section 102(1): section NH 1 of the Income Tax Act 2004 is replaced by section RG 3 of the Income Tax Act 2007.
 
-Section 102(1)(a): foreign withholding payment dividend is replaced by foreign dividend.
+Section 102(1)﻿(a): foreign withholding payment dividend is replaced by foreign dividend.
 
 Section 102(3):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 ### Section 103
 
-Section 103, heading and subsections (1), and (3)(a) and (b): further dividend withholding payment is replaced by further FDP in each place where it appears.
+Section 103, heading and subsections (1), and (3)﻿(a) and (b): further dividend withholding payment is replaced by further FDP in each place where it appears.
 
 Section 103(1): section MG 9 of the Income Tax Act 2004 is replaced by sections OC 30 to OC 32 of the Income Tax Act 2007.
 
 ### Section 103A
 
-Section 103A, heading and subsections (1), (2), and (4)(b): dividend withholding payment is replaced by FDP in each place where it appears.
+Section 103A, heading and subsections (1), (2), and (4)﻿(b): dividend withholding payment is replaced by FDP in each place where it appears.
 
 Section 103A(1): section MI 10 of the Income Tax Act 2004 is replaced by section OD 23 of the Income Tax Act 2007.
 
-Section 103A(4)(a): deduct a dividend withholding payment is replaced by pay FDP.
+Section 103A(4)﻿(a): deduct a dividend withholding payment is replaced by pay FDP.
 
 ### Section 104
 
-Section 104, heading and subsections (1), (2), and (3)(a) and (b): dividend withholding payment is replaced by FDP in each place where it appears.
+Section 104, heading and subsections (1), (2), and (3)﻿(a) and (b): dividend withholding payment is replaced by FDP in each place where it appears.
 
 Section 104(4):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
@@ -2709,8 +2607,6 @@ After section 104: insert the following:
 
 - **(8)** Subsections (6) and (7) do not apply to the extent to which it is established in proceedings under a challenge that the determination is not correct.
 
-.
-
 ### Section 108
 
 Section 108, after subsection (3): insert the following:
@@ -2719,27 +2615,27 @@ Section 108, after subsection (3): insert the following:
 
 ### Section 113B
 
-Section 113B(1)(c): section CD 30(2) of the Income Tax Act 2004 is replaced by CD 41(2) of the Income Tax Act 2007.
+Section 113B(1)﻿(c): section CD 30(2) of the Income Tax Act 2004 is replaced by CD 41(2) of the Income Tax Act 2007.
 
 Section 113B(2): dividend withholding payment credit is replaced by FDP credit.
 
 ### Section 113C
 
-Section 113C(1)(a): section CD 13 of the Income Tax Act 2004 is replaced by section CD 21 of the Income Tax Act 2007.
+Section 113C(1)﻿(a): section CD 13 of the Income Tax Act 2004 is replaced by section CD 21 of the Income Tax Act 2007.
 
-Section 113C(1)(d)(i): section CD 28(13) of the Income Tax Act 2004 is replaced by section CD 39(13) of that Act.
+Section 113C(1)﻿(d)﻿(i): section CD 28(13) of the Income Tax Act 2004 is replaced by section CD 39(13) of that Act.
 
-Section 113C(1)(d)(ii): section CD 39(11) of the Income Tax Act 2004 is replaced by section CD 50(11) of that Act.
+Section 113C(1)﻿(d)﻿(ii): section CD 39(11) of the Income Tax Act 2004 is replaced by section CD 50(11) of that Act.
 
 Section 113C(2): sections CD 28(13) and CD 39(11) of the Income Tax Act 2004 is replaced by sections CD 39(13) and CD 50(11) of the Income Tax Act 2007.
 
 ### Section 119
 
-Section 119(1)(d): section MB 6 of the Income Tax Act 2004 is replaced by section RC 7 of the Income Tax Act 2007.
+Section 119(1)﻿(d): section MB 6 of the Income Tax Act 2004 is replaced by section RC 7 of the Income Tax Act 2007.
 
-Section 119(1)(e): sections MB 6(5) and MB 17(5) of the Income Tax Act 2004 is replaced by sections RC 7 and RC 18(5) of that Act.
+Section 119(1)﻿(e): sections MB 6(5) and MB 17(5) of the Income Tax Act 2004 is replaced by sections RC 7 and RC 18(5) of that Act.
 
-Section 119(2)(b): sections HK 26(2), HK 26(3), LC 1, LC 4, and LC 5 of the Income Tax Act 2004 is replaced by sections HD 29(3), LJ 1, LK 1, and LK 6 of the Income Tax Act 2007.
+Section 119(2)﻿(b): sections HK 26(2), HK 26(3), LC 1, LC 4, and LC 5 of the Income Tax Act 2004 is replaced by sections HD 29(3), LJ 1, LK 1, and LK 6 of the Income Tax Act 2007.
 
 ### Section 120A
 
@@ -2749,15 +2645,15 @@ Section 120A(3): deducts resident withholding tax or non-resident withholding ta
 
 Section 120C(1), definition of **date interest starts**, paragraphs (b) and (d): fringe benefit tax is replaced by FBT in each place where it appears.
 
-Section 120C(1), definition of **date interest starts**, paragraph (b)(v)(A): section MB 17(2) or MB 17(3), as applicable is replaced by section RC 18(3) of the Income Tax Act 2007.
+Section 120C(1), definition of **date interest starts**, paragraph (b)﻿(v)﻿(A): section MB 17(2) or MB 17(3), as applicable is replaced by section RC 18(3) of the Income Tax Act 2007.
 
 Section 120C(1), definition of **date interest starts**, paragraph (e): subpart MBA of the Income Tax Act 2004 is replaced by sections RP 17 to RP 21 of the Income Tax Act 2007.
 
 Section 120C(1), definition of **date interest starts**, paragraph (e): section MBA 5(3) is replaced by section RP 18(5) of that Act.
 
-Section 120C(1), definition of **date interest starts**, paragraph (f)(i): section MB 5 is replaced by section RC 6.
+Section 120C(1), definition of **date interest starts**, paragraph (f)﻿(i): section MB 5 is replaced by section RC 6.
 
-Section 120C(1), definition of **date interest starts**, paragraph (f)(ii): section MC 1 is replaced by section RA 13.
+Section 120C(1), definition of **date interest starts**, paragraph (f)﻿(ii): section MC 1 is replaced by section RA 13.
 
 Section 120C(1), definition of **tax paid**, paragraphs (b) and (c): subpart MBA of the Income Tax Act 2004 is replaced by sections RP 17 to RP 21 of the Income Tax Act 2007 in each place where it appears.
 
@@ -2780,17 +2676,17 @@ Section 120KB(3): section MB 7 of the Income Tax Act 2004 is replaced by section
 
 Section 120KB(4): section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
-Section 120KB(4)(a): section KD 4(2)(c) of the Income Tax Act 2004 is replaced by section MF 6(2) of that Act.
+Section 120KB(4)﻿(a): section KD 4(2)﻿(c) of the Income Tax Act 2004 is replaced by section MF 6(2) of that Act.
 
-Section 120KB(4)(b): section KD 4(2)(d) of the Income Tax Act 2004 is replaced by section LA 4(1) of that Act.
+Section 120KB(4)﻿(b): section KD 4(2)﻿(d) of the Income Tax Act 2004 is replaced by section LA 4(1) of that Act.
 
 ### Section 120KC
 
-Section 120KC(1)(a): section MB 8(8)(a) of the Income Tax Act 2004 is replaced by section RC 9(9)(a) of the Income Tax Act 2007.
+Section 120KC(1)﻿(a): section MB 8(8)﻿(a) of the Income Tax Act 2004 is replaced by section RC 9(9)﻿(a) of the Income Tax Act 2007.
 
-Section 120KC(1)(b): section MB 8(8)(b) is replaced by section RC 9(9)(b) of that Act.
+Section 120KC(1)﻿(b): section MB 8(8)﻿(b) is replaced by section RC 9(9)﻿(b) of that Act.
 
-Section 120KC(1)(c): section MB 8(8)(c) is replaced by section RC 9(9)(c) of that Act.
+Section 120KC(1)﻿(c): section MB 8(8)﻿(c) is replaced by section RC 9(9)﻿(c) of that Act.
 
 Section 120KC(2): schedule 13, part A of the Income Tax Act 2004 is replaced by schedule 3, part A of the Income Tax Act 2007.
 
@@ -2802,11 +2698,11 @@ Section 120KD(1): sections MB 20 to MB 23 of the Income Tax Act 2004 is replaced
 
 ### Section 120KE
 
-Section 120KE(1)(c): section MB 6 of the Income Tax Act 2004 is replaced by section RC 7 of the Income Tax Act 2007.
+Section 120KE(1)﻿(c): section MB 6 of the Income Tax Act 2004 is replaced by section RC 7 of the Income Tax Act 2007.
 
-Section 120KE(1)(d): section MB 7 of the Income Tax Act 2004 is replaced by section RC 8 of that Act.
+Section 120KE(1)﻿(d): section MB 7 of the Income Tax Act 2004 is replaced by section RC 8 of that Act.
 
-Section 120KE(1)(e): a valid certificate of exemption under section NF 9(12) of the Income Tax Act 2004 is replaced by an RWT exemption certificate under section 32I.
+Section 120KE(1)﻿(e): a valid certificate of exemption under section NF 9(12) of the Income Tax Act 2004 is replaced by an RWT exemption certificate under section 32I.
 
 Section 120KE(2): section MB 8(2) or (4) or MB 20 is replaced by section RC 9(3) or (5), or RC 21 of the Income Tax Act 2007.
 
@@ -2822,9 +2718,9 @@ Section 120M(b): section MB 37 of the Income Tax Act 2004 is replaced by section
 
 ### Section 120O
 
-Section 120O(a): sections NC 15(1)(b) or NC 15(1)(i) of the Income Tax Act 2004 is replaced by sections RA 5 and RD 4 of the Income Tax Act 2007.
+Section 120O(a): sections NC 15(1)﻿(b) or NC 15(1)﻿(i) of the Income Tax Act 2004 is replaced by sections RA 5 and RD 4 of the Income Tax Act 2007.
 
-Section 120O(b): sections NC 15(1)(c) or NC 15(1)(i) of the Income Tax Act 2004 is replaced by sections RA 5 and RD 23(3) of that Act.
+Section 120O(b): sections NC 15(1)﻿(c) or NC 15(1)﻿(i) of the Income Tax Act 2004 is replaced by sections RA 5 and RD 23(3) of that Act.
 
 Section 120O(c): section NF 4 of the Income Tax Act 2004 is replaced by sections RA 6, RE 20, and RE 21 of that Act.
 
@@ -2834,9 +2730,9 @@ Section 120O(e): section NH 3 of the Income Tax Act 2004 is replaced by sections
 
 ### Section 120OB
 
-Section 120OB(1)(a): section NBA 4(1) of the Income Tax Act 2004 is replaced by sections RP 9 to RP 11 of the Income Tax Act 2007.
+Section 120OB(1)﻿(a): section NBA 4(1) of the Income Tax Act 2004 is replaced by sections RP 9 to RP 11 of the Income Tax Act 2007.
 
-Section 120OB(1)(b): section NBA 4(1B)(b) of the Income Tax Act 2004 is replaced by section RP 8(b) of that Act.
+Section 120OB(1)﻿(b): section NBA 4(1B)﻿(b) of the Income Tax Act 2004 is replaced by section RP 8(b) of that Act.
 
 Section 120OB(2), definition of **tax paid**, paragraph (a): in respect of a deduction of tax that must be made is replaced by for an amount of tax that must be withheld or deducted.
 
@@ -2866,15 +2762,13 @@ After section 120OD: insert the following:
 
   - **(b)** expenditure incurred in deriving the income of the person making the payment.
 
-.
-
 ### Section 120PA
 
 Section 120PA, heading: *foreign investor tax credit* is replaced by *tax credit for supplementary dividend*.
 
 Section 120PA: a foreign investor tax credit is replaced by a tax credit for a supplementary dividend.
 
-Section 120PA: section LE 2(4)(b) of the Income Tax Act 2004 is replaced by section LP 3(3) of the Income Tax Act 2007.
+Section 120PA: section LE 2(4)﻿(b) of the Income Tax Act 2004 is replaced by section LP 3(3) of the Income Tax Act 2007.
 
 ### Section 120Q
 
@@ -2886,7 +2780,7 @@ Section 120R, heading: *dividend withholding payments* is replaced by *FDP*.
 
 Section 120R(1), words before paragraph (a): a dividend withholding payment is replaced by FDP.
 
-Section 120R(1)(a): elects by notice, under subsection (2) or subsection (3) of section NH 3 of the Income Tax Act 2004 to reduce an amount of net loss is replaced by chooses by notice, under section RG 6 of the Income Tax Act 2007 to reduce an amount of tax loss.
+Section 120R(1)﻿(a): elects by notice, under subsection (2) or subsection (3) of section NH 3 of the Income Tax Act 2004 to reduce an amount of net loss is replaced by chooses by notice, under section RG 6 of the Income Tax Act 2007 to reduce an amount of tax loss.
 
 ### Section 120U
 
@@ -2915,9 +2809,9 @@ Section 125(i): section GD 8 of the Income Tax Act 2004 is replaced by section E
 
 Section 125(i): subsection (4) is replaced by subsections (3) to (9).
 
-Section 125(j)(iii): sections CD 9, CD 11, HK 7, HK 11, HK 18, HK 24, HK 26, LC 1 to LC 3, LC 7, LC 13 to LC 15, MD 1, and OB 2 of the Income Tax Act 2004 is replaced by sections CD 15, CD 19, HD 2, HD 3(2), HD 5(4), HD 15, HD 24, HD 26 to HD 29, LA 6 to LA 8, LJ 1 to LJ 7, RD 3, RM 2 to RM 4, RM 6, RM 8, and RM 10 of the Income Tax Act 2007.
+Section 125(j)﻿(iii): sections CD 9, CD 11, HK 7, HK 11, HK 18, HK 24, HK 26, LC 1 to LC 3, LC 7, LC 13 to LC 15, MD 1, and OB 2 of the Income Tax Act 2004 is replaced by sections CD 15, CD 19, HD 2, HD 3(2), HD 5(4), HD 15, HD 24, HD 26 to HD 29, LA 6 to LA 8, LJ 1 to LJ 7, RD 3, RM 2 to RM 4, RM 6, RM 8, and RM 10 of the Income Tax Act 2007.
 
-Section 125(j)(iv): 78B, 78C, 166B, 225B are inserted in their numerical order.
+Section 125(j)﻿(iv): 78B, 78C, 166B, 225B are inserted in their numerical order.
 
 ### Section 130
 
@@ -2932,12 +2826,12 @@ Section 133: in respect of a tax deduction on the basis of a determination made 
 
 ### Section 138E
 
-Section 138E(1)(d):
+Section 138E(1)﻿(d):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-Section 138E(1)(e)(iii): sections CD 9, CD 11, HK 7, HK 11, HK 18, HK 24, HK 26, LC 1 to LC 3, LC 7, LC 13 to LC 15, MD 1, and OB 2 of the Income Tax Act 2004 is replaced by sections CD 15, CD 19, HD 2, HD 3(2), HD 5(4), HD 15, HD 24, HD 26 to HD 29, LA 6 to LA 8, LJ 1 to LJ 7, RD 3, RM 2 to RM 4, RM 6, RM 8, and RM 10 of the Income Tax Act 2007.
+Section 138E(1)﻿(e)﻿(iii): sections CD 9, CD 11, HK 7, HK 11, HK 18, HK 24, HK 26, LC 1 to LC 3, LC 7, LC 13 to LC 15, MD 1, and OB 2 of the Income Tax Act 2004 is replaced by sections CD 15, CD 19, HD 2, HD 3(2), HD 5(4), HD 15, HD 24, HD 26 to HD 29, LA 6 to LA 8, LJ 1 to LJ 7, RD 3, RM 2 to RM 4, RM 6, RM 8, and RM 10 of the Income Tax Act 2007.
 
-Section 138E(1)(e)(iv): 78B, 78C, 166B, 225B are inserted in their numerical order.
+Section 138E(1)﻿(e)﻿(iv): 78B, 78C, 166B, 225B are inserted in their numerical order.
 
 ### Section 138M
 
@@ -2948,24 +2842,24 @@ Section 138M, words after the paragraphs: in respect of a tax deduction on the b
 ### Section 139A
 
 Section 139A(1):
-(1B)(a) by an Australian imputation credit account company is replaced by (2)(a) by an Australian ICA company.
+(1B)﻿(a) by an Australian imputation credit account company is replaced by (2)﻿(a) by an Australian ICA company.
 
 Section 139A(1), (2), and (4): annual imputation return is replaced by annual ICA return in each place where it appears.
 
-Section 139A(1): section NC 15(1)(a) or (b) or (c) or (d) of the Income Tax Act 2004 is replaced by section RD 22(1) to (5) of the Income Tax Act 2007.
+Section 139A(1): section NC 15(1)﻿(a) or (b) or (c) or (d) of the Income Tax Act 2004 is replaced by section RD 22(1) to (5) of the Income Tax Act 2007.
 
-Section 139A(2)(a)(ii):
-(1B)(a) is replaced by (2)(a).
+Section 139A(2)﻿(a)﻿(ii):
+(1B)﻿(a) is replaced by (2)﻿(a).
 
 ### Section 139AA
 
-Section 139AA(1)(a): section NC 15(1)(a) and NC 15(1)(b) of the Income Tax Act 2004 is replaced by section RD 23(2) of the Income Tax Act 2007.
+Section 139AA(1)﻿(a): section NC 15(1)﻿(a) and NC 15(1)﻿(b) of the Income Tax Act 2004 is replaced by section RD 23(2) of the Income Tax Act 2007.
 
 ### Section 139B
 
 Section 139B(3B) and (5A): deducted is replaced by withheld or deducted in each place where it appears.
 
-Section 139B(6)(c)(i): a deduction of tax that must be made is replaced by an amount of tax that must be withheld or deducted.
+Section 139B(6)﻿(c)﻿(i): a deduction of tax that must be made is replaced by an amount of tax that must be withheld or deducted.
 
 ### Section 139C
 
@@ -2976,11 +2870,11 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it ap
 
 Section 139C(2), definition of **provisional tax payable**, paragraph (a): section MB 9 is replaced by section RC 10 in each place where it appears.
 
-Section 139C(2), definition of **provisional tax payable**, paragraph (a)(ii): section MB 4 is replaced by section RC 5.
+Section 139C(2), definition of **provisional tax payable**, paragraph (a)﻿(ii): section MB 4 is replaced by section RC 5.
 
 Section 139C(2), definition of **provisional tax payable**, paragraph (aa): sections MB 9 and MB 20 is replaced by sections RC 10 and RC 21 in each place where it appears.
 
-Section 139C(2), definition of **provisional tax payable**, paragraph (a)(ii): section MB 9(2) is replaced by section RC 10(2).
+Section 139C(2), definition of **provisional tax payable**, paragraph (a)﻿(ii): section MB 9(2) is replaced by section RC 10(2).
 
 ### Section 140
 
@@ -3006,7 +2900,7 @@ For the purposes of determining a person’s liability to pay a late payment pen
 
 Section 140B(1): section ME 9(1) of the Income Tax Act 2004 is replaced by section OB 65 of the Income Tax Act 2007.
 
-Section 140B(1) and (2)(b): additional income tax is replaced by imputation additional tax in each place where it appears.
+Section 140B(1) and (2)﻿(b): additional income tax is replaced by imputation additional tax in each place where it appears.
 
 Section 140B(1): section ME 9C is replaced by section OB 72.
 
@@ -3032,7 +2926,7 @@ Repeal.
 
 ### Section 141
 
-Section 141(7)(c): associated persons within the meaning of section OD 8(1) of the Income Tax Act 2004 is replaced by associated persons within the meaning of sections YB 2, YB 8 to YB 14, YB 16, YB 17, and YB 19 of the Income Tax Act 2007.
+Section 141(7)﻿(c): associated persons within the meaning of section OD 8(1) of the Income Tax Act 2004 is replaced by associated persons within the meaning of sections YB 2, YB 8 to YB 14, YB 16, YB 17, and YB 19 of the Income Tax Act 2007.
 
 Section 141(12A): section EY 42(1) of the Income Tax Act 2004 is replaced by section EY 43(1) of the Income Tax Act 2007.
 
@@ -3042,13 +2936,13 @@ Section 141AA(1): withholding payment is replaced by schedular payment.
 
 Section 141AA(1): for the purposes of the Income Tax (Withholding Payments) Regulations 1979 is omitted.
 
-Section 141AA(1)(b): make a required tax deduction is replaced by withhold an amount of tax that is required.
+Section 141AA(1)﻿(b): make a required tax deduction is replaced by withhold an amount of tax that is required.
 
 Section 141AA(2): required tax deduction is replaced by amount of tax required to be withheld.
 
 ### Section 141D
 
-Section 141D(3B)(b): associated under section OD 7 of the Income Tax Act 2004 is replaced by associated under subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions).
+Section 141D(3B)﻿(b): associated under section OD 7 of the Income Tax Act 2004 is replaced by associated under subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions).
 
 ### Section 141E
 
@@ -3060,15 +2954,13 @@ Section 141EB(3): loss attributing qualifying company is replaced by loss-attrib
 
 ### Section 141FB
 
-Section 141FB(4)(a)(ii) to (iv): is replaced by the following:
+Section 141FB(4)﻿(a)﻿(ii) to (iv): is replaced by the following:
 
 - **(ii)** FBT:
 
 - **(iii)** GST:
 
 - **(iv)** RWT:
-
-.
 
 ### Section 141FD
 
@@ -3086,20 +2978,20 @@ Section 141JA: section NC 16 of the Income Tax Act 2004 is replaced by section R
 
 ### Section 141JB
 
-Section 141JB(1)(a): section NBA 4(1) of the Income Tax Act 2004 is replaced by sections RP 9 to RP 11 of the Income Tax Act 2007.
+Section 141JB(1)﻿(a): section NBA 4(1) of the Income Tax Act 2004 is replaced by sections RP 9 to RP 11 of the Income Tax Act 2007.
 
-Section 141JB(1)(b): section NBA 4(1B)(b) of the Income Tax Act 2004 is replaced by section RP 8(b) of that Act.
+Section 141JB(1)﻿(b): section NBA 4(1B)﻿(b) of the Income Tax Act 2004 is replaced by section RP 8(b) of that Act.
 
 ### Section 142
 
-Section 142(1)(d): annual imputation return is replaced by annual ICA return in each place where it appears.
+Section 142(1)﻿(d): annual imputation return is replaced by annual ICA return in each place where it appears.
 
-Section 142(1)(d):
-(1B)(a) by an Australian imputation credit account company is replaced by (2)(a) by an Australian ICA company.
+Section 142(1)﻿(d):
+(1B)﻿(a) by an Australian imputation credit account company is replaced by (2)﻿(a) by an Australian ICA company.
 
-Section 142(1A)(a): section NC 15(1)(b) of the Income Tax Act 2004 is replaced by section RD 22(2)(b) of the Income Tax Act 2007.
+Section 142(1A)﻿(a): section NC 15(1)﻿(b) of the Income Tax Act 2004 is replaced by section RD 22(2)﻿(b) of the Income Tax Act 2007.
 
-Section 142(1A)(b): section NC 15(1)(c) or (d) of the Income Tax Act 2004 is replaced by section RD 22(3) or (4) of that Act.
+Section 142(1A)﻿(b): section NC 15(1)﻿(c) or (d) of the Income Tax Act 2004 is replaced by section RD 22(3) or (4) of that Act.
 
 ### Section 142E
 
@@ -3115,7 +3007,7 @@ Section 142E(2): further dividend withholding payment is replaced by further FDP
 
 Section 143A(3): dividend withholding payment deduction is replaced by payment of FDP.
 
-Section 143A(5)(a) to (f): replace by the following:
+Section 143A(5)﻿(a) to (f): replace by the following:
 
 - **(a)** a PAYE income payment:
 
@@ -3133,28 +3025,28 @@ Section 143A(5)(a) to (f): replace by the following:
 
 Section 143A(6): making a deduction of dividend withholding payment in respect of a dividend derived is replaced by withholding FDP for a foreign dividend derived.
 
-Section 143A(6)(a): deducted an estimate of the amount of dividend withholding payment is replaced by withheld or paid an estimate of the FDP.
+Section 143A(6)﻿(a): deducted an estimate of the amount of dividend withholding payment is replaced by withheld or paid an estimate of the FDP.
 
-Section 143A(6)(b)(i): section LF 2 of the Income Tax Act 2004 is replaced by section LL 2 of the Income Tax Act 2007.
+Section 143A(6)﻿(b)﻿(i): section LF 2 of the Income Tax Act 2004 is replaced by section LL 2 of the Income Tax Act 2007.
 
 ### Section 143B
 
 Section 143B(3): making a deduction of a dividend withholding payment in respect of a dividend derived is replaced by withholding FDP for a foreign dividend derived.
 
-Section 143B(3)(a): deducted an estimate of the amount of dividend withholding payment is replaced by withheld or paid an estimate of the FDP.
+Section 143B(3)﻿(a): deducted an estimate of the amount of dividend withholding payment is replaced by withheld or paid an estimate of the FDP.
 
-Section 143B(3)(b)(i): section LF 2 of the Income Tax Act 2004 is replaced by section LL 2 of the Income Tax Act 2007.
+Section 143B(3)﻿(b)﻿(i): section LF 2 of the Income Tax Act 2004 is replaced by section LL 2 of the Income Tax Act 2007.
 
 ### Section 150A
 
-Section 150A(1)(b) and (2):
+Section 150A(1)﻿(b) and (2):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
 
 ### Section 157
 
-Section 157(1)(d): a tax deduction is replaced by an amount of tax withheld or deducted.
+Section 157(1)﻿(d): a tax deduction is replaced by an amount of tax withheld or deducted.
 
-Section 157(1)(d): that tax deduction is replaced by that amount of tax.
+Section 157(1)﻿(d): that tax deduction is replaced by that amount of tax.
 
 Section 157(10), definition of **income tax**, paragraph (a): the Income Tax Act 2007 and is inserted before the Income Tax Act 2004.
 
@@ -3162,7 +3054,7 @@ Section 157(10), definition of **income tax**, paragraph (b): a tax deduction is
 
 Section 157(10), definition of **income tax**, paragraph (bb): insert sections RP 17 to RP 21 of the Income Tax Act 2007 or before subpart MBA of the Income Tax Act 2004.
 
-Section 157(10), definition of **income tax**, paragraph (c): section RD 4(2)(a) of the Income Tax Act 2007 or is inserted before section NC 16(b) of the Income Tax Act 2004.
+Section 157(10), definition of **income tax**, paragraph (c): section RD 4(2)﻿(a) of the Income Tax Act 2007 or is inserted before section NC 16(b) of the Income Tax Act 2004.
 
 Section 157(10), definition of **income tax**, paragraph (e): sections RA 10 and RD 70 of the Income Tax Act 2007 or is inserted before section NE 5 of the Income Tax Act 2004.
 
@@ -3198,11 +3090,9 @@ After section 165A: insert the following:
 - **(3)** If the person has led the Commissioner by wilful default or neglect to pay the refund, the amount of the overpayment is due on the date the refund was paid.
   In every other case, the amount of the overpayment is due on the 5th working day of the month after that in which the Commissioner notifies the person that the amount of the overpayment is payable.
 
-.
-
 ### Section 166
 
-Section 166(1): sections MD 2, ME 20 and NH 4 of the Income Tax Act 2004 is replaced by sections IA 3(2)(c), OA 2(5), RA 19, RA 20, RM 3, RM 13 to RM 21, RM 32, and RZ 6 of the Income Tax Act 2007 and sections 71B and 104B.
+Section 166(1): sections MD 2, ME 20 and NH 4 of the Income Tax Act 2004 is replaced by sections IA 3(2)﻿(c), OA 2(5), RA 19, RA 20, RM 3, RM 13 to RM 21, RM 32, and RZ 6 of the Income Tax Act 2007 and sections 71B and 104B.
 
 ### New section 166B
 
@@ -3222,8 +3112,6 @@ After section 166: insert the following:
 
 - **(2)** The Commissioner may require a Customs officer to withhold the clearance of the ship pending the payment of any tax assessed.
 
-.
-
 ### Section 167
 
 Section 167, heading: *tax deductions* is replaced by *tax and payments*.
@@ -3236,13 +3124,13 @@ Where a tax deduction or combined tax and earner premium deduction or combined t
 
 Section 167(2): deduction or any part of the deduction in the manner required by subsection (1) or the PAYE rules, the amount of the deduction is replaced by tax or payment withheld or deducted (or any part of it) in the manner required by subsection (1) or the PAYE rules, the amount of the tax or payment.
 
-Section 167(2)(a): deduction is replaced by tax or payment.
+Section 167(2)﻿(a): deduction is replaced by tax or payment.
 
-Section 167(2)(b) and (c): tax deduction is replaced by tax or payment in each place where it appears.
+Section 167(2)﻿(b) and (c): tax deduction is replaced by tax or payment in each place where it appears.
 
-Section 167(2B)(b)(i): section NBA 4(1) of the Income Tax Act 2004 is replaced by sections RP 9 to RP 11 of the Income Tax Act 2007.
+Section 167(2B)﻿(b)﻿(i): section NBA 4(1) of the Income Tax Act 2004 is replaced by sections RP 9 to RP 11 of the Income Tax Act 2007.
 
-Section 167(2B)(b)(ii): section NBA 4(1B)(b) of the Income Tax Act 2004 is replaced by section RP 8(b) of that Act.
+Section 167(2B)﻿(b)﻿(ii): section NBA 4(1B)﻿(b) of the Income Tax Act 2004 is replaced by section RP 8(b) of that Act.
 
 Section 167(4): *combined tax and earner premium deduction* or *combined tax and earner levy deduction* is replaced by *combined tax and earner-related payment*.
 
@@ -3256,9 +3144,9 @@ Section 168(1): paragraphs (a), (b), (c), and (d) of section NC 15(1) of the In
 
 Section 168(1): tax deductions is replaced by tax or combined tax and earner-related payment.
 
-Section 168(4)(a): section NBA 4(1) of the Income Tax Act 2004 is replaced by sections RP 9 to RP 11 of the Income Tax Act 2007.
+Section 168(4)﻿(a): section NBA 4(1) of the Income Tax Act 2004 is replaced by sections RP 9 to RP 11 of the Income Tax Act 2007.
 
-Section 168(4)(b): section NBA 4(1B)(b) of the Income Tax Act 2004 is replaced by section RP 8 of that Act.
+Section 168(4)﻿(b): section NBA 4(1B)﻿(b) of the Income Tax Act 2004 is replaced by section RP 8 of that Act.
 
 ### Section 169
 
@@ -3268,9 +3156,9 @@ Section 169(1): make any tax deduction or combined tax and earner premium deduct
 
 Section 169(1): that deduction or sum is replaced by that tax, payment, or sum, in each place where it appears.
 
-Section 169(1B)(a): section NBA 4(1) of the Income Tax Act 2004 is replaced by sections RP 9 to RP 11 of the Income Tax Act 2007.
+Section 169(1B)﻿(a): section NBA 4(1) of the Income Tax Act 2004 is replaced by sections RP 9 to RP 11 of the Income Tax Act 2007.
 
-Section 169(1B)(b): section NBA 4(1B)(b) of the Income Tax Act 2004 is replaced by section RP 8(b) of that Act.
+Section 169(1B)﻿(b): section NBA 4(1B)﻿(b) of the Income Tax Act 2004 is replaced by section RP 8(b) of that Act.
 
 ### Section 170
 
@@ -3307,15 +3195,15 @@ Section 172(1): that tax deduction is replaced by that tax.
 
 ### Section 173L
 
-Section 173L(2)(b) and (3): tax deducted is replaced by tax withheld or deducted in each place where it appears.
+Section 173L(2)﻿(b) and (3): tax deducted is replaced by tax withheld or deducted in each place where it appears.
 
-Section 173L(2)(b): the deduction is replaced by the amount was withheld or deducted.
+Section 173L(2)﻿(b): the deduction is replaced by the amount was withheld or deducted.
 
 Section 173L(3): the deduction occurred is replaced by the amount was withheld or deducted.
 
 ### Section 173M
 
-Section 173M(5)(b): section CW 34 or CW 35 of the Income Tax Act 2004 is replaced by section CW 41 or CW 42 of the Income Tax Act 2007.
+Section 173M(5)﻿(b): section CW 34 or CW 35 of the Income Tax Act 2004 is replaced by section CW 41 or CW 42 of the Income Tax Act 2007.
 
 ### Section 173MB
 
@@ -3329,17 +3217,17 @@ Section 173N, words before paragraph (a): rebate is replaced by tax credit.
 
 ### Section 173P
 
-Section 173P(2)(a): section MB 12 of the Income Tax Act 2004 is replaced by section RC 12 of the Income Tax Act 2007.
+Section 173P(2)﻿(a): section MB 12 of the Income Tax Act 2004 is replaced by section RC 12 of the Income Tax Act 2007.
 
 ### Section 173Q
 
-Section 173Q(1)(b)(ii): section MB 4(3) of the Income Tax Act 2004 is replaced by section RC 5(2) and (3) of the Income Tax Act 2007.
+Section 173Q(1)﻿(b)﻿(ii): section MB 4(3) of the Income Tax Act 2004 is replaced by section RC 5(2) and (3) of the Income Tax Act 2007.
 
-Section 173Q(2)(a): section MB 12 of the Income Tax Act 2004 is replaced by section RC 12 of the Income Tax Act 2007.
+Section 173Q(2)﻿(a): section MB 12 of the Income Tax Act 2004 is replaced by section RC 12 of the Income Tax Act 2007.
 
 ### Section 173R
 
-Section 173R(2)(a): section MB 12 of the Income Tax Act 2004 is replaced by section RC 12 of the Income Tax Act 2007.
+Section 173R(2)﻿(a): section MB 12 of the Income Tax Act 2004 is replaced by section RC 12 of the Income Tax Act 2007.
 
 ### Section 174AA
 
@@ -3364,49 +3252,49 @@ Section 177C(5B) and (5C): is replaced by the following:
 
 ### Section 177D
 
-Section 177D(2)(a): section CX 41B(4) and (5) or section EW 47B(4) and (5) of the Income Tax Act 2004 is replaced by section CX 48(4) and (5) or EW 46(4) and (5) of the Income Tax Act 2007.
+Section 177D(2)﻿(a): section CX 41B(4) and (5) or section EW 47B(4) and (5) of the Income Tax Act 2004 is replaced by section CX 48(4) and (5) or EW 46(4) and (5) of the Income Tax Act 2007.
 
-Section 177D(3)(b) is replaced by the following:
+Section 177D(3)﻿(b) is replaced by the following:
 
 - **(b)** from the payment of unpaid tax or amounts owing to the Commissioner under the PAYE rules, if the unpaid tax or amounts owing relate to PAYE income payments made for the farming business for which the new start grant was paid.
 
 ### Section 180
 
-Section 180(1)(a): section ME 5(1)(j) of the Income Tax Act 2004 is replaced by section OB 54 of the Income Tax Act 2007.
+Section 180(1)﻿(a): section ME 5(1)﻿(j) of the Income Tax Act 2004 is replaced by section OB 54 of the Income Tax Act 2007.
 
-Section 180(1)(a): section ME 4(1)(h) is replaced by section OB 25.
+Section 180(1)﻿(a): section ME 4(1)﻿(h) is replaced by section OB 25.
 
-Section 180(1)(b): imputation year is replaced by tax year.
+Section 180(1)﻿(b): imputation year is replaced by tax year.
 
-Section 180(1)(c): sections ME 5(1)(l) to (n) and ME 12(1)(l) and (m) of the Income Tax Act 2004 is replaced by sections OB 33, OB 38, OP 31, OP 36, and OZ 3 of the Income Tax Act 2007.
+Section 180(1)﻿(c): sections ME 5(1)﻿(l) to (n) and ME 12(1)﻿(l) and (m) of the Income Tax Act 2004 is replaced by sections OB 33, OB 38, OP 31, OP 36, and OZ 3 of the Income Tax Act 2007.
 
 ### Section 181
 
 Section 181, heading and provisions: dividend withholding payment is replaced by FDP in each place where it appears.
 
-Section 181(1)(a): section MG 5(1)(h) of the Income Tax Act 2004 is replaced by section OC 25 of the Income Tax Act 2007.
+Section 181(1)﻿(a): section MG 5(1)﻿(h) of the Income Tax Act 2004 is replaced by section OC 25 of the Income Tax Act 2007.
 
-Section 181(1)(a): section MG 4(1)(d) of the Income Tax Act 2004 is replaced by section OC 12 of that Act.
+Section 181(1)﻿(a): section MG 4(1)﻿(d) of the Income Tax Act 2004 is replaced by section OC 12 of that Act.
 
-Section 181(1)(b): imputation year is replaced by tax year.
+Section 181(1)﻿(b): imputation year is replaced by tax year.
 
-Section 181(1)(c): sections MG 5(1)(k) and MG 15(1)(l) of the Income Tax Act 2004 is replaced by sections OC 15 and OP 67 of the Income Tax Act 2007.
+Section 181(1)﻿(c): sections MG 5(1)﻿(k) and MG 15(1)﻿(l) of the Income Tax Act 2004 is replaced by sections OC 15 and OP 67 of the Income Tax Act 2007.
 
 ### Section 181B
 
-Section 181B(1)(a): section MK 5(1)(h) of the Income Tax Act 2004 is replaced by section OK 17 of the Income Tax Act 2007.
+Section 181B(1)﻿(a): section MK 5(1)﻿(h) of the Income Tax Act 2004 is replaced by section OK 17 of the Income Tax Act 2007.
 
-Section 181B(1)(a): section MK 4(1)(g) of the Income Tax Act 2004 is replaced by section OK 9 of that Act.
+Section 181B(1)﻿(a): section MK 4(1)﻿(g) of the Income Tax Act 2004 is replaced by section OK 9 of that Act.
 
-Section 180B(1)(b): imputation year is replaced by tax year.
+Section 180B(1)﻿(b): imputation year is replaced by tax year.
 
-Section 181B(1)(c): section MK 5(1)(j) of the Income Tax Act 2004 is replaced by section OK 13 of the Income Tax Act 2007.
+Section 181B(1)﻿(c): section MK 5(1)﻿(j) of the Income Tax Act 2004 is replaced by section OK 13 of the Income Tax Act 2007.
 
 ### Section 181C
 
-Section 181C(1)(a): section ME 9(1) of the Income Tax Act 2004 is replaced by section OB 65 of the Income Tax Act 2007.
+Section 181C(1)﻿(a): section ME 9(1) of the Income Tax Act 2004 is replaced by section OB 65 of the Income Tax Act 2007.
 
-Section 181C(1)(a) and (b): imputation year is replaced by tax year in each place where it appears.
+Section 181C(1)﻿(a) and (b): imputation year is replaced by tax year in each place where it appears.
 
 ### Section 181D
 
@@ -3416,12 +3304,12 @@ Section 180D: imputation year is replaced by tax year.
 
 ### Section 183
 
-Section 183(1)(e)(i):
+Section 183(1)﻿(e)﻿(i):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 ### Section 183A
 
-Section 183A(1)(e): dividend withholding payment is replaced by FDP.
+Section 183A(1)﻿(e): dividend withholding payment is replaced by FDP.
 
 ### Section 183ABA
 
@@ -3429,7 +3317,7 @@ Section 183ABA(1): section OB 1 of the Income Tax Act 2004 is replaced by sectio
 
 ### Section 183H
 
-Section 183H(a)(ii): dividend withholding payment is replaced by FDP.
+Section 183H(a)﻿(ii): dividend withholding payment is replaced by FDP.
 
 ### Section 184
 
@@ -3437,16 +3325,16 @@ Section 184: section MD 1 of the Income Tax Act 2004 is replaced by sections LA�
 
 ### Section 185
 
-Section 185(1)(a):
+Section 185(1)﻿(a):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-Section 185(1)(b): sections LD 8 and LD 9 of the Income Tax Act 2004 by way of a refund of dividend withholding payment is replaced by sections LA 6 and LF 8 of the Income Tax Act 2007 by way of a refund of FDP.
+Section 185(1)﻿(b): sections LD 8 and LD 9 of the Income Tax Act 2004 by way of a refund of dividend withholding payment is replaced by sections LA 6 and LF 8 of the Income Tax Act 2007 by way of a refund of FDP.
 
-Section 185(1)(e): subpart KD of the Income Tax Act 2004 is replaced by subparts MA to MF and MZ of the Income Tax Act 2007.
+Section 185(1)﻿(e): subpart KD of the Income Tax Act 2004 is replaced by subparts MA to MF and MZ of the Income Tax Act 2007.
 
-Section 185(1)(f): section NF 7 or section NG 16 of the Income Tax Act 2004 is replaced by section RM 8 of that Act.
+Section 185(1)﻿(f): section NF 7 or section NG 16 of the Income Tax Act 2004 is replaced by section RM 8 of that Act.
 
-Section 185(1)(g): section NBB 6 of the Income Tax Act 2004 is replaced by section RP 4 of that Act.
+Section 185(1)﻿(g): section NBB 6 of the Income Tax Act 2004 is replaced by section RP 4 of that Act.
 
 ### Section 185D
 
@@ -3458,10 +3346,10 @@ Section 185D(3): section NBB 6 of this Act is replaced by section RP 4 of the I
 
 ### Section 225
 
-Section 225(1), and (1)(a), (e) and (f):
+Section 225(1), and (1)﻿(a), (e) and (f):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
 
-Section 225(1)(d): section OC 4 of the Income Tax Act 2004 is replaced by section 225AA.
+Section 225(1)﻿(d): section OC 4 of the Income Tax Act 2004 is replaced by section 225AA.
 
 ### New section 225AA
 
@@ -3497,17 +3385,15 @@ After section 225: insert the following:
 
 - **(4)** The regulations made may apply different rules in relation to different classes of companies.
 
-.
-
 ### Section 225A
 
 Section 225A, heading: *Part KD credit* is replaced by *family assistance credit*.
 
-Section 225A(1)(a): chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 is replaced by chief executive of the administering department.
+Section 225A(1)﻿(a): chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 is replaced by chief executive of the administering department.
 
-Section 225A(1)(a) and (b), and (2)(a) and (b): section KD 6(1)(b) of the Income Tax Act 2004 is replaced by section 80KP in each place where it appears.
+Section 225A(1)﻿(a) and (b), and (2)﻿(a) and (b): section KD 6(1)﻿(b) of the Income Tax Act 2004 is replaced by section 80KP in each place where it appears.
 
-Section 225A(2)(b)(iii) and (iv): subpart KD credit is replaced by family assistance credit in each place where it appears.
+Section 225A(2)﻿(b)﻿(iii) and (iv): subpart KD credit is replaced by family assistance credit in each place where it appears.
 
 ### New section 225B
 
@@ -3525,9 +3411,7 @@ After section 225A: insert the following:
 
   - **(d)** omitting types of income for a country or territory outside New Zealand.
 
-- **(2)** An amendment by Order in Council under subsection (1)(a) or (b) is repealed on 31 December in the tax year following the tax year in which the Order in Council is made, unless Parliament otherwise enacts.
-
-.
+- **(2)** An amendment by Order in Council under subsection (1)﻿(a) or (b) is repealed on 31 December in the tax year following the tax year in which the Order in Council is made, unless Parliament otherwise enacts.
 
 ### Section 226
 
@@ -3538,17 +3422,17 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it ap
 
 Schedule: add Income Tax Act 2007.
 
-> Schedule 50 section 3(4)(b): item repealed (with effect on 1 April 2008), on 6 October 2009, by section 591(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 50 section 3(4)﻿(b): item repealed (with effect on 1 April 2008), on 6 October 2009, by section 591(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 50 Part 2B: item repealed (with effect on 1 April 2008), on 6 October 2009, by section 591(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 50 section 33A(1)(a)(iiic): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 50 section 33A(1)﻿(a)﻿(iiic): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Schedule 50 section 33C(1)(b): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 50 section 33C(1)﻿(b): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 50 section 61: item amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
-> Schedule 50 section 120KE(6)(a): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 50 section 120KE(6)﻿(a): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 50 section 125(d): item repealed (with effect on 1 April 2008), on 6 October 2009, by section 591(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 

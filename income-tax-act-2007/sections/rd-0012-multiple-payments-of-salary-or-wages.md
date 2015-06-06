@@ -21,5 +21,5 @@
 
 ## History
 
-- Section RD 12(2)(b): substituted (with effect on 1 April 2009), on 6 October 2009, by section 508(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 12(2)﻿(b): substituted (with effect on 1 April 2009), on 6 October 2009, by section 508(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 12 list of defined terms *non-resident seasonal worker*: inserted (with effect on 1 April 2009), on 6 October 2009, by section 508(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

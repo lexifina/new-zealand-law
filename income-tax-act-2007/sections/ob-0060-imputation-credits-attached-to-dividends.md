@@ -13,9 +13,7 @@
 
 - **(3)** A dividend with an imputation credit attached has an imputation ratio calculated using the formula—
 
-| credit attached |
-| --- |
-| net dividend paid. |
+> credit attached ÷ net dividend paid.
 
 ### Definition of items in formula
 

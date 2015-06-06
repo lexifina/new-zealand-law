@@ -16,7 +16,7 @@
 
 ### Requirements relating to main activity of resident company
 
-- **(2)** A resident company meets the requirements of this subsection if, throughout the period referred to in subsection (1)(c), the resident company does not have as a main activity 1 or more of—
+- **(2)** A resident company meets the requirements of this subsection if, throughout the period referred to in subsection (1)﻿(c), the resident company does not have as a main activity 1 or more of—
 
   - **(a)** land development:
 
@@ -38,19 +38,19 @@
 
 - **(3)** A resident company that has a main activity of providing capital in the form of debt or equity funding to other companies meets the requirements of this subsection if,—
 
-  - **(a)** throughout the period referred to in subsection (1)(c), each other company that is resident in New Zealand—
+  - **(a)** throughout the period referred to in subsection (1)﻿(c), each other company that is resident in New Zealand—
 
-    - **(i)** does not have, as a main activity, an activity that is referred to in subsection (2)(a) to (c) and (e) to (g); and
+    - **(i)** does not have, as a main activity, an activity that is referred to in subsection (2)﻿(a) to (c) and (e) to (g); and
 
-    - **(ii)** does not have, as a main activity, an activity that is referred to in subsection (2)(d) and (h) and is not the provision of capital to other companies; and
+    - **(ii)** does not have, as a main activity, an activity that is referred to in subsection (2)﻿(d) and (h) and is not the provision of capital to other companies; and
 
-    - **(iii)** does not provide capital, directly or indirectly, to a company that is resident in New Zealand and has, as a main activity, an activity that is referred to in subsection (2)(a) to (c) and (e) to (g); and
+    - **(iii)** does not provide capital, directly or indirectly, to a company that is resident in New Zealand and has, as a main activity, an activity that is referred to in subsection (2)﻿(a) to (c) and (e) to (g); and
 
-    - **(iv)** does not provide capital, directly or indirectly, to a company that is resident in New Zealand and has, as a main activity, an activity that is referred to in subsection (2)(d) and (h) and is not the provision of capital to other companies; and
+    - **(iv)** does not provide capital, directly or indirectly, to a company that is resident in New Zealand and has, as a main activity, an activity that is referred to in subsection (2)﻿(d) and (h) and is not the provision of capital to other companies; and
 
-  - **(b)** throughout the period referred to in subsection (1)(c), each other company that is not resident in New Zealand does not provide capital, directly or indirectly, to a company that is resident in New Zealand and has, as a main activity, an activity that is referred to in subsection (2)(a) to (h); and
+  - **(b)** throughout the period referred to in subsection (1)﻿(c), each other company that is not resident in New Zealand does not provide capital, directly or indirectly, to a company that is resident in New Zealand and has, as a main activity, an activity that is referred to in subsection (2)﻿(a) to (h); and
 
-  - **(c)** for each other company there is a time in the period referred to in subsection (1)(c) at which—
+  - **(c)** for each other company there is a time in the period referred to in subsection (1)﻿(c) at which—
 
     - **(i)** the shares of the other company are quoted on no official list of a recognised exchange; and
 
@@ -174,6 +174,6 @@
 
 - Section CW 12(4): substituted (with effect on 1 April 2008), on 6 October 2009, by section 42 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CW 12(4) *qualifying foreign equity investor*: inserted (with effect on 1 April 2008), on 27 February 2014, by section 17 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section CW 12(5)(a): substituted, on 1 April 2008, by section 328(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 12(5)(b): substituted, on 1 April 2008, by section 328(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 12(5)﻿(a): substituted, on 1 April 2008, by section 328(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 12(5)﻿(b): substituted, on 1 April 2008, by section 328(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CW 12 list of defined terms *1990 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

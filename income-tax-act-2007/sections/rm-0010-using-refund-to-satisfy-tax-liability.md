@@ -16,7 +16,7 @@
 
 ### Exclusion
 
-- **(4)** Despite subsection (3), the Commissioner must not apply the amount of a refund under section LA 7(1)(a) (Remaining refundable credits: tax credits under social policy schemes) or RM 8 to satisfy a liability of the person.
+- **(4)** Despite subsection (3), the Commissioner must not apply the amount of a refund under section LA 7(1)﻿(a) (Remaining refundable credits: tax credits under social policy schemes) or RM 8 to satisfy a liability of the person.
 
 *Defined in this Act: amount, amount of tax, Commissioner, Inland Revenue Acts, refundable tax credit*
 

@@ -6,7 +6,7 @@
 
   - **(a)** a transfer of value is made by a company (the **first company**) to another company (the **associated company**); and
 
-  - **(b)** in the absence of this section, the transfer would be a dividend under section CD 6(1)(a)(ii) because the associated company is associated with a shareholder in the first company.
+  - **(b)** in the absence of this section, the transfer would be a dividend under section CD 6(1)﻿(a)﻿(ii) because the associated company is associated with a shareholder in the first company.
 
 ### Intra-group property arrangements worth $10,000 or less
 
@@ -42,7 +42,7 @@
 
 ### Rules for identifying voting interests
 
-- **(5)** For the purposes of subsection (3)(a) and (b),—
+- **(5)** For the purposes of subsection (3)﻿(a) and (b),—
 
   - **(a)** for the purposes of determining if a company has a voting interest in another company, the look-through rule in section YC 4 (Look-through rule for corporate shareholders) does not apply to treat the initial company’s voting interest as held by its shareholders or anyone else; and
 
@@ -50,7 +50,7 @@
 
 ### Rules for identifying voting and market value interests
 
-- **(6)** For the purposes of subsection (3)(c),—
+- **(6)** For the purposes of subsection (3)﻿(c),—
 
   - **(a)** for the purposes of determining the extent to which a person, other than the parent company, has a voting interest or market value interest in the first company or the associated company, the look-through rule in section YC 4 does not apply to treat the person’s voting interest or market value interest as held by the person’s shareholders or anyone else unless the person treated as holder is the parent company; and
 
@@ -62,6 +62,6 @@
 
 ## History
 
-- Section CD 27(1)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 17(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 27(3)(a)(ii): substituted (with effect on 30 June 2009), on 6 October 2009, by section 17(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 27(1)﻿(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 17(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 27(3)﻿(a)﻿(ii): substituted (with effect on 30 June 2009), on 6 October 2009, by section 17(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 27 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 17(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

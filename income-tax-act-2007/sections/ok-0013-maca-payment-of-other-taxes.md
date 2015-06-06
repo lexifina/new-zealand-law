@@ -19,7 +19,7 @@
 
 - **(3)** The Maori authority debit in subsection (1) is referred to in table O18:
   Maori authority debits, row 5 (payment of other taxes).
-  The Maori authority debit in subsection (2)(c) is referred to in table O18:
+  The Maori authority debit in subsection (2)﻿(c) is referred to in table O18:
   Maori authority debits, row 7 (debit for loss of shareholder continuity).
 
 ### Debit date

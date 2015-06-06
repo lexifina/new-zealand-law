@@ -2,7 +2,7 @@
 
 ### Using the formula to calculate income and expenditure
 
-- **(1)** A person uses the formula in subsection (2) for each valuation period described in subsection (3)(b) that this subpart applies to them.
+- **(1)** A person uses the formula in subsection (2) for each valuation period described in subsection (3)﻿(b) that this subpart applies to them.
   A positive amount from the formula is a person's income for their fair dividend rate hedge portions.
   A negative amount from the formula is a person's expenditure for their fair dividend rate hedge portions.
 
@@ -10,9 +10,7 @@
 
 - **(2)** The formula for determining a person's income and expenditure for their fair dividend rate hedge portions is—
 
-| FDR portions' value × 0.05 × |  | valuation period |
-| --- | --- | --- |
-|  | days in the year. |  |
+> FDR portions’ value × 0.05 × valuation period ÷ days in the year.
 
 ### Definition of items in formula
 
@@ -22,7 +20,7 @@
 
   - **(b)** **valuation period** is the number of days in whichever of the following periods is relevant:
 
-    - **(i)** the period described in section EM 1(1)(a)(ii):
+    - **(i)** the period described in section EM 1(1)﻿(a)﻿(ii):
 
     - **(ii)** the unit valuation period described in section EX 53 (Fair dividend rate method for unit-valuing funds and others by choice):
 

@@ -22,7 +22,7 @@
   - **(d)** a person holding ownership interests in the initial parent before the arrangement is entered into does not receive a dividend, gift, or other direct benefit as a result of the arrangement.
     For the purposes of this paragraph,—
 
-    - **(i)** ownership interests in the initial parent for which paragraph (c)(ii) applies are excluded from a person's holding of ownership interests:
+    - **(i)** ownership interests in the initial parent for which paragraph (c)﻿(ii) applies are excluded from a person's holding of ownership interests:
 
     - **(ii)** ownership interests in the new parent are excluded from being a dividend, gift, or other direct benefit.
 
@@ -53,5 +53,5 @@
 ## History
 
 - Section YC 18B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 570 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YC 18B(2)(c): amended, on 2 November 2012, by section 157 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YC 18B(2)﻿(c): amended, on 2 November 2012, by section 157 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YC 18B(3): amended, on 1 July 2012 (applying for income years beginning on or after that date), by section 134(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

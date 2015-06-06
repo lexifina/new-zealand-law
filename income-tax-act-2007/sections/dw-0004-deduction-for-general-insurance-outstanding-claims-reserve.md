@@ -42,8 +42,7 @@
 
 - **(4B)** If a person (the *transferor*) transfers a general insurance contract (the *contract*) to the insurer by a transfer to which section ED 3(1B) (Part-year tax calculations for transfers: general insurance OCR) applies, the amount of the item opening outstanding claims reserve for the contract under subsection (4) for the insurer is the amount calculated using the formula—
 
-| unreported claim events + reported claims unpaid + risk margin. |
-| --- |
+> unreported claim events + reported claims unpaid + risk margin.
 
 ### Definition of items in formula in subsection (4B)
 

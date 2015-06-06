@@ -24,7 +24,7 @@
 
 ### Amendments to notices
 
-- **(4)** If the RWT withholding certificate, shareholder dividend statement, or notice referred to in subsection (2)(c) has been returned or cancelled, the payer must provide the payee with an amended certificate, statement, or notice, as applicable.
+- **(4)** If the RWT withholding certificate, shareholder dividend statement, or notice referred to in subsection (2)﻿(c) has been returned or cancelled, the payer must provide the payee with an amended certificate, statement, or notice, as applicable.
 
 ### Commissioner refunding overpayment
 
@@ -32,7 +32,7 @@
 
   - **(a)** the payee; or
 
-  - **(b)** the payer, if they have not subtracted the amount under subsection (6)(a) from a later payment made in relation to the payee.
+  - **(b)** the payer, if they have not subtracted the amount under subsection (6)﻿(a) from a later payment made in relation to the payee.
 
 ### Payer’s options
 

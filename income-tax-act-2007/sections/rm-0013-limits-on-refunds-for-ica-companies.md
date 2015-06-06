@@ -27,5 +27,5 @@
 
 ## History
 
-- Section RM 13(1)(a): amended (with effect on 1 April 2013), on 17 July 2013, by section 91 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RM 13(1)﻿(a): amended (with effect on 1 April 2013), on 17 July 2013, by section 91 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RM 13(3): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 126(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

@@ -61,5 +61,5 @@
 ## History
 
 - Section DC 15(1) *employee* paragraph (a): replaced (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 23(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section DC 15(1) *employee* paragraph (b)(ii): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 23(2)(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section DC 15(1) *employee* paragraph (b)(iii): repealed (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 23(2)(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DC 15(1) *employee* paragraph (b)﻿(ii): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 23(2)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DC 15(1) *employee* paragraph (b)﻿(iii): repealed (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 23(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

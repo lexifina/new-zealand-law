@@ -32,7 +32,7 @@
 
   - **(a)** first, the amount is transferred to meet a liability for the person, as applicable, for—
 
-    - **(i)** provisional tax or terminal tax under section RP 17B(4)(a) or (b):
+    - **(i)** provisional tax or terminal tax under section RP 17B(4)﻿(a) or (b):
 
     - **(ii)** an increased amount of tax under section RP 17B(5):
 
@@ -44,7 +44,7 @@
 
 ### Relationship with section RP 17B
 
-- **(6)** This section overrides section RP 17B(7)(a).
+- **(6)** This section overrides section RP 17B(7)﻿(a).
 
 *Defined in this Act: amount, Commissioner, instalment date, provisional tax, provisional tax rules, return of income, tax pooling account, tax year, terminal tax*
 

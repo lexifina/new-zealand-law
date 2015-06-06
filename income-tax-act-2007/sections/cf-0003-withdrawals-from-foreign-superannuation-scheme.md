@@ -10,7 +10,7 @@
 
     - **(i)** when the person is a non-resident:
 
-    - **(ii)** in a transaction referred to in subsection (21)(b) or (d) from a person who acquired the interest in the scheme as a non-resident.
+    - **(ii)** in a transaction referred to in subsection (21)﻿(b) or (d) from a person who acquired the interest in the scheme as a non-resident.
 
 ### Income
 
@@ -26,7 +26,7 @@
 
 ### Exception
 
-- **(3)** A foreign superannuation withdrawal is not income of the person under subsection (2)(d) if the benefit is an interest of the person in the scheme withdrawn—
+- **(3)** A foreign superannuation withdrawal is not income of the person under subsection (2)﻿(d) if the benefit is an interest of the person in the scheme withdrawn—
 
   - **(a)** on the death of the person or under a relationship agreement arising from an event (the *relationship cessation*) that occurs when,—
 
@@ -108,7 +108,7 @@
 
     - **(iv)** the person has not used the schedule method for the interest in the scheme; and
 
-    - **(v)** for a person who acquires the interest in the scheme of a spouse, civil union partner, or de facto partner by a transfer referred to in subsection (21)(d), the other person did not use the schedule method for the interest in the scheme; and
+    - **(v)** for a person who acquires the interest in the scheme of a spouse, civil union partner, or de facto partner by a transfer referred to in subsection (21)﻿(d), the other person did not use the schedule method for the interest in the scheme; and
 
     - **(vi)** the person chooses to use the formula method for the interest in the scheme.
 
@@ -116,8 +116,7 @@
 
 - **(10)** The assessable withdrawal amount under the schedule method is calculated using the formula—
 
-| (super withdrawal − contributions left) × schedule year fraction. |
-| --- |
+> (super withdrawal − contributions left) × schedule year fraction.
 
 ### Definition of items in formula in subsection (10)
 
@@ -141,8 +140,7 @@
 
 - **(12)** Under the formula method, the part (the *distributed gain*) of a foreign superannuation withdrawal that is treated as consisting of gains made by the scheme during the assessable period is calculated using the formula—
 
-| (super withdrawal × calculated gains fraction) − other gains. |
-| --- |
+> (super withdrawal × calculated gains fraction) − other gains.
 
 ### Definition of items in formula in subsection (12)
 
@@ -156,9 +154,7 @@
 
 - **(14)** In the formula in subsection (12), *calculated gains fraction* is the greater of zero and the amount calculated using the formula—
 
-| predistribution + withdrawals − value − contributions |
-| --- |
-| predistribution. |
+> (predistribution + withdrawals − value − contributions) ÷ predistribution.
 
 ### Definition of items in formula in subsection (14)
 
@@ -176,12 +172,13 @@
 
 - **(16)** The assessable withdrawal amount under the formula method is the amount calculated using the formula—
 
-| gain × (grow rate − 1) × tax rate × (assessable years − 1) + gain. |
-| --- |
+> gain × (grow rate − 1) × tax rate × (assessable years − 1) + gain.
 
 ### Formula method: grow rate
 
 - **(17)** In the formula in subsection (16), *grow rate* is the amount calculated using the formula—
+
+> (accrued total ÷ value) (1 ÷ assessable years).
 
 ### Definition of other items in formulas in subsections (16) and (17)
 

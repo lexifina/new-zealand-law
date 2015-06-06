@@ -61,11 +61,9 @@
 
 ### Modification for specified activity
 
-- **(8)** If this section would have a more favourable effect if the following words in paragraph (c)(ii) of the definition of **specified activity** in section YA 1 (Definitions) were omitted, this section applies as if those words were omitted:
+- **(8)** If this section would have a more favourable effect if the following words in paragraph (c)﻿(ii) of the definition of **specified activity** in section YA 1 (Definitions) were omitted, this section applies as if those words were omitted:
 
   not including crops for which the preparation of the land, the planting and cultivation of the tree or plant, and the harvesting of the crop are accomplished within 12 months
-
-  .
 
 ### When subsections (10) and (11) apply
 

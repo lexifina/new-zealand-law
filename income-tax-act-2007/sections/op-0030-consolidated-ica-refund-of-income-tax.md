@@ -16,7 +16,7 @@
 ### Table references
 
 - **(3)** The imputation debit in subsection (1) is referred to in table O20: imputation debits of consolidated imputation groups, row 4 (refund of income tax).
-  The imputation debit in subsection (2)(b) is referred to in table O20: imputation debits of consolidated imputation groups, row 16 (debit for loss of shareholder continuity).
+  The imputation debit in subsection (2)﻿(b) is referred to in table O20: imputation debits of consolidated imputation groups, row 16 (debit for loss of shareholder continuity).
 
 ### Debit date
 

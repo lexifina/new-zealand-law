@@ -21,7 +21,7 @@
 
 ## History
 
-- Section DV 12(1)(b): amended, on 6 January 2010, by section 108(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DV 12(1)(b): amended, on 1 April 2008, by section 348(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DV 12(1)﻿(b): amended, on 6 January 2010, by section 108(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 12(1)﻿(b): amended, on 1 April 2008, by section 348(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DV 12(2): amended, on 1 April 2008, by section 348(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DV 12 list of defined terms *donee organisation*: inserted, on 6 January 2010, by section 108(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

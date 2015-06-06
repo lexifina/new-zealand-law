@@ -34,9 +34,9 @@
 
 ## History
 
-- Section GC 1(4)(c): amended (with effect on 26 September 2008), on 6 October 2009, by section 243(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section GC 1(4)(d): added (with effect on 26 September 2008), on 6 October 2009, by section 243(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section GC 1 list of defined terms *emissions unit*: inserted (with effect on 26 September 2008), on 6 October 2009, by section 243(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section GC 1 list of defined terms *qualifying event*: repealed (with effect on 26 September 2008), on 6 October 2009, by section 243(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section GC 1 list of defined terms *surrender*: inserted (with effect on 26 September 2008), on 6 October 2009, by section 243(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GC 1(4)﻿(c): amended (with effect on 26 September 2008), on 6 October 2009, by section 243(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GC 1(4)﻿(d): added (with effect on 26 September 2008), on 6 October 2009, by section 243(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GC 1 list of defined terms *emissions unit*: inserted (with effect on 26 September 2008), on 6 October 2009, by section 243(2)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GC 1 list of defined terms *qualifying event*: repealed (with effect on 26 September 2008), on 6 October 2009, by section 243(2)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GC 1 list of defined terms *surrender*: inserted (with effect on 26 September 2008), on 6 October 2009, by section 243(2)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GC 1: substituted (with effect on 1 April 2008), on 7 September 2010, by section 54(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

@@ -32,7 +32,7 @@
 
 ### Limit on transitional deferral
 
-- **(5)** If, in order to make the transition, the transitional accounting period is more than 1 year and ends in a later income year than the old accounting year ends in, and that would result in an amount of FIF income being derived in the later income year, subsection (6) applies and section CQ 5(1)(g) (When FIF income arises) does not.
+- **(5)** If, in order to make the transition, the transitional accounting period is more than 1 year and ends in a later income year than the old accounting year ends in, and that would result in an amount of FIF income being derived in the later income year, subsection (6) applies and section CQ 5(1)﻿(g) (When FIF income arises) does not.
 
 ### Income pro-rated over whole period
 
@@ -42,7 +42,7 @@
 
 ## History
 
-- Section EX 69(1)(b): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 48(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 69 list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 48(2)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 69 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 48(2)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 69 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 48(2)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 69(1)﻿(b): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 48(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 69 list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 48(2)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 69 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 48(2)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 69 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 48(2)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

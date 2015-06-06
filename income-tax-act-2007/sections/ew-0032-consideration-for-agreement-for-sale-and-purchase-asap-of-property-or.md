@@ -42,7 +42,7 @@
 
 ### Future or discounted value
 
-- **(5)** The value of the property or services is the future value, or the discounted value, or a combination of both the future and discounted values, of the amounts paid or payable on the date on which the first right in the property is transferred or the services are provided, as determined by the Commissioner under a determination under section 90AC(1)(i) of the Tax Administration Act 1994.
+- **(5)** The value of the property or services is the future value, or the discounted value, or a combination of both the future and discounted values, of the amounts paid or payable on the date on which the first right in the property is transferred or the services are provided, as determined by the Commissioner under a determination under section 90AC(1)﻿(i) of the Tax Administration Act 1994.
 
 ### Determined by Commissioner
 

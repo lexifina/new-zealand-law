@@ -14,7 +14,7 @@
 
 ### Relationship with sections CU 2 and DU 3
 
-- **(2B)** Sections CU 2 (Treatment of mining land) and DU 3 (Acquisition of land for mining operations) override this section in relation to land or an interest in land as described in section CU 2(1)(b) that a mineral miner acquires for the purposes of their mining operations or associated mining operations.
+- **(2B)** Sections CU 2 (Treatment of mining land) and DU 3 (Acquisition of land for mining operations) override this section in relation to land or an interest in land as described in section CU 2(1)﻿(b) that a mineral miner acquires for the purposes of their mining operations or associated mining operations.
 
 ### Link with subpart DA
 
@@ -27,8 +27,8 @@
 ## History
 
 - Section DB 23(2) heading: substituted, on 29 August 2011, by section 15(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section DB 23(2)(a): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 73(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DB 23(2)(b): amended, on 29 August 2011, by section 15(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section DB 23(2)﻿(a): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 73(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 23(2)﻿(b): amended, on 29 August 2011, by section 15(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section DB 23(2B) heading: inserted, on 1 April 2014, by section 32(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 23(2B): inserted, on 1 April 2014, by section 32(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 23 list of defined terms *associated mining operations*: inserted, on 1 April 2014, by section 32(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

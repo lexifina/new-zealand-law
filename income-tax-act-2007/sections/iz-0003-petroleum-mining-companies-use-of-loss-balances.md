@@ -16,7 +16,7 @@
 
 ### Using loss balances
 
-- **(2)** Despite section IA 5 (Restrictions on companies’ loss balances carried forward) or GB 3 (Arrangements for carrying forward loss balances: companies), the loss balance may be subtracted from the petroleum mining company’s net income for the tax year referred to in subsection (1)(b) to the extent to which it is no more than the net income of the company for the tax year if the company’s only source of assessable income were from the relevant permit area.
+- **(2)** Despite section IA 5 (Restrictions on companies’ loss balances carried forward) or GB 3 (Arrangements for carrying forward loss balances: companies), the loss balance may be subtracted from the petroleum mining company’s net income for the tax year referred to in subsection (1)﻿(b) to the extent to which it is no more than the net income of the company for the tax year if the company’s only source of assessable income were from the relevant permit area.
 
 ### Loss balances carried forward
 
@@ -38,4 +38,4 @@
 
 ## History
 
-- Section IZ 3(4)(b): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section IZ 3(4)﻿(b): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).

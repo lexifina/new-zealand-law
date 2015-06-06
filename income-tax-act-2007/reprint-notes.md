@@ -30,6 +30,8 @@ Te Urewera Act 2014 (2014 No 51): section 40(6)
 Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39):
 Part 2
 
+Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): section 82
+
 Taxation (Parental Tax Credit) Act 2014
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4):

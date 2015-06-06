@@ -42,7 +42,7 @@
 
   - **(c)** expenditure on property acquired after the start of commercial production from the permit area that has an estimated useful life that does not depend on the remaining assumed life of the mine:
 
-  - **(d)** expenditure referred to in section DU 8(1)(a), (b), and (d):
+  - **(d)** expenditure referred to in section DU 8(1)﻿(a), (b), and (d):
 
   - **(e)** residual expenditure.
 
@@ -61,4 +61,4 @@
 ## History
 
 - Section DU 11: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 41(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DU 11(4)(c): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 63(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DU 11(4)﻿(c): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 63(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

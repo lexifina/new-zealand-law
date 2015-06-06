@@ -14,7 +14,7 @@
 
   - **(b)** an election to adopt a herd value ratio or the Chatham Islands adjustment to the herd value ratio for livestock of any type when the income year is the first income year in which the particular livestock is valued under the herd scheme, as described in sections EC 17 to EC 19; and
 
-  - **(c)** a later election, described in section EC 8(2)(b) and (c), to value livestock of a particular type under a valuation method other than the herd scheme.
+  - **(c)** a later election, described in section EC 8(2)﻿(b) and (c), to value livestock of a particular type under a valuation method other than the herd scheme.
 
 ### When 2 years’ notice required
 
@@ -51,5 +51,5 @@
 
 ## History
 
-- Section EC 11(2)(b): amended (with effect on 18 August 2011), on 17 July 2013, by section 42 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section EC 11(2)(c): inserted (with effect on 18 August 2011), on 17 July 2013, by section 42 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 11(2)﻿(b): amended (with effect on 18 August 2011), on 17 July 2013, by section 42 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 11(2)﻿(c): inserted (with effect on 18 August 2011), on 17 July 2013, by section 42 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

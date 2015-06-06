@@ -30,9 +30,7 @@
 - **(5)** This subsection applies when subsection (4) does not.
   Under this subsection, the cost of livestock sold is calculated using the formula—
 
-| number at start × value + number bought × price |
-| --- |
-| number at start + number bought. |
+> ((number at start × value) + (number bought × price))÷ (number at start + number bought).
 
 ### Definition of items in formula
 

@@ -20,8 +20,7 @@
 
 - **(4)** For the purposes of subsection (3), the amount is calculated using the formula—
 
-| (loss balance extinguished − subsequent deductions) × partnership share. |
-| --- |
+> (loss balance extinguished − subsequent deductions) × partnership share.
 
 ### Definition of items in formula
 

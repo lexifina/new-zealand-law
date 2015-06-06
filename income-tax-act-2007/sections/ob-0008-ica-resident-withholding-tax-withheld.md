@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** An ICA company has an imputation credit for resident withholding tax (RWT) that is treated under section RA 9(1)(b) (Treatment of amounts withheld as received) as derived by the company other than as policyholder base income.
+- **(1)** An ICA company has an imputation credit for resident withholding tax (RWT) that is treated under section RA 9(1)﻿(b) (Treatment of amounts withheld as received) as derived by the company other than as policyholder base income.
 
 ### Table reference
 

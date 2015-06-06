@@ -24,7 +24,7 @@
 
   - **(b)**
 
-  - **(c)** sections FM 8(3)(c), FM 27 to FM 30, GB 38, and OP 3 to OP 50 (which relate to dividends and consolidated groups):
+  - **(c)** sections FM 8(3)﻿(c), FM 27 to FM 30, GB 38, and OP 3 to OP 50 (which relate to dividends and consolidated groups):
 
   - **(d)**
 
@@ -42,11 +42,11 @@
 
 ## History
 
-- Section FM 6(3)(b): repealed (with effect on 30 June 2009), on 6 October 2009, by section 230(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FM 6(3)(c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 230(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FM 6(3)(c): amended (with effect on 1 July 2012), on 2 November 2012 (applying for income years beginning on or after 1 July 2012), by section 71(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section FM 6(3)(d): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 66(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section FM 6(3)(e): substituted (with effect on 30 June 2009), on 6 October 2009, by section 230(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FM 6(3)﻿(b): repealed (with effect on 30 June 2009), on 6 October 2009, by section 230(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FM 6(3)﻿(c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 230(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FM 6(3)﻿(c): amended (with effect on 1 July 2012), on 2 November 2012 (applying for income years beginning on or after 1 July 2012), by section 71(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section FM 6(3)﻿(d): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 66(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FM 6(3)﻿(e): substituted (with effect on 30 June 2009), on 6 October 2009, by section 230(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FM 6(5) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 230(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FM 6(5): substituted (with effect on 30 June 2009), on 6 October 2009, by section 230(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FM 6 list of defined terms *FDP account*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 230(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

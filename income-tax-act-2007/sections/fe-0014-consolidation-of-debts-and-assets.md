@@ -24,7 +24,7 @@
 
 - **(3C)** For the purposes of subsection (3B), the debts and assets of the common member referred to in subsection (3B) are included with the debts and assets of the other members of the New Zealand group—
 
-  - **(a)** given by section FE 26, in the absence of section FE 26(2)(bb) and (bc), (3)(d), (4D), and (6), for the common member; or
+  - **(a)** given by section FE 26, in the absence of section FE 26(2)﻿(bb) and (bc), (3)﻿(d), (4D), and (6), for the common member; or
 
   - **(b)** if paragraph (a) does not specify 1 New Zealand group, chosen by the excess debt entity to which the interest apportionment rules are being applied for the common member and the excess debt entity.
 
@@ -42,9 +42,9 @@
 
   - **(c)** interest that is allowed as a deduction under either of the following sections is treated as an amount of interest to which any of sections DB 6 to DB 8 applies, if not already allowed under those sections:
 
-    - **(i)** section DP 1(1)(b) (Expenditure of forestry business):
+    - **(i)** section DP 1(1)﻿(b) (Expenditure of forestry business):
 
-    - **(ii)** section DV 10(1)(a) or (b) (Building societies).
+    - **(ii)** section DV 10(1)﻿(a) or (b) (Building societies).
 
 *Defined in this Act: amount, associated person, business, company, deduction, double tax agreement, excess debt entity, financial arrangement, fixed establishment, generally accepted accounting practice, interest, issuer, lessee, New Zealand, non-resident passive income, resident in New Zealand, source in New Zealand, specified lease, tax, total group assets, total group debt, trustee*
 
@@ -54,7 +54,7 @@
 - Section FE 14(2): substituted (with effect on 30 June 2009), on 6 October 2009, by section 214(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 14(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 214(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 14(3): substituted (with effect on 30 June 2009), on 6 October 2009, by section 214(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 14(3)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 57(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 14(3)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 57(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 14(3B) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 110(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 14(3B): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 110(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 14(3C) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 110(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

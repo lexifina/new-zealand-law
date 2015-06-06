@@ -12,9 +12,7 @@
 
 - **(2)** The reporting bank is treated as deriving an amount of income under section CH 10 (Interest apportionment: reporting bank) calculated using the formula—
 
-| amount of threshold |  | × |  | interest expenditure |  | × |  | days in period |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | group funding debt |  |  | days in year. |  |  |  |
+> amount below threshold × (interest expenditure ÷ group funding debt)× (days in period ÷ days in year).
 
 ### Definition of items in formula
 

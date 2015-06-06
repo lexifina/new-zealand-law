@@ -24,9 +24,7 @@
 
 - **(4)** If the debt value for the income year is more than the asset value for the income year, the company must calculate a reduced amount of interest expenditure for the income year using the formula—
 
-| interest expenditure × |  | company's asset value |
-| --- | --- | --- |
-|  | company's debt value. |  |
+> interest expenditure × company’s asset value ÷ company’s debt value.
 
 ### Definition of items in formula
 
@@ -60,7 +58,7 @@
 
 ### Asset value for land, including improvements to land
 
-- **(8B)** For the purposes of subsection (8)(a), the asset value is the following amount, as applicable:
+- **(8B)** For the purposes of subsection (8)﻿(a), the asset value is the following amount, as applicable:
 
   - **(a)** the amount given by the later of either—
 
@@ -82,7 +80,7 @@
 
   - **(a)** means the average outstanding amount that gives rise to the interest payable by the company, measured by reference to the amounts outstanding at the start of and at the end of an income year; and
 
-  - **(b)** for a person who has, in the income year, more than 1 asset to which this subpart applies, is reduced in subsection (5)(c), sections DG 12(6)(c) and DG 13(8)(c), by an amount previously taken into account under this subpart for the income year.
+  - **(b)** for a person who has, in the income year, more than 1 asset to which this subpart applies, is reduced in subsection (5)﻿(c), sections DG 12(6)﻿(c) and DG 13(8)﻿(c), by an amount previously taken into account under this subpart for the income year.
 
 > Example
 >
@@ -99,8 +97,8 @@
 
 ## History
 
-- Section DG 11: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section DG 11(8)(a): replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 30 June 2014, by section 55(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section DG 11(8B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 30 June 2014, by section 55(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section DG 11(8B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 30 June 2014, by section 55(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 11: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 11(8)﻿(a): replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 30 June 2014, by section 55(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 11(8B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 30 June 2014, by section 55(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 11(8B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 30 June 2014, by section 55(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DG 11 example: amended (with effect on 1 April 2013), on 30 June 2014, by section 59 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

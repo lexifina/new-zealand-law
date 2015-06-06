@@ -28,7 +28,7 @@
 
 ### Meaning of relevant period
 
-- **(3)** In subsection (1)(f), **relevant period** means—
+- **(3)** In subsection (1)﻿(f), **relevant period** means—
 
   - **(a)** in relation to the offset of a loss under Part I (Treatment of tax losses), the period from the date of the transfer or issue until the last day of the period in which the loss is offset:
 
@@ -36,7 +36,7 @@
 
 ### Meaning of common interest
 
-- **(4)** In subsection (2)(c), **common interest** means—
+- **(4)** In subsection (2)﻿(c), **common interest** means—
 
   - **(a)** if a market value circumstance does not exist for the original parent or the spun-out company, the common voting interest described in subsection (5):
 
@@ -78,4 +78,4 @@
 
 ## History
 
-- Section YC 13(1)(c): substituted (with effect on 1 May 2011), on 29 August 2011, by section 132 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YC 13(1)﻿(c): substituted (with effect on 1 May 2011), on 29 August 2011, by section 132 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

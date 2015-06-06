@@ -28,15 +28,15 @@
 
 ### Improvement compulsorily treated as separate item
 
-- **(3B)** For the purposes of subsection (3)(ab), a person must treat the improvement as a separate item of depreciable property.
+- **(3B)** For the purposes of subsection (3)﻿(ab), a person must treat the improvement as a separate item of depreciable property.
 
 ### Improvement treated as separate item
 
-- **(4)** For the purposes of subsection (3)(a), a person may choose to treat the improvement as a separate item of depreciable property.
+- **(4)** For the purposes of subsection (3)﻿(a), a person may choose to treat the improvement as a separate item of depreciable property.
 
 ### Improvement treated as part of item
 
-- **(5)** For the purposes of subsection (3)(a), a person may choose to treat the improvement as part of the item of depreciable property that was improved.
+- **(5)** For the purposes of subsection (3)﻿(a), a person may choose to treat the improvement as part of the item of depreciable property that was improved.
   They must do 1 of the following for the first income year, after the income year in which they made the improvement, in which they use the improvement or have it available for use:
 
   - **(a)** if they use the diminishing value method for the item, add the improvement’s adjusted tax value at the start of the income year to the item’s adjusted tax value at the start of the income year:
@@ -49,7 +49,7 @@
 
 ### Pool method
 
-- **(6)** For the purposes of subsection (3)(b), a person who uses the pool method for the item that was improved must treat the improvement as a separate item of depreciable property.
+- **(6)** For the purposes of subsection (3)﻿(b), a person who uses the pool method for the item that was improved must treat the improvement as a separate item of depreciable property.
   If its cost is equal to or less than its maximum pooling value, they must include it in a pool in the first income year, after the income year in which they made the improvement, in which they use the improvement or have it available for use.
 
 ### Adjustment of pool’s value
@@ -64,9 +64,9 @@
 
 ## History
 
-- Section EE 37(3)(a): substituted (with effect on 20 May 2010), on 28 May 2010, by section 79(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 37(3)(ab): substituted (with effect on 20 May 2010), on 28 May 2010, by section 79(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 37(3)(ab)(i): substituted (with effect on 20 May 2010), on 21 December 2010, by section 50 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 37(3)﻿(a): substituted (with effect on 20 May 2010), on 28 May 2010, by section 79(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3)﻿(ab): substituted (with effect on 20 May 2010), on 28 May 2010, by section 79(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3)﻿(ab)﻿(i): substituted (with effect on 20 May 2010), on 21 December 2010, by section 50 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 37(3B) heading: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 37(3B): inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 37 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

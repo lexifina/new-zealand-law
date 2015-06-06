@@ -16,7 +16,7 @@
 
 ### Bright line tests
 
-- **(3)** The bright line tests referred to in subsection (2)(a) are as follows:
+- **(3)** The bright line tests referred to in subsection (2)﻿(a) are as follows:
 
   - **(a)** the cancellation is part of a pro rata cancellation that results in a fifteen percent capital reduction for the company:
 
@@ -123,5 +123,5 @@
 
 ## History
 
-- Section CD 22(9) *counted associate* paragraph (b): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 15(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 22(9) *non-participating redeemable share* paragraph (b)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by section 15(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 22(9) *counted associate* paragraph (b): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 15(1)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 22(9) *non-participating redeemable share* paragraph (b)﻿(iii): amended (with effect on 1 April 2008), on 6 October 2009, by section 15(1)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

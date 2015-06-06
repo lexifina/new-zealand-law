@@ -33,65 +33,65 @@
 
 - **(4B)** The net attributable FIF income or loss of a FIF is calculated as if—
 
-  - **(a)** section EX 20B(5)(c)(i) required that the royalty be paid by a foreign company meeting the requirements of section EX 50(4C):
+  - **(a)** section EX 20B(5)﻿(c)﻿(i) required that the royalty be paid by a foreign company meeting the requirements of section EX 50(4C):
 
-  - **(b)** section EX 20B(5)(d) were omitted:
+  - **(b)** section EX 20B(5)﻿(d) were omitted:
 
-  - **(c)** section EX 20B(7)(c) required that the rent be paid by a foreign company meeting the requirements of section EX 50(4C):
+  - **(c)** section EX 20B(7)﻿(c) required that the rent be paid by a foreign company meeting the requirements of section EX 50(4C):
 
-  - **(d)** section EX 20B(12)(a) required that the financial arrangement or agreement be an agreement by the CFC to lend money to a foreign company meeting the requirements of section EX 50(4C):
+  - **(d)** section EX 20B(12)﻿(a) required that the financial arrangement or agreement be an agreement by the CFC to lend money to a foreign company meeting the requirements of section EX 50(4C):
 
-  - **(e)** section EX 21C(2)(a) required—
+  - **(e)** section EX 21C(2)﻿(a) required—
 
     - **(i)** the interest holder or other person to have accounts that include the accounts of the CFC, including by proportionate consolidation under NZIAS 31:
 
     - **(ii)** the interest holder or other person to have accounts that include dividends and net fair value changes in relation to the CFC under NZIAS 39, or include amounts recognised under the equity method in NZIAS 28 or NZIAS 31, and the CFC to have accounts that are prepared under United States generally accepted accounting principles and meet the requirements of section EX 21C(8) for accounts prepared under those principles in the United States of America:
 
-  - **(f)** section EX 21C(3)(a) required—
+  - **(f)** section EX 21C(3)﻿(a) required—
 
     - **(i)** the interest holder or other person to have accounts that include the accounts of the members of the test group, including by proportionate consolidation under NZIAS 31:
 
     - **(ii)** the interest holder or other person to have accounts that include dividends and net fair value changes in relation to the members under NZIAS 39, or include amounts recognised under the equity method in NZIAS 28 or NZIAS 31, and the members to have accounts that are prepared under United States generally accepted accounting principles and meet the requirements of section EX 21C(8) for accounts prepared under those principles in the United States of America:
 
-  - **(g)** section EX 21C(4)(a) required—
+  - **(g)** section EX 21C(4)﻿(a) required—
 
     - **(i)** the interest holder or other person to have accounts that include the accounts of the CFC, including by proportionate consolidation under the IFRSE corresponding to NZIAS 31:
 
     - **(ii)** the interest holder or other person to have accounts that include dividends and net fair value changes in relation to the CFC under the IFRSE corresponding to NZIAS 39, or include amounts recognised under the equity method in the IFRSE corresponding to NZIAS 28 or NZIAS 31, and the CFC to have accounts that are prepared under United States generally accepted accounting principles and meet the requirements of section EX 21C(8) for accounts prepared under those principles in the United States of America:
 
-  - **(h)** section EX 21C(5)(a) required—
+  - **(h)** section EX 21C(5)﻿(a) required—
 
     - **(i)** the interest holder or other person to have accounts that include the accounts of the members of the test group, including by proportionate consolidation under the IFRSE corresponding to NZIAS 31:
 
     - **(ii)** the interest holder or other person to have accounts that include dividends and net fair value changes in relation to the members under the IFRSE corresponding to NZIAS 39, or include amounts recognised under the equity method in the IFRSE corresponding to NZIAS 28 or NZIAS 31, and the members to have accounts that are prepared under United States generally accepted accounting principles and meet the requirements of section EX 21C(8) for accounts prepared under those principles in the United States of America:
 
-  - **(i)** section EX 21D(1)(a) required that none of the other companies in the test group be a CFC:
+  - **(i)** section EX 21D(1)﻿(a) required that none of the other companies in the test group be a CFC:
 
-  - **(j)** section EX 21D(1)(b) required that the CFC hold a voting interest of more than 50% in each of the other companies in the test group:
+  - **(j)** section EX 21D(1)﻿(b) required that the CFC hold a voting interest of more than 50% in each of the other companies in the test group:
 
-  - **(k)** section EX 21D(3)(b) were omitted:
+  - **(k)** section EX 21D(3)﻿(b) were omitted:
 
-  - **(l)** section EX 21E(2)(b) required that none of the other companies in the test group be a CFC:
+  - **(l)** section EX 21E(2)﻿(b) required that none of the other companies in the test group be a CFC:
 
-  - **(m)** section EX 21E(2)(c) required that the CFC hold a voting interest of more than 50% in each of the other companies in the test group:
+  - **(m)** section EX 21E(2)﻿(c) required that the CFC hold a voting interest of more than 50% in each of the other companies in the test group:
 
-  - **(n)** section EX 21E(2)(d) were omitted:
+  - **(n)** section EX 21E(2)﻿(d) were omitted:
 
-  - **(o)** section EX 21E(4)(c) were omitted:
+  - **(o)** section EX 21E(4)﻿(c) were omitted:
 
-  - **(p)** the references in section EX 21E(7)(f) and (g) to NZIAS 39 were to whichever is appropriate of NZIAS 39, an equivalent IFRSE, and an equivalent standard or principle included in United States generally accepted accounting principles:
+  - **(p)** the references in section EX 21E(7)﻿(f) and (g) to NZIAS 39 were to whichever is appropriate of NZIAS 39, an equivalent IFRSE, and an equivalent standard or principle included in United States generally accepted accounting principles:
 
-  - **(q)** section EX 21E(9)(a) required that an amount in the category be a dividend that is—
+  - **(q)** section EX 21E(9)﻿(a) required that an amount in the category be a dividend that is—
 
-    - **(i)** not included in the attributable CFC amount for the accounting period under section EX 20B(3)(a) to (c); and
+    - **(i)** not included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(a) to (c); and
 
-    - **(ii)** paid by a company other than 1 from which the person does not have additional FIF income or loss under subsection (6) because of the application of subsection (7B)(b):
+    - **(ii)** paid by a company other than 1 from which the person does not have additional FIF income or loss under subsection (6) because of the application of subsection (7B)﻿(b):
 
-  - **(r)** the references in section EX 21E(10)(c) and (d) to NZIAS 39 were to whichever is appropriate of NZIAS 39, an equivalent IFRSE, and an equivalent standard or principle included in United States generally accepted accounting principles:
+  - **(r)** the references in section EX 21E(10)﻿(c) and (d) to NZIAS 39 were to whichever is appropriate of NZIAS 39, an equivalent IFRSE, and an equivalent standard or principle included in United States generally accepted accounting principles:
 
-  - **(s)** the references in section EX 21E(12)(d) to NZIAS 39 were to whichever is appropriate of NZIAS 39, an equivalent IFRSE, and an equivalent standard or principle included in United States generally accepted accounting principles:
+  - **(s)** the references in section EX 21E(12)﻿(d) to NZIAS 39 were to whichever is appropriate of NZIAS 39, an equivalent IFRSE, and an equivalent standard or principle included in United States generally accepted accounting principles:
 
-  - **(t)** the reference in section EX 21E(12)(g) to NZIAS 32 were a reference to whichever is appropriate of NZIAS 32, an equivalent IFRSE, and an equivalent standard or principle included in United States generally accepted accounting principles.
+  - **(t)** the reference in section EX 21E(12)﻿(g) to NZIAS 32 were a reference to whichever is appropriate of NZIAS 32, an equivalent IFRSE, and an equivalent standard or principle included in United States generally accepted accounting principles.
 
 ### Requirements for foreign company making payments to FIF
 
@@ -99,7 +99,7 @@
 
   - **(a)** the person uses the attributable FIF income method for the foreign company or would be able to use that method in the absence of section EX 35; and
 
-  - **(b)** the foreign company, if it were a CFC, would be a non-attributing active CFC under section EX 21B(2) in the absence of section EX 20B(5)(c)(i), (7)(c), and (12)(a); and
+  - **(b)** the foreign company, if it were a CFC, would be a non-attributing active CFC under section EX 21B(2) in the absence of section EX 20B(5)﻿(c)﻿(i), (7)﻿(c), and (12)﻿(a); and
 
   - **(c)** a group of persons holds total voting interests of more than 50% in the FIF and in the foreign company; and
 
@@ -143,7 +143,7 @@
 
     - **(ii)** is able to include the foreign company in the same test group as the FIF under section EX 21D or EX 21E:
 
-  - **(b)** the FIF would meet the test for a non-attributing active CFC under section EX 21B(2)(b) if the items *added passive* and *reported revenue* under section EX 21E(5), (8), and (10) for the FIF included the amounts given by subsection (7C)(a)—
+  - **(b)** the FIF would meet the test for a non-attributing active CFC under section EX 21B(2)﻿(b) if the items *added passive* and *reported revenue* under section EX 21E(5), (8), and (10) for the FIF included the amounts given by subsection (7C)﻿(a)—
 
     - **(i)** relating to the FIF's interests in each member of a grouping of one or more foreign companies including the foreign company; and
 
@@ -151,9 +151,9 @@
 
   - **(c)**
 
-### Requirements for test under subsection (7B)(b)
+### Requirements for test under subsection (7B)﻿(b)
 
-- **(7C)** In determining whether a FIF would meet the requirements of subsection (7B)(b) for an accounting period,—
+- **(7C)** In determining whether a FIF would meet the requirements of subsection (7B)﻿(b) for an accounting period,—
 
   - **(a)** the amounts required to be included in the items are—
 
@@ -199,35 +199,35 @@
 ## History
 
 - Section EX 50 heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50(1): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(2)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50(1) formula: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(2)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50(1): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(2)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50(1) formula: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(2)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(3) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(3): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(4B) heading: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(4B): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(4C) heading: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(4C): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50(4C)(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by section 52(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section EX 50(5)(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50(5)(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 50(4C)﻿(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by section 52(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EX 50(5)﻿(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50(5)﻿(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 50(6): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 95(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 50(7)(b): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 95(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 50(7)﻿(b): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 95(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 50(7B) heading: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(7B): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50(7B)(a)(i): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 48(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 50(7B)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 48(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 50(7B)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 48(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 50(7B)﻿(a)﻿(i): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 48(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 50(7B)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 48(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 50(7B)﻿(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 48(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 50(7C) heading: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 48(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 50(7C): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 48(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 50(9)(d): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50 list of defined terms *branch equivalent income*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 35(8)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 35(8)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50 list of defined terms *net attributable CFC income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50 list of defined terms *net attributable FIF income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50 list of defined terms *non-attributing active CFC*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50 list of defined terms *NZIAS 28*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50 list of defined terms *NZIAS 31*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50 list of defined terms *NZIAS 39*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50 list of defined terms *taxed FIF relationship*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50 list of defined terms *voting interest*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50(9)﻿(d): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50 list of defined terms *branch equivalent income*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50 list of defined terms *net attributable CFC income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50 list of defined terms *net attributable FIF income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50 list of defined terms *non-attributing active CFC*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50 list of defined terms *NZIAS 28*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50 list of defined terms *NZIAS 31*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50 list of defined terms *NZIAS 39*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50 list of defined terms *taxed FIF relationship*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50 list of defined terms *voting interest*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

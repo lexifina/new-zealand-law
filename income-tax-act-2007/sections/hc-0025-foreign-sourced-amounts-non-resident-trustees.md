@@ -6,7 +6,7 @@
 
 ### Trustee income
 
-- **(2)** Despite section BD 1(4)(a), (b), and (5)(c) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income), the amount is assessable income of the trustee if, at any time in the income year,—
+- **(2)** Despite section BD 1(4)﻿(a), (b), and (5)﻿(c) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income), the amount is assessable income of the trustee if, at any time in the income year,—
 
   - **(a)** a settlor of the trust is a New Zealand resident who is not a transitional resident; or
 
@@ -44,7 +44,7 @@
 
   - **(a)** affect a settlor’s income tax liability under the trust rules:
 
-  - **(b)** apply to determine whether the tax obligations in relation to the trustee’s income tax liability are met for the purposes of section HC 10(1)(a)(ii) and meeting the requirements for a complying trust.
+  - **(b)** apply to determine whether the tax obligations in relation to the trustee’s income tax liability are met for the purposes of section HC 10(1)﻿(a)﻿(ii) and meeting the requirements for a complying trust.
 
 ### Treatment of non-resident trustee in other provisions
 
@@ -62,5 +62,5 @@
 
 ## History
 
-- Section HC 25(6)(c): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by section 75(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section HC 25(6)﻿(c): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by section 75(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section HC 25(1): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 84(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

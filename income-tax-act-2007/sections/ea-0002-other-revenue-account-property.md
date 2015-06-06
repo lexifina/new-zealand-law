@@ -32,4 +32,4 @@
 
 ## History
 
-- Section EA 2(1)(fb): inserted, on 1 April 2014, by section 45 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EA 2(1)﻿(fb): inserted, on 1 April 2014, by section 45 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

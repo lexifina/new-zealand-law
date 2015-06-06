@@ -17,5 +17,5 @@
 ## History
 
 - Section IQ 9(3): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 78(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section IQ 9 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 78(2)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section IQ 9 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 78(2)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section IQ 9 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 78(2)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section IQ 9 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 78(2)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

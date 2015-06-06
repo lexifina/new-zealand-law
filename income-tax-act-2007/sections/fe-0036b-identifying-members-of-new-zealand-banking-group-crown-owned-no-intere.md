@@ -30,5 +30,5 @@
 
 - Section FE 36B: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 65(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 36B(3) heading: amended, on 1 April 2014, by section 96(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section FE 36B(3)(a): replaced, on 1 April 2014, by section 96(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section FE 36B(3)(b): replaced, on 1 April 2014, by section 96(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section FE 36B(3)﻿(a): replaced, on 1 April 2014, by section 96(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section FE 36B(3)﻿(b): replaced, on 1 April 2014, by section 96(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

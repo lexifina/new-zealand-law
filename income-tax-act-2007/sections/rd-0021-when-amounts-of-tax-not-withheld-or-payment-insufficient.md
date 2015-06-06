@@ -10,7 +10,7 @@
 
 ### When person exempt or not liable to pay
 
-- **(2)** Subsection (1)(b) does not apply if the employee is exempt from paying the amount or is not liable for the amount of tax.
+- **(2)** Subsection (1)﻿(b) does not apply if the employee is exempt from paying the amount or is not liable for the amount of tax.
 
 ### When payment less than amount of tax
 

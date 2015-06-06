@@ -14,7 +14,7 @@
 
 - **(2)** An amount that the entity derives from the disposal in the income year of a share issued by a company referred to in subsection (3) is—
 
-  - **(a)** excluded income of the entity for the income year, if the entity is described in subsection (1)(a) or (b); or
+  - **(a)** excluded income of the entity for the income year, if the entity is described in subsection (1)﻿(a) or (b); or
 
   - **(b)** excluded income of the entity for the income year to the extent to which the amount is actuarially determined to be policyholder base income, if the entity is a life insurer.
 
@@ -46,8 +46,8 @@
 
 - Section CX 55: substituted, on 1 April 2010, by section 63(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CX 55(4): replaced, on 2 November 2012, by section 17(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section CX 55 list of defined terms *available subscribed capital*: inserted, on 2 November 2012, by section 17(2)(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section CX 55 list of defined terms *fixed-rate share*: inserted, on 2 November 2012, by section 17(2)(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section CX 55 list of defined terms *non-participating redeemable share*: repealed, on 2 November 2012, by section 17(2)(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section CX 55 list of defined terms *pay*: inserted, on 2 November 2012, by section 17(2)(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section CX 55 list of defined terms *slice rule*: inserted, on 2 November 2012, by section 17(2)(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CX 55 list of defined terms *available subscribed capital*: inserted, on 2 November 2012, by section 17(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CX 55 list of defined terms *fixed-rate share*: inserted, on 2 November 2012, by section 17(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CX 55 list of defined terms *non-participating redeemable share*: repealed, on 2 November 2012, by section 17(2)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CX 55 list of defined terms *pay*: inserted, on 2 November 2012, by section 17(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section CX 55 list of defined terms *slice rule*: inserted, on 2 November 2012, by section 17(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

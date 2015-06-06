@@ -16,8 +16,7 @@
 
 - **(2)** The amount of a CFC's net attributable CFC income or loss for an accounting period is calculated using the rules in section EX 21 and the formula—
 
-|  | attributable CFC − apportioned funding costs − other deductions. |  |
-| --- | --- | --- |
+> attributable CFC − apportioned funding costs − other deductions.
 
 ### Definition of items in formula
 
@@ -29,14 +28,13 @@
 
   - **(c)** *apportioned funding costs* is the amount calculated using the formula—
 
-| funding costs × funding fraction × cost fraction: |
-| --- |
+> funding costs × funding fraction × cost fraction:
 
   - **(d)** *other deductions* is the amount of expenditure and loss incurred in the accounting period by the CFC to the extent to which the expenditure and loss meets the requirements of subsection (13).
 
 ### Definition of items in formula
 
-- **(4)** The items in the formula in subsection (3)(c) are defined in subsections (6), (10), and (11).
+- **(4)** The items in the formula in subsection (3)﻿(c) are defined in subsections (6), (10), and (11).
 
 ### Funding income
 
@@ -46,15 +44,13 @@
 
 - **(6)** *Funding fraction* is equal to,—
 
-  - **(a)** if the item *funding* in subsection (7)(a) is zero, 1; or
+  - **(a)** if the item *funding* in subsection (7)﻿(a) is zero, 1; or
 
   - **(b)** if the item is being used to calculate the item *apportioned funding costs* and the interest holder chooses to rely on this paragraph, 1; or
 
   - **(c)** if neither of paragraphs (a) and (b) apply, the amount calculated using the formula—
 
-| funding − group funding |
-| --- |
-| funding. |
+> (funding − group funding) ÷ funding.
 
 ### Definition of items in formula
 
@@ -76,9 +72,7 @@
 
 - **(8)** *Asset fraction* is the amount calculated using the formula—
 
-| attributable CFC's assets − group funding |
-| --- |
-| total CFC's assets − group funding. |
+> (attributable CFC’s assets − group funding)÷ (total CFC’s assets − group funding).
 
 ### Definition of items in formula
 
@@ -90,7 +84,7 @@
 
     - **(i)** zero, if subparagraph (ii) does not apply; or
 
-    - **(ii)** the amount of the item *group funding* referred to in subsection (7)(b), if subsection (6)(c) applies for the interest holder and the CFC:
+    - **(ii)** the amount of the item *group funding* referred to in subsection (7)﻿(b), if subsection (6)﻿(c) applies for the interest holder and the CFC:
 
   - **(c)** *total CFC's assets* is the total value of the CFC's assets.
 
@@ -134,7 +128,7 @@
 
     - **(iii)** are deductions of the CFC:
 
-  - **(b)** the amounts relate to financial arrangements or shares referred to in the definition of the item *funding* in subsection (7)(a) and exceed in total the amount given by multiplying the items *funding costs* and *funding fraction*, used in calculating the item *apportioned funding costs* under subsection (3)(c):
+  - **(b)** the amounts relate to financial arrangements or shares referred to in the definition of the item *funding* in subsection (7)﻿(a) and exceed in total the amount given by multiplying the items *funding costs* and *funding fraction*, used in calculating the item *apportioned funding costs* under subsection (3)﻿(c):
 
   - **(c)** the amounts—
 
@@ -150,7 +144,7 @@
 - Section EX 20C(2) formula: replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 87(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20C(3) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(3): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 20C(3)(b): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 87(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20C(3)﻿(b): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 87(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20C(4) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(4): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 87(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20C(5) heading: repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, pursuant to section 87(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -159,8 +153,8 @@
 - Section EX 20C(6): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(7) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(7): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 20C(7)(a)(ii): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 42(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 20C(7)(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 87(5) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20C(7)﻿(a)﻿(ii): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 42(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20C(7)﻿(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 87(5) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20C(8) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(8): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(9) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -169,7 +163,7 @@
 - Section EX 20C(9B): repealed (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(10) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(10): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 20C(10)(b): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 42(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20C(10)﻿(b): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 42(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(11) heading: replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(11): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(12): amended (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 42(6) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

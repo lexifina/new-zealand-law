@@ -30,9 +30,9 @@
 
 - **(6)** At all times in the income year, each beneficiary of the fund must be—
 
-  - **(a)** a natural person that is an employee of or related by employment to an employer of the kind referred to in subsection (5)(a) or (b):
+  - **(a)** a natural person that is an employee of or related by employment to an employer of the kind referred to in subsection (5)﻿(a) or (b):
 
-  - **(b)** a natural person that is a beneficiary of the fund, in the case of a fund referred to in subsection (5)(c) (which refers to funds related to the National Provident Fund):
+  - **(b)** a natural person that is a beneficiary of the fund, in the case of a fund referred to in subsection (5)﻿(c) (which refers to funds related to the National Provident Fund):
 
   - **(c)** an employer of members of the fund, to the extent of the employer’s contingent interest in a fund surplus.
 
@@ -54,7 +54,7 @@
 
   - **(a)** the FMA is satisfied that, for the income year, subsection (7) would have been complied with but for the fund assets exceeding the accrued benefits from the fund:
 
-  - **(b)** the fund is one referred to in subsection (5)(c) (which refers to funds related to the National Provident Fund).
+  - **(b)** the fund is one referred to in subsection (5)﻿(c) (which refers to funds related to the National Provident Fund).
 
 ### Limited superannuation contributions disregarded for subsection (7)
 
@@ -93,7 +93,7 @@
 - Section EY 11(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 188(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(9) heading: amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section EY 11(9): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section EY 11(10)(a): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(10)﻿(a): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section EY 11(11) heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 188(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(11): amended (with effect on 1 April 2008), on 6 October 2009, by section 188(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(12) heading: amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -4,7 +4,7 @@
 
 - **(1)** The Governor-General may, by Order in Council,—
 
-  - **(a)** increase the amounts in section MD 3(4)(a)(i) and (b)(i) and (ii) (Calculation of family tax credit) by amounts that—
+  - **(a)** increase the amounts in section MD 3(4)﻿(a)﻿(i) and (b)﻿(i) and (ii) (Calculation of family tax credit) by amounts that—
 
     - **(i)** correspond to the movement in the New Zealand Consumer Price Index that has not yet been taken into account by an increase:
 
@@ -12,9 +12,9 @@
 
   - **(ab)** increase the amount in—
 
-    - **(i)** section MD 3(4)(a)(ii) to equal the corresponding amount in section MD 3(4)(a)(i), if the amount in section MD 3(4)(a)(i) would otherwise be the greater:
+    - **(i)** section MD 3(4)﻿(a)﻿(ii) to equal the corresponding amount in section MD 3(4)﻿(a)﻿(i), if the amount in section MD 3(4)﻿(a)﻿(i) would otherwise be the greater:
 
-    - **(ii)** section MD 3(4)(b)(iii) to equal the corresponding amount in section MD 3(4)(b)(ii), if the amount in section MD 3(4)(b)(ii) would otherwise be the greater:
+    - **(ii)** section MD 3(4)﻿(b)﻿(iii) to equal the corresponding amount in section MD 3(4)﻿(b)﻿(ii), if the amount in section MD 3(4)﻿(b)﻿(ii) would otherwise be the greater:
 
   - **(b)** increase the amounts appearing as items in the formula for the in-work tax credit set out in section MD 10(3) (Calculation of in-work tax credit):
 
@@ -26,17 +26,17 @@
 
   - **(e)** replace schedule 31 (Annualised equivalent amount for Part M).
 
-### Order in Council under subsection (1)(a): requirements
+### Order in Council under subsection (1)﻿(a): requirements
 
-- **(2)** An Order in Council under subsection (1)(a),—
+- **(2)** An Order in Council under subsection (1)﻿(a),—
 
-  - **(a)** in the case of the first Order in Council made under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 October 2008 is 5% or more:
+  - **(a)** in the case of the first Order in Council made under subsection (1)﻿(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 October 2008 is 5% or more:
 
-  - **(b)** in the case of a subsequent Order in Council under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
+  - **(b)** in the case of a subsequent Order in Council under subsection (1)﻿(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
 
 ### How movement in CPI determined
 
-- **(2B)** For the purposes of subsections (1)(a)(i) and (2)(a) and (b), a movement in the New Zealand Consumers Price Index over a period is determined by comparing the following numbers:
+- **(2B)** For the purposes of subsections (1)﻿(a)﻿(i) and (2)﻿(a) and (b), a movement in the New Zealand Consumers Price Index over a period is determined by comparing the following numbers:
 
   - **(a)** the number that, when the period started, was the most recent quarterly index number of—
 
@@ -50,13 +50,13 @@
 
     - **(ii)** the New Zealand Consumers Price Index all groups excluding cigarettes and other tobacco products, if the period ends after 28 April 2010.
 
-### Order in Council under subsection (1)(ab)
+### Order in Council under subsection (1)﻿(ab)
 
-- **(2C)** An Order in Council must be made under subsection (1)(ab) if an Order in Council under subsection (1)(a) would otherwise result in—
+- **(2C)** An Order in Council must be made under subsection (1)﻿(ab) if an Order in Council under subsection (1)﻿(a) would otherwise result in—
 
-  - **(a)** the amount in section MD 3(4)(a)(i) exceeding the amount in section MD 3(4)(a)(ii):
+  - **(a)** the amount in section MD 3(4)﻿(a)﻿(i) exceeding the amount in section MD 3(4)﻿(a)﻿(ii):
 
-  - **(b)** the amount in section MD 3(4)(b)(ii) exceeding the amount in section MD 3(4)(b)(iii).
+  - **(b)** the amount in section MD 3(4)﻿(b)﻿(ii) exceeding the amount in section MD 3(4)﻿(b)﻿(iii).
 
 ### Timing of Order in Council
 
@@ -78,17 +78,17 @@
 
 ## History
 
-- Section MF 7(1)(a): amended, on 24 May 2011, by section 6(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
-- Section MF 7(1)(a): amended, on 24 October 2012 (applying for Working for Families entitlements for the 2014–15, 2015–16, 2016–17, and 2017–2018 tax years), by section 3(1) of the Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80).
-- Section MF 7(1)(a): amended (with effect on 20 May 2010), on 28 May 2010, by section 94(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section MF 7(1)(a): amended, on 1 April 2008, by section 489(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 7(1)(a)(i): amended (with effect on 1 October 2008), on 21 December 2010, by section 114 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section MF 7(1)(ab): inserted, on 24 May 2011, by section 6(2) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
-- Section MF 7(1)(b): amended, on 1 April 2008, by section 489(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 7(1)(cb): inserted (with effect on 20 May 2010), on 28 May 2010, by section 94(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section MF 7(1)(d): amended, on 1 April 2008, by section 489(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(1)﻿(a): amended, on 24 May 2011, by section 6(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MF 7(1)﻿(a): amended, on 24 October 2012 (applying for Working for Families entitlements for the 2014–15, 2015–16, 2016–17, and 2017–2018 tax years), by section 3(1) of the Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80).
+- Section MF 7(1)﻿(a): amended (with effect on 20 May 2010), on 28 May 2010, by section 94(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section MF 7(1)﻿(a): amended, on 1 April 2008, by section 489(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(1)﻿(a)﻿(i): amended (with effect on 1 October 2008), on 21 December 2010, by section 114 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MF 7(1)﻿(ab): inserted, on 24 May 2011, by section 6(2) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MF 7(1)﻿(b): amended, on 1 April 2008, by section 489(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(1)﻿(cb): inserted (with effect on 20 May 2010), on 28 May 2010, by section 94(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section MF 7(1)﻿(d): amended, on 1 April 2008, by section 489(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(2): amended, on 24 October 2012 (applying for Working for Families entitlements for the 2014–15, 2015–16, 2016–17, and 2017–2018 tax years), by section 3(1) of the Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80).
-- Section MF 7(2)(a): amended (with effect from 1 April 2008), on 29 May 2008, by section 35 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MF 7(2)﻿(a): amended (with effect from 1 April 2008), on 29 May 2008, by section 35 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MF 7(2B) heading: inserted (with effect on 29 April 2010), on 28 May 2010, by section 94(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(2B): inserted (with effect on 29 April 2010), on 28 May 2010, by section 94(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(2B): amended, on 24 October 2012 (applying for Working for Families entitlements for the 2014–15, 2015–16, 2016–17, and 2017–2018 tax years), by section 3(1) of the Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80).
@@ -96,7 +96,7 @@
 - Section MF 7(2C): inserted, on 24 May 2011, by section 6(3) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(4) heading: amended, on 1 April 2008, by section 489(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(4): amended, on 1 April 2008, by section 489(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 7 list of defined terms *family support*: repealed, on 1 April 2008, by section 489(6)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 7 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 489(6)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 7 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 489(6)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 7 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 489(6)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7 list of defined terms *family support*: repealed, on 1 April 2008, by section 489(6)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 489(6)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 489(6)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 489(6)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

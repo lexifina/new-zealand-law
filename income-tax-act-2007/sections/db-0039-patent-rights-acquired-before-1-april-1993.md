@@ -12,9 +12,7 @@
 
 - **(3)** The amount is calculated using the formula—
 
-| unexpired term of thepatent rights at the date of sale |  | × |  | cost. |
-| --- | --- | --- | --- | --- |
-| unexpired term of the patent rightsat the date of acquisition |  |  |  |  |
+> (unexpired term of the patent rights at the date of sale÷ unexpired term of the patent rights at the date of acquisition) × cost
 
 ### Link with subpart DA
 

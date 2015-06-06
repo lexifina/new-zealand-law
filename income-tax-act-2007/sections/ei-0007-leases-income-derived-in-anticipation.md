@@ -41,7 +41,7 @@
 ## History
 
 - Section EI 7(2): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 71(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EI 7(3)(a): amended, on 1 April 2015 (applying for the 2015–16 and later income years), by section 71(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EI 7(3)﻿(a): amended, on 1 April 2015 (applying for the 2015–16 and later income years), by section 71(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EI 7(5) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 71(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EI 7(5): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 71(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EI 7 list of defined terms *amount*: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 71(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

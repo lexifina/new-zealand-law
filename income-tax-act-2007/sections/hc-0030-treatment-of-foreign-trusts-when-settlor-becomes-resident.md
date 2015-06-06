@@ -23,9 +23,9 @@
 
   - **(a)** as a foreign trust to the extent to which the distribution consists of an amount derived by the trustee before the date of the election:
 
-  - **(b)** as a complying trust to the extent to which the distribution consists of an amount derived by the trustee on or after the date on which the election is made, if the requirements of section HC 10(1)(a) are met for the trustee income derived after the date of the election:
+  - **(b)** as a complying trust to the extent to which the distribution consists of an amount derived by the trustee on or after the date on which the election is made, if the requirements of section HC 10(1)﻿(a) are met for the trustee income derived after the date of the election:
 
-  - **(c)** as a non-complying trust if the election is made but the requirements of section HC 10(1)(a) are not met, for any distribution not within paragraph (a).
+  - **(c)** as a non-complying trust if the election is made but the requirements of section HC 10(1)﻿(a) are not met, for any distribution not within paragraph (a).
 
 ### Tax consequences when no election made
 
@@ -47,12 +47,10 @@
 
   - **(b)** an amount calculated using the formula—
 
-| amount derived in income year of election |  | × |  | days before election date or election expiry date |
-| --- | --- | --- | --- | --- |
-|  |  | 365. |  |  |
+> amount derived in income year of election× days before election date or election expiry date ÷ 365.
 
 *Defined in this Act: amount, complying trust, distribution, election expiry date, foreign trust, income tax liability, income year, non-complying trust, resident in New Zealand, settlor, taxable distribution, transitional resident, trustee*
 
 ## History
 
-- Section HC 30(4)(a): amended (with effect on 1 April 2008), on 30 June 2014, by section 123 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section HC 30(4)﻿(a): amended (with effect on 1 April 2008), on 30 June 2014, by section 123 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

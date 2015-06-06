@@ -4,7 +4,7 @@
 
 | *Column 1* | *Column 2* |
 | --- | --- |
-| *Annual amount, calculated in accordance with**section MF 3(2)(a)* | *Annualised equivalent amount for section MF 3(2)(b)* |
+| *Annual amount, calculated in accordance with* *section MF 3(2)﻿(a)* | *Annualised equivalent amount for section MF 3(2)﻿(b)* |
 |  | $ |
 | Amount does not exceed $36,350 | $36,350 |
 | Amount exceeds $36,350 but does not exceed $38,000 | 38,000 |

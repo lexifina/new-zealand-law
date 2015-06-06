@@ -16,7 +16,7 @@
 
 ### Social assistance suspensory loan
 
-- **(2)** A loan referred to in subsection (1)(b)(iii) is a loan that—
+- **(2)** A loan referred to in subsection (1)﻿(b)﻿(iii) is a loan that—
 
   - **(a)** is made by a department or instrument of the executive government of New Zealand; and
 

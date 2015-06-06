@@ -40,16 +40,15 @@
 
   - **(ab)** if the person has FIF income or a FIF loss, an amount under subsection (7B):
 
-  - **(b)** capital gain amounts under section CD 44(7)(a) (Available capital distribution amount) that the person would have by virtue of section HB 1 in the income year and previous income years, if the person were treated as a company for the purposes of section CD 44(7)(a), unless the gain is accounted for under paragraph (a):
+  - **(b)** capital gain amounts under section CD 44(7)﻿(a) (Available capital distribution amount) that the person would have by virtue of section HB 1 in the income year and previous income years, if the person were treated as a company for the purposes of section CD 44(7)﻿(a), unless the gain is accounted for under paragraph (a):
 
   - **(c)** assessable income that the person has in previous income years from goods and services they contributed to the LTC, if the income is not accounted for under subsection (5) or paragraph (a) or (b) of this subsection.
 
 ### Formula
 
-- **(7B)** The amount described in subsection (7)(ab) is given by the following formula, but if the calculation returns a negative number, the amount is zero:
+- **(7B)** The amount described in subsection (7)﻿(ab) is given by the following formula, but if the calculation returns a negative number, the amount is zero:
 
-| dividend − | FIF amount. |
-| --- | --- |
+> dividend − FIF amount.
 
 ### Definition of items in formula
 
@@ -71,7 +70,7 @@
 
   - **(b)** capital loss amounts under section CD 44(9) that the person would have by virtue of section HB 1 in the income year and previous income years, if the person is treated as a company for the purposes of section CD 44(9), unless the loss is accounted for under paragraph (a):
 
-  - **(c)** deductions that the person is allowed in previous income years in relation to assessable income described in subsection (7)(c), if the deduction is not accounted for under subsection (6) or paragraph (a) or (b) of this subsection.
+  - **(c)** deductions that the person is allowed in previous income years in relation to assessable income described in subsection (7)﻿(c), if the deduction is not accounted for under subsection (6) or paragraph (a) or (b) of this subsection.
 
 ### Disallowed amount
 
@@ -97,7 +96,7 @@
 
     - **(ii)** an owner's associate of person A secures the relevant debt by guarantee or indemnity:
 
-  - **(b)** a person who is not described in paragraph (a)(i) and (ii) but who secures the relevant debt by guarantee or indemnity, if person A or an owner's associate also secures the relevant debt as described in paragraph (a)(i) or (ii)
+  - **(b)** a person who is not described in paragraph (a)﻿(i) and (ii) but who secures the relevant debt by guarantee or indemnity, if person A or an owner's associate also secures the relevant debt as described in paragraph (a)﻿(i) or (ii)
 
   **look-through company deduction** means, for the person and the income year, the amount of the deductions that the person would be allowed if they were treated as having only income and deductions arising from the application of this subpart
 
@@ -120,9 +119,9 @@
 ## History
 
 - Section HB 11: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by section 78(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section HB 11(5)(c): amended (with effect on 1 April 2011), on 2 November 2012, by section 80(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section HB 11(7)(a): replaced (with effect on 1 April 2011), on 2 November 2012, by section 80(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section HB 11(7)(ab): inserted (with effect on 1 April 2011), on 2 November 2012, by section 80(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 11(5)﻿(c): amended (with effect on 1 April 2011), on 2 November 2012, by section 80(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 11(7)﻿(a): replaced (with effect on 1 April 2011), on 2 November 2012, by section 80(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 11(7)﻿(ab): inserted (with effect on 1 April 2011), on 2 November 2012, by section 80(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HB 11(7B) heading: inserted (with effect on 1 April 2011), on 2 November 2012, by section 80(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HB 11(7B): inserted (with effect on 1 April 2011), on 2 November 2012, by section 80(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HB 11(7C) heading: inserted (with effect on 1 April 2011), on 2 November 2012, by section 80(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

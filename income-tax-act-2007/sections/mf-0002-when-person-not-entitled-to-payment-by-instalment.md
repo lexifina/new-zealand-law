@@ -24,6 +24,6 @@
 
 ## History
 
-- Section MF 2(1)(b)(i): amended, on 1 April 2008, by section 484(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 2 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 484(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 2 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 484(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 2(1)﻿(b)﻿(i): amended, on 1 April 2008, by section 484(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 2 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 484(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 2 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 484(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -39,15 +39,15 @@
 
 ### When foreign investment PIEs included in group
 
-- **(2D)** For the purposes of subsection (2B)(b), a multi-rate PIE that chooses under section HM 71B (Choosing to become foreign investment PIE) to become a foreign investment PIE, must not be part of a group of companies that includes a land investment company.
+- **(2D)** For the purposes of subsection (2B)﻿(b), a multi-rate PIE that chooses under section HM 71B (Choosing to become foreign investment PIE) to become a foreign investment PIE, must not be part of a group of companies that includes a land investment company.
 
 ### Measuring common voting interests
 
-- **(3)** In subsection (1)(a), a person's common voting interest in the relevant companies at a particular time is the percentage of their voting interests under section YC 2 (Voting interests) in each of the companies at the time.
+- **(3)** In subsection (1)﻿(a), a person's common voting interest in the relevant companies at a particular time is the percentage of their voting interests under section YC 2 (Voting interests) in each of the companies at the time.
 
 ### Measuring common market value interests
 
-- **(4)** In subsection (1)(b), a person's common market value interest in the relevant companies at a particular time is the percentage of their market value interests under section YC 3 (Market value interests) in each of the companies at the time.
+- **(4)** In subsection (1)﻿(b), a person's common market value interest in the relevant companies at a particular time is the percentage of their market value interests under section YC 3 (Market value interests) in each of the companies at the time.
 
 ### Common interest percentages
 
@@ -67,7 +67,7 @@
 - Section IC 3(2A): inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section IC 3(2B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 298(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3(2B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 298(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section IC 3(2B)(b): substituted, on 29 August 2011, by section 90(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IC 3(2B)﻿(b): substituted, on 29 August 2011, by section 90(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IC 3(2C) heading: inserted, on 29 August 2011, by section 90(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IC 3(2C): inserted, on 29 August 2011, by section 90(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IC 3(2D) heading: inserted, on 29 August 2011, by section 90(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -80,11 +80,11 @@
 - Section IC 3(5): added (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 82(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section IC 3 list of defined terms *foreign investment PIE*: inserted, on 29 August 2011, by section 90(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IC 3 list of defined terms *foreign PIE equivalent*: inserted, on 29 August 2011, by section 90(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section IC 3 list of defined terms *land investment company*: inserted, on 1 April 2010, by section 298(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IC 3 list of defined terms *land investment company*: inserted, on 1 April 2010, by section 298(3)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3 list of defined terms *listed PIE*: inserted, on 29 August 2011, by section 90(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IC 3 list of defined terms *mixed-ownership enterprise*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
-- Section IC 3 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 298(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section IC 3 list of defined terms *portfolio land company*: repealed, on 1 April 2010, by section 298(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IC 3 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 298(3)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IC 3 list of defined terms *portfolio land company*: repealed, on 1 April 2010, by section 298(3)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3 list of defined terms *portfolio land company*: inserted, on 1 April 2008, by section 432(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section IC 3 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 298(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section IC 3 list of defined terms *voting interest*: inserted, on 1 April 2010, by section 298(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IC 3 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 298(3)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IC 3 list of defined terms *voting interest*: inserted, on 1 April 2010, by section 298(3)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

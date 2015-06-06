@@ -14,9 +14,7 @@
 
 - **(2)** The person has a tax credit for the tax year corresponding to the income year in which the period falls to the extent of the amount calculated using the formula—
 
-| total tax withheld |  | − |  | amount paid × tax rate |
-| --- | --- | --- | --- | --- |
-|  |  | 1 − tax rate. |  |  |
+> total tax withheld − (amount paid × tax rate ÷ (1 − tax rate)).
 
 ### Definition of items in formula
 
@@ -37,5 +35,5 @@
 ## History
 
 - Section LB 8: added, on 1 July 2008, by section 438(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LB 8(1)(a): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section LB 8(3)(c): substituted (with effect on 1 July 2008), on 6 October 2009, by section 316(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LB 8(1)﻿(a): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section LB 8(3)﻿(c): substituted (with effect on 1 July 2008), on 6 October 2009, by section 316(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

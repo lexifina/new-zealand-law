@@ -10,7 +10,7 @@
 
     - **(i)** the rights become an attributing interest in a FIF because 1 of the exemptions in sections EX 31 to EX 43 ceases to apply; or
 
-    - **(ii)** the person starts having FIF income or loss from the rights because they incur a cost on an attributing interest in a FIF and exceed the $50,000 threshold in sections CQ 5(1)(d) or (e) (When FIF income arises) and DN 6(1)(d) or (e) (When FIF loss arises).
+    - **(ii)** the person starts having FIF income or loss from the rights because they incur a cost on an attributing interest in a FIF and exceed the $50,000 threshold in sections CQ 5(1)﻿(d) or (e) (When FIF income arises) and DN 6(1)﻿(d) or (e) (When FIF loss arises).
 
 ### Market value for cost-based methods
 
@@ -26,9 +26,7 @@
 
 - **(3)** If the change occurs during an accounting period of the FIF and the person uses the attributable FIF income method to calculate FIF income or loss from the rights for that period, the FIF income or loss is reduced by subtracting the amount calculated using the formula—
 
-| FIF income or loss |  | × |  | days before change |
-| --- | --- | --- | --- | --- |
-|  |  | days in period. |  |  |
+> FIF income or loss × days before change ÷ days in period.
 
 ### Definition of items in formula
 
@@ -50,7 +48,7 @@
 
     - **(i)** the interest ceases to be an attributing interest in a FIF because 1 of the exemptions in sections EX 31 to EX 43 starts to apply; or
 
-    - **(ii)** the person ceases having FIF income or loss from the interest because they dispose of an attributing interest in a FIF and fall below the $50,000 threshold in sections CQ 5(1)(d) or (e) and DN 6(1)(d) or (e).
+    - **(ii)** the person ceases having FIF income or loss from the interest because they dispose of an attributing interest in a FIF and fall below the $50,000 threshold in sections CQ 5(1)﻿(d) or (e) and DN 6(1)﻿(d) or (e).
 
 ### Market value for cost-based methods
 
@@ -66,9 +64,7 @@
 
 - **(7)** If the change occurs during an accounting period of the FIF and the person uses the attributable FIF income method to calculate FIF income or loss from the interest for that period, the FIF income or loss is reduced by subtracting the amount calculated using the formula—
 
-| FIF income or loss |  | × |  | days after change |
-| --- | --- | --- | --- | --- |
-|  |  | days in period. |  |  |
+> FIF income or loss × days after change ÷ days in period.
 
 ### Definition of items in formula
 
@@ -84,10 +80,10 @@
 
 ## History
 
-- Section EX 65(1)(b)(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 183(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 65(1)﻿(b)﻿(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 183(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 65(3): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 44(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 65(5)(b)(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 183(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 65(5)﻿(b)﻿(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 183(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 65(7): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 44(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 65 list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 44(3)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 65 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 44(3)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 65 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 44(3)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 65 list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 44(3)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 65 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 44(3)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 65 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 44(3)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

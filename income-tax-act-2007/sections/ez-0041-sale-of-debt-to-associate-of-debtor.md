@@ -12,7 +12,7 @@
 
   - **(c)** an event that occurred which reduced or cancelled the original debtor’s obligations under the debt.
 
-- **(4)** For the purposes of subsection (2), a debt’s market value is determined as if its market value were not influenced by a factor listed in subsection (3)(a) to (c).
+- **(4)** For the purposes of subsection (2), a debt’s market value is determined as if its market value were not influenced by a factor listed in subsection (3)﻿(a) to (c).
 
 - **(5)** If a debt is sold at a discount to a person associated with the debtor, the associated person is treated as having provided the debtor with an interest free loan for the amount paid for the debt.
 

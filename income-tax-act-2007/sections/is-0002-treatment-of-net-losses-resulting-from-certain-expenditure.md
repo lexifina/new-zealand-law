@@ -35,9 +35,9 @@
 
 - Section IS 2 heading: substituted (with effect on 1 April 2008), on 7 December 2009, by section 69(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 2(1): amended, on 1 April 2014, by section 98(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section IS 2(1)(a): amended, on 1 April 2014, by section 98(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section IS 2(1)(a): amended (with effect on 1 April 2008), on 7 December 2009, by section 69(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IS 2(1)(b): amended (with effect on 1 April 2008), on 7 December 2009, by section 69(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 2(1)﻿(a): amended, on 1 April 2014, by section 98(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 2(1)﻿(a): amended (with effect on 1 April 2008), on 7 December 2009, by section 69(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 2(1)﻿(b): amended (with effect on 1 April 2008), on 7 December 2009, by section 69(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 2(1B) heading: inserted, on 1 April 2014, by section 98(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 2(1B): inserted, on 1 April 2014, by section 98(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 2(2): amended (with effect on 1 April 2008), on 7 December 2009, by section 69(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -46,11 +46,11 @@
 - Section IS 2(5) heading: added (with effect on 1 April 2008), on 7 December 2009, by section 69(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 2(5): added (with effect on 1 April 2008), on 7 December 2009, by section 69(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 2 list of defined terms *loss balance*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IS 2 list of defined terms *mineral miner*: inserted, on 1 April 2014, by section 98(5)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section IS 2 list of defined terms *mining company*: repealed, on 1 April 2014, by section 98(5)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 2 list of defined terms *mineral miner*: inserted, on 1 April 2014, by section 98(5)﻿(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 2 list of defined terms *mining company*: repealed, on 1 April 2014, by section 98(5)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 2 list of defined terms *net mining loss*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IS 2 list of defined terms *non-resident mining operator*: repealed, on 1 April 2014, by section 98(5)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section IS 2 list of defined terms *operational expenditure*: inserted, on 1 April 2014, by section 98(5)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section IS 2 list of defined terms *resident mining operator*: repealed, on 1 April 2014, by section 98(5)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 2 list of defined terms *non-resident mining operator*: repealed, on 1 April 2014, by section 98(5)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 2 list of defined terms *operational expenditure*: inserted, on 1 April 2014, by section 98(5)﻿(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 2 list of defined terms *resident mining operator*: repealed, on 1 April 2014, by section 98(5)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 2 list of defined terms *tax loss*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 2 list of defined terms *tax loss component*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

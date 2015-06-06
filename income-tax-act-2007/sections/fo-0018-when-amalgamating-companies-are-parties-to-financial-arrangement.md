@@ -29,7 +29,7 @@
 
 ### No remission
 
-- **(4)** The other party to the financial arrangement is not regarded as remitting an amount in excess of the consideration treated as paid for the discharge under subsection (2)(a)(i) or (ii) or (b), as applicable, merely by virtue of the discharge.
+- **(4)** The other party to the financial arrangement is not regarded as remitting an amount in excess of the consideration treated as paid for the discharge under subsection (2)﻿(a)﻿(i) or (ii) or (b), as applicable, merely by virtue of the discharge.
 
 ### When subsection (6) applies
 

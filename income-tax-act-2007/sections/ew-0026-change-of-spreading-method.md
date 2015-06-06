@@ -60,7 +60,7 @@
 - Section EW 26(6): substituted (with effect on 1 April 2008), on 6 October 2009, by section 145(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 26(7) heading: added, on 1 April 2008, by section 377(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 26(7): added, on 1 April 2008, by section 377(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 26(7)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 145(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 26(7)﻿(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 145(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 26(8) heading: added, on 26 September 2010, by section 39 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 26(8): added, on 26 September 2010, by section 39 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 26 list of defined terms *creditor workout*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 145(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

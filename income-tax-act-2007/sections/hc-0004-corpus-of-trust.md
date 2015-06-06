@@ -31,6 +31,6 @@
 
 ## History
 
-- Section HC 4(5)(b): repealed (with effect on 30 June 2009), on 6 October 2009, by section 260(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HC 4(5)(c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 260(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 4(5)﻿(b): repealed (with effect on 30 June 2009), on 6 October 2009, by section 260(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 4(5)﻿(c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 260(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 4 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 260(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

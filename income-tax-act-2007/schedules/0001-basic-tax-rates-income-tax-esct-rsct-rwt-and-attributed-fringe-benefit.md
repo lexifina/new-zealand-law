@@ -6,9 +6,7 @@
 
 To the extent to which a person does not have a basic rate under clauses 2 to 10, the basic rate of income tax for the person on each dollar of the person's taxable income is calculated using the formula—
 
-| tax under table 1 |
-| --- |
-| taxable income: |
+> tax under table 1 ÷ taxable income:
 
 - **(a)** **tax under table 1** means the total tax, calculated for each dollar in the person’s taxable income, using table 1:
 
@@ -77,11 +75,11 @@ The basic rate of income tax for a Maori authority on each dollar of the Maori a
 
 The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is for schedular policyholder base income is 0.28.
 
-> Schedule 1 part A clause 8 heading: amended, on 1 July 2010, by section 577(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 1 part A clause 8 heading: amended, on 1 July 2010, by section 577(1)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 1 part A clause 8: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 97(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
-> Schedule 1 part A clause 8: amended, on 1 July 2010, by section 577(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 1 part A clause 8: amended, on 1 July 2010, by section 577(1)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ## 9: Investment income from portfolio investment entities
 
@@ -166,7 +164,6 @@ If clause 4 does not apply, the payment rate for a payment of resident passive i
 | *Row* | *Conditions* | *Payment rate* |  |  |
 | --- | --- | --- | --- | --- |
 | 1 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. | 0.330 |  |  |
-|  |  |  |  |  |
 | 2 | The payer of the interest— |  |  |  |
 |  | ahas been supplied with the tax file number of a person who opens a new account after 31 March 2010 and who is paid the interest; and |  |  |  |
 |  | bhas not received a payment rate election from the recipient of the interest: |  |  |  |
@@ -223,7 +220,6 @@ However, this restriction does not apply if the trustee is a portfolio investmen
 | --- | --- | --- | --- | --- |
 | 1 | The payer of the interest— |  |  |  |
 |  | ahas been supplied with the tax file number of a person who is paid interest; and |  |  |  |
-|  |  |  |  |  |
 |  | bhas not received a payment rate election from the recipient of the interest, ignoring the receipt of an election for the 0.33 payment rate before 1 October 2010 (if any). | 0.28 |  |  |
 | 2 | The payer of the interest— |  |  |  |
 |  | ahas been supplied with the tax file number of a person who is paid interest; and |  |  |  |
@@ -274,7 +270,6 @@ The payment rate for a payment of resident passive income that consists of a tax
 | *Row* | *Conditions* | *Payment rate* |
 | --- | --- | --- |
 | 1 | The Maori authority makes a taxable Maori authority distribution and does not meet the condition for the 0.33 payment rate in row 2. | 0.175 |
-|  |  |  |
 | 2 | The Maori authority: |  |
 |  | amakes a taxable Maori authority distribution that is more than $200; and |  |
 |  | bdoes not have a record of the tax file number of the member to whom the distribution is made. | 0.33 |
@@ -288,11 +283,11 @@ The payment rate for a payment of resident passive income that consists of a tax
 
 > Schedule 1 part D table 4 row 1: amended, on 1 April 2011, by section 136(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
-> Schedule 1 part D table 4 row 1: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 122(5)(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+> Schedule 1 part D table 4 row 1: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 122(5)﻿(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 > Schedule 1 part D table 4 row 2: amended, on 1 October 2010, by section 34 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
-> Schedule 1 part D table 4 row 2: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 122(5)(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+> Schedule 1 part D table 4 row 2: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 122(5)﻿(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 ### *Basic rates for RSCT*
 

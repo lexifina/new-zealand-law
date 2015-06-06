@@ -29,5 +29,5 @@
 
 ## History
 
-- Section CX 10(2)(c): repealed, on 1 April 2011, by section 16(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CX 10(2)﻿(c): repealed, on 1 April 2011, by section 16(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CX 10 list of defined terms *superannuation fund*: repealed, on 1 April 2011, by section 16(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

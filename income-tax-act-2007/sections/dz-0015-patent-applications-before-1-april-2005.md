@@ -16,9 +16,7 @@
 
 - **(2)** The person is allowed, in the income year in which the patent is granted, a deduction for expenditure on the patent application in any income year, calculated using the formula—
 
-| months of ownership |  | × |  | cost. |
-| --- | --- | --- | --- | --- |
-| 240 |  |  |  |  |
+> (months of ownership ÷ 240) × cost.
 
 ### Definition of items in formula
 

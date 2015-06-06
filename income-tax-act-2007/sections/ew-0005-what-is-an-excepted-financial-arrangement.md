@@ -15,7 +15,7 @@
 
   - **(a)** an annuity for a term contingent on human life:
 
-  - **(b)** an annuity for a term not contingent on human life to which section EY 8(2)(c) (Meaning of life insurance) applies.
+  - **(b)** an annuity for a term not contingent on human life to which section EY 8(2)﻿(c) (Meaning of life insurance) applies.
 
 ### Bet
 
@@ -186,10 +186,10 @@
 - Section EW 5(8): amended, on 1 July 2010, by section 132(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(11B) heading: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 56(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EW 5(11B): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 56(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section EW 5 list of defined terms *emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 132(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 5 list of defined terms *ETS unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 132(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 5 list of defined terms *emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 132(4)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 5 list of defined terms *ETS unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 132(4)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms *life financial reinsurance*: inserted, on 1 July 2010, by section 132(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms *look-through company*: inserted, on 1 April 2011, by section 56(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EW 5 list of defined terms *look-through interest*: inserted, on 1 April 2011, by section 56(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section EW 5 list of defined terms *non-Kyoto greenhouse gas unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 132(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 5 list of defined terms *non-Kyoto greenhouse gas unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 132(4)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms *public authority*: inserted (with effect on 1 October 2010), on 21 December 2010, by section 56(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

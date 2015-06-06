@@ -14,7 +14,7 @@
 
 ### Exclusion: empty pool
 
-- **(3)** A person has the amount of depreciation loss calculated under section *EE 22*(4)(a) for an income year for a disposal to which the subsection applies.
+- **(3)** A person has the amount of depreciation loss calculated under section *EE 22*(4)﻿(a) for an income year for a disposal to which the subsection applies.
 
 ### Exclusion: consideration less than adjusted tax value
 

@@ -18,7 +18,7 @@
 
 ### When instalments are payable
 
-- **(3)** For the purposes of section RC 9(9)(b), the instalments are payable on the date of instalments D and F for the person’s corresponding income year.
+- **(3)** For the purposes of section RC 9(9)﻿(b), the instalments are payable on the date of instalments D and F for the person’s corresponding income year.
 
 ### Formula for amount of instalment
 

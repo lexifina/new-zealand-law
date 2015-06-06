@@ -30,7 +30,7 @@
 
 ### Meaning of initial treatment
 
-- **(3)** For the purposes of subsection (2)(b)(ii), **initial treatment**—
+- **(3)** For the purposes of subsection (2)﻿(b)﻿(ii), **initial treatment**—
 
   - **(a)** means—
 

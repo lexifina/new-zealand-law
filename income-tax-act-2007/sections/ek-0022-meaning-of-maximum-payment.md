@@ -14,7 +14,7 @@
 
 ### Maximum payment for first 5 years of environmental restoration funds scheme
 
-- **(3)** If a person has a maximum account balance for the 2005–06 income year that is more than zero, the amount referred to in subsection (2)(b) for the person and for that income year, and for each of the later income years before the 2010–11 income year, is the amount calculated using the formula—
+- **(3)** If a person has a maximum account balance for the 2005–06 income year that is more than zero, the amount referred to in subsection (2)﻿(b) for the person and for that income year, and for each of the later income years before the 2010–11 income year, is the amount calculated using the formula—
 
 > level increase + (year × 0.2 × initial level) − contents.
 

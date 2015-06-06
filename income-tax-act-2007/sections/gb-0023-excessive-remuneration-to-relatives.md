@@ -68,7 +68,7 @@
 
 ## History
 
-- Section GB 23(2)(a): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 67(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section GB 23(2)(b): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 67(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section GB 23(2)﻿(a): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 67(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section GB 23(2)﻿(b): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 67(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section GB 23 list of defined terms *effective look-through interest*: inserted, on 1 April 2011, by section 67(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section GB 23 list of defined terms *look-through company*: inserted, on 1 April 2011, by section 67(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

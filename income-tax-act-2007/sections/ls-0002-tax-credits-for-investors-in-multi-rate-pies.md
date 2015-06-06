@@ -15,9 +15,9 @@
 
   - **(c)** the income is not excluded income of the investor because—
 
-    - **(i)** the test in section CX 56(1)(b) (Attributed income of certain investors in multi-rate PIEs) is not met; or
+    - **(i)** the test in section CX 56(1)﻿(b) (Attributed income of certain investors in multi-rate PIEs) is not met; or
 
-    - **(ii)** section CX 56(2)(b) or (c) applies.
+    - **(ii)** section CX 56(2)﻿(b) or (c) applies.
 
 ### Amount of credit
 
@@ -28,11 +28,11 @@
 
 ## History
 
-- Section LS 2(1)(c): substituted (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 106(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section LS 2(1)(c)(ii): amended, on 1 April 2012 (applying for the 2012–13 and later income years), by section 106(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section LS 2(1)﻿(c): substituted (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 106(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section LS 2(1)﻿(c)﻿(ii): amended, on 1 April 2012 (applying for the 2012–13 and later income years), by section 106(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LS 2: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 348(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LS 2(1): substituted (with effect on 1 April 2009), on 6 October 2009, by section 347(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LS 2(1)(a): amended, on 1 April 2010, by section 347(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LS 2(1)(b)(ii): amended, on 1 April 2010 (applying for income years beginning on or after 1 April 2010), by section 83(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LS 2(1)﻿(a): amended, on 1 April 2010, by section 347(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LS 2(1)﻿(b)﻿(ii): amended, on 1 April 2010 (applying for income years beginning on or after 1 April 2010), by section 83(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LS 2(2): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 91(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section LS 2 list of defined terms *pay*: repealed (with effect on 1 April 2010), on 7 September 2010, by section 91(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

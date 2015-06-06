@@ -24,9 +24,9 @@
 
 ### Non-taxable dividends
 
-- **(3)** Subsection (2) does not apply to the extent to which the dividend is exempt income of the person under sections CW 9and CW 10 (which relate to income from equity).
+- **(3)** Subsection (2) does not apply to the extent to which the dividend is exempt income of the person under sections CW 9 and CW 10 (which relate to income from equity).
 
-### Subsection (3)(b): formula
+### Subsection (3)﻿(b): formula
 
 - **(4)**
 
@@ -53,7 +53,7 @@
 - Section CD 53(4): repealed (with effect on 30 June 2009), on 6 October 2009, by section 23(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 53(5) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 23(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 53(5): repealed (with effect on 30 June 2009), on 6 October 2009, by section 23(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 53(5)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CD 53(5)(b): amended, on 1 April 2008, by section 318 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CD 53(5)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CD 53(5)﻿(b): amended, on 1 April 2008, by section 318 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 53 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 23(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 53 list of defined terms *FDP credit*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 23(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

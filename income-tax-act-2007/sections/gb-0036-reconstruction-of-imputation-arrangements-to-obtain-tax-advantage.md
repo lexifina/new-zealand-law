@@ -15,7 +15,7 @@
 
 ### Amount of adjustment
 
-- **(3)** The amount of the credit or refund denied under subsection (1)(a) and the debit arising under subsection (1)(b) or (2) is in each case the amount of the imputation credit or FDP credit that the Commissioner determines is subject to the arrangement.
+- **(3)** The amount of the credit or refund denied under subsection (1)﻿(a) and the debit arising under subsection (1)﻿(b) or (2) is in each case the amount of the imputation credit or FDP credit that the Commissioner determines is subject to the arrangement.
 
 ### Commissioner’s powers of determination
 

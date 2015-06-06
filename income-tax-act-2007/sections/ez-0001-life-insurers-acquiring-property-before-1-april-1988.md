@@ -8,9 +8,7 @@
 
 - **(2)** The amount of the deduction is calculated using the formula—
 
-| specific liability |  | × |  | property sum. |
-| --- | --- | --- | --- | --- |
-| total liability |  |  |  |  |
+> (specific liability ÷ total liability) × property sum.
 
 ### Definition of items in formula
 

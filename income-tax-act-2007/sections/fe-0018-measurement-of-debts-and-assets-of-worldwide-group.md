@@ -22,9 +22,9 @@
 
 - **(3)** Despite subsection (1), an excess debt entity must measure the amount of total group debt by applying section FE 15 as if—
 
-  - **(a)** section FE 15(1)(a) excluded from the measurement a financial arrangement meeting the requirements of subsection (3B); and
+  - **(a)** section FE 15(1)﻿(a) excluded from the measurement a financial arrangement meeting the requirements of subsection (3B); and
 
-  - **(b)** section FE 15(1)(a)(ii) required the financial arrangement to give rise to an amount that would be allowed as a deduction to the natural person or to the entity, or another group member, if the entity or group member were resident in New Zealand.
+  - **(b)** section FE 15(1)﻿(a)﻿(ii) required the financial arrangement to give rise to an amount that would be allowed as a deduction to the natural person or to the entity, or another group member, if the entity or group member were resident in New Zealand.
 
 ### Financial arrangements removed from measurement of amounts
 
@@ -57,15 +57,15 @@
 
 - **(5)** The debt percentage of the worldwide group of an excess debt entity is treated as,—
 
-  - **(a)** 54.5454%, if the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in section FE 2(1)(g), and—
+  - **(a)** 54.5454%, if the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in section FE 2(1)﻿(g), and—
 
     - **(i)** the entity is unable to calculate the percentage and does not ask the Commissioner to make an estimate under subsection (4):
 
     - **(ii)** the Commissioner cannot reasonably estimate the debt percentage under subsection (4):
 
-    - **(iii)** all members of the entity's worldwide group, not including the entity, are resident in New Zealand and the entity's worldwide group is not determined under either of sections FE 3(1)(d) and FE 31D; or
+    - **(iii)** all members of the entity's worldwide group, not including the entity, are resident in New Zealand and the entity's worldwide group is not determined under either of sections FE 3(1)﻿(d) and FE 31D; or
 
-  - **(b)** 68.1818%, if the excess debt entity is an excess debt outbound company, or is a trustee who is described in section FE 2(1)(g), and—
+  - **(b)** 68.1818%, if the excess debt entity is an excess debt outbound company, or is a trustee who is described in section FE 2(1)﻿(g), and—
 
     - **(i)** the entity is unable to calculate the percentage and does not ask the Commissioner to make an estimate under subsection (4):
 
@@ -86,7 +86,7 @@
 - Section FE 18(3B): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 112(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18(4): amended (with effect on 30 June 2009), on 6 October 2009, by section 217(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 18(5): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 90(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section FE 18(5)(a)(iii): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 112(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 18(5)﻿(a)﻿(iii): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 112(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18 list of defined terms *associated person*: inserted, on 1 April 2015, by section 112(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18 list of defined terms *excess debt outbound company*: inserted, on 1 April 2015, by section 112(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18 list of defined terms *financial arrangement*: inserted, on 1 April 2015, by section 112(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

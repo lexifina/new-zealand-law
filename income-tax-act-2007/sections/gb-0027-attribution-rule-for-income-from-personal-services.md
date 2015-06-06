@@ -38,7 +38,7 @@
 
   - **(e)** if the associated entity is a CFC and the amount—
 
-    - **(i)** is an attributable CFC amount for the CFC under section EX 20B(3)(h) (Attributable CFC amount):
+    - **(i)** is an attributable CFC amount for the CFC under section EX 20B(3)﻿(h) (Attributable CFC amount):
 
     - **(ii)** gives rise to attributed CFC income under section CQ 2(2B) (When attributed CFC income arises) or attributed CFC loss under section DN 2(2) (When attributed CFC loss arises).
 
@@ -54,15 +54,15 @@
 
 ### Cancellation of notional imputation credits
 
-- **(5)** For the purposes of subsection (4), to the extent to which the dividend paid by the company would have had an imputation credit attached that arose under section OB 16 (ICA attribution for personal services) in the absence of the election made under subsection (4)(c), the credit is treated as cancelled immediately before it would have been attached under sections HA 14 to HA 19 (which relate to dividends paid by qualifying companies).
+- **(5)** For the purposes of subsection (4), to the extent to which the dividend paid by the company would have had an imputation credit attached that arose under section OB 16 (ICA attribution for personal services) in the absence of the election made under subsection (4)﻿(c), the credit is treated as cancelled immediately before it would have been attached under sections HA 14 to HA 19 (which relate to dividends paid by qualifying companies).
 
 *Defined in this Act: amount, associated person, attributable CFC amount, attributed CFC income, attributed CFC loss, business, CFC, company, dividend, imputation credit, income, income year, net income, non-resident, pay, qualifying company, relative, tax year, trustee*
 
 ## History
 
-- Section GB 27(2)(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 238(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section GB 27(3)(d): amended (with effect on 30 June 2009), on 6 October 2009, by section 238(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section GB 27(3)(e): added (with effect on 30 June 2009), on 6 October 2009, by section 238(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 27(2)﻿(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 238(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 27(3)﻿(d): amended (with effect on 30 June 2009), on 6 October 2009, by section 238(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 27(3)﻿(e): added (with effect on 30 June 2009), on 6 October 2009, by section 238(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 27(4) heading: added, on 1 April 2008, by section 407(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27(4): added, on 1 April 2008, by section 407(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27(5) heading: added (with effect on 1 April 2008), on 7 December 2009, by section 41(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

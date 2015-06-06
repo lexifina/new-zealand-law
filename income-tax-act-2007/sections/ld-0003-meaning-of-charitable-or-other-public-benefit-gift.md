@@ -12,7 +12,7 @@
 
 ### Description of organisations
 
-- **(2)** The following are the entities referred to in subsection (1)(a):
+- **(2)** The following are the entities referred to in subsection (1)﻿(a):
 
   - **(a)** a society, institution, association, organisation, or trust that is not carried on for the private pecuniary profit of an individual, and whose funds are applied wholly or mainly to charitable, benevolent, philanthropic, or cultural purposes within New Zealand:
 
@@ -38,11 +38,11 @@
 
 ## History
 
-- Section LD 3(1)(a): amended, on 27 February 2014, by section 103 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section LD 3(2)(ab): inserted, on 30 June 2014, by section 131(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section LD 3(2)(ac): inserted (with effect on 14 April 2014), on 30 June 2014, by section 131(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section LD 3(2)(bb): inserted, on 1 July 2008, by section 31 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section LD 3(2)(bc): inserted, on 1 July 2008, by section 31 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section LD 3(1)﻿(a): amended, on 27 February 2014, by section 103 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section LD 3(2)﻿(ab): inserted, on 30 June 2014, by section 131(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section LD 3(2)﻿(ac): inserted (with effect on 14 April 2014), on 30 June 2014, by section 131(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section LD 3(2)﻿(bb): inserted, on 1 July 2008, by section 31 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section LD 3(2)﻿(bc): inserted, on 1 July 2008, by section 31 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section LD 3 list of defined terms *charitable or other public benefit*: repealed (with effect on 1 April 2008), on 2 November 2012, by section 115(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section LD 3 list of defined terms *charitable or other public benefit gift*: inserted (with effect on 1 April 2008), on 2 November 2012, by section 115(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section LD 3 list of defined terms *community housing entity*: inserted, on 30 June 2014, by section 131(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

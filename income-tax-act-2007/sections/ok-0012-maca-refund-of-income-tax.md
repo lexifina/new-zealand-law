@@ -19,16 +19,14 @@
 
 - **(3)** The Maori authority debit in subsection (1) is referred to in table O18:
   Maori authority debits, row 4 (refund of income tax).
-  The Maori authority debit in subsection (2)(b) is referred to in table O18:
+  The Maori authority debit in subsection (2)﻿(b) is referred to in table O18:
   Maori authority debits, row 7 (debit for loss of shareholder continuity).
 
 ### Part-year Maori authorities
 
 - **(4)** If a Maori authority maintains a Maori authority credit account for only part of a tax year, the amount of the debit is calculated using the formula—
 
-| account days |  | × |  | refund. |
-| --- | --- | --- | --- | --- |
-| 365 |  |  |  |  |
+> (account days ÷ 365) × refund.
 
 ### Definition of items in formula
 

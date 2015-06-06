@@ -2,11 +2,11 @@
 
 ### Income and expenditure threshold
 
-- **(1)** For the purposes of section EW 54(1)(a)(i), this subsection applies if the absolute value of the person’s income and expenditure in the income year under all financial arrangements to which the person is a party is $100,000 or less.
+- **(1)** For the purposes of section EW 54(1)﻿(a)﻿(i), this subsection applies if the absolute value of the person’s income and expenditure in the income year under all financial arrangements to which the person is a party is $100,000 or less.
 
 ### Absolute value threshold
 
-- **(2)** For the purposes of section EW 54(1)(a)(ii), this subsection applies if, on every day in the income year, the absolute value of all financial arrangements to which the person is a party added together is $1,000,000 or less.
+- **(2)** For the purposes of section EW 54(1)﻿(a)﻿(ii), this subsection applies if, on every day in the income year, the absolute value of all financial arrangements to which the person is a party added together is $1,000,000 or less.
   The value of each arrangement is,—
 
   - **(a)** for a fixed principal financial arrangement, its face value:
@@ -17,7 +17,7 @@
 
 ### Deferral threshold
 
-- **(3)** For the purposes of section EW 54(1)(b), this subsection applies if the result of applying the formula in subsection (4) to each financial arrangement to which the person is a party at the end of the income year and adding the outcomes together is $40,000 or less.
+- **(3)** For the purposes of section EW 54(1)﻿(b), this subsection applies if the result of applying the formula in subsection (4) to each financial arrangement to which the person is a party at the end of the income year and adding the outcomes together is $40,000 or less.
 
 ### Formula
 

@@ -22,9 +22,7 @@
 
 - **(3)** The formula is—
 
-| all deductions |  | × |  | amount of depreciation recovery income. |
-| --- | --- | --- | --- | --- |
-| (base value − adjusted tax value) |  |  |  |  |
+> (all deductions ÷ (base value − adjusted tax value))× amount of depreciation recovery income.
 
 ### Definition of items in formula
 

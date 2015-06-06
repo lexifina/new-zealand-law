@@ -26,7 +26,7 @@
 
 ### Exchange rate fluctuations
 
-- **(2)** Subsection (1)(a)(ii) does not include a deduction for an amount that arises only from movement in currency exchange rates.
+- **(2)** Subsection (1)﻿(a)﻿(ii) does not include a deduction for an amount that arises only from movement in currency exchange rates.
 
 ### Section 90A Tax Administration Act 1994
 

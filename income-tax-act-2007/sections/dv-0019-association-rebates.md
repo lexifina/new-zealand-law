@@ -22,7 +22,7 @@
 
 ### Amount paid
 
-- **(4)** The amount referred to in subsection (2)(a) is the total amount that the association pays as association rebates to members for those mutual transactions with members that arise in the income year and which the association takes into account in determining its net income or net loss.
+- **(4)** The amount referred to in subsection (2)﻿(a) is the total amount that the association pays as association rebates to members for those mutual transactions with members that arise in the income year and which the association takes into account in determining its net income or net loss.
   In the calculation of the total amount, it is irrelevant that the amount paid may be limited or reduced because a member of the association has a share or interest in the capital of the association.
 
 ### Amount under formula
@@ -39,7 +39,7 @@
 
   - **(b)** **deductions** are the total deductions that the association is allowed, other than under this section, that are attributable to the assessable income referred to in paragraph (a):
 
-  - **(c)** **amount distributed** is the total amount that the association distributes to members in the income year through a cash distribution for which a determination is made under section OB 82(1)(a) (When and how co-operative company makes election).
+  - **(c)** **amount distributed** is the total amount that the association distributes to members in the income year through a cash distribution for which a determination is made under section OB 82(1)﻿(a) (When and how co-operative company makes election).
 
 ### Statutory producer boards’ deductions
 
@@ -59,9 +59,9 @@
 ## History
 
 - Section DV 19(1): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 25(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section DV 19(1)(a): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 20(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section DV 19(1)﻿(a): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 20(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section DV 19(3): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 25(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section DV 19(4): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 20(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section DV 19(6)(a): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 20(3)(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section DV 19(6)(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 20(3)(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section DV 19(6)﻿(a): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 20(3)﻿(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section DV 19(6)﻿(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 20(3)﻿(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section DV 19 list of defined terms *accounting year*: inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 25(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

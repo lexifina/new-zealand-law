@@ -12,7 +12,7 @@
 
     - **(ii)** in a way that is subject to fringe benefit tax; and
 
-  - **(c)** at the same time, the item is partly used, or is partly available for use, by the person for a use that falls outside both paragraph (b)(i) and (ii); and
+  - **(c)** at the same time, the item is partly used, or is partly available for use, by the person for a use that falls outside both paragraph (b)﻿(i) and (ii); and
 
   - **(d)** the item is not a motor vehicle to which subpart DE (Motor vehicle expenditure) applies.
 
@@ -20,9 +20,7 @@
 
 - **(2)** The deduction the person is allowed for the amount of depreciation loss must not be more than the amount calculated using the formula—
 
-| depreciation loss |  | × |  | qualifying use days |
-| --- | --- | --- | --- | --- |
-|  |  | all days. |  |  |
+> depreciation loss × qualifying use days ÷ all days.
 
 ### Definition of items in formula
 
@@ -30,7 +28,7 @@
 
   - **(a)** **depreciation loss** is the amount of depreciation loss for the income year:
 
-  - **(b)** **qualifying use days** is the number of days in the income year on which the person owns the item and uses it, or has it available for use, for a use that falls within subsection (1)(b)(i) or (ii):
+  - **(b)** **qualifying use days** is the number of days in the income year on which the person owns the item and uses it, or has it available for use, for a use that falls within subsection (1)﻿(b)﻿(i) or (ii):
 
   - **(c)** **all days** is the number of days in the income year on which the person owns the item and uses it or has it available for use.
 
@@ -56,9 +54,7 @@
 
 - **(6)** The deduction the person is allowed for the amount of depreciation loss is calculated using the formula—
 
-| disposal depreciation loss |  | × |  | all deductions |
-| --- | --- | --- | --- | --- |
-|  |  | (base value − adjusted tax value at date). |  |  |
+> disposal depreciation loss × all deductions÷ (base value − adjusted tax value at date).
 
 ### Definition of items in formula
 
@@ -92,9 +88,7 @@
 
 - **(9)** The deduction the person is allowed for the amount of depreciation loss is calculated using the formula—
 
-| disposal depreciation loss |  | × |  | qualifying use days |
-| --- | --- | --- | --- | --- |
-|  |  | all days. |  |  |
+> disposal depreciation loss × qualifying use days ÷ all days.
 
 ### Definition of items in formula
 
@@ -102,7 +96,7 @@
 
   - **(a)** **disposal depreciation loss** is the amount resulting from a calculation made for the item under section EE 48(2):
 
-  - **(b)** **qualifying use days** is the number of days in the income year on which the person owns the item and uses it, or has it available for use, for a use that falls within subsection (8)(c)(i) or (ii):
+  - **(b)** **qualifying use days** is the number of days in the income year on which the person owns the item and uses it, or has it available for use, for a use that falls within subsection (8)﻿(c)﻿(i) or (ii):
 
   - **(c)** **all days** is the number of days in the income year on which the person owns the item and uses it or has it available for use for any purpose.
 

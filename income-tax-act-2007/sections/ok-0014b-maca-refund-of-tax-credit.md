@@ -4,10 +4,10 @@
 
 - **(1)** A Maori authority has a Maori authority debit for—
 
-  - **(a)** the amount of a transfer under section LA 6(2)(d) (Remaining refundable credits:
+  - **(a)** the amount of a transfer under section LA 6(2)﻿(d) (Remaining refundable credits:
     PAYE, RWT, and certain other items) to the extent to which the transfer does not lead to a refund of income tax:
 
-  - **(b)** the amount of a refund to the authority under section LA 6(2)(e):
+  - **(b)** the amount of a refund to the authority under section LA 6(2)﻿(e):
 
   - **(c)** an amount used under section LH 2(6) (Tax credits relating to expenditure on research and development) to pay an amount payable under an Inland Revenue Act to the extent to which the use does not lead to a refund of income tax.
 
@@ -24,11 +24,11 @@
 
 - **(4)** The debit date is—
 
-  - **(a)** for a debit referred to in subsection (1)(a), the day the amount is transferred:
+  - **(a)** for a debit referred to in subsection (1)﻿(a), the day the amount is transferred:
 
-  - **(b)** for a debit referred to in subsection (1)(b), the day the amount is refunded:
+  - **(b)** for a debit referred to in subsection (1)﻿(b), the day the amount is refunded:
 
-  - **(c)** for a debit referred to in subsection (1)(c), the day the amount is applied.
+  - **(c)** for a debit referred to in subsection (1)﻿(c), the day the amount is applied.
 
 *Defined in this Act: amount, FDPA company, Inland Revenue Acts, Maori authority, Maori authority debit, pay*
 

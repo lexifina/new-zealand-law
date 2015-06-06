@@ -32,5 +32,5 @@
 - Section CT 6(3): repealed, on 1 April 2008, by section 326(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CT 6(4) heading: repealed, on 1 April 2008, by section 326(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CT 6(4): repealed, on 1 April 2008, by section 326(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CT 6 list of defined terms *petroleum mining operations*: inserted, on 1 April 2008, by section 326(4)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CT 6 list of defined terms *removal or restoration operations*: repealed, on 1 April 2008, by section 326(4)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CT 6 list of defined terms *petroleum mining operations*: inserted, on 1 April 2008, by section 326(4)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CT 6 list of defined terms *removal or restoration operations*: repealed, on 1 April 2008, by section 326(4)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

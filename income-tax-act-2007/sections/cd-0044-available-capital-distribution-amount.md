@@ -4,9 +4,7 @@
 
 - **(1)** For a share (the **share**) on the liquidation of the company, the **available capital distribution amount** is calculated using the formula—
 
-| (receipt − asc per share) |  | × |  | capital gains +(capital property distributed− cost) − capital losses |
-| --- | --- | --- | --- | --- |
-|  |  | total receipts − total asc. |  |  |
+> (receipt − asc per share) × (capital gains +(capital property distributed − cost) − capital losses) ÷ (total receipts − total asc).
 
 ### Definition of items in formula
 
@@ -65,7 +63,7 @@
 
   - **(b)** after 31 March 1988, it receives a capital gain, including a gift, and no part is assessable income of the company; the capital gain amount is the amount of the capital gain; or
 
-  - **(c)** an amount is derived by the company from another company on liquidation of the other company that is excluded from being a dividend as a result of section CD 26(2)(b) and this section; or
+  - **(c)** an amount is derived by the company from another company on liquidation of the other company that is excluded from being a dividend as a result of section CD 26(2)﻿(b) and this section; or
 
   - **(d)** an amount is derived by the company that is attributable to a revaluation of livestock in the 1992–93 tax year or a later tax year under section 86D of the Income Tax Act 1976 or section EC 16 (Valuation under herd scheme) or EC 20 (Herd livestock disposed of before values determined); or
 
@@ -117,7 +115,7 @@
 
 ### Reinvested exempt dividends
 
-- **(13)** When a capital gain amount, a capital loss amount, or the cost of capital property is determined, the cost of any shares subscribed for by the company in another company does not include any consideration for the subscribed shares that is excluded from the available subscribed capital of the other company under section CD 43(7)(b) or (8).
+- **(13)** When a capital gain amount, a capital loss amount, or the cost of capital property is determined, the cost of any shares subscribed for by the company in another company does not include any consideration for the subscribed shares that is excluded from the available subscribed capital of the other company under section CD 43(7)﻿(b) or (8).
 
 ### Amounts written up
 
@@ -127,9 +125,9 @@
 
   - **(b)** because it was attributed to the write-up,—
 
-    - **(i)** an amount paid before 11 June 1965 is treated as described in section CZ 9(2)(a); or
+    - **(i)** an amount paid before 11 June 1965 is treated as described in section CZ 9(2)﻿(a); or
 
-    - **(ii)** an issue of a share before 1 April 1988 is treated as described in section CZ 9(2)(b).
+    - **(ii)** an issue of a share before 1 April 1988 is treated as described in section CZ 9(2)﻿(b).
 
 ### Relationship with section CZ 9B
 
@@ -155,7 +153,7 @@
 
 ## History
 
-- Section CD 44(7)(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 4(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section CD 44(7)﻿(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 4(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CD 44(10B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(10B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(10C) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

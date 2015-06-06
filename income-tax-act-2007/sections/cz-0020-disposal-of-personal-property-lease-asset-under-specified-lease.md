@@ -6,7 +6,7 @@
 
 ### Income of lessor: when lease ends before term
 
-- **(2)** The amount of the excess described in section FZ 2(5)(c) is treated as income derived by the lessor in the income year in which the lease is terminated.
+- **(2)** The amount of the excess described in section FZ 2(5)﻿(c) is treated as income derived by the lessor in the income year in which the lease is terminated.
 
 ### Income of lessor: when lease ends
 

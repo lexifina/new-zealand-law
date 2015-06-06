@@ -78,27 +78,27 @@
 
 - **(4)** A resident of New Zealand and a relative who is a non-resident are not associated persons—
 
-  - **(a)** in relation to a company for the purposes of subsection (1)(b)(ii), if the non-resident does not have a direct or indirect ownership interest in the company:
+  - **(a)** in relation to a company for the purposes of subsection (1)﻿(b)﻿(ii), if the non-resident does not have a direct or indirect ownership interest in the company:
 
-  - **(b)** in relation to a trust for the purposes of subsection (1)(d)(i), if the non-resident has not made a settlement on the trust.
+  - **(b)** in relation to a trust for the purposes of subsection (1)﻿(d)﻿(i), if the non-resident has not made a settlement on the trust.
 
 ### New Zealand banking group of Crown-owned registered bank
 
-- **(5)** If the members of the New Zealand banking group of a registered bank are given by section FE 36B, the interests held by a member of the group for the purposes of subsection (1)(e) and (f) do not include interests held by an associated person who is not a member of the group.
+- **(5)** If the members of the New Zealand banking group of a registered bank are given by section FE 36B, the interests held by a member of the group for the purposes of subsection (1)﻿(e) and (f) do not include interests held by an associated person who is not a member of the group.
 
 *Defined in this Act: associated person, attributable FIF income method, CFC, company, FIF, income interest, income year, interest, New Zealand, New Zealand banking group, non-complying trust, non-resident, non-resident company, non-resident owning body, ownership interest, relative, resident in New Zealand, settlement, trustee*
 
 ## History
 
-- Section FE 2(1)(cb): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section FE 2(1)(cc): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section FE 2(1)(d): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section FE 2(1)(db): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section FE 2(1)(e): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section FE 2(1)(f): added (with effect on 30 June 2009), on 6 October 2009, by section 207(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 2(1)(g): added (with effect on 30 June 2009), on 6 October 2009, by section 207(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 2(1)(g)(ib): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section FE 2(1)(g)(ic): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 2(1)﻿(cb): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 2(1)﻿(cc): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 2(1)﻿(d): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 2(1)﻿(db): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 2(1)﻿(e): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 2(1)﻿(f): added (with effect on 30 June 2009), on 6 October 2009, by section 207(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 2(1)﻿(g): added (with effect on 30 June 2009), on 6 October 2009, by section 207(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 2(1)﻿(g)﻿(ib): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 2(1)﻿(g)﻿(ic): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2(4): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 2(5) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 2(5): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 51(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

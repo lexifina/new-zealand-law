@@ -40,7 +40,7 @@
 
 - **(3)** A natural person who meets the requirements of subsection (2) and does not make an election under subsection (4) is a transitional resident for a period—
 
-  - **(a)** beginning from the first day of the residence required by subsection (2)(a); and
+  - **(a)** beginning from the first day of the residence required by subsection (2)﻿(a); and
 
   - **(b)** ending on the day that is the earlier of—
 
@@ -82,13 +82,13 @@
 
 - Section HR 8(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 293(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 293(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HR 8(1)(a): amended, on 1 April 2014, by section 93 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section HR 8(2)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 293(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HR 8(2)(b): amended (with effect on 1 April 2008), on 7 September 2010, by section 75(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 8(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 293(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HR 8(3)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 293(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HR 8(3)(b)(ii): amended (with effect on 1 April 2008), on 7 September 2010, by section 75(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 8(3)(b)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 293(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HR 8(1)﻿(a): amended, on 1 April 2014, by section 93 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section HR 8(2)﻿(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 293(2)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HR 8(2)﻿(b): amended (with effect on 1 April 2008), on 7 September 2010, by section 75(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 8(2)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 293(2)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HR 8(3)﻿(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 293(3)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HR 8(3)﻿(b)﻿(ii): amended (with effect on 1 April 2008), on 7 September 2010, by section 75(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HR 8(3)﻿(b)﻿(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 293(3)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(4): amended (with effect on 1 April 2008), on 6 October 2009, by section 293(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 293(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(7): added (with effect on 1 April 2008), on 6 October 2009, by section 293(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

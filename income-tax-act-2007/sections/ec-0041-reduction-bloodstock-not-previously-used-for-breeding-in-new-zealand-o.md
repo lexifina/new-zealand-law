@@ -37,9 +37,7 @@
 
 - **(4)** For the purposes of sections EC 39 and EC 40, the reduction applying to the value of a broodmare to which section EC 39(2) applies is calculated using the formula—
 
-| 1.25 × cost price of broodmare |
-| --- |
-| 9 − age of broodmare. |
+> 1.25 × cost price of broodmare ÷ (9 − age of broodmare).
 
 ### Definition of item in formula
 
@@ -58,6 +56,6 @@
 ## History
 
 - Section EC 41 heading: amended, on 1 April 2008, by section 354(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EC 41(1)(b): substituted, on 1 April 2008, by section 354(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EC 41(1)﻿(b): substituted, on 1 April 2008, by section 354(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EC 41(1B) heading: inserted, on 1 April 2008, by section 354(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EC 41(1B): inserted, on 1 April 2008, by section 354(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

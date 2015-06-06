@@ -19,19 +19,17 @@
   Subsection (8) overrides this subsection.
   The formula is—
 
-| 1.05 × (eligible currency assets + proxied currency assets) − FDR hedges amount |
-| --- |
-| calculation hedge amount. |
+> (1.05 × (eligible currency assets + proxied currency assets) − FDR hedges amount) ÷ calculation hedge amount.
 
 ### Definition of items in formula
 
 - **(5)** In the formula in subsection (4), all items are expressed in the calculation currency (*see*: **eligible currency assets**), and—
 
-  - **(a)** **eligible currency assets** is the total market value of a person's assets described in section EM 1(1)(a) and (b) that are denominated in the same currency (the **calculation currency**) that the calculation hedge hedges:
+  - **(a)** **eligible currency assets** is the total market value of a person's assets described in section EM 1(1)﻿(a) and (b) that are denominated in the same currency (the **calculation currency**) that the calculation hedge hedges:
 
   - **(b)** **proxied currency assets** is,—
 
-    - **(i)** unless subparagraph (ii) or (iii) applies, the total market value of a person's assets described in section EM 1(1)(a) and (b) that are denominated in a currency (the **proxied currency**) other than the calculation currency, if an eligible hedge that is denominated in the calculation currency acts like hedging for the assets due to a relationship between exchange rate movements in the proxied currency and the calculation currency:
+    - **(i)** unless subparagraph (ii) or (iii) applies, the total market value of a person's assets described in section EM 1(1)﻿(a) and (b) that are denominated in a currency (the **proxied currency**) other than the calculation currency, if an eligible hedge that is denominated in the calculation currency acts like hedging for the assets due to a relationship between exchange rate movements in the proxied currency and the calculation currency:
 
     - **(ii)** zero, if the person has hedges denominated in the proxied currency:
 
@@ -47,9 +45,7 @@
   Subsection (8) overrides this subsection.
   The formula is—
 
-| 1 − |  | non-eligible currency assets |
-| --- | --- | --- |
-|  | hedges amount. |  |
+> 1 − (non-eligible currency assets ÷ hedges amount).
 
 ### Definition of items in formula
 
@@ -59,7 +55,7 @@
 
     - **(i)** are denominated in a foreign currency; and
 
-    - **(ii)** are not described in section EM 1(1)(a) and (b):
+    - **(ii)** are not described in section EM 1(1)﻿(a) and (b):
 
   - **(b)** **hedges amount** is the amount of foreign currency that is hedged by a person's hedges including the calculation hedge.
 
@@ -71,15 +67,13 @@
 
 - **(9)** The formula for the purposes of subsection (6) is:
 
-| 1.05 × eligible currency assets − FDR hedges amount |
-| --- |
-| current hedge amount. |
+> (1.05 × eligible currency assets − FDR hedges amount)÷ calculation hedge amount.
 
 ### Definition of items in formula
 
 - **(10)** In the formula in subsection (9), all items are expressed in New Zealand currency, and—
 
-  - **(a)** **eligible currency assets** is the total market value of a person's assets described in section EM 1(1)(a) and (b):
+  - **(a)** **eligible currency assets** is the total market value of a person's assets described in section EM 1(1)﻿(a) and (b):
 
   - **(b)** **FDR hedges amount** is the amount of foreign currency hedged by a person’s fair dividend rate hedge portions, but excluding the portion for the calculation hedge:
 

@@ -12,7 +12,7 @@
 
 - **(2)** The value provided or expenditure incurred by the employer of the employee for or in relation to the accommodation is exempt income of the employee.
 
-- **(3)** Despite paragraph (c)(iii) of the definition of **project of limited duration** and section CW 16C(2)(d) (Time periods for certain accommodation expenditure), for the purposes of this section, the 3-year limit is ignored and is replaced by the following:
+- **(3)** Despite paragraph (c)﻿(iii) of the definition of **project of limited duration** and section CW 16C(2)﻿(d) (Time periods for certain accommodation expenditure), for the purposes of this section, the 3-year limit is ignored and is replaced by the following:
 
   - **(a)** 5 years, if the employee starts work at the distant workplace in the period commencing on 4 September 2010 and ending on 31 March 2015:
 
@@ -28,9 +28,9 @@
 
 - **(4)** For the purposes of this section and section CW 16C,—
 
-  - **(a)** in subsection (3)(a), the time limit is determined by whether the actual period of continuous work of the employee at the distant workplace is for a period of no more than 5 years:
+  - **(a)** in subsection (3)﻿(a), the time limit is determined by whether the actual period of continuous work of the employee at the distant workplace is for a period of no more than 5 years:
 
-  - **(b)** in subsection (3)(b) to (e), the time limits apply based on the employer's expectation of the employee's involvement in the project.
+  - **(b)** in subsection (3)﻿(b) to (e), the time limits apply based on the employer's expectation of the employee's involvement in the project.
 
 ### Definitions for this section
 

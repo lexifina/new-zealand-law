@@ -8,9 +8,7 @@
 
 - **(2)** The maximum amount of formation loss that the PIE may allocate to an attribution period, when calculating under section HM 35(5) the taxable amount of an investor class for the attribution period, is the amount calculated using the formula—
 
-| initial loss |  | × |  | days |
-| --- | --- | --- | --- | --- |
-|  |  | 1095. |  |  |
+> initial loss × days ÷ 1095.
 
 ### Definition of items in formula
 

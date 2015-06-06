@@ -40,7 +40,7 @@
 
 ### Standard required
 
-- **(5)** For the purposes of subsection (4)(b), the Commissioner must use the same approach that would be used to justify the remission of a penalty under section 183A of the Tax Administration Act 1994.
+- **(5)** For the purposes of subsection (4)﻿(b), the Commissioner must use the same approach that would be used to justify the remission of a penalty under section 183A of the Tax Administration Act 1994.
 
 ### Later default
 
@@ -54,4 +54,4 @@
 
 ## History
 
-- Section RC 17(4)(a): amended, on 1 April 2008, by section 532 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 17(4)﻿(a): amended, on 1 April 2008, by section 532 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

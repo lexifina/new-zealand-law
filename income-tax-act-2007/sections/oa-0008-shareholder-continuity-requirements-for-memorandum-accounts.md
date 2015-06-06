@@ -61,7 +61,7 @@
 
 - **(8)** The following rules apply for the purposes of subsection (7):
 
-  - **(a)** the minimum interest referred to in subsection (7)(a) or (b) of a person must be counted if their interests change after the credit arises; and
+  - **(a)** the minimum interest referred to in subsection (7)﻿(a) or (b) of a person must be counted if their interests change after the credit arises; and
 
   - **(b)** a credit retains its separate character and is not treated as part of a credit referred to in section OA 7 in a later tax year; and
 
@@ -84,7 +84,7 @@
 - Section OA 8(4): substituted (with effect on 1 April 2008), on 6 October 2009, by section 376(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 8(5) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 85(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 8(5): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 85(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OA 8(6)(c): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 85(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OA 8(6)(g): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 85(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 8(6)﻿(c): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 85(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 8(6)﻿(g): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 85(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 8 list of defined terms *CTR account*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 85(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 8 list of defined terms *policyholder credit account*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 376(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

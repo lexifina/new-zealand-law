@@ -16,7 +16,7 @@
 ### Table references
 
 - **(3)** The imputation debit in subsection (1) is referred to in table O2: imputation debits, row 11 (overpayment of income tax or FDP).
-  The imputation debit in subsection (2)(a) is referred to in table O2: imputation debits, row 14 (debit for loss of shareholder continuity).
+  The imputation debit in subsection (2)﻿(a) is referred to in table O2: imputation debits, row 14 (debit for loss of shareholder continuity).
 
 ### Debit date
 

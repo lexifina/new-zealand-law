@@ -2,15 +2,13 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section EJ 20B(4)(a) for the item **rate** in the formula that determines the amount of the deduction a mineral miner is allowed for an income year that falls in the spreading period described in section EJ 20C.
+- **(1)** This section applies for the purposes of section EJ 20B(4)﻿(a) for the item **rate** in the formula that determines the amount of the deduction a mineral miner is allowed for an income year that falls in the spreading period described in section EJ 20C.
 
 ### Formula for straight-line rate
 
 - **(2)** The formula for the straight-line rate is—
 
-| 100% |
-| --- |
-| assumed life. |
+> 100% ÷ assumed life.
 
 ### Definition of item in formula
 

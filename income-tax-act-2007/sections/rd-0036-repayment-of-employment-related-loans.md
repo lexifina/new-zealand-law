@@ -30,9 +30,9 @@
 
 ## History
 
-- Section RD 36(2)(b): substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 128(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section RD 36 list of defined terms *amount of tax*: inserted (with effect on 1 April 2008), on 21 December 2010, by section 128(2)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section RD 36 list of defined terms *non-resident passive income*: amended (with effect on 1 April 2008), on 21 December 2010, by section 128(2)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section RD 36 list of defined terms *NRWT rules*: inserted (with effect on 1 April 2008), on 21 December 2010, by section 128(2)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section RD 36 list of defined terms *resident passive income*: amended (with effect on 1 April 2008), on 21 December 2010, by section 128(2)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section RD 36 list of defined terms *RWT rules*: inserted (with effect on 1 April 2008), on 21 December 2010, by section 128(2)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section RD 36(2)﻿(b): substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 128(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section RD 36 list of defined terms *amount of tax*: inserted (with effect on 1 April 2008), on 21 December 2010, by section 128(2)﻿(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section RD 36 list of defined terms *non-resident passive income*: amended (with effect on 1 April 2008), on 21 December 2010, by section 128(2)﻿(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section RD 36 list of defined terms *NRWT rules*: inserted (with effect on 1 April 2008), on 21 December 2010, by section 128(2)﻿(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section RD 36 list of defined terms *resident passive income*: amended (with effect on 1 April 2008), on 21 December 2010, by section 128(2)﻿(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section RD 36 list of defined terms *RWT rules*: inserted (with effect on 1 April 2008), on 21 December 2010, by section 128(2)﻿(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

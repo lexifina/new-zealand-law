@@ -38,5 +38,5 @@ A person's rights in a FIF in an income year are not an attributing interest if,
 
 - Section EX 35: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 29(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 35(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 46(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 35(b)(iii): amended (with effect on 1 April 2014), on 30 June 2014, by section 93(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 35(b)﻿(iii): amended (with effect on 1 April 2014), on 30 June 2014, by section 93(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 35(cb): inserted (with effect on 1 April 2014 and applying for income years beginning on or after 1 July 2014), on 30 June 2014, by section 93(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

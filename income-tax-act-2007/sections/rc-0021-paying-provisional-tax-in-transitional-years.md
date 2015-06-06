@@ -30,11 +30,11 @@
 
   - **(a)** the date of instalment B, if section RC 13 would have applied if the year were not a transitional year; or
 
-  - **(b)** the dates of instalments B and D, if section RC 14(1)(a) and (b) would have applied if the year were not a transitional year; or
+  - **(b)** the dates of instalments B and D, if section RC 14(1)﻿(a) and (b) would have applied if the year were not a transitional year; or
 
   - **(c)** the dates of instalments B, D, and F, if the person liable to pay provisional tax is a person with an initial provisional tax liability whose first business day occurs within 30 days of the date of instalment F; or
 
-  - **(d)** the date of instalment C, if section RC 14(1)(c) would have applied if the year were not a transitional year; or
+  - **(d)** the date of instalment C, if section RC 14(1)﻿(c) would have applied if the year were not a transitional year; or
 
   - **(e)** the dates of instalments C and F, if the person liable to pay provisional tax is a person with an initial provisional tax liability who pays GST on a 6-monthly basis whose first business day occurs after the day that is 30 days before the date of instalment F.
 
@@ -52,8 +52,8 @@
 
 ## History
 
-- Section RC 21(2)(a): substituted, on 1 April 2008, by section 535(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RC 21(2)(b): substituted, on 1 April 2008, by section 535(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RC 21(2)(c): added, on 1 April 2008, by section 535(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RC 21(3)(b): amended, on 1 April 2008, by section 535(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RC 21(3)(c): added, on 1 April 2008, by section 535(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 21(2)﻿(a): substituted, on 1 April 2008, by section 535(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 21(2)﻿(b): substituted, on 1 April 2008, by section 535(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 21(2)﻿(c): added, on 1 April 2008, by section 535(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 21(3)﻿(b): amended, on 1 April 2008, by section 535(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 21(3)﻿(c): added, on 1 April 2008, by section 535(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -54,4 +54,4 @@
 
 ## History
 
-- Section EX 54(1)(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for income years beginning on or after 1 April 2008), by section 41(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EX 54(1)﻿(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for income years beginning on or after 1 April 2008), by section 41(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

@@ -32,8 +32,7 @@
 
 - **(2)** For the credit period, the person has a tax credit equal to the positive amount calculated using the formula—
 
-| (person's credit − full year abatement) × credit period months / 12. |
-| --- |
+> (person's credit − full year abatement) × credit period months ÷ 12.
 
 ### Definition of items in formula
 

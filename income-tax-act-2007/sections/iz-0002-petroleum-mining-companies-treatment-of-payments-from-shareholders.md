@@ -4,7 +4,7 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** a tax loss arises from the allowance to a petroleum mining company in the 1990–91 tax year, or earlier tax year, of a deduction or further deduction under sections 214B(6), (13)(b), (14)(b), and (18)(c) of the Income Tax Act 1976 (or under section DZ 6(4) or (9)(c) of the Income Tax Act 1994); and
+  - **(a)** a tax loss arises from the allowance to a petroleum mining company in the 1990–91 tax year, or earlier tax year, of a deduction or further deduction under sections 214B(6), (13)﻿(b), (14)﻿(b), and (18)﻿(c) of the Income Tax Act 1976 (or under section DZ 6(4) or (9)﻿(c) of the Income Tax Act 1994); and
 
   - **(b)** a payment has been made by a company, which is at the time of the payment a shareholder of the petroleum mining company, to the petroleum mining company an amount that was used for the purposes of petroleum development expenditure of the kind referred to in section DZ 6(4) for which the deduction or further deduction referred to in paragraph (a) is allowed.
 
@@ -15,7 +15,7 @@
 
 ### Elections by shareholder companies
 
-- **(3)** For the purposes of subsection (2), the shareholder company must make an election by notice under section 214B(22)(d) of the Income Tax Act 1976 or section DZ 6(12)(d) of the Income Tax Act 1994.
+- **(3)** For the purposes of subsection (2), the shareholder company must make an election by notice under section 214B(22)﻿(d) of the Income Tax Act 1976 or section DZ 6(12)﻿(d) of the Income Tax Act 1994.
 
 ### Treatment of tax losses
 

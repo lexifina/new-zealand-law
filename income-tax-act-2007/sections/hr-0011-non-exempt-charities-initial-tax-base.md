@@ -12,8 +12,7 @@
 
 - **(3)** For the purposes of this Act, the consideration for a financial arrangement of the person is the value calculated using the following formula:
 
-| consideration paid to person + expenditure− consideration paid by person − income. |
-| --- |
+> consideration paid to person + expenditure− consideration paid by person − income.
 
 ### Definition of items in formula
 

@@ -5,15 +5,15 @@
 | *Provisions in Income Tax Act 2007 or Tax Administration Act 1994 (TAA)* | *Change* |
 | --- | --- |
 | Business-related provisions, listed in the appendix to this schedule | The tax year basis for these provisions is omitted, or changed to an income year basis. |
-| CD 39(9)(b), (c) | A dividend payable to a shareholder by a company when the amount is applied under section CD 39(9)(a) by the shareholder against a loan from the company to the shareholder includes a dividend that is paid without any withholding of an amount of resident withholding tax or non-resident withholding tax. |
+| CD 39(9)﻿(b), (c) | A dividend payable to a shareholder by a company when the amount is applied under section CD 39(9)﻿(a) by the shareholder against a loan from the company to the shareholder includes a dividend that is paid without any withholding of an amount of resident withholding tax or non-resident withholding tax. |
 | FA 3(2) | An ambiguity is removed, which ensures that an amount of the dividend is treated as being derived on the sale of the shares to the extent to which it matches any trading loss of the share dealer. |
 | FA 5(6) | The time of association is clarified as being the time at which the associated person acquires the asset. |
 | FA 9(2) and (3) | The time of association is clarified as being the time at which the associated person acquires the asset. |
 | FC 2 to FC 6 | The transfer on death to the executor/administrator and the subsequent transfer from the executor/administrator to the estate is treated as one transfer. |
 | GB 1 | Section GB 1(3) is clarified to confirm that the amount of the dividend derived is part of the consideration for the shares. |
-| GB 27(2)(c) | The $60,000 threshold is clarified in order to take into account all income that would be attributed under section GB 29. |
-| GB 35(2)(d) | The ambiguity is removed in order to clarify that multiple purposes are referred to. |
-| GB 42(2)(d) | The ambiguity is removed in order to clarify that multiple purposes are referred to. |
+| GB 27(2)﻿(c) | The $60,000 threshold is clarified in order to take into account all income that would be attributed under section GB 29. |
+| GB 35(2)﻿(d) | The ambiguity is removed in order to clarify that multiple purposes are referred to. |
+| GB 42(2)﻿(d) | The ambiguity is removed in order to clarify that multiple purposes are referred to. |
 | HC 27(2) | The definition of **settlor** is clarified so that any transfer to a trust that increases the net assets of the trust is a settlement on the trust and any deductible payments settled on a trust are included in trustee income. |
 | HC 34(2) | The date for the payment of tax on a taxable distribution from a non-complying trust is the terminal tax date of the person liable to pay that tax. |
 | IA 4(1) | Carried forward tax losses are used first by a person, before the losses may be grouped or otherwise used. |
@@ -64,11 +64,11 @@
 | FB 13 | HC 25 |
 | FB 19 | HC 26(1) |
 | FB 20 | HC 29 |
-| FC 4(2)(c) | HC 30(6) |
+| FC 4(2)﻿(c) | HC 30(6) |
 | FE 2 | HC 31 |
 | FE 5 | HC 32(1) |
 | FE 7 | HC 34 |
-| FE 8 | HC 35(4)(a) |
+| FE 8 | HC 35(4)﻿(a) |
 | FE 21 | HC 36(3) |
 | FE 22 | HD 5 |
 | FE 37 | HF 7 |

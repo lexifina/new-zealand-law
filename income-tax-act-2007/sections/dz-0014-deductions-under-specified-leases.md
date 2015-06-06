@@ -14,7 +14,7 @@
 
   - **(a)** would be allowed as a deduction to the lessee under section BD 2 (Deductions); and
 
-  - **(b)** is no more than the sum of the amounts calculated under section FZ 3(2)(a) (Income of lessor under specified lease) for the initial period, if any, and each instalment period that ends in the income year.
+  - **(b)** is no more than the sum of the amounts calculated under section FZ 3(2)﻿(a) (Income of lessor under specified lease) for the initial period, if any, and each instalment period that ends in the income year.
 
 ### Link with subpart DA
 

@@ -18,7 +18,7 @@
 
 ### Foreign investment variable-rate PIEs
 
-- **(3)** Section HM 19C(1) overrides subsection (1)(a) and modifies subsection (1)(d).
+- **(3)** Section HM 19C(1) overrides subsection (1)﻿(a) and modifies subsection (1)﻿(d).
 
 *Defined in this Act: excepted financial arrangement, financial arrangement, foreign investment variable-rate PIE, foreign investment zero-rate PIE, land*
 

@@ -12,9 +12,7 @@
 
 - **(2)** The amount of depreciation loss is calculated using the formula—
 
-| rate |  | × |  | starting adjusted tax value +ending adjusted tax value |  | × |  | months |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 2 |  |  | 12. |  |  |  |
+> rate × ((starting adjusted tax value + ending adjusted tax value) ÷ 2)× months ÷ 12.
 
 ### Definition of items in formula
 
@@ -37,7 +35,7 @@
 
 - **(5)** **Starting adjusted tax value** is—
 
-  - **(a)** the pool's adjusted tax value at the start of the income year, increased as applicable by the amount referred to in section EE 22(2)(b); or
+  - **(a)** the pool's adjusted tax value at the start of the income year, increased as applicable by the amount referred to in section EE 22(2)﻿(b); or
 
   - **(b)** zero, if the pool did not exist at the start of the income year.
 
@@ -46,7 +44,7 @@
 - **(6)** **Ending adjusted tax value** is the pool's adjusted tax value at the end of the income year before the deduction of an amount of depreciation loss for the pool for the income year.
   The value is, as applicable,—
 
-  - **(a)** increased by the amounts referred to in section EE 22(1) and (2)(a):
+  - **(a)** increased by the amounts referred to in section EE 22(1) and (2)﻿(a):
 
   - **(b)** decreased by the amount referred to in section EE 22(3).
 

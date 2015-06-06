@@ -21,4 +21,4 @@
 ## History
 
 - Section HM 19B: inserted, on 29 August 2011, by section 62 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section HM 19B(2)(a): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section HM 19B(2)﻿(a): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

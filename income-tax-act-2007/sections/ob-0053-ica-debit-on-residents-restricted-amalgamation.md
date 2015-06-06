@@ -30,6 +30,6 @@
 
 ## History
 
-- Section OB 53(3)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 94(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OB 53(3)﻿(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 94(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OB 53 list of defined terms *CTR account*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 94(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OB 53 list of defined terms *CTR debit*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 94(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

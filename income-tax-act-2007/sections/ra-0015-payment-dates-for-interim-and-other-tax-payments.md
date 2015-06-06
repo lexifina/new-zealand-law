@@ -20,7 +20,7 @@
 
   - **(c)** when the period for which the payment is made is a tax year or income year or both, by 31 May:
 
-  - **(cb)** despite subsection (3)(c), for FBT payable for the last quarter of a tax year, by 31 May:
+  - **(cb)** despite subsection (3)﻿(c), for FBT payable for the last quarter of a tax year, by 31 May:
 
   - **(d)** for a close company that pays FBT on an income year basis, by terminal tax date.
 
@@ -28,13 +28,13 @@
 
 - **(3)** In this section, an **end date** means 1 of the following, as applicable:
 
-  - **(a)** for PAYE and ESCT payable for 2 payment periods in a month under section RD 4(1)(b) or RD 65(3) (which set out the basis for payment of PAYE and ESCT),—
+  - **(a)** for PAYE and ESCT payable for 2 payment periods in a month under section RD 4(1)﻿(b) or RD 65(3) (which set out the basis for payment of PAYE and ESCT),—
 
     - **(i)** for the first payment period, the 15th day of the month; and
 
     - **(ii)** for the second payment period, the last day of the month:
 
-  - **(b)** for PAYE, RWT, NRWT, and RSCT payable monthly under section RD 4(1)(a), RE 21(2) and (7), RF 13(3), or RH 2(2) (which set out the basis for payment of PAYE, RWT, NRWT, and RSCT), as applicable, the last day of a month:
+  - **(b)** for PAYE, RWT, NRWT, and RSCT payable monthly under section RD 4(1)﻿(a), RE 21(2) and (7), RF 13(3), or RH 2(2) (which set out the basis for payment of PAYE, RWT, NRWT, and RSCT), as applicable, the last day of a month:
 
   - **(c)** for FBT payable quarterly under sections RD 58, RD 59, and RD 62 (which set out the basis for payment of FBT), the last day of a quarter:
 
@@ -76,14 +76,14 @@
 
 ## History
 
-- Section RA 15(1)(b): amended, on 1 April 2008, by section 524(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RA 15(1)(c): added, on 1 April 2008, by section 524(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RA 15(2)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 492(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RA 15(2)(c): substituted (with effect on 1 April 2009), on 6 October 2009, by section 492(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RA 15(2)(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by section 492(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RA 15(2)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 492(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RA 15(3)(b): substituted, on 1 April 2008, by section 524(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RA 15(3)(c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 492(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 15(1)﻿(b): amended, on 1 April 2008, by section 524(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 15(1)﻿(c): added, on 1 April 2008, by section 524(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 15(2)﻿(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 492(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 15(2)﻿(c): substituted (with effect on 1 April 2009), on 6 October 2009, by section 492(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 15(2)﻿(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by section 492(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 15(2)﻿(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 492(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 15(3)﻿(b): substituted, on 1 April 2008, by section 524(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 15(3)﻿(c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 492(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 492(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15 list of defined terms *retirement scheme contribution*: inserted, on 1 April 2008, by section 524(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RA 15 list of defined terms *RSCT*: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

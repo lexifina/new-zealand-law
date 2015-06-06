@@ -12,7 +12,7 @@
 
   - **(d)** is a deduction that—
 
-    - **(i)** relates to income that is included in the item investment in the formula in section EY 15(2) or meets the requirements of section EY 19(1)(db); and
+    - **(i)** relates to income that is included in the item investment in the formula in section EY 15(2) or meets the requirements of section EY 19(1)﻿(db); and
 
     - **(ii)** is not included in the life insurer's policyholder base allowable deduction under section EY 16:
 
@@ -33,5 +33,5 @@
 ## History
 
 - Section EY 20: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 20(1)(d): replaced (with effect on 1 July 2010), on 27 February 2014, by section 62(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 20(1)﻿(d): replaced (with effect on 1 July 2010), on 27 February 2014, by section 62(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 20(2): amended, on 27 February 2014, by section 62(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

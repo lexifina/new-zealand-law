@@ -4,9 +4,7 @@
 
 - **(1)** For the purposes of the comparison of amounts required by section EE 14(2), the amount dealt with in this section is calculated using the formula—
 
-| annual rate |  | × |  | value or cost |  | × |  | days |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 365. |  |  |  |  |  |
+> annual rate × value or cost × days ÷ 365.
 
 ### Definition of items in formula
 

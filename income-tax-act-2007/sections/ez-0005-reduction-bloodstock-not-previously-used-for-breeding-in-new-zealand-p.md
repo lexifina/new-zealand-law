@@ -31,9 +31,7 @@
 
 - **(4)** For the purposes of sections EC 39 and EC 40, the reduction applying to the value of a broodmare is calculated using the formula—
 
-| 1.25 × cost price of broodmare |
-| --- |
-| 15 − age of broodmare. |
+> 1.25 × cost price of broodmare ÷ (15 − age of broodmare).
 
 ### Definition of item in formula
 
@@ -47,9 +45,7 @@
 
 - **(6)** For the purposes of sections EC 39 and EC 40, the reduction applying to the value of a broodmare to which section EC 39(2) applies is calculated using the formula—
 
-| 1.25 × cost price of broodmare |
-| --- |
-| 11 − age of broodmare. |
+> 1.25 × cost price of broodmare ÷ (11 − age of broodmare).
 
 ### Definition of item in formula
 

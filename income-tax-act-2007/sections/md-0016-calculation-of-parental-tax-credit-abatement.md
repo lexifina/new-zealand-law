@@ -16,8 +16,7 @@
 
 - **(2)** An additional amount of abatement for the parental tax credit is calculated for the tax year of the birth using the formula:
 
-| daily parental tax credit abatement × extra entitlement days. |
-| --- |
+> daily parental tax credit abatement × extra entitlement days.
 
 ### Definition of items in formula
 
@@ -40,10 +39,10 @@
 ## History
 
 - Section MD 16: added, on 1 April 2008, by section 478 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 16(1)(b): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 118(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section MD 16(1)(c): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 118(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section MD 16(1)(c): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 9(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
-- Section MD 16(1)(d): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 118(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 16(1)﻿(b): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 118(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 16(1)﻿(c): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 118(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MD 16(1)﻿(c): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 9(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
+- Section MD 16(1)﻿(d): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 118(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MD 16(2) heading: replaced, on 1 April 2014, by section 118(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MD 16(2): replaced, on 1 April 2014, by section 118(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MD 16(3) heading: replaced, on 1 April 2014, by section 118(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

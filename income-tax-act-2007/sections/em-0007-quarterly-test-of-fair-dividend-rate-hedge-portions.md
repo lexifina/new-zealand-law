@@ -8,9 +8,7 @@
 
 - **(2)** The formula for calculating the person's quarterly FDR hedging ratio is—
 
-| FDR hedges amount |
-| --- |
-| eligible currency assets. |
+> FDR hedges amount ÷ eligible currency assets.
 
 ### Definition of items in formula
 
@@ -18,15 +16,13 @@
 
   - **(a)** **FDR hedges amount** is the total amount of foreign currency that is hedged by a person’s fair dividend rate hedge portions:
 
-  - **(b)** **eligible currency assets** is the total market value of a person's assets described in section EM 1(1)(a) and (b).
+  - **(b)** **eligible currency assets** is the total market value of a person's assets described in section EM 1(1)﻿(a) and (b).
 
 ### Second formula
 
 - **(4)** If a person's quarterly FDR hedging ratio for a quarter is greater than 1.05 and subsection (6) does not apply, then, despite section EM 5, the fair dividend rate hedge portion of each eligible hedge, from 5 working days after the last day of the quarter, is calculated using the formula—
 
-| 0.85 |  | × FDR hedge portion. |
-| --- | --- | --- |
-| quarterly FDR hedging ratio |  |  |
+> (0.85 ÷ quarterly FDR hedging ratio) × FDR hedge portion.
 
 ### Definition of items in second formula
 

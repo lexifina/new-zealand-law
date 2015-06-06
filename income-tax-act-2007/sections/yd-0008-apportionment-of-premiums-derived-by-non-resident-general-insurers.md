@@ -30,7 +30,7 @@
 
 ### Types of insurance
 
-- **(4)** The types of insurance referred to in subsection (1)(b) are—
+- **(4)** The types of insurance referred to in subsection (1)﻿(b) are—
 
   - **(a)** general insurance:
 
@@ -72,4 +72,4 @@
 
 ## History
 
-- Section YD 8(3)(a): amended, on 2 November 2012, by section 161 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YD 8(3)﻿(a): amended, on 2 November 2012, by section 161 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

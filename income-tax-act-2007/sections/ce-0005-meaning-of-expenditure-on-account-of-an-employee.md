@@ -7,7 +7,7 @@
 ### Inclusion
 
 - **(2)** **Expenditure on account of an employee** includes a premium that an employer pays on a life insurance policy taken out for the benefit of the employee, or their spouse, civil union partner, de facto partner, or their child.
-  This subsection is overridden by subsection (3)(f) to (i).
+  This subsection is overridden by subsection (3)﻿(f) to (i).
 
 ### Exclusions
 
@@ -60,8 +60,8 @@
 ## History
 
 - Section CE 5(1): replaced (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 11(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section CE 5(3)(b): replaced, on 1 April 2015, by section 16(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CE 5(3)(bb): repealed, on 1 April 2015, by section 16(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CE 5(3)(c): replaced, on 1 April 2015, by section 16(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 5(3)﻿(b): replaced, on 1 April 2015, by section 16(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 5(3)﻿(bb): repealed, on 1 April 2015, by section 16(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 5(3)﻿(c): replaced, on 1 April 2015, by section 16(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 5 list of defined terms *amount*: inserted, on 1 April 2015, by section 16(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 5 list of defined terms *employment*: inserted, on 1 April 2015, by section 16(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

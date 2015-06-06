@@ -12,7 +12,7 @@
 
 - **(6)** The transitional adjustment is calculated using the formula—
 
-> income (financial arrangements rules) − expenditure (financial arrangements rules) − income (old financial arrangements rules) + expenditure (old financial arrangements rules)
+> income (financial arrangements rules)− expenditure (financial arrangements rules) − income (old financial arrangements rules)+ expenditure (old financial arrangements rules)
 
   where—
 

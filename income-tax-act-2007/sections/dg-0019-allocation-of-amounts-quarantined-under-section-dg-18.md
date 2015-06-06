@@ -16,7 +16,7 @@
 
 - **(3)** The amount of previously quarantined expenditure that the person is allowed as a deduction for the current year must not be more than the lesser of—
 
-  - **(a)** the quarantined amount referred to in subsection (1)(a):
+  - **(a)** the quarantined amount referred to in subsection (1)﻿(a):
 
   - **(b)** the amount calculated using the formula—
 
@@ -36,7 +36,7 @@
 
 ### Recalculation of outstanding profit balance
 
-- **(5)** For the purposes of subsections (3) and (4)(a), the amount that is the outstanding profit balance must be recalculated on each application, being reduced by an amount equal to the amount of any deduction for quarantined expenditure counted.
+- **(5)** For the purposes of subsections (3) and (4)﻿(a), the amount that is the outstanding profit balance must be recalculated on each application, being reduced by an amount equal to the amount of any deduction for quarantined expenditure counted.
 
 ### Zero result
 
@@ -57,5 +57,5 @@
 
 ## History
 
-- Section DG 19: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 19: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DG 19 example: replaced (with effect on 1 April 2013), on 30 June 2014, by section 59 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

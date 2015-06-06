@@ -20,7 +20,7 @@
 
 ### Effective date
 
-- **(2B)** For the purposes of this section and sections RP 17B and RP 19, a deposit that is transferred between intermediaries under subsection (2)(d) or (e) retains its pre-transfer date.
+- **(2B)** For the purposes of this section and sections RP 17B and RP 19, a deposit that is transferred between intermediaries under subsection (2)﻿(d) or (e) retains its pre-transfer date.
 
 ### Notification required
 
@@ -46,9 +46,9 @@
 
 ## History
 
-- Section RP 18(2)(c): amended, on 6 October 2009, by section 552(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RP 18(2)(d): added, on 6 October 2009, by section 552(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RP 18(2)(e): added, on 6 October 2009, by section 552(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 18(2)﻿(c): amended, on 6 October 2009, by section 552(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 18(2)﻿(d): added, on 6 October 2009, by section 552(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 18(2)﻿(e): added, on 6 October 2009, by section 552(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 18(2B) heading: inserted, on 6 October 2009, by section 552(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 18(2B): inserted, on 6 October 2009, by section 552(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 18(4) heading: substituted, on 6 October 2009, by section 552(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

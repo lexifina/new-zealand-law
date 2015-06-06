@@ -21,4 +21,4 @@
 ## History
 
 - Section LD 6: added, on 6 January 2010, by section 323 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LD 6(3)(a): amended, on 7 January 2010, by section 75 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LD 6(3)﻿(a): amended, on 7 January 2010, by section 75 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

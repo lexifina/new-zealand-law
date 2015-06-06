@@ -18,6 +18,6 @@
 
 ### Notice
 
-- **(3)** A co-operative company must notify the Commissioner of an election referred to in subsection (1)(a) no later than the time allowed for the company to file a return of income for the tax year corresponding to the income year in relation to which the distribution is made.
+- **(3)** A co-operative company must notify the Commissioner of an election referred to in subsection (1)﻿(a) no later than the time allowed for the company to file a return of income for the tax year corresponding to the income year in relation to which the distribution is made.
 
 *Defined in this Act: Commissioner, co-operative company, income year, notify, return of income, tax year*

@@ -2,7 +2,7 @@
 
 ### What this section applies to
 
-- **(1)** This section applies in the circumstances described in section FC 1(1)(a) or (b) when land is transferred on a person’s death to a close relative of the person.
+- **(1)** This section applies in the circumstances described in section FC 1(1)﻿(a) or (b) when land is transferred on a person’s death to a close relative of the person.
 
 ### Land
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section FC 5(3)(b): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 104(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FC 5(3)﻿(b): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 104(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

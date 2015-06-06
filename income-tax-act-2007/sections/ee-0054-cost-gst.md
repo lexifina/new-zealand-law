@@ -11,7 +11,7 @@
 
 ### Deductions from output tax
 
-- **(3)** The item's cost is reduced by the amount of any adjustment taken into account in the income year under section 20(3)(e) of the Goods and Services Tax Act 1985.
+- **(3)** The item's cost is reduced by the amount of any adjustment taken into account in the income year under section 20(3)﻿(e) of the Goods and Services Tax Act 1985.
 
 ### Adjustments for output tax
 

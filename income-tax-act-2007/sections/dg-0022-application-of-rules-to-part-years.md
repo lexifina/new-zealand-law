@@ -6,11 +6,9 @@
 
 ### Non-use period
 
-- **(2)** For the purposes of section DG 3(1)(b), the number of days is calculated using the formula—
+- **(2)** For the purposes of section DG 3(1)﻿(b), the number of days is calculated using the formula—
 
-| days |  | × 62. |
-| --- | --- | --- |
-| 365 |  |  |
+> (days ÷ 365) × 62.
 
 ### When assets acquired during year: debt value
 
@@ -30,11 +28,9 @@
 
 ### Ring-fenced losses in part years
 
-- **(7)** For the purposes of section DG 16(1)(b), the threshold is calculated using the formula—
+- **(7)** For the purposes of section DG 16(1)﻿(b), the threshold is calculated using the formula—
 
-| days |  | × 2%. |
-| --- | --- | --- |
-| 365 |  |  |
+> (days ÷ 365) × 2%.
 
 ### Definition of item in formulas
 
@@ -44,4 +40,4 @@
 
 ## History
 
-- Section DG 22: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 22: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

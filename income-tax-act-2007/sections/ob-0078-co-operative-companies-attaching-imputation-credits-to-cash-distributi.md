@@ -20,9 +20,7 @@
 
 - **(3)** The total amount of imputation credit attached to the distribution is calculated using the formula—
 
-| total net dividend |  | × |  | tax rate |
-| --- | --- | --- | --- | --- |
-|  |  | 1 − tax rate. |  |  |
+> total net dividend × tax rate ÷ (1 − tax rate).
 
 ### Definition of items in formula
 
@@ -36,9 +34,7 @@
 
 - **(5)** The amount of a shareholder’s share of the imputation credit attached as described in subsection (3) is calculated using the formula—
 
-| shareholder's distribution |  | × |  | total imputation credit attached. |
-| --- | --- | --- | --- | --- |
-| total distribution |  |  |  |  |
+> (shareholder's distribution ÷ total distribution)× total imputation credit attached.
 
 ### Definition of items in formula
 
@@ -63,7 +59,7 @@
 
 ## History
 
-- Section OB 78(4)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 78(4)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 78(8) heading: added, on 1 April 2008, by section 502 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 78(8): added, on 1 April 2008, by section 502 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 78 list of defined terms *Maori Authority*: repealed (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

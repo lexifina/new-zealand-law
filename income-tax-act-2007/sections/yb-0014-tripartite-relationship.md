@@ -29,10 +29,10 @@
 ## History
 
 - Section YB 14: substituted, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YB 14(1)(a): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 135(1)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section YB 14(1)(a): amended, on 1 April 2010, by section 120 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section YB 14(1)(b): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 135(1)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section YB 14(1)(b): amended, on 1 April 2010, by section 120 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YB 14(1)﻿(a): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 135(1)﻿(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YB 14(1)﻿(a): amended, on 1 April 2010, by section 120 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YB 14(1)﻿(b): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 135(1)﻿(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YB 14(1)﻿(b): amended, on 1 April 2010, by section 120 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YB 14(4) heading: inserted (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by section 100(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 14(4): inserted (with effect on 1 April 2010 and applying for the purposes of provisions other than the land provisions, for the 2010–11 and later income years, or of the land provisions other than section CB 11, for land acquired on or after 6 October 2009, or of section CB 11, for land on which improvements are begun on or after 6 October 2009), on 17 July 2013, by section 100(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YB 14 list of defined terms *limited partnership*: inserted (with effect on 1 April 2010), on 17 July 2013, by section 100(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

@@ -12,7 +12,7 @@
 
 ### Cash and non-cash benefits
 
-- **(2)** For the purposes of subsection (1)(a), the amount that a life insurer is liable to pay includes—
+- **(2)** For the purposes of subsection (1)﻿(a), the amount that a life insurer is liable to pay includes—
 
   - **(a)** a payment on the death of a life insured:
 
@@ -28,7 +28,7 @@
 
 ### Advance or amount in actuarial reserves
 
-- **(3)** For the purposes of subsection (1)(a), the amount that a life insurer is liable to pay does not include—
+- **(3)** For the purposes of subsection (1)﻿(a), the amount that a life insurer is liable to pay does not include—
 
   - **(a)** an advance against the security of the policy; or
 
@@ -36,7 +36,7 @@
 
 ### Amount before certain subtractions
 
-- **(4)** For the purposes of subsection (1)(a), the amount that a life insurer is liable to pay means the amount before the subtraction of the following amounts payable to the life insurer:
+- **(4)** For the purposes of subsection (1)﻿(a), the amount that a life insurer is liable to pay means the amount before the subtraction of the following amounts payable to the life insurer:
 
   - **(a)** an advance against the security of the policy; and
 
@@ -46,10 +46,10 @@
 
 ### Amount zero
 
-- **(5)** For the purposes of subsection (1)(a), the amount that a life insurer is liable to pay may be zero.
+- **(5)** For the purposes of subsection (1)﻿(a), the amount that a life insurer is liable to pay may be zero.
 
 *Defined in this Act: actuarial reserves, amount, business, claim, interest, life insurance, life insurance policy, life insurance rules, life insured, life insurer, pay, premium*
 
 ## History
 
-- Section EY 7(1)(b): amended, on 1 July 2010, by section 187(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 7(1)﻿(b): amended, on 1 July 2010, by section 187(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

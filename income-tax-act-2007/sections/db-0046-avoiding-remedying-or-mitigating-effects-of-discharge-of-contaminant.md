@@ -28,7 +28,7 @@
 
 ### Definition of items in formula
 
-- **(3)** The items in the formula in subsection (2)(a) are defined in subsections (4) and (6).
+- **(3)** The items in the formula in subsection (2)﻿(a) are defined in subsections (4) and (6).
 
 ### Rate
 
@@ -46,7 +46,7 @@
 
 ### Banded straight-line rate or corresponding diminishing value rate
 
-- **(5)** The rate for expenditure if the requirements of subsection (4)(b) are met is—
+- **(5)** The rate for expenditure if the requirements of subsection (4)﻿(b) are met is—
 
   - **(a)** the straight-line rate set out in schedule 12, column 2 (Old banded rates of depreciation) that is nearest to the rate calculated for the expenditure using the formula in subsection (7), if the person chooses to use the straight-line method:
 
@@ -62,11 +62,9 @@
 
 ### Formula for rate for expenditure with assumed life
 
-- **(7)** The formula for the straight-line rate for a kind of expenditure to which subsection (4)(b) applies is—
+- **(7)** The formula for the straight-line rate for a kind of expenditure to which subsection (4)﻿(b) applies is—
 
-| 100% |
-| --- |
-| assumed life. |
+> 100% ÷ assumed life.
 
 ### Definition of item in formula
 
@@ -85,4 +83,4 @@
 
 ## History
 
-- Section DB 46(1)(b)(i): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 38(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section DB 46(1)﻿(b)﻿(i): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 38(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

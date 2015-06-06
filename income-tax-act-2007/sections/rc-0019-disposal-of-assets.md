@@ -26,7 +26,7 @@
 
 ### Rounding percentages
 
-- **(4)** In the determination of the value of the supply of the asset under subsection (1)(b)(i), the amount must be rounded to a whole percentage number.
+- **(4)** In the determination of the value of the supply of the asset under subsection (1)﻿(b)﻿(i), the amount must be rounded to a whole percentage number.
 
 *Defined in this Act: amount, base amount, business, Commissioner, GST, GST ratio, income year, pay, provisional tax, revenue account property, taxable activity, taxable period, taxable supply, total taxable supplies*
 

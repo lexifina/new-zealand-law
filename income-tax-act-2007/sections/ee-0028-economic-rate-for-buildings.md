@@ -30,9 +30,7 @@
 
 - **(4)** The formula is—
 
-| 1 |
-| --- |
-| estimated useful life. |
+> 1 ÷ estimated useful life.
 
 ### Definition of item in formula
 

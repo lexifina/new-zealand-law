@@ -54,24 +54,24 @@
 
 ### Group companies
 
-- **(4B)** For the purposes of subsection (4)(c), if the person is part of a group of companies, the person includes the other companies in the group at the time at which a deposit to the tax pooling account is made, or funds purchased or used, as applicable.
+- **(4B)** For the purposes of subsection (4)﻿(c), if the person is part of a group of companies, the person includes the other companies in the group at the time at which a deposit to the tax pooling account is made, or funds purchased or used, as applicable.
 
 ### Transfer within 60 days for increased amounts
 
-- **(5)** If a person chooses to use funds in a tax pooling account to satisfy an obligation for an increased amount of tax as described in subsection (3)(a) to (ac), the tax pooling intermediary must ask the Commissioner within 60 days from the date on which the Commissioner issues the notice of assessment increasing the amount to transfer the amount to the person's tax account with the Commissioner.
+- **(5)** If a person chooses to use funds in a tax pooling account to satisfy an obligation for an increased amount of tax as described in subsection (3)﻿(a) to (ac), the tax pooling intermediary must ask the Commissioner within 60 days from the date on which the Commissioner issues the notice of assessment increasing the amount to transfer the amount to the person's tax account with the Commissioner.
 
 ### Transfer within 60 days for deferrable tax
 
-- **(6)** If a person chooses to use funds in a tax pooling account to satisfy an obligation for deferrable tax under subsection (3)(b), the tax pooling intermediary must ask the Commissioner within 60 days from the date on which the court proceedings are finally determined to transfer the amount to the person's tax account with the Commissioner.
+- **(6)** If a person chooses to use funds in a tax pooling account to satisfy an obligation for deferrable tax under subsection (3)﻿(b), the tax pooling intermediary must ask the Commissioner within 60 days from the date on which the court proceedings are finally determined to transfer the amount to the person's tax account with the Commissioner.
   For the purposes of this subsection, court proceedings include proceedings before the Taxation Review Authority.
 
 ### Maximum amount of transfer
 
 - **(7)** The maximum amount that a person may ask a tax pooling intermediary to transfer to meet an obligation to pay tax is—
 
-  - **(a)** for a transfer under subsection (4)(a) or (b), the amount payable:
+  - **(a)** for a transfer under subsection (4)﻿(a) or (b), the amount payable:
 
-  - **(b)** for a transfer under subsection (4)(c), the amount of the funds deposited by the person under section RP 18:
+  - **(b)** for a transfer under subsection (4)﻿(c), the amount of the funds deposited by the person under section RP 18:
 
   - **(c)** for a transfer under subsection (5), the increased amount of tax payable:
 
@@ -91,9 +91,9 @@
 
   - **(a)** a person is liable for an increased amount of tax that relates to income tax or resident withholding tax; and
 
-  - **(b)** subsection (3)(ab)(ii) applies in relation to the amount; and
+  - **(b)** subsection (3)﻿(ab)﻿(ii) applies in relation to the amount; and
 
-  - **(c)** the person has not filed the return required by subsection (3)(ab)(i) before the voluntary disclosure is made.
+  - **(c)** the person has not filed the return required by subsection (3)﻿(ab)﻿(i) before the voluntary disclosure is made.
 
 ### Commissioner's discretion to allow use of funds
 
@@ -103,7 +103,7 @@
 
   - **(b)** the person has a reasonable justification or excuse for not filing the return by the required date; and
 
-  - **(c)** the person has an otherwise good compliance history for the 2 income years before the income year in which the voluntary disclosure referred to in subsection (3)(ab)(ii) is made.
+  - **(c)** the person has an otherwise good compliance history for the 2 income years before the income year in which the voluntary disclosure referred to in subsection (3)﻿(ab)﻿(ii) is made.
 
 ### Review
 
@@ -122,9 +122,9 @@
 ## History
 
 - Section RP 17B: inserted, on 6 October 2009, by section 551 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RP 17B(3)(ab): inserted, on 29 August 2011, by section 126(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section RP 17B(3)(ac): inserted, on 29 August 2011, by section 126(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section RP 17B(3)(c): amended, on 29 August 2011, by section 126(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 17B(3)﻿(ab): inserted, on 29 August 2011, by section 126(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 17B(3)﻿(ac): inserted, on 29 August 2011, by section 126(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 17B(3)﻿(c): amended, on 29 August 2011, by section 126(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4) heading: substituted, on 29 August 2011, pursuant to section 126(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4): substituted, on 29 August 2011, by section 126(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4B) heading: inserted, on 29 August 2011, by section 126(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

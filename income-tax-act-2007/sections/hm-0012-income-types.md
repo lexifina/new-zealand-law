@@ -34,7 +34,7 @@
 
 ### Foreign investment variable-rate PIEs
 
-- **(3)** Section HM 19C(2) overrides subsection (1)(a) and (b)(v).
+- **(3)** Section HM 19C(2) overrides subsection (1)﻿(a) and (b)﻿(v).
 
 *Defined in this Act: amount, associated person, attributed PIE income, dividend, FIF income, income, foreign investment variable-rate PIE, foreign investment zero-rate PIE, land, lessee, replacement payment, superannuation fund*
 
@@ -43,10 +43,10 @@
 - Section HM 12: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 12 heading: amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 59(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(1) heading: inserted, on 29 August 2011, by section 59(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section HM 12(1)(b)(viii): amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 59(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section HM 12(1)(b)(ix): added (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 59(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section HM 12(1)(b)(ix): amended (with effect on 1 April 2012), on 17 July 2013, by section 63 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section HM 12(1)(b)(x): inserted (with effect on 1 April 2012), on 17 July 2013, by section 63 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HM 12(1)﻿(b)﻿(viii): amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 59(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 12(1)﻿(b)﻿(ix): added (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 59(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 12(1)﻿(b)﻿(ix): amended (with effect on 1 April 2012), on 17 July 2013, by section 63 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HM 12(1)﻿(b)﻿(x): inserted (with effect on 1 April 2012), on 17 July 2013, by section 63 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section HM 12(2) heading: added, on 29 August 2011, by section 59(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(2): added, on 29 August 2011, by section 59(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 12(2): amended (with effect on 29 August 2011), on 2 November 2012, by section 91 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

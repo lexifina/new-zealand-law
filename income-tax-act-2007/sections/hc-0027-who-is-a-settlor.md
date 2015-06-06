@@ -46,7 +46,7 @@
 
   - **(a)** some or all of the payment is used by the trustee to acquire shares under the terms of the employee share purchase agreement; and
 
-  - **(b)** an amount that is less than or equal to the payment used by the trustee would be income of an employee under section CE 1(1)(d) (Amounts derived in connection with employment).
+  - **(b)** an amount that is less than or equal to the payment used by the trustee would be income of an employee under section CE 1(1)﻿(d) (Amounts derived in connection with employment).
 
 ### Contributions to foreign superannuation scheme
 
@@ -64,12 +64,12 @@
 
 ## History
 
-- Section HC 27(1)(cb): inserted, on 1 April 2011, by section 79 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section HC 27(1)(e): substituted, on 1 April 2010, by section 264(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 27(1)﻿(cb): inserted, on 1 April 2011, by section 79 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HC 27(1)﻿(e): substituted, on 1 April 2010, by section 264(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 27(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 264(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 27(3B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 44(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27(3B): inserted (with effect on 1 April 2008), on 7 December 2009, by section 44(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section HC 27(3B)(b): amended (with effect on 1 April 2008), on 30 June 2014, by section 122 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section HC 27(3B)﻿(b): amended (with effect on 1 April 2008), on 30 June 2014, by section 122 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section HC 27(3C) heading: inserted, on 1 April 2014, by section 84 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HC 27(3C): inserted, on 1 April 2014, by section 84 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HC 27 list of defined terms *amount*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

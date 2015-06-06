@@ -6,7 +6,7 @@
 
 ### Loss balances carried forward
 
-- **(2)** If the person has a loss balance carried forward under section IA 3(4) to the tax year, the amount is included in their tax loss for the tax year to the extent to which it is not subtracted under section IA 4(1)(a) from their net income for the tax year.
+- **(2)** If the person has a loss balance carried forward under section IA 3(4) to the tax year, the amount is included in their tax loss for the tax year to the extent to which it is not subtracted under section IA 4(1)﻿(a) from their net income for the tax year.
 
 ### Net losses
 
@@ -18,7 +18,7 @@
 
   - **(a)** a member fund that incurs excess expenditure:
 
-    - **(i)** the amount that is included in the tax loss under section DV 5(4)(b) (Investment funds: transfer of expenditure to master funds); and
+    - **(i)** the amount that is included in the tax loss under section DV 5(4)﻿(b) (Investment funds: transfer of expenditure to master funds); and
 
     - **(ii)** the amount that the fund chooses under section DV 7(2) (Carry forward of expenditure) to treat as an amount added to the tax loss under this section:
 
@@ -58,15 +58,15 @@
 
 ## History
 
-- Section IA 2(2): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(1)(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(2): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(1)(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(4)(b): substituted (with effect on 1 April 2008), on 7 December 2009, by section 54(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(4)(c): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(4)(d): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(4)(e): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(4)(f): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(4)(f): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(4)(g): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(2): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(1)﻿(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(2): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(1)﻿(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)﻿(b): substituted (with effect on 1 April 2008), on 7 December 2009, by section 54(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)﻿(c): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)﻿(d): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)﻿(e): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)﻿(f): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)﻿(f): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)﻿(g): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(6) heading: repealed (with effect on 1 April 2008), on 7 December 2009, pursuant to section 54(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(6): repealed (with effect on 1 April 2008), on 7 December 2009, by section 54(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(7): substituted (with effect on 1 April 2008), on 7 December 2009, by section 54(9) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

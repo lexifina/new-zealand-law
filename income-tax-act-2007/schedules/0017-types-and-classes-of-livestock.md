@@ -2,7 +2,7 @@
 
 *Made under ss EC 15, YA 1*
 
-| *Column 1**Types of livestock* | *Column 2**Classes of livestock* |
+| *Column 1* *Types of livestock* | *Column 2* *Classes of livestock* |
 | --- | --- |
 | Beef cattle | *Beef breeds and beef crosses*Rising 1 year heifersRising 2 year heifersMixed-age cowsRising 1 year steers and bullsRising 2 year steers and bullsRising 3 year and older steers and bullsBreeding bulls |
 | Dairy cattle | *Friesian and related breeds, Jersey, and other dairy breeds*Rising 1 year heifersRising 2 year heifersMixed-age cowsRising 1 year steers and bullsRising 2 year steers and bullsRising 3 year and older steers and bullsBreeding bulls |
@@ -14,10 +14,10 @@
 | Pigs | Breeding sows less than 1 year of ageBreeding sows over 1 year of ageBreeding boarsWeaners less than 10 weeks of age (excluding sucklings)Growing pigs 10 to 17 weeks of age (porkers/baconers)Growing pigs over 17 weeks of age (baconers) |
 | Sheep | Ewe hoggetsRam and wether hoggetsTwo-tooth ewesMixed-age ewes (rising 3 year and rising 4 year ewes)Rising 5 year and older ewesMixed-age wethersBreeding rams |
 
-> Schedule 17: amended (with effect on 1 April 2012 and applying for the 2014–15 and later income years and, for the purposes of section EC 8(3), applying for the 2012–13 and later income years), on 17 July 2013, by section 103(1)(a) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+> Schedule 17: amended (with effect on 1 April 2012 and applying for the 2014–15 and later income years and, for the purposes of section EC 8(3), applying for the 2012–13 and later income years), on 17 July 2013, by section 103(1)﻿(a) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-> Schedule 17: amended (with effect on 1 April 2012 and applying for the 2014–15 and later income years and, for the purposes of section EC 8(3), applying for the 2012–13 and later income years), on 17 July 2013, by section 103(1)(b) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+> Schedule 17: amended (with effect on 1 April 2012 and applying for the 2014–15 and later income years and, for the purposes of section EC 8(3), applying for the 2012–13 and later income years), on 17 July 2013, by section 103(1)﻿(b) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-> Schedule 17: amended (with effect on 1 April 2012 and applying for the 2014–15 and later income years and, for the purposes of section EC 8(3), applying for the 2012–13 and later income years), on 17 July 2013, by section 103(1)(c) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+> Schedule 17: amended (with effect on 1 April 2012 and applying for the 2014–15 and later income years and, for the purposes of section EC 8(3), applying for the 2012–13 and later income years), on 17 July 2013, by section 103(1)﻿(c) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-> Schedule 17: amended (with effect on 1 April 2012 and applying for the 2014–15 and later income years and, for the purposes of section EC 8(3), applying for the 2012–13 and later income years), on 17 July 2013, by section 103(1)(d) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+> Schedule 17: amended (with effect on 1 April 2012 and applying for the 2014–15 and later income years and, for the purposes of section EC 8(3), applying for the 2012–13 and later income years), on 17 July 2013, by section 103(1)﻿(d) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

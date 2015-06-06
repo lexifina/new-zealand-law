@@ -4,9 +4,7 @@
 
 - **(1)** For an income year, a life insurer has an amount, for profit participation policies that are existing business, that is calculated using the formula—
 
-| other profit |  | × |  | gate |
-| --- | --- | --- | --- | --- |
-|  |  | (1 + gate). |  |  |
+> other profit × gate ÷ (1 + gate).
 
 ### Definition of items in formula
 
@@ -14,7 +12,7 @@
 
   - **(a)** *other profit* is the amount calculated for the income year under subsection (4):
 
-  - **(b)** *gate* is the proportion of a policyholder's share of profits from the asset base that is used in the formula that calculates a transfer to the benefit of the life insurer's shareholders from the profits of the asset base, as described in paragraph (a)(iii) of the definition of **profit participation policy**.
+  - **(b)** *gate* is the proportion of a policyholder's share of profits from the asset base that is used in the formula that calculates a transfer to the benefit of the life insurer's shareholders from the profits of the asset base, as described in paragraph (a)﻿(iii) of the definition of **profit participation policy**.
 
 ### Formula: negative amounts and positive amounts
 
@@ -25,8 +23,7 @@
 
 - **(4)** For the purposes of the item *other profit* in subsection (2), an amount is calculated, for the income year (the *current year*) for profit participation policies that are existing business, using the following formula:
 
-| (premiums − premiums estimate) − (claims − claims estimate) − (closing policy liabilities − estimated closing policy liabilities). |
-| --- |
+> (premiums − premiums estimate) − (claims − claims estimate) − (closing policy liabilities − estimated closing policy liabilities).
 
 ### Definition of items in formula
 
@@ -78,6 +75,6 @@
 ## History
 
 - Section EY 28: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 28(8) *existing business* paragraph (a): amended (with effect on 1 July 2010), on 2 November 2012, by section 54(1)(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EY 28(8) *existing business* paragraph (b)(ii): amended (with effect on 1 July 2010), on 2 November 2012, by section 54(1)(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 28(8) *existing business* paragraph (a): amended (with effect on 1 July 2010), on 2 November 2012, by section 54(1)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 28(8) *existing business* paragraph (b)﻿(ii): amended (with effect on 1 July 2010), on 2 November 2012, by section 54(1)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EY 28(8) *existing business* paragraph (c): inserted (with effect on 1 July 2010), on 2 November 2012, by section 54(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

@@ -9,9 +9,7 @@
 
 - **(2)** The amount of a fully imputed distribution is calculated using the formula—
 
-| attached imputation credit + attached FDP credit |
-| --- |
-| tax rate. |
+> (attached imputation credit + attached FDP credit) ÷ tax rate.
 
 ### Definition of items in formula
 
@@ -45,9 +43,7 @@
 
 - **(6)** The formula referred to in subsections (4) and (5) is—
 
-| attached credits × amount of dividend |
-| --- |
-| amount paid before credits attached. |
+> attached credits × amount of dividend ÷ amount paid before credits attached.
 
 ### Definition of items in formula
 
@@ -72,9 +68,9 @@
 ## History
 
 - Section HA 15(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 256(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HA 15(3)(c): amended, on 1 April 2008, by section 409(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HA 15(3)(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HA 15(4)(a): amended, on 1 April 2008, by section 409(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HA 15(5)(a): amended, on 1 April 2008, by section 409(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HA 15(3)﻿(c): amended, on 1 April 2008, by section 409(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HA 15(3)﻿(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HA 15(4)﻿(a): amended, on 1 April 2008, by section 409(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HA 15(5)﻿(a): amended, on 1 April 2008, by section 409(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HA 15(9) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 256(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HA 15(9): substituted (with effect on 1 April 2008), on 6 October 2009, by section 256(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

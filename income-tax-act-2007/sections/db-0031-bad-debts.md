@@ -18,7 +18,7 @@
 
 - **(2)** A person who derives assessable income from a financial arrangement to which the financial arrangements rules apply is allowed a deduction for an amount owing under the financial arrangement, but only to the extent to which—
 
-  - **(a)** the amount is a bad debt and a requirement of subsection (1)(a) is met; and
+  - **(a)** the amount is a bad debt and a requirement of subsection (1)﻿(a) is met; and
 
   - **(b)** the amount is attributable to the income; and
 
@@ -28,7 +28,7 @@
 
 - **(3)** A person is allowed a deduction for an amount owing under a financial arrangement to which the financial arrangements rules apply, but only to the extent to which—
 
-  - **(a)** the amount is a bad debt and a requirement of subsection (1)(a) is met; and
+  - **(a)** the amount is a bad debt and a requirement of subsection (1)﻿(a) is met; and
 
   - **(b)** the person carries on a business for the purpose of deriving assessable income that includes dealing in or holding financial arrangements that are the same as, or similar to, the financial arrangement; and
 
@@ -40,7 +40,7 @@
 
 - **(4)** A person is allowed a deduction for an amount owing under a financial arrangement to which the financial arrangements rules apply, but only to the extent to which—
 
-  - **(a)** the amount is a bad debt and the requirement of subsection (1)(a)(i) is met; and
+  - **(a)** the amount is a bad debt and the requirement of subsection (1)﻿(a)﻿(i) is met; and
 
   - **(b)** the financial arrangement is an agreement for the sale and purchase of property or services; and
 
@@ -62,8 +62,7 @@
 
 - **(4D)** If subsection (4C) applies for a debt (the *debt*), then the person is allowed a deduction, at the time that the person performs a base price adjustment for the relevant limited-recourse arrangement, equal to the positive amount calculated using the following formula:
 
-|  | consideration paid to person − consideration paid by person. |  |
-| --- | --- | --- |
+> consideration paid to person − consideration paid by person.
 
 ### Definition of items in formula
 
@@ -119,11 +118,11 @@
 
 ## History
 
-- Section DB 31(1)(a): replaced (with effect on 1 April 2008 and applying for a debt that goes bad in the 2008–09 and later income years), on 27 February 2014, by section 34(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DB 31(2)(a): amended (with effect on 1 April 2008 and applying for a debt that goes bad in the 2008–09 and later income years), on 27 February 2014, by section 34(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DB 31(3)(a): amended (with effect on 1 April 2008 and applying for a debt that goes bad in the 2008–09 and later income years), on 27 February 2014, by section 34(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DB 31(3)(d): amended (with effect on 20 May 2013), on 27 February 2014, by section 34(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DB 31(4)(a): amended (with effect on 1 April 2008 and applying for a debt that goes bad in the 2008–09 and later income years), on 27 February 2014, by section 34(5) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 31(1)﻿(a): replaced (with effect on 1 April 2008 and applying for a debt that goes bad in the 2008–09 and later income years), on 27 February 2014, by section 34(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 31(2)﻿(a): amended (with effect on 1 April 2008 and applying for a debt that goes bad in the 2008–09 and later income years), on 27 February 2014, by section 34(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 31(3)﻿(a): amended (with effect on 1 April 2008 and applying for a debt that goes bad in the 2008–09 and later income years), on 27 February 2014, by section 34(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 31(3)﻿(d): amended (with effect on 20 May 2013), on 27 February 2014, by section 34(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 31(4)﻿(a): amended (with effect on 1 April 2008 and applying for a debt that goes bad in the 2008–09 and later income years), on 27 February 2014, by section 34(5) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 31(4B) heading: inserted (with effect on 20 May 2013), on 27 February 2014, by section 34(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 31(4B): inserted (with effect on 20 May 2013), on 27 February 2014, by section 34(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 31(4C) heading: inserted (with effect on 20 May 2013), on 27 February 2014, by section 34(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

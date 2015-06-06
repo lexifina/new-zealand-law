@@ -38,9 +38,7 @@
 
 - **(5)** When a refund is paid under this section, the amount of tax loss is reduced by an amount calculated using the formula—
 
-| refund |
-| --- |
-| tax rate. |
+> refund ÷ tax rate.
 
 ### Definition of items in formula
 
@@ -48,7 +46,7 @@
 
   - **(a)** **refund** is the amount of the refund paid to group company A under this section:
 
-  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 for the income year that corresponds to the tax year referred to in subsection (2)(c).
+  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 for the income year that corresponds to the tax year referred to in subsection (2)﻿(c).
 
 ### Late payment penalties
 
@@ -58,4 +56,4 @@
 
 ## History
 
-- Section RM 21(2)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RM 21(2)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

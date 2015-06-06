@@ -36,7 +36,7 @@
 
 ### Entry into force
 
-- **(3)** An agreement to which subsection (1)(a) and (b) apply enters into force on the date specified by the Governor-General by Order in Council.
+- **(3)** An agreement to which subsection (1)﻿(a) and (b) apply enters into force on the date specified by the Governor-General by Order in Council.
 
 ### Overriding effect
 
@@ -46,7 +46,7 @@
 
   - **(b)** any other tax imposed by this Act:
 
-  - **(c)** the exchange of information that relates to a tax, as defined in paragraphs (a)(i) to (v) of the definition of **tax** in section 3 of the Tax Administration Act 1994.
+  - **(c)** the exchange of information that relates to a tax, as defined in paragraphs (a)﻿(i) to (v) of the definition of **tax** in section 3 of the Tax Administration Act 1994.
 
 ### Agreement for recovery of tax
 

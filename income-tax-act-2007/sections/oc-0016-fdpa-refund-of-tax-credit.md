@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** An FDPA company has an FDP debit for the amount of a transfer or refund to the company under section LA 6(2)(d) or (e) (Remaining refundable credits:
+- **(1)** An FDPA company has an FDP debit for the amount of a transfer or refund to the company under section LA 6(2)﻿(d) or (e) (Remaining refundable credits:
   PAYE, RWT, and certain other items) to the extent to which the amount transferred or refunded is a tax credit under subpart LF (Tax credits for FDP credits).
 
 ### Table reference

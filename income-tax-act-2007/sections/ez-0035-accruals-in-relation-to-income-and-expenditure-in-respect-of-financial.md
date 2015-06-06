@@ -72,7 +72,7 @@
 
 - **(6)** Where it is not possible to calculate an amount to be deemed to be income or expenditure in respect of a financial arrangement using the yield to maturity method as provided for in subsection (2) or (in a case to which subsection (3) applies) the straight-line method as provided for in subsection (3), the amount that is deemed to be income or expenditure of the person in any income year is an amount calculated by the person—
 
-  - **(a)** using the method, if any, prescribed by the Commissioner for the financial arrangement in a determination made under section 90(1)(c) of the Tax Administration Act 1994:
+  - **(a)** using the method, if any, prescribed by the Commissioner for the financial arrangement in a determination made under section 90(1)﻿(c) of the Tax Administration Act 1994:
 
     provided that the Commissioner must accept an alternative method to the method prescribed in any such determination that has regard to the principles of accrual accounting, and—
 
@@ -98,7 +98,7 @@
 
     - **(ii)** the financial arrangement is a forward or future contract for foreign exchange, or a futures contract; and
 
-  - **(d)** the market, the method, and the source of the information used to determine the market values have been approved by the Commissioner under a determination issued under section 90(1)(e) of the Tax Administration Act 1994; and
+  - **(d)** the market, the method, and the source of the information used to determine the market values have been approved by the Commissioner under a determination issued under section 90(1)﻿(e) of the Tax Administration Act 1994; and
 
   - **(e)** the person and any other person who is a holder (where the person is an issuer) or an issuer (where the person is a holder) of the financial arrangement are not associated persons;—
 
@@ -106,11 +106,11 @@
 
   provided that where income or expenditure in respect of a financial arrangement has been calculated by a person under this subsection, income or expenditure in respect of that financial arrangement must, except as otherwise allowed under subsection (8), continue to be calculated on that basis by that person until the maturity, remittance, sale, or other transfer of the arrangement.
 
-- **(8)** Where a method of calculating income or expenditure in respect of a financial arrangement fails to meet the requirements of paragraph (b) of the proviso to subsection (2) or subparagraph (ii) of the proviso to subsection (6)(a) or (7)(b) by virtue of the fact that the method is not or will not be consistently applied by a person in respect of all such financial arrangements for financial reporting purposes, that method is nevertheless deemed to meet the relevant one of those provisions where the method—
+- **(8)** Where a method of calculating income or expenditure in respect of a financial arrangement fails to meet the requirements of paragraph (b) of the proviso to subsection (2) or subparagraph (ii) of the proviso to subsection (6)﻿(a) or (7)﻿(b) by virtue of the fact that the method is not or will not be consistently applied by a person in respect of all such financial arrangements for financial reporting purposes, that method is nevertheless deemed to meet the relevant one of those provisions where the method—
 
   - **(a)** appropriately reflects the dominant purpose for which the person acquired or issued the financial arrangement (or each such arrangement); and
 
-  - **(b)** has been and will be consistently applied by the person in respect of the particular financial arrangement (or each such financial arrangement) for the purposes of the old financial arrangements rules for every income year during its term (except to the extent that the Commissioner approves or may approve a change in method under the circumstances or conditions specified in a determination under section 90(1)(f) of the Tax Administration Act 1994); and
+  - **(b)** has been and will be consistently applied by the person in respect of the particular financial arrangement (or each such financial arrangement) for the purposes of the old financial arrangements rules for every income year during its term (except to the extent that the Commissioner approves or may approve a change in method under the circumstances or conditions specified in a determination under section 90(1)﻿(f) of the Tax Administration Act 1994); and
 
   - **(c)** is not adopted for purposes that include the purpose of tax avoidance; and
 
@@ -140,4 +140,4 @@
 
 ## History
 
-- Section EZ 35(9)(c)(i): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EZ 35(9)﻿(c)﻿(i): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

@@ -2,7 +2,7 @@
 
 ### What this section does
 
-- **(1)** This section determines the relative debt-asset ratio of a CFC for the purposes of section EX 20D(2)(b) by determining an amount (the *group debt-asset ratio*) for the CFC's group and comparing that amount with the debt-asset ratio of the CFC determined under section EX 20D(4).
+- **(1)** This section determines the relative debt-asset ratio of a CFC for the purposes of section EX 20D(2)﻿(b) by determining an amount (the *group debt-asset ratio*) for the CFC's group and comparing that amount with the debt-asset ratio of the CFC determined under section EX 20D(4).
 
 ### Members of CFC's group and calculations for group
 
@@ -14,9 +14,9 @@
 
     - **(ii)** if the interest holder is a company, the members of the worldwide group that the interest holder would have under sections FE 31B, FE 31C, and FE 32 (which relate to the determination of groups) if the interest holder were an excess debt outbound company:
 
-    - **(iii)** if the interest holder is a trustee, the members of the trustee's worldwide group under section FE 3(1)(b) (Interest apportionment for individuals):
+    - **(iii)** if the interest holder is a trustee, the members of the trustee's worldwide group under section FE 3(1)﻿(b) (Interest apportionment for individuals):
 
-    - **(iv)** if the interest holder is a natural person, the person's worldwide group referred to in section FE 5(1C)(a) to (c) (Thresholds for application of interest apportionment rules):
+    - **(iv)** if the interest holder is a natural person, the person's worldwide group referred to in section FE 5(1C)﻿(a) to (c) (Thresholds for application of interest apportionment rules):
 
   - **(b)** the debts and assets of the CFC's group are determined under sections FE 8 to FE 11 and FE 18 (Measurement of debts and assets of worldwide group) as if the interest holder, if a company, were an excess debt outbound company.
 
@@ -24,9 +24,7 @@
 
 - **(3)** The formula for the CFC's group debt-asset ratio is—
 
-| total group debts |
-| --- |
-| total group assets. |
+> total group debts ÷ total group assets.
 
 ### Definition of items in formula
 
@@ -54,9 +52,7 @@
 
 - **(7)** The formula for the CFC's relative debt-asset ratio is—
 
-| CFC's debt-asset ratio |
-| --- |
-| group debt-asset ratio. |
+> CFC’s debt-asset ratio ÷ group debt-asset ratio.
 
 ### Definition of items in formula
 
@@ -71,6 +67,6 @@
 ## History
 
 - Section EX 20E: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 20E(5)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 22(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20E(5)(c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 22(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20E(5)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 22(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20E(5)﻿(c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 22(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20E list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 22(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

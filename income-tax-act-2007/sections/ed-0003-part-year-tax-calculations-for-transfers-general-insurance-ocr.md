@@ -34,5 +34,5 @@
 - Section ED 3(1): replaced, on 1 April 2014, by section 47(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section ED 3(1B) heading: inserted, on 1 April 2014, by section 47(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section ED 3(1B): inserted, on 1 April 2014, by section 47(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section ED 3(2): amended, on 1 April 2014, by section 47(3)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section ED 3(2): amended, on 1 April 2014, by section 47(3)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section ED 3(2): amended, on 1 April 2014, by section 47(3)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section ED 3(2): amended, on 1 April 2014, by section 47(3)﻿(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

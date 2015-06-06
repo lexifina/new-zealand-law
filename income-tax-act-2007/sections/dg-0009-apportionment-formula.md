@@ -8,9 +8,7 @@
 
 - **(2)** The apportionment formula is—
 
-| expenditure × |  | income-earning days |
-| --- | --- | --- |
-|  | (income-earning days + counted days). |  |
+> expenditure × income-earning days ÷ (income-earning days + counted days).
 
 ### Definition of items in formula
 
@@ -36,8 +34,8 @@
 
 ### Other units of measurement
 
-- **(4)** A unit of measurement of time other than days, whether relating to hours, or nights, or anything else, is to be used in the formula and in subsection (3)(b) and (c), if it achieves a more appropriate apportionment.
-  For this purpose, the same unit must be used in relation to both items in subsection (3)(b) and (c).
+- **(4)** A unit of measurement of time other than days, whether relating to hours, or nights, or anything else, is to be used in the formula and in subsection (3)﻿(b) and (c), if it achieves a more appropriate apportionment.
+  For this purpose, the same unit must be used in relation to both items in subsection (3)﻿(b) and (c).
 
 > Example
 >
@@ -50,6 +48,6 @@
 
 ## History
 
-- Section DG 9: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section DG 9(3)(a): replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 30 June 2014, by section 54(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section DG 9(3)(b): amended (with effect on 1 April 2013 and applying for 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 30 June 2014, by section 54(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 9: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 9(3)﻿(a): replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 30 June 2014, by section 54(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 9(3)﻿(b): amended (with effect on 1 April 2013 and applying for 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 30 June 2014, by section 54(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

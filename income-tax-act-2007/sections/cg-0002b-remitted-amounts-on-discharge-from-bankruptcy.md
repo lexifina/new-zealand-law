@@ -16,8 +16,7 @@
 
     - **(ii)** the amount calculated using the following formula, if the Commissioner has claimed a provable debt referred to in section 231(1) of the Insolvency Act 2006 in relation to the person:
 
-| loss balance − debt adjustment. |
-| --- |
+> loss balance − debt adjustment.
 
 ### Definition of items in formula
 

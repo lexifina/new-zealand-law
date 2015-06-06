@@ -41,5 +41,5 @@
 ## History
 
 - Section LJ 7: substituted (with effect on 1 April 2008), on 6 October 2009, by section 339(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LJ 7(3)(b): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 117(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section LJ 7(3)﻿(b): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 117(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section LJ 7(4): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 102(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

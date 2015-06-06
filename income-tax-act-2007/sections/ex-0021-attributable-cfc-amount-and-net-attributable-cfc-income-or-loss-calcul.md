@@ -50,7 +50,7 @@
 
 - **(7)** Despite subsections (4) to (6), New Zealand currency calculations must be used to calculate that part of the attributable CFC amount and net attributable CFC income or loss arising from financial arrangements if—
 
-  - **(a)** the total value of financial arrangements to which the CFC is a party is more than $1,000,000 at any time during the relevant accounting period, applying section EW 17(2)(b) (Straight-line method) to measure the values; or
+  - **(a)** the total value of financial arrangements to which the CFC is a party is more than $1,000,000 at any time during the relevant accounting period, applying section EW 17(2)﻿(b) (Straight-line method) to measure the values; or
 
   - **(b)** the CFC’s total net foreign exchange loss attributable to financial arrangements, calculated under subsections (4) to (6) for the accounting period, is more than $100,000.
 
@@ -60,7 +60,7 @@
 
   - **(a)** it is a variable principal debt instrument; and
 
-  - **(b)** all the rights and obligations of all the parties to the financial arrangement are expressed in the currency chosen under subsection (4)(b); and
+  - **(b)** all the rights and obligations of all the parties to the financial arrangement are expressed in the currency chosen under subsection (4)﻿(b); and
 
   - **(c)** no other party to the financial arrangement is associated with the CFC; and
 
@@ -86,7 +86,7 @@
 
   - **(b)** the absolute value calculated using the formula—
 
-> consideration paid to the CFC + expenditure − consideration paid by the CFC − income.
+> consideration paid to the CFC + expenditure− consideration paid by the CFC − income.
 
 ### Definition of items in formula
 
@@ -273,33 +273,33 @@
 - Section EX 21(2): substituted (with effect on 30 June 2009), on 6 October 2009, by section 161(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(5): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(7): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21(13)(db): inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21(13)(dc): inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21(13)(f): amended (with effect on 1 April 2011), on 17 July 2013, by section 51(a) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section EX 21(13)(f): amended (with effect on 1 April 2011), on 17 July 2013, by section 51(b) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EX 21(13)﻿(db): inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(13)﻿(dc): inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(13)﻿(f): amended (with effect on 1 April 2011), on 17 July 2013, by section 51(a) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EX 21(13)﻿(f): amended (with effect on 1 April 2011), on 17 July 2013, by section 51(b) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 21(15): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 161(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(15): amended (with effect on 1 April 2008), on 6 October 2009, by section 161(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(16) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 161(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(16): substituted (with effect on 30 June 2009), on 6 October 2009, by section 161(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(17) heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 161(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(17): repealed (with effect on 30 June 2009), on 6 October 2009, by section 161(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21(24)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 161(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21(26): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(11)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21(26): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(11)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(24)﻿(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 161(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(26): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(11)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(26): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(11)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(26): amended (with effect on 1 April 2008), on 7 December 2009, by section 26(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21(28): amended, on 1 April 2014, by section 52 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EX 21(31): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 23(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 21(32)(b): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(12) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21(33)(b): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(13) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(32)﻿(b): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(12) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21(33)﻿(b): amended (with effect on 30 June 2009), on 6 October 2009, by section 161(13) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(35) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 161(14) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(35): repealed (with effect on 30 June 2009), on 6 October 2009, by section 161(14) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21 list of defined terms *1973 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21 list of defined terms *1990 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21 list of defined terms *annual gross income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21 list of defined terms *attributable CFC amount*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms *annual gross income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms *attributable CFC amount*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 23(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 21 list of defined terms *branch equivalent income*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 161(16)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21 list of defined terms *net attributable CFC income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21 list of defined terms *net attributable CFC loss*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21 list of defined terms *non-attributing active CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms *branch equivalent income*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 161(16)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms *net attributable CFC income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms *net attributable CFC loss*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms *non-attributing active CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 161(16)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

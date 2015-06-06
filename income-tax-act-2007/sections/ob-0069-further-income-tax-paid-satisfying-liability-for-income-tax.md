@@ -29,9 +29,7 @@
 
 - **(7)** For the purposes of subsection (5), the amount of the tax loss for the payment of further income tax is calculated using the formula—
 
-| further income tax paid |
-| --- |
-| tax rate. |
+> further income tax paid ÷ tax rate.
 
 ### Definition of items in formula
 
@@ -53,4 +51,4 @@
 
 ## History
 
-- Section OB 69(8)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 69(8)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

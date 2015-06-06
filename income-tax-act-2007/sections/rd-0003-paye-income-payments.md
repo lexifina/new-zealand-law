@@ -48,8 +48,8 @@
 
 ## History
 
-- Section RD 3(1)(b)(ii): amended, on 1 July 2008, by section 539 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RD 3(1)(b)(iii): substituted (with effect on 1 July 2008), on 6 October 2009, by section 503(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 3(1)(b)(iii): added, on 1 July 2008, by section 539 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RD 3(1)﻿(b)﻿(ii): amended, on 1 July 2008, by section 539 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RD 3(1)﻿(b)﻿(iii): substituted (with effect on 1 July 2008), on 6 October 2009, by section 503(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 3(1)﻿(b)﻿(iii): added, on 1 July 2008, by section 539 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RD 3(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 503(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 3(4): substituted (with effect on 1 April 2008), on 6 October 2009, by section 503(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

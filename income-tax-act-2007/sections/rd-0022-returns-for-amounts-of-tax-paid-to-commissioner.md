@@ -26,7 +26,7 @@
 
   - **(a)** not be a new employer; and
 
-  - **(b)** have gross amounts of tax of less than $500,000 withheld under section RA 5(1)(a) and (c) (Tax obligations for employment-related taxes) for both—
+  - **(b)** have gross amounts of tax of less than $500,000 withheld under section RA 5(1)﻿(a) and (c) (Tax obligations for employment-related taxes) for both—
 
     - **(i)** PAYE income payments:
 
@@ -83,7 +83,7 @@
 - Section RD 22(3): amended, on 1 April 2009, by section 15(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RD 22(3B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 514(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22(3B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 514(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 22(3B)(b): amended (with effect on 1 April 2009), on 6 October 2009, by section 514(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 22(3B)﻿(b): amended (with effect on 1 April 2009), on 6 October 2009, by section 514(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22(4): substituted (with effect on 1 April 2008), on 6 October 2009, by section 514(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22(4): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 127(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 22(4): amended (with effect on 1 April 2009), on 6 October 2009, by section 514(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

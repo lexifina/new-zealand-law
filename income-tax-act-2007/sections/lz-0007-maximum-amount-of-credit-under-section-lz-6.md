@@ -8,9 +8,7 @@
 
 - **(2)** When 2 or more persons have provided the loan secured by a home vendor mortgage, for each person who has provided the loan, the maximum amount of tax credit under section LZ 6 in a tax year is calculated using the formula—
 
-| loan provided |  | × |  | 500. |
-| --- | --- | --- | --- | --- |
-| loan secured |  |  |  |  |
+> (loan provided ÷ loan secured) × $500.
 
 ### Definition of items in formula
 

@@ -22,9 +22,7 @@
 
 - **(3)** The person's family scheme income for the income year includes the amount calculated using the formula—
 
-| trustee income + companies income |
-| --- |
-| settlor number. |
+> (trustee income + companies income) ÷ settlor number.
 
 ### Definition of items in formula in subsection (3)
 
@@ -38,10 +36,9 @@
 
 ### Second formula: companies income
 
-- **(5)** For the purposes of the item *companies income* in subsection (4)(b), an amount to be totalled is, for each relevant company, calculated using the formula—
+- **(5)** For the purposes of the item *companies income* in subsection (4)﻿(b), an amount to be totalled is, for each relevant company, calculated using the formula—
 
-| trustee's interest × (income − dividends). |
-| --- |
+> trustee’s interest × (income − dividends).
 
 ### Definition of items in formula in subsection (5)
 

@@ -24,8 +24,8 @@
 
 ## History
 
-- Section RD 52(3)(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 65(2)(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 52(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 65(1)(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 52(3)(b): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 65(2)(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 52(3)(b): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 65(1)(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 52(3)(b): amended, on 1 April 2009, by section 30(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 52(3)﻿(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 65(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 52(3)﻿(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 65(1)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 52(3)﻿(b): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 65(2)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 52(3)﻿(b): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 65(1)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 52(3)﻿(b): amended, on 1 April 2009, by section 30(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).

@@ -67,7 +67,7 @@ In this Act,—
 ## History
 
 - Section EE 67 *legal life* paragraph (a): amended, on 1 April 2015, by section 68(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EE 67 *legal life* paragraph (c)(ii): amended, on 1 April 2015, by section 68(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EE 67 *legal life* paragraph (c)﻿(ii): amended, on 1 April 2015, by section 68(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EE 67 *legal life* paragraph (d): inserted, on 1 April 2015, by section 68(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EE 67 *special excluded depreciable property*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 83(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 67 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

@@ -47,8 +47,8 @@
 ## History
 
 - Section CW 55BB: inserted, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 4(1) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
-- Section CW 55BB(1)(b)(ia): inserted, on 13 June 2013, by section 46 of the Education Amendment Act 2013 (2013 No 34).
-- Section CW 55BB(2)(a)(i): replaced (with effect on 29 May 2012 and applying for the 2012–13 and later tax years), on 17 July 2013, by section 17(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CW 55BB(1)﻿(b)﻿(ia): inserted, on 13 June 2013, by section 46 of the Education Amendment Act 2013 (2013 No 34).
+- Section CW 55BB(2)﻿(a)﻿(i): replaced (with effect on 29 May 2012 and applying for the 2012–13 and later tax years), on 17 July 2013, by section 17(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CW 55BB list of defined terms *employer*: inserted (with effect on 29 May 2012), on 17 July 2013, by section 17(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CW 55BB list of defined terms *PAYE rules*: inserted (with effect on 29 May 2012), on 17 July 2013, by section 17(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CW 55BB list of defined terms *tax*: inserted (with effect on 29 May 2012), on 17 July 2013, by section 17(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

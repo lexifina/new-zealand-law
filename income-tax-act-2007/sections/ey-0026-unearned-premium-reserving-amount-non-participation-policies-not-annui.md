@@ -27,4 +27,4 @@
 ## History
 
 - Section EY 26: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 26(2)(a)(ii): amended (with effect on 1 July 2010), on 7 September 2010, by section 48(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 26(2)﻿(a)﻿(ii): amended (with effect on 1 July 2010), on 7 September 2010, by section 48(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

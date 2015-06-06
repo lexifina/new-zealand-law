@@ -12,8 +12,8 @@ In determining whether an employer or a person has met their obligation to pay a
 
 ## History
 
-- Section RD 71: amended (with effect on 1 April 2008), on 2 November 2012, by section 145(1)(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section RD 71(a): amended (with effect on 1 April 2008), on 2 November 2012, by section 145(1)(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RD 71: amended (with effect on 1 April 2008), on 2 November 2012, by section 145(1)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RD 71(a): amended (with effect on 1 April 2008), on 2 November 2012, by section 145(1)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RD 71(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 524(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 71(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 524(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 71 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 524(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

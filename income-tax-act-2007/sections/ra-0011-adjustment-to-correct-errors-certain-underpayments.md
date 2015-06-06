@@ -22,7 +22,7 @@
 
 ### Requirements when withholding from later payment
 
-- **(3)** For the purposes of subsection (2)(a),—
+- **(3)** For the purposes of subsection (2)﻿(a),—
 
   - **(a)** the later payment must be a payment of interest, a dividend treated as interest, or a payment of non-resident passive income, as applicable; and
 

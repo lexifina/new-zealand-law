@@ -18,9 +18,7 @@
 
 - **(3)** The expenditure that the lessee incurs is allocated to income years using the formula—
 
-| part of term |  | × |  | total of payments. |
-| --- | --- | --- | --- | --- |
-| term of the lease |  |  |  |  |
+> (part of term ÷ term of the lease) × total of payments.
 
 ### Definition of items in formula
 

@@ -22,15 +22,15 @@
 
     - **(ii)** within 12 months of the date on which the settlor referred to in section HC 30(1) becomes resident in New Zealand; and
 
-  - **(b)** the requirements of subsection (1)(a) are met for trustee income derived after the election date.
+  - **(b)** the requirements of subsection (1)﻿(a) are met for trustee income derived after the election date.
 
 ### Life of trust
 
-- **(3)** The life of the trust referred to in subsection (1)(a) includes every income year from the start of the income year in which a settlement was first made on the trust up to the time of the distribution.
+- **(3)** The life of the trust referred to in subsection (1)﻿(a) includes every income year from the start of the income year in which a settlement was first made on the trust up to the time of the distribution.
 
 ### Complying trusts: meeting requirements
 
-- **(4)** For the purposes of subsection (1)(a),—
+- **(4)** For the purposes of subsection (1)﻿(a),—
 
   - **(a)** section HC 29(6) does not apply in determining whether the requirements are met:
 

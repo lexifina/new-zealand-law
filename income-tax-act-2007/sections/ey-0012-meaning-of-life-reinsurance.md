@@ -60,7 +60,7 @@
 
 - **(5)** In this Act,—
 
-  **life financial reinsurance** is a contract that may be life reinsurance under subsection (1)(a), but is not included under subsection (1)(b)
+  **life financial reinsurance** is a contract that may be life reinsurance under subsection (1)﻿(a), but is not included under subsection (1)﻿(b)
 
   **financial risk**—
 

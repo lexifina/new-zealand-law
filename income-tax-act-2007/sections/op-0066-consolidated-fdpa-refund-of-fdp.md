@@ -17,7 +17,7 @@
 
 - **(3)** The FDP debit in subsection (1) is referred to in table O22:
   FDP debits of consolidated FDP groups, row 4 (refund of FDP).
-  The FDP debit in subsection (2)(a) is referred to in table O22:
+  The FDP debit in subsection (2)﻿(a) is referred to in table O22:
   FDP debits of consolidated FDP groups, row 11 (debit for loss of shareholder continuity).
 
 ### Debit date

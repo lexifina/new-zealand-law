@@ -4,9 +4,7 @@
 
 - **(1)** For the purposes of the comparison of amounts required by section EE 14(1), the amount dealt with in this section is calculated using the formula—
 
-| annual rate |  | × |  | value or cost |  | × |  | months |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 12. |  |  |  |  |  |
+> annual rate × value or cost × months ÷ 12.
 
 ### Definition of items in formula
 

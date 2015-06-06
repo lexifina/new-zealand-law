@@ -16,7 +16,7 @@
 
   - **(b)** subpart IC (Grouping tax losses) and section GB 4 (Arrangements for grouping tax losses: companies) apply as if an amount of attributed CFC net loss or FIF net loss were a tax loss component; and
 
-  - **(c)** subsection (3) overrides sections IC 5(1)(d) and IC 8 (which impose limits on the amount of transferred tax loss):
+  - **(c)** subsection (3) overrides sections IC 5(1)﻿(d) and IC 8 (which impose limits on the amount of transferred tax loss):
 
   - **(d)** section IA 3(2) (Using tax losses in tax year) and subpart IP (Meeting requirements for part-years) do not apply.
 
@@ -44,8 +44,8 @@
 - Section IQ 4(2) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), pursuant to section 97(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 4(2): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 97(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 4(3): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 97(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section IQ 4(3)(b): amended (with effect on 1 July 2011), on 29 August 2011 (applying for income years beginning on or after 1 July 2011), by section 97(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section IQ 4(3)(b)(iii): amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 97(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 4(3)﻿(b): amended (with effect on 1 July 2011), on 29 August 2011 (applying for income years beginning on or after 1 July 2011), by section 97(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 4(3)﻿(b)﻿(iii): amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 97(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 4 list of defined terms *available tax loss*: inserted (with effect on 30 June 2009), on 29 August 2011, by section 97(7) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 4 list of defined terms *FIF net loss*: inserted (with effect on 1 April 2008), on 29 August 2011, by section 97(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 4 list of defined terms *tax loss*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -42,7 +42,7 @@
 
     - **(xiv)** the annuity or pension exemption in section EX 43 (Non-resident’s pension or annuity exception):
 
-    - **(xv)** an exemption given by sections EX 50, EX 18A(2)(b)(i), and EX 21B (which relate to the attributable FIF income method and FIFs corresponding to non-attributing active CFCs); and
+    - **(xv)** an exemption given by sections EX 50, EX 18A(2)﻿(b)﻿(i), and EX 21B (which relate to the attributable FIF income method and FIFs corresponding to non-attributing active CFCs); and
 
   - **(d)** if the person is a natural person and not acting as a trustee,—
 
@@ -66,7 +66,7 @@
 
 ### Treatment of transaction under section EX 63, EX 65, or EX 67
 
-- **(1B)** If a person is treated under section EX 63(5), EX 65 or EX 67 (which relate to changes in method or application of FIF rules) as disposing of or acquiring rights in an income year, the disposal or acquisition is ignored for the purposes of subsection (1)(d) and (e).
+- **(1B)** If a person is treated under section EX 63(5), EX 65 or EX 67 (which relate to changes in method or application of FIF rules) as disposing of or acquiring rights in an income year, the disposal or acquisition is ignored for the purposes of subsection (1)﻿(d) and (e).
 
 ### Look-through calculation methods
 
@@ -74,7 +74,7 @@
 
   - **(a)** FIF loss arises in the income year only if the relevant accounting period of the FIF ends during the year; and
 
-  - **(b)** the tests in subsection (1)(a), (b), (c), and (f) are applied on the basis that references in subsection (1)(a), (b), (c), and (f) to any time in the income year are read as references to any time in the relevant accounting period.
+  - **(b)** the tests in subsection (1)﻿(a), (b), (c), and (f) are applied on the basis that references in subsection (1)﻿(a), (b), (c), and (f) to any time in the income year are read as references to any time in the relevant accounting period.
 
 ### FIF loss from CFC with FIF interest
 
@@ -82,7 +82,7 @@
 
 ### Requirements for trustees
 
-- **(4)** Subsection (1)(e) applies to the trustee of a trust for an income year if—
+- **(4)** Subsection (1)﻿(e) applies to the trustee of a trust for an income year if—
 
   - **(a)** the trust is of the estate of a deceased person and the income year begins on or before the day that is 5 years after the person’s death:
 
@@ -104,21 +104,21 @@
 
 ## History
 
-- Section DN 6(1)(c)(iii): repealed, on 1 April 2014, by section 36 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DN 6(1)(c)(v): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section DN 6(1)(c)(xiii): repealed, on 1 April 2014, by section 36 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DN 6(1)(c)(xiv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section DN 6(1)(c)(xv): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section DN 6(1)(d): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section DN 6(1)(e): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6(1)﻿(c)﻿(iii): repealed, on 1 April 2014, by section 36 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DN 6(1)﻿(c)﻿(v): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6(1)﻿(c)﻿(xiii): repealed, on 1 April 2014, by section 36 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DN 6(1)﻿(c)﻿(xiv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6(1)﻿(c)﻿(xv): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6(1)﻿(d): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6(1)﻿(e): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6(1B) heading: inserted, on 1 April 2008, by section 344(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DN 6(1B): inserted, on 1 April 2008, by section 344(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DN 6(2): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 91(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DN 6(3): substituted (with effect on 30 June 2009), on 6 October 2009, by section 91(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DN 6 list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 15(5)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section DN 6 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 15(5)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section DN 6 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 15(5)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section DN 6 list of defined terms *FIF income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 15(5)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section DN 6 list of defined terms *loss*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 15(5)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6 list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 15(5)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 15(5)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 15(5)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6 list of defined terms *FIF income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 15(5)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6 list of defined terms *loss*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 15(5)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 91(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

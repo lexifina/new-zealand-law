@@ -12,9 +12,7 @@
 
 - **(3)** In the application, under subsection (2), of section HM 36 to a foreign investment PIE, the item deductions in the formula in section HM 35(2) for the investor class consisting of the PIE is treated as being the amount calculated using the formula—
 
-| other than notified interests |  | × unadjusted item. |
-| --- | --- | --- |
-| total interests |  |  |
+> (other than notified interests ÷ total interests) × unadjusted item.
 
 ### Definition of items in formula
 

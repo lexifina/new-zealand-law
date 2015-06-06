@@ -22,11 +22,9 @@
 
 ### Formula for debt-asset ratio of CFC
 
-- **(4)** The formula for the CFC's debt-asset ratio referred to in subsection (2)(a) is—
+- **(4)** The formula for the CFC's debt-asset ratio referred to in subsection (2)﻿(a) is—
 
-| total CFC's debts − group funding |
-| --- |
-| total CFC's assets − group funding. |
+> (total CFC’s debts − group funding) ÷ (total CFC’s assets − group funding).
 
 ### Definition of items in formula
 
@@ -74,9 +72,7 @@
 
 - **(10)** The formula for the CFC's cost fraction is—
 
-| attributable foreign company assets |
-| --- |
-| total foreign company assets. |
+> attributable foreign company assets ÷ total foreign company assets.
 
 ### Definition of items in formula
 
@@ -101,9 +97,9 @@
 - Section EX 20D: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20D heading: amended (with effect on 30 June 2009), on 2 November 2012, by section 43(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20D(1): amended (with effect on 30 June 2009), on 2 November 2012, by section 43(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 20D(6)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20D(6)(c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20D(7)(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 88(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20D(6)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20D(6)﻿(c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20D(7)﻿(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 88(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20D(9) heading: amended (with effect on 30 June 2009), on 2 November 2012, by section 43(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20D(9): amended (with effect on 30 June 2009), on 2 November 2012, by section 43(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20D(10) heading: amended (with effect on 30 June 2009), on 2 November 2012, by section 43(5) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

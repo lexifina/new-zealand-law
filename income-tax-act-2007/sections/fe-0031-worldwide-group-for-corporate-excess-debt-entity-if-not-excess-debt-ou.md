@@ -56,7 +56,7 @@
 
   - **(b)** any non-resident who is required to be included with the ultimate non-resident parent in consolidated group accounts under, as the non-resident parent chooses,—
 
-    - **(i)** the standard referred to in subsection (2)(b)(i), if applicable; or
+    - **(i)** the standard referred to in subsection (2)﻿(b)﻿(i), if applicable; or
 
     - **(ii)** generally accepted accounting practice.
 
@@ -70,6 +70,6 @@
 
 - Section FE 31 heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 224(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 31(1): amended (with effect on 30 June 2009), on 6 October 2009, by section 224(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 31(1)(a): substituted (with effect on 30 June 2009), on 6 October 2009, by section 224(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 31(1)﻿(a): substituted (with effect on 30 June 2009), on 6 October 2009, by section 224(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 31 list of defined terms *excess debt outbound company*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 224(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 31 list of defined terms *ownership interest*: inserted, on 1 April 2015, by section 116(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

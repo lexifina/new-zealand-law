@@ -18,5 +18,5 @@ An employer must—
 
 ## History
 
-- Section RD 8(a)(iii): added, on 6 January 2010, by section 546 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 8(a)(iv): added, on 6 January 2010, by section 546 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 8(a)﻿(iii): added, on 6 January 2010, by section 546 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 8(a)﻿(iv): added, on 6 January 2010, by section 546 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

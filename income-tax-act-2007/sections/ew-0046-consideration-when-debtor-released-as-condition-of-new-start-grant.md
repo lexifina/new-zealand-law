@@ -58,7 +58,7 @@
 
 ### Loss incurred by associated person from business or land
 
-- **(4)** The loss referred to in subsection (3)(d)—
+- **(4)** The loss referred to in subsection (3)﻿(d)—
 
   - **(a)** is incurred by a person who—
 
@@ -70,7 +70,7 @@
 
   - **(b)** is incurred in relation to—
 
-    - **(i)** the business referred to in paragraph (a)(i):
+    - **(i)** the business referred to in paragraph (a)﻿(i):
 
     - **(ii)** land that is used in the business; and
 
@@ -84,12 +84,12 @@
 
 ### Notice to associated person
 
-- **(5)** The Commissioner must give the associated person notice of a determination under subsection (4)(d).
+- **(5)** The Commissioner must give the associated person notice of a determination under subsection (4)﻿(d).
 
 *Defined in this Act: associated person, business, Commissioner, deduction, diminished value, emergency event, income, income year, loss balance, notice, pay, tax loss*
 
 ## History
 
 - Section EW 46(1): substituted, on 6 October 2009, by section 148(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 46 list of defined terms *emergency event*: inserted, on 6 October 2009, by section 148(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 46 list of defined terms *qualifying event*: repealed, on 6 October 2009, by section 148(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 46 list of defined terms *emergency event*: inserted, on 6 October 2009, by section 148(2)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 46 list of defined terms *qualifying event*: repealed, on 6 October 2009, by section 148(2)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -2,7 +2,7 @@
 
 ### Requirements
 
-- **(1)** A person referred to in section RE 3(1)(a) meets the requirements of this section for an obligation to withhold an amount of tax if they meet at least 1 requirement of each of subsections (2) and (3) in relation to a payment of resident passive income.
+- **(1)** A person referred to in section RE 3(1)﻿(a) meets the requirements of this section for an obligation to withhold an amount of tax if they meet at least 1 requirement of each of subsections (2) and (3) in relation to a payment of resident passive income.
 
 ### Requirement for person
 
@@ -67,7 +67,7 @@
 ## History
 
 - Section RE 4(1): amended (with effect on 1 April 2008), on 27 February 2014, by section 125(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section RE 4(4)(a): replaced (with effect on 1 April 2008), on 27 February 2014, by section 125(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section RE 4(4)(b): replaced (with effect on 1 April 2008), on 27 February 2014, by section 125(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section RE 4(4)﻿(a): replaced (with effect on 1 April 2008), on 27 February 2014, by section 125(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section RE 4(4)﻿(b): replaced (with effect on 1 April 2008), on 27 February 2014, by section 125(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section RE 4(6): amended (with effect on 30 June 2009), on 6 October 2009, by section 527(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RE 4 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 527(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

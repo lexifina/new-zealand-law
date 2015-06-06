@@ -37,9 +37,9 @@
 
 ## History
 
-- Section OA 7(2)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 84(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OA 7(2)(d): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by section 84(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OA 7(2)(f): repealed, on 1 July 2010, by section 375(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 7(2)﻿(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 84(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 7(2)﻿(d): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by section 84(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 7(2)﻿(f): repealed, on 1 July 2010, by section 375(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 7 list of defined terms *BETA company*: repealed, on 1 July 2012, by section 84(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 7 list of defined terms *consolidated BETA account*: repealed, on 1 July 2012, by section 84(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 7 list of defined terms *CTR account*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 84(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

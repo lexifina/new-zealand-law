@@ -8,9 +8,7 @@
 
 - **(2)** For an instalment date other than the date of the final instalment, the person must pay an amount calculated using the formula—
 
-| tax estimate × instalments payable |  | − |  | tax previously payable. |
-| --- | --- | --- | --- | --- |
-| transitional months |  |  |  |  |
+> (tax estimate × instalments payable÷ transitional months) − tax previously payable.
 
 ### Definition of items in formula
 

@@ -28,7 +28,7 @@
 
 ### Payment to Commissioner
 
-- **(4)** If the restricted refund amount is greater than the amount referred to in subsection (3)(a)(ii), the ICA company must pay to the Commissioner an amount equal to the excess and the Commissioner must hold the amount with the balance of the restricted refund amount as if the excess were a refund to which the company were entitled under section RM 2 (Refunds for overpaid tax).
+- **(4)** If the restricted refund amount is greater than the amount referred to in subsection (3)﻿(a)﻿(ii), the ICA company must pay to the Commissioner an amount equal to the excess and the Commissioner must hold the amount with the balance of the restricted refund amount as if the excess were a refund to which the company were entitled under section RM 2 (Refunds for overpaid tax).
 
 ### Use of restricted refund amount
 
@@ -54,9 +54,9 @@
 
 - **(7)** The restricted refund amount for the ICA company and a group is reduced by the amount of—
 
-  - **(a)** a refund permitted under subsection (5)(a) relating to the restricted refund amount:
+  - **(a)** a refund permitted under subsection (5)﻿(a) relating to the restricted refund amount:
 
-  - **(b)** a satisfaction of a tax liability permitted by subsection (5)(b) relating to the restricted refund amount:
+  - **(b)** a satisfaction of a tax liability permitted by subsection (5)﻿(b) relating to the restricted refund amount:
 
   - **(c)** a payment of imputation additional tax under subsection (8) relating to the restricted refund amount:
 
@@ -75,5 +75,5 @@
 ## History
 
 - Section OB 72B: inserted (with effect on 1 March 2010), on 7 September 2010, by section 102 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section OB 72B(3)(a)(ii): amended (with effect on 1 April 2013), on 17 July 2013, by section 82(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section OB 72B(3)﻿(a)﻿(ii): amended (with effect on 1 April 2013), on 17 July 2013, by section 82(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section OB 72B(6): amended (with effect on 1 April 2013), on 17 July 2013, by section 82(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

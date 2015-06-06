@@ -24,12 +24,12 @@
 
 - **(3)** The table references are as follows:
 
-  - **(a)** the FDP debit in subsection (2)(a) is referred to in table O4:
+  - **(a)** the FDP debit in subsection (2)﻿(a) is referred to in table O4:
     FDP debits, row 7 (transfer to imputation credit account):
 
-  - **(b)** the imputation credit in subsection (2)(b)(i) is referred to in table O1: imputation credits, row 10 (transfer from FDP account):
+  - **(b)** the imputation credit in subsection (2)﻿(b)﻿(i) is referred to in table O1: imputation credits, row 10 (transfer from FDP account):
 
-  - **(c)** the imputation credit in subsection (2)(b)(ii) is referred to in table O19: imputation credits of consolidated imputation groups, row 13 (transfer from group company’s FDP account).
+  - **(c)** the imputation credit in subsection (2)﻿(b)﻿(ii) is referred to in table O19: imputation credits of consolidated imputation groups, row 13 (transfer from group company’s FDP account).
 
 ### Method of election
 

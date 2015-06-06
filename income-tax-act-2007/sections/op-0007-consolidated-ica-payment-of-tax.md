@@ -41,8 +41,8 @@
 
 ## History
 
-- Section OP 7(3)(d): substituted, on 1 July 2010, by section 447(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 7(3)(fb): substituted (with effect on 1 April 2008), on 6 October 2009, by section 447(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 7 list of defined terms *policyholder base income tax liability*: repealed, on 1 July 2010, by section 447(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 7 list of defined terms *schedular income tax liability*: inserted, on 1 July 2010, by section 447(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 7 list of defined terms *schedular policyholder base income*: inserted, on 1 July 2010, by section 447(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 7(3)﻿(d): substituted, on 1 July 2010, by section 447(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 7(3)﻿(fb): substituted (with effect on 1 April 2008), on 6 October 2009, by section 447(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 7 list of defined terms *policyholder base income tax liability*: repealed, on 1 July 2010, by section 447(3)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 7 list of defined terms *schedular income tax liability*: inserted, on 1 July 2010, by section 447(3)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 7 list of defined terms *schedular policyholder base income*: inserted, on 1 July 2010, by section 447(3)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

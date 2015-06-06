@@ -71,11 +71,11 @@
 
 ## History
 
-- Section OB 72(1)(a): amended (with effect on 1 March 2010), on 7 September 2010, by section 101(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(1)﻿(a): amended (with effect on 1 March 2010), on 7 September 2010, by section 101(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 72(5): substituted (with effect on 1 March 2010), on 7 September 2010, by section 101(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 72(5B) heading: inserted (with effect on 1 March 2010), on 7 September 2010, by section 101(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 72(5B): inserted (with effect on 1 March 2010), on 7 September 2010, by section 101(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section OB 72(6)(a): substituted (with effect on 1 March 2010), on 7 September 2010, by section 101(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section OB 72(6)(a)(ii): amended (with effect on 1 April 2013), on 17 July 2013, by section 81 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section OB 72(6)(b): substituted (with effect on 1 March 2010), on 7 September 2010, by section 101(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section OB 72(6)(c): substituted (with effect on 1 March 2010), on 7 September 2010, by section 101(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(6)﻿(a): substituted (with effect on 1 March 2010), on 7 September 2010, by section 101(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(6)﻿(a)﻿(ii): amended (with effect on 1 April 2013), on 17 July 2013, by section 81 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section OB 72(6)﻿(b): substituted (with effect on 1 March 2010), on 7 September 2010, by section 101(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 72(6)﻿(c): substituted (with effect on 1 March 2010), on 7 September 2010, by section 101(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

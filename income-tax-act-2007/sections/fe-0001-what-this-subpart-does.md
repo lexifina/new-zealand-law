@@ -46,9 +46,9 @@
 - Section FE 1 list of defined terms *CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 206(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 1 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 1 list of defined terms *FIF*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 50(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section FE 1 list of defined terms *income derived from New Zealand*: repealed, on 21 December 2010, by section 64(2)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section FE 1 list of defined terms *income derived from New Zealand*: repealed, on 21 December 2010, by section 64(2)﻿(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section FE 1 list of defined terms *income interest*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 206(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 1 list of defined terms *non-resident owning body*: inserted, on 1 April 2015, by section 105(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 1 list of defined terms *ownership interest*: inserted, on 1 April 2015, by section 105(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section FE 1 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 64(2)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section FE 1 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 64(2)﻿(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section FE 1 list of defined terms *trustee*: inserted, on 1 April 2015, by section 105(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

@@ -89,4 +89,4 @@
 
 - Section RC 9(7): amended, on 1 April 2008, by section 529(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 9(9): amended, on 1 April 2008, by section 529(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RC 9(9)(b)(ii): substituted, on 1 April 2008, by section 529(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 9(9)﻿(b)﻿(ii): substituted, on 1 April 2008, by section 529(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

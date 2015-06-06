@@ -4,9 +4,7 @@
 
 - **(1)** For an income year, a life insurer has an amount, for profit participation policies that are new business, that is calculated using the formula—
 
-| other profit |  | × |  | gate |  | − |  | previous negative amount. |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | (1 + gate) |  |  |  |  |  |  |
+> (other profit × gate ÷ (1 + gate)) − previous negative amount.
 
 ### Definition of items in formula
 
@@ -14,7 +12,7 @@
 
   - **(a)** *other profit* is the amount calculated for the income year under subsections (5) to (9):
 
-  - **(b)** *gate* is the proportion of a policyholder's share of profits from the asset base that is used in the formula that calculates a transfer to the benefit of the life insurer's shareholders from the profits of the asset base, as described in paragraph (a)(iii) of the definition of **profit participation policy**:
+  - **(b)** *gate* is the proportion of a policyholder's share of profits from the asset base that is used in the formula that calculates a transfer to the benefit of the life insurer's shareholders from the profits of the asset base, as described in paragraph (a)﻿(iii) of the definition of **profit participation policy**:
 
   - **(c)** *previous negative amount* is the amount from the previous year described in subsections (3) and (4).
 
@@ -31,8 +29,7 @@
 
 - **(5)** For the purposes of the item *other profit* in subsection (2), an amount is calculated, for the income year (the *current year*) for profit participation policies that are new business, using the following formula:
 
-| (premiums − premiums estimate) − (claims − claims estimate) − (closing policy liabilities − estimated closing policy liabilities). |
-| --- |
+> (premiums − premiums estimate) − (claims − claims estimate)− (closing policy liabilities − estimated closing policy liabilities).
 
 ### Definition of items in formula
 

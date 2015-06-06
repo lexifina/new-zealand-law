@@ -23,17 +23,15 @@
 
   - **(a)** the imputation debit in subsection (1) is referred to in table O2: imputation debits, row 4 (refund of income tax):
 
-  - **(b)** the imputation debit in subsection (2)(b) is referred to in table O2: imputation debits, row 14 (debit for loss of shareholder continuity):
+  - **(b)** the imputation debit in subsection (2)﻿(b) is referred to in table O2: imputation debits, row 14 (debit for loss of shareholder continuity):
 
-  - **(c)** the imputation debit in subsection (2)(c) is referred to in table O2: imputation debits, row 14 (debit for loss of shareholder continuity).
+  - **(c)** the imputation debit in subsection (2)﻿(c) is referred to in table O2: imputation debits, row 14 (debit for loss of shareholder continuity).
 
 ### Part-year ICA company
 
 - **(4)** The amount of the debit that arises if the company is an ICA company for only part of a tax year is an amount calculated using the formula—
 
-| ICA days |  | × |  | refund. |
-| --- | --- | --- | --- | --- |
-| 365 |  |  |  |  |
+> (ICA days ÷ 365) × refund.
 
 ### Definition of items in formula
 
@@ -55,8 +53,8 @@
 
 ## History
 
-- Section OB 32(2)(ab): inserted, on 1 July 2010, by section 388(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OB 32(2)(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 97(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 32(2)﻿(ab): inserted, on 1 July 2010, by section 388(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 32(2)﻿(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 97(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 32(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 388(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 32(7): added (with effect on 1 April 2008), on 6 October 2009, by section 388(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 32 list of defined terms *life insurer*: inserted, on 1 July 2010, by section 388(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

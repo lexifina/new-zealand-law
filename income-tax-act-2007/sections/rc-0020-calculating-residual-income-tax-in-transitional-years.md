@@ -16,9 +16,7 @@
 
 - **(3)** The amount of residual income tax is calculated using the formula—
 
-| residual income tax × days in current tax year |
-| --- |
-| days in transitional year. |
+> residual income tax × days in current tax year ÷ days in transitional year.
 
 ### Definition of items in formula
 

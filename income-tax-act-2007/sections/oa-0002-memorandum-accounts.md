@@ -46,6 +46,6 @@
 
 ## History
 
-- Section OA 2(1)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 81(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OA 2(1)(d): amended, on 1 July 2012 (applying for income years beginning on or after that date), by section 81(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OA 2(1)(f): repealed, on 1 July 2010, by section 372(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 2(1)﻿(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 81(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 2(1)﻿(d): amended, on 1 July 2012 (applying for income years beginning on or after that date), by section 81(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 2(1)﻿(f): repealed, on 1 July 2010, by section 372(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

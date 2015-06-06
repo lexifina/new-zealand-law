@@ -24,8 +24,7 @@
 
 - **(4)** For expenditure to which subsections (6) and (7) do not apply for the income year, the amount of the deduction under subsection (2) is calculated using the formula—
 
-| rate × diminished value. |
-| --- |
+> rate × diminished value.
 
 ### Definition of items in formula
 

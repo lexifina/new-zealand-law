@@ -26,7 +26,7 @@
 
 ### Special rule: Attributable CFC amount from personal services
 
-- **(2)** If a person and a non-attributing active CFC or non-attributing Australian CFC meet the requirements of subsection (1)(a) to (e) and the CFC derives income from personal services that is an attributable CFC amount under section EX 20B(3)(h) (Attributable CFC amount), the person has **attributed CFC loss** from the CFC equal to the product of—
+- **(2)** If a person and a non-attributing active CFC or non-attributing Australian CFC meet the requirements of subsection (1)﻿(a) to (e) and the CFC derives income from personal services that is an attributable CFC amount under section EX 20B(3)﻿(h) (Attributable CFC amount), the person has **attributed CFC loss** from the CFC equal to the product of—
 
   - **(a)** the person's income interest in the CFC:
 
@@ -37,16 +37,16 @@
 ## History
 
 - Section DN 2(1) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 90(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DN 2(1)(bb): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 12(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section DN 2(1)(f): substituted (with effect on 30 June 2009), on 6 October 2009, by section 90(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DN 2(1)(g): repealed (with effect on 30 June 2009), on 6 October 2009, by section 90(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DN 2(1)(h): added (with effect on 30 June 2009), on 6 October 2009, by section 90(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DN 2(1)(i): added (with effect on 30 June 2009), on 6 October 2009, by section 90(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2(1)﻿(bb): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 12(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 2(1)﻿(f): substituted (with effect on 30 June 2009), on 6 October 2009, by section 90(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2(1)﻿(g): repealed (with effect on 30 June 2009), on 6 October 2009, by section 90(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2(1)﻿(h): added (with effect on 30 June 2009), on 6 October 2009, by section 90(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2(1)﻿(i): added (with effect on 30 June 2009), on 6 October 2009, by section 90(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DN 2(2) heading: added (with effect on 30 June 2009), on 6 October 2009, by section 90(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DN 2(2): added (with effect on 30 June 2009), on 6 October 2009, by section 90(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DN 2 list of defined terms *attributable CFC amount*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 90(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DN 2 list of defined terms *branch equivalent loss*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 90(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DN 2 list of defined terms *net attributable CFC loss*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 90(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DN 2 list of defined terms *non-attributing active CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 90(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DN 2 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 90(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2 list of defined terms *attributable CFC amount*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 90(4)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2 list of defined terms *branch equivalent loss*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 90(4)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2 list of defined terms *net attributable CFC loss*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 90(4)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2 list of defined terms *non-attributing active CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 90(4)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 2 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 90(4)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DN 2 list of defined terms *portfolio investment entity*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 12(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

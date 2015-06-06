@@ -16,7 +16,7 @@
 
 ### Non-resident shipper’s expenditure on depreciation
 
-- **(3)** The non-resident person referred to in subsection (2)(b) has no amount of depreciation loss in relation to that income.
+- **(3)** The non-resident person referred to in subsection (2)﻿(b) has no amount of depreciation loss in relation to that income.
 
 ### Link with subpart DA
 
@@ -27,5 +27,5 @@
 ## History
 
 - Section DW 3 heading: amended, on 2 November 2012, by section 26(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section DW 3(2)(b): amended, on 2 November 2012, by section 26(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section DW 3(2)(c): repealed, on 2 November 2012, by section 26(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DW 3(2)﻿(b): amended, on 2 November 2012, by section 26(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DW 3(2)﻿(c): repealed, on 2 November 2012, by section 26(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

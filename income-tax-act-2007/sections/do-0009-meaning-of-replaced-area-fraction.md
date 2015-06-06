@@ -4,9 +4,7 @@
 
 - **(1)** In section DO 6, **replaced area fraction**, for a planting and an income year, means the amount calculated using the formula—
 
-| replacement area |  | × |  | 100%. |
-| --- | --- | --- | --- | --- |
-| plot area |  |  |  |  |
+> (replacement area ÷ plot area) × 100%.
 
 ### Definition of items in formula
 

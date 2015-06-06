@@ -12,7 +12,7 @@
 
 - **(2)** The amount of previously quarantined expenditure that the person is allowed as a deduction for the current year must not be more than the lesser of—
 
-  - **(a)** the amount referred to in subsection (1)(a):
+  - **(a)** the amount referred to in subsection (1)﻿(a):
 
   - **(b)** the amount calculated using the formula—
 
@@ -28,7 +28,7 @@
 
 ### Outstanding profit balance
 
-- **(4)** If the lesser amount in subsection (2) is the quarantined amount referred to in subsection (2)(a), an outstanding profit balance arises of an amount that is the difference between the amount of income for the current year and the amount of expenditure for the current year, including the quarantined amount allocated to the current year.
+- **(4)** If the lesser amount in subsection (2) is the quarantined amount referred to in subsection (2)﻿(a), an outstanding profit balance arises of an amount that is the difference between the amount of income for the current year and the amount of expenditure for the current year, including the quarantined amount allocated to the current year.
   The outstanding profit balance is available for use under section DG 19.
 
 ### Zero result
@@ -37,7 +37,7 @@
 
 ### Modification for certain assets
 
-- **(6)** For the purposes of subsection (1)(a), a quarantined amount that is related to an asset may be used in relation to another asset of the person if—
+- **(6)** For the purposes of subsection (1)﻿(a), a quarantined amount that is related to an asset may be used in relation to another asset of the person if—
 
   - **(a)** the first asset is damaged, destroyed, or lost, and is no longer held by the person; and
 
@@ -57,6 +57,6 @@
 
 ## History
 
-- Section DG 17: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section DG 17(3)(a): amended, on 30 June 2014 (applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), by section 57(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 17: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 17(3)﻿(a): amended, on 30 June 2014 (applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), by section 57(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DG 17 example: amended (with effect on 1 April 2013), on 30 June 2014, by section 59 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

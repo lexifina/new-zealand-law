@@ -7,7 +7,7 @@
 
 ### Requirement for worldwide group
 
-- **(2)** If the debt percentage of the New Zealand group is, as applicable, more than 60% as described in section FE 5(1)(a), or more than 75% as described in section FE 5(1)(b), then the entity must calculate the debt percentage of their worldwide group under the rules set out in sections FE 17 and FE 18.
+- **(2)** If the debt percentage of the New Zealand group is, as applicable, more than 60% as described in section FE 5(1)﻿(a), or more than 75% as described in section FE 5(1)﻿(b), then the entity must calculate the debt percentage of their worldwide group under the rules set out in sections FE 17 and FE 18.
 
 ### Debt percentage of group
 

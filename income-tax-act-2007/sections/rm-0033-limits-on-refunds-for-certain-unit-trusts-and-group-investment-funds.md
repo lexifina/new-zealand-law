@@ -32,4 +32,4 @@
 
 ## History
 
-- Section RM 33(1)(a): amended (with effect on 1 April 2013), on 17 July 2013, by section 97 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RM 33(1)﻿(a): amended (with effect on 1 April 2013), on 17 July 2013, by section 97 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

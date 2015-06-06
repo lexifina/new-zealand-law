@@ -25,7 +25,7 @@
 
 - **(4)** In the formula,—
 
-  - **(a)** **net balance due on termination** is the net balance due under the hire purchase agreement on the date the agreement ends less any costs and expenses referred to in section 31(2)(c) and (d) of the Credit (Repossession) Act 1997:
+  - **(a)** **net balance due on termination** is the net balance due under the hire purchase agreement on the date the agreement ends less any costs referred to in section 83ZE(2)﻿(a) and (b) of the Credit Contracts and Consumer Finance Act 2003:
 
   - **(b)** **buyer’s termination payment** is the sum of the following amounts, as applicable:
 
@@ -48,3 +48,7 @@
 - **(5)** For the purposes of section EW 31, the outstanding balance is taken into account as the consideration paid by the buyer to the seller under the hire purchase agreement.
 
 *Defined in this Act: amount, associated person, hire purchase agreement, outstanding balance*
+
+## History
+
+- Section FA 15(4)﻿(a): amended, on 6 June 2015, by section 82 of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).

@@ -8,9 +8,7 @@
 
 - **(2)** The amount of the deduction is calculated using the formula—
 
-| payment |
-| --- |
-| tax rate. |
+> payment ÷ tax rate.
 
 ### Definition of items in formula
 
@@ -40,4 +38,4 @@
 
 ## History
 
-- Section EK 7(5)(a): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EK 7(5)﻿(a): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

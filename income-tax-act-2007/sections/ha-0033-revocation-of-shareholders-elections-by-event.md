@@ -30,4 +30,4 @@
 
 ## History
 
-- Section HA 33(1)(c): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 60(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HA 33(1)﻿(c): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 60(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

@@ -26,11 +26,11 @@
 
 ### Threshold ratio
 
-- **(2)** A CFC is a non-attributing active CFC under section EX 21B(2)(a) for an accounting period and a person if the amount calculated under subsection (3) using the formula in subsection (4)—
+- **(2)** A CFC is a non-attributing active CFC under section EX 21B(2)﻿(a) for an accounting period and a person if the amount calculated under subsection (3) using the formula in subsection (4)—
 
   - **(a)** is less than 0.05; and
 
-  - **(b)** is not zero under subsection (3)(f).
+  - **(b)** is not zero under subsection (3)﻿(f).
 
 ### Application of formula
 
@@ -64,9 +64,7 @@
 
 - **(4)** The amount that determines whether the CFC is a non-attributing active CFC is calculated using the formula—
 
-| attributable − attributable adjustments |
-| --- |
-| gross − gross adjustments. |
+> (attributable − attributable adjustments) ÷ (gross − gross adjustments).
 
 ### Definition of items in formula
 
@@ -82,11 +80,11 @@
 
   - **(a)** if the interest holder chooses that this paragraph apply, income derived from the supply of personal services—
 
-    - **(i)** included in an attributable CFC amount under section EX 20B(3)(h); and
+    - **(i)** included in an attributable CFC amount under section EX 20B(3)﻿(h); and
 
     - **(ii)** not included in an attributable CFC amount under another paragraph of section EX 20B(3) and (4):
 
-  - **(b)** if the interest holder chooses that this paragraph apply, the cost of revenue account property producing an amount (the *included amount*) included in the attributable CFC amount under section EX 20B(3)(k) to the extent, not exceeding the included amount, to which—
+  - **(b)** if the interest holder chooses that this paragraph apply, the cost of revenue account property producing an amount (the *included amount*) included in the attributable CFC amount under section EX 20B(3)﻿(k) to the extent, not exceeding the included amount, to which—
 
     - **(i)** the cost is treated as a deduction of the CFC in the accounting period; and
 
@@ -104,9 +102,9 @@
 
   - **(b)** expenditure or loss that is included in the calculation of the attributable CFC amount under section EX 20B:
 
-  - **(c)** income derived from a company that would meet the requirements of subsection (1)(a) to (c) for a member of a test group with the CFC:
+  - **(c)** income derived from a company that would meet the requirements of subsection (1)﻿(a) to (c) for a member of a test group with the CFC:
 
-  - **(cb)** income that is derived from a fixed establishment by a member of the test group and is not an attributable CFC amount, if the member is included in the test group under subsection (1)(a)(ii):
+  - **(cb)** income that is derived from a fixed establishment by a member of the test group and is not an attributable CFC amount, if the member is included in the test group under subsection (1)﻿(a)﻿(ii):
 
   - **(d)** income from a supply that meets the requirements of section GB 15B (Supplies affecting default test for non-attributing active CFC).
 
@@ -115,11 +113,11 @@
 ## History
 
 - Section EX 21D: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21D(1)(a): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 90(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 21D(1)(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 90(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21D(1)﻿(a): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 90(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21D(1)﻿(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 90(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21D(7): amended (with effect on 30 June 2009), on 7 September 2010, by section 44 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EX 21D(7)(b): amended (with effect on 30 June 2009), on 7 December 2009, by section 27(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EX 21D(9)(cb): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 90(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21D(7)﻿(b): amended (with effect on 30 June 2009), on 7 December 2009, by section 27(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 21D(9)﻿(cb): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 90(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21D list of defined terms *fixed establishment*: inserted (with effect on 30 June 2009), on 30 June 2014, by section 90(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21D list of defined terms *taxed CFC connection*: inserted (with effect on 1 July 2009), on 7 May 2012, by section 26(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21D list of defined terms *wholly-owned group companies*: inserted (with effect on 30 June 2009), on 30 June 2014, by section 90(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

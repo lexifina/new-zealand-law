@@ -24,7 +24,7 @@
 
 - **(3)** The amount of the early-payment discount is found by multiplying the discount rate under subsection (4) by the lesser of—
 
-  - **(a)** the total amount paid under subsection (1)(a):
+  - **(a)** the total amount paid under subsection (1)﻿(a):
 
   - **(b)** 105% of the small-business person’s residual income tax for the income year.
 

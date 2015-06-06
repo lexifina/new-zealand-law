@@ -10,11 +10,11 @@
 
 ### Effect of election
 
-- **(2)** If a consolidated FDP group makes an election under subsection (1)(b), it must maintain the FDP account referred to in section OC 2 (FDP accounts) from the date of election.
+- **(2)** If a consolidated FDP group makes an election under subsection (1)﻿(b), it must maintain the FDP account referred to in section OC 2 (FDP accounts) from the date of election.
 
 ### Notifying Commissioner
 
-- **(3)** The nominated company of a consolidated FDP group must notify the Commissioner of an election under subsection (1)(b)—
+- **(3)** The nominated company of a consolidated FDP group must notify the Commissioner of an election under subsection (1)﻿(b)—
 
   - **(a)** no later than 21 days after the day of election; or
 

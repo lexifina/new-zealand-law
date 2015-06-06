@@ -50,7 +50,7 @@
 
   **lease** means a tenancy of any duration, including a sublease or bailment
 
-  **related company**means a company that is associated with—
+  **related company** means a company that is associated with—
 
   - **(a)** in the case of a single lessor, the lessor, 1 or more relatives of the lessor, or a combination of them:
 
@@ -63,7 +63,7 @@
 ## History
 
 - Section GC 5(1): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 48(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section GC 5(1B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 59(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section GC 5(1B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 59(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section GC 5(1B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 59(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section GC 5(1B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 59(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section GC 5(5) *related company*: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 245(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GC 5 list of defined terms *asset*: inserted (with effect on 1 April 2013), on 17 July 2013, by section 59(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

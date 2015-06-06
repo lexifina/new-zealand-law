@@ -30,7 +30,7 @@
 
 ### Limit on retrospective increase in salary or wages
 
-- **(2)** A payment described in subsection (1)(b)(iv) is included in extra pay only to the extent to which,—
+- **(2)** A payment described in subsection (1)﻿(b)﻿(iv) is included in extra pay only to the extent to which,—
 
   - **(a)** it accrues from the start of the increase until the start of the first pay period in which the increase is included in salary or wages; and
 

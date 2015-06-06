@@ -4,7 +4,7 @@
 
 - **(1)** This section applies in an income year when an employer that is a close company provides a fringe benefit to a shareholder-employee if, in the preceding income year,—
 
-  - **(a)** the gross amounts of tax for both PAYE income payments and employer's superannuation cash contributions withheld under section RA 5(1)(a) and (c) (Tax obligations for employment-related taxes) for the tax year, as modified by section RA 20(2) (Amalgamation of companies), were no more than $500,000; or
+  - **(a)** the gross amounts of tax for both PAYE income payments and employer's superannuation cash contributions withheld under section RA 5(1)﻿(a) and (c) (Tax obligations for employment-related taxes) for the tax year, as modified by section RA 20(2) (Amalgamation of companies), were no more than $500,000; or
 
   - **(b)** the only benefit provided by the employer was a fringe benefit—
 
@@ -20,7 +20,7 @@
 
   - **(a)** the last day of the first quarter of the relevant income year; or
 
-  - **(b)** the last day of the quarter in which the employer first starts employing employees, if subsection (1)(c) applies.
+  - **(b)** the last day of the quarter in which the employer first starts employing employees, if subsection (1)﻿(c) applies.
 
 ### Rate or calculation
 
@@ -32,7 +32,7 @@
 
 ### Replacing rate with calculated liability
 
-- **(4)** Despite subsection (3), the employer may ask the Commissioner to replace the FBT liability determined under subsection (3)(a) with a calculation under subsection (3)(b).
+- **(4)** Despite subsection (3), the employer may ask the Commissioner to replace the FBT liability determined under subsection (3)﻿(a) with a calculation under subsection (3)﻿(b).
   The employer must provide the information necessary for the calculation.
 
 ### Part-periods
@@ -41,20 +41,20 @@
 
 ### More than 1 business
 
-- **(6)** If an employer ceases business and starts a new business, or operates 2 or more businesses at the same time, the total of all amounts of tax withheld under section RA 5(1)(a) and (c) must be aggregated.
+- **(6)** If an employer ceases business and starts a new business, or operates 2 or more businesses at the same time, the total of all amounts of tax withheld under section RA 5(1)﻿(a) and (c) must be aggregated.
 
 *Defined in this Act: amount of tax, business, close company, Commissioner, employee, employer, employer's superannuation cash contribution, FBT, fringe benefit, gross, income year, pay, PAYE income payment, quarter, shareholder-employee, tax year*
 
 ## History
 
 - Section RD 60(1): substituted, on 1 April 2009, by section 18(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 60(1)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 517(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 60(1)(a): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 86(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section RD 60(1)(a): amended (with effect on 1 April 2009), on 6 October 2009, by section 517(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 60(2)(b): amended, on 1 April 2009, by section 18(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 60(3)(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 69(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 60(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 69(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 60(3)(a): amended, on 1 April 2009, by section 8(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 60(1)﻿(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 517(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 60(1)﻿(a): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 86(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RD 60(1)﻿(a): amended (with effect on 1 April 2009), on 6 October 2009, by section 517(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 60(2)﻿(b): amended, on 1 April 2009, by section 18(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 60(3)﻿(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 69(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 60(3)﻿(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 69(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 60(3)﻿(a): amended, on 1 April 2009, by section 8(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section RD 60(6): amended (with effect on 1 April 2008), on 6 October 2009, by section 517(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 60 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 517(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 60 list of defined terms *employer's superannuation contribution*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 517(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 60 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 517(4)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 60 list of defined terms *employer's superannuation contribution*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 517(4)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

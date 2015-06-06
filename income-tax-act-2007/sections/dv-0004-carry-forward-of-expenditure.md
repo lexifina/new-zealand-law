@@ -8,7 +8,7 @@
 
   - **(b)** the member superannuation fund chooses to deal with the surplus expenditure under this section, rather than deducting it itself; and
 
-  - **(c)** the member superannuation fund has funds invested in the master superannuation fund at the time referred to in section DV 2(1)(b) and while its election under section DV 2(3) continues and while it deals with the surplus expenditure under this section.
+  - **(c)** the member superannuation fund has funds invested in the master superannuation fund at the time referred to in section DV 2(1)﻿(b) and while its election under section DV 2(3) continues and while it deals with the surplus expenditure under this section.
 
 ### What this section does not apply to
 
@@ -44,7 +44,7 @@
 
 ### Deduction allowed to master superannuation fund
 
-- **(5)** Expenditure treated under subsection (3)(c)(i) as incurred by the master superannuation fund in deriving income is allowed as a deduction in the income year in which it is so treated.
+- **(5)** Expenditure treated under subsection (3)﻿(c)﻿(i) as incurred by the master superannuation fund in deriving income is allowed as a deduction in the income year in which it is so treated.
   The amount of the deduction is limited by subsection (6).
 
 ### Amount of deduction
@@ -75,5 +75,5 @@
 - Section DV 4(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4(2) heading: repealed, on 1 May 2011, by section 56 of the Kiwisaver Amendment Act 2011 (2011 No 8).
 - Section DV 4(2): repealed, on 1 May 2011, by section 56 of the Kiwisaver Amendment Act 2011 (2011 No 8).
-- Section DV 4 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 103(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DV 4 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 103(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 4 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 103(4)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 4 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 103(4)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

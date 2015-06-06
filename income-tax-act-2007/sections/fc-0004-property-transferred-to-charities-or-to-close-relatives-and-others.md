@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies in the circumstances described in section FC 1(1)(b) when tax-base property is transferred on a person's death when the only beneficiaries of the deceased person are—
+- **(1)** This section applies in the circumstances described in section FC 1(1)﻿(b) when tax-base property is transferred on a person's death when the only beneficiaries of the deceased person are—
 
   - **(a)** a close relative of the deceased person:
 

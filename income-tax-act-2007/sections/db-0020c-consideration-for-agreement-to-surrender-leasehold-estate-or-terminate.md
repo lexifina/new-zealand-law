@@ -24,4 +24,4 @@
 ## History
 
 - Section DB 20C: inserted (with effect on 1 April 2013 and applying to an amount that is incurred on or after that date), on 17 July 2013, by section 27(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section DB 20C(1)(a): amended (with effect on 1 April 2013 and applying to an amount incurred on or after that date), on 30 June 2014, by section 45(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DB 20C(1)﻿(a): amended (with effect on 1 April 2013 and applying to an amount incurred on or after that date), on 30 June 2014, by section 45(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

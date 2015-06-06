@@ -6,7 +6,7 @@
 
 ### Default allocation rule
 
-- **(2)** For the purposes of section DT 5(2)(a) (Petroleum development expenditure), a deduction for the petroleum development expenditure is allocated in equal amounts over a period of 7 income years.
+- **(2)** For the purposes of section DT 5(2)﻿(a) (Petroleum development expenditure), a deduction for the petroleum development expenditure is allocated in equal amounts over a period of 7 income years.
   The period of 7 years starts with the income year in which the expenditure is incurred.
 
 ### Relationship with other petroleum mining provisions

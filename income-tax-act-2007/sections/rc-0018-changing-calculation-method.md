@@ -10,12 +10,12 @@
 
 ### Informing Commissioner of decision to change
 
-- **(2)** The person must inform the Commissioner of their decision under subsection (1)(a), and may do this either in writing or by telephone.
+- **(2)** The person must inform the Commissioner of their decision under subsection (1)﻿(a), and may do this either in writing or by telephone.
   Subsection (4) or (5) then applies for the remaining instalments of provisional tax for the tax year.
 
 ### Date on which use of GST ratio stopped
 
-- **(3)** For the purposes of subsection (1)(b), the date on which the person stops using a GST ratio is, as applicable,—
+- **(3)** For the purposes of subsection (1)﻿(b), the date on which the person stops using a GST ratio is, as applicable,—
 
   - **(a)** the date their GST registration ends; or
 

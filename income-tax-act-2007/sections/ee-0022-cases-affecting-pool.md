@@ -38,7 +38,7 @@
 
 ### Relationship with section EZ 10
 
-- **(6)** Section EZ 10 (Pool items accounted for by globo method for 1992–93 income year) limits the amount of income arising under subsection (5)(a) in the circumstances described in the section.
+- **(6)** Section EZ 10 (Pool items accounted for by globo method for 1992–93 income year) limits the amount of income arising under subsection (5)﻿(a) in the circumstances described in the section.
 
 *Defined in this Act: acquire, adjusted tax value, amount, depreciation loss, depreciation recovery income, dispose, income, income year, pool, poolable property*
 

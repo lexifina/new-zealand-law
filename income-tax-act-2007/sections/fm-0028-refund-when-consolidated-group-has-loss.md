@@ -17,7 +17,7 @@
 
   - **(a)** the amount of the payment paid in the income year:
 
-  - **(b)** the amount of the tax loss component multiplied by the rate set out in subsection (4)(b):
+  - **(b)** the amount of the tax loss component multiplied by the rate set out in subsection (4)﻿(b):
 
   - **(c)** the credit balance of the group’s FDP account at the end of the tax year just ended.
 
@@ -25,9 +25,7 @@
 
 - **(3)** The amount of the tax loss component is reduced by an amount calculated using the formula—
 
-| amount of refund |
-| --- |
-| tax rate. |
+> amount of refund ÷ tax rate.
 
 ### Definition of items in formula
 
@@ -45,4 +43,4 @@
 
 ## History
 
-- Section FM 28(4)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section FM 28(4)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

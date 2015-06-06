@@ -42,4 +42,4 @@
 
 ## History
 
-- Section DB 1(1)(bb): inserted, on 1 July 2014, by section 41 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DB 1(1)﻿(bb): inserted, on 1 July 2014, by section 41 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

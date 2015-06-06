@@ -4,13 +4,13 @@
 
 - **(1)** An excess debt entity must apportion its interest expenditure for an income year under section FE 6 if,—
 
-  - **(a)** the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in section FE 2(1)(g), and—
+  - **(a)** the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in section FE 2(1)﻿(g), and—
 
     - **(i)** the debt percentage of its New Zealand group for the income year is more than 60%; and
 
     - **(ii)** for a company or a trustee, the debt percentage of its New Zealand group for the income year is more than 110% of the debt percentage of the worldwide group; or
 
-  - **(b)** the excess debt entity is an excess debt outbound company, or is a trustee who is described in section FE 2(1)(g), and—
+  - **(b)** the excess debt entity is an excess debt outbound company, or is a trustee who is described in section FE 2(1)﻿(g), and—
 
     - **(i)** the debt percentage of its New Zealand group for the income year is more than 75%; and
 
@@ -18,7 +18,7 @@
 
 ### Exceptions for excess debt outbound companies
 
-- **(1B)** Despite subsection (1), an excess debt outbound company and a natural person or trustee who is described in section FE 2(1)(g) do not have to apportion interest expenditure for an income year under section FE 6 if, for the income year,—
+- **(1B)** Despite subsection (1), an excess debt outbound company and a natural person or trustee who is described in section FE 2(1)﻿(g) do not have to apportion interest expenditure for an income year under section FE 6 if, for the income year,—
 
   - **(a)** the ratio of the total group assets measured under section FE 16 for its New Zealand group to the total group assets measured under section FE 18 for its worldwide group is 90% or greater:
 
@@ -44,8 +44,7 @@
 
 - **(1BC)** The adjusted net profit for a group is the amount calculated using the formula—
 
-|  | net − attributed + net interest + depreciation + amortisation. |  |
-| --- | --- | --- |
+> net − attributed + net interest + depreciation + amortisation.
 
 ### Definition of items in formula
 
@@ -55,7 +54,7 @@
 
   - **(b)** *attributed*, for the worldwide group, is zero and, for the New Zealand group, is the income—
 
-    - **(i)** under generally accepted accounting practice from an interest in a FIF or CFC described in section FE 2(1)(e) to (g); and
+    - **(i)** under generally accepted accounting practice from an interest in a FIF or CFC described in section FE 2(1)﻿(e) to (g); and
 
     - **(ii)** included in the calculation of the item net profit or loss and not included in the calculation of the item net interest:
 
@@ -67,7 +66,7 @@
 
 ### Natural persons' worldwide group total assets
 
-- **(1C)** For the purposes of subsection (1B)(a), the total group assets of a natural person's worldwide group under section FE 18 are measured on the basis that the natural person is an excess debt entity that has a worldwide group made up of—
+- **(1C)** For the purposes of subsection (1B)﻿(a), the total group assets of a natural person's worldwide group under section FE 18 are measured on the basis that the natural person is an excess debt entity that has a worldwide group made up of—
 
   - **(a)** the natural person; and
 
@@ -91,9 +90,7 @@
 
 - **(1E)** The interest-income ratio for a group is calculated using the formula—
 
-|  | net interest |  |
-| --- | --- | --- |
-|  | adjusted net profit. |  |
+> net interest ÷ adjusted net profit.
 
 ### Definition of items in formula
 
@@ -115,9 +112,9 @@
 
 - **(3)** A natural person must apportion their interest expenditure for an income year under section FE 6 if,—
 
-  - **(a)** they are not described in section FE 2(1)(g), and the debt percentage of their New Zealand group for the income year is more than 60%; or
+  - **(a)** they are not described in section FE 2(1)﻿(g), and the debt percentage of their New Zealand group for the income year is more than 60%; or
 
-  - **(b)** they are described in section FE 2(1)(g), and the debt percentage of their New Zealand group for the income year is more than 75%.
+  - **(b)** they are described in section FE 2(1)﻿(g), and the debt percentage of their New Zealand group for the income year is more than 75%.
 
 ### Debt percentages
 
@@ -141,8 +138,8 @@
 - Section FE 5(1): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 87(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section FE 5(1B) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 210(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 5(1B): inserted (with effect on 30 June 2009), on 6 October 2009, by section 210(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 5(1B)(ab): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section FE 5(1B)(b): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 5(1B)﻿(ab): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 5(1B)﻿(b): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1BB) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1BB): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1BC) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -151,9 +148,9 @@
 - Section FE 5(1BD): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1C) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 210(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 5(1C): inserted (with effect on 30 June 2009), on 6 October 2009, by section 210(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 5(1C)(c): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section FE 5(1C)(d): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section FE 5(1C)(e): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 5(1C)﻿(c): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 5(1C)﻿(d): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 5(1C)﻿(e): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1D) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1D): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1E) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 53(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

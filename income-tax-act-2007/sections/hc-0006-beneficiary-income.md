@@ -10,7 +10,7 @@
 
 ### Date by which income must be allocated
 
-- **(1B)** The date referred to in subsection (1)(b) is the later of the following:
+- **(1B)** The date referred to in subsection (1)﻿(b) is the later of the following:
 
   - **(a)** a date that falls within 6 months of the end of the income year; or
 
@@ -40,7 +40,7 @@
 
 ## History
 
-- Section HC 6(1)(b): substituted (with effect on 1 April 2009), on 7 December 2009, by section 43(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HC 6(1)﻿(b): substituted (with effect on 1 April 2009), on 7 December 2009, by section 43(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 6(1B) heading: inserted (with effect on 1 April 2009), on 7 December 2009, by section 43(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 6(1B): inserted (with effect on 1 April 2009), on 7 December 2009, by section 43(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 6(3) heading: substituted (with effect on 1 April 2009), on 7 December 2009, by section 43(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

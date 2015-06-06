@@ -6,7 +6,7 @@
 
 ### Charitable entities
 
-- **(1B)** Despite subsection (1), sections CW 41(2) and CW 42(1)(b) come into force on 1 July 2008.
+- **(1B)** Despite subsection (1), sections CW 41(2) and CW 42(1)﻿(b) come into force on 1 July 2008.
 
 ### Act effective for 2008–09 income year and later
 

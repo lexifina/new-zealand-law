@@ -21,6 +21,6 @@
 ## History
 
 - Section RF 11 heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 535(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RF 11(1)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 535(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RF 11(1)(c): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 535(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 11(1)﻿(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 535(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 11(1)﻿(c): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 535(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 11 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

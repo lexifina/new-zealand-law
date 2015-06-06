@@ -12,9 +12,7 @@
 
 - **(2)** The person may reduce the amount of the taxable distribution by an amount calculated using the formula—
 
-| tax loss × tax rate |
-| --- |
-| distribution rate. |
+> tax loss × tax rate ÷ distribution rate.
 
 ### Definition of items in formula
 
@@ -34,4 +32,4 @@
 
 ## History
 
-- Section HC 22(3)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HC 22(3)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

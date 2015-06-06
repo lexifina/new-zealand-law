@@ -20,17 +20,15 @@
 
 - **(2)** A dividend or distribution with a credit attached must not have a ratio for the amount of the credit to the amount of the dividend or distribution that is more than the maximum permitted ratio calculated using the formula—
 
-| tax rate |
-| --- |
-| 1 − tax rate. |
+> tax rate ÷ (1 − tax rate).
 
 ### Definition of item in formula
 
 - **(3)** In the formula, **tax rate** is—
 
-  - **(a)** for subsection (1)(a) to (e), the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT and attributed fringe benefits) for the income year in which the dividend is paid:
+  - **(a)** for subsection (1)﻿(a) to (e), the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT and attributed fringe benefits) for the income year in which the dividend is paid:
 
-  - **(b)** for subsection (1)(f), the basic rate of income tax set out in schedule 1, part A, clause 7 for the income year in which the distribution is paid.
+  - **(b)** for subsection (1)﻿(f), the basic rate of income tax set out in schedule 1, part A, clause 7 for the income year in which the distribution is paid.
 
 ### Relationship with sections OZ 8 and OZ 9
 
@@ -41,8 +39,8 @@
 ## History
 
 - Section OA 18(1): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 90(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OA 18(1)(d): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 90(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OA 18(1)(e): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 90(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 18(1)﻿(d): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 90(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 18(1)﻿(e): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 90(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 18(3): substituted (with effect on 1 April 2008), on 7 December 2009, by section 85(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OA 18(4) heading: added, on 1 April 2008, by section 492 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OA 18(4): added, on 1 April 2008, by section 492 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

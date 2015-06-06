@@ -4,8 +4,7 @@
 
 - **(1)** A reporting bank must calculate the equity threshold of its New Zealand banking group for a tax year using the formula—
 
-|  | 0.06 × (risk-weighted exposures − deductions from equity value). |  |
-| --- | --- | --- |
+> 0.06 × (risk-weighted exposures − deductions from equity value).
 
 ### Definition of items in formula
 

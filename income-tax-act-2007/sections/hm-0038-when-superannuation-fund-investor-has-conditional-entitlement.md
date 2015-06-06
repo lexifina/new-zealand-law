@@ -20,7 +20,7 @@
 
     - **(ii)** ends on the date when the employee becomes unconditionally entitled to the investor interest to which the contribution relates; and
 
-  - **(bb)** the vesting period is within 5 years of its end as described in paragraph (b)(ii); and
+  - **(bb)** the vesting period is within 5 years of its end as described in paragraph (b)﻿(ii); and
 
   - **(c)** the agreement exists before the attribution period; and
 
@@ -28,7 +28,7 @@
 
 ### Modifications to certain vesting periods
 
-- **(4)** For the purposes of subsection (3)(b),—
+- **(4)** For the purposes of subsection (3)﻿(b),—
 
   - **(a)** for a PIE that exists on 17 May 2006, a vesting period longer than 5 years is allowed but the vesting period must not be longer than the longest vesting period allowed by the PIE at that date for an interest created on that date:
 
@@ -39,5 +39,5 @@
 ## History
 
 - Section HM 38: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 38(3)(b): replaced, on 1 April 2012 (applying for the 2012–13 and later income years), by section 71(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section HM 38(3)(bb): inserted, on 1 April 2012 (applying for the 2012–13 and later income years), by section 71(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 38(3)﻿(b): replaced, on 1 April 2012 (applying for the 2012–13 and later income years), by section 71(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 38(3)﻿(bb): inserted, on 1 April 2012 (applying for the 2012–13 and later income years), by section 71(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

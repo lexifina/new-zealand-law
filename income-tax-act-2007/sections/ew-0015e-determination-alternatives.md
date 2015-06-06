@@ -34,7 +34,7 @@
   - **(c)** *Determination G27:
     Swaps:*
 
-  - **(d)** a determination made by the Commissioner under section 90AC(1)(bb) of the Tax Administration Act 1994:
+  - **(d)** a determination made by the Commissioner under section 90AC(1)﻿(bb) of the Tax Administration Act 1994:
 
   - **(e)** a method other than those set out in paragraphs (aa) to (d) if the alternative—
 
@@ -66,21 +66,21 @@
 
 ### Succeeding determinations
 
-- **(4)** For the purposes of this section, the determinations set out in subsection (2)(a) to (c) include a determination that succeeds the determination.
+- **(4)** For the purposes of this section, the determinations set out in subsection (2)﻿(a) to (c) include a determination that succeeds the determination.
 
 *Defined in this Act: amount, company, derivative instrument, financial arrangement, financial arrangements rules, group of companies, IFRS, income year, New Zealand, pay, return of income*
 
 ## History
 
 - Section EW 15E: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 15E(1)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 136(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15E(1)(c)(ii): amended (with effect on 1 April 2008), on 7 September 2010, by section 36 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EW 15E(1)(c)(iii): added (with effect on 1 April 2008), on 7 September 2010, by section 36 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EW 15E(1)﻿(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 136(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15E(1)﻿(c)﻿(ii): amended (with effect on 1 April 2008), on 7 September 2010, by section 36 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EW 15E(1)﻿(c)﻿(iii): added (with effect on 1 April 2008), on 7 September 2010, by section 36 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 15E(2): amended (with effect on 1 April 2009), on 6 October 2009, by section 136(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15E(2)(aa): inserted (with effect on 1 April 2008), on 6 October 2009, by section 136(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15E(2)(e): amended (with effect on 1 April 2009), on 7 December 2009, by section 19(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EW 15E(2)(e)(ii): amended (with effect on 1 April 2009), on 7 December 2009, by section 19(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EW 15E(2)(e)(iii): amended (with effect on 1 April 2009), on 7 December 2009, by section 19(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EW 15E(2)﻿(aa): inserted (with effect on 1 April 2008), on 6 October 2009, by section 136(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15E(2)﻿(e): amended (with effect on 1 April 2009), on 7 December 2009, by section 19(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EW 15E(2)﻿(e)﻿(ii): amended (with effect on 1 April 2009), on 7 December 2009, by section 19(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EW 15E(2)﻿(e)﻿(iii): amended (with effect on 1 April 2009), on 7 December 2009, by section 19(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EW 15E(3B) heading: inserted (with effect on 1 April 2009), on 6 October 2009, by section 136(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15E(3B): inserted (with effect on 1 April 2009), on 6 October 2009, by section 136(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15E list of defined terms *derivative instrument*: inserted (with effect on 1 April 2009), on 6 October 2009, by section 136(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

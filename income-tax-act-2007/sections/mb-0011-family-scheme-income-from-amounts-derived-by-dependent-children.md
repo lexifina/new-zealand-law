@@ -10,7 +10,7 @@
 
   - **(c)** rent:
 
-  - **(d)** beneficiary income that is not an amount referred to in section HC 35(4)(b)(i), (ii), or (v) (Beneficiary income of minors):
+  - **(d)** beneficiary income that is not an amount referred to in section HC 35(4)﻿(b)﻿(i), (ii), or (v) (Beneficiary income of minors):
 
   - **(e)** attributed income from a portfolio investment entity that is not a superannuation fund or retirement savings scheme:
 
@@ -20,9 +20,7 @@
 
 - **(2)** If the total of amounts derived by the dependent child in the income year and referred to in subsection (1) is more than $500, the family scheme income of the person for the income year includes an amount calculated using the formula—
 
-| child's amounts − $500 |
-| --- |
-| principal caregivers. |
+> (child's amounts − $500) ÷ principal caregivers.
 
 ### Definitions of items in formula
 

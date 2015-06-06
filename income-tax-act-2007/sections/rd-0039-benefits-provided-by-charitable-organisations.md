@@ -40,8 +40,8 @@
 
 ## History
 
-- Section RD 39(1)(ab): inserted, on 1 April 2014, by section 84(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section RD 39(1)(b): amended, on 1 April 2014, by section 84(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section RD 39(2)(c): amended, on 1 April 2014, by section 84(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RD 39(1)﻿(ab): inserted, on 1 April 2014, by section 84(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RD 39(1)﻿(b): amended, on 1 April 2014, by section 84(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RD 39(2)﻿(c): amended, on 1 April 2014, by section 84(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RD 39(3): amended, on 1 April 2014, by section 84(4) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section RD 39(4)(c): amended, on 1 April 2014, by section 84(5) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RD 39(4)﻿(c): amended, on 1 April 2014, by section 84(5) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

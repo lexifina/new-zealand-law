@@ -8,9 +8,7 @@
 
 - **(2)** Despite section CT 1(2) (Disposal of exploratory material or petroleum mining asset), the miner has an amount of income from the disposal of the storage facility for the income year calculated using the formula—
 
-| past expenditure |  | × |  | amount on disposal. |
-| --- | --- | --- | --- | --- |
-| total expenditure |  |  |  |  |
+> (past expenditure ÷ total expenditure) × amount on disposal.
 
 ### Definition of items in formula
 

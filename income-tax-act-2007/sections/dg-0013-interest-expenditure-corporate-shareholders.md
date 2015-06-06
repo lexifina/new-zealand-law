@@ -22,7 +22,7 @@
 
 - **(2)** This section applies sequentially as follows:
 
-  - **(a)** first, to the companies referred to in subsection (1)(b)(i) and (ii); and
+  - **(a)** first, to the companies referred to in subsection (1)﻿(b)﻿(i) and (ii); and
 
   - **(b)** secondly, to the extent to which the debt value of the company for the income year remains less than the company's share of the net asset balance, to the companies that are shareholders in a company referred to in paragraph (a); and
 
@@ -37,8 +37,7 @@
 - **(3)** The deduction that the company is allowed for interest expenditure incurred for the income year is limited by its share of the net asset balance.
   The share of the asset balance is calculated using the formula—
 
-| net asset balance × company's interest. |
-| --- |
+> net asset balance × company’s interest.
 
 ### Definition of items in formula
 
@@ -64,9 +63,7 @@
 
 - **(7)** If the debt value for the company for the income year is more than its share of the net asset balance, the company must calculate a reduced amount of interest expenditure incurred for the income year using the formula—
 
-| interest expenditure |  | × |  | company's share of net asset balance |
-| --- | --- | --- | --- | --- |
-|  |  | company's debt value. |  |  |
+> interest expenditure × company’s share of net asset balance÷ company’s debt value.
 
 ### Definition of items in formula
 
@@ -106,4 +103,4 @@
 
 ## History
 
-- Section DG 13: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 13: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

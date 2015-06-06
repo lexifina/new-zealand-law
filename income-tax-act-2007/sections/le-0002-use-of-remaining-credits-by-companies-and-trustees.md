@@ -10,7 +10,7 @@
 
 ### Certain persons only
 
-- **(2)** The person referred to in subsection (1)(a) must be—
+- **(2)** The person referred to in subsection (1)﻿(a) must be—
 
   - **(a)** a company that is not a life insurer; or
 
@@ -22,9 +22,7 @@
 
 - **(3)** The person or the life insurer, as applicable, has a tax loss component for the corresponding income year equal to an amount calculated using the formula—
 
-| person's remaining credit |
-| --- |
-| tax rate. |
+> person's remaining credit ÷ tax rate.
 
 ### Definition of items in formula
 
@@ -40,10 +38,10 @@
 
 - Section LE 2(1) heading: substituted, on 1 July 2010, by section 325(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 2(1): substituted, on 1 July 2010, by section 325(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LE 2(2): amended, on 1 July 2010, by section 325(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LE 2(2)(a): amended, on 1 July 2010, by section 325(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 2(2): amended, on 1 July 2010, by section 325(2)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 2(2)﻿(a): amended, on 1 July 2010, by section 325(2)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 2(3): amended, on 1 July 2010, by section 325(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LE 2(4)(a): amended, on 1 July 2010, by section 325(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LE 2(4)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LE 2(4)﻿(a): amended, on 1 July 2010, by section 325(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 2(4)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LE 2 list of defined terms *life insurer*: inserted, on 1 July 2010, by section 325(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 2 list of defined terms *shareholder base*: inserted, on 1 July 2010, by section 325(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

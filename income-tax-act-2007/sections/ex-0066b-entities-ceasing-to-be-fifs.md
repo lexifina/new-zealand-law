@@ -18,9 +18,7 @@
 
 - **(3)** If the change occurs during an accounting period of the FIF and the person uses the attributable FIF income method to calculate FIF income or FIF loss from the rights for that period, section EX 24 does not apply and the FIF income or FIF loss is reduced by subtracting the amount calculated using the formula—
 
-| FIF income or loss |  | × |  | days after change |
-| --- | --- | --- | --- | --- |
-|  |  | days in period. |  |  |
+> FIF income or loss × days after change ÷ days in period.
 
 ### Definition of items in formula
 
@@ -38,6 +36,6 @@
 
 - Section EX 66B: inserted (with effect on 1 April 2009), on 6 October 2009, by section 184(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 66B(3): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 46(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 66B list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 46(2)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 66B list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 46(2)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 66B list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 46(2)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 66B list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 46(2)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 66B list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 46(2)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 66B list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 46(2)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

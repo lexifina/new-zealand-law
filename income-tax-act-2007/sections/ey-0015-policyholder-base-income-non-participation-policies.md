@@ -14,17 +14,15 @@
 
 ### Certain income: basis of apportionment
 
-- **(2)** If an amount of income meets the requirements of subsection (1)(a) to (c), the amount of the income that is policyholder base income is calculated using the formula—
+- **(2)** If an amount of income meets the requirements of subsection (1)﻿(a) to (c), the amount of the income that is policyholder base income is calculated using the formula—
 
-| investment |  | × |  | average surrender value |  | + |  | de minimis amounts. |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | average savings assets |  |  |  |  |  |  |
+> (investment × average surrender value ÷ average savings assets)+ de minimis amounts.
 
 ### Definition of items in formula
 
 - **(3)** In the formula,—
 
-  - **(a)** *investment* is the amount of income that meets the requirements of subsection (1)(a) to (c), other than income included in the item de minimis amounts:
+  - **(a)** *investment* is the amount of income that meets the requirements of subsection (1)﻿(a) to (c), other than income included in the item de minimis amounts:
 
   - **(b)** *average surrender value* is, for the savings product policies to which the income relates, the average surrender value of the policies for the income year.
     The life insurer may determine an equitable and reasonable basis for the measurement of the average:
@@ -32,7 +30,7 @@
   - **(c)** *average savings assets* is, for the savings product policies to which the income relates, the average market value of assets held by the life insurer for the policies for the income year.
     The life insurer may determine an equitable and reasonable basis for the measurement of the average:
 
-  - **(d)** *de minimis amounts* is the amount of income meeting the requirements of subsection (1)(a) to (c) that would be treated as relating to life risk components of premiums and life reinsurance claims in the absence of subsection (5).
+  - **(d)** *de minimis amounts* is the amount of income meeting the requirements of subsection (1)﻿(a) to (c) that would be treated as relating to life risk components of premiums and life reinsurance claims in the absence of subsection (5).
 
 ### More equitable or reasonable basis of apportionment
 
@@ -52,10 +50,10 @@
 
 - Section EY 15: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 15(1): replaced (with effect on 1 July 2010), on 27 February 2014, by section 58(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EY 15(1)(c): replaced, on 27 February 2014, by section 58(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 15(1)﻿(c): replaced, on 27 February 2014, by section 58(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 15(2): amended (with effect on 1 July 2010), on 27 February 2014, by section 58(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 15(2) formula: replaced, on 27 February 2014, by section 58(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EY 15(3)(a): replaced, on 27 February 2014, by section 58(5) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EY 15(3)(d): inserted, on 27 February 2014, by section 58(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 15(3)﻿(a): replaced, on 27 February 2014, by section 58(5) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EY 15(3)﻿(d): inserted, on 27 February 2014, by section 58(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 15(4): amended, on 27 February 2014, by section 58(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 15(5): amended, on 1 July 2010 (applying for income years beginning on or after 1 July 2010), by section 32(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

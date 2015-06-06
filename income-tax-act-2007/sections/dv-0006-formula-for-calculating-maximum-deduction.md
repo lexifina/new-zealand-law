@@ -28,5 +28,5 @@
 
 - Section DV 6(5) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 106(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 6(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 106(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DV 6 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 106(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DV 6 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 106(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 6 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 106(4)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 6 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 106(4)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

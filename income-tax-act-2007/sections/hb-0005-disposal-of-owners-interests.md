@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a person (the *exiting owner*) disposes of some or all of their owner's interests (the *current interests*) for a look-through company, if the amount calculated using the formula is less than zero—
 
-> disposal payment + previous payments − (gross tax value − liabilities) − $50,000.
+> disposal payment + previous payments− (gross tax value − liabilities) − $50,000.
 
 ### Definition of items in formula
 
@@ -24,7 +24,7 @@
 
 ### Exiting owner: excluded payment
 
-- **(3)** The disposal payment described in subsection (2)(a) is excluded income of the exiting owner.
+- **(3)** The disposal payment described in subsection (2)﻿(a) is excluded income of the exiting owner.
 
 ### Exiting owner: no deduction
 
@@ -32,7 +32,7 @@
 
 ### Entering owner: no deduction
 
-- **(5)** An entering owner is denied a deduction for the disposal payment described in subsection (2)(a).
+- **(5)** An entering owner is denied a deduction for the disposal payment described in subsection (2)﻿(a).
 
 ### Entering owner: stepping in
 

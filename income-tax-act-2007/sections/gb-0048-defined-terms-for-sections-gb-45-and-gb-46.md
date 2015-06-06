@@ -10,7 +10,7 @@
 
 ### Limited-recourse amount
 
-- **(2)** A **limited-recourse amount**, for a limited-recourse loan, means the total for the limited-recourse loan of the amounts for which the obligations of a borrower are affected in a way that is described in subsection (3)(c).
+- **(2)** A **limited-recourse amount**, for a limited-recourse loan, means the total for the limited-recourse loan of the amounts for which the obligations of a borrower are affected in a way that is described in subsection (3)﻿(c).
 
 ### Limited-recourse loan
 
@@ -40,10 +40,10 @@
 
 ## History
 
-- Section GB 48(1)(a): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section GB 48(1)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 242(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section GB 48(3)(d): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 242(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section GB 48(3)(e): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 242(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 48(1)﻿(a): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section GB 48(1)﻿(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 242(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 48(3)﻿(d): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 242(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 48(3)﻿(e): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 242(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 48 list of defined terms *1973 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 48 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 48 list of defined terms *1990 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

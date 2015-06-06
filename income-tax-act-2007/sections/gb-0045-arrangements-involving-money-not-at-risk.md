@@ -16,7 +16,7 @@
 
 ### Certain deductions or income disregarded
 
-- **(2)** For the purposes of subsection (1)(b), the following amounts are disregarded:
+- **(2)** For the purposes of subsection (1)﻿(b), the following amounts are disregarded:
 
   - **(a)** a deduction under section GB 46:
 
@@ -40,7 +40,7 @@
 
   - **(e)** shares in a listed company that in total represent a direct voting interest of 10% or less in the listed company:
 
-  - **(f)** a share and an option that are acquired or created with an intention that the share or option will produce income that is employment income of a participant under section CE 1(1)(d) (Amounts derived in connection with employment):
+  - **(f)** a share and an option that are acquired or created with an intention that the share or option will produce income that is employment income of a participant under section CE 1(1)﻿(d) (Amounts derived in connection with employment):
 
   - **(g)** a share in a foreign company, if the proceeds of a disposal of the share would not be assessable income of the holder other than under the FIF rules
 
@@ -60,6 +60,6 @@
 
 ## History
 
-- Section GB 45(2)(b): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section GB 45(2)﻿(b): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section GB 45(3) *acceptable property*: amended (with effect on 1 April 2008), on 6 October 2009, by section 241 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 45 list of defined terms *LAQC*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

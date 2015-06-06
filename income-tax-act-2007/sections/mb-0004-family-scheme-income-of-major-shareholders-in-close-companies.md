@@ -12,8 +12,7 @@
 
 - **(3)** For the purposes of subsection (2), the relevant amount is calculated using the formula—
 
-| (person's interest + attributed interest) × (income − dividends). |
-| --- |
+> (person’s interest + attributed interest) × (income − dividends).
 
 ### Definition of items in formula in subsection (3)
 
@@ -29,11 +28,9 @@
 
 ### Second formula: attributed interest
 
-- **(5)** For the purposes of the item attributed interest in subsection (4)(b), the relevant amount is calculated using the formula—
+- **(5)** For the purposes of the item attributed interest in subsection (4)﻿(b), the relevant amount is calculated using the formula—
 
-| dependent child interest |
-| --- |
-| relevant major shareholders. |
+> dependent child interest ÷ relevant major shareholders.
 
 ### Definition of items in formula in subsection (5)
 
@@ -51,7 +48,7 @@
 
     - **(ii)** the person's spouse, civil union partner, or de facto partner:
 
-    - **(iii)** principal caregivers of the dependent children described in paragraph (a)(i) and (ii), but ignoring principal caregivers already counted under subparagraphs (i) and (ii) of this paragraph.
+    - **(iii)** principal caregivers of the dependent children described in paragraph (a)﻿(i) and (ii), but ignoring principal caregivers already counted under subparagraphs (i) and (ii) of this paragraph.
 
 *Defined in this Act: amount, civil union partner, close company, de facto partner, dependent child, dividend, family scheme income, income year, major shareholder, net income, principal caregiver, share, spouse, voting interest*
 

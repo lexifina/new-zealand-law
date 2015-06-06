@@ -6,7 +6,7 @@
 
   - **(a)** a person incurs expenditure for an income year for which they are allowed a deduction that is limited under 1 or more of sections DG 12 to DG 14; and
 
-  - **(b)** the income year is an income year in which section DG 16(1)(b) applies.
+  - **(b)** the income year is an income year in which section DG 16(1)﻿(b) applies.
 
 ### How this section applies: first looping rule
 
@@ -54,7 +54,7 @@
 
 ### Recalculation of outstanding profit balance
 
-- **(7)** For the purposes of subsections (4) and (5)(b), the amount that is the outstanding profit balance must be recalculated on each application, being reduced by an amount equal to the amount of any deduction counted.
+- **(7)** For the purposes of subsections (4) and (5)﻿(b), the amount that is the outstanding profit balance must be recalculated on each application, being reduced by an amount equal to the amount of any deduction counted.
 
 ### Zero result
 
@@ -75,5 +75,5 @@
 
 ## History
 
-- Section DG 18: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 18: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DG 18 example: amended (with effect on 1 April 2013), on 30 June 2014, by section 59 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

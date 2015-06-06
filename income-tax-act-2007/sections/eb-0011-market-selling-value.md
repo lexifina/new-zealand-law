@@ -14,7 +14,7 @@
 
 ### Expected costs of selling
 
-- **(3)** For the purposes of subsection (2)(b), the expected costs of selling the stock are the costs that the person usually incurs for the following:
+- **(3)** For the purposes of subsection (2)﻿(b), the expected costs of selling the stock are the costs that the person usually incurs for the following:
 
   - **(a)** transport:
 

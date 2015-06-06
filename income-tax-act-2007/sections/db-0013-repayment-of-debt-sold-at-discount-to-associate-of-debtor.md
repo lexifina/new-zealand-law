@@ -2,7 +2,7 @@
 
 ### Deduction
 
-- **(1)** When section EW 49(5)(b) (Income and deduction when debt sold at discount to associate of debtor) applies, the debtor is allowed a deduction for the amount quantified in that subsection.
+- **(1)** When section EW 49(5)﻿(b) (Income and deduction when debt sold at discount to associate of debtor) applies, the debtor is allowed a deduction for the amount quantified in that subsection.
 
 ### Link with subpart DA
 

@@ -8,9 +8,9 @@
 
   - **(b)** the trustee chooses to allocate some or all of the amount that is in the person’s adverse event income equalisation account on the date of the person’s death to an accounting year or years after that date.
 
-### Accounting year or years for purposes of subsection (1)(b)
+### Accounting year or years for purposes of subsection (1)﻿(b)
 
-- **(2)** For the purposes of subsection (1)(b), the accounting year or years must be within the earlier of—
+- **(2)** For the purposes of subsection (1)﻿(b), the accounting year or years must be within the earlier of—
 
   - **(a)** the 3 years after the date of the person’s death; and
 

@@ -22,18 +22,18 @@
 
 - **(2)** A benefit that an employer provides to an employee is not a fringe benefit if it—
 
-  - **(a)** is in substitution for an allowance described in subsection (1)(b); and
+  - **(a)** is in substitution for an allowance described in subsection (1)﻿(b); and
 
   - **(b)** is brought about because the employee has a temporary change in their place of work while in the same employment; and
 
   - **(c)** reimburses the employee for transport costs that would have been incurred relating to travel by 1 or more of the employee’s spouse, civil union partner, or de facto partner, and relatives for the purpose of visiting the employee in the temporary place of work; and
 
-  - **(d)** has a value that is no more than the amount that would be provided under the allowance described in subsection (1)(b).
+  - **(d)** has a value that is no more than the amount that would be provided under the allowance described in subsection (1)﻿(b).
 
 *Defined in this Act: employee, employer, employment, exempt income, fringe benefit, pay, relative*
 
 ## History
 
-- Section CX 19(1)(b)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 53 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CX 19(1)(c): added (with effect on 1 April 2008), on 6 October 2009, by section 53 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CX 19(1)(c): amended, on 1 April 2015, by section 35 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CX 19(1)﻿(b)﻿(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 53 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 19(1)﻿(c): added (with effect on 1 April 2008), on 6 October 2009, by section 53 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 19(1)﻿(c): amended, on 1 April 2015, by section 35 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

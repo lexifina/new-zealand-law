@@ -22,7 +22,7 @@
 
   - **(c)** the imputation credit in subsection (2) is referred to in table O1: imputation credits, row 24 (elimination of double debit):
 
-  - **(d)** the imputation debit in subsection (2)(a) is referred to in table O2: imputation debits, row 6 (refund from tax pooling account).
+  - **(d)** the imputation debit in subsection (2)﻿(a) is referred to in table O2: imputation debits, row 6 (refund from tax pooling account).
 
 ### Credit date
 

@@ -4,7 +4,7 @@
 
 - **(1)** This section applies for the purposes of section DU 7 (Deduction for certain mining expenditure spread on basis of units of production) when a mineral miner—
 
-  - **(a)** incurs expenditure described in section DU 6(1)(a) (Deduction for certain mining expenditure spread over assumed life of mine) on or in relation to their mining operations or associated mining operations in a mining permit area; and
+  - **(a)** incurs expenditure described in section DU 6(1)﻿(a) (Deduction for certain mining expenditure spread over assumed life of mine) on or in relation to their mining operations or associated mining operations in a mining permit area; and
 
   - **(b)** starts to use the permit area to derive income; and
 
@@ -19,21 +19,19 @@
 ### Election
 
 - **(2)** The mineral miner may make an election to apply this section in relation to the permit area in a return of income for an income year that is the first year in which the miner's commercial production of a listed industrial mineral from the mining permit area starts.
-  The election is irrevocable and applies only to expenditure referred to in subsection (1)(a).
+  The election is irrevocable and applies only to expenditure referred to in subsection (1)﻿(a).
 
 ### Reserve depletion method
 
 - **(3)** The deduction for the expenditure incurred by the mineral miner and allocated to an income year is calculated using the formula—
 
-| (reserve expenditure − previous expenditure) | × | reserve depletion for the year |
-| --- | --- | --- |
-| proven and probable reserves. |  |  |
+> (reserve expenditure − previous expenditure)× reserve depletion for the year ÷ proven and probable reserves.
 
 ### Definition of items in formula
 
 - **(4)** In the formula,—
 
-  - **(a)** **reserve expenditure** is the total amount of the mineral miner's expenditure described in section DU 6(1)(a) for the permit area for the income year and earlier income years to which this section applies:
+  - **(a)** **reserve expenditure** is the total amount of the mineral miner's expenditure described in section DU 6(1)﻿(a) for the permit area for the income year and earlier income years to which this section applies:
 
   - **(b)** **previous expenditure** is the total expenditure for the permit area that has been allocated to an earlier income year to which this section applied:
 
@@ -43,7 +41,7 @@
 
 ### Appropriate units of measure
 
-- **(5)** In subsection (4)(c) and (d), the amount must be expressed in an appropriate unit of measure as set out in the mineral miner's reserve statement, and must be the same measure used in the formula for the items defined in those paragraphs.
+- **(5)** In subsection (4)﻿(c) and (d), the amount must be expressed in an appropriate unit of measure as set out in the mineral miner's reserve statement, and must be the same measure used in the formula for the items defined in those paragraphs.
 
 ### Mines and mining permit areas
 
@@ -63,5 +61,5 @@
 ## History
 
 - Section EJ 20E: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 50 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EJ 20E(4)(a): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 74(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EJ 20E(4)﻿(a): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 74(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EJ 20E list of defined terms *mining development expenditure*: repealed (with effect on 1 April 2014), on 30 June 2014, by section 74(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

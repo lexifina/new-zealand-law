@@ -6,7 +6,7 @@
 
 ### Other assets
 
-- **(2)** A deduction for expenditure incurred to acquire an asset of the kind described in section CT 7(1)(b) or (c) (Meaning of petroleum mining asset) is attributable to—
+- **(2)** A deduction for expenditure incurred to acquire an asset of the kind described in section CT 7(1)﻿(b) or (c) (Meaning of petroleum mining asset) is attributable to—
 
   - **(a)** the asset; and
 

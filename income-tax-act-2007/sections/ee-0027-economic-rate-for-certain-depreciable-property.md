@@ -34,9 +34,7 @@
 
 - **(5)** The formula is—
 
-| 2 |
-| --- |
-| estimated useful life. |
+> 2 ÷ estimated useful life.
 
 ### Definition of item in formula
 

@@ -12,7 +12,7 @@
 
 ### Buildings
 
-- **(2)** This section applies to a building that meets the requirements of subsection (1)(a) and (c) if—
+- **(2)** This section applies to a building that meets the requirements of subsection (1)﻿(a) and (c) if—
 
   - **(a)** the building has been irreparably damaged and rendered useless for the purpose of deriving income; and
 

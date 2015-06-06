@@ -55,6 +55,6 @@
 - Section FE 36 heading: amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 64(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 36(1): amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 64(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 36(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 227(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 36(4)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 227(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 36(5)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 227(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 36(6)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 227(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 36(4)﻿(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 227(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 36(5)﻿(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 227(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 36(6)﻿(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 227(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

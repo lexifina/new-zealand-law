@@ -16,7 +16,7 @@
 
 ### Requirement for current year
 
-- **(3)** For the tax year in which the person uses a GST ratio, they must be liable to file a return under the Goods and Services Tax Act 1985 for a 2-month or a 1-month period under section 15(1)(b) and (c) of that Act.
+- **(3)** For the tax year in which the person uses a GST ratio, they must be liable to file a return under the Goods and Services Tax Act 1985 for a 2-month or a 1-month period under section 15(1)﻿(b) and (c) of that Act.
 
 ### When election applies
 
@@ -31,5 +31,5 @@
 ## History
 
 - Section RC 16(2): amended, on 1 April 2008, by section 531(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RC 16(2)(b): amended, on 1 April 2008, by section 531(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 16(2)﻿(b): amended, on 1 April 2008, by section 531(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 16(5): amended, on 1 April 2008, by section 531(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

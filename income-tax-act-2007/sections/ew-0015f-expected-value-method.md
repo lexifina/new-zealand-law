@@ -22,7 +22,7 @@
 
 ### Exception for some group members and financial arrangements
 
-- **(1B)** A person who is a member of a group of companies and has notified an election under subsection (1)(d) is not required under this section to use the expected value method for a financial arrangement if—
+- **(1B)** A person who is a member of a group of companies and has notified an election under subsection (1)﻿(d) is not required under this section to use the expected value method for a financial arrangement if—
 
   - **(a)** the person does not have a business of a substantially similar nature to a business of another company in the group; and
 
@@ -49,11 +49,11 @@
 ## History
 
 - Section EW 15F: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 15F(1)(bb): inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by section 77(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EW 15F(1)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 137(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15F(1)(c)(ii): amended (with effect on 1 April 2008), on 7 September 2010, by section 37 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EW 15F(1)(c)(iii): added (with effect on 1 April 2008), on 7 September 2010, by section 37 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EW 15F(1)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 137(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15F(1)﻿(bb): inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by section 77(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 15F(1)﻿(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 137(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15F(1)﻿(c)﻿(ii): amended (with effect on 1 April 2008), on 7 September 2010, by section 37 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EW 15F(1)﻿(c)﻿(iii): added (with effect on 1 April 2008), on 7 September 2010, by section 37 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EW 15F(1)﻿(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 137(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 137(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 137(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F(3) heading: repealed (with effect on 1 October 2008), on 6 October 2009, pursuant to section 137(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

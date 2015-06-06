@@ -6,7 +6,7 @@
 
 ### Below threshold
 
-- **(2)** If the taxable value of a benefit under section RD 47(1)(c) and (d) is under the relevant threshold, the employer must either—
+- **(2)** If the taxable value of a benefit under section RD 47(1)﻿(c) and (d) is under the relevant threshold, the employer must either—
 
   - **(a)** attribute all fringe benefits with an annual taxable value under the relevant threshold that fall within the particular category; or
 
@@ -14,7 +14,7 @@
 
 ### Exception for subsidised transport
 
-- **(3)** Despite section RD 47(1)(c)(i), if the employer provides subsidised transport under section CX 9 (Subsidised transport) with a taxable value over the threshold, they may pool the value of the benefit under section RD 53 if all their employees have the same or a similar entitlement to the fringe benefit.
+- **(3)** Despite section RD 47(1)﻿(c)﻿(i), if the employer provides subsidised transport under section CX 9 (Subsidised transport) with a taxable value over the threshold, they may pool the value of the benefit under section RD 53 if all their employees have the same or a similar entitlement to the fringe benefit.
 
 ### Amending thresholds
 

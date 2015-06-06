@@ -36,7 +36,7 @@
 
 ### Determining amount of gain
 
-- **(5)** For the purposes of subsection (4)(c),—
+- **(5)** For the purposes of subsection (4)﻿(c),—
 
   - **(a)** the profit does not include—
 
@@ -58,9 +58,9 @@
 
 ## History
 
-- Section HC 15(4)(cb): inserted, on 1 April 2014, by section 83(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section HC 15(4)(cc): inserted, on 1 April 2014, by section 83(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section HC 15(5)(a)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 262(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 15(4)﻿(cb): inserted, on 1 April 2014, by section 83(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section HC 15(4)﻿(cc): inserted, on 1 April 2014, by section 83(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section HC 15(5)﻿(a)﻿(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 262(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 15 list of defined terms *1973 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 15 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 15 list of defined terms *1990 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -12,9 +12,7 @@
 
 - **(2)** The rate is the rate calculated using the formula—
 
-| 1 |
-| --- |
-| legal life. |
+> 1 ÷ legal life.
 
 ### Definition of item in formula
 

@@ -22,7 +22,7 @@
 
   - **(c)** the imputation credit in subsection (2) is referred to in table O19: imputation credits of consolidated imputation groups, row 18 (elimination of double debit):
 
-  - **(d)** the imputation debit in subsection (2)(a) is referred to in table O20: imputation debits of consolidated imputation groups, row 6 (refund from tax pooling account).
+  - **(d)** the imputation debit in subsection (2)﻿(a) is referred to in table O20: imputation debits of consolidated imputation groups, row 6 (refund from tax pooling account).
 
 ### Credit date
 

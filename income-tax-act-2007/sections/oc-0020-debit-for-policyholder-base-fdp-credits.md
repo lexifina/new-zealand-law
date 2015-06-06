@@ -13,7 +13,7 @@
 
 - **(3)** The debit date is the last day of the tax year.
 
-*Defined in this Act: FDP credit, FDP debit, life insurer, policyholder base, tax year*
+*Defined in this Act: FDP company, FDP credit, FDP debit, life insurer, policyholder base, tax year*
 
 ## History
 

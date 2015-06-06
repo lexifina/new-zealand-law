@@ -24,7 +24,7 @@
 
 ### Suspended recovery income
 
-- **(2)** The amount (the *excess recovery*) by which the insurance income referred to in subsection (1)(b) exceeds the deductions referred to in subsection (1)(b) is not income of the person except to the extent of the amount (the *suspended recovery income*) remaining after adjustment under subsection (3) that is attributed to an income year by subsection (5).
+- **(2)** The amount (the *excess recovery*) by which the insurance income referred to in subsection (1)﻿(b) exceeds the deductions referred to in subsection (1)﻿(b) is not income of the person except to the extent of the amount (the *suspended recovery income*) remaining after adjustment under subsection (3) that is attributed to an income year by subsection (5).
 
 ### Effect of purchase of replacement property
 
@@ -90,13 +90,13 @@
 
 - Section CZ 25: inserted (with effect on 4 September 2010), on 2 November 2012, by section 19 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CZ 25(1): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section CZ 25(1)(a)(i): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section CZ 25(1)(a)(ii): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section CZ 25(1)(a)(ii): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section CZ 25(1)(b): replaced (with effect on 4 September 2010), on 27 February 2014, by section 28(5) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section CZ 25(1)(c): replaced (with effect on 4 September 2010), on 27 February 2014, by section 28(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(1)﻿(a)﻿(i): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(1)﻿(a)﻿(ii): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(1)﻿(a)﻿(ii): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(1)﻿(b): replaced (with effect on 4 September 2010), on 27 February 2014, by section 28(5) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(1)﻿(c): replaced (with effect on 4 September 2010), on 27 February 2014, by section 28(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(2): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section CZ 25(3)(a): replaced (with effect on 4 September 2010), on 27 February 2014, by section 28(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section CZ 25(4)(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(9) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(3)﻿(a): replaced (with effect on 4 September 2010), on 27 February 2014, by section 28(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(4)﻿(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(9) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(5) heading: amended (with effect on 4 September 2010), on 27 February 2014, by section 28(10) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section CZ 25(5)(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(11) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(5)﻿(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 28(11) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

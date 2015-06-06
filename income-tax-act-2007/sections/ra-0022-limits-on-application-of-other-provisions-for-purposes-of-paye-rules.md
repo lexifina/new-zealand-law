@@ -8,7 +8,7 @@
 
     - **(i)** an amount of tax for a PAYE income payment that an employer or PAYE intermediary is required to make under the PAYE rules:
 
-    - **(ii)** an amount that an employer must subtract under the sections referred to in subsection (2)(b) to (d):
+    - **(ii)** an amount that an employer must subtract under the sections referred to in subsection (2)﻿(b) to (d):
 
   - **(b)** the bringing of separate proceedings or separate treatment for the collection, recovery, or imposition of penalties in relation to an amount of a combined tax and earner-related payment.
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section RA 22(2)(d): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section RA 22(2)﻿(d): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

@@ -6,7 +6,7 @@
 
   - **(a)** a person owns an item that is a commercial building (the *building*), and the building is depreciable property with an annual rate of 0%, in an income year; and
 
-  - **(b)** the item starting pool described in subsection (3)(a) is greater than the total of all deductions allowed under this section for income years before the income year; and
+  - **(b)** the item starting pool described in subsection (3)﻿(a) is greater than the total of all deductions allowed under this section for income years before the income year; and
 
   - **(c)** the person has been allowed a deduction for an amount of depreciation loss for the building for the 2010–11 income year and the person has not disposed of it since then; and
 
@@ -20,9 +20,7 @@
 
 - **(2)** Except as provided by subsection (6), the person is treated as having a loss for the income year equal to the amount calculated using the formula—
 
-| starting pool |  | × |  | 0.02 |  | × |  | whole months |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | 12. |  |  |  |  |  |
+> starting pool × 0.02 × whole months ÷ 12.
 
 ### Definition of items in formula
 
@@ -34,7 +32,7 @@
 
 ### Starting pool: formula
 
-- **(4)** For the purposes of subsection (3)(a), the amount is calculated using the formula—
+- **(4)** For the purposes of subsection (3)﻿(a), the amount is calculated using the formula—
 
 > (0.15 × building atv) − fitout atv.
 
@@ -52,7 +50,7 @@
 
 ### Exception: deductible amount
 
-- **(6)** Despite subsection (2), if the item starting pool described in subsection (3)(a), reduced by the total of all deductions allowed under this section for income years before the income year, is equal to an amount (the *deductible amount*) that is smaller than the amount given by the formula in subsection (2) (the *formula amount*), then the person is treated as having a loss for the income year equal to the deductible amount instead of the formula amount.
+- **(6)** Despite subsection (2), if the item starting pool described in subsection (3)﻿(a), reduced by the total of all deductions allowed under this section for income years before the income year, is equal to an amount (the *deductible amount*) that is smaller than the amount given by the formula in subsection (2) (the *formula amount*), then the person is treated as having a loss for the income year equal to the deductible amount instead of the formula amount.
 
 ### Treatment of amounts under specific and general rules for deductions
 

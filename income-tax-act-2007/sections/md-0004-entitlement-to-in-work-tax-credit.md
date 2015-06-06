@@ -16,5 +16,5 @@
 - Section MD 4(1): amended, on 1 April 2008, by section 469(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 4(2) heading: amended, on 1 April 2008, by section 469(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 4(2): amended, on 1 April 2008, by section 469(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 4 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 469(6)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 4 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 469(6)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 4 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 469(6)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 4 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 469(6)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

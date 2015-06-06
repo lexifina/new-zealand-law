@@ -29,5 +29,5 @@
 ## History
 
 - Section EE 44(1): amended (with effect on 1 April 2008), on 21 December 2010, by section 51 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section EE 44(2)(c): amended (with effect on 4 September 2010), on 29 August 2011, by section 24 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EE 44(2)(d): added (with effect on 4 September 2010), on 29 August 2011, by section 24 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EE 44(2)﻿(c): amended (with effect on 4 September 2010), on 29 August 2011, by section 24 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EE 44(2)﻿(d): added (with effect on 4 September 2010), on 29 August 2011, by section 24 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

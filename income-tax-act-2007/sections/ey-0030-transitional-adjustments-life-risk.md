@@ -19,7 +19,7 @@
 
   - **(a)** the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
 
-  - **(b)** the policy meets the relevant requirements for the relevant period described in subsection (5)(a) to (c); and
+  - **(b)** the policy meets the relevant requirements for the relevant period described in subsection (5)﻿(a) to (c); and
 
   - **(c)** the amount of life insurance cover at the finish of a cover review period, or at the finish of any shorter period, if the life insurer chooses to measure within the cover review period, has not increased by more than the greater of 10% and the percentage change in the consumer price index for the relevant period, as compared to the amount of life insurance cover at the beginning of the relevant cover review period; and
 
@@ -31,7 +31,7 @@
 
   - **(a)** the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
 
-  - **(b)** the policy meets the requirements for the period described in subsection (5)(c), or, looking through to the individual lives covered or relevant underlying life insurance policy, to the extent to which the policy meets the requirements for the period described in subsection (5)(a), (b), or (c); and
+  - **(b)** the policy meets the requirements for the period described in subsection (5)﻿(c), or, looking through to the individual lives covered or relevant underlying life insurance policy, to the extent to which the policy meets the requirements for the period described in subsection (5)﻿(a), (b), or (c); and
 
   - **(c)** to the extent to which, looking through to and in relation to the individual lives covered or relevant underlying policy,—
 
@@ -53,7 +53,7 @@
 
   - **(a)** the life insurer has no policyholder base income or policyholder base allowable deduction for the policy; and
 
-  - **(b)** the policy, if it is a credit card repayment insurance, meets the requirements for the period described in subsection (5)(c), or, if it is a workplace group policy, meets the requirements for the period described in subsection (5)(d); and
+  - **(b)** the policy, if it is a credit card repayment insurance, meets the requirements for the period described in subsection (5)﻿(c), or, if it is a workplace group policy, meets the requirements for the period described in subsection (5)﻿(d); and
 
   - **(c)**
 
@@ -61,7 +61,7 @@
 
 ### Requirements and periods for which this section applies
 
-- **(5)** The following are the requirements and periods for the purposes of subsections (2)(b), (3)(b), and (4)(b), for a policy:
+- **(5)** The following are the requirements and periods for the purposes of subsections (2)﻿(b), (3)﻿(b), and (4)﻿(b), for a policy:
 
   - **(a)** for a life insurance policy for which only 1 premium is ever payable, or for which the amount of each premium is the same, the period that—
 
@@ -73,7 +73,7 @@
 
     - **(i)** the day that is the last day of the continuous rate period:
 
-    - **(ii)** whichever day described in paragraph (c)(i) and (ii) is earlier:
+    - **(ii)** whichever day described in paragraph (c)﻿(i) and (ii) is earlier:
 
   - **(c)** for a life insurance policy for which the premium may vary each year, the period that starts on the grandparenting start day and ends on the earlier of the following:
 
@@ -89,7 +89,7 @@
 
 ### When this section does not apply: life insurance cover increase for whole cover review period
 
-- **(5B)** This section does not apply for a policy for the whole of an income year if a cover review period finishes in the year and, for that cover review period, there has been an increase in the amount of life insurance cover as described in subsection (2)(c) or (3)(e) and the life insurer has not made an election for measuring within the cover review period under those subsections.
+- **(5B)** This section does not apply for a policy for the whole of an income year if a cover review period finishes in the year and, for that cover review period, there has been an increase in the amount of life insurance cover as described in subsection (2)﻿(c) or (3)﻿(e) and the life insurer has not made an election for measuring within the cover review period under those subsections.
 
 ### When this section does not apply: continuity
 
@@ -180,42 +180,42 @@
 ## History
 
 - Section EY 30: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 30(1)(a): replaced (with effect on 1 July 2010), on 2 November 2012, by section 55(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EY 30(1)(a): replaced (with effect on 1 July 2010), on 2 November 2012, by section 55(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EY 30(1)(b): amended (with effect on 1 July 2010), on 2 November 2012, by section 55(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 30(1)﻿(a): replaced (with effect on 1 July 2010), on 2 November 2012, by section 55(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 30(1)﻿(a): replaced (with effect on 1 July 2010), on 2 November 2012, by section 55(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 30(1)﻿(b): amended (with effect on 1 July 2010), on 2 November 2012, by section 55(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EY 30(1B) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(1B): inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(2): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(2): amended, on 1 July 2010, by section 38(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EY 30(2)(c): substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EY 30(2)(d): added (with effect on 1 July 2010), on 7 September 2010, by section 50(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EY 30(3) heading: substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(4)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EY 30(3): amended (with effect on 1 July 2010), on 2 November 2012, by section 55(3)(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EY 30(3): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(4)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EY 30(3)(b): amended (with effect on 1 July 2010), on 2 November 2012, by section 55(3)(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EY 30(3)(b): amended (with effect on 1 July 2010), on 21 December 2010, by section 59(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section EY 30(3)(b): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(4)(c) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EY 30(3)(b): amended, on 1 July 2010, by section 38(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EY 30(3)(c): replaced (with effect on 1 July 2010), on 2 November 2012, by section 55(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EY 30(3)(e): substituted (with effect on 1 July 2010), on 21 December 2010, by section 59(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EY 30(2)﻿(c): substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(2)﻿(d): added (with effect on 1 July 2010), on 7 September 2010, by section 50(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(3) heading: substituted (with effect on 1 July 2010), on 7 September 2010, by section 50(4)﻿(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(3): amended (with effect on 1 July 2010), on 2 November 2012, by section 55(3)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 30(3): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(4)﻿(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(3)﻿(b): amended (with effect on 1 July 2010), on 2 November 2012, by section 55(3)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 30(3)﻿(b): amended (with effect on 1 July 2010), on 21 December 2010, by section 59(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EY 30(3)﻿(b): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(4)﻿(c) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(3)﻿(b): amended, on 1 July 2010, by section 38(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(3)﻿(c): replaced (with effect on 1 July 2010), on 2 November 2012, by section 55(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EY 30(3)﻿(e): substituted (with effect on 1 July 2010), on 21 December 2010, by section 59(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 30(4) heading: amended, on 1 July 2010, by section 38(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(4): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(6) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(4): amended, on 1 July 2010, by section 38(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EY 30(4)(b): substituted, on 1 July 2010, by section 38(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EY 30(4)(c): repealed, on 1 July 2010, by section 38(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(4)﻿(b): substituted, on 1 July 2010, by section 38(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(4)﻿(c): repealed, on 1 July 2010, by section 38(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(5): amended, on 1 July 2010, by section 38(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EY 30(5)(b): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(7) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EY 30(5)(c)(ii): amended, on 1 July 2010, by section 38(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EY 30(5)(d): added, on 1 July 2010, by section 38(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(5)﻿(b): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(7) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(5)﻿(c)﻿(ii): amended, on 1 July 2010, by section 38(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30(5)﻿(d): added, on 1 July 2010, by section 38(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(5B) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(8) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(5B): inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(8) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(5C) heading: inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(8) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(5C): inserted (with effect on 1 July 2010), on 7 September 2010, by section 50(8) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(7): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(9) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EY 30(8)(a): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(10) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EY 30(8)(b): amended (with effect on 1 July 2010), on 21 December 2010, by section 59(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section EY 30(8)(b): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(11) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EY 30(8)(c): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(12) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(8)﻿(a): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(10) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(8)﻿(b): amended (with effect on 1 July 2010), on 21 December 2010, by section 59(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EY 30(8)﻿(b): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(11) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30(8)﻿(c): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(12) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30(11) heading: substituted, on 1 July 2010, by section 38(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(11): substituted, on 1 July 2010, by section 38(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(11): amended (with effect on 1 July 2010), on 7 September 2010, by section 50(13) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

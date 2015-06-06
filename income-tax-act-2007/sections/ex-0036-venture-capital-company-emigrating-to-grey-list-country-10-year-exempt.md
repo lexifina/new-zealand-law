@@ -37,6 +37,6 @@ A person’s rights in a FIF in an income year are not an attributing interest i
 ## History
 
 - Section EX 36(d): amended, on 1 April 2008, by section 387(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 36(e)(i): substituted, on 1 April 2008, by section 387(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 36(h)(i): substituted, on 1 April 2008, by section 387(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 36(h)(ii): substituted, on 1 April 2008, by section 387(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 36(e)﻿(i): substituted, on 1 April 2008, by section 387(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 36(h)﻿(i): substituted, on 1 April 2008, by section 387(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 36(h)﻿(ii): substituted, on 1 April 2008, by section 387(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

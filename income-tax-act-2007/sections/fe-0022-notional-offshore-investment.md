@@ -8,9 +8,7 @@
 
 - **(2)** The amount of notional offshore investment is calculated using the formula—
 
-| (foreign tax credits − threshold) × 12 |
-| --- |
-| tax rate × interest rate of return × months. |
+> (foreign tax credits − threshold) × 12÷ (tax rate × interest rate of return × months).
 
 ### Definition of items in formula
 
@@ -44,4 +42,4 @@
 
 ## History
 
-- Section FE 22(3)(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section FE 22(3)﻿(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

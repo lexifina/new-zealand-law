@@ -22,7 +22,7 @@
 
 ### Consolidation provisions
 
-- **(3)** Sections FM 4 and FM 5 (which relate to the liabilities of group companies) override subsection (1)(b).
+- **(3)** Sections FM 4 and FM 5 (which relate to the liabilities of group companies) override subsection (1)﻿(b).
 
 ### Tax advantage arrangements and determinations
 
@@ -60,9 +60,9 @@
 
 ## History
 
-- Section OP 6(2)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 446(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6(2)(ab): inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6(2)(ac): inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(2)﻿(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 446(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(2)﻿(ab): inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(2)﻿(ac): inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6(4) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6(4): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

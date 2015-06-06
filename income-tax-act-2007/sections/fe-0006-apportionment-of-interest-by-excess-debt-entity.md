@@ -9,9 +9,7 @@
 
 - **(2)** The excess debt entity is treated under section CH 9 (Interest apportionment: excess debt entity) as deriving in the income year an amount of income calculated for the income year using the formula—
 
-| (total deduction + FRD − adjust) |  | × |  | total debt − concession |  | × |  | group debt percentage − threshold amount |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | total debt |  |  | group debt percentage. |  |  |  |
+> (total deduction + FRD − adjust) × (total debt − concession) ÷ total debt× (group debt percentage − threshold amount) ÷ group debt percentage.
 
 ### Items in formula
 
@@ -31,7 +29,7 @@
 
   - **(ac)** *adjust* is—
 
-    - **(i)** zero, if the excess debt entity is not an excess debt outbound company or a natural person or trustee described in section FE 2(1)(g); or
+    - **(i)** zero, if the excess debt entity is not an excess debt outbound company or a natural person or trustee described in section FE 2(1)﻿(g); or
 
     - **(ii)** the amount (the *group finance cost*) that is the total amount for the New Zealand group found by calculating for each member of the New Zealand group the total amount (the *member finance cost*) of the items total deduction and FRD for the member, if the group finance cost is $1,000,000 or less and subparagraph (i) does not apply; or
 
@@ -41,19 +39,19 @@
 
   - **(b)** **total debt** is the total amount of the debt of the excess debt entity’s New Zealand group for the income year as calculated under section FE 15, before allowing for a reduction under section FE 13:
 
-  - **(c)** **concession** is any reduction allowed under section FE 13 in the total group debt of the excess debt entity’s New Zealand group for the income year, averaged when section FE 8(1)(a) or (b) applies:
+  - **(c)** **concession** is any reduction allowed under section FE 13 in the total group debt of the excess debt entity’s New Zealand group for the income year, averaged when section FE 8(1)﻿(a) or (b) applies:
 
   - **(d)** **group debt percentage** is the debt percentage of the excess debt entity’s New Zealand group for the income year:
 
   - **(e)** **threshold amount** is, as applicable,—
 
-    - **(i)** if the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in section FE 2(1)(g), the greater of 60% and 110% of the debt percentage of their worldwide group:
+    - **(i)** if the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in section FE 2(1)﻿(g), the greater of 60% and 110% of the debt percentage of their worldwide group:
 
-    - **(ii)** if the person is a natural person who is not described in section FE 2(1)(g), 60%:
+    - **(ii)** if the person is a natural person who is not described in section FE 2(1)﻿(g), 60%:
 
-    - **(iii)** if the excess debt entity is an excess debt outbound company, or is a trustee who is described in section FE 2(1)(g), the greater of 75% and 110% of the debt percentage of their worldwide group:
+    - **(iii)** if the excess debt entity is an excess debt outbound company, or is a trustee who is described in section FE 2(1)﻿(g), the greater of 75% and 110% of the debt percentage of their worldwide group:
 
-    - **(iv)** if the person is a natural person who is described in section FE 2(1)(g), 75%.
+    - **(iv)** if the person is a natural person who is described in section FE 2(1)﻿(g), 75%.
 
 ### Alternative calculation
 
@@ -71,14 +69,14 @@
 - Section FE 6(1) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 211(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(1): substituted (with effect on 30 June 2009), on 6 October 2009, by section 211(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(2) formula: amended (with effect on 30 June 2009), on 6 October 2009, by section 211(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 6(3)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 211(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 6(3)(a)(i): amended (with effect on 1 April 2008), on 29 August 2011, by section 45(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section FE 6(3)(ab): inserted (with effect on 30 June 2009), on 6 October 2009, by section 211(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 6(3)(ac): inserted (with effect on 30 June 2009), on 6 October 2009, by section 211(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 6(3)(ac)(ii): substituted (with effect on 23 November 2010), on 29 August 2011, by section 45(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section FE 6(3)(ac)(iii): substituted (with effect on 23 November 2010), on 29 August 2011, by section 45(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section FE 6(3)(ac)(iv): substituted (with effect on 23 November 2010), on 29 August 2011, by section 45(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section FE 6(3)(e): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 88(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section FE 6(3)﻿(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 211(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 6(3)﻿(a)﻿(i): amended (with effect on 1 April 2008), on 29 August 2011, by section 45(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section FE 6(3)﻿(ab): inserted (with effect on 30 June 2009), on 6 October 2009, by section 211(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 6(3)﻿(ac): inserted (with effect on 30 June 2009), on 6 October 2009, by section 211(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 6(3)﻿(ac)﻿(ii): substituted (with effect on 23 November 2010), on 29 August 2011, by section 45(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section FE 6(3)﻿(ac)﻿(iii): substituted (with effect on 23 November 2010), on 29 August 2011, by section 45(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section FE 6(3)﻿(ac)﻿(iv): substituted (with effect on 23 November 2010), on 29 August 2011, by section 45(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section FE 6(3)﻿(e): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 88(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section FE 6(4) heading: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 45(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(4): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 45(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(5) heading: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 45(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

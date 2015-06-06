@@ -14,9 +14,7 @@
 
 - **(3)** Despite subsection (2), if the resident passive income is not paid in cash, the amount of tax for the payment that the Maori authority must pay to the Commissioner is calculated using the formula—
 
-| (tax rate × distribution amount) |  | − |  | credit attached. |
-| --- | --- | --- | --- | --- |
-| 1 − tax rate |  |  |  |  |
+> (tax rate × distribution amount ÷ (1 − tax rate)) − credit attached.
 
 ### Definition of items in formulas
 
@@ -32,4 +30,4 @@
 
 ## History
 
-- Section RE 16(4)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 16(4)﻿(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

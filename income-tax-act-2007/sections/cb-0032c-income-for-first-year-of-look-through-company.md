@@ -14,7 +14,7 @@
 
   - **(a)** the LTC was a qualifying company that first becomes a look-through company for the income year; and
 
-  - **(b)** subsection (1)(b) does not apply for the income year.
+  - **(b)** subsection (1)﻿(b) does not apply for the income year.
 
 ### Income formula
 
@@ -28,15 +28,13 @@
 
   - **(a)** *untaxed reserves* is the amount given by the formula in subsection (5):
 
-  - **(b)** *effective interest* is the person's effective look-through interest for a look-through company on the relevant day under subsection (1)(a) or (b).
+  - **(b)** *effective interest* is the person's effective look-through interest for a look-through company on the relevant day under subsection (1)﻿(a) or (b).
 
 ### Untaxed reserves formula
 
 - **(5)** For the purposes of subsections (3) and (4), the amount of untaxed reserves is calculated using the following formula:
 
-| dividends |  | + |  | balances |  | − |  | assessable income |  | − |  | balances |  | − |  | exit exemption. |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  | tax rate |  |  |  |  |  |  |  |  |  |  |
+> dividends + balances − assessable income − (balances ÷ tax rate)− exit exemption.
 
 ### Definition of items in formula
 
@@ -64,7 +62,7 @@
 
 ### Assessable income
 
-- **(9)** *Assessable income* is the total assessable income that the company would derive by taking the actions described in subsection (7)(a) and (b) less the amount of any deduction that the company would have for taking those actions.
+- **(9)** *Assessable income* is the total assessable income that the company would derive by taking the actions described in subsection (7)﻿(a) and (b) less the amount of any deduction that the company would have for taking those actions.
 
 ### Tax rate
 
@@ -78,13 +76,13 @@
 
 - **(12)** In subsections (7) to (9) and (11), the relevant day for measuring items in the formula is—
 
-  - **(a)** the last day of the income year before the income year described in subsection (1)(a), as applicable; or
+  - **(a)** the last day of the income year before the income year described in subsection (1)﻿(a), as applicable; or
 
-  - **(b)** the day of the amalgamation described in subsection (1)(b) as applicable.
+  - **(b)** the day of the amalgamation described in subsection (1)﻿(b) as applicable.
 
 ### Income tax and refund
 
-- **(13)** For the purposes of subsection (8)(c),—
+- **(13)** For the purposes of subsection (8)﻿(c),—
 
   - **(a)** income tax payable is income tax that would, when paid, give rise to a credit in the company's imputation credit account under sections OB 4 to OB 29 (which relate to imputation credits):
 

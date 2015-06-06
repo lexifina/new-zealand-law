@@ -21,7 +21,7 @@
 - Section HM 61: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 61: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 51(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 61(1) heading: inserted, on 29 August 2011, by section 83(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section HM 61(1)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 100(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 61(1)﻿(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 100(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 61(2) heading: added, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 83(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 61(2): added, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 83(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 61 list of defined terms *foreign investment PIE*: inserted, on 29 August 2011, by section 83(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

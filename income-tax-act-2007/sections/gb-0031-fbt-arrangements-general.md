@@ -22,7 +22,7 @@
 
 ### Actual or likely benefit
 
-- **(3)** The Commissioner may apply subsection (2)(c) only in the case of a benefit that,—
+- **(3)** The Commissioner may apply subsection (2)﻿(c) only in the case of a benefit that,—
 
   - **(a)** is in fact provided by the provider to the recipient; or
 

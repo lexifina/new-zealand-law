@@ -70,8 +70,7 @@
 
 - **(8)** The amount of total distributable gains is calculated using the formula—
 
-| closing equity + distributions − opening equity − contributions. |
-| --- |
+> closing equity + distributions − opening equity − contributions.
 
 ### Definition of items in formula
 
@@ -94,5 +93,5 @@
 ## History
 
 - Section EX 32: substituted, on 1 April 2008, by section 386 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 32(1)(f): amended (with effect on 1 April 2008), on 7 December 2009, by section 29(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EX 32(9)(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 169(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 32(1)﻿(f): amended (with effect on 1 April 2008), on 7 December 2009, by section 29(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 32(9)﻿(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 169(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

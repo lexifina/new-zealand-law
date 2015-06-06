@@ -54,7 +54,7 @@
 | 3 | destruction, to enable the planting of trees on the land, of weeds or plants detrimental to the land | 5 |
 | 4 | draining of swamp or low-lying lands in the preparation of the land for the planting of trees on the land | 5 |
 | 5 | construction of roads to or on the land (including any culverts or bridges necessary for the construction), when the roads are formed and wholly or mainly metalled or sealed | 5 |
-| 6 | construction of roads to or on the land (including any culverts or bridges necessary for the construction), when the roads—aare not access tracks to which section DP 1(1)(h) applies; andbare 1 of the following:iroads that are formed and partially metalled or sealed; oriiroads that are not metalled or sealed | 20 |
+| 6 | construction of roads to or on the land (including any culverts or bridges necessary for the construction), when the roads—aare not access tracks to which section DP 1(1)﻿(h) applies; andbare 1 of the following:iroads that are formed and partially metalled or sealed; oriiroads that are not metalled or sealed | 20 |
 | 7 | construction of dams, stopbanks, irrigation or stream diversion channels, or other improvements for the purpose of conserving or conveying water for use on the land or for preventing or combating soil erosion | 5 |
 | 8 | repair of flood or erosion damage | 5 |
 | 9 | sinking of bores or wells for the purpose of supplying water for use on the land | 5 |
@@ -62,17 +62,17 @@
 | 11 | construction on the land of fences, including the purchase of wire or wire netting for the purpose of making new or existing fences rabbit-proof | 10 |
 | 12 | erection on the land of electric power lines or telephone lines | 10 |
 
-> Schedule 20: amended (with effect on 1 April 2013 and applying for an improvement made on or after the first day of the 2013–14 income year), on 30 June 2014, by section 148(1)(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+> Schedule 20: amended (with effect on 1 April 2013 and applying for an improvement made on or after the first day of the 2013–14 income year), on 30 June 2014, by section 148(1)﻿(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
-> Schedule 20: amended (with effect on 1 April 2013 and applying for an improvement made on or after the first day of the 2013–14 income year), on 30 June 2014, by section 148(1)(b) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+> Schedule 20: amended (with effect on 1 April 2013 and applying for an improvement made on or after the first day of the 2013–14 income year), on 30 June 2014, by section 148(1)﻿(b) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
-> Schedule 20: amended (with effect on 1 April 2013 and applying for an improvement made on or after the first day of the 2013–14 income year), on 30 June 2014, by section 148(1)(c) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+> Schedule 20: amended (with effect on 1 April 2013 and applying for an improvement made on or after the first day of the 2013–14 income year), on 30 June 2014, by section 148(1)﻿(c) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
-> Schedule 20: amended (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 104(1)(a) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+> Schedule 20: amended (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 104(1)﻿(a) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-> Schedule 20: amended (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 104(1)(b) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+> Schedule 20: amended (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 104(1)﻿(b) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-> Schedule 20: amended (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 104(1)(c) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+> Schedule 20: amended (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 104(1)﻿(c) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 > Schedule 20 part G clause 6(a): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 

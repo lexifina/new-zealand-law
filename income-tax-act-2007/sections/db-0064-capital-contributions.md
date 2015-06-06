@@ -27,7 +27,7 @@
 ## History
 
 - Section DB 64: inserted (with effect on 20 May 2010), on 28 May 2010 (applying for capital contributions derived after 20 May 2010), by section 76(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section DB 64(1)(b): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by section 29(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DB 64(1)﻿(b): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by section 29(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DB 64(2) heading: replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by section 29(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DB 64(2): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by section 29(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DB 64 list of defined terms *capital contribution property*: inserted (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by section 29(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

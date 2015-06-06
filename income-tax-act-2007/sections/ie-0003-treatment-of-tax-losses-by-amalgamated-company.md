@@ -14,7 +14,7 @@
 
 ### Attributed CFC net losses and FIF net losses
 
-- **(3)** For the purposes of subsection (1)(b), if the tax loss is an attributed controlled foreign company (CFC) net loss or a foreign investment fund (FIF) net loss, it may be made available only to a wholly-owned group of companies.
+- **(3)** For the purposes of subsection (1)﻿(b), if the tax loss is an attributed controlled foreign company (CFC) net loss or a foreign investment fund (FIF) net loss, it may be made available only to a wholly-owned group of companies.
 
 ### Relationship with sections IA 3 and IA 4
 

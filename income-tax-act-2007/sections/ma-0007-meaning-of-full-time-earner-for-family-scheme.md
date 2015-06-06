@@ -14,7 +14,7 @@
 
   - **(a)** a person who is employed in a pay period that is longer than 1 week is treated as undertaking the employment activities to a uniform daily extent for the period:
 
-  - **(b)** a person who is employed becomes incapacitated as described in subsection (3) and is unable to undertake employment in a week in which but for the incapacity they would be employed for the number of hours set out in subsection (1)(a) and (b) is treated as having been employed for the hours referred to:
+  - **(b)** a person who is employed becomes incapacitated as described in subsection (3) and is unable to undertake employment in a week in which but for the incapacity they would be employed for the number of hours set out in subsection (1)﻿(a) and (b) is treated as having been employed for the hours referred to:
 
   - **(c)** a person who is taking parental leave under the Parental Leave and Employment Protection Act 1987 for which a parental leave payment under Part 7A of that Act is payable, is treated as employed in the week for the number of hours for which they would have worked but for the period of parental leave:
 
@@ -23,7 +23,7 @@
 
 ### Incapacity
 
-- **(3)** The incapacity referred to in subsection (2)(b) and (d) is an incapacity due to—
+- **(3)** The incapacity referred to in subsection (2)﻿(b) and (d) is an incapacity due to—
 
   - **(a)** personal injury by accident for which an accident compensation earnings-related payment has been, is being, or will be paid:
 
@@ -40,9 +40,9 @@
 ## History
 
 - Section MA 7(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 349(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section MA 7(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 349(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section MA 7(2)(c): amended (with effect on 1 April 2008), on 2 November 2012, by section 120(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section MA 7(2)(d): inserted (with effect on 1 April 2008), on 2 November 2012, by section 120(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section MA 7(2)(d): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
+- Section MA 7(2)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 349(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MA 7(2)﻿(c): amended (with effect on 1 April 2008), on 2 November 2012, by section 120(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MA 7(2)﻿(d): inserted (with effect on 1 April 2008), on 2 November 2012, by section 120(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MA 7(2)﻿(d): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
 - Section MA 7(3): replaced, on 31 March 2015, by section 13 of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section MA 7 list of defined terms *employment*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 349(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

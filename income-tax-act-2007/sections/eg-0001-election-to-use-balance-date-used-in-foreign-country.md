@@ -18,11 +18,11 @@
 
 ### Election to allocate
 
-- **(2)** If the person has not already included the foreign source income or foreign expenditure in their return of income for the previous tax year, they may choose to allocate the foreign source income or the foreign expenditure to the income year referred to in subsection (1)(c).
+- **(2)** If the person has not already included the foreign source income or foreign expenditure in their return of income for the previous tax year, they may choose to allocate the foreign source income or the foreign expenditure to the income year referred to in subsection (1)﻿(c).
 
 ### How election made
 
-- **(3)** The person makes the election by including the foreign source income or foreign expenditure in their return of income for the income year referred to in subsection (1)(c).
+- **(3)** The person makes the election by including the foreign source income or foreign expenditure in their return of income for the income year referred to in subsection (1)﻿(c).
 
 ### What election applies to
 
@@ -40,11 +40,11 @@
 
 ### Timing of income
 
-- **(5)** The foreign source income and foreign expenditure to which the election applies is allocated to the income year referred to in subsection (1)(c).
+- **(5)** The foreign source income and foreign expenditure to which the election applies is allocated to the income year referred to in subsection (1)﻿(c).
 
 ### Election treated as continuing
 
-- **(6)** An election made by a person under subsection (2) applies for the income year referred to in subsection (1)(c) and all later income years, unless—
+- **(6)** An election made by a person under subsection (2) applies for the income year referred to in subsection (1)﻿(c) and all later income years, unless—
 
   - **(a)** the Commissioner agrees in writing to allow the person to revoke the election; or
 
@@ -52,11 +52,11 @@
 
 ### Net income of more than $100,000
 
-- **(7)** If subsection (6)(b) applies,—
+- **(7)** If subsection (6)﻿(b) applies,—
 
-  - **(a)** foreign source income and foreign expenditure is allocated to the income year referred to in subsection (1)(c) only if it was derived or incurred in that year; and
+  - **(a)** foreign source income and foreign expenditure is allocated to the income year referred to in subsection (1)﻿(c) only if it was derived or incurred in that year; and
 
-  - **(b)** foreign source income and foreign expenditure to which the election would have applied if subsection (6)(b) had not existed is allocated to the previous income year; and
+  - **(b)** foreign source income and foreign expenditure to which the election would have applied if subsection (6)﻿(b) had not existed is allocated to the previous income year; and
 
   - **(c)** if necessary, the previous tax year’s return is amended.
 
@@ -78,7 +78,7 @@
 
   - **(b)** if it allocates foreign source income derived or foreign expenditure incurred while the person is resident in New Zealand to a period after the person has ceased to be resident in New Zealand,—
 
-    - **(i)** the foreign source income is assessable income in the income year in which the foreign source income is allocated under this section, despite section BD 1(5)(c) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income); and
+    - **(i)** the foreign source income is assessable income in the income year in which the foreign source income is allocated under this section, despite section BD 1(5)﻿(c) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income); and
 
     - **(ii)** the foreign expenditure is allowed as a deduction in the income year to which the foreign expenditure is allocated under this section.
 
@@ -98,5 +98,5 @@
 
 - Section EG 1(6): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 69(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EG 1(10) *foreign source income*: amended, on 21 December 2010, by section 55(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section EG 1 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 55(2)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section EG 1 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 55(2)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EG 1 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 55(2)﻿(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EG 1 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 55(2)﻿(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

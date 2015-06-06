@@ -26,7 +26,7 @@
 
 ### Calculating amount
 
-- **(3)** The debit is for the greater of the amounts described in subsections (4) and (6) calculated for the income year in which the company derived the dividend referred to in subsection (2)(b).
+- **(3)** The debit is for the greater of the amounts described in subsections (4) and (6) calculated for the income year in which the company derived the dividend referred to in subsection (2)﻿(b).
 
 ### First amount
 
@@ -50,9 +50,7 @@
 
 - **(6)** The second amount is calculated using the formula—
 
-| total dividends |  | × |  | (tax liability − debits). |
-| --- | --- | --- | --- | --- |
-| taxable income |  |  |  |  |
+> (total dividends ÷ taxable income) × (tax liability − debits).
 
 ### Definition of items in formula
 
@@ -76,13 +74,13 @@
 
   - **(a)** the imputation debit in subsection (1) is referred to in table O2: imputation debits, row 18 (redemption debit):
 
-  - **(b)** the imputation debit in subsection (5)(b)(i) is referred to in table O2: imputation debits, row 14 (debit for loss of shareholder continuity):
+  - **(b)** the imputation debit in subsection (5)﻿(b)﻿(i) is referred to in table O2: imputation debits, row 14 (debit for loss of shareholder continuity):
 
-  - **(c)** the imputation debit in subsection (5)(b)(ii) is referred to in table O20: imputation debits of consolidated imputation groups, row 16 (debit for loss of shareholder continuity):
+  - **(c)** the imputation debit in subsection (5)﻿(b)﻿(ii) is referred to in table O20: imputation debits of consolidated imputation groups, row 16 (debit for loss of shareholder continuity):
 
-  - **(d)** the imputation debit in subsection (7)(d)(i) is referred to in table O2: imputation debits, row 14 (debit for loss of shareholder continuity):
+  - **(d)** the imputation debit in subsection (7)﻿(d)﻿(i) is referred to in table O2: imputation debits, row 14 (debit for loss of shareholder continuity):
 
-  - **(e)** the imputation debit in subsection (7)(d)(ii) is referred to in table O20: imputation debits of consolidated imputation groups, row 16 (debit for loss of shareholder continuity).
+  - **(e)** the imputation debit in subsection (7)﻿(d)﻿(ii) is referred to in table O20: imputation debits of consolidated imputation groups, row 16 (debit for loss of shareholder continuity).
 
 ### Debit date
 

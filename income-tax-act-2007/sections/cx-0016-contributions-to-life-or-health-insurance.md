@@ -38,7 +38,7 @@
 
 ### Life insurance: pension benefit
 
-- **(5)** The second kind of policy referred to in subsection (3) is a policy described in subsection (4), or that would be described if it met the requirements of subsection (4)(c)(i), and under which the only benefits payable are for a life assured and by way of—
+- **(5)** The second kind of policy referred to in subsection (3) is a policy described in subsection (4), or that would be described if it met the requirements of subsection (4)﻿(c)﻿(i), and under which the only benefits payable are for a life assured and by way of—
 
   - **(a)** a pension starting on or after the date on which the life assured reaches 60 years of age and continuing for the life of the employee, their spouse, civil union partner or de facto partner, or their child; or
 

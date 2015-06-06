@@ -14,8 +14,7 @@
 
 - **(2)** The mineral miner is allowed a deduction for an income year that falls within the spreading period referred to in section EJ 20C calculated using the formula—
 
-| rate × value. |
-| --- |
+> rate × value.
 
 ### Definition of items in formula
 

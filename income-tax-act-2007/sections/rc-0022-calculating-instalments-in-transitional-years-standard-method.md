@@ -8,9 +8,7 @@
 
 - **(2)** For an instalment date other than the date of the final instalment, the person must pay an amount calculated using the formula—
 
-| person's provisional tax × instalments payable |  | − |  | tax previously payable. |
-| --- | --- | --- | --- | --- |
-| total instalments |  |  |  |  |
+> (person's provisional tax × instalments payable÷ total instalments) − tax previously payable.
 
 ### Definition of items in formula
 
@@ -32,9 +30,7 @@
 
 - **(4)** For the final instalment, the person must pay an amount calculated using the formula—
 
-| person's provisional tax × transitional year days |  | − |  | tax previously payable. |
-| --- | --- | --- | --- | --- |
-| preceding year days |  |  |  |  |
+> (person's provisional tax × transitional year days÷ preceding year days) − tax previously payable.
 
 ### Definition of items in formula
 

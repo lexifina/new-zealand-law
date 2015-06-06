@@ -19,7 +19,7 @@
 ## History
 
 - Section RA 5(1) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 489(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RA 5(1)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 489(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 5(1)﻿(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 489(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 5(2) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 489(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 5(2): added (with effect on 1 April 2008), on 6 October 2009, by section 489(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 5 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 489(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

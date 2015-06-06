@@ -31,5 +31,5 @@
 ## History
 
 - Section CZ 23: inserted (with effect on 4 September 2010), on 24 May 2011, by section 4 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
-- Section CZ 23(2)(a): amended (with effect on 4 September 2010), on 30 June 2014, by section 36(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CZ 23(2)﻿(a): amended (with effect on 4 September 2010), on 30 June 2014, by section 36(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CZ 23 list of defined terms *accommodation*: inserted (with effect on 4 September 2010), on 30 June 2014, by section 36(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

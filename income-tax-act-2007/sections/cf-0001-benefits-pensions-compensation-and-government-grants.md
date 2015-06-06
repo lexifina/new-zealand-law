@@ -52,11 +52,11 @@
 
   - **(d)** a payment under the Accident Insurance Act 1998 of weekly compensation that is not recovered or recoverable:
 
-  - **(e)** a payment under a policy of personal accident or sickness insurance under section 188(1)(a) of the Accident Insurance Act 1998, as it was immediately before its repeal by section 7 of the Accident Insurance Amendment Act 2000, of compensation for loss of earnings or loss of potential earning capacity as it relates to work-related personal injury:
+  - **(e)** a payment under a policy of personal accident or sickness insurance under section 188(1)﻿(a) of the Accident Insurance Act 1998, as it was immediately before its repeal by section 7 of the Accident Insurance Amendment Act 2000, of compensation for loss of earnings or loss of potential earning capacity as it relates to work-related personal injury:
 
   - **(f)** a payment under the Accident Compensation Act 2001 paid by the Corporation as defined in that Act, of weekly compensation that is not recovered or recoverable under section 248 of that Act:
 
-  - **(g)** a payment under section 81(1)(b) of the Accident Compensation Act 2001 paid by the Corporation as defined in that Act, for attendant care as defined in schedule 1, clause 12 of that Act:
+  - **(g)** a payment under section 81(1)﻿(b) of the Accident Compensation Act 2001 paid by the Corporation as defined in that Act, for attendant care as defined in schedule 1, clause 12 of that Act:
 
   - **(h)** a personal service rehabilitation payment for a person under the Accident Compensation Act 2001
 
@@ -74,12 +74,12 @@
 
 ## History
 
-- Section CF 1(1)(d): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
-- Section CF 1(1)(h): replaced (with effect on 7 December 2014), on 31 March 2015, by section 11(1) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
-- Section CF 1(1)(i): replaced, on 31 March 2015, by section 11(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
-- Section CF 1(1)(j): inserted, on 31 March 2015, by section 11(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
-- Section CF 1(1)(k): inserted, on 31 March 2015, by section 11(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
-- Section CF 1(1)(l): inserted, on 31 March 2015, by section 11(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section CF 1(1)﻿(d): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section CF 1(1)﻿(h): replaced (with effect on 7 December 2014), on 31 March 2015, by section 11(1) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section CF 1(1)﻿(i): replaced, on 31 March 2015, by section 11(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section CF 1(1)﻿(j): inserted, on 31 March 2015, by section 11(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section CF 1(1)﻿(k): inserted, on 31 March 2015, by section 11(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
+- Section CF 1(1)﻿(l): inserted, on 31 March 2015, by section 11(2) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CF 1(2) *accident compensation payment* paragraph (a): amended (with effect on 1 April 2008), on 7 December 2009, by section 7 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section CF 1(2) *accident compensation payment* paragraph (b): amended (with effect on 1 April 2008), on 7 December 2009, by section 7 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section CF 1(2) *accident compensation payment* paragraph (f): substituted (with effect on 1 April 2008), on 6 October 2009, by section 26 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

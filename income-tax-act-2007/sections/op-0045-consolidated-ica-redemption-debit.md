@@ -26,7 +26,7 @@
 
 ### Calculating amount
 
-- **(3)** The debit is for the greater of the amounts described in subsections (4) and (6) calculated for the income year referred to in subsection (8) in which the group company derives the dividend referred to in subsection (2)(b).
+- **(3)** The debit is for the greater of the amounts described in subsections (4) and (6) calculated for the income year referred to in subsection (8) in which the group company derives the dividend referred to in subsection (2)﻿(b).
 
 ### First amount
 
@@ -46,9 +46,7 @@
 
 - **(6)** The second amount is calculated using the formula—
 
-| total dividends |  | × |  | (tax liability − continuity debits). |
-| --- | --- | --- | --- | --- |
-| taxable income |  |  |  |  |
+> (total dividends ÷ taxable income) × (tax liability − continuity debits).
 
 ### Definition of items in formula
 
@@ -68,9 +66,9 @@
 
   - **(a)** the imputation debit in subsection (1) is referred to in table O20: imputation debits of consolidated imputation groups, row 19 (redemption debit):
 
-  - **(b)** the imputation debit in subsection (5)(b) is referred to in table O20: imputation debits of consolidated imputation groups, row 16 (debit for loss of shareholder continuity):
+  - **(b)** the imputation debit in subsection (5)﻿(b) is referred to in table O20: imputation debits of consolidated imputation groups, row 16 (debit for loss of shareholder continuity):
 
-  - **(c)** the imputation debit in subsection (7)(d) is referred to in table O20: imputation debits of consolidated imputation groups, row 16 (debit for loss of shareholder continuity).
+  - **(c)** the imputation debit in subsection (7)﻿(d) is referred to in table O20: imputation debits of consolidated imputation groups, row 16 (debit for loss of shareholder continuity).
 
 ### Debit date
 

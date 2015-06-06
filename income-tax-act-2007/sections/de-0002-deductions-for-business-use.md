@@ -30,7 +30,7 @@
 
 ### Calculation of deduction: depreciation loss generally
 
-- **(5)** The formula referred to in subsection (4)(a) is—
+- **(5)** The formula referred to in subsection (4)﻿(a) is—
 
 > standard calculation × business proportion.
 
@@ -52,11 +52,9 @@
 
 ### Calculation of deduction: depreciation loss on disposal
 
-- **(8)** The formula referred to in subsection (4)(b) is—
+- **(8)** The formula referred to in subsection (4)﻿(b) is—
 
-| disposal depreciation loss |  | × |  | all deductions |
-| --- | --- | --- | --- | --- |
-|  |  | (base value − adjusted tax value). |  |  |
+> disposal depreciation loss × all deductions ÷ (base value − adjusted tax value).
 
 ### Definition of items in formula
 
@@ -80,7 +78,7 @@
 
 ### Calculation of deduction: depreciation loss on disposal after business use
 
-- **(11)** The formula referred to in subsection (4)(c) is—
+- **(11)** The formula referred to in subsection (4)﻿(c) is—
 
 > disposal depreciation loss × business proportion.
 

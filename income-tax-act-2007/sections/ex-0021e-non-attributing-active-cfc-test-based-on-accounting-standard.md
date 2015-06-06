@@ -32,7 +32,7 @@
 
 ### Threshold ratio
 
-- **(3)** A CFC is a non-attributing active CFC under section EX 21B(2)(b) for an accounting period and an interest holder if, under subsection (4),—
+- **(3)** A CFC is a non-attributing active CFC under section EX 21B(2)﻿(b) for an accounting period and an interest holder if, under subsection (4),—
 
   - **(a)** the amount calculated using the formula in subsection (5) is less than 0.05; and
 
@@ -88,9 +88,7 @@
 
 - **(5)** The amount that determines whether the CFC is a non-attributing active CFC is calculated using the formula—
 
-| reported passive + added passive − removed passive |
-| --- |
-| reported revenue + added revenue − removed revenue. |
+> (reported passive + added passive − removed passive)÷ (reported revenue + added revenue − removed revenue)
 
 ### Definition of items in formula
 
@@ -138,33 +136,33 @@
 
 - **(8)** *Added passive* is the total of amounts not included in the item *reported passive* for the accounting period that are 1 or more of the following:
 
-  - **(a)** income from a life insurance policy that is included in the attributable CFC amount for the accounting period under section EX 20B(3)(g):
+  - **(a)** income from a life insurance policy that is included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(g):
 
-  - **(b)** income from the disposal of revenue account property that is included in the attributable CFC amount for the accounting period under section EX 20B(3)(k), if the property is—
+  - **(b)** income from the disposal of revenue account property that is included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(k), if the property is—
 
     - **(i)** not a share, financial arrangement, or life insurance policy; and
 
     - **(ii)** used by the CFC in a way giving rise to income or gains that increase the numerator of the formula in subsection (5):
 
-  - **(c)** income from a supply of services performed in New Zealand that is included in the attributable CFC amount for the accounting period under section EX 20B(3)(l):
+  - **(c)** income from a supply of services performed in New Zealand that is included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(l):
 
-  - **(d)** income from a supply of telecommunications services that is included in the attributable CFC amount for the accounting period under section EX 20B(3)(m) or (n):
+  - **(d)** income from a supply of telecommunications services that is included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(m) or (n):
 
-  - **(e)** attributed PIE income that is included in the attributable CFC amount for the accounting period under section EX 20B(3)(o).
+  - **(e)** attributed PIE income that is included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(o).
 
 ### Removed passive
 
 - **(9)** *Removed passive* is zero if the interest holder does not choose to include an amount for this item or is the total of amounts that are included in the item *reported passive* or *added passive* for the accounting period and are in a category included in categories chosen by the interest holder from the following:
 
-  - **(a)** a dividend that is not included in the attributable CFC amount for the accounting period under section EX 20B(3)(a) to (c):
+  - **(a)** a dividend that is not included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(a) to (c):
 
-  - **(b)** a royalty that would be included in the attributable CFC amount for the accounting period but for section EX 20B(5)(a) to (d):
+  - **(b)** a royalty that would be included in the attributable CFC amount for the accounting period but for section EX 20B(5)﻿(a) to (d):
 
-  - **(c)** rent that would be included in the attributable CFC amount for the accounting period but for section EX 20B(7)(a) to (c):
+  - **(c)** rent that would be included in the attributable CFC amount for the accounting period but for section EX 20B(7)﻿(a) to (c):
 
   - **(cb)** gain or loss from a financial asset or financial liability that is a financial arrangement or agreement referred to in section EX 20B(12):
 
-  - **(d)** the cost of revenue account property producing an amount (the *included amount*) included in the attributable CFC amount under section EX 20B(3)(k) to the extent, not exceeding the included amount, to which—
+  - **(d)** the cost of revenue account property producing an amount (the *included amount*) included in the attributable CFC amount under section EX 20B(3)﻿(k) to the extent, not exceeding the included amount, to which—
 
     - **(i)** the cost would be a deduction of the CFC in the accounting period if the CFC were a resident of New Zealand; and
 
@@ -212,9 +210,9 @@
 
 - **(11)** *Added revenue* is zero if the interest holder does not choose to include an amount for this item or is the total of amounts that are not included in the item *reported revenue* for the accounting period and are either or both of the following:
 
-  - **(a)** income from a life insurance policy that is included in the attributable CFC amount for the accounting period under section EX 20B(3)(g):
+  - **(a)** income from a life insurance policy that is included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(g):
 
-  - **(b)** income from the disposal of revenue account property that is included in the attributable CFC amount for the accounting period under section EX 20B(3)(k), if the property is—
+  - **(b)** income from the disposal of revenue account property that is included in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(k), if the property is—
 
     - **(i)** not a share, financial arrangement, or life insurance policy; and
 
@@ -224,11 +222,11 @@
 
 - **(12)** *Removed revenue* is the total of amounts that are included under the applicable accounting standard in the item reported revenue or added revenue for the accounting period and are 1 or more of the following:
 
-  - **(a)** an amount included in the item removed passive under subsection (9)(d):
+  - **(a)** an amount included in the item removed passive under subsection (9)﻿(d):
 
-  - **(b)** a dividend to the extent to which it is included in the item removed passive, under subsection (9)(a):
+  - **(b)** a dividend to the extent to which it is included in the item removed passive, under subsection (9)﻿(a):
 
-  - **(c)** income from a supply of personal services that is included in the item reported revenue, and in the attributable CFC amount for the accounting period under section EX 20B(3)(h):
+  - **(c)** income from a supply of personal services that is included in the item reported revenue, and in the attributable CFC amount for the accounting period under section EX 20B(3)﻿(h):
 
   - **(d)** income or loss from a share that is not revenue account property under this Act in the form of—
 
@@ -238,7 +236,7 @@
 
     - **(iii)** a foreign exchange gain or loss on the share:
 
-  - **(db)** income that is derived from a fixed establishment by a member of the test group and is not an attributable CFC amount, if the member is included in the test group under subsection (2)(b)(ii):
+  - **(db)** income that is derived from a fixed establishment by a member of the test group and is not an attributable CFC amount, if the member is included in the test group under subsection (2)﻿(b)﻿(ii):
 
   - **(e)** income derived from another CFC that—
 
@@ -283,27 +281,27 @@
 ## History
 
 - Section EX 21E: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 21E(2)(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 91(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 21E(2)(c): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 21E(3)(b): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 21E(4)(g)(ii): amended (with effect on 30 June 2009), by section 91(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 21E(4)(h): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(5) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 21E(7)(f)(iii): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(6) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 21E(7)(fb): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(7) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 21E(7)(g)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EX 21E(8)(e): added, on 29 August 2011, by section 38 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EX 21E(9)(cb): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 27(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 21E(9)(cb): amended (with effect on 1 July 2009), on 30 June 2014, by section 91(8) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 21E(9)(d): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EX 21E(10)(a)(i): amended, on 1 April 2014, by section 94(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section EX 21E(10)(ab): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 27(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 21E(10)(c)(iii): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(9) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 21E(10)(cb): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(10) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 21E(10)(d)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EX 21E(10)(e): amended, on 1 April 2014, by section 94(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section EX 21E(12)(db): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(11) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 21E(12)(f): amended, on 1 April 2014, by section 94(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section EX 21E(12)(g): amended, on 1 April 2014, by section 94(4) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E(2)﻿(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 91(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(2)﻿(c): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(3)﻿(b): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(4)﻿(g)﻿(ii): amended (with effect on 30 June 2009), by section 91(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(4)﻿(h): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(5) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(7)﻿(f)﻿(iii): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(6) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(7)﻿(fb): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(7) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(7)﻿(g)﻿(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 21E(8)﻿(e): added, on 29 August 2011, by section 38 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EX 21E(9)﻿(cb): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 27(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21E(9)﻿(cb): amended (with effect on 1 July 2009), on 30 June 2014, by section 91(8) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(9)﻿(d): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 21E(10)﻿(a)﻿(i): amended, on 1 April 2014, by section 94(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E(10)﻿(ab): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 27(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21E(10)﻿(c)﻿(iii): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(9) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(10)﻿(cb): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(10) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(10)﻿(d)﻿(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 21E(10)﻿(e): amended, on 1 April 2014, by section 94(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E(12)﻿(db): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(11) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(12)﻿(f): amended, on 1 April 2014, by section 94(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section EX 21E(12)﻿(g): amended, on 1 April 2014, by section 94(4) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21E list of defined terms *financial asset*: inserted (with effect on 30 June 2009), on 30 June 2014, by section 91(12) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E list of defined terms *financial liability*: inserted (with effect on 30 June 2009), on 30 June 2014, by section 91(12) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E list of defined terms *fixed establishment*: inserted (with effect on 30 June 2009), on 30 June 2014, by section 91(12) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

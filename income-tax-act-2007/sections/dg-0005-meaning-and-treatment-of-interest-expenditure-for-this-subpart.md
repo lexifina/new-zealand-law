@@ -12,7 +12,7 @@
 
 - **(2)** For the purposes of this subpart,—
 
-  - **(a)** if the person is not a company, an amount of interest expenditure incurred in relation to an asset is included in the item *expenditure* in section DG 9(3)(a):
+  - **(a)** if the person is not a company, an amount of interest expenditure incurred in relation to an asset is included in the item *expenditure* in section DG 9(3)﻿(a):
 
   - **(b)** if the person is a company other than a qualifying company, an amount of interest expenditure incurred in relation to an asset is apportioned under section DG 11:
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section DG 5: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 5: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

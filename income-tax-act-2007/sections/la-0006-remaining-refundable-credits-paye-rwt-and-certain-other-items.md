@@ -18,7 +18,7 @@
 
   - **(e)** subpart LO (Tax credits for Maori authority credits):
 
-  - **(f)** section LS 1(Tax credits for multi-rate PIEs):
+  - **(f)** section LS 1 (Tax credits for multi-rate PIEs):
 
   - **(g)** section LS 2 (Tax credits for investors in multi-rate PIEs), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
 
@@ -50,15 +50,15 @@
 
 ## History
 
-- Section LA 6(1)(cb): inserted, on 1 April 2008, by section 433(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LA 6(1)(db): inserted, on 1 April 2008, by section 433(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LA 6(1)(e): amended (with effect on 1 April 2008), on 6 October 2009, by section 308(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LA 6(1)(f): added (with effect on 1 April 2008), on 6 October 2009, by section 308(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LA 6(1)(f): amended, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section LA 6(1)(f): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 308(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LA 6(1)(g): inserted, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section LA 6(1)(h): inserted, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section LA 6(1)(i): inserted, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section LA 6(1)(j): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 102(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section LA 6(1)﻿(cb): inserted, on 1 April 2008, by section 433(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LA 6(1)﻿(db): inserted, on 1 April 2008, by section 433(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LA 6(1)﻿(e): amended (with effect on 1 April 2008), on 6 October 2009, by section 308(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LA 6(1)﻿(f): added (with effect on 1 April 2008), on 6 October 2009, by section 308(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LA 6(1)﻿(f): amended, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LA 6(1)﻿(f): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 308(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LA 6(1)﻿(g): inserted, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LA 6(1)﻿(h): inserted, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LA 6(1)﻿(i): inserted, on 17 July 2013, by section 68(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LA 6(1)﻿(j): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 102(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section LA 6 compare note: amended (with effect on 1 April 2008), on 17 July 2013, by section 68(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6 compare note: amended, on 1 April 2008, by section 433(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

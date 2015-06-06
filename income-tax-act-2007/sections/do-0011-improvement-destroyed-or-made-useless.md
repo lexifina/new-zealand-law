@@ -16,7 +16,7 @@
 
 ### Deduction: diminished value of expenditure
 
-- **(2)** The person is allowed a deduction of the amount of the diminished value, for the income year, of the expenditure on the improvement plus a deduction for the amount of expenditure for removing the improvement from the land referred to in subsection (1)(a).
+- **(2)** The person is allowed a deduction of the amount of the diminished value, for the income year, of the expenditure on the improvement plus a deduction for the amount of expenditure for removing the improvement from the land referred to in subsection (1)﻿(a).
 
 ### Link with subpart DA
 
@@ -27,8 +27,8 @@
 
 ## History
 
-- Section DO 11(1)(b): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by section 34(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section DO 11(1)(c): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by section 34(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section DO 11(1)(d): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by section 34(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section DO 11(1)(e): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by section 34(4) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DO 11(1)﻿(b): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by section 34(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DO 11(1)﻿(c): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by section 34(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DO 11(1)﻿(d): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by section 34(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DO 11(1)﻿(e): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by section 34(4) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DO 11(2): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 17 July 2013, by section 34(5) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

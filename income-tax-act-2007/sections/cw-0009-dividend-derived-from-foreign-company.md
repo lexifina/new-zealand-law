@@ -39,9 +39,9 @@
 ## History
 
 - Section CW 9: substituted (with effect on 30 June 2009), on 6 October 2009, by section 41(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CW 9(2)(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 9(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CW 9(2)﻿(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 9(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CW 9(3) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 9(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CW 9(3): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 9(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section CW 9 list of defined terms *multi-rate PIE*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 9(3)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section CW 9 list of defined terms *portfolio investment entity*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 9(3)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section CW 9 list of defined terms *portfolio tax rate entity*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 9(3)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CW 9 list of defined terms *multi-rate PIE*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 9(3)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CW 9 list of defined terms *portfolio investment entity*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 9(3)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CW 9 list of defined terms *portfolio tax rate entity*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 9(3)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

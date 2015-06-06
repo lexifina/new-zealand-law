@@ -22,7 +22,7 @@
 
 - **(3)** The amount of the adjustment is calculated for the relevant person in relation to the period described in subsection (5) using the formula—
 
-> finance income − finance expenditure − unadjusted income + unadjusted expenditure.
+> finance income − finance expenditure − unadjusted income+ unadjusted expenditure.
 
 ### Definition of items in formula
 

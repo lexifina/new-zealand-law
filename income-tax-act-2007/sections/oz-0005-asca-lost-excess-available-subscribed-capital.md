@@ -38,7 +38,7 @@
 
   - **(a)** the amount of the difference for method 1; and
 
-  - **(b)** the shortfall referred to in subsection (4)(d) for method 2.
+  - **(b)** the shortfall referred to in subsection (4)﻿(d) for method 2.
 
 ### Certain causes of shortfalls
 
@@ -56,7 +56,7 @@
 
 - **(7)** For the purposes of this section,—
 
-  - **(a)** the date of notional liquidation is the date chosen by the trust or fund falling in the period referred to in subsection (1)(a):
+  - **(a)** the date of notional liquidation is the date chosen by the trust or fund falling in the period referred to in subsection (1)﻿(a):
 
   - **(b)** a calculation under this section must be undertaken in a manner consistent with the preparation of financial statements and unit pricing calculations, based on an orderly realisation of assets in the ordinary course of business and demonstrable market valuations.
 
@@ -64,6 +64,6 @@
 
 ## History
 
-- Section OZ 5(1)(d): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 121(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OZ 5(6)(a): substituted (with effect on 30 June 2009), on 6 October 2009, by section 485(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OZ 5(1)﻿(d): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 121(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OZ 5(6)﻿(a): substituted (with effect on 30 June 2009), on 6 October 2009, by section 485(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OZ 5 compare note: amended (with effect on 1 April 2008), on 29 August 2011, by section 121(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

@@ -29,5 +29,5 @@
 ## History
 
 - Section FE 12B: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 55(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section FE 12B(3)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 55(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 12B(3)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 55(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 12B list of defined terms *non-resident passive income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 55(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

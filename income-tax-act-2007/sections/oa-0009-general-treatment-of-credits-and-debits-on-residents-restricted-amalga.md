@@ -4,7 +4,7 @@
 
 - **(1)** This section applies—
 
-  - **(a)** on a resident’s restricted amalgamation, in relation to an amalgamated company and a memorandum account, if an amalgamating company ends its existence on the amalgamation and, at the time of the amalgamation, the amalgamating company maintains 1 or more memorandum accounts of the type referred to in sections OA 2(1)(a) to (d), and (f); and
+  - **(a)** on a resident’s restricted amalgamation, in relation to an amalgamated company and a memorandum account, if an amalgamating company ends its existence on the amalgamation and, at the time of the amalgamation, the amalgamating company maintains 1 or more memorandum accounts of the type referred to in sections OA 2(1)﻿(a) to (d), and (f); and
 
   - **(b)** for the purposes of determining whether a credit or debit arises in the same type of account of the amalgamated company.
 
@@ -14,7 +14,7 @@
 
 ### Treatment of pre-amalgamation period
 
-- **(3)** For the purposes of section OA 8(7)(b) and (8), in determining at a time after the amalgamation whether continuity of shareholding exists for the credit or debit in the memorandum account, the amalgamated company is treated for all times before the amalgamation as if—
+- **(3)** For the purposes of section OA 8(7)﻿(b) and (8), in determining at a time after the amalgamation whether continuity of shareholding exists for the credit or debit in the memorandum account, the amalgamated company is treated for all times before the amalgamation as if—
 
   - **(a)** it did not separately exist; and
 

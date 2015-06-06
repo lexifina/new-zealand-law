@@ -46,8 +46,6 @@
 
   - **(b)** by an amount calculated using the formula—
 
-| value before reduction |  | × |  | period employed as non-resident |
-| --- | --- | --- | --- | --- |
-|  |  | period employed. |  |  |
+> value before reduction × period employed as non-resident ÷ period employed.
 
 *Defined in this Act: amount, associated person, employee, employer, income year, non-resident, pay, share, share purchase agreement, share purchase scheme, transitional resident*

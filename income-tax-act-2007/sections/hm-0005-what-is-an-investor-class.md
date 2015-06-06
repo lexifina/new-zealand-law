@@ -29,11 +29,11 @@
 ## History
 
 - Section HM 5: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 5(4)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 86(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section HM 5(4)(b): amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 53(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 5(4)﻿(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 86(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 5(4)﻿(b): amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 53(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 5(5) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 88(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 5(5): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 88(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 5 list of defined terms *investor interest*: repealed (with effect on 1 April 2010), on 21 December 2010, by section 86(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section HM 5 list of defined terms *notified investor rate*: inserted (with effect on 1 April 2010), on 29 August 2011, by section 53(2)(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section HM 5 list of defined terms *notified tax rate*: repealed (with effect on 1 April 2010), on 29 August 2011, by section 53(2)(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 5 list of defined terms *notified investor rate*: inserted (with effect on 1 April 2010), on 29 August 2011, by section 53(2)﻿(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 5 list of defined terms *notified tax rate*: repealed (with effect on 1 April 2010), on 29 August 2011, by section 53(2)﻿(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 5 list of defined terms *supplementary dividend*: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 88(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

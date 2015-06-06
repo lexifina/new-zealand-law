@@ -4,9 +4,7 @@
 
 - **(1)** When an ICA company acquires its shares in an on-market cancellation, it has an imputation debit for an amount calculated using the formula—
 
-| ASC per share excess |  | × |  | tax rate |
-| --- | --- | --- | --- | --- |
-|  |  | 1 − tax rate. |  |  |
+> ASC per share excess × tax rate ÷ (1 − tax rate).
 
 ### Definitions of items in formula
 
@@ -33,4 +31,4 @@
 ## History
 
 - Section OB 42(1) formula: amended, on 1 April 2008, by section 498(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OB 42(2)(b): substituted, on 1 April 2008, by section 498(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 42(2)﻿(b): substituted, on 1 April 2008, by section 498(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

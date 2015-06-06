@@ -8,8 +8,8 @@
 
 - **(2)** For the purposes of applying sections HB 11 and HB 12 (which relate to look-through company deduction rules) to a person with an effective look-through interest for the look-through company for the transitional income year and later years, all of the persons who hold owner's interests must choose 1 of the 2 following methods for calculating their basis under section HB 11(3):
 
-  - **(a)** for calculating amounts under section HB 11(5)(a) for shares that were held at the end of the income year (the *last year*) before the transitional income year, they may choose to use the market value or the accounting book value of those shares as at the end of the last year.
-    Calculations under section HB 11(7)(b) and (8)(b) are changed to account for the valuation under this paragraph; or
+  - **(a)** for calculating amounts under section HB 11(5)﻿(a) for shares that were held at the end of the income year (the *last year*) before the transitional income year, they may choose to use the market value or the accounting book value of those shares as at the end of the last year.
+    Calculations under section HB 11(7)﻿(b) and (8)﻿(b) are changed to account for the valuation under this paragraph; or
 
   - **(b)** they may choose to apply section HB 11(3) as if the qualifying company had always been a look-through company and all relevant rules relating to look-through companies had always existed, applying those rules with any necessary modifications.
 
@@ -31,7 +31,7 @@
 
 - Section HZ 4C: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 104(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HZ 4C(2): amended (with effect on 1 April 2011), on 2 November 2012, by section 112(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section HZ 4C(2)(a): replaced (with effect on 1 April 2011), on 2 November 2012, by section 112(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HZ 4C(2)﻿(a): replaced (with effect on 1 April 2011), on 2 November 2012, by section 112(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HZ 4C(4) heading: added (with effect on 1 April 2011), on 29 August 2011 (applying for income years beginning on or after 1 April 2011), by section 89(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HZ 4C(4): added (with effect on 1 April 2011), on 29 August 2011 (applying for income years beginning on or after 1 April 2011), by section 89(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HZ 4C(5) heading: added (with effect on 1 April 2011), on 29 August 2011 (applying for income years beginning on or after 1 April 2011), by section 89(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

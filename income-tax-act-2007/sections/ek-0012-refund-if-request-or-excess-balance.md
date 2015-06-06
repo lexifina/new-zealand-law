@@ -26,9 +26,7 @@
 
 - **(3)** The amount of expenditure incurred that corresponds to the amount of a refund is calculated using the formula—
 
-| amount |
-| --- |
-| tax rate. |
+> amount ÷ tax rate.
 
 ### Definition of items in formula
 
@@ -44,17 +42,17 @@
 
 ### Amount of refund if expenditure incurred
 
-- **(5)** If a person is entitled to a refund under subsection (2)(a), the amount that the Commissioner must refund to the person is the smallest of—
+- **(5)** If a person is entitled to a refund under subsection (2)﻿(a), the amount that the Commissioner must refund to the person is the smallest of—
 
   - **(a)** the refund for which the person applies:
 
   - **(b)** the contents of the person’s environmental restoration account at the time of the refund:
 
-  - **(c)** the refund corresponding to the person’s expenditure that meets the requirements of subsection (2)(a)(i) to (iii).
+  - **(c)** the refund corresponding to the person’s expenditure that meets the requirements of subsection (2)﻿(a)﻿(i) to (iii).
 
 ### Amount of refund if maximum account balance decreases
 
-- **(6)** If a person is entitled to a refund under subsection (2)(b), the amount that the Commissioner must refund is the difference at the end of the latest complete income year between—
+- **(6)** If a person is entitled to a refund under subsection (2)﻿(b), the amount that the Commissioner must refund is the difference at the end of the latest complete income year between—
 
   - **(a)** the amount in the person’s environmental restoration account after any transfer under section EK 15, EK 16, or EK 19 for the income year:
 
@@ -68,4 +66,4 @@
 
 ## History
 
-- Section EK 12(4)(b)(i): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EK 12(4)﻿(b)﻿(i): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

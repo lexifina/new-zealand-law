@@ -4,9 +4,7 @@
 
 - **(1)** **Category A income**, for a group investment fund other than a designated group investment fund in an income year, means the amount of income derived from the investments and funds of the group investment fund that is calculated using the formula—
 
-| last day value − designated source investments− pre-1983 investments |  | × |  | income. |
-| --- | --- | --- | --- | --- |
-| last day value |  |  |  |  |
+> ((last day value − designated source investments − pre-1983 investments)÷ last day value) × income.
 
 ### Definitions for items in formula
 
@@ -60,7 +58,7 @@
 
 - **(6)** **Designated group investment fund** means a group investment fund whose investments and funds are invested wholly—
 
-  - **(a)** in investments authorised under section 4(1)(a) to (j) of the Trustee Act 1956, which is interpreted as if the Trustee Amendment Act 1988 had not been enacted, and are not investments authorised solely by the instrument creating the trust under which the fund is established; or
+  - **(a)** in investments authorised under section 4(1)﻿(a) to (j) of the Trustee Act 1956, which is interpreted as if the Trustee Amendment Act 1988 had not been enacted, and are not investments authorised solely by the instrument creating the trust under which the fund is established; or
 
   - **(b)** in, and for the purposes of, the carrying on of a forestry business on land in New Zealand, to the extent to which the investments and funds are invested in the land that the fund owned or otherwise held on 22 June 1983 for the purposes of the forestry business.
 

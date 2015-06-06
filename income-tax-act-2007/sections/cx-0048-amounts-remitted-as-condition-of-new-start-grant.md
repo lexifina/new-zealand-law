@@ -26,7 +26,7 @@
 
     - **(ii)** before the date that is 3 months after the end of the period for which the declaration applies, takes the liability into account in calculating the person’s taxable income for an income year; and
 
-  - **(d)** the liability referred to in paragraph (c)(i) is forgiven or otherwise remitted—
+  - **(d)** the liability referred to in paragraph (c)﻿(i) is forgiven or otherwise remitted—
 
     - **(i)** as a prerequisite for the payment of the new start grant; and
 
@@ -58,7 +58,7 @@
 
 ### Loss incurred by associated person from business or land
 
-- **(4)** The loss referred to in subsection (3)(d)—
+- **(4)** The loss referred to in subsection (3)﻿(d)—
 
   - **(a)** is incurred by a person who—
 
@@ -70,7 +70,7 @@
 
   - **(b)** is incurred from—
 
-    - **(i)** the business referred to in paragraph (a)(i):
+    - **(i)** the business referred to in paragraph (a)﻿(i):
 
     - **(ii)** land that is used in the business; and
 
@@ -84,12 +84,12 @@
 
 ### Notice to associated person
 
-- **(5)** The Commissioner must give to the associated person notice of a determination under subsection (4)(d).
+- **(5)** The Commissioner must give to the associated person notice of a determination under subsection (4)﻿(d).
 
 *Defined in this Act: business, capital limitation, deduction, diminished value, emergency event, general limitation, general permission, income, income year, new start grant, notice, pay*
 
 ## History
 
 - Section CX 48(1): substituted, on 6 October 2009, by section 57(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CX 48 list of defined terms *emergency event*: inserted, on 6 October 2009, by section 57(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CX 48 list of defined terms *qualifying event*: repealed, on 6 October 2009, by section 57(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 48 list of defined terms *emergency event*: inserted, on 6 October 2009, by section 57(2)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 48 list of defined terms *qualifying event*: repealed, on 6 October 2009, by section 57(2)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

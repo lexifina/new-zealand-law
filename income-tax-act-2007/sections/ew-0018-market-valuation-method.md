@@ -14,7 +14,7 @@
 
   - **(c)** either—
 
-    - **(i)** the Commissioner has approved the market, the method, and the source of information used to determine market values by a determination under section 90AC(1)(c) of the Tax Administration Act 1994; or
+    - **(i)** the Commissioner has approved the market, the method, and the source of information used to determine market values by a determination under section 90AC(1)﻿(c) of the Tax Administration Act 1994; or
 
     - **(ii)** the person can demonstrate market prices that are reliable; and
 
@@ -28,12 +28,12 @@
 
 ### Application of Tax Administration Act 1994
 
-- **(2)** Section 22A(1) of the Tax Administration Act 1994 applies to a person to whom subsection (1)(c)(ii) applies.
+- **(2)** Section 22A(1) of the Tax Administration Act 1994 applies to a person to whom subsection (1)﻿(c)﻿(ii) applies.
 
 *Defined in this Act: associated person, business, Commissioner, financial arrangement, forward contract, futures contract, IFRS*
 
 ## History
 
-- Section EW 18(1)(f): amended, on 1 April 2008, by section 369(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 18(1)(g): added, on 1 April 2008, by section 369(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 18(1)﻿(f): amended, on 1 April 2008, by section 369(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 18(1)﻿(g): added, on 1 April 2008, by section 369(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 18 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 369(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

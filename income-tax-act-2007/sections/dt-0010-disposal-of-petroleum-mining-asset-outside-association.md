@@ -10,7 +10,7 @@
 
 ### Person A
 
-- **(2)** For the purposes of subsection (1)(a), the persons are—
+- **(2)** For the purposes of subsection (1)﻿(a), the persons are—
 
   - **(a)** an associated person of the miner; or
 
@@ -20,7 +20,7 @@
 
 ### Person B
 
-- **(3)** For the purposes of subsection (1)(b), the persons are—
+- **(3)** For the purposes of subsection (1)﻿(b), the persons are—
 
   - **(a)** a person not associated with the miner; or
 

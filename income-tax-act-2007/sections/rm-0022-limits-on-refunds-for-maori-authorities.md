@@ -35,7 +35,7 @@
 
 ### Relationship with section RZ 6
 
-- **(6)** Section RZ 6 (Limits on refunds: transitional dates) overrides subsection (4)(b).
+- **(6)** Section RZ 6 (Limits on refunds: transitional dates) overrides subsection (4)﻿(b).
 
 *Defined in this Act: amount, income tax, income tax liability, instalment date, Maori authority, Maori authority credit account, Maori authority credit account return, provisional tax, residual income tax, tax account with the Commissioner, tax year*
 

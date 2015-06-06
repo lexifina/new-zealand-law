@@ -91,5 +91,5 @@
 - Section EX 21C(7) heading: repealed, on 1 April 2014, pursuant to section 93(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21C(7): repealed, on 1 April 2014, by section 93(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section EX 21C(9): amended, on 1 April 2014, by section 93(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section EX 21C(9)(c)(i): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 25(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21C(9)﻿(c)﻿(i): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 25(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21C list of defined terms *company*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 25(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

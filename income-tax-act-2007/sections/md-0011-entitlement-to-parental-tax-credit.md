@@ -30,7 +30,7 @@
 
 ### Relationship with section 2B of Parental Leave and Employment Protection Act 1987
 
-- **(5)** Section 2B of the Parental Leave and Employment Protection Act 1987 applies for the purposes of subsection (1)(b) if a person—
+- **(5)** Section 2B of the Parental Leave and Employment Protection Act 1987 applies for the purposes of subsection (1)﻿(b) if a person—
 
   - **(a)** gives birth to 2 or more children as a result of 1 pregnancy; or
 
@@ -52,6 +52,6 @@
 
 ## History
 
-- Section MD 11(1)(b)(i): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
-- Section MD 11(6)(b): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(2) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
-- Section MD 11(6)(b)(ii): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(3) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
+- Section MD 11(1)﻿(b)﻿(i): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
+- Section MD 11(6)﻿(b): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(2) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
+- Section MD 11(6)﻿(b)﻿(ii): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 6(3) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).

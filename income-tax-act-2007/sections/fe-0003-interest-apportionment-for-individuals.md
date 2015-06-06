@@ -1,8 +1,8 @@
 # Section FE 3: Interest apportionment for individuals
 
-### Natural persons and trustees: inbound, not described in section FE 2(1)(g)
+### Natural persons and trustees: inbound, not described in section FE 2(1)﻿(g)
 
-- **(1)** This subpart applies to a natural person or trustee not described in section FE 2(1)(g) with the following modifications:
+- **(1)** This subpart applies to a natural person or trustee not described in section FE 2(1)﻿(g) with the following modifications:
 
   - **(a)** the New Zealand group of a natural person other than a trustee is made up of the person and all associated persons who—
 
@@ -18,9 +18,9 @@
 
   - **(d)** the worldwide group of a trustee is made up of the trustee's New Zealand group.
 
-### Natural persons and trustees: outbound, described in section FE 2(1)(g)
+### Natural persons and trustees: outbound, described in section FE 2(1)﻿(g)
 
-- **(2)** This subpart applies to a natural person or trustee described in section FE 2(1)(g) with the following modifications:
+- **(2)** This subpart applies to a natural person or trustee described in section FE 2(1)﻿(g) with the following modifications:
 
   - **(a)** the New Zealand group of the natural person or trustee is made up of the natural person or trustee and all associated persons who are not excess debt outbound companies and are not included in a New Zealand group of an excess debt outbound company, and who—
 
@@ -47,15 +47,15 @@
 ## History
 
 - Section FE 3: substituted (with effect on 30 June 2009), on 6 October 2009, by section 208(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 3(1)(a): amended, on 1 April 2015 (applying for the 2015–16 and later income years), by section 107(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section FE 3(1)(a)(iii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 52(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section FE 3(1)(b): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 107(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section FE 3(1)(c): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 107(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section FE 3(1)(d): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 107(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section FE 3(2)(a)(iii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 52(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section FE 3(2)(b)(ii): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 52(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section FE 3(2)(b)(iii): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 52(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section FE 3(2)(b)(iv): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 52(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 3(1)﻿(a): amended, on 1 April 2015 (applying for the 2015–16 and later income years), by section 107(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 3(1)﻿(a)﻿(iii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 52(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 3(1)﻿(b): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 107(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 3(1)﻿(c): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 107(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 3(1)﻿(d): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 107(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 3(2)﻿(a)﻿(iii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 52(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 3(2)﻿(b)﻿(ii): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 52(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 3(2)﻿(b)﻿(iii): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 52(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 3(2)﻿(b)﻿(iv): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 52(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 3 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 52(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 3 list of defined terms *FIF*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 52(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 3 list of defined terms *income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 52(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

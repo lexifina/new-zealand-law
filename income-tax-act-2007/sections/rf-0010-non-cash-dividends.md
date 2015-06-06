@@ -8,9 +8,7 @@
 
 - **(2)** The amount of tax, when the payment is not a taxable bonus issue, is calculated using the formula—
 
-| (rate A |  | × |  | dividend payment) |  | + |  | (rate B |  | × |  | amount paid). |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| (1 − rate A |  |  |  |  |  |  |  |  |  |  |  |  |
+> (rate A ÷ (1 − rate A) × dividend payment) + (rate B × amount paid).
 
 ### Definition of items in formula
 
@@ -68,12 +66,12 @@
 - Section RF 10(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 534(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 10(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 534(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 10(2) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 534(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RF 10(3)(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 130(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 10(3)﻿(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 130(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 10(4) formula: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 130(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section RF 10(5)(b): amended (with effect on 1 October 2012), on 2 November 2012, by section 151(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section RF 10(5)(d): amended (with effect on 1 October 2012), on 2 November 2012, by section 151(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section RF 10(5)(d): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 130(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section RF 10(5)(e): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 130(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 10(5)﻿(b): amended (with effect on 1 October 2012), on 2 November 2012, by section 151(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RF 10(5)﻿(d): amended (with effect on 1 October 2012), on 2 November 2012, by section 151(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RF 10(5)﻿(d): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 130(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 10(5)﻿(e): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 130(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 10(5B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 534(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 10(5B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 534(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 10(7) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 130(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

@@ -16,7 +16,7 @@
 
 ### Kinds of insurance
 
-- **(3)** The kinds of insurance referred to in subsection (1)(a) are—
+- **(3)** The kinds of insurance referred to in subsection (1)﻿(a) are—
 
   - **(a)** general insurance:
 
@@ -38,7 +38,7 @@
 
 ### Conditions for premium
 
-- **(4)** The premium referred to in subsection (1)(b) is—
+- **(4)** The premium referred to in subsection (1)﻿(b) is—
 
   - **(a)** a premium derived by an insurer who is not resident in New Zealand when they derive it:
 
@@ -57,5 +57,5 @@
 ## History
 
 - Section CR 3(1): amended, on 21 December 2010, by section 32(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section CR 3 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 32(2)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section CR 3 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 32(2)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CR 3 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 32(2)﻿(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CR 3 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 32(2)﻿(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

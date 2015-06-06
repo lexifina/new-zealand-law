@@ -48,7 +48,7 @@
 ### Changes in membership
 
 - **(9)** A change in membership of the unincorporated body has no effect for the purposes of the RWT rules.
-  Subsection (5)(b) overrides this subsection.
+  Subsection (5)﻿(b) overrides this subsection.
 
 ### Some definitions
 

@@ -20,7 +20,7 @@
 
 ### Increase in specified sum
 
-- **(3)** The Governor-General may make an Order in Council increasing the sum specified in subsection (2)(a).
+- **(3)** The Governor-General may make an Order in Council increasing the sum specified in subsection (2)﻿(a).
 
 *Defined in this Act: associated person, business, closing stock, income year, low-turnover trader, turnover*
 

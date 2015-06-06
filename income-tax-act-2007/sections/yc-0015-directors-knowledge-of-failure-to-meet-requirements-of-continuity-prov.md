@@ -32,9 +32,9 @@
 
 ## History
 
-- Section YC 15(1)(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 133(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section YC 15(1)(b)(iii): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 133(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section YC 15(1)(b)(iv): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 133(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section YC 15(1)(b)(iv): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 133(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section YC 15(1)(b)(v): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 133(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section YC 15(1)(b)(v): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 133(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YC 15(1)﻿(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 133(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YC 15(1)﻿(b)﻿(iii): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 133(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YC 15(1)﻿(b)﻿(iv): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 133(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YC 15(1)﻿(b)﻿(iv): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 133(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YC 15(1)﻿(b)﻿(v): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 133(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YC 15(1)﻿(b)﻿(v): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 133(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

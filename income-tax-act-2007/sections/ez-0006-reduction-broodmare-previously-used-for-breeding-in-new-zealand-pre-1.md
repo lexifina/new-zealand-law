@@ -12,9 +12,7 @@
 
 - **(2)** For the purposes of sections EC 39 and EC 40 (which relate to bloodstock), the reduction applying to the value of a broodmare to which section EC 39(1) applies and sections EC 41 (Reduction: bloodstock not previously used for breeding in New Zealand) and EZ 5 do not apply is calculated using the formula—
 
-| cost price of broodmare |
-| --- |
-| 15 − age of broodmare. |
+> cost price of broodmare ÷ (15 − age of broodmare).
 
 ### Definition of item in formula
 
@@ -28,9 +26,7 @@
 
 - **(4)** For the purposes of sections EC 39 and EC 40, the reduction applying to the value of a broodmare to which section EC 39(2) applies and sections EC 41 and EZ 5 do not apply is calculated using the formula—
 
-| cost price of broodmare |
-| --- |
-| 11 − age of broodmare. |
+> cost price of broodmare ÷ (11 − age of broodmare).
 
 ### Definition of item in formula
 

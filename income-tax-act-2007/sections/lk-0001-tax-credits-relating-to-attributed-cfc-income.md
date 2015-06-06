@@ -54,7 +54,7 @@
 
 ### Date for payment
 
-- **(8)** In subsection (7)(a), the date for payment is 30 days after the later of—
+- **(8)** In subsection (7)﻿(a), the date for payment is 30 days after the later of—
 
   - **(a)** the date on which the person who paid the tax receives the refund:
 
@@ -69,10 +69,10 @@
 ## History
 
 - Section LK 1(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 340(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LK 1(1)(d): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 70(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section LK 1(1)(e): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 70(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section LK 1(3): amended (with effect on 30 June 2009), on 6 October 2009, by section 340(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LK 1(3): amended (with effect on 30 June 2009), on 6 October 2009, by section 340(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LK 1(1)﻿(d): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 70(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LK 1(1)﻿(e): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 70(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LK 1(3): amended (with effect on 30 June 2009), on 6 October 2009, by section 340(2)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LK 1(3): amended (with effect on 30 June 2009), on 6 October 2009, by section 340(2)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 340(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1(5): added (with effect on 1 April 2008), on 6 October 2009, by section 340(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1(6) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 340(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -24,12 +24,12 @@
 
 ### Relationship with section IC 8
 
-- **(4)** Despite subsection (2)(ab), section IC 8 overrides this section in limiting the amount that may be used when the net income derived in the common span is more than the net income of company B for the income year.
+- **(4)** Despite subsection (2)﻿(ab), section IC 8 overrides this section in limiting the amount that may be used when the net income derived in the common span is more than the net income of company B for the income year.
 
 *Defined in this Act: amount, Commissioner, common span, company, corresponding income year, income year, net income, notify, tax loss, tax loss component*
 
 ## History
 
-- Section IP 4(2)(ab): inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 91(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IP 4(2)﻿(ab): inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 91(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IP 4(4) heading: added (with effect on 1 April 2008), on 29 August 2011, by section 91(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IP 4(4): added (with effect on 1 April 2008), on 29 August 2011, by section 91(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

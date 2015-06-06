@@ -12,7 +12,7 @@
 
   - **(c)** is not a natural person other than a person acting as a trustee
 
-  **excess debt outbound company** for an income year is an excess debt entity that meets the requirements of section FE 2(1)(e) or (f), and none of the requirements of section FE 2(1)(a) to (d)
+  **excess debt outbound company** for an income year is an excess debt entity that meets the requirements of section FE 2(1)﻿(e) or (f), and none of the requirements of section FE 2(1)﻿(a) to (d)
 
   **linked trustee**, for a person, is a trustee to whom the person has provided money under a settlement or arrangement
 
@@ -22,7 +22,7 @@
 
   - **(b)** is a person who is not acting as a trustee
 
-  **non-resident owning body**, for a company and an income year, means a group consisting of 2 or more members who are each a non-resident or a person meeting the requirements of section FE 2(1)(cc), (d), or (db) and who each hold ownership interests in the company or have a linked trustee holding ownership interests in the company such that,—
+  **non-resident owning body**, for a company and an income year, means a group consisting of 2 or more members who are each a non-resident or a person meeting the requirements of section FE 2(1)﻿(cc), (d), or (db) and who each hold ownership interests in the company or have a linked trustee holding ownership interests in the company such that,—
 
   - **(a)** if the company, for each member of the group, owes money to the member (the *member debt*), or to the member's linked trustee (the *trustee debt*), or to a company (the *subsidiary*) in which the member or a linked trustee has ownership interests (the *subsidiary debt*),—
 
@@ -30,7 +30,7 @@
 
     - **(ii)** the requirements of subparagraph (i) would be met if each of 1 or more members of the group were treated as holding the ownership interests in the company held by the member, and by linked trustees, and were treated as being owed the member debt, the trustee debt, and an amount for a subsidiary debt equal to the product of the subsidiary debt and the ownership interest held in the subsidiary:
 
-  - **(b)** the company is not a widely-held company and the company is funded for the income year under an arrangement between the members of the group concerning debt (the *member-linked funding*) under financial arrangements meeting the requirements of section FE 18(3B)(b)(i) to (iii) for the members:
+  - **(b)** the company is not a widely-held company and the company is funded for the income year under an arrangement between the members of the group concerning debt (the *member-linked funding*) under financial arrangements meeting the requirements of section FE 18(3B)﻿(b)﻿(i) to (iii) for the members:
 
   - **(c)** the company has member-linked funding provided in a way recommended to, or implemented for, the members as a group by a person
 

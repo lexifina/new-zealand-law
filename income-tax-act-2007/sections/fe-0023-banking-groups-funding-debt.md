@@ -4,9 +4,7 @@
 
 - **(1)** A reporting bank must calculate the funding debt of its New Zealand banking group for a tax year using the formula—
 
-| total interest + interest deductions − shares |
-| --- |
-| days in quarter. |
+> (total interest + interest deductions − shares) ÷ days in quarter.
 
 ### Definition of items in formula
 

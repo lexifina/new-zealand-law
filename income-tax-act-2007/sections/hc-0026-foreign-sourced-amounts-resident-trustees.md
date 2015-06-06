@@ -14,7 +14,7 @@
 
 ### When subsection (3) applies
 
-- **(2)** Subsection (3) applies for an income year to a resident foreign trustee of a foreign trust to which sections 22(2)(fb) and (m), and 59B of the Tax Administration Act 1994 applies.
+- **(2)** Subsection (3) applies for an income year to a resident foreign trustee of a foreign trust to which sections 22(2)﻿(fb) and (m), and 59B of the Tax Administration Act 1994 applies.
 
 ### When knowledge offence committed
 
@@ -28,7 +28,7 @@
 
 ### Exception
 
-- **(4)** Subsection (3) does not apply to an offence under section 143A(1)(b) of that Act if the information is supplied to the Commissioner after the conviction is entered.
+- **(4)** Subsection (3) does not apply to an offence under section 143A(1)﻿(b) of that Act if the information is supplied to the Commissioner after the conviction is entered.
 
 *Defined in this Act: Commissioner, exempt income, foreign-sourced amount, foreign trust, income year, New Zealand resident, qualifying resident foreign trustee, resident foreign trustee, settlor, superannuation fund, transitional resident, trustee*
 

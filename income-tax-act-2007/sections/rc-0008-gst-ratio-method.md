@@ -29,7 +29,7 @@
 
     - **(i)** the base amounts have been assessed; and
 
-    - **(ii)** the circumstances in paragraph (a)(ii) and (iii) do not exist.
+    - **(ii)** the circumstances in paragraph (a)﻿(ii) and (iii) do not exist.
 
 ### Commissioner’s calculation
 
@@ -80,7 +80,7 @@
 
     - **(i)** the base amounts have been assessed; and
 
-    - **(ii)** the circumstances in paragraph (a)(ii) and (iii) do not exist.
+    - **(ii)** the circumstances in paragraph (a)﻿(ii) and (iii) do not exist.
 
 ### Total taxable supplies
 

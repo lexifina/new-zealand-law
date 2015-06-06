@@ -16,7 +16,7 @@
 
 ### Offsetting debits
 
-- **(3)** For the purposes of subsection (1)(c), to determine whether a debit has been offset by a credit in the group account,—
+- **(3)** For the purposes of subsection (1)﻿(c), to determine whether a debit has been offset by a credit in the group account,—
 
   - **(a)** credits are treated as reducing debits in the order in which the credits arise; and
 

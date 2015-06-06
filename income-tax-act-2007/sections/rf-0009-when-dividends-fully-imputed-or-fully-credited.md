@@ -8,9 +8,7 @@
 
 - **(2)** The extent to which a dividend is fully imputed is calculated using the formula—
 
-| (imputation credit amount + supplementary dividend amount) |  | × |  | 1 − tax rate |
-| --- | --- | --- | --- | --- |
-|  |  | tax rate. |  |  |
+> (imputation credit amount + supplementary dividend amount)× (1 − tax rate) ÷ tax rate.
 
 ### Definition of items in formula
 
@@ -26,9 +24,7 @@
 
 - **(4)** The extent to which a dividend is fully credited for FDP is calculated using the formula—
 
-| FDP credit amount |
-| --- |
-| tax rate. |
+> FDP credit amount ÷ tax rate.
 
 ### Definition of items in formula
 
@@ -53,7 +49,7 @@
 - Section RF 9(1): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 129(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 9(1): amended, on 1 February 2010, by section 114 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RF 9(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 533(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RF 9(3)(c) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RF 9(3)﻿(c) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RF 9(6) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 129(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 9(6): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 129(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 9(7) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 129(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

@@ -33,7 +33,7 @@
 
 - **(7)** Section HG 4 overrides this section.
 
-*Defined in this Act: deduction, entering partner, excepted financial arrangement, excluded income, financial arrangement, income tax liability, partner, partner’s interests, partnership, small partnership*
+*Defined in this Act: deduction, disposal, entering partner, excepted financial arrangement, excluded income, financial arrangement, income tax liability, partner, partner’s interests, partnership, small partnership*
 
 ## History
 

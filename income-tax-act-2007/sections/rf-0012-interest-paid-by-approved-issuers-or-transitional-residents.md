@@ -35,5 +35,5 @@
 ## History
 
 - Section RF 12: substituted (with effect on 1 April 2008), on 6 October 2009, by section 536(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RF 12(1)(a)(ii): replaced (with effect on 1 April 2010), on 7 May 2012 (applying for the 2010–11 and later income years), by section 131(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 12(1)﻿(a)﻿(ii): replaced (with effect on 1 April 2010), on 7 May 2012 (applying for the 2010–11 and later income years), by section 131(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 12(3): amended (with effect on 1 April 2008), on 7 December 2009, by section 116 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

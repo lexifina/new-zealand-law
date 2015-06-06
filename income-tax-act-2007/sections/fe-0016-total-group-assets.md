@@ -72,7 +72,7 @@
 
 ### Generally accepted accounting practice
 
-- **(2)** The amount of total group assets must be calculated under generally accepted accounting practice, with the exception of the values referred to in subsection (1)(c) or (d).
+- **(2)** The amount of total group assets must be calculated under generally accepted accounting practice, with the exception of the values referred to in subsection (1)﻿(c) or (d).
 
 *Defined in this Act: adjusted tax value, amount, associated person, attributable FIF income method, CFC, company, double tax agreement, excess debt entity, excess debt outbound company, FIF, finance lease, generally accepted accounting practice, income interest, income tax liability, income year, lease, market value, natural person, New Zealand, non-resident passive income, ownership interest, personal property lease asset, source in New Zealand, specified lease, tax, total group assets, trading stock, trustee*
 
@@ -83,10 +83,10 @@
 - Section FE 16(1B) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 16(1B): inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 16(1B): amended, on 1 April 2015 (applying for the 2015–16 and later income years), by section 111(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section FE 16(1B)(a)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 58(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 16(1B)﻿(a)﻿(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 58(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 16(1C) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 16(1C): inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 16(1C)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 58(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 16(1C)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 58(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 16(1D) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 111(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 16(1D): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 111(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 16(1E) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 111(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

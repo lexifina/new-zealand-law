@@ -10,7 +10,7 @@
 
     - **(ii)** not property for which the person uses the pool method; and
 
-    - **(iii)** included in 1 of the categories (an *affected class*) of the person's depreciable property referred to in subsection (11)(b); and
+    - **(iii)** included in 1 of the categories (an *affected class*) of the person's depreciable property referred to in subsection (11)﻿(b); and
 
     - **(iv)** not linked with replacement property under section EZ 23B or has a link with replacement property that may be removed under section EZ 23B(11B); and
 
@@ -48,15 +48,13 @@
 
 ### Suspended recovery income for replacement interest and reduction of suspended recovery income for affected class
 
-- **(4)** The amount under subsection (3)(a) and (b) for a replacement interest and affected class is—
+- **(4)** The amount under subsection (3)﻿(a) and (b) for a replacement interest and affected class is—
 
   - **(a)** zero, if the cost of the affected property in the affected class equals or is less than the total of the fractional interest values for other replacement interests acquired by the person before the replacement interest; or
 
   - **(b)** the amount calculated using the formula—
 
-|  |  | limited replacement cost × excess |  |  |
-| --- | --- | --- | --- | --- |
-|  |  | affected cost. |  |  |
+> limited replacement cost × excess ÷ affected cost.
 
 ### Definition of items in formula
 
@@ -76,7 +74,7 @@
 
 - **(6)** An item of replacement property for a person or owning company must—
 
-  - **(a)** be included in the same category under subsection (11)(b) as the affected class with which the person links the item, if the affected class is described in subsection (11)(b)(i) or (ii); and
+  - **(a)** be included in the same category under subsection (11)﻿(b) as the affected class with which the person links the item, if the affected class is described in subsection (11)﻿(b)﻿(i) or (ii); and
 
   - **(b)** be located in greater Christchurch as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011, if the item is a building or commercial fit-out.
 
@@ -112,7 +110,7 @@
 
 - **(10)** A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from earthquake compensation must give written notice under this section, or under section EZ 23B for years before the current year, to the Commissioner—
 
-  - **(a)** for the earliest income year (the *estimate year*) in which the amount of the earthquake compensation for the affected property can be reasonably estimated, by the later of 31 January 2012 and the date on which the return of income is filed for the estimate year; and
+  - **(a)** for the earliest income year (the *estimate year*) in which the amount of the earthquake compensation for the affected property can be reasonably estimated, by the later of 31 January 2012 and the date on which the return of income is filed for the estimate year; and
 
   - **(b)** if the current year is after the estimate year,—
 
@@ -148,8 +146,7 @@
 
 - **(12)** For a person with a replacement interest in replacement property, the fractional interest value of the replacement interest for the purposes of this section is the value calculated using the formula—
 
-| person's fractional interest × replacement expenditure. |
-| --- |
+> person’s fractional interest × replacement expenditure.
 
 ### Definition of items in formula
 

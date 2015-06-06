@@ -36,4 +36,4 @@
 
 ## History
 
-- Section HR 12: inserted (with effect on 14 April 2014 and applying: (a) on and after 1 April 2015, unless paragraph (b) applies; (b) on and after 14 April 2014, if the person is removed from the register of charitable entities before 1 April 2015 because section 32(1)(f) of the Charities Act 2005 applies), on 30 June 2014, by section 129(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section HR 12: inserted (with effect on 14 April 2014 and applying: (a) on and after 1 April 2015, unless paragraph (b) applies; (b) on and after 14 April 2014, if the person is removed from the register of charitable entities before 1 April 2015 because section 32(1)﻿(f) of the Charities Act 2005 applies), on 30 June 2014, by section 129(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

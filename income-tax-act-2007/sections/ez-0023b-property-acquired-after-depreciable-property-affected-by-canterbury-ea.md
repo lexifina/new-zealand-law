@@ -8,7 +8,7 @@
 
     - **(i)** not depreciable intangible property; and
 
-    - **(ii)** included in 1 of the categories (an *affected class*) of the person's depreciable property referred to in subsection (10)(b); and
+    - **(ii)** included in 1 of the categories (an *affected class*) of the person's depreciable property referred to in subsection (10)﻿(b); and
 
     - **(iii)** included in an affected class that is not linked with a replacement interest under section EZ 23BB; and
 
@@ -56,15 +56,13 @@
 
 ### Amount of reduction: expenditure on replacement item and suspended recovery income
 
-- **(4)** The amount of the reduction under subsection (3)(a) or (b) for a replacement item and an affected class of affected property for which the person does not use the pool method is—
+- **(4)** The amount of the reduction under subsection (3)﻿(a) or (b) for a replacement item and an affected class of affected property for which the person does not use the pool method is—
 
   - **(a)** zero, if the cost of the affected class equals or is less than the person's total expenditure in acquiring, before the replacement item, other replacement property linked with the affected class; or
 
   - **(b)** the amount calculated using the formula—
 
-| limited replacement cost × excess |
-| --- |
-| affected cost. |
+> limited replacement cost × excess ÷ affected cost.
 
 ### Definition of items in formula
 
@@ -102,7 +100,7 @@
 
   - **(b)**
 
-  - **(c)** be included in the same category under subsection (10)(b) as the affected class with which the person links the item, if the affected class is described in subsection (10)(b)(i) or (ii); and
+  - **(c)** be included in the same category under subsection (10)﻿(b) as the affected class with which the person links the item, if the affected class is described in subsection (10)﻿(b)﻿(i) or (ii); and
 
   - **(d)** be located in greater Christchurch as that term is defined in section 4 of the Canterbury Earthquake Recovery Act 2011, if the item is a building, grandparented structure, or commercial fit-out.
 
@@ -181,19 +179,19 @@
 - Section EZ 23B(2): replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(2B) heading: inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(2B): inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EZ 23B(3): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(2)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EZ 23B(3)(b): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(2)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EZ 23B(4): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(3)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EZ 23B(4)(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(3)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EZ 23B(5)(a)(i): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EZ 23B(5)(b): amended (with effect on 4 September 2010), on 30 June 2014, by section 98(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EZ 23B(5)(c): amended (with effect on 4 September 2010), on 30 June 2014, by section 98(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EZ 23B(6): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(5)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EZ 23B(6)(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(5)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EZ 23B(6)(a)(ii): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(5)(c) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EZ 23B(6)(b): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(5)(d) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EZ 23B(7)(a): repealed (with effect on 4 September 2010), on 27 February 2014, by section 64(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EZ 23B(7)(b): repealed (with effect on 4 September 2010), on 27 February 2014, by section 64(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(3): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(2)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(3)﻿(b): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(2)﻿(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(4): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(3)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(4)﻿(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(3)﻿(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(5)﻿(a)﻿(i): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(5)﻿(b): amended (with effect on 4 September 2010), on 30 June 2014, by section 98(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EZ 23B(5)﻿(c): amended (with effect on 4 September 2010), on 30 June 2014, by section 98(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EZ 23B(6): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(5)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(6)﻿(a): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(5)﻿(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(6)﻿(a)﻿(ii): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(5)﻿(c) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(6)﻿(b): amended (with effect on 4 September 2010), on 27 February 2014, by section 64(5)﻿(d) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(7)﻿(a): repealed (with effect on 4 September 2010), on 27 February 2014, by section 64(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(7)﻿(b): repealed (with effect on 4 September 2010), on 27 February 2014, by section 64(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(8) heading: replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(8): replaced (with effect on 4 September 2010), on 27 February 2014, by section 64(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(11B) heading: inserted (with effect on 4 September 2010), on 27 February 2014, by section 64(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

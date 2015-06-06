@@ -38,7 +38,7 @@
 
     - **(ii)** a partnership or limited partnership; and
 
-  - **(b)** the person associated with the employee, described in subsection (1)(a), is—
+  - **(b)** the person associated with the employee, described in subsection (1)﻿(a), is—
 
     - **(i)** an owner of the relevant LTC:
 
@@ -56,10 +56,10 @@
 
 ## History
 
-- Section GB 32(1)(d): amended, on 2 November 2012, by section 74(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section GB 32(1)﻿(d): amended, on 2 November 2012, by section 74(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section GB 32(2B) heading: inserted, on 2 November 2012, by section 74(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section GB 32(2B): inserted, on 2 November 2012, by section 74(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section GB 32(2B)(a)(i): replaced (with effect on 2 November 2012), on 27 February 2014, by section 79 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section GB 32(2B)﻿(a)﻿(i): replaced (with effect on 2 November 2012), on 27 February 2014, by section 79 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section GB 32 list of defined terms *limited partnership*: inserted, on 2 November 2012, by section 74(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section GB 32 list of defined terms *LTC*: inserted, on 2 November 2012, by section 74(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section GB 32 list of defined terms *partner*: inserted, on 2 November 2012, by section 74(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

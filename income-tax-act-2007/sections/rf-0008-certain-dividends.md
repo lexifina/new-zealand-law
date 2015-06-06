@@ -28,9 +28,9 @@
 
 ## History
 
-- Section RF 8(1)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 128(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section RF 8(1)(f): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 128(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section RF 8(1)(g): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 150(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RF 8(1)﻿(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 128(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 8(1)﻿(f): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 128(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 8(1)﻿(g): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 150(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RF 8 list of defined terms *CTR additional dividend*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 128(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 8 list of defined terms *foreign investment PIE*: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 150(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RF 8 list of defined terms *fully credited for conduit tax relief*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 128(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

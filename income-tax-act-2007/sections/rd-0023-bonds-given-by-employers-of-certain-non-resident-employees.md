@@ -16,7 +16,7 @@
 
   - **(b)** information concerning the employee must not be included in an employer monthly schedule; and
 
-  - **(c)** the **no notification** rate referred to in section 24B(3)(h) of the Tax Administration Act 1994 must not be used in relation to the PAYE income payment.
+  - **(c)** the **no notification** rate referred to in section 24B(3)﻿(h) of the Tax Administration Act 1994 must not be used in relation to the PAYE income payment.
 
 ### When subsection (3) no longer applies
 

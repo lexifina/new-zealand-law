@@ -32,5 +32,5 @@
 ## History
 
 - Section OP 54(2): substituted (with effect on 30 June 2009), on 6 October 2009, by section 461(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 54(4)(d): amended, on 1 July 2010, by section 461(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 54(4)(e): added, on 1 July 2010, by section 461(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 54(4)﻿(d): amended, on 1 July 2010, by section 461(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 54(4)﻿(e): added, on 1 July 2010, by section 461(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

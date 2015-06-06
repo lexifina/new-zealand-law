@@ -51,9 +51,9 @@
 - Section EW 58(1): amended, on 1 April 2009, by section 12(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section EW 58(2) heading: repealed, on 1 April 2008, by section 13(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section EW 58(2): repealed, on 1 April 2008, by section 13(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section EW 58(3) heading: substituted, on 1 April 2009, by section 12(2)(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section EW 58(3): amended, on 1 April 2009, by section 12(2)(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section EW 58(4) heading: substituted, on 1 April 2009, by section 12(3)(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section EW 58(4): amended, on 1 April 2009, by section 12(3)(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section EW 58(5) heading: substituted, on 1 April 2009, by section 12(4)(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section EW 58(5): amended, on 1 April 2009, by section 12(4)(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 58(3) heading: substituted, on 1 April 2009, by section 12(2)﻿(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 58(3): amended, on 1 April 2009, by section 12(2)﻿(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 58(4) heading: substituted, on 1 April 2009, by section 12(3)﻿(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 58(4): amended, on 1 April 2009, by section 12(3)﻿(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 58(5) heading: substituted, on 1 April 2009, by section 12(4)﻿(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 58(5): amended, on 1 April 2009, by section 12(4)﻿(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).

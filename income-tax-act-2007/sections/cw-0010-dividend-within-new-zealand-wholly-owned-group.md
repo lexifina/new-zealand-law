@@ -42,6 +42,6 @@
 
 ## History
 
-- Section CW 10(1)(e): amended, on 29 August 2011, by section 8(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section CW 10(1)﻿(e): amended, on 29 August 2011, by section 8(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CW 10(2) heading: repealed, on 29 August 2011, pursuant to section 8(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CW 10(2): repealed, on 29 August 2011, by section 8(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

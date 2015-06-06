@@ -34,9 +34,7 @@
 
 - **(6)** The formula is—
 
-| Σ(average value × number) |
-| --- |
-| Σ(herd value × number). |
+> Σ(average value × number) ÷ Σ(herd value × number).
 
 ### Definition of items in formula
 

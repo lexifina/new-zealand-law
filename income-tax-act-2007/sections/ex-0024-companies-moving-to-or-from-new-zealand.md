@@ -18,10 +18,8 @@
 
 ### Formula
 
-- **(4)** The formula for calculating branch equivalent income or loss under subsection (3)(b) is—
+- **(4)** The formula for calculating branch equivalent income or loss under subsection (3)﻿(b) is—
 
-| unshortened period branch equivalent income or loss |  | × |  | days in shortened period |
-| --- | --- | --- | --- | --- |
-|  |  | days in unshortened period. |  |  |
+> unshortened period branch equivalent income or loss× days in shortened period ÷ days in unshortened period.
 
 *Defined in this Act: accounting period, attributed CFC income, branch equivalent income, CFC, company, foreign company, loss, New Zealand*

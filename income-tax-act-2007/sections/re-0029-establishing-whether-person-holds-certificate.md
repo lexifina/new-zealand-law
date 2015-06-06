@@ -8,9 +8,9 @@
 
 - **(2)** Person A may establish that—
 
-  - **(a)** they have taken reasonable steps to confirm that person B is a person listed in section 32E(2)(a) to (h) of the Tax Administration Act 1994; or
+  - **(a)** they have taken reasonable steps to confirm that person B is a person listed in section 32E(2)﻿(a) to (h) of the Tax Administration Act 1994; or
 
-  - **(b)** except in relation to a person listed in section 32E(2)(k) or (l) or to whom a certificate has been provided under section 32I, they have been given person B’s tax file number and have been notified that person B holds an RWT exemption certificate; or
+  - **(b)** except in relation to a person listed in section 32E(2)﻿(k) or (l) or to whom a certificate has been provided under section 32I, they have been given person B’s tax file number and have been notified that person B holds an RWT exemption certificate; or
 
   - **(c)** they have seen person B’s certificate and have taken reasonable steps to confirm that person B is the person named in the certificate.
 
@@ -30,7 +30,7 @@
 
 ### Later certificate
 
-- **(4)** For the purposes of subsection (3)(a) and (b), if a notice of cancellation has been published or if person A has been advised as described, the requirements are still met if—
+- **(4)** For the purposes of subsection (3)﻿(a) and (b), if a notice of cancellation has been published or if person A has been advised as described, the requirements are still met if—
 
   - **(a)** a certificate has been provided to person B and notified in the *Gazette* in the period that is after the notice of cancellation and more than 5 working days before the date on which the payment is made; or
 
@@ -40,7 +40,7 @@
 
 - **(5)** For the purposes of this section, person A has no ground for believing that the payment is income derived by a person other than person B when—
 
-  - **(a)** person B is a person listed in section 32E(2)(a) to (h) of the Tax Administration Act 1994; and
+  - **(a)** person B is a person listed in section 32E(2)﻿(a) to (h) of the Tax Administration Act 1994; and
 
   - **(b)** the payment is not interest, a dividend, or a taxable Maori authority distribution derived by person B as trustee on behalf of a third person.
 

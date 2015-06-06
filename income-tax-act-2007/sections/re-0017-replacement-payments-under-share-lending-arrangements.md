@@ -8,9 +8,7 @@
 
 - **(2)** The amount of tax for the payment is calculated using the formula—
 
-| tax rate × payment |  | − |  | credit attached − credit transferred − FDP credit transferred. |
-| --- | --- | --- | --- | --- |
-| 1 − tax rate |  |  |  |  |
+> (tax rate × payment ÷ (1 − tax rate)) − credit attached− credit transferred − FDP credit transferred.
 
 ### Definition of items in formula
 
@@ -30,4 +28,4 @@
 
 ## History
 
-- Section RE 17(3)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 17(3)﻿(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

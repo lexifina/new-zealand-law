@@ -88,7 +88,7 @@
 
     - **(ii)** under any of the Inland Revenue Acts (and whether the relief arises through remission, waiver, or cancellation); or
 
-    - **(iii)** under a social assistance suspensory loan by virtue of that person satisfying the conditions referred to in subsection (8)(c)(ii); and
+    - **(iii)** under a social assistance suspensory loan by virtue of that person satisfying the conditions referred to in subsection (8)﻿(c)﻿(ii); and
 
   - **(b)** that amount would, but for this subsection, be taken into account in determining the income derived by or expenditure incurred by that person under the old financial arrangements rules,—
 
@@ -130,5 +130,5 @@
 
 ## History
 
-- Section EZ 38(6)(a)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by section 197(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EZ 38(8)(d)(ii): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section EZ 38(6)﻿(a)﻿(iii): amended (with effect on 1 April 2008), on 6 October 2009, by section 197(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EZ 38(8)﻿(d)﻿(ii): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).

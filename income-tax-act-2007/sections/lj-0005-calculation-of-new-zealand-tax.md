@@ -8,9 +8,7 @@
 
 - **(2)** If the person has a notional income tax liability of more than zero, the amount of New Zealand tax for the income year relating to the allocated segment is calculated using the following formula, the result of which can not be less than zero:
 
-| (segment − person's deductions) |  | × |  | notional liability. |
-| --- | --- | --- | --- | --- |
-| person's net income |  |  |  |  |
+> ((segment − person's deductions) ÷ person's net income) × notional liability.
 
 ### Definition of items in formula
 
@@ -32,9 +30,7 @@
 
 - **(4B)** Each amount of New Zealand tax calculated under subsection (2) in relation to each segment of foreign-sourced income is adjusted by multiplying the amount by the following ratio:
 
-| person's notional income tax liability |
-| --- |
-| NZ tax. |
+> person's notional income tax liability ÷ NZ tax.
 
 ### Definition of item in formula
 
@@ -54,7 +50,7 @@
 
   - **(b)** **losses**—
 
-    - **(i)** is the amount of the loss balance carried forward to the tax year that the person must subtract from their net income under section IA 4(1)(a) (Using loss balances carried forward to tax year):
+    - **(i)** is the amount of the loss balance carried forward to the tax year that the person must subtract from their net income under section IA 4(1)﻿(a) (Using loss balances carried forward to tax year):
 
     - **(ii)** must be no more than the amount of the person's net income:
 
@@ -70,13 +66,13 @@
 - Section LJ 5(2): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(3) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(3): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section LJ 5(3)(c): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 133(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section LJ 5(3)﻿(c): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 133(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section LJ 5(4) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(4): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(4B) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(4B): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(4C) heading: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(4C): inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section LJ 5(6)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 338(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LJ 5(6)(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LJ 5(6)﻿(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 338(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 5(6)﻿(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LJ 5 list of defined terms *New Zealand*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 338(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

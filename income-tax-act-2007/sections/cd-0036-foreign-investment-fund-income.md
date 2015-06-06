@@ -20,11 +20,11 @@
 
 ### Exclusion for interests in FIFs resident in Australia
 
-- **(2)** Subsection (1)(b)(iv) does not apply if the person's interest in the company is included, at the beginning of the income year in which the payment is made, in a direct income interest of 10% or more in a FIF that, at the beginning of the income year,—
+- **(2)** Subsection (1)﻿(b)﻿(iv) does not apply if the person's interest in the company is included, at the beginning of the income year in which the payment is made, in a direct income interest of 10% or more in a FIF that, at the beginning of the income year,—
 
-  - **(a)** meets the requirements of section EX 35(b)(i) to (iii) (Exemption for interest in FIF resident in Australia); and
+  - **(a)** meets the requirements of section EX 35(b)﻿(i) to (iii) (Exemption for interest in FIF resident in Australia); and
 
-  - **(b)** does not have its liability for income tax reduced by an exemption, allowance, or relief referred to in section EX 35(c)(i) or (ii).
+  - **(b)** does not have its liability for income tax reduced by an exemption, allowance, or relief referred to in section EX 35(c)﻿(i) or (ii).
 
 ### Application of rule for certain managed funds
 
@@ -40,13 +40,13 @@
 
 - Section CD 36(1) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 19(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(b): substituted, on 1 April 2008, by section 315(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CD 36(1)(b)(iv): amended (with effect on 1 April 2008), on 6 October 2009, by section 19(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 36(1)(c): repealed (with effect on 1 April 2008), on 6 October 2009, by section 19(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 36(1)﻿(b)﻿(iv): amended (with effect on 1 April 2008), on 6 October 2009, by section 19(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 36(1)﻿(c): repealed (with effect on 1 April 2008), on 6 October 2009, by section 19(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(2) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 5(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CD 36(2): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 5(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CD 36(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 19(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36(3): added (with effect on 1 April 2008), on 6 October 2009, by section 19(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 36(3)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 19(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 36(3)﻿(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 19(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36 list of defined terms *direct income interest*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 19(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36 list of defined terms *foreign investment vehicle*: repealed, on 1 April 2010, by section 19(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 36 list of defined terms *foreign PIE equivalent*: inserted, on 1 April 2010, by section 19(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

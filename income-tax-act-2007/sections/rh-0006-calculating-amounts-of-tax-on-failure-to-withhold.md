@@ -8,9 +8,7 @@
 
 - **(2)** The amount is calculated using the formula—
 
-| tax rate |  | × |  | contribution to scheme |  | − |  | tax already paid. |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 − tax rate |  |  |  |  |  |  |  |  |
+> (tax rate ÷ (1 − tax rate) × contribution to scheme) − tax already paid.
 
 ### Definition of items in formula
 

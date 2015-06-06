@@ -22,7 +22,7 @@
 
 ### Imputation ratio and FDP ratio
 
-- **(2)** For a ratio described in subsection (1)(b)(i) or (ii), the amount of the tax credit that the person has is calculated using the formula—
+- **(2)** For a ratio described in subsection (1)﻿(b)﻿(i) or (ii), the amount of the tax credit that the person has is calculated using the formula—
 
 > dividend and credits × 0.28.
 
@@ -32,7 +32,7 @@
 
 ### Combined imputation and FDP ratio
 
-- **(4)** For a ratio described in subsection (1)(b)(iii), the total amount of tax credit that the person has is calculated using the formula—
+- **(4)** For a ratio described in subsection (1)﻿(b)﻿(iii), the total amount of tax credit that the person has is calculated using the formula—
 
 > dividend and credits × 0.28.
 
@@ -46,14 +46,14 @@
 ## History
 
 - Section OZ 11: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OZ 11(1)(a): substituted, on 1 October 2010, by section 18(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 11(1)(b)(i): amended, on 1 October 2010, by section 18(2)(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 11(1)(b)(i): amended, on 1 October 2010, by section 18(2)(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 11(1)(b)(ii): amended, on 1 October 2010, by section 18(2)(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 11(1)(b)(ii): amended, on 1 October 2010, by section 18(2)(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 11(1)(b)(iii): amended, on 1 October 2010, by section 18(2)(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 11(1)(b)(iii): amended, on 1 October 2010, by section 18(2)(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 11(1)(c): amended, on 1 October 2010, by section 18(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11(1)﻿(a): substituted, on 1 October 2010, by section 18(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11(1)﻿(b)﻿(i): amended, on 1 October 2010, by section 18(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11(1)﻿(b)﻿(i): amended, on 1 October 2010, by section 18(2)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11(1)﻿(b)﻿(ii): amended, on 1 October 2010, by section 18(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11(1)﻿(b)﻿(ii): amended, on 1 October 2010, by section 18(2)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11(1)﻿(b)﻿(iii): amended, on 1 October 2010, by section 18(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11(1)﻿(b)﻿(iii): amended, on 1 October 2010, by section 18(2)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11(1)﻿(c): amended, on 1 October 2010, by section 18(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 11(2) formula: amended, on 1 October 2010, by section 18(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 11(4) formula: amended, on 1 October 2010, by section 18(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 11 list of defined terms *multi-rate PIE*: inserted, on 1 October 2010, by section 18(6) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

@@ -18,9 +18,7 @@
 
 - **(3)** The formula is—
 
-| attributed net income |  | × |  | 365 |
-| --- | --- | --- | --- | --- |
-|  |  | days. |  |  |
+> attributed net income × 365 ÷ days.
 
 ### Definition of items in formula
 
@@ -35,6 +33,6 @@
 ## History
 
 - Section MF 3 heading: amended, on 1 April 2008, by section 485(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 3(2)(c): amended, on 1 April 2008, by section 485(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 3 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 485(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 3 list of defined terms *WFF tax credit*: inserted, on 1 April 2008, by section 485(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 3(2)﻿(c): amended, on 1 April 2008, by section 485(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 3 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 485(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 3 list of defined terms *WFF tax credit*: inserted, on 1 April 2008, by section 485(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

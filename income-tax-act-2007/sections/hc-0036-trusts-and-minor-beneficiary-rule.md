@@ -45,7 +45,7 @@
 
   **guardian** has the meaning set out in section 15 of the Care of Children Act 2004, and persons are connected by guardianship if 1 is the guardian of the other, but guardian does not include a guardian appointed under—
 
-  - **(a)** section 110(1)(a) to (d) of the Children, Young Persons, and their Families Act 1989; or
+  - **(a)** section 110(1)﻿(a) to (d) of the Children, Young Persons, and their Families Act 1989; or
 
   - **(b)** section 31 of the Care of Children Act 2004; or
 

@@ -30,7 +30,7 @@
 
 ### Grandparented consolidated companies
 
-- **(3)** The requirements of subsection (1)(d) and (e) do not apply to determine whether a grandparented consolidated company—
+- **(3)** The requirements of subsection (1)﻿(d) and (e) do not apply to determine whether a grandparented consolidated company—
 
   - **(a)** is eligible to form or join a consolidated group:
 
@@ -57,15 +57,15 @@
 ## History
 
 - Section FM 31(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 232(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FM 31(1)(c): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 67(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section FM 31(1)(eb): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 72(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section FM 31(1)(g): amended, on 17 July 2013, by section 56 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section FM 31(2)(b): replaced, on 1 April 2014, by section 72(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section FM 31(1)﻿(c): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 67(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FM 31(1)﻿(eb): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 72(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section FM 31(1)﻿(g): amended, on 17 July 2013, by section 56 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section FM 31(2)﻿(b): replaced, on 1 April 2014, by section 72(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section FM 31(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 232(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FM 31(5) heading: repealed, on 17 July 2013, pursuant to section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section FM 31(5): repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section FM 31 list of defined terms *income tax*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 232(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FM 31 list of defined terms *LAQC*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section FM 31 list of defined terms *mineral miner*: inserted, on 1 April 2014, by section 72(3)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section FM 31 list of defined terms *mining company*: repealed, on 1 April 2014, by section 72(3)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section FM 31 list of defined terms *mineral miner*: inserted, on 1 April 2014, by section 72(3)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section FM 31 list of defined terms *mining company*: repealed, on 1 April 2014, by section 72(3)﻿(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section FM 31 list of defined terms *wholly-owned group of companies*: inserted (with effect on 1 April 2008), on 27 February 2014, by section 72(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

@@ -24,7 +24,7 @@
 
     - **(iii)** an aircraft; and
 
-  - **(b)** for an item referred to in paragraph (a)(ii) and (iii), has—
+  - **(b)** for an item referred to in paragraph (a)﻿(ii) and (iii), has—
 
     - **(i)** a cost to the person of $50,000 or more; or
 
@@ -54,7 +54,7 @@
 
 ### Meaning of market value
 
-- **(5)** For the purposes of this subpart, other than subsection (2)(b)(ii), **market value** means the price at which the asset is provided for use at a particular time or for a particular season—
+- **(5)** For the purposes of this subpart, other than subsection (2)﻿(b)﻿(ii), **market value** means the price at which the asset is provided for use at a particular time or for a particular season—
 
   - **(a)** in the open market; and
 
@@ -83,5 +83,5 @@
 
 ## History
 
-- Section DG 3: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section DG 3(4)(c): repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 27 February 2014, by section 35(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DG 3: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 3(4)﻿(c): repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 27 February 2014, by section 35(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

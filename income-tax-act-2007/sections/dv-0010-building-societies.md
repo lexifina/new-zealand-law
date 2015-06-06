@@ -12,7 +12,7 @@
 
 ### Timing of deduction
 
-- **(2)** The deduction for the amount referred to in subsection (1)(c) is allocated to the income year in which the amount is paid.
+- **(2)** The deduction for the amount referred to in subsection (1)﻿(c) is allocated to the income year in which the amount is paid.
 
 ### Meaning of balloted loan right
 

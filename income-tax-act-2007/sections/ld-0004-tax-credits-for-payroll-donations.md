@@ -38,7 +38,7 @@
 
 - **(7)** For the purposes of this section, and sections LD 8(1) and 24Q of the Tax Administration Act 1994, **pay**, for a person,—
 
-  - **(a)** means an amount referred to in section RD 5(1)(a) or (b)(i) (Salary or wages); and
+  - **(a)** means an amount referred to in section RD 5(1)﻿(a) or (b)﻿(i) (Salary or wages); and
 
   - **(b)** includes any similar amount earned by an employee in the normal course of their employment; and
 
@@ -49,4 +49,4 @@
 ## History
 
 - Section LD 4: added, on 6 January 2010, by section 323 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LD 4(7)(c): repealed, on 7 January 2010, by section 74 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LD 4(7)﻿(c): repealed, on 7 January 2010, by section 74 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

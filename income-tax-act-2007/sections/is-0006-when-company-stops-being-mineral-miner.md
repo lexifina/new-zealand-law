@@ -7,8 +7,8 @@ For the purposes of sections IS 1 and IS 2, if a mineral miner whose loss bala
 ## History
 
 - Section IS 6 heading: amended, on 1 April 2014, by section 101(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section IS 6: amended, on 1 April 2014, by section 101(2)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section IS 6: amended, on 1 April 2014, by section 101(2)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section IS 6: amended, on 1 April 2014, by section 101(2)(c) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section IS 6 list of defined terms *mineral miner*: inserted, on 1 April 2014, by section 101(3)(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section IS 6 list of defined terms *mining company*: repealed, on 1 April 2014, by section 101(3)(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 6: amended, on 1 April 2014, by section 101(2)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 6: amended, on 1 April 2014, by section 101(2)﻿(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 6: amended, on 1 April 2014, by section 101(2)﻿(c) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 6 list of defined terms *mineral miner*: inserted, on 1 April 2014, by section 101(3)﻿(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IS 6 list of defined terms *mining company*: repealed, on 1 April 2014, by section 101(3)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

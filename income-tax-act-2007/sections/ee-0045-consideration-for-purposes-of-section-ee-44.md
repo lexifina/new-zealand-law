@@ -93,7 +93,7 @@
 - Section EE 45(8): amended (with effect on 4 September 2010), on 2 November 2012, by section 36(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EE 45(8): amended (with effect on 4 September 2010), on 29 August 2011, by section 25(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 45(8): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section EE 45(9): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(6)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section EE 45(9)(a): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(6)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(9): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(6)﻿(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(9)﻿(a): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(6)﻿(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 45(10): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(7) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 45(11): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(8) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

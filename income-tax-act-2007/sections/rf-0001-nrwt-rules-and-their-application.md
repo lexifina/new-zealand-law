@@ -20,7 +20,7 @@
 
 ### What this section does not apply to
 
-- **(3)** This section does not apply to an amount referred to in section CC 1(2)(a) to (d) (Land) to which section CC 9 (Royalties) applies.
+- **(3)** This section does not apply to an amount referred to in section CC 1(2)﻿(a) to (d) (Land) to which section CC 9 (Royalties) applies.
 
 ### Exception: certain income from land
 

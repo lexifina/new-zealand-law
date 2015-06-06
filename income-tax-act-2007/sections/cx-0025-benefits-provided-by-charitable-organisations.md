@@ -37,8 +37,8 @@
 ## History
 
 - Section CX 25(2): replaced, on 1 April 2014, by section 21(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section CX 25(3)(a): replaced, on 1 April 2014, by section 21(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section CX 25(3)(b): replaced, on 1 April 2014, by section 21(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CX 25(3)﻿(a): replaced, on 1 April 2014, by section 21(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CX 25(3)﻿(b): replaced, on 1 April 2014, by section 21(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CX 25 list of defined terms *employer*: inserted, on 1 April 2014, by section 21(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CX 25 list of defined terms *salary or wages*: inserted, on 1 April 2014, by section 21(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CX 25 list of defined terms *tax year*: inserted, on 1 April 2014, by section 21(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

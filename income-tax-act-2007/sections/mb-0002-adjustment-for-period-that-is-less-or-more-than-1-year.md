@@ -4,9 +4,7 @@
 
 - **(1)** If a person’s income is calculated for a period that is less or more than a year, their family scheme income must be adjusted by an amount calculated using the formula—
 
-| person's family scheme income |  | × |  | 365 |
-| --- | --- | --- | --- | --- |
-|  |  | days. |  |  |
+> person's family scheme income × 365 ÷ days.
 
 ### Definition of items in formula
 

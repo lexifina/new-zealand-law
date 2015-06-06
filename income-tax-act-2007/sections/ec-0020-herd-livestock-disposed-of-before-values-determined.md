@@ -23,8 +23,8 @@
 
 ## History
 
-- Section EC 20(1)(a): amended (with effect on 1 April 2012 and applying for the 2012–13 and later income years), on 17 July 2013, by section 43(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section EC 20(1)(b): amended (with effect on 1 April 2012 and applying for the 2012–13 and later income years), on 17 July 2013, by section 43(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section EC 20(1)(c): repealed (with effect on 1 April 2012 and applying for the 2012–13 and later income years), on 17 July 2013, by section 43(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 20(1)﻿(a): amended (with effect on 1 April 2012 and applying for the 2012–13 and later income years), on 17 July 2013, by section 43(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 20(1)﻿(b): amended (with effect on 1 April 2012 and applying for the 2012–13 and later income years), on 17 July 2013, by section 43(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 20(1)﻿(c): repealed (with effect on 1 April 2012 and applying for the 2012–13 and later income years), on 17 July 2013, by section 43(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EC 20(1B) heading: inserted (with effect on 1 April 2012 and applying for the 2012–13 and later income years), on 17 July 2013, by section 43(4) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EC 20(1B): inserted (with effect on 1 April 2012 and applying for the 2012–13 and later income years), on 17 July 2013, by section 43(4) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

@@ -8,13 +8,13 @@
   It applies after *Determination G22* has applied for a person's financial arrangement, and only if, for the financial arrangement,—
 
   - **(a)** *Determination G22A:
-    Optional convertible notes denominated in New Zealand dollars* did not apply while *Determination G22* applied, because of the application of section 90AE of the Tax Administration Act 1994, or the application of *Determination G22A*, clause 3(1)(b); and
+    Optional convertible notes denominated in New Zealand dollars* did not apply while *Determination G22* applied, because of the application of section 90AE of the Tax Administration Act 1994, or the application of *Determination G22A*, clause 3(1)﻿(b); and
 
   - **(b)** *Determination G22A* starts applying immediately after—
 
     - **(i)** section 90AE of the Tax Administration Act 1994 stops applying; or
 
-    - **(ii)** *Determination G22A*, clause 3(1)(b) stops applying.
+    - **(ii)** *Determination G22A*, clause 3(1)﻿(b) stops applying.
 
 ### Spreading method adjustment
 

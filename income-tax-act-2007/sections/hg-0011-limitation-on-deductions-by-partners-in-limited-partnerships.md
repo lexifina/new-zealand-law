@@ -52,16 +52,15 @@
 
   - **(ab)** if the partner has FIF income or a FIF loss, an amount under subsection (7B):
 
-  - **(b)** capital gain amounts under section CD 44(7)(a) (Available capital distribution amount) that the partner would have by virtue of section HG 2 in the income year and previous income years, if the partner were treated as a company for the purposes of section CD 44(7)(a), unless the gain is accounted for under paragraph (a):
+  - **(b)** capital gain amounts under section CD 44(7)﻿(a) (Available capital distribution amount) that the partner would have by virtue of section HG 2 in the income year and previous income years, if the partner were treated as a company for the purposes of section CD 44(7)﻿(a), unless the gain is accounted for under paragraph (a):
 
   - **(c)** assessable income that the partner has in previous income years from goods and services they contributed to the limited partnership, if the income is not accounted for under subsection (5) or paragraph (a) or (b) of this subsection.
 
 ### Formula
 
-- **(7B)** The amount described in subsection (7)(ab) is given by the following formula, but if the calculation returns a negative number, the amount is zero:
+- **(7B)** The amount described in subsection (7)﻿(ab) is given by the following formula, but if the calculation returns a negative number, the amount is zero:
 
-| dividend − | FIF amount. |
-| --- | --- |
+> dividend − FIF amount.
 
 ### Definition of items in formula
 
@@ -83,7 +82,7 @@
 
   - **(b)** capital loss amounts under section CD 44(9) that the partner would have by virtue of section HG 2 in the income year and previous income years, if the partner is treated as a company for the purposes of section CD 44(9), unless the loss is accounted for under paragraph (a):
 
-  - **(c)** deductions that the partner is allowed in previous income year in relation to assessable income described in subsection (7)(c), if the deduction is not accounted for under subsection (6) or paragraphs (a) or (b) of this section.
+  - **(c)** deductions that the partner is allowed in previous income year in relation to assessable income described in subsection (7)﻿(c), if the deduction is not accounted for under subsection (6) or paragraphs (a) or (b) of this section.
 
 ### Disallowed amounts
 
@@ -115,7 +114,7 @@
 
     - **(ii)** the partner's associate secures the relevant debt by guarantee or indemnity:
 
-  - **(b)** a person who is not described in paragraph (a)(i) and (ii) but who secures the relevant debt by guarantee or indemnity, if the partner or a partner's associate also secures the relevant debt as described in paragraph (a)(i) or (ii)
+  - **(b)** a person who is not described in paragraph (a)﻿(i) and (ii) but who secures the relevant debt by guarantee or indemnity, if the partner or a partner's associate also secures the relevant debt as described in paragraph (a)﻿(i) or (ii)
 
   **limited partnership deduction** means, for the partner and the income year, the amount of any deductions that the partner would be allowed if the partner is treated as having no income or deductions other than those that arise by virtue of sections HG 2 and HG 12
 
@@ -138,13 +137,13 @@
 ## History
 
 - Section HG 11: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section HG 11(7)(a): replaced (with effect on 1 April 2008), on 2 November 2012, by section 85(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section HG 11(7)(ab): inserted (with effect on 1 April 2008), on 2 November 2012, by section 85(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HG 11(7)﻿(a): replaced (with effect on 1 April 2008), on 2 November 2012, by section 85(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HG 11(7)﻿(ab): inserted (with effect on 1 April 2008), on 2 November 2012, by section 85(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11(7B) heading: inserted (with effect on 1 April 2008), on 2 November 2012, by section 85(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11(7B): inserted (with effect on 1 April 2008), on 2 November 2012, by section 85(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11(7C) heading: inserted (with effect on 1 April 2008), on 2 November 2012, by section 85(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11(7C): inserted (with effect on 1 April 2008), on 2 November 2012, by section 85(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section HG 11(8)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 277 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 11(8)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 277 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 11(11): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 81(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HG 11(12) *capital contribution*: replaced (with effect on 1 April 2008), on 2 November 2012, by section 85(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HG 11(12) *guarantor*: inserted (with effect on 1 April 2012), on 2 November 2012, by section 85(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

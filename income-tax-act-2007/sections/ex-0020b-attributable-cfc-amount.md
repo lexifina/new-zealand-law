@@ -4,8 +4,7 @@
 
 - **(1)** **Attributable CFC amount**, for an accounting period and a CFC, means the amount calculated under the rules in section EX 21 using the formula—
 
-| gross + arrangement − apportioned funding income. |
-| --- |
+> gross + arrangement − apportioned funding income.
 
 ### Definition of items in formula
 
@@ -65,7 +64,7 @@
 
   - **(n)** income from a telecommunications service to the extent to which the service is physically performed in New Zealand and is not described in subsection (11):
 
-  - **(o)** attributed PIE income that, for a CFC, is not excluded income under section CX 56 (Attributed income of certain investors in multi-rate PIEs).
+  - **(o)** attributed PIE income that, for a CFC, is not excluded income under section CX 56 (Attributed income of certain investors in multi-rate PIEs):
 
   - **(p)** a dividend that is excluded by section CD 36(2) (Foreign investment fund income) from the effect of section CD 36(1).
 
@@ -97,12 +96,11 @@
 
   - **(b)** if paragraph (a) does not apply, the amount calculated using the formula—
 
-| funding income × funding fraction × (1 − asset fraction). |
-| --- |
+> funding income × funding fraction × (1 − asset fraction).
 
 ### Definition of items in formula
 
-- **(4C)** The items in the formula in subsection (4B)(b) are defined in subsections (4D) to (4F).
+- **(4C)** The items in the formula in subsection (4B)﻿(b) are defined in subsections (4D) to (4F).
 
 ### Funding income
 
@@ -126,7 +124,7 @@
 
 ### Attributable CFC amount: royalties
 
-- **(5)** A royalty derived by a CFC is included in an attributable CFC amount under subsection (3)(d) if none of the following are satisfied:
+- **(5)** A royalty derived by a CFC is included in an attributable CFC amount under subsection (3)﻿(d) if none of the following are satisfied:
 
   - **(a)** the CFC is regularly engaged in creating, developing, or adding value to property that produces royalties and the royalty is—
 
@@ -148,7 +146,7 @@
 
   - **(c)** the royalty is—
 
-    - **(i)** paid by a person who would be an associated non-attributing active CFC in the absence of this paragraph and subsections (7)(c) and (12)(a); and
+    - **(i)** paid by a person who would be an associated non-attributing active CFC in the absence of this paragraph and subsections (7)﻿(c) and (12)﻿(a); and
 
     - **(ii)** from property that is not linked to New Zealand under subsection (13):
 
@@ -162,7 +160,7 @@
 
 ### Attributable CFC amount: rent
 
-- **(6)** Rent derived by a CFC is included in an attributable CFC amount under subsection (3)(e) if the rent is not of a type referred to in subsection (7) and is from—
+- **(6)** Rent derived by a CFC is included in an attributable CFC amount under subsection (3)﻿(e) if the rent is not of a type referred to in subsection (7) and is from—
 
   - **(a)** a lease or sublease of land:
 
@@ -174,13 +172,13 @@
 
 ### Attributable CFC amount: exclusions from rent
 
-- **(7)** Rent derived by a CFC from a source referred to in subsection (6) is not included in an attributable CFC amount under subsection (3)(e) if the rent is—
+- **(7)** Rent derived by a CFC from a source referred to in subsection (6) is not included in an attributable CFC amount under subsection (3)﻿(e) if the rent is—
 
   - **(a)** from land in a country or territory with which the CFC has a taxed CFC connection:
 
   - **(b)** from property other than land, to the extent to which the rent relates to the use of the property in a country or territory referred to in paragraph (a):
 
-  - **(c)** paid by a person who would be an associated non-attributing active CFC in the absence of this paragraph and subsections (5)(c) and (12)(a):
+  - **(c)** paid by a person who would be an associated non-attributing active CFC in the absence of this paragraph and subsections (5)﻿(c) and (12)﻿(a):
 
   - **(d)** a payment under a hire purchase agreement:
 
@@ -196,7 +194,7 @@
 
 ### Attributable CFC amount: income from life insurance contract
 
-- **(8)** Income from a life insurance policy is included in an attributable CFC amount under subsection (3)(g) if the income is not included in a calculation of FIF income or loss and is—
+- **(8)** Income from a life insurance policy is included in an attributable CFC amount under subsection (3)﻿(g) if the income is not included in a calculation of FIF income or loss and is—
 
   - **(a)** a distribution, if the life insurance policy is not intended to compensate the CFC for financial losses arising from the death or extended incapacity of a specified employee or member involved in the CFC's business:
 
@@ -206,7 +204,7 @@
 
 ### Attributable CFC amount: income from personal services
 
-- **(9)** Income derived by a CFC from the supply of personal services is included in an attributable CFC amount under subsection (3)(h) if the personal services are performed by another person (the *working person*) and—
+- **(9)** Income derived by a CFC from the supply of personal services is included in an attributable CFC amount under subsection (3)﻿(h) if the personal services are performed by another person (the *working person*) and—
 
   - **(a)** the working person is a New Zealand resident; and
 
@@ -220,7 +218,7 @@
 
 ### Exclusions from attributable CFC amount: shares
 
-- **(10)** Income derived by a CFC from the disposal of a share that is revenue account property is not included in an attributable CFC amount under subsection (3)(i) if the CFC's FIF income or loss from the share in the period ending with the disposal is calculated using—
+- **(10)** Income derived by a CFC from the disposal of a share that is revenue account property is not included in an attributable CFC amount under subsection (3)﻿(i) if the CFC's FIF income or loss from the share in the period ending with the disposal is calculated using—
 
   - **(a)** the comparative value method:
 
@@ -232,7 +230,7 @@
 
 ### Exclusions from attributable CFC amount: telecommunications services in New Zealand
 
-- **(11)** Income of a CFC from a telecommunications service physically performed in New Zealand is not included in an attributable CFC amount under subsection (3)(n) if—
+- **(11)** Income of a CFC from a telecommunications service physically performed in New Zealand is not included in an attributable CFC amount under subsection (3)﻿(n) if—
 
   - **(a)** the service is the transmission, emission, or reception of information between New Zealand and a country or territory with which the CFC has a taxed CFC connection; and
 
@@ -256,9 +254,9 @@
 
 ### Exclusions from attributable CFC amount: income from financial arrangements other than derivative instruments
 
-- **(12)** Income of a CFC from a financial arrangement or excepted financial arrangement that is referred to in subsection (4)(a)(i) is not included in an attributable CFC amount under subsection (4)(a) if the financial arrangement or agreement is—
+- **(12)** Income of a CFC from a financial arrangement or excepted financial arrangement that is referred to in subsection (4)﻿(a)﻿(i) is not included in an attributable CFC amount under subsection (4)﻿(a) if the financial arrangement or agreement is—
 
-  - **(a)** an agreement by the CFC to lend money to a person who would be an associated non-attributing active CFC in the absence of this paragraph and subsections (5)(c) and (7)(c):
+  - **(a)** an agreement by the CFC to lend money to a person who would be an associated non-attributing active CFC in the absence of this paragraph and subsections (5)﻿(c) and (7)﻿(c):
 
   - **(b)** an agreement for the sale or purchase of property or services or a hire purchase agreement—
 
@@ -315,15 +313,15 @@
 - Section EX 20B: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20B(1) formula: replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(2): amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 20B(3)(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20B(3)(c): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 20B(3)(f): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 41(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EX 20B(3)(m)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20B(3)(n): amended, on 29 August 2011, by section 36(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EX 20B(3)(o): added, on 29 August 2011, by section 36(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EX 20B(3)(p): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(3)﻿(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(3)﻿(c): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20B(3)﻿(f): replaced (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 41(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20B(3)﻿(m)﻿(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(3)﻿(n): amended, on 29 August 2011, by section 36(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EX 20B(3)﻿(o): added, on 29 August 2011, by section 36(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EX 20B(3)﻿(p): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(4) heading: substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EX 20B(4)(b)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 23(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B(4)﻿(b)﻿(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 23(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B(4B) heading: inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(4B): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(4C) heading: inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -334,18 +332,18 @@
 - Section EX 20B(4E): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(4F) heading: inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(4F): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 20B(5)(a)(i): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 157(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 20B(5)(d)(i): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20B(5)(d)(ii): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20B(5)(d)(iii): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20B(7)(a): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20B(9)(c): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 157(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 20B(11)(a): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20B(11)(b): substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section EX 20B(11)(b): amended, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
-- Section EX 20B(11)(b)(i): amended (with effect on 30 June 2009), on 7 September 2010 (applying for the income years beginning on or after 1 July 2009), by section 43(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EX 20B(11)(c): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 20B(11)(d): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(5)﻿(a)﻿(i): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 157(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20B(5)﻿(d)﻿(i): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(5)﻿(d)﻿(ii): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(5)﻿(d)﻿(iii): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(7)﻿(a): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(9)﻿(c): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 157(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20B(11)﻿(a): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(11)﻿(b): substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B(11)﻿(b): amended, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
+- Section EX 20B(11)﻿(b)﻿(i): amended (with effect on 30 June 2009), on 7 September 2010 (applying for the income years beginning on or after 1 July 2009), by section 43(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EX 20B(11)﻿(c): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(11)﻿(d): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 19(8) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B list of defined terms *attributed PIE income*: inserted, on 29 August 2011, by section 36(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 20B list of defined terms *excluded income*: inserted, on 29 August 2011, by section 36(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

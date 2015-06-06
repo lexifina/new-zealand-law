@@ -40,7 +40,7 @@
 
 ### Special rule: attributed CFC amount from personal services
 
-- **(2B)** If a person and a non-attributing active CFC or non-attributing Australian CFC meet the requirements of subsection (1)(a) to (e) and the CFC derives income from personal services that is an attributable CFC amount under section EX 20B(3)(h) (Attributable CFC amount), the person has **attributed CFC income** from the CFC equal to the product of—
+- **(2B)** If a person and a non-attributing active CFC or non-attributing Australian CFC meet the requirements of subsection (1)﻿(a) to (e) and the CFC derives income from personal services that is an attributable CFC amount under section EX 20B(3)﻿(h) (Attributable CFC amount), the person has **attributed CFC income** from the CFC equal to the product of—
 
   - **(a)** the person's income interest in the CFC:
 
@@ -58,22 +58,22 @@
 
 ## History
 
-- Section CQ 2(1)(bb): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 7(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section CQ 2(1)(f)(i): substituted (with effect on 30 June 2009), on 6 October 2009, by section 29(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CQ 2(1)(g): repealed (with effect on 30 June 2009), on 6 October 2009, by section 29(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CQ 2(1)(h): added (with effect on 30 June 2009), on 6 October 2009, by section 29(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CQ 2(1)(i): added (with effect on 30 June 2009), on 6 October 2009, by section 29(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2(1)﻿(bb): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 7(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CQ 2(1)﻿(f)﻿(i): substituted (with effect on 30 June 2009), on 6 October 2009, by section 29(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2(1)﻿(g): repealed (with effect on 30 June 2009), on 6 October 2009, by section 29(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2(1)﻿(h): added (with effect on 30 June 2009), on 6 October 2009, by section 29(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2(1)﻿(i): added (with effect on 30 June 2009), on 6 October 2009, by section 29(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CQ 2(2): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 7(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section CQ 2(2)(b): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 7(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CQ 2(2)﻿(b): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 7(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 2(2B) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CQ 2(2B): inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CQ 2(4) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 29(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CQ 2(4): repealed (with effect on 30 June 2009), on 6 October 2009, by section 29(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CQ 2 list of defined terms *attributable CFC amount*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(5)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CQ 2 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 7(4)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section CQ 2 list of defined terms *branch equivalent income*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 29(5)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CQ 2 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 7(4)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section CQ 2 list of defined terms *net attributable CFC income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(5)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CQ 2 list of defined terms *non-attributing active CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(5)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CQ 2 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(5)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CQ 2 list of defined terms *portfolio investment entity*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 7(4)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CQ 2 list of defined terms *attributable CFC amount*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(5)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 7(4)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CQ 2 list of defined terms *branch equivalent income*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 29(5)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 7(4)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CQ 2 list of defined terms *net attributable CFC income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(5)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2 list of defined terms *non-attributing active CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(5)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(5)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2 list of defined terms *portfolio investment entity*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 7(4)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

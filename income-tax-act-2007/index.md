@@ -1139,17 +1139,17 @@
 
 #### Subpart DG: Expenditure related to use of certain assets
 
-> Subpart DG: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+> Subpart DG: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-> Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+> Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-> Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+> Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-> Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+> Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-> Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+> Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
-> Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+> Heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 
 *Introductory provisions*
@@ -2688,7 +2688,7 @@
 
 - [Section FE 31: Worldwide group for corporate excess debt entity if not excess debt outbound company](sections/fe-0031-worldwide-group-for-corporate-excess-debt-entity-if-not-excess-debt-ou.md)
 - [Section FE 31B: Worldwide group for excess debt outbound companies](sections/fe-0031b-worldwide-group-for-excess-debt-outbound-companies.md)
-- [Section FE 31C: CFCs in worldwide group for natural persons or trustees described in section FE 2(1)(g)](sections/fe-0031c-cfcs-in-worldwide-group-for-natural-persons-or-trustees-described-in-s.md)
+- [Section FE 31C: CFCs in worldwide group for natural persons or trustees described in section FE 2(1)﻿(g)](sections/fe-0031c-cfcs-in-worldwide-group-for-natural-persons-or-trustees-described-in-s.md)
 - [Section FE 31D: Worldwide group for entity with New Zealand parent depending on non-resident owning body](sections/fe-0031d-worldwide-group-for-entity-with-new-zealand-parent-depending-on-non-re.md)
 - [Section FE 32: Joint venture parties](sections/fe-0032-joint-venture-parties.md)
 
@@ -3861,15 +3861,15 @@
 
 > Heading: repealed (with effect from 1 April 2008), on 29 May 2008, by section 24(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
-> Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)(a) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+> Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)﻿(a) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
-> Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)(c) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+> Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)﻿(c) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
-> Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)(e) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+> Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)﻿(e) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
-> Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)(g) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+> Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)﻿(g) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
-> Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)(i) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+> Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)﻿(i) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
 > Heading: added, on 1 April 2009, by section 31 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
@@ -5895,7 +5895,7 @@
 
 ## Other content
 
-| *Flowchart B2: Calculating and satisfying income tax**liabilities* |
+| *Flowchart B2: Calculating and satisfying income tax liabilities* |
 | --- |
 
 > Flowchart B2: amended (with effect on 1 April 2008), on 7 December 2009, by section 4 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

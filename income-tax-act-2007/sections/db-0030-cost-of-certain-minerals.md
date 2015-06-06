@@ -34,4 +34,4 @@
 ## History
 
 - Section DB 30 heading: replaced, on 1 April 2014, by section 33(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DB 30(1)(b): amended, on 1 April 2014, by section 33(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 30(1)﻿(b): amended, on 1 April 2014, by section 33(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

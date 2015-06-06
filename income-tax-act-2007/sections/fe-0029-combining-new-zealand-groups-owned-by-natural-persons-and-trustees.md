@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a natural person or trustee described in section FE 2(1)(g) has—
+- **(1)** This section applies when a natural person or trustee described in section FE 2(1)﻿(g) has—
 
   - **(a)** a 50% or more ownership interest in a member of a New Zealand group (*group 1*) having a member that is an excess debt outbound company; and
 

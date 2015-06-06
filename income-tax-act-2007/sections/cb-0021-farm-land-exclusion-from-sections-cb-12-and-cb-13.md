@@ -12,7 +12,7 @@
 
   - **(d)** the land was disposed of mainly for the purpose of using it in a farming or agricultural business.
 
-### Circumstances for purposes of subsection (1)(d)
+### Circumstances for purposes of subsection (1)﻿(d)
 
 - **(2)** The circumstances of the disposal of the land are relevant to the decision on whether the land was disposed of mainly for the purpose of using it in a farming or agricultural business.
   The circumstances include—

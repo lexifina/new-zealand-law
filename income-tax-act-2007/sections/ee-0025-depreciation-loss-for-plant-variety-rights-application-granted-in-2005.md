@@ -14,9 +14,7 @@
 
 - **(2)** For the income year in which the plant variety rights are granted, the person is allowed a deduction for expenditure on the plant variety rights application of an amount calculated using the formula—
 
-| cost |  | × |  | months of ownership |
-| --- | --- | --- | --- | --- |
-|  |  | depreciation months. |  |  |
+> cost × months of ownership ÷ depreciation months.
 
 ### Definition of items in formula
 
@@ -32,4 +30,4 @@
 
 ## History
 
-- Section EE 25(3)(a): replaced (with effect on 1 April 2014), on 30 June 2014 (applying for 2014–15 and later income years), by section 66(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EE 25(3)﻿(a): replaced (with effect on 1 April 2014), on 30 June 2014 (applying for 2014–15 and later income years), by section 66(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

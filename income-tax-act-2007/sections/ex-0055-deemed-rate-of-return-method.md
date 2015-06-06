@@ -34,9 +34,7 @@
 
 - **(5)** The part-year formula is—
 
-| (opening book value + costs) |  | × |  | (deemed rate |  | × |  | days |  | ) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | 365. |  |  |  |  |  |  |  |  |
+> (opening book value + costs) × deemed rate × days ÷ 365.
 
 ### Definition of items in part-year formula
 
@@ -58,7 +56,7 @@
 
 - **(7)** The book value, at the end of an income year or, in a case in which subsection (5) applies, a part of an income year, of an attributing interest of a person in a FIF under the deemed rate of return method is, unless subsection (9) applies, calculated using the formula (the **closing book value formula**)—
 
-> (opening book value + costs + deemed income + top-up amounts) − gains.
+> opening book value + costs + deemed income + top-up amounts − gains.
 
 ### Definition of items in closing book value formula
 
@@ -128,4 +126,4 @@
 
 ## History
 
-- Section EX 55(8)(e): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EX 55(8)﻿(e): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

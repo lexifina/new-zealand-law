@@ -52,7 +52,7 @@
 
 ### When parent controlled by non-resident
 
-- **(4)** Despite subsection (3), if the interest apportionment rule in section FE 6 applies to the excess debt entity only through the application of section FE 2(1)(c)(ii), the entity’s New Zealand parent is the company (**company B**) that meets all the following requirements:
+- **(4)** Despite subsection (3), if the interest apportionment rule in section FE 6 applies to the excess debt entity only through the application of section FE 2(1)﻿(c)﻿(ii), the entity’s New Zealand parent is the company (**company B**) that meets all the following requirements:
 
   - **(a)** company B is either—
 
@@ -78,7 +78,7 @@
 
     - **(ii)** has an ownership interest of 50% or more in the entity; and
 
-  - **(b)** no company that meets the requirements of paragraph (a)(i) and (ii) has a direct ownership interest in company C.
+  - **(b)** no company that meets the requirements of paragraph (a)﻿(i) and (ii) has a direct ownership interest in company C.
 
 ### Non-resident owning body
 
@@ -90,7 +90,7 @@
 
 ### Controlling trustee
 
-- **(4D)** If an excess debt entity meets the requirements of section FE 2(1)(cc) and the New Zealand parent of the entity cannot be determined in the absence of this subsection and subsection (6), the New Zealand parent of the entity is the trustee referred to in section FE 2(1)(cc).
+- **(4D)** If an excess debt entity meets the requirements of section FE 2(1)﻿(cc) and the New Zealand parent of the entity cannot be determined in the absence of this subsection and subsection (6), the New Zealand parent of the entity is the trustee referred to in section FE 2(1)﻿(cc).
 
 ### Tie-breaker
 
@@ -116,19 +116,19 @@
 
 ## History
 
-- Section FE 26(2)(b)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 60(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section FE 26(2)(bb): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 114(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section FE 26(2)(bc): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 114(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section FE 26(2)(c): added (with effect on 30 June 2009), on 6 October 2009, by section 220(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(2)﻿(b)﻿(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 60(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 26(2)﻿(bb): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 114(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 26(2)﻿(bc): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 114(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 26(2)﻿(c): added (with effect on 30 June 2009), on 6 October 2009, by section 220(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 220(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26(3): amended (with effect on 30 June 2009), on 6 October 2009, by section 220(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 26(3)(a)(ii): amended (with effect on 30 June 2009), on 6 October 2009, by section 220(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 26(3)(a)(iii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 60(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section FE 26(3)(c): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 114(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section FE 26(3)(d): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 114(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section FE 26(4)(a)(ii): amended (with effect on 30 June 2009), on 6 October 2009, by section 220(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 26(4)(a)(iii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 60(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section FE 26(4)(c): amended, on 1 April 2015 (applying for the 2015–16 and later income years), by section 114(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 26(3)﻿(a)﻿(ii): amended (with effect on 30 June 2009), on 6 October 2009, by section 220(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(3)﻿(a)﻿(iii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 60(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 26(3)﻿(c): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 114(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 26(3)﻿(d): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 114(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 26(4)﻿(a)﻿(ii): amended (with effect on 30 June 2009), on 6 October 2009, by section 220(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(4)﻿(a)﻿(iii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 60(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 26(4)﻿(c): amended, on 1 April 2015 (applying for the 2015–16 and later income years), by section 114(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 26(4B) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 220(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26(4B): inserted (with effect on 30 June 2009), on 6 October 2009, by section 220(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26(4C) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 114(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
