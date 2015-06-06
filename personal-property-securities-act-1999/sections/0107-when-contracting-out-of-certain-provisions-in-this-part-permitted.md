@@ -1,6 +1,6 @@
 # Section 107: When contracting out of certain provisions in this Part permitted
 
-- **(1)** The parties to a security agreement may contract out of sections 108, 109, 111(1), 112, 114(1)(a), 120(1), 122, 133, and 134.
+- **(1)** The parties to a security agreement may contract out of sections 108, 109, 111(1), 112, 114(1)﻿(a), 120(1), 122, 133, and 134.
 
 - **(2)** The parties to a security agreement may contract out of the debtor's right to—
 
@@ -32,6 +32,6 @@
 
 - Section 107: substituted, on 1 May 2002, by section 9 of the Personal Property Securities Amendment Act 2001 (2001 No 23).
 - Section 107(1): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 107(2)(b): repealed, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 107(2)(j): repealed, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 107(2)﻿(b): repealed, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 107(2)﻿(j): repealed, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 107(4): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).

@@ -20,5 +20,5 @@
 
 - Section 65 heading: amended, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 65(1): amended, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
-- Section 65(1)(a): amended, on 15 April 2004, by section 14 of the Personal Property Securities Amendment Act 2004 (2004 No 30).
+- Section 65(1)﻿(a): amended, on 15 April 2004, by section 14 of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Section 65(2): amended, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).

@@ -10,7 +10,7 @@
 
 - **(2)** Subsection (1) does not apply if the parties to a security agreement have agreed that a security interest attaches at a later time, in which case the security interest attaches at the time specified in the agreement.
 
-- **(3)** For the purposes of subsection (1)(b), a debtor has rights in goods that are leased to the debtor, consigned to the debtor, or sold to the debtor under a conditional sale agreement (including an agreement to sell subject to retention of title) no later than when the debtor obtains possession of the goods.
+- **(3)** For the purposes of subsection (1)﻿(b), a debtor has rights in goods that are leased to the debtor, consigned to the debtor, or sold to the debtor under a conditional sale agreement (including an agreement to sell subject to retention of title) no later than when the debtor obtains possession of the goods.
 
 - **(4)** To avoid doubt, a reference in a security agreement to a floating charge is not an agreement that the security interest created by the floating charge attaches at a later time than the time specified in subsection (1).
 

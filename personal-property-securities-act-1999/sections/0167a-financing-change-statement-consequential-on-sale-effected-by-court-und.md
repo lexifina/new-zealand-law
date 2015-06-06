@@ -8,9 +8,9 @@
 
     - **(i)** section 89, 91, or 93 of the District Courts Act 1947; or
 
-    - **(ii)** section 137(1), 138, or 141(3)(b) of the Sentencing Act 2002; or
+    - **(ii)** section 137(1), 138, or 141(3)﻿(b) of the Sentencing Act 2002; or
 
-    - **(iii)** section 100L(1)(a) or 100P(1) of the Summary Proceedings Act 1957; or
+    - **(iii)** section 100L(1)﻿(a) or 100P(1) of the Summary Proceedings Act 1957; or
 
     - **(iv)** a sale order issued under rule 17.63 of the High Court Rules.
 
@@ -38,7 +38,7 @@
 
 ## History
 
-- Section 167A: inserted, on 13 February 2012 (except as it relates to subparagraphs (i), (ii), and (iv) of section 167A(1)(b)), by section 5 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
-- Section 167A(1)(b)(i): brought into force, on 14 April 2014, by section 5 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
-- Section 167A(1)(b)(ii): brought into force, on 1 August 2012, by section 5 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
-- Section 167A(1)(b)(iv): not yet in force.
+- Section 167A: inserted, on 13 February 2012 (except as it relates to subparagraphs (i), (ii), and (iv) of section 167A(1)﻿(b)), by section 5 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
+- Section 167A(1)﻿(b)﻿(i): brought into force, on 14 April 2014, by section 5 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
+- Section 167A(1)﻿(b)﻿(ii): brought into force, on 1 August 2012, by section 5 of the Personal Property Securities Amendment Act 2011 (2011 No 42).
+- Section 167A(1)﻿(b)﻿(iv): not yet in force.

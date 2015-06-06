@@ -19,7 +19,7 @@
 - Section 59: substituted, on 1 May 2002, by section 5 of the Personal Property Securities Amendment Act 2001 (2001 No 23).
 - Section 59 heading: amended, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 59(1): amended, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
-- Section 59(1)(a): amended, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
-- Section 59(1)(c): amended, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
+- Section 59(1)﻿(a): amended, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
+- Section 59(1)﻿(c): amended, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 59(2): amended, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
-- Section 59(2)(b): amended, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
+- Section 59(2)﻿(b): amended, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).

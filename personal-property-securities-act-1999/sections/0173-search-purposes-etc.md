@@ -40,8 +40,8 @@ A search of the register may be carried out only by the following persons for th
 
 ## History
 
-- Section 173(c)(iia): inserted, on 15 April 2004, by section 25(1) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
-- Section 173(c)(iv): added, on 15 April 2004, by section 25(2) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
+- Section 173(c)﻿(iia): inserted, on 15 April 2004, by section 25(1) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
+- Section 173(c)﻿(iv): added, on 15 April 2004, by section 25(2) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Section 173(j): amended, on 15 December 2005, by section 4 of the Personal Property Securities Amendment Act 2005 (2005 No 110).
 - Section 173(ka): inserted, on 20 September 2007, by section 7(1) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
 - Section 173(l): amended, on 20 September 2007, by section 7(2) of the Personal Property Securities Amendment Act 2007 (2007 No 72).

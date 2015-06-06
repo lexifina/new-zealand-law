@@ -12,7 +12,7 @@
 
   - **(c)** the debtor.
 
-- **(2)** The security interests to which subsection (1)(a) applies must be paid in the order of their priority as determined by Part 7 or by Part 8.
+- **(2)** The security interests to which subsection (1)﻿(a) applies must be paid in the order of their priority as determined by Part 7 or by Part 8.
 
 - **(3)** Subsection (1) applies despite the extinguishment of a security interest under section 115.
 

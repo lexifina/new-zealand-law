@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 177(1)(c): amended, on 15 April 2004, by section 26 of the Personal Property Securities Amendment Act 2004 (2004 No 30).
+- Section 177(1)﻿(c): amended, on 15 April 2004, by section 26 of the Personal Property Securities Amendment Act 2004 (2004 No 30).

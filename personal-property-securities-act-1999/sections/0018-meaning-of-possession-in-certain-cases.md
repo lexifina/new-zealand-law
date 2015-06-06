@@ -30,7 +30,7 @@
 
 - **(3)** For the purposes of this Act, a secured party is not in possession of collateral that is in the actual or apparent possession or control of the debtor or the debtor's agent.
 
-- **(4)** For the purposes of subsection (1A)(a), **emissions unit certificate** does not include a printed search result, or a copy of a printed search result, that purports to be issued by a registrar.
+- **(4)** For the purposes of subsection (1A)﻿(a), **emissions unit certificate** does not include a printed search result, or a copy of a printed search result, that purports to be issued by a registrar.
 
 ## History
 

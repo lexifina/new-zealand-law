@@ -8,11 +8,11 @@
 
   - **(c)** if the Registrar is satisfied that the data is frivolous or vexatious.
 
-- **(2)** The Registrar must, before he or she makes a decision under subsection (1)(c), give the secured party notice to show cause, within 10 working days of the date on which the notice is given, why the data is not frivolous or vexatious.
+- **(2)** The Registrar must, before he or she makes a decision under subsection (1)﻿(c), give the secured party notice to show cause, within 10 working days of the date on which the notice is given, why the data is not frivolous or vexatious.
 
 - **(3)** If the secured party fails within 10 working days of the date on which the notice is given to show cause to the Registrar's satisfaction why the data is not frivolous or vexatious, the Registrar may, in the Registrar's discretion, remove the data from the register.
 
-- **(4)** If data is removed from the register under subsection (1)(c), the court may, on the application of the secured party, make an order directing that the data be restored to the register if it is satisfied that the data is neither frivolous nor vexatious.
+- **(4)** If data is removed from the register under subsection (1)﻿(c), the court may, on the application of the secured party, make an order directing that the data be restored to the register if it is satisfied that the data is neither frivolous nor vexatious.
 
 - **(5)** The court may make any other orders that it thinks proper for the purpose of giving effect to an order under subsection (4).
 

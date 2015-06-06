@@ -6,13 +6,13 @@
 
   - **(b)** the new name of the debtor, if there has been a change in the debtor's name.
 
-- **(2)** The security interest, in the transferred collateral where subsection (1)(a) applies, and in the collateral where subsection (1)(b) applies, is subordinate to—
+- **(2)** The security interest, in the transferred collateral where subsection (1)﻿(a) applies, and in the collateral where subsection (1)﻿(b) applies, is subordinate to—
 
-  - **(a)** an interest, other than a security interest, in that collateral, arising during the period commencing on the expiration of the 15th day after the secured party has knowledge of the information referred to in subsection (1)(a) or the new name of the debtor to the time the secured party amends the registration to disclose the name of the transferee as the debtor, or to disclose the new name of the debtor, or takes possession of the collateral; and
+  - **(a)** an interest, other than a security interest, in that collateral, arising during the period commencing on the expiration of the 15th day after the secured party has knowledge of the information referred to in subsection (1)﻿(a) or the new name of the debtor to the time the secured party amends the registration to disclose the name of the transferee as the debtor, or to disclose the new name of the debtor, or takes possession of the collateral; and
 
   - **(b)** a perfected security interest in the collateral that is registered or perfected in the period referred to in paragraph (a); and
 
-  - **(c)** a perfected security interest in the collateral that is registered or perfected after the secured party had knowledge of the information referred to in subsection (1)(a) or the new name of the debtor and before the expiration of the 15th day referred to in paragraph (a), if, before the expiration of the 15 days,—
+  - **(c)** a perfected security interest in the collateral that is registered or perfected after the secured party had knowledge of the information referred to in subsection (1)﻿(a) or the new name of the debtor and before the expiration of the 15th day referred to in paragraph (a), if, before the expiration of the 15 days,—
 
     - **(i)** the registration of the security interest first referred to in this subsection is not amended to disclose the transferee of the collateral as the new debtor or to disclose the new name of the debtor; or
 

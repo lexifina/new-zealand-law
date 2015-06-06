@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 102(1)(b): amended, on 15 April 2004, by section 17 of the Personal Property Securities Amendment Act 2004 (2004 No 30).
+- Section 102(1)﻿(b): amended, on 15 April 2004, by section 17 of the Personal Property Securities Amendment Act 2004 (2004 No 30).

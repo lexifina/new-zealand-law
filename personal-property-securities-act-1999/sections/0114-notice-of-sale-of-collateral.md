@@ -42,11 +42,11 @@
 
 ## History
 
-- Section 114(2)(b): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 114(2)(e): substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 114(2)(f): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 114(2)(g): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 114(2)(h): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 114(2)﻿(b): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 114(2)﻿(e): substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 114(2)﻿(f): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 114(2)﻿(g): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 114(2)﻿(h): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 114(3): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 114(4): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 114(5): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).

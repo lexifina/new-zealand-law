@@ -38,13 +38,13 @@
 
 - **(6)** In this section,—
 
-  **operator** means an operator of a designated settlement system who is (and at the time in question remains) specified under section 156N(3)(c) of the Reserve Bank of New Zealand Act 1989 as being an operator to whom this section applies
+  **operator** means an operator of a designated settlement system who is (and at the time in question remains) specified under section 156N(3)﻿(c) of the Reserve Bank of New Zealand Act 1989 as being an operator to whom this section applies
 
   **participant**—
 
   - **(a)** means a person who has agreed to participate in a settlement system in accordance with the rules of that system; and
 
-  - **(b)** includes an operator of a designated settlement system if the designation under section 156N(3)(b) of the Reserve Bank of New Zealand Act 1989 so provides
+  - **(b)** includes an operator of a designated settlement system if the designation under section 156N(3)﻿(b) of the Reserve Bank of New Zealand Act 1989 so provides
 
   **rules** means the rules of a designated settlement system, as that term is defined in paragraph (b) of the definition of rules in section 156M of the Reserve Bank of New Zealand Act 1989.
 
