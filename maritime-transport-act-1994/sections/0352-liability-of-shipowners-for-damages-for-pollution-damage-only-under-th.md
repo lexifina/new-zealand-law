@@ -12,7 +12,7 @@ Where any pollution damage is caused in New Zealand, the internal waters of New 
 
   - **(ii)** the pilot or any other person who, without being a member of the crew, performs services for the ship; or
 
-  - **(iii)** despite paragraph (a)(iii) of the definition of the term owner in section 222(2), any charterer, manager, or operator of the ship; or
+  - **(iii)** despite paragraph (a)﻿(iii) of the definition of the term owner in section 222(2), any charterer, manager, or operator of the ship; or
 
   - **(iv)** any person performing salvage operations with the consent of the owner or the Director; or
 

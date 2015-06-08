@@ -17,17 +17,17 @@
 
 ### Part 2: Duties relating to health and safety on ships
 
-> Part 2: repealed, on 5 May 2003, by section 35(1)(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+> Part 2: repealed, on 5 May 2003, by section 35(1)﻿(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
-> Heading: repealed, on 5 May 2003, by section 35(1)(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+> Heading: repealed, on 5 May 2003, by section 35(1)﻿(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
-> Heading: repealed, on 5 May 2003, by section 35(1)(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+> Heading: repealed, on 5 May 2003, by section 35(1)﻿(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
-> Heading: repealed, on 5 May 2003, by section 35(1)(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+> Heading: repealed, on 5 May 2003, by section 35(1)﻿(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
-> Heading: repealed, on 5 May 2003, by section 35(1)(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+> Heading: repealed, on 5 May 2003, by section 35(1)﻿(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
-> Heading: repealed, on 5 May 2003, by section 35(1)(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+> Heading: repealed, on 5 May 2003, by section 35(1)﻿(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
 
 *Duties of employers relating to health and safety of seafarers*
@@ -253,11 +253,11 @@
 
 ### Part 6: Offences in relation to maritime activity
 
-> Heading: repealed, on 5 May 2003, pursuant to section 35(1)(d) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+> Heading: repealed, on 5 May 2003, pursuant to section 35(1)﻿(d) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
-> Heading: repealed, on 5 May 2003, pursuant to section 35(1)(e) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+> Heading: repealed, on 5 May 2003, pursuant to section 35(1)﻿(e) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
-> Heading: repealed, on 5 May 2003, pursuant to section 35(1)(f) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+> Heading: repealed, on 5 May 2003, pursuant to section 35(1)﻿(f) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
 
 *Offences against health and safety on ships*
@@ -340,13 +340,13 @@
 
 > Part 9 heading: amended, on 16 October 2003, by section 12 of the Maritime Transport Amendment Act 1999 (1999 No 68).
 
-> Heading: repealed, on 9 June 1999, pursuant to section 20(1)(j) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+> Heading: repealed, on 9 June 1999, pursuant to section 20(1)﻿(j) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 
-> Heading: repealed, on 16 October 2003, pursuant to section 20(1)(l) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+> Heading: repealed, on 16 October 2003, pursuant to section 20(1)﻿(l) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 
 > Heading: repealed, on 16 October 2003, by section 20(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 
-> Heading: repealed, on 9 June 1999, by section 20(1)(m) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+> Heading: repealed, on 9 June 1999, by section 20(1)﻿(m) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 
 - [Section 98: Interpretation](sections/0098-interpretation.md)
 - [Section 99: Director may appoint Receivers](sections/0099-director-may-appoint-receivers.md) *(repealed)*

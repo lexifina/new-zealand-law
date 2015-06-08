@@ -52,13 +52,13 @@
 - Section 100(1): substituted, on 9 June 1999, by section 14(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 100(2): repealed, on 9 June 1999, by section 14(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 100(3): amended, on 9 June 1999, by section 14(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 100(3)(a): amended, on 9 June 1999, by section 14(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 100(4)(a): amended, on 23 October 2013, by section 32 of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 100(4)(b): amended, on 23 October 2013, by section 32 of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 100(5)(c): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
-- Section 100(5)(d): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
-- Section 100(5)(e): repealed, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
-- Section 100(5)(f): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 100(5)(h): substituted, on 9 June 1999, by section 14(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 100(5)(i): repealed, on 9 June 1999, by section 14(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 100(3)﻿(a): amended, on 9 June 1999, by section 14(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 100(4)﻿(a): amended, on 23 October 2013, by section 32 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 100(4)﻿(b): amended, on 23 October 2013, by section 32 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 100(5)﻿(c): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 100(5)﻿(d): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 100(5)﻿(e): repealed, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 100(5)﻿(f): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 100(5)﻿(h): substituted, on 9 June 1999, by section 14(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 100(5)﻿(i): repealed, on 9 June 1999, by section 14(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 100(6): added, on 9 June 1999, by section 14(4) of the Maritime Transport Amendment Act 1999 (1999 No 68).

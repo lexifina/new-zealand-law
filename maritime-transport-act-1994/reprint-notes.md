@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015
+
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Maritime Transport Amendment Act 2013
@@ -33,7 +35,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Trans-Tasman Proceedings Act 2010 (2010 No 108): section 10(1)
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii), (vii), (d)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii), (vii), (d)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 9
 

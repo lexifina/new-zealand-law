@@ -1,6 +1,6 @@
 # Section 429A: Membership of Authority
 
-- **(1)** The Authority must have 5 members appointed under section 28(1)(a) of the Crown Entities Act 2004.
+- **(1)** The Authority must have 5 members appointed under section 28(1)﻿(a) of the Crown Entities Act 2004.
 
 - **(2)** Members of the Authority are the board for the purposes of the Crown Entities Act 2004.
 

@@ -36,6 +36,6 @@
 
 ## History
 
-- Section 34(1)(b): amended, on 9 June 1999, by section 3(a) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 34(1)(j): amended, on 23 October 2013, by section 8 of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 34(1)(j): amended, on 9 June 1999, by section 3(b) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 34(1)﻿(b): amended, on 9 June 1999, by section 3(a) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 34(1)﻿(j): amended, on 23 October 2013, by section 8 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 34(1)﻿(j): amended, on 9 June 1999, by section 3(b) of the Maritime Transport Amendment Act 1999 (1999 No 68).

@@ -34,7 +34,7 @@
 
 - Section 39(1): amended, on 23 October 2013, by section 11(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 39(2): amended, on 23 October 2013, by section 11(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 39(2)(e): substituted, on 1 December 2004, by section 6 of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 39(2)(f): substituted, on 1 December 2004, by section 6 of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 39(2)(fa): inserted, on 1 December 2004, by section 6 of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 39(2)(h): amended, on 23 October 2013, by section 11(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 39(2)﻿(e): substituted, on 1 December 2004, by section 6 of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 39(2)﻿(f): substituted, on 1 December 2004, by section 6 of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 39(2)﻿(fa): inserted, on 1 December 2004, by section 6 of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 39(2)﻿(h): amended, on 23 October 2013, by section 11(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).

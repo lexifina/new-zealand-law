@@ -22,7 +22,7 @@ An Act—
 
 > Title paragraph (a): amended, on 23 October 2013, by section 4(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
-> Title paragraph (e): repealed, on 5 May 2003, by section 35(1)(a) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+> Title paragraph (e): repealed, on 5 May 2003, by section 35(1)﻿(a) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
 > Title paragraph (g): amended, on 23 October 2013, by section 4(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 

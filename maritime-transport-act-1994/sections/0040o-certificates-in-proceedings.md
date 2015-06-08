@@ -44,7 +44,7 @@
 
 - **(4)** This section also applies to a certificate purporting to be signed by a medical practitioner or medical officer and certifying—
 
-  - **(a)** all the matters referred to in subsection (2)(a) to (d); and
+  - **(a)** all the matters referred to in subsection (2)﻿(a) to (d); and
 
   - **(b)** that the medical practitioner or medical officer sent or caused to be sent by registered post, personal delivery, or delivery by courier, on a specified date, the specimen to a specified approved laboratory in accordance with section 40N; and
 

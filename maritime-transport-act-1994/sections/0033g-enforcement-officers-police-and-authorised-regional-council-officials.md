@@ -4,13 +4,13 @@ For the purpose of ensuring maritime safety or enforcing navigation bylaws, and 
 
 - **(a)** the regional council may appoint enforcement officers and honorary enforcement officers:
 
-- **(b)** enforcement officers, and constables, may exercise the powers of a harbourmaster set out in section 33F(1)(a), (b), (g), (h), and (i):
+- **(b)** enforcement officers, and constables, may exercise the powers of a harbourmaster set out in section 33F(1)﻿(a), (b), (g), (h), and (i):
 
-- **(c)** enforcement officers, and constables, may exercise the powers set out in section 33F(1)(c) if authorised to do so by the regional council:
+- **(c)** enforcement officers, and constables, may exercise the powers set out in section 33F(1)﻿(c) if authorised to do so by the regional council:
 
-- **(d)** honorary enforcement officers may exercise the powers set out in section 33F(1)(g) and (h):
+- **(d)** honorary enforcement officers may exercise the powers set out in section 33F(1)﻿(g) and (h):
 
-- **(e)** other persons authorised by the regional council may exercise the powers set out in section 33F(1)(g), (h), and (i).
+- **(e)** other persons authorised by the regional council may exercise the powers set out in section 33F(1)﻿(g), (h), and (i).
 
 ## History
 

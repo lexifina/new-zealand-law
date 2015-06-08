@@ -25,6 +25,6 @@
 - Section 86(1): repealed, on 23 October 2013, by section 26(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 86(2): repealed, on 23 October 2013, by section 26(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 86(3): amended, on 23 October 2013, by section 26(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 86(3)(a): repealed, on 23 October 2013, by section 26(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 86(3)(b): repealed, on 23 October 2013, by section 26(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 86(3)﻿(a): repealed, on 23 October 2013, by section 26(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 86(3)﻿(b): repealed, on 23 October 2013, by section 26(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 86(4): replaced, on 23 October 2013, by section 26(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).

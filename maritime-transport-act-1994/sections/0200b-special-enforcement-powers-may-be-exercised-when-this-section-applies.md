@@ -41,6 +41,6 @@
 ## History
 
 - Section 200B: inserted, on 19 December 1998, by section 2 of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
-- Section 200B(2)(f): amended, on 23 October 2013, by section 39 of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 200B(6)(a): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
-- Section 200B(6)(a): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
+- Section 200B(2)﻿(f): amended, on 23 October 2013, by section 39 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 200B(6)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
+- Section 200B(6)﻿(a): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).

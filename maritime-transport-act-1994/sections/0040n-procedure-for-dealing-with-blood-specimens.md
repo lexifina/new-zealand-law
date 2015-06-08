@@ -26,7 +26,7 @@
 
 - **(5)** If an application under subsection (4) does not comply with subsection (6), the Commissioner or authorised person may refuse to forward a copy of the application to the approved laboratory.
 
-- **(6)** An application under subsection (4)(a) must—
+- **(6)** An application under subsection (4)﻿(a) must—
 
   - **(a)** be made in writing to the Commissioner not later than 28 days after—
 

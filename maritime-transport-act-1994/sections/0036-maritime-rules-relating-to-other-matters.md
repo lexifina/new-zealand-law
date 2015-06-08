@@ -92,18 +92,18 @@
 
 ## History
 
-- Section 36(1)(i): substituted, on 9 June 1999, by section 4(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 36(1)(m): substituted, on 9 June 1999, by section 4(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 36(1)(t): substituted, on 9 June 1999, by section 4(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 36(1)(ta): inserted, on 9 June 1999, by section 4(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 36(1)(tb): inserted, on 9 June 1999, by section 4(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 36(1)(tc): inserted, on 23 October 2013, by section 9(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 36(1)(td): inserted, on 23 October 2013, by section 9(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 36(1)(v): substituted, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 36(1)(w): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 36(1)(x): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 36(1)(y): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 36(1)(z): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 36(1)(za): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 36(1)(zb): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 36(1)﻿(i): substituted, on 9 June 1999, by section 4(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 36(1)﻿(m): substituted, on 9 June 1999, by section 4(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 36(1)﻿(t): substituted, on 9 June 1999, by section 4(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 36(1)﻿(ta): inserted, on 9 June 1999, by section 4(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 36(1)﻿(tb): inserted, on 9 June 1999, by section 4(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 36(1)﻿(tc): inserted, on 23 October 2013, by section 9(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 36(1)﻿(td): inserted, on 23 October 2013, by section 9(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 36(1)﻿(v): substituted, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 36(1)﻿(w): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 36(1)﻿(x): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 36(1)﻿(y): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 36(1)﻿(z): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 36(1)﻿(za): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 36(1)﻿(zb): added, on 1 December 2004, by section 5 of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 36(2): replaced, on 23 October 2013, by section 9(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).

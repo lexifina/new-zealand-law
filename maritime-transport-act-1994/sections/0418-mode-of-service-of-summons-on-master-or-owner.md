@@ -10,9 +10,9 @@
 
 - **(3)** Unless the contrary is shown, the time at which service shall be deemed to have been effected on the defendant shall be,—
 
-  - **(a)** where service is effected in accordance with subsection (1)(a), the time when the summons or other document is personally delivered to the agent of the ship or brought to that agent’s attention, as the case may be; or
+  - **(a)** where service is effected in accordance with subsection (1)﻿(a), the time when the summons or other document is personally delivered to the agent of the ship or brought to that agent’s attention, as the case may be; or
 
-  - **(b)** where service is effected in accordance with subsection (1)(b), the time when the letter would have been delivered to the agent of the ship in the ordinary course of post; and in proving service it shall be sufficient to prove that the letter was properly addressed and posted.
+  - **(b)** where service is effected in accordance with subsection (1)﻿(b), the time when the letter would have been delivered to the agent of the ship in the ordinary course of post; and in proving service it shall be sufficient to prove that the letter was properly addressed and posted.
 
 - **(4)**
 

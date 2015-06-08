@@ -8,7 +8,7 @@
 
   - **(c)** knowingly breaches any requirement specified in this Act or in regulations or rules made under this Act for the carriage of dangerous goods.
 
-- **(2)** Every person who commits an offence against subsection (1)(a), (b), or (c) is liable,—
+- **(2)** Every person who commits an offence against subsection (1)﻿(a), (b), or (c) is liable,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000:
 

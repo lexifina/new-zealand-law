@@ -26,9 +26,9 @@
 
 - Section 347 heading: replaced, on 23 October 2013, by section 55(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 347(1): substituted, on 25 June 1999, by section 4(1) of the Maritime Transport Amendment Act 1998 (1998 No 53).
-- Section 347(1)(a): replaced, on 23 October 2013, by section 55(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 347(1)(b): amended, on 23 October 2013, by section 55(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 347(1)(b): amended, on 17 May 2005, by section 6(2) of the Maritime Transport Amendment Act 2005 (2005 No 59).
+- Section 347(1)﻿(a): replaced, on 23 October 2013, by section 55(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 347(1)﻿(b): amended, on 23 October 2013, by section 55(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 347(1)﻿(b): amended, on 17 May 2005, by section 6(2) of the Maritime Transport Amendment Act 2005 (2005 No 59).
 - Section 347(2): substituted, on 25 June 1999, by section 4(1) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 347(5): substituted, on 25 June 1999, by section 4(2) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 347(5): amended, on 23 October 2013, by section 55(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).

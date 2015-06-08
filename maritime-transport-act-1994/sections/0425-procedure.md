@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 425(2)(b)(i): amended, on 23 October 2013, by section 73 of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 425(2)(b)(ii): amended, on 23 October 2013, by section 73 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 425(2)﻿(b)﻿(i): amended, on 23 October 2013, by section 73 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 425(2)﻿(b)﻿(ii): amended, on 23 October 2013, by section 73 of the Maritime Transport Amendment Act 2013 (2013 No 84).

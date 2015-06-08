@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 390(1)(c): amended, on 1 October 2014, by section 99 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 390(1)﻿(c): amended, on 1 October 2014, by section 99 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 390(2): amended, on 23 October 2013, by section 65(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).

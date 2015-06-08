@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 395(2)(a): amended, on 23 October 2013, by section 67(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 395(2)(ba): inserted, on 23 October 2013, by section 67(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 395(2)﻿(a): amended, on 23 October 2013, by section 67(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 395(2)﻿(ba): inserted, on 23 October 2013, by section 67(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).

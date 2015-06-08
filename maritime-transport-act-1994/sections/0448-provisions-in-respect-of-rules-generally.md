@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 448(1)(a): replaced, on 23 October 2013, by section 80(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 448(1)﻿(a): replaced, on 23 October 2013, by section 80(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 448(3): repealed, on 23 October 2013, by section 80(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).

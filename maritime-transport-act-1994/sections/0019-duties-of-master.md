@@ -10,7 +10,7 @@
 
   - **(d)** where an emergency requires that in the interests of safety an action is necessary that breaches this Act, or regulations or maritime rules made under this Act, as soon as practicable, notify the Director of the action and the circumstances which necessitated it and, if requested by the Director, provide to the Director a written report in respect of the action.
 
-- **(2)** For the purposes of subsection (1)(c), a breach of any prescribed requirement is permitted only if—
+- **(2)** For the purposes of subsection (1)﻿(c), a breach of any prescribed requirement is permitted only if—
 
   - **(a)** the emergency involves a danger to life or property; and
 
@@ -20,7 +20,7 @@
 
   - **(d)** the degree of danger involved in complying with the prescribed requirement is clearly greater than the degree of danger involved in deviating from it.
 
-- **(3)** Nothing in subsection (1)(c) permits—
+- **(3)** Nothing in subsection (1)﻿(c) permits—
 
   - **(a)** the breach of any prescribed requirement as to the seaworthiness of a ship; or
 
@@ -28,7 +28,7 @@
 
   - **(c)** the operation of a ship by a person who does not have authority to operate that ship.
 
-- **(4)** Every master commits an offence and is liable on conviction to a fine not exceeding $5,000 who, without reasonable excuse, fails to comply with subsection (1)(d).
+- **(4)** Every master commits an offence and is liable on conviction to a fine not exceeding $5,000 who, without reasonable excuse, fails to comply with subsection (1)﻿(d).
 
 ## History
 

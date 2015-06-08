@@ -6,7 +6,7 @@
 
   - **(b)** a person or persons, who shall perform the functions and duties and may exercise the powers of a regional on-scene commander, if the office of regional on-scene commander is vacant or the regional on-scene commander is absent, for so long as that vacancy or absence continues.
 
-- **(2)** Any person appointed under subsection (1)(b) shall, subject to the terms of appointment, be deemed to be a regional on-scene commander during any vacancy or absence.
+- **(2)** Any person appointed under subsection (1)﻿(b) shall, subject to the terms of appointment, be deemed to be a regional on-scene commander during any vacancy or absence.
 
 - **(3)** The regional on-scene commander of a regional council shall manage and co-ordinate the response of, and direct the use of the resources available to, that regional council, in relation to any marine oil spill in respect of which the council is taking action.
 

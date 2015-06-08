@@ -10,7 +10,7 @@
 
   - **(d)** provision for the appointment by the Authority of an appropriate independent person to assist in the resolution of disputes arising in respect of alleged failures to meet the standards of service specified in the service charter.
 
-- **(2)** The service charter may make provision for a person to be appointed as a deputy to the person appointed under the provision referred to in subsection (1)(d), and for the functions, duties, and powers of the deputy.
+- **(2)** The service charter may make provision for a person to be appointed as a deputy to the person appointed under the provision referred to in subsection (1)﻿(d), and for the functions, duties, and powers of the deputy.
 
 - **(3)** The Authority, the Director, any employee or agent of the Authority, and any agent of the Director shall have a public duty to observe the provisions of the service charter.
 

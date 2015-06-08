@@ -34,9 +34,9 @@
 
   - **(b)** the controlled offshore installation is dumped in breach of section 261(5).
 
-- **(6)** The owner and master of a ship, and the owner of a platform or other artificial structure, each commits an offence if waste or other matter is incinerated on it in breach of section 261(6A)(a).
+- **(6)** The owner and master of a ship, and the owner of a platform or other artificial structure, each commits an offence if waste or other matter is incinerated on it in breach of section 261(6A)﻿(a).
 
-- **(7)** A person commits an offence if the person exports waste or other matter in breach of section 261(6A)(b).
+- **(7)** A person commits an offence if the person exports waste or other matter in breach of section 261(6A)﻿(b).
 
 ## History
 

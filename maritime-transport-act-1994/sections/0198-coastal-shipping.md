@@ -14,7 +14,7 @@
 
   - **(d)**
 
-- **(1A)** A ship referred to in subsection (1)(c) may only load and unload coastal cargo—
+- **(1A)** A ship referred to in subsection (1)﻿(c) may only load and unload coastal cargo—
 
   - **(a)** at a New Zealand port at which it loads or unloads international cargo; or
 
@@ -71,8 +71,8 @@
 ## History
 
 - Section 198(1): substituted, on 15 December 2005, by section 9(1) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
-- Section 198(1)(c): replaced, on 23 October 2013, by section 37(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 198(1)(d): repealed, on 23 October 2013, by section 37(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 198(1)﻿(c): replaced, on 23 October 2013, by section 37(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 198(1)﻿(d): repealed, on 23 October 2013, by section 37(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 198(1A): inserted, on 23 October 2013, by section 37(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 198(2): amended, on 23 October 2013, by section 37(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 198(2): amended, on 5 May 2003, by section 35(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

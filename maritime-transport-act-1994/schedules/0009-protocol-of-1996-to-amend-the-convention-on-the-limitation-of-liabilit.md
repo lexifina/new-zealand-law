@@ -54,6 +54,22 @@ Article 6, paragraph 1 of the Convention is replaced by the following text:
 
       for each ton in excess of 70,000 tons, 200 Units of Account.
 
+> Schedule 9 Article 3 new paragraph 1(a)﻿(i): 2 million to be read as 3.02 million, on 8 June 2015, by clause 4(2) of the Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015 (LI 2015/111).
+
+> Schedule 9 Article 3 new paragraph 1(a)﻿(ii): 800 to be read as 1,208, on 8 June 2015, by clause 4(2) of the Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015 (LI 2015/111).
+
+> Schedule 9 Article 3 new paragraph 1(a)﻿(ii): 600 to be read as 906, on 8 June 2015, by clause 4(2) of the Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015 (LI 2015/111).
+
+> Schedule 9 Article 3 new paragraph 1(a)﻿(ii): 400 to be read as 604, on 8 June 2015, by clause 4(2) of the Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015 (LI 2015/111).
+
+> Schedule 9 Article 3 new paragraph 1(b)﻿(i): 1 million to be read as 1.51 million, on 8 June 2015, by clause 4(2) of the Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015 (LI 2015/111).
+
+> Schedule 9 Article 3 new paragraph 1(b)﻿(ii): 400 to be read as 604, on 8 June 2015, by clause 4(2) of the Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015 (LI 2015/111).
+
+> Schedule 9 Article 3 new paragraph 1(b)﻿(ii): 300 to be read as 453, on 8 June 2015, by clause 4(2) of the Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015 (LI 2015/111).
+
+> Schedule 9 Article 3 new paragraph 1(b)﻿(ii): 200 to be read as 302, on 8 June 2015, by clause 4(2) of the Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015 (LI 2015/111).
+
 ### Article 4
 
 Article 7, paragraph 1 of the Convention is replaced by the following text:

@@ -50,4 +50,4 @@
 
 ## History
 
-- Section 282(3)(g): substituted, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 282(3)﻿(g): substituted, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).

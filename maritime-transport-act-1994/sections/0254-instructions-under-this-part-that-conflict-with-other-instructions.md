@@ -15,7 +15,7 @@
 ## History
 
 - Section 254(1): substituted, on 9 June 1999, by section 26(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 254(1): amended, on 23 October 2013, by section 50 of the Maritime Transport Amendment Act 2013 (2013 No  84).
+- Section 254(1): amended, on 23 October 2013, by section 50 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 254(2): amended, on 9 June 1999, by section 26(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 254(3): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
-- Section 254(3)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 254(3)﻿(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

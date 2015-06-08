@@ -12,8 +12,8 @@
 
 ## History
 
-- Section 348(1): amended, on 17 May 2005, by section 7(1)(a) of the Maritime Transport Amendment Act 2005 (2005 No 59).
-- Section 348(1): amended, on 17 May 2005, by section 7(1)(b) of the Maritime Transport Amendment Act 2005 (2005 No 59).
-- Section 348(1): amended, on 17 May 2005, by section 7(1)(c) of the Maritime Transport Amendment Act 2005 (2005 No 59).
-- Section 348(2): amended, on 17 May 2005, by section 7(2)(a) of the Maritime Transport Amendment Act 2005 (2005 No 59).
-- Section 348(2): amended, on 17 May 2005, by section 7(2)(b) of the Maritime Transport Amendment Act 2005 (2005 No 59).
+- Section 348(1): amended, on 17 May 2005, by section 7(1)﻿(a) of the Maritime Transport Amendment Act 2005 (2005 No 59).
+- Section 348(1): amended, on 17 May 2005, by section 7(1)﻿(b) of the Maritime Transport Amendment Act 2005 (2005 No 59).
+- Section 348(1): amended, on 17 May 2005, by section 7(1)﻿(c) of the Maritime Transport Amendment Act 2005 (2005 No 59).
+- Section 348(2): amended, on 17 May 2005, by section 7(2)﻿(a) of the Maritime Transport Amendment Act 2005 (2005 No 59).
+- Section 348(2): amended, on 17 May 2005, by section 7(2)﻿(b) of the Maritime Transport Amendment Act 2005 (2005 No 59).

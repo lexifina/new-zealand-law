@@ -45,7 +45,7 @@
 - Section 439 heading: amended, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 439(1): amended, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 439(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 439(3)(b): amended, on 1 December 2004, by section 10 of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 439(3)(c): added, on 1 December 2004, by section 10 of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 439(3)(d): added, on 1 December 2004, by section 10 of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 439(3)(e): added, on 1 December 2004, by section 10 of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 439(3)﻿(b): amended, on 1 December 2004, by section 10 of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 439(3)﻿(c): added, on 1 December 2004, by section 10 of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 439(3)﻿(d): added, on 1 December 2004, by section 10 of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 439(3)﻿(e): added, on 1 December 2004, by section 10 of the Maritime Transport Amendment Act 2004 (2004 No 98).

@@ -34,5 +34,5 @@
 
 ## History
 
-- Section 189(2)(h): repealed, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 189(2)﻿(h): repealed, on 1 July 2014, by section 72 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 189(4): added, on 15 December 2005, by section 7 of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).

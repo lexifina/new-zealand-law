@@ -66,7 +66,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(c)** a medical laboratory technologist
 
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **passive breath-testing device** has the same meaning as in section 2(1) of the Land Transport Act 1998
 

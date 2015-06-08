@@ -28,7 +28,7 @@
 
   - **(b)** notify in writing such recognition.
 
-- **(5)** It shall be a condition of every current maritime document issued or recognised by the Director that the holder shall continue to satisfy the fit and proper person criteria specified in subsection (1)(b)(ii).
+- **(5)** It shall be a condition of every current maritime document issued or recognised by the Director that the holder shall continue to satisfy the fit and proper person criteria specified in subsection (1)﻿(b)﻿(ii).
 
 - **(6)** Where the Director declines to grant an application under section 35, the applicant may appeal against that decision to a District Court under section 424.
 

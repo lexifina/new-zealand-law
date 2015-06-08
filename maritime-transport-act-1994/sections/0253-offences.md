@@ -10,7 +10,7 @@
 
 - **(2)** It shall be a defence to proceedings for an offence against this section to prove that the action, or failure to act, which is alleged to constitute the offence resulted from the need to save life at sea.
 
-- **(3)** It shall be an additional defence to an offence against subsection (1)(a) to prove that the person charged complied as promptly as possible with the instructions.
+- **(3)** It shall be an additional defence to an offence against subsection (1)﻿(a) to prove that the person charged complied as promptly as possible with the instructions.
 
 - **(4)** Every person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $200,000 and, if the offence is a continuing one, to a fine not exceeding $10,000 for every day or part of a day on which the offence is continued.
 

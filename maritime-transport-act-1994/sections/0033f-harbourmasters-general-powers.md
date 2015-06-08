@@ -36,7 +36,7 @@
 
 - **(2)** A harbourmaster may exercise the powers under subsection (1) with the assistance of any persons and equipment the harbourmaster reasonably considers necessary in the circumstances.
 
-- **(3)** A harbourmaster exercising a power under subsection (1)(a) or (b) must—
+- **(3)** A harbourmaster exercising a power under subsection (1)﻿(a) or (b) must—
 
   - **(a)** announce his or her intention to enter and search the ship or place; and
 
@@ -54,13 +54,13 @@
 
     - **(ii)** prejudice the successful exercise of the power of entry.
 
-- **(5)** The expenses incurred by a harbourmaster under subsection (1)(e) or (f) are—
+- **(5)** The expenses incurred by a harbourmaster under subsection (1)﻿(e) or (f) are—
 
   - **(a)** payable by,—
 
-    - **(i)** in the case of subsection (1)(e), the master and the owner of the ship:
+    - **(i)** in the case of subsection (1)﻿(e), the master and the owner of the ship:
 
-    - **(ii)** in the case of subsection (1)(f), the owner of the object; and
+    - **(ii)** in the case of subsection (1)﻿(f), the owner of the object; and
 
   - **(b)** recoverable as a debt owed to the council.
 
@@ -72,7 +72,7 @@
 
   - **(c)** in any case, to an additional penalty under section 409.
 
-- **(7)** Any person affected by a direction given under subsection (1)(c) may appeal against that direction to a District Court under section 424.
+- **(7)** Any person affected by a direction given under subsection (1)﻿(c) may appeal against that direction to a District Court under section 424.
 
 ## History
 

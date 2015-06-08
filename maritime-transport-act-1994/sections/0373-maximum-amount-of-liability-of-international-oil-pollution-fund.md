@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 373(1)(a): amended, on 25 June 1999, by section 10(1) of the Maritime Transport Amendment Act 1998 (1998 No 53).
-- Section 373(1)(b): amended, on 25 June 1999, by section 10(1) of the Maritime Transport Amendment Act 1998 (1998 No 53).
-- Section 373(1)(c): substituted, on 25 June 1999, by section 10(2) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 373(1)﻿(a): amended, on 25 June 1999, by section 10(1) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 373(1)﻿(b): amended, on 25 June 1999, by section 10(1) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 373(1)﻿(c): substituted, on 25 June 1999, by section 10(2) of the Maritime Transport Amendment Act 1998 (1998 No 53).

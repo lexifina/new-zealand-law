@@ -14,7 +14,7 @@
 
   - **(b)** comply with any requisition to the master’s ship by the master of the ship in distress by continuing to proceed with all speed to the assistance of persons in distress.
 
-- **(3)** Subsection (2)(a) does not apply if—
+- **(3)** Subsection (2)﻿(a) does not apply if—
 
   - **(a)** the master is unable, or, in the special circumstances of the case, considers it unreasonable or unnecessary, to proceed to the assistance of the persons in distress; or
 
@@ -22,7 +22,7 @@
 
 - **(4)** Neither paragraph (a) of subsection (2) nor, if the ship has been requisitioned, paragraph (b) of that subsection, shall apply if the master is informed by the persons in distress or by the master of another ship which has reached the persons that assistance is no longer necessary.
 
-- **(5)** The master of a New Zealand ship that is required to carry a logbook shall enter in the logbook a record of every distress signal received and any reason for failing to go to the assistance of persons in distress in accordance with subsection (3)(a).
+- **(5)** The master of a New Zealand ship that is required to carry a logbook shall enter in the logbook a record of every distress signal received and any reason for failing to go to the assistance of persons in distress in accordance with subsection (3)﻿(a).
 
 - **(6)** Every person commits an offence who fails to comply with this section and is liable on conviction to—
 

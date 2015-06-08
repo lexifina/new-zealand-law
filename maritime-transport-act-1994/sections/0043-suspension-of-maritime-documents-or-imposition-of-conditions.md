@@ -28,13 +28,13 @@
 
 - **(4)** On the grounds set out in subsection (1), the Director may,—
 
-  - **(a)** despite subsection (3)(b) and before the period for a condition expires,—
+  - **(a)** despite subsection (3)﻿(b) and before the period for a condition expires,—
 
     - **(i)** impose, vary, or lift the condition; or
 
     - **(ii)** extend the period during which the condition applies for a further specified period:
 
-  - **(b)** despite subsection (3)(c) and before the 14-day period expires, extend the period of the suspension for a further specified period.
+  - **(b)** despite subsection (3)﻿(c) and before the 14-day period expires, extend the period of the suspension for a further specified period.
 
 - **(5)** When a maritime document or recognition of a document as a maritime document is suspended or a maritime document is made subject to conditions under this section, the holder of the document or recognition must immediately produce the maritime document or the document of recognition to the Director, and—
 

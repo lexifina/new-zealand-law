@@ -40,7 +40,7 @@
 
 ## History
 
-- Section 331(1)(c): substituted, on 9 June 1999, by section 33(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 331(1)(ca): inserted, on 9 June 1999, by section 33(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 331(1)(e): substituted, on 9 June 1999, by section 33(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 331(1)﻿(c): substituted, on 9 June 1999, by section 33(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 331(1)﻿(ca): inserted, on 9 June 1999, by section 33(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 331(1)﻿(e): substituted, on 9 June 1999, by section 33(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 331(2): added, on 9 June 1999, by section 33(3) of the Maritime Transport Amendment Act 1999 (1999 No 68).

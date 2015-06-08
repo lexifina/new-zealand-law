@@ -8,15 +8,15 @@
 
   - **(c)** the International Oil Pollution Fund may apply to the court to be joined in the action.
 
-- **(2)** A notice served on the International Oil Pollution Fund, or its representative, under subsection (1)(a)—
+- **(2)** A notice served on the International Oil Pollution Fund, or its representative, under subsection (1)﻿(a)—
 
   - **(a)** shall give sufficient details of the cause of action to allow the International Oil Pollution Fund to decide whether to apply to be joined in the action; and
 
   - **(b)** shall specify a period of 30 days, or such lesser period as the court may order, for the International Oil Pollution Fund to apply to be joined in the action.
 
-- **(3)** Where the International Oil Pollution Fund applies to be joined under subsection (1)(c) in any proceedings, the court shall join the International Oil Pollution Fund in those proceedings.
+- **(3)** Where the International Oil Pollution Fund applies to be joined under subsection (1)﻿(c) in any proceedings, the court shall join the International Oil Pollution Fund in those proceedings.
 
-- **(4)** Where the International Oil Pollution Fund, or its representative, has been served with a notice under subsection (1)(a) but the International Oil Pollution Fund has not been joined in the proceedings, the judgment of the court shall be final and binding on the International Oil Pollution Fund to the extent that the findings of the court may not be challenged by the International Oil Pollution Fund in any proceedings relating to the same cause of action.
+- **(4)** Where the International Oil Pollution Fund, or its representative, has been served with a notice under subsection (1)﻿(a) but the International Oil Pollution Fund has not been joined in the proceedings, the judgment of the court shall be final and binding on the International Oil Pollution Fund to the extent that the findings of the court may not be challenged by the International Oil Pollution Fund in any proceedings relating to the same cause of action.
 
 ## History
 

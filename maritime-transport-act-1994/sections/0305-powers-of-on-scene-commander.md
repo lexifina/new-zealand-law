@@ -18,8 +18,8 @@
 
 - **(2)** The powers under subsection (1) may be exercised by any on-scene commander, any person authorised by him or her, and any constable.
 
-- **(3)** Nothing in subsection (1)(g) applies to any land, building, ship, vehicle, or other real or personal property under the control of the New Zealand Defence Force.
+- **(3)** Nothing in subsection (1)﻿(g) applies to any land, building, ship, vehicle, or other real or personal property under the control of the New Zealand Defence Force.
 
 ## History
 
-- Section 305(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 305(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

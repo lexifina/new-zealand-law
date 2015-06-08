@@ -15,7 +15,7 @@
 ## History
 
 - Section 105(1): substituted, on 9 June 1999, by section 17(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 105(1)(a): amended, on 23 October 2013, by section 33 of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 105(1)(b): amended, on 23 October 2013, by section 33 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 105(1)﻿(a): amended, on 23 October 2013, by section 33 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 105(1)﻿(b): amended, on 23 October 2013, by section 33 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 105(1A): inserted, on 9 June 1999, by section 17(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 105(2): repealed, on 9 June 1999, by section 17(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).

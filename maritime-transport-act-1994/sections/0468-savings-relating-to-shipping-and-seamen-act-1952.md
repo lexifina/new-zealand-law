@@ -66,6 +66,6 @@
 
 ## History
 
-- Section 468(9)(b): substituted, on 9 June 1999, by section 37 of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 468(9)﻿(b): substituted, on 9 June 1999, by section 37 of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 468(9A): inserted, on 23 October 2013, by section 83 of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 468(9B): inserted, on 23 October 2013, by section 83 of the Maritime Transport Amendment Act 2013 (2013 No 84).

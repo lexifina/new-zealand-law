@@ -332,7 +332,7 @@
 
 ## History
 
-- Section 2(1) *all practicable steps*: repealed, on 5 May 2003, by section 35(1)(b) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *all practicable steps*: repealed, on 5 May 2003, by section 35(1)﻿(b) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) *Authority*: substituted, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) *demise charter*: inserted, on 15 December 2005, by section 3 of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 - Section 2(1) *Director*: amended, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
@@ -349,5 +349,5 @@
 - Section 2(1) *port*: replaced, on 23 October 2013, by section 5(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) *reward* paragraph (b): replaced, on 23 October 2013, by section 5(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) *Secretary*: inserted, on 1 December 2004, by section 3(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
-- Section 2(1) *significant hazard*: repealed, on 5 May 2003, by section 35(1)(b) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *significant hazard*: repealed, on 5 May 2003, by section 35(1)﻿(b) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) *territorial sea of New Zealand* or *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).

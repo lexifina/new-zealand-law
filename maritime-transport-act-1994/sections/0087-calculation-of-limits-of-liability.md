@@ -29,6 +29,6 @@
 - Section 87(3): repealed, on 23 October 2013, by section 27(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 87(4): repealed, on 23 October 2013, by section 27(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 87(5): amended, on 23 October 2013, by section 27(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 87(5)(a): repealed, on 23 October 2013, by section 27(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 87(5)(b): repealed, on 23 October 2013, by section 27(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 87(5)(d): repealed, on 23 October 2013, by section 27(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 87(5)﻿(a): repealed, on 23 October 2013, by section 27(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 87(5)﻿(b): repealed, on 23 October 2013, by section 27(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 87(5)﻿(d): repealed, on 23 October 2013, by section 27(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).

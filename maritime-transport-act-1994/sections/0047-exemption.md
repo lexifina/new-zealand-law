@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 47(2)(ba): inserted, on 23 October 2013, by section 14 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 47(2)﻿(ba): inserted, on 23 October 2013, by section 14 of the Maritime Transport Amendment Act 2013 (2013 No 84).

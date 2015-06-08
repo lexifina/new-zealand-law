@@ -28,7 +28,7 @@ In this Part, unless the context otherwise requires,—
 
 **regional on-scene commander** means a regional on-scene commander appointed under section 318
 
-**requisitioned property** means any land, building, vehicle, New Zealand ship, or any other real or personal property requisitioned under section 305(1)(g)
+**requisitioned property** means any land, building, vehicle, New Zealand ship, or any other real or personal property requisitioned under section 305(1)﻿(g)
 
 **shipboard marine oil spill contingency plan** means a plan prepared under the marine protection rules in respect of a ship and providing for the measures to be taken in respect of marine oil spills from the ship
 

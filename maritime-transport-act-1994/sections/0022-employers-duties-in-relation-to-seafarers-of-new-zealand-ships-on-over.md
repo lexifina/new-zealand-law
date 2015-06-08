@@ -32,7 +32,7 @@
 
   - **(c)** loss or total unseaworthiness of the ship.
 
-- **(3)** A seafarer on a New Zealand ship may recover from the seafarer’s employer, or any agent of the employer, the reasonable expenses incurred by the seafarer in returning to his or her own country, or to the port where the crew member was employed, if the employer of that seafarer does not comply with the employer’s obligations under subsection (1)(c).
+- **(3)** A seafarer on a New Zealand ship may recover from the seafarer’s employer, or any agent of the employer, the reasonable expenses incurred by the seafarer in returning to his or her own country, or to the port where the crew member was employed, if the employer of that seafarer does not comply with the employer’s obligations under subsection (1)﻿(c).
 
 - **(4)** For the purposes of this section,—
 

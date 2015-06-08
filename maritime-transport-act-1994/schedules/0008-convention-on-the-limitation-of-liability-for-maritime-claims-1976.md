@@ -355,3 +355,4 @@ IN WITNESS WHEREOF the undersigned being duly authorized for that purpose have s
 ## History
 
 - Schedule 8: inserted, on 23 October 2013, by section 84 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Schedule 8: amended by Schedule 9: Protocol of 1996 to Amend the Convention on the Limitation of Liability for Maritime Claims (1976).

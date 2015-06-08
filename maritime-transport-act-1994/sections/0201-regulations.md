@@ -18,12 +18,12 @@
 
     - **(ii)** in the case of a body corporate, shall be a fine not exceeding $12,000:
 
-  - **(e)** such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act (other than those referred to in section 394(1)(i)) and for their due administration.
+  - **(e)** such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act (other than those referred to in section 394(1)﻿(i)) and for their due administration.
 
 - **(2)** Any regulations made under this Act may be so made that different regulations shall apply with respect to different classes of persons, ships, or maritime products, or with respect to the same class of person, ship, or maritime product in different circumstances.
 
 ## History
 
-- Section 201(1)(a): amended, on 23 October 2013, by section 40 of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 201(1)(b): amended, on 23 October 2013, by section 40 of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 201(1)(d): amended, on 19 December 1998, by section 3 of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
+- Section 201(1)﻿(a): amended, on 23 October 2013, by section 40 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 201(1)﻿(b): amended, on 23 October 2013, by section 40 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 201(1)﻿(d): amended, on 19 December 1998, by section 3 of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).

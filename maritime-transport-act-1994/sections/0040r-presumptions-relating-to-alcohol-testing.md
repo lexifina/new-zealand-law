@@ -14,7 +14,7 @@
 
     - **(ii)** complies with section 40L(3).
 
-- **(4)** Subsection (3)(a) does not apply if the seafarer who underwent the test fails or refuses to remain at the place where the seafarer underwent the test until the seafarer can be advised of the result of the test.
+- **(4)** Subsection (3)﻿(a) does not apply if the seafarer who underwent the test fails or refuses to remain at the place where the seafarer underwent the test until the seafarer can be advised of the result of the test.
 
 - **(5)** If it is proved in proceedings for an offence against section 40E that the defendant failed or refused, without reasonable cause, to comply with section 40H, 40I, 40J, 40L, or 40M, or any lawful requirement, direction, or request made by an enforcement officer under any of those sections, or any lawful requirement or request made by a medical practitioner or medical officer under section 40L or 40M, the failure or refusal may be treated as supporting any evidence given on behalf of the prosecution, or as rebutting any evidence given on behalf of the defendant, concerning the defendant's condition at the time of the alleged offence.
 

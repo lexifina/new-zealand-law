@@ -8,7 +8,7 @@
 
     - **(i)** it appears to the officer that the test is positive; and
 
-    - **(ii)** within 10 minutes of being advised by an enforcement officer of the matters specified in section 40R(3)(a), the seafarer advises the officer that the seafarer wishes to undergo a blood test; or
+    - **(ii)** within 10 minutes of being advised by an enforcement officer of the matters specified in section 40R(3)﻿(a), the seafarer advises the officer that the seafarer wishes to undergo a blood test; or
 
   - **(c)** an evidential breath testing device is not readily available at the place to which the seafarer has accompanied an enforcement officer under section 40I (whether or not at the time the requirement was made it was likely that the seafarer could undergo an evidential breath test at that place) or to which the seafarer has been taken under arrest (as the case may be), or for any reason an evidential breath test cannot then be carried out at that place; or
 

@@ -28,8 +28,8 @@
 
 ## History
 
-- Section 445(3)(d): amended, on 23 October 2013, by section 76(1)(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 445(3)(d): amended, on 23 October 2013, by section 76(1)(b) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 445(3)(e): amended, on 23 October 2013, by section 76(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 445(3)(f): amended, on 23 October 2013, by section 76(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 445(3)(g): amended, on 23 October 2013, by section 76(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 445(3)﻿(d): amended, on 23 October 2013, by section 76(1)﻿(a) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 445(3)﻿(d): amended, on 23 October 2013, by section 76(1)﻿(b) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 445(3)﻿(e): amended, on 23 October 2013, by section 76(2) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 445(3)﻿(f): amended, on 23 October 2013, by section 76(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 445(3)﻿(g): amended, on 23 October 2013, by section 76(4) of the Maritime Transport Amendment Act 2013 (2013 No 84).

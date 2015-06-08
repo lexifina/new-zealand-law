@@ -32,7 +32,7 @@ and, if by reason of disability that person becomes incapable of performing the 
 
 ## 4A
 
-For the purposes of clause 4, **disability** has the meaning given by section 21(1)(h) of the Human Rights Act 1993.
+For the purposes of clause 4, **disability** has the meaning given by section 21(1)﻿(h) of the Human Rights Act 1993.
 
 > Schedule 2 clause 4A: inserted, on 10 September 2008, by section 9(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 

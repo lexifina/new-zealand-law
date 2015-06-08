@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 106: repealed, on 9 June 1999, by section 20(1)(e) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 106: repealed, on 9 June 1999, by section 20(1)﻿(e) of the Maritime Transport Amendment Act 1999 (1999 No 68).

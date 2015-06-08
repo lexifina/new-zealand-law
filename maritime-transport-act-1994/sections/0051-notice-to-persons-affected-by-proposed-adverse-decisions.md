@@ -42,7 +42,7 @@
 
 - **(5)** Where any notice or copy of a notice is given to any person under this section, the following provisions shall apply:
 
-  - **(a)** it shall be the responsibility of that person to ensure that all information that that person wishes to have considered by the Director in relation to the proposed decision is received by the Director within the period specified in the notice under subsection (2)(c), or within such further period as the Director may allow:
+  - **(a)** it shall be the responsibility of that person to ensure that all information that that person wishes to have considered by the Director in relation to the proposed decision is received by the Director within the period specified in the notice under subsection (2)﻿(c), or within such further period as the Director may allow:
 
   - **(b)** the Director may consider any information supplied by that person after the expiry of the period referred to in paragraph (a), other than information requested by the Director and supplied by that person within such reasonable time as the Director may specify:
 
@@ -52,7 +52,7 @@
 
   - **(a)** finally determine whether or not to make the proposed adverse decision; and
 
-  - **(b)** as soon as practicable thereafter, notify in writing the person directly affected, and any other person of a kind referred to in subsection (3)(a), of—
+  - **(b)** as soon as practicable thereafter, notify in writing the person directly affected, and any other person of a kind referred to in subsection (3)﻿(a), of—
 
     - **(i)** the Director’s decision and the grounds for the decision; and
 

@@ -10,7 +10,7 @@
 
   - **(b)** was such that the good done by the action or measure, or the good likely to be done, was disproportionately less than the expense incurred, or the loss or damage suffered, as a result of that action or that measure.
 
-- **(2)** Where a claim is brought against the Crown for compensation under this section, the court, in determining whether subsection (1)(b) applies, shall take into account—
+- **(2)** Where a claim is brought against the Crown for compensation under this section, the court, in determining whether subsection (1)﻿(b) applies, shall take into account—
 
   - **(a)** the probability of a harmful substance being discharged into the sea if the action or measure had not been taken; and
 
