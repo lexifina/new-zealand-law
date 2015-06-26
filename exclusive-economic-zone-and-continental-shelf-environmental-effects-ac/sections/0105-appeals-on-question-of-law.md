@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 105(2)(c): amended, on 28 February 2014, by section 38 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 105(2)﻿(c): amended, on 28 February 2014, by section 38 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

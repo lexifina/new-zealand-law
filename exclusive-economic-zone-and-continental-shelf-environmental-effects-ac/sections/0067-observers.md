@@ -1,6 +1,6 @@
 # Section 67: Observers
 
-- **(1)** A condition imposed under section 63(2)(a)(iv) that requires the holder of a consent to appoint an observer must specify in detail the observer's duties in relation to the activity.
+- **(1)** A condition imposed under section 63(2)﻿(a)﻿(iv) that requires the holder of a consent to appoint an observer must specify in detail the observer's duties in relation to the activity.
 
 - **(2)** The consent holder may appoint a person to be an observer only if the person is approved by the EPA for that purpose.
 

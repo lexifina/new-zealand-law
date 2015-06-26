@@ -8,7 +8,7 @@
 
 - **(1A)** Sections 42 to 44B (and the Schedule) apply, with all necessary modifications, to a review of a marine consent for a non-notified activity as if the notice of review were an application for a marine consent.
 
-- **(2)** However, section 44(1)(a) does not apply to a review.
+- **(2)** However, section 44(1)﻿(a) does not apply to a review.
 
 ## History
 

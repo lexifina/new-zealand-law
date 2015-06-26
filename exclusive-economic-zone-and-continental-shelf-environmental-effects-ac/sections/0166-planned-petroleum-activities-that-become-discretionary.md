@@ -26,7 +26,7 @@
 
     - **(ii)** is returned as incomplete by the EPA under section 41 and any objections or appeals are determined.
 
-- **(6)** If the application for a marine consent described in subsection (5)(b) was returned by the EPA under section 41, subsection (5) applies to any new application that replaces the returned application.
+- **(6)** If the application for a marine consent described in subsection (5)﻿(b) was returned by the EPA under section 41, subsection (5) applies to any new application that replaces the returned application.
 
 - **(7)** Subsections (2) and (5) override section 20.
 
@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 166(8)(a): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 166(8)﻿(a): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).

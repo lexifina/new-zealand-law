@@ -30,7 +30,7 @@
 
 ## History
 
-- Section 96(2)(b): amended, on 28 February 2014, by section 36(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 96(2)(c): amended, on 28 February 2014, by section 36(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 96(2)(e): amended, on 28 February 2014, by section 36(3) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 96(2)﻿(b): amended, on 28 February 2014, by section 36(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 96(2)﻿(c): amended, on 28 February 2014, by section 36(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 96(2)﻿(e): amended, on 28 February 2014, by section 36(3) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 96(3): amended, on 28 February 2014, by section 36(4) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

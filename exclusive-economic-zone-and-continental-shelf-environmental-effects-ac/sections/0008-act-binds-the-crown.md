@@ -10,7 +10,7 @@
 
   - **(b)** the order is made against the Crown organisation in its own name.
 
-- **(4)** Subsection (3) applies despite section 17(1)(a) of the Crown Proceedings Act 1950.
+- **(4)** Subsection (3) applies despite section 17(1)﻿(a) of the Crown Proceedings Act 1950.
 
 - **(5)** An instrument of the Crown may be prosecuted for an offence against this Act only if—
 

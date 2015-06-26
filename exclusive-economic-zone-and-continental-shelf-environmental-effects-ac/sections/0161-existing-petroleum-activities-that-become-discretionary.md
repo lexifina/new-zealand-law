@@ -10,7 +10,7 @@
 
 - **(2)** However, this section does not apply to an existing activity to which section 162 applies.
 
-- **(3)** The holder of the permit described in subsection (1)(b) must—
+- **(3)** The holder of the permit described in subsection (1)﻿(b) must—
 
   - **(a)** prepare an impact assessment for the activity; and
 
@@ -18,7 +18,7 @@
 
 - **(4)** Section 41 applies to the impact assessment as if it were an application for a marine consent.
 
-- **(5)** If the holder of the permit described in subsection (1)(b) complies with subsection (3), the activity may continue without a marine consent after the date on which this Act comes into force only—
+- **(5)** If the holder of the permit described in subsection (1)﻿(b) complies with subsection (3), the activity may continue without a marine consent after the date on which this Act comes into force only—
 
   - **(a)** until the close of the later of—
 
@@ -32,10 +32,10 @@
 
     - **(ii)** is returned as incomplete by the EPA under section 41 and any objections or appeals are determined.
 
-- **(6)** If the application for a marine consent described in subsection (5)(b) was returned by the EPA under section 41, subsection (5) applies to any new application that replaces the returned application.
+- **(6)** If the application for a marine consent described in subsection (5)﻿(b) was returned by the EPA under section 41, subsection (5) applies to any new application that replaces the returned application.
 
 - **(7)** Subsection (5) overrides section 20.
 
 ## History
 
-- Section 161(1)(b): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 161(1)﻿(b): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).

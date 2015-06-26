@@ -8,7 +8,7 @@
 
   - **(c)** write to the EPA telling it that the applicant refuses to provide the information.
 
-- **(2)** After the EPA receives the applicant's letter under subsection (1)(b), the EPA must—
+- **(2)** After the EPA receives the applicant's letter under subsection (1)﻿(b), the EPA must—
 
   - **(a)** set a reasonable time within which the applicant must provide the information; and
 
@@ -18,6 +18,6 @@
 
   - **(a)** does not respond to the request; or
 
-  - **(b)** agrees to provide the information under subsection (1)(b) but does not do so; or
+  - **(b)** agrees to provide the information under subsection (1)﻿(b) but does not do so; or
 
-  - **(c)** refuses to provide the information under subsection (1)(c).
+  - **(c)** refuses to provide the information under subsection (1)﻿(c).

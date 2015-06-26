@@ -14,4 +14,4 @@
 
   - **(f)** any potential effect of low probability that has a high potential impact.
 
-- **(2)** Subsection (1)(a) to (d) apply regardless of the scale, intensity, duration, or frequency of the effect.
+- **(2)** Subsection (1)﻿(a) to (d) apply regardless of the scale, intensity, duration, or frequency of the effect.

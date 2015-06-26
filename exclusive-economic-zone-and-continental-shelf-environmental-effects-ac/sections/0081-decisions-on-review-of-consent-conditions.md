@@ -8,7 +8,7 @@
 
   - **(b)** the consent holder were an applicant for a marine consent.
 
-- **(3)** The EPA may cancel a consent if the review was initiated under section 76(1)(c), (d), (e), or (2) and the activity authorised by the consent has significant adverse effects on the environment or existing interests.
+- **(3)** The EPA may cancel a consent if the review was initiated under section 76(1)﻿(c), (d), (e), or (2) and the activity authorised by the consent has significant adverse effects on the environment or existing interests.
 
 - **(4)** If the EPA cancels a consent, the EPA may—
 

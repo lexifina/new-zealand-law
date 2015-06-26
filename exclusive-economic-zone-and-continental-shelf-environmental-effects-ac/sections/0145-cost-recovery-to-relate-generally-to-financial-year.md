@@ -16,7 +16,7 @@
 
     - **(ii)** the Minister is satisfied that those persons, or their representatives, agree or do not substantially disagree with the increase or the new charge.
 
-- **(3)** Despite subsection (1), regulations may prescribe a charge during the financial year in which this Act commences, and subsection (2)(b)(ii) does not apply.
+- **(3)** Despite subsection (1), regulations may prescribe a charge during the financial year in which this Act commences, and subsection (2)﻿(b)﻿(ii) does not apply.
 
 - **(4)** Subsection (1) does not prevent the amendment of any regulation prescribing a charge if any substantive alteration effected by the amendment is for the purpose of correcting an error.
 

@@ -28,7 +28,7 @@
 
 - **(4)** The power to enter and inspect may only be exercised in relation to a place, vehicle, vessel, or structure described in subsection (1) if the enforcement officer is expressly authorised in writing by the Environmental Protection Authority to enter that place, vehicle, vessel, or structure.
 
-- **(5)** Before an enforcement officer exercises a power to board and inspect a foreign vessel under subsection (1)(c), the officer must send a copy of the authority described in subsection (4) to the Secretary of Foreign Affairs.
+- **(5)** Before an enforcement officer exercises a power to board and inspect a foreign vessel under subsection (1)﻿(c), the officer must send a copy of the authority described in subsection (4) to the Secretary of Foreign Affairs.
 
 - **(6)** The provisions of Part 4 (except subparts 2 and 8, and sections 118 and 119) of the Search and Surveillance Act 2012 apply in respect of the powers conferred by this section.
 

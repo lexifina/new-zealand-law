@@ -12,4 +12,4 @@
 
     - **(iii)** relevant enactments.
 
-- **(2)** The consent holder may object, under section 101, to a decision of the EPA under subsection (1)(b) not to extend the period after which the consent lapses.
+- **(2)** The consent holder may object, under section 101, to a decision of the EPA under subsection (1)﻿(b) not to extend the period after which the consent lapses.

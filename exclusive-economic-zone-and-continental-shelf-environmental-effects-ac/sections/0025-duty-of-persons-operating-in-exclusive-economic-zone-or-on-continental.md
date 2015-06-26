@@ -12,4 +12,4 @@
 
 - **(2)** The duties referred to in subsection (1) are not enforceable against any person, and no person is liable to any other person for a breach of a duty.
 
-- **(3)** However, despite subsection (2), an enforcement order may be made under section 115 or an abatement notice may be served under section 125 to require a person to comply with subsection (1)(a) if adverse effects result or are likely to result from a breach of this Act, regulations, or a marine consent.
+- **(3)** However, despite subsection (2), an enforcement order may be made under section 115 or an abatement notice may be served under section 125 to require a person to comply with subsection (1)﻿(a) if adverse effects result or are likely to result from a breach of this Act, regulations, or a marine consent.

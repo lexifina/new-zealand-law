@@ -6,6 +6,4 @@
 
   - **(d)** an offence against the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
-  .
-
 - **(3)** Section 7(a) is amended by inserting the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012, after the Building Act 2004,.

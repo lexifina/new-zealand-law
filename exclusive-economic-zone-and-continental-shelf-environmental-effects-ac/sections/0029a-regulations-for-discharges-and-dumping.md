@@ -50,13 +50,13 @@
 
 - **(5)** Regulations may apply to different classes of persons, ships involved in mining activities, offshore installations, or submarine pipelines.
 
-- **(6)** Despite subsection (2)(b)(ii), the regulations must not provide for the discharge of a harmful substance to be a permitted activity if, in the Minister's opinion,—
+- **(6)** Despite subsection (2)﻿(b)﻿(ii), the regulations must not provide for the discharge of a harmful substance to be a permitted activity if, in the Minister's opinion,—
 
   - **(a)** the activity has or is likely to have adverse effects on the environment or an existing interest that are significant in the circumstances; and
 
   - **(b)** it is more appropriate for the adverse effects of the activity to be considered in relation to an application for a marine consent.
 
-- **(7)** Section 27(2) applies to regulations made under subsection (2)(a).
+- **(7)** Section 27(2) applies to regulations made under subsection (2)﻿(a).
 
 - **(8)** Section 29(2) and (3) applies to the regulations made under this section.
 

@@ -20,6 +20,6 @@
 
   - **(b)** has an existing interest that may be affected by the change or cancellation.
 
-- **(5)** If the EPA decides, under subsection (3)(a), not to give public notice of the request, the EPA may, but need not, give public notice of its decision under section 70.
+- **(5)** If the EPA decides, under subsection (3)﻿(a), not to give public notice of the request, the EPA may, but need not, give public notice of its decision under section 70.
 
 - **(6)** The consent holder may object, under section 101, if the EPA refuses to change or cancel the condition as requested by the consent holder.

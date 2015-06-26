@@ -25,4 +25,4 @@
 ## History
 
 - Section 44 heading: amended, on 28 February 2014, by section 26(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 44(1)(d): amended, on 28 February 2014, by section 26(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 44(1)﻿(d): amended, on 28 February 2014, by section 26(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

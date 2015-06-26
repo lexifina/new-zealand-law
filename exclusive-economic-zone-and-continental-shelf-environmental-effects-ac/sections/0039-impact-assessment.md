@@ -24,6 +24,6 @@
 
   - **(b)** sufficient detail to enable the Environmental Protection Authority and persons whose existing interests are or may be affected to understand the nature of the activity and its effects on the environment and existing interests.
 
-- **(3)** The impact assessment complies with subsection (1)(c) and (d) if the Environmental Protection Authority is satisfied that the applicant has made a reasonable effort to identify the matters described in those paragraphs.
+- **(3)** The impact assessment complies with subsection (1)﻿(c) and (d) if the Environmental Protection Authority is satisfied that the applicant has made a reasonable effort to identify the matters described in those paragraphs.
 
-- **(4)** The measures that must be specified under subsection (1)(h) include any measures required by another marine management regime and any measures required by or under the Health and Safety in Employment Act 1992 that may have the effect of avoiding, remedying, or mitigating the adverse effects of the activity on the environment or existing interests.
+- **(4)** The measures that must be specified under subsection (1)﻿(h) include any measures required by another marine management regime and any measures required by or under the Health and Safety in Employment Act 1992 that may have the effect of avoiding, remedying, or mitigating the adverse effects of the activity on the environment or existing interests.

@@ -1,6 +1,6 @@
 # Section 66: Monitoring conditions
 
-- **(1)** A condition imposed under section 63(2)(a)(iii) may require the consent holder to do 1 or more of the following:
+- **(1)** A condition imposed under section 63(2)﻿(a)﻿(iii) may require the consent holder to do 1 or more of the following:
 
   - **(a)** make and record measurements:
 
@@ -16,4 +16,4 @@
 
   - **(g)** comply with the condition at the consent holder's expense.
 
-- **(2)** This section does not limit section 63(2)(a)(iii).
+- **(2)** This section does not limit section 63(2)﻿(a)﻿(iii).

@@ -42,4 +42,4 @@
 
 ## History
 
-- Section 7(2)(ga): inserted, on 8 August 2014, by section 30 of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).
+- Section 7(2)﻿(ga): inserted, on 8 August 2014, by section 30 of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59).

@@ -24,7 +24,7 @@
 
     - **(ii)** the effects of the exercise of the consent are such that more appropriate conditions are needed or the consent should be cancelled.
 
-- **(2)** For the purposes of subsection (1)(c), **actual and reasonable costs** includes the costs of investigation, supervision, and monitoring of the adverse effect on the environment, and the costs of any actions required to avoid, remedy, or mitigate the adverse effect.
+- **(2)** For the purposes of subsection (1)﻿(c), **actual and reasonable costs** includes the costs of investigation, supervision, and monitoring of the adverse effect on the environment, and the costs of any actions required to avoid, remedy, or mitigate the adverse effect.
 
 - **(3)** In subsection (1), an act done or to be done, or any adverse effects caused, by a person includes an act done or to be done, or adverse effects caused, on the person's behalf.
 

@@ -34,4 +34,4 @@
 
   - **(c)** by a method agreed between the organisation and the person serving the notice or document.
 
-- **(8)** If a notice or document is sent by post under subsection (1)(c) or (d), it is presumed to be received by the person at the time at which the notice or document would have been delivered in the ordinary course of the post.
+- **(8)** If a notice or document is sent by post under subsection (1)﻿(c) or (d), it is presumed to be received by the person at the time at which the notice or document would have been delivered in the ordinary course of the post.

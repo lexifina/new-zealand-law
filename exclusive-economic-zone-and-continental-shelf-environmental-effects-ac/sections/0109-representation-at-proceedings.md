@@ -18,7 +18,7 @@
 
   - **(b)** whether the person supports or opposes the proceedings and the reasons for that support or opposition; and
 
-  - **(c)** if applicable, the grounds for seeking representation under subsection (1)(a); and
+  - **(c)** if applicable, the grounds for seeking representation under subsection (1)﻿(a); and
 
   - **(d)** an address for service.
 

@@ -8,7 +8,7 @@
 
   - **(c)** give reasons for the review; and
 
-  - **(d)** specify the information that the Environmental Protection Authority took into account in deciding to review the conditions, if the review is under section 76(1)(d) or (e); and
+  - **(d)** specify the information that the Environmental Protection Authority took into account in deciding to review the conditions, if the review is under section 76(1)﻿(d) or (e); and
 
   - **(e)** tell the consent holder whether a charge is payable and, if so, the estimated amount of the charge.
 

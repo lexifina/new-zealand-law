@@ -20,16 +20,16 @@
 
 - **(4)** The EPA must cease processing a joint application for consent if—
 
-  - **(a)** the Minister for the Environment or the Minister of Conservation (in relation to a proposal of national significance) directs that the application for a resource consent be referred to the Environment Court for decision under section 142(2)(b) or 147(1)(b) of the Resource Management Act 1991; or
+  - **(a)** the Minister for the Environment or the Minister of Conservation (in relation to a proposal of national significance) directs that the application for a resource consent be referred to the Environment Court for decision under section 142(2)﻿(b) or 147(1)﻿(b) of the Resource Management Act 1991; or
 
   - **(b)** the relevant consent authority agrees to the applicant's request made under section 87D of the Resource Management Act 1991 to allow the application to be determined by the Environment Court.
 
-- **(5)** In the case described in subsection (4)(a), section 149T of the Resource Management Act 1991 applies to the application for resource consent.
+- **(5)** In the case described in subsection (4)﻿(a), section 149T of the Resource Management Act 1991 applies to the application for resource consent.
 
-- **(6)** In the case described in subsection (4)(b), sections 87F(2) to (5) and 87G to 87I of the Resource Management Act 1991 apply to the application for resource consent.
+- **(6)** In the case described in subsection (4)﻿(b), sections 87F(2) to (5) and 87G to 87I of the Resource Management Act 1991 apply to the application for resource consent.
 
 - **(7)** In both cases described in subsection (4), the EPA must resume processing the application for a marine consent under subpart 2.
 
 ## History
 
-- Section 94(2)(b): replaced, on 28 February 2014, by section 35 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 94(2)﻿(b): replaced, on 28 February 2014, by section 35 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

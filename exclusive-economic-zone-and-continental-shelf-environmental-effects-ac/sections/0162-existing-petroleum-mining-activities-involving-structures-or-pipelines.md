@@ -18,8 +18,15 @@
 
 - **(4)** The activity to which this section applies may continue without a marine consent for the term of the permit or privilege as it was on the day before this Act comes into force.
 
-- **(5)** Subsection (4) overrides section 20.
+- **(5)** Despite subsection (4), if an application for a marine consent for an activity to which this section applies is lodged with and accepted as complete by the Environmental Protection Authority no less than 9 months before the end of the term of the permit or privilege as it was on the day before this Act came into force, the activity may continue without a marine consent until the application is decided under section 62 and any appeals are determined.
+
+- **(6)** Subsections (4) and (5) override section 20.
+
+- **(7)** If an application for a marine consent for an activity to which this section applies was accepted as complete by the Environmental Protection Authority in 2015 before the date of commencement of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) (Transitional Provisions) Amendment Act 2015 (whether or not decided under section 62 before that date), subsection (5) is deemed also to apply in that case.
 
 ## History
 
-- Section 162(1)(b): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 162(1)﻿(b): amended, on 24 May 2013, by section 65 of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 162(5): replaced, on 26 June 2015, by section 4 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) (Transitional Provisions) Amendment Act 2015 (2015 No 62).
+- Section 162(6): inserted, on 26 June 2015, by section 4 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) (Transitional Provisions) Amendment Act 2015 (2015 No 62).
+- Section 162(7): inserted, on 26 June 2015, by section 4 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) (Transitional Provisions) Amendment Act 2015 (2015 No 62).

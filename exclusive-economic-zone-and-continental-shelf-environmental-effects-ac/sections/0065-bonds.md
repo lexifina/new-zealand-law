@@ -1,6 +1,6 @@
 # Section 65: Bonds
 
-- **(1)** A bond required under section 63(2)(a)(i) may be given for the performance of any 1 or more conditions of a marine consent that the Environmental Protection Authority considers appropriate and may continue after the expiry of the consent to secure the ongoing performance of conditions relating to long-term effects, including—
+- **(1)** A bond required under section 63(2)﻿(a)﻿(i) may be given for the performance of any 1 or more conditions of a marine consent that the Environmental Protection Authority considers appropriate and may continue after the expiry of the consent to secure the ongoing performance of conditions relating to long-term effects, including—
 
   - **(a)** a condition relating to the alteration, demolition, or removal of structures:
 

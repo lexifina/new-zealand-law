@@ -1,6 +1,6 @@
 # Section 32: Process for developing or amending regulations
 
-- **(1)** Before making a recommendation to the Governor-General under section 27 or 30(1)(a) or (c), the Minister must comply with subsection (2).
+- **(1)** Before making a recommendation to the Governor-General under section 27 or 30(1)﻿(a) or (c), the Minister must comply with subsection (2).
 
 - **(2)** The Minister must—
 

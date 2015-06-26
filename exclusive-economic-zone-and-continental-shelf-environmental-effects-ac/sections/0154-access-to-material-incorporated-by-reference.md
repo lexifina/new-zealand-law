@@ -32,8 +32,8 @@
 
   - **(b)** must, if paragraph (a) applies, give notice in the *Gazette* stating that the material is available in other ways and giving details of where or how it can be accessed or obtained.
 
-- **(4)** The chief executive may comply with subsection (2)(c) (if applicable) by providing a hypertext link from an Internet site maintained by or on behalf of the department to a copy of the material that is available, free of charge, on an Internet site maintained by or on behalf of someone else.
+- **(4)** The chief executive may comply with subsection (2)﻿(c) (if applicable) by providing a hypertext link from an Internet site maintained by or on behalf of the department to a copy of the material that is available, free of charge, on an Internet site maintained by or on behalf of someone else.
 
 - **(5)** A failure to comply with this section does not invalidate regulations that incorporate material by reference.
 
-- **(6)** For the purposes of subsection (2)(c), the chief executive may not rely on section 66 of the Copyright Act 1994 as authority to make the incorporated material available on an Internet site.
+- **(6)** For the purposes of subsection (2)﻿(c), the chief executive may not rely on section 66 of the Copyright Act 1994 as authority to make the incorporated material available on an Internet site.

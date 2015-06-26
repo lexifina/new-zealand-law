@@ -56,7 +56,7 @@
 
   - **(c)** any effects on a person's existing interest if the person has given written approval to the proposed activity.
 
-- **(6)** Subsection (5)(c) does not apply if the person has given written approval but the person withdraws the approval by giving written notice to the EPA—
+- **(6)** Subsection (5)﻿(c) does not apply if the person has given written approval but the person withdraws the approval by giving written notice to the EPA—
 
   - **(a)** before the date of the hearing, if there is one; or
 

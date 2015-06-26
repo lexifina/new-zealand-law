@@ -2,7 +2,7 @@
 
 In this subpart, unless the context otherwise requires,—
 
-**assessment of environmental effects** means the assessment of effects on the environment required by section 88(2)(b) of the Resource Management Act 1991
+**assessment of environmental effects** means the assessment of effects on the environment required by section 88(2)﻿(b) of the Resource Management Act 1991
 
 **coastal marine area** has the meaning given to it by section 2(1) of the Resource Management Act 1991
 

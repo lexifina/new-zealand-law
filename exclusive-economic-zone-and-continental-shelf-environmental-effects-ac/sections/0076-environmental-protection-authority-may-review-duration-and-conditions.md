@@ -20,7 +20,7 @@
 
   - **(e)** if information becomes available to the EPA that was not available to the EPA when the consent was granted and the information shows that more appropriate conditions are necessary to deal with the effects of the exercise of the consent.
 
-- **(2)** The EPA must serve notice on a consent holder of its intention to review the conditions of a marine consent if required by an order made under section 133(5)(b).
+- **(2)** The EPA must serve notice on a consent holder of its intention to review the conditions of a marine consent if required by an order made under section 133(5)﻿(b).
 
 - **(3)** A notice of review must comply with section 77.
 
