@@ -1,6 +1,6 @@
 # Section 77: Instructions as to procedure
 
-The instructions referred to in section 75(3)(b) are—
+The instructions referred to in section 75(3)﻿(b) are—
 
 - **(a)** that the inquiry be conducted in an inquisitorial or in an adversarial manner:
 

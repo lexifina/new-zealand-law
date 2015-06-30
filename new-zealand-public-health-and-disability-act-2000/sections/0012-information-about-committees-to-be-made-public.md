@@ -26,7 +26,7 @@
 
   - **(b)** any other terms of reference or directions (other than directions as to procedure).
 
-- **(4)** As soon as practicable after giving, under section 11(3)(b), a written direction as to the procedure of a committee established under section 11, the Minister must present to the House of Representatives a copy of the direction.
+- **(4)** As soon as practicable after giving, under section 11(3)﻿(b), a written direction as to the procedure of a committee established under section 11, the Minister must present to the House of Representatives a copy of the direction.
 
 - **(5)** In every annual report of the Ministry of Health, the Ministry must—
 

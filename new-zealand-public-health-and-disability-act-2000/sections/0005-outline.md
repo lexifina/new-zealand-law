@@ -50,9 +50,9 @@
 
 ## History
 
-- Section 5(3)(d): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(3)(e): amended, on 24 February 2011, by section 4(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2011 No 118).
-- Section 5(3)(e): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(3)﻿(d): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(3)﻿(e): amended, on 24 February 2011, by section 4(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2011 No 118).
+- Section 5(3)﻿(e): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(5): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(6): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(7): replaced, on 1 July 2012, by section 4 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).

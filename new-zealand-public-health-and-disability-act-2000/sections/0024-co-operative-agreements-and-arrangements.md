@@ -1,6 +1,6 @@
 # Section 24: Co-operative agreements and arrangements
 
-- **(1)** Except as provided in subsection (2), for the purpose of performing its function under section 23(1)(b), a DHB may enter into a co-operative agreement or arrangement with any person (whether or not that person is involved in the health sector) in order to—
+- **(1)** Except as provided in subsection (2), for the purpose of performing its function under section 23(1)﻿(b), a DHB may enter into a co-operative agreement or arrangement with any person (whether or not that person is involved in the health sector) in order to—
 
   - **(a)** assist the DHB to meet its objectives set out in section 22; or
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 24(2)(b): amended, on 24 February 2011, by section 10 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 24(2)﻿(b): amended, on 24 February 2011, by section 10 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).

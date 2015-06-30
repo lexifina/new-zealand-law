@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Health and Disability (Geographical Areas of DHBs) Order 2015
+
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Inquiries Act 2013 (2013 No 60): section 39
@@ -35,7 +37,7 @@ New Zealand Public Health and Disability Amendment Act 2010
 
 Health and Disability (Establishment of Southern DHB) Order 2010 (SR 2010/78): clause 4
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Human Tissue Act 2008 (2008 No 28): section 92
 

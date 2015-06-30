@@ -24,7 +24,7 @@
 
 - **(4)** The Minister's approval may be given subject to any conditions the Minister specifies.
 
-- **(5)** Any notice under section 88 that departs from an existing notice in the manner referred to in subsection (3)(b) or differentiates in the manner referred to in subsection (3)(c) must include a statement of the reasons for the departure or differentiation.
+- **(5)** Any notice under section 88 that departs from an existing notice in the manner referred to in subsection (3)﻿(b) or differentiates in the manner referred to in subsection (3)﻿(c) must include a statement of the reasons for the departure or differentiation.
 
 - **(6)** In this section, **existing notice** means a notice issued under section 88, or continued by section 112(3), that is for the time being in force.
 

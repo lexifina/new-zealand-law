@@ -24,4 +24,4 @@
 
 ## History
 
-- Schedule 5 clause 6(1)(c): inserted, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).
+- Schedule 5 clause 6(1)﻿(c): inserted, on 27 August 2013, by section 39 of the Inquiries Act 2013 (2013 No 60).

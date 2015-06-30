@@ -20,7 +20,7 @@
 
   **Crown** means Her Majesty the Queen in right of New Zealand
 
-  **Crown entity subsidiary** has the meaning set out in the second column of section 7(1)(c) of the Crown Entities Act 2004
+  **Crown entity subsidiary** has the meaning set out in the second column of section 7(1)﻿(c) of the Crown Entities Act 2004
 
   **Crown funding agreement** has the meaning given to it by section 10
 
@@ -68,7 +68,7 @@
 
   **Ministry of Health** means the department of the Public Service referred to by that name
 
-  **monitor**, in relation to a Crown funding agreement and in relation to the functions specified in section 23(1)(i) and in section 25,—
+  **monitor**, in relation to a Crown funding agreement and in relation to the functions specified in section 23(1)﻿(i) and in section 25,—
 
   - **(a)** means to analyse on the basis of information provided under any relevant agreement and any other relevant substantiated information; and
 
@@ -184,5 +184,5 @@
 - Section 6(1) *transaction* paragraph (b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) *transaction* paragraph (c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 6(2)(d): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 6(2)﻿(d): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 6(3): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

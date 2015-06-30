@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 33(2)(a): amended, on 24 February 2011, by section 13 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 33(2)﻿(a): amended, on 24 February 2011, by section 13 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 33(3): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

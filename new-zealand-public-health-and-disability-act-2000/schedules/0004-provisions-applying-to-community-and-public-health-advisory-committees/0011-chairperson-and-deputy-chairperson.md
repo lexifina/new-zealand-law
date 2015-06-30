@@ -8,7 +8,7 @@
 
 - **(2)** The appointment must be by notice in writing to the member and committee that—
 
-  - **(a)** may be the same notice as the notice under clause 6(1)(a) appointing the member; and
+  - **(a)** may be the same notice as the notice under clause 6(1)﻿(a) appointing the member; and
 
   - **(b)** must state the period (starting at or after the time the member comes into that office, and ending at or before the time he or she must cease to be a member) for which the member is appointed chairperson or deputy chairperson and the date on which he or she comes into that office.
 

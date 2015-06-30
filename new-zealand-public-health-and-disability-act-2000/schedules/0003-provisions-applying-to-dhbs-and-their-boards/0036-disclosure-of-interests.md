@@ -22,7 +22,7 @@
 
 - **(6)** Every member of a board of a DHB must ensure that—
 
-  - **(a)** the statement completed by the member under section 31(1)(c) of the Crown Entities Act 2004 or clause 6 of Schedule 2 is incorporated in the interests register maintained under subclause (3); and
+  - **(a)** the statement completed by the member under section 31(1)﻿(c) of the Crown Entities Act 2004 or clause 6 of Schedule 2 is incorporated in the interests register maintained under subclause (3); and
 
   - **(b)** any relevant change in the member's circumstances affecting a matter disclosed in that statement is entered in that register as soon as practicable after the change occurs.
 
@@ -30,7 +30,7 @@
 
 ## History
 
-- Schedule 3 clause 36(2)(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 3 clause 36(2)(c): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 3 clause 36(6)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 36(2)﻿(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 36(2)﻿(c): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 36(6)﻿(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 3 clause 36(7): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

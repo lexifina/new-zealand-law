@@ -6,4 +6,4 @@
 
 - **(3)** On the commencement of this section, the assets and liabilities of the Pharmaceutical Management Agency Limited vest in Pharmac.
 
-- **(4)** The Registrar of Companies must remove from the register of companies kept under section 360(1)(a) of the Companies Act 1993 the name of Pharmaceutical Management Agency Limited.
+- **(4)** The Registrar of Companies must remove from the register of companies kept under section 360(1)﻿(a) of the Companies Act 1993 the name of Pharmaceutical Management Agency Limited.

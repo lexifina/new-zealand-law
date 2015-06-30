@@ -8,7 +8,7 @@
 
   - **(c)** the DHB to which the board relates is disestablished by an Order in Council made under section 19(2).
 
-- **(2)** For the purposes of subclause (1)(c), a DHB is not disestablished just because it—
+- **(2)** For the purposes of subclause (1)﻿(c), a DHB is not disestablished just because it—
 
   - **(a)** is renamed; or
 

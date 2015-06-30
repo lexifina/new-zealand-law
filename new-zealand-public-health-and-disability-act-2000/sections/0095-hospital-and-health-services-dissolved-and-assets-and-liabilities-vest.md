@@ -8,4 +8,4 @@
 
 - **(4)** The assets and liabilities vested by subsection (3) do not include rights or obligations under any contract of service under which a person was, before the commencement of this section, employed as the chief executive of a hospital and health service.
 
-- **(5)** The Registrar of Companies must remove from the register of companies kept under section 360(1)(a) of the Companies Act 1993 the name of every hospital and health service.
+- **(5)** The Registrar of Companies must remove from the register of companies kept under section 360(1)﻿(a) of the Companies Act 1993 the name of every hospital and health service.

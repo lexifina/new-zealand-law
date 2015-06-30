@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 55(1)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 55(1)(b): amended, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).
-- Section 55(1)(c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 55(1)﻿(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 55(1)﻿(b): amended, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).
+- Section 55(1)﻿(c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 55(3): amended, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).

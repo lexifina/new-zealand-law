@@ -10,7 +10,7 @@
 
     - **(ii)** a quorum of members can simultaneously communicate with each other throughout the meeting.
 
-- **(2)** For the avoidance of doubt, all the provisions of this schedule relating to meetings of a board (including, without limitation, the requirement for public admission to meetings) apply to a meeting held in accordance with subclause (1)(b).
+- **(2)** For the avoidance of doubt, all the provisions of this schedule relating to meetings of a board (including, without limitation, the requirement for public admission to meetings) apply to a meeting held in accordance with subclause (1)﻿(b).
 
 ## History
 

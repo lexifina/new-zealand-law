@@ -8,13 +8,13 @@
 
   - **(c)** fails to produce any such book, paper, document, record, or thing.
 
-- **(2)** Every person commits an offence who without lawful excuse contravenes any order made by an inquiry board under section 79(3)(b) or (c).
+- **(2)** Every person commits an offence who without lawful excuse contravenes any order made by an inquiry board under section 79(3)﻿(b) or (c).
 
 - **(3)** Every person commits an offence who—
 
-  - **(a)** wilfully obstructs or hinders an inquiry board or any member of it or any authorised person in any inspection or examination of books, papers, documents, records, or things, under section 82(1)(a); or
+  - **(a)** wilfully obstructs or hinders an inquiry board or any member of it or any authorised person in any inspection or examination of books, papers, documents, records, or things, under section 82(1)﻿(a); or
 
-  - **(b)** without sufficient cause, fails to comply with any requirement of an inquiry board or any authorised person made under section 82(1)(b) or (c).
+  - **(b)** without sufficient cause, fails to comply with any requirement of an inquiry board or any authorised person made under section 82(1)﻿(b) or (c).
 
 - **(4)** Every person commits an offence who wilfully interrupts or obstructs any hearing conducted by an inquiry board.
 

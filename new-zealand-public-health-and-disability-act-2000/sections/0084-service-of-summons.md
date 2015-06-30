@@ -10,4 +10,4 @@
 
 - **(2)** The summons must be served at least 10 days before the day on which the attendance of the witness is required.
 
-- **(3)** A summons served under subsection (1)(c) must be treated as having been served at the time when the letter would be delivered in the ordinary course of post.
+- **(3)** A summons served under subsection (1)﻿(c) must be treated as having been served at the time when the letter would be delivered in the ordinary course of post.

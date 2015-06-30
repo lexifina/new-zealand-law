@@ -18,7 +18,7 @@
 
 - **(4)** The direction must be in writing and must be signed by the Minister and the Minister of Finance.
 
-- **(5)** Sections 113 and 114(3)(a) of the Crown Entities Act 2004 do not apply to this section.
+- **(5)** Sections 113 and 114(3)﻿(a) of the Crown Entities Act 2004 do not apply to this section.
 
 - **(6)** In this section, **administrative, support, and procurement services**—
 

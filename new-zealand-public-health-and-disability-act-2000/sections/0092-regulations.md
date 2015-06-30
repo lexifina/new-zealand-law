@@ -18,7 +18,7 @@
 
   - **(f)** specifying kinds of information for the purposes of clause 49 of Schedule 3:
 
-  - **(g)** in relation to any plans to be prepared under section 38(1)(a) or 38(1)(b),—
+  - **(g)** in relation to any plans to be prepared under section 38(1)﻿(a) or 38(1)﻿(b),—
 
     - **(i)** specifying the form of the plan; and
 
@@ -64,7 +64,7 @@
 
   - **(c)** amending or replacing the table in Schedule 4B, and amending, omitting, or reinserting the description of the method for determining variable rates.
 
-- **(6)** Regulations under subsection (5)(c) may be made only—
+- **(6)** Regulations under subsection (5)﻿(c) may be made only—
 
   - **(a)** for the purpose of aligning the rates for classes of alcohol under this Act with the classification system applied to alcoholic beverages under Part B of the Excise and Excise-equivalent Duties Table (as defined in section 76A of the Customs and Excise Act 1996); and
 
@@ -72,13 +72,13 @@
 
 ## History
 
-- Section 92(1)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 92(1)(b): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 92(1)(c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 92(1)(d): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 92(1)(g): substituted, on 24 February 2011, by section 23(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
-- Section 92(1)(h): repealed, on 25 December 2002, by section 51(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 92(1)﻿(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 92(1)﻿(b): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 92(1)﻿(c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 92(1)﻿(d): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 92(1)﻿(g): substituted, on 24 February 2011, by section 23(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 92(1)﻿(h): repealed, on 25 December 2002, by section 51(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 92(2): amended, on 24 February 2011, by section 23(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
-- Section 92(3)(c)(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 92(3)﻿(c)﻿(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 92(5): inserted, on 1 July 2012, by section 10 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 92(6): inserted, on 1 July 2012, by section 10 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).

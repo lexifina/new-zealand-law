@@ -14,6 +14,6 @@
 
 - **(4)** For the purpose of enabling a DHB to operate on and from 1 January 2001, the members appointed under subsection (1) in respect of a DHB may, before that date, exercise or perform any duty, power, or function of the board of the DHB.
 
-- **(5)** A record of every meeting of the board of a DHB held in accordance with subsection (2)(c) and of every decision taken in respect of the board of a DHB under subsection (4) must be tabled at the first meeting of the board that is publicly notified under clause 16 of Schedule 3.
+- **(5)** A record of every meeting of the board of a DHB held in accordance with subsection (2)﻿(c) and of every decision taken in respect of the board of a DHB under subsection (4) must be tabled at the first meeting of the board that is publicly notified under clause 16 of Schedule 3.
 
 - **(6)** Despite subsection (2), when the first elected members of a board of a DHB come into office, every member appointed under subsection (1) ceases to be a member of the board.

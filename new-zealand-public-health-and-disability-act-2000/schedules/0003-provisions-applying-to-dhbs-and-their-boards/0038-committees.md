@@ -12,7 +12,7 @@
 
 - **(2)** In making appointments to a committee of a board, the board must endeavour, where appropriate, to ensure representation of Maori on the committee.
 
-- **(3)** If a board of a DHB dismisses any member, or chairperson, or deputy chairperson, of a committee of the board, under subclause (1)(c), the board must, on or as soon as reasonably practicable after the dismissal, give that person a written statement of the board's reasons for the dismissal.
+- **(3)** If a board of a DHB dismisses any member, or chairperson, or deputy chairperson, of a committee of the board, under subclause (1)﻿(c), the board must, on or as soon as reasonably practicable after the dismissal, give that person a written statement of the board's reasons for the dismissal.
 
 - **(4)** A board may regulate the procedure of each committee of the board in any manner not inconsistent with this Act the board thinks fit.
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Schedule 3 clause 38(1)(a): amended, on 9 November 2010, by section 24(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Schedule 3 clause 38(1)﻿(a): amended, on 9 November 2010, by section 24(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).

@@ -32,23 +32,23 @@
 
   - **(n)** to perform any other functions it is for the time being given by or under any enactment, or authorised to perform by the Minister by written notice to the board of the DHB after consultation with it.
 
-- **(2)** The Minister must, as soon as practicable after giving a notice to a DHB under subsection (1)(n), publish in the *Gazette*, and present to the House of Representatives, a copy of the notice.
+- **(2)** The Minister must, as soon as practicable after giving a notice to a DHB under subsection (1)﻿(n), publish in the *Gazette*, and present to the House of Representatives, a copy of the notice.
 
-- **(3)** Subsection (1)(c), (f), and (k) is subject to the Privacy Act 1993.
+- **(3)** Subsection (1)﻿(c), (f), and (k) is subject to the Privacy Act 1993.
 
-- **(4)** Subsection (1)(c) and (f) does not require a DHB to provide any information that could properly be withheld under the Official Information Act 1982, if a request for that information were made under that Act.
+- **(4)** Subsection (1)﻿(c) and (f) does not require a DHB to provide any information that could properly be withheld under the Official Information Act 1982, if a request for that information were made under that Act.
 
 - **(5)** A DHB that, in reliance on subsection (4), decides not to provide relevant information must advise the persons concerned of that decision.
 
-- **(6)** To avoid any doubt, subsection (1)(d) does not limit the capacity of a DHB to establish and maintain processes to enable other population groups to participate in, and contribute to, strategies for the improvement of the health of those groups.
+- **(6)** To avoid any doubt, subsection (1)﻿(d) does not limit the capacity of a DHB to establish and maintain processes to enable other population groups to participate in, and contribute to, strategies for the improvement of the health of those groups.
 
 - **(7)** In performing any of its functions in relation to the supply of pharmaceuticals, a DHB must not act inconsistently with the pharmaceutical schedule.
 
-- **(8)** In subsection (1)(ba), **relevant organisations** means 1 or more organisations that a DHB considers relevant to the provision of health services at a local, regional, or national level (for example, a DHB, the Ministry of Health, or an organisation that provides services under a service agreement).
+- **(8)** In subsection (1)﻿(ba), **relevant organisations** means 1 or more organisations that a DHB considers relevant to the provision of health services at a local, regional, or national level (for example, a DHB, the Ministry of Health, or an organisation that provides services under a service agreement).
 
 ## History
 
-- Section 23(1)(ba): inserted, on 9 November 2010, by section 9(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
-- Section 23(1)(j): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 23(1)(l): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23(1)﻿(ba): inserted, on 9 November 2010, by section 9(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 23(1)﻿(j): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 23(1)﻿(l): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 23(8): added, on 9 November 2010, by section 9(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).

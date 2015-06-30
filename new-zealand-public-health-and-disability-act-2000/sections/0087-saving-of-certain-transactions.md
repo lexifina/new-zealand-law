@@ -4,7 +4,7 @@ The validity or enforceability of any deed, agreement, right, or obligation ente
 
 - **(a)** any provision in sections 3, 4, or 8, or Parts 3 and 4; or
 
-- **(b)** any regulations made under section 92(1)(e); or
+- **(b)** any regulations made under section 92(1)﻿(e); or
 
 - **(c)** any provision of Schedules 3 to 6; or
 

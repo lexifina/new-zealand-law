@@ -14,4 +14,4 @@
 
 ## History
 
-- Schedule 5 clause 2(2)(c): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Schedule 5 clause 2(2)﻿(c): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

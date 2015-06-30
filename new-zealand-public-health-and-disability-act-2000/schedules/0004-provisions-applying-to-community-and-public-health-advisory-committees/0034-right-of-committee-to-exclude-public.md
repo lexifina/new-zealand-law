@@ -2,7 +2,7 @@
 
 A committee may by resolution exclude the public from the whole or any part of any meeting of the committee only on 1 or more of the following grounds:
 
-- **(a)** that the public conduct of the whole or the relevant part of the meeting would be likely to result in the disclosure of information for which good reason for withholding would exist under any of sections 6, 7, or 9 (except section 9(2)(g)(i)) of the Official Information Act 1982:
+- **(a)** that the public conduct of the whole or the relevant part of the meeting would be likely to result in the disclosure of information for which good reason for withholding would exist under any of sections 6, 7, or 9 (except section 9(2)﻿(g)﻿(i)) of the Official Information Act 1982:
 
 - **(b)** that the public conduct of the whole or the relevant part of the meeting would be likely to result in the disclosure of information the public disclosure of which would—
 

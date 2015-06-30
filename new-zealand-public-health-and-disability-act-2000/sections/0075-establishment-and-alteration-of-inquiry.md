@@ -26,4 +26,4 @@
 
   - **(b)** alter the terms of reference set (including the time by which the inquiry board must finally report):
 
-  - **(c)** add, to the instructions already given to the inquiry board under subsection (3)(b), further instructions referred to in any paragraph (except paragraph (a) or paragraph (g)) of section 77.
+  - **(c)** add, to the instructions already given to the inquiry board under subsection (3)﻿(b), further instructions referred to in any paragraph (except paragraph (a) or paragraph (g)) of section 77.

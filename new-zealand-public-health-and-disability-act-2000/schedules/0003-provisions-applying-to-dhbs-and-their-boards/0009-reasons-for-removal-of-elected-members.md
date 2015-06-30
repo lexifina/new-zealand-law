@@ -1,8 +1,8 @@
 # Clause 9: Reasons for removal of elected members
 
-The reasons referred to in clause 8(1)(b) are—
+The reasons referred to in clause 8(1)﻿(b) are—
 
-- **(a)** that, if an election of members of the board were held immediately, the member would be disqualified from that election for a reason stated in clause 17 of Schedule 2 (other than the reasons stated in clause 17(1)(e) and (f) of that schedule):
+- **(a)** that, if an election of members of the board were held immediately, the member would be disqualified from that election for a reason stated in clause 17 of Schedule 2 (other than the reasons stated in clause 17(1)﻿(e) and (f) of that schedule):
 
 - **(b)** that the Minister is satisfied that the member failed to declare an interest in circumstances where clause 6 of Schedule 2, or clause 36, required the member to do so:
 

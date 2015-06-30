@@ -12,7 +12,7 @@
 
 - **(3)** Sections 38 and 45(c) of the Crown Entities Act 2004 do not apply to an elected member of a board of a DHB.
 
-- **(4)** An elected member is not disqualified from office for failure to comply with section 30(2) of the Crown Entities Act 2004, but may be removed from office under subclause (1)(b) and clause 9(a).
+- **(4)** An elected member is not disqualified from office for failure to comply with section 30(2) of the Crown Entities Act 2004, but may be removed from office under subclause (1)﻿(b) and clause 9(a).
 
 ## History
 

@@ -8,7 +8,7 @@
 
   - **(c)** a complaint or matter that arises or may arise under this Act or out of the administration of this Act.
 
-- **(2)** For the purposes of subsection (1)(a), the services need not be or have been funded or provided—
+- **(2)** For the purposes of subsection (1)﻿(a), the services need not be or have been funded or provided—
 
   - **(a)** under this Act; or
 
