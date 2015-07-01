@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 31(1)(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 31(1)﻿(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

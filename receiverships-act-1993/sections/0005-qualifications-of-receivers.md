@@ -34,7 +34,7 @@
 
   - **(k)** a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the Companies Act 1993, or the Financial Markets Conduct Act 2013, or the Takeovers Act 1993:
 
-  - **(l)** a person who is prohibited under section 299(1)(b) of the Insolvency Act 2006 from acting as a director or taking part directly or indirectly in the management of any company or class of company:
+  - **(l)** a person who is prohibited under section 299(1)﻿(b) of the Insolvency Act 2006 from acting as a director or taking part directly or indirectly in the management of any company or class of company:
 
   - **(m)** a person who is disqualified from acting as a receiver by the instrument that confers the power to appoint a receiver.
 
@@ -44,9 +44,9 @@
 
 ## History
 
-- Section 5(1)(ia): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 5(1)(j): repealed, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
-- Section 5(1)(k): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
-- Section 5(1)(k): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5(1)(l): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 5(1)﻿(ia): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 5(1)﻿(j): repealed, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 5(1)﻿(k): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 5(1)﻿(k): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5(1)﻿(l): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 5(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

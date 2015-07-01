@@ -38,7 +38,7 @@
 
   the power of disposition that a receiver of that local authority has in respect of that land is limited to a power of disposition by way of lease or licence for a term or terms not exceeding in the aggregate 9 years.
 
-- **(6)** The powers of disposition that a receiver has in respect of any land of the kind described in subsection (5)(c) comprise, in addition to the power specified in subsection (5), the same conditional power of disposition as the local authority.
+- **(6)** The powers of disposition that a receiver has in respect of any land of the kind described in subsection (5)﻿(c) comprise, in addition to the power specified in subsection (5), the same conditional power of disposition as the local authority.
 
 ## History
 

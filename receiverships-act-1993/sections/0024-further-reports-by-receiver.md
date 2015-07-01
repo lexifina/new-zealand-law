@@ -18,7 +18,7 @@
 
   - **(d)** amounts likely to be available as at the date of the report for payment to creditors other than those referred to in paragraph (b) or paragraph (c).
 
-- **(3)** A receiver may omit from the report required to be prepared in accordance with subsection (1)(a) details of any proposals for disposal of property in receivership if he or she considers that their inclusion would materially prejudice the exercise of his or her functions.
+- **(3)** A receiver may omit from the report required to be prepared in accordance with subsection (1)﻿(a) details of any proposals for disposal of property in receivership if he or she considers that their inclusion would materially prejudice the exercise of his or her functions.
 
 - **(4)** Every person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
 

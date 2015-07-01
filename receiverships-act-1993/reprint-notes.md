@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Reporting Amendment Act 2014 (2014 No 64): section 17
+
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
@@ -28,8 +30,6 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): section 43
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
-
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
 
 Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42): section 14(1)
 

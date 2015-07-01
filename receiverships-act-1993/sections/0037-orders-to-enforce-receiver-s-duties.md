@@ -18,7 +18,7 @@
 
   - **(h)** if the grantor is a company, a liquidator of the grantor:
 
-  - **(i)** if the receiver is a chartered accountant, the President of the New Zealand Institute of Chartered Accountants:
+  - **(i)** if the receiver is a qualified statutory accountant (within the meaning of section 5(1) of the Financial Reporting Act 2013), a member of the governing body of the association of accountants of which the qualified statutory accountant is a member:
 
   - **(j)** if the receiver is a barrister and solicitor or a solicitor, the President of the New Zealand Law Society:
 
@@ -34,7 +34,7 @@
 
   - **(b)** without prejudice to any other remedy that may be available in relation to a breach of duty by the receiver, order the receiver to comply to the extent specified in the order.
 
-- **(5)** The court may, in respect of a person who fails to comply with an order made under subsection (4)(b), or is or becomes disqualified under section 5 to become or remain a receiver,—
+- **(5)** The court may, in respect of a person who fails to comply with an order made under subsection (4)﻿(b), or is or becomes disqualified under section 5 to become or remain a receiver,—
 
   - **(a)** remove the receiver from office; or
 
@@ -66,4 +66,4 @@
 
 ## History
 
-- Section 37(1)(i): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 37(1)﻿(i): replaced, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).

@@ -64,7 +64,7 @@ The obligation imposed on a receiver by section 28 to report any offence that th
 
 ## 13: Exceptions in relation to preferential claims
 
-- **(1)** Section 30(2)(b) applies only to those preferential claims that are applicable to the local authority.
+- **(1)** Section 30(2)﻿(b) applies only to those preferential claims that are applicable to the local authority.
 
 - **(2)** Section 30(4) does not apply.
 

@@ -32,10 +32,10 @@
 
 - Section 28: substituted, on 1 July 1994, by section 4 of the Receiverships Amendment Act 1994 (1994 No 14).
 - Section 28(1): amended, on 1 May 2002, by section 4(1) of the Receiverships Amendment Act 2001 (2001 No 24).
-- Section 28(1)(a): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
-- Section 28(1)(aa): inserted, on 1 May 2002, by section 4(2) of the Receiverships Amendment Act 2001 (2001 No 24).
-- Section 28(1)(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 28(1)(d): repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 28(1)﻿(a): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 28(1)﻿(aa): inserted, on 1 May 2002, by section 4(2) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 28(1)﻿(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 28(1)﻿(d): repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 28(1A): inserted, on 1 May 2002, by section 4(3) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 28(1B): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 28(1C): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
