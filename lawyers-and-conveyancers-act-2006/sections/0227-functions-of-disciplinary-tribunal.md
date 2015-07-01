@@ -8,7 +8,7 @@ The functions of the Disciplinary Tribunal are—
 
 - **(c)** to hear and determine any application made by a person under section 246 for the restoration of his or her name to the roll or to the register of conveyancers:
 
-- **(d)** to hear and determine any application made by a person under section 247 for the revocation of an order made under section 242(1)(h):
+- **(d)** to hear and determine any application made by a person under section 247 for the revocation of an order made under section 242(1)﻿(h):
 
 - **(e)** to hear and determine any appeal under section 42:
 
@@ -20,7 +20,7 @@ The functions of the Disciplinary Tribunal are—
 
   - **(iii)** has had his or her registration as a conveyancing practitioner cancelled by an order made under this Act; or
 
-  - **(iv)** is disqualified, by an order made under section 242(1)(h), from employment in connection with a practitioner's or incorporated firm's practice:
+  - **(iv)** is disqualified, by an order made under section 242(1)﻿(h), from employment in connection with a practitioner's or incorporated firm's practice:
 
 - **(g)** to make rules, not inconsistent with this Act, in respect of the making, hearing, and determination of applications, inquiries, appeals, and other proceedings before the Disciplinary Tribunal:
 

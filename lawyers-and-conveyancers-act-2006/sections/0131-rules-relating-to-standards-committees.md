@@ -4,7 +4,7 @@ The rules governing the operation of a Standards Committee must include, but are
 
 - **(a)** rules providing details of the procedures to be followed in relation to complaints:
 
-- **(b)** rules specifying the manner in which a Standards Committees is to exercise its functions and powers:
+- **(b)** rules specifying the manner in which a Standards Committee is to exercise its functions and powers:
 
 - **(c)** rules providing for—
 

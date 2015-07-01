@@ -1,6 +1,6 @@
 # Section 158: Notice of determination
 
-- **(1)** If a Standards Committee makes a determination of the kind described in section 152(2)(b) or (c), that Standards Committee must forthwith give written notice of that determination to each of the persons who may, under section 193, apply to the Legal Complaints Review Officer for a review of the determination.
+- **(1)** If a Standards Committee makes a determination of the kind described in section 152(2)﻿(b) or (c), that Standards Committee must forthwith give written notice of that determination to each of the persons who may, under section 193, apply to the Legal Complaints Review Officer for a review of the determination.
 
 - **(2)** The notice must—
 

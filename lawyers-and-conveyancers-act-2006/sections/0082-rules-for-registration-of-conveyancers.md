@@ -1,6 +1,6 @@
 # Section 82: Rules for registration of conveyancers
 
-- **(1)** The New Zealand Society of Conveyancers must have, under section 81(2)(a), rules providing for the registration of conveyancers.
+- **(1)** The New Zealand Society of Conveyancers must have, under section 81(2)﻿(a), rules providing for the registration of conveyancers.
 
 - **(2)** The rules must—
 

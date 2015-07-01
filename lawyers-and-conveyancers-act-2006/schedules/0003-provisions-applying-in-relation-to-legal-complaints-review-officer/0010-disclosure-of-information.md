@@ -18,7 +18,7 @@
 
     - **(iii)** the Disciplinary Tribunal; or
 
-    - **(iv)** the Disciplinary Tribunal of the New Zealand Institute of Chartered Accountants; or
+    - **(iv)** the Disciplinary Tribunal of the New Zealand Institute of Chartered Accountants or a disciplinary tribunal, committee, or other body of any other accredited body (within the meaning of section 6(1) of the Auditor Regulation Act 2011); or
 
   - **(c)** to a constable or member of the Serious Fraud Office acting in the performance of his or her duty; or
 
@@ -28,6 +28,7 @@
 
 ## History
 
-- Schedule 3 clause 10(1)(a): amended, on 12 December 2012, by section 9 of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
-- Schedule 3 clause 10(2)(b)(iv): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Schedule 3 clause 10(2)(c): amended, on 1 October 2008, pursuant to section 116(a)(iii) of the Policing Act 2008 (2008 No 72).
+- Schedule 3 clause 10(1)﻿(a): amended, on 12 December 2012, by section 9 of the Lawyers and Conveyancers Amendment Act (No 2) 2012 (2012 No 105).
+- Schedule 3 clause 10(2)﻿(b)﻿(iv): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Schedule 3 clause 10(2)﻿(b)﻿(iv): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Schedule 3 clause 10(2)﻿(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(iii) of the Policing Act 2008 (2008 No 72).

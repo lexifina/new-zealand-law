@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 152(1)(b): amended, on 20 September 2007, by section 4 of the Lawyers and Conveyancers Amendment Act 2007 (2007 No 67).
+- Section 152(1)﻿(b): amended, on 20 September 2007, by section 4 of the Lawyers and Conveyancers Amendment Act 2007 (2007 No 67).

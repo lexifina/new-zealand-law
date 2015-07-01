@@ -10,9 +10,9 @@
 
 - **(3)** Despite subsection (2), if,—
 
-  - **(a)** in the case of a lawyer to whom subsection (2)(a) applies, more than 10 years have elapsed since that lawyer last practised on his or her own account as a solicitor or as a barrister and solicitor; or
+  - **(a)** in the case of a lawyer to whom subsection (2)﻿(a) applies, more than 10 years have elapsed since that lawyer last practised on his or her own account as a solicitor or as a barrister and solicitor; or
 
-  - **(b)** in the case of a lawyer to whom subsection (2)(b) applies, more than 10 years have elapsed since that lawyer last practised on his or her own account as a barrister,—
+  - **(b)** in the case of a lawyer to whom subsection (2)﻿(b) applies, more than 10 years have elapsed since that lawyer last practised on his or her own account as a barrister,—
 
   that lawyer is not entitled to practise on his or her own account as a barrister and solicitor or as a barrister until he or she has received adequate instruction to the satisfaction of the Council of the New Zealand Law Society in the duties of a barrister and solicitor or of a barrister, as the case may require.
 

@@ -1,6 +1,6 @@
 # Section 184: Delegation of functions and powers
 
-- **(1)** A Standards Committee may from time to time delegate to any of its members or to any committee appointed under section 183(1)(b) or to any other person any of its functions and powers, including this power of delegation.
+- **(1)** A Standards Committee may from time to time delegate to any of its members or to any committee appointed under section 183(1)﻿(b) or to any other person any of its functions and powers, including this power of delegation.
 
 - **(2)** Every delegation under this section must be in writing.
 

@@ -32,8 +32,8 @@
 
 ## History
 
-- Section 242(1)(c): replaced, on 20 November 2012, by section 17 of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
-- Section 242(1)(d): replaced, on 20 November 2012, by section 17 of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
-- Section 242(1)(e): replaced, on 20 November 2012, by section 17 of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
-- Section 242(1)(f): replaced, on 20 November 2012, by section 17 of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
-- Section 242(1)(g): replaced, on 20 November 2012, by section 17 of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 242(1)﻿(c): replaced, on 20 November 2012, by section 17 of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 242(1)﻿(d): replaced, on 20 November 2012, by section 17 of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 242(1)﻿(e): replaced, on 20 November 2012, by section 17 of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 242(1)﻿(f): replaced, on 20 November 2012, by section 17 of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 242(1)﻿(g): replaced, on 20 November 2012, by section 17 of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).

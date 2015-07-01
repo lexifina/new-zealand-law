@@ -40,7 +40,7 @@ The New Zealand Law Society and the New Zealand Society of Conveyancers must eac
 
 - **(o)** the kinds of conduct, including criminal offences, for which a practitioner or former practitioner may be disciplined:
 
-- **(p)** prescribing the maximum sum that a Standards Committee may order be paid under section 156(1)(d) by way of compensation:
+- **(p)** prescribing the maximum sum that a Standards Committee may order be paid under section 156(1)﻿(d) by way of compensation:
 
 - **(q)** the delegation of functions, duties, and powers under the practice rules:
 

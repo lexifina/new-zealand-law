@@ -16,9 +16,9 @@
 
   - **(b)** do not include any part of the costs of the hearing that are, under any order made by the Disciplinary Tribunal, recovered by the Tribunal from any other person.
 
-- **(3)** The amount payable under subsection (1)(a) and the amount payable under subsection (1)(b) are to be fixed in each case by the chairperson of the Disciplinary Tribunal.
+- **(3)** The amount payable under subsection (1)﻿(a) and the amount payable under subsection (1)﻿(b) are to be fixed in each case by the chairperson of the Disciplinary Tribunal.
 
 ## History
 
-- Section 257(1)(a): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
-- Section 257(1)(b): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 257(1)﻿(a): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 257(1)﻿(b): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).

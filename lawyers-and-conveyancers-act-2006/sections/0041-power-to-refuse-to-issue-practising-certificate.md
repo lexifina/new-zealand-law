@@ -16,7 +16,7 @@
 
   - **(f)** the person has contravened an order of the Disciplinary Tribunal or a corresponding tribunal:
 
-  - **(g)** the person has not undertaken any ongoing legal education required by practice rules made pursuant to section 97(1)(b) or section 98(1)(c):
+  - **(g)** the person has not undertaken any ongoing legal education required by practice rules made pursuant to section 97(1)﻿(b) or section 98(1)﻿(c):
 
   - **(h)** without limiting any other paragraph,—
 

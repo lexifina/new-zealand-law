@@ -12,4 +12,4 @@
 
   - **(c)** request, in giving a direction under paragraph (a), that the Standards Committee supply a follow-up report to him or her when it has complied with the direction.
 
-- **(2)** A Standards Committee, in reconsidering any complaint, matter, or decision referred back to it under subsection (1)(a), must have regard to the direction given by the Legal Complaints Review Officer and to his or her reasons for giving the direction.
+- **(2)** A Standards Committee, in reconsidering any complaint, matter, or decision referred back to it under subsection (1)﻿(a), must have regard to the direction given by the Legal Complaints Review Officer and to his or her reasons for giving the direction.

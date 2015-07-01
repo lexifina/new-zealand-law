@@ -1,6 +1,6 @@
 # Section 336: Practice rules in relation to conditional fee agreements
 
-- **(1)** Practice rules made by the New Zealand Law Society may prescribe requirements for the purposes of section 334(1)(c).
+- **(1)** Practice rules made by the New Zealand Law Society may prescribe requirements for the purposes of section 334(1)﻿(c).
 
 - **(2)** The requirements prescribed pursuant to subsection (1)—
 

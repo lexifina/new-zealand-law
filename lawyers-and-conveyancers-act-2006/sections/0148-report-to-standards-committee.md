@@ -10,4 +10,4 @@
 
   - **(c)** in the performance of his or her duty as a member of a Standards Committee or a member of the staff of a Standards Committee.
 
-- **(3)** A report that is, under section 146(1)(b), furnished to a Standards Committee may be adduced in evidence in proceedings before the Disciplinary Tribunal or the High Court.
+- **(3)** A report that is, under section 146(1)﻿(b), furnished to a Standards Committee may be adduced in evidence in proceedings before the Disciplinary Tribunal or the High Court.

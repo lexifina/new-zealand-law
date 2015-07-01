@@ -6,7 +6,7 @@
 
   - **(b)** had deemed registration under the Trans-Tasman Mutual Recognition Act 1997 at the time he or she was admitted,—
 
-  if the Registrar receives written notice from a Registrar acting as a local registration authority that the deemed registration has ceased for a reason set out in section 28(1)(a) or section 28(1)(c) to (e) of that Act.
+  if the Registrar receives written notice from a Registrar acting as a local registration authority that the deemed registration has ceased for a reason set out in section 28(1)﻿(a) or section 28(1)﻿(c) to (e) of that Act.
 
 - **(2)** The Registrar must cause to be published in the *Gazette* a notice to the effect that the name has been removed from the roll under this section.
 

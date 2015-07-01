@@ -8,8 +8,8 @@
 
   - **(b)** the incorporated firm or former incorporated firm.
 
-- **(3)** A notice under subsection (2)(a) may be served personally on the practitioner or former practitioner or any such representative, or may be forwarded to the practitioner or former practitioner or any such representative by registered letter addressed to his or her last known place of business or residence.
+- **(3)** A notice under subsection (2)﻿(a) may be served personally on the practitioner or former practitioner or any such representative, or may be forwarded to the practitioner or former practitioner or any such representative by registered letter addressed to his or her last known place of business or residence.
 
-- **(4)** A notice under subsection (2)(b) may be served on the incorporated firm or former incorporated firm in accordance with section 387(1) of the Companies Act 1993.
+- **(4)** A notice under subsection (2)﻿(b) may be served on the incorporated firm or former incorporated firm in accordance with section 387(1) of the Companies Act 1993.
 
 - **(5)** Within 14 days after a notice has been served or posted in accordance with subsection (3) or subsection (4), the practitioner or former practitioner or his or her personal representatives or the incorporated firm or former incorporated firm may apply to the High Court for a review of the expenses claimed; and on hearing any such application the High Court may make such order as it thinks fit.

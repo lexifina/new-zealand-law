@@ -22,4 +22,4 @@
 
 - **(4)** This section is subject to section 317.
 
-- **(5)** Nothing in this section limits sections 311(1)(o) and 316.
+- **(5)** Nothing in this section limits sections 311(1)﻿(o) and 316.

@@ -16,7 +16,7 @@
 
     - **(ii)** international law.
 
-- **(2)** Nothing in sections 21 to 24 prevents a person who is a member of the legal profession of a country outside New Zealand, but who does not hold any type of admission, enrolment, or practising certificate under this Act, from describing himself or herself in accordance with any of the terms specified in section 21(1)(b) if—
+- **(2)** Nothing in sections 21 to 24 prevents a person who is a member of the legal profession of a country outside New Zealand, but who does not hold any type of admission, enrolment, or practising certificate under this Act, from describing himself or herself in accordance with any of the terms specified in section 21(1)﻿(b) if—
 
   - **(a)** the person is able to practise under such a description in a country outside New Zealand; and
 

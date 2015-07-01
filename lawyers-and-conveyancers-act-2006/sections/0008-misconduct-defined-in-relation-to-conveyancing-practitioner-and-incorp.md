@@ -26,7 +26,7 @@
 
   - **(c)** has had his or her registration as a conveyancing practitioner cancelled by an order made under this Act; or
 
-  - **(d)** is disqualified, by an order made under section 242(1)(h), from employment in connection with a practitioner's or incorporated firm's practice.
+  - **(d)** is disqualified, by an order made under section 242(1)﻿(h), from employment in connection with a practitioner's or incorporated firm's practice.
 
 - **(3)** A person is guilty of misconduct if that person, being a conveyancing practitioner or an incorporated conveyancing firm, shares with any person other than another conveyancing practitioner or incorporated conveyancing firm, the income from any business involving the provision of regulated services to the public.
 

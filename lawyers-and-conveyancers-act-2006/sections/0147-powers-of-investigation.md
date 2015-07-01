@@ -40,4 +40,4 @@
 
   - **(c)** may employ any person or body to give assistance.
 
-- **(3)** If a person or body is employed under subsection (2)(c) by a Standards Committee or an investigator, the person or body so employed is to be treated as having been employed on behalf of the New Zealand Law Society or the New Zealand Society of Conveyancers, as the case may require.
+- **(3)** If a person or body is employed under subsection (2)﻿(c) by a Standards Committee or an investigator, the person or body so employed is to be treated as having been employed on behalf of the New Zealand Law Society or the New Zealand Society of Conveyancers, as the case may require.

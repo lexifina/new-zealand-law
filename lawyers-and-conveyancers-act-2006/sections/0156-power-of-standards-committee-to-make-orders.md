@@ -1,6 +1,6 @@
 # Section 156: Power of Standards Committee to make orders
 
-- **(1)** If a Standards Committee makes a determination under section 152(2)(b), that Standards Committee may—
+- **(1)** If a Standards Committee makes a determination under section 152(2)﻿(b), that Standards Committee may—
 
   - **(a)** order that all or some of the terms of an agreed settlement between the person to whom a complaint relates and the complainant are to have effect, by consent, as all or part of a final determination of the complaint:
 

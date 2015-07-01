@@ -22,4 +22,4 @@ A person appointed under section 109 must not communicate any matter that may co
 
 ## History
 
-- Schedule 2 clause 4(g): amended, on 1 October 2008, pursuant to section 116(a)(iii) of the Policing Act 2008 (2008 No 72).
+- Schedule 2 clause 4(g): amended, on 1 October 2008, pursuant to section 116(a)﻿(iii) of the Policing Act 2008 (2008 No 72).

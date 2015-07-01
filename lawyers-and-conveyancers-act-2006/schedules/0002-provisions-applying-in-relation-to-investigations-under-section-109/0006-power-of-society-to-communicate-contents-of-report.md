@@ -8,7 +8,7 @@ Where the New Zealand Law Society or the New Zealand Society of Conveyancers rec
 
 - **(c)** to any auditor of the trust account of the lawyer or conveyancing practitioner or firm or practice:
 
-- **(d)** to the Council of the New Zealand Institute of Chartered Accountants:
+- **(d)** to the Council of the New Zealand Institute of Chartered Accountants or to the governing body of any other accredited body (which in this schedule has the same meaning as in section 6(1) of the Auditor Regulation Act 2011):
 
 - **(e)** to a constable or member of the Serious Fraud Office acting in the performance of his or her duty:
 
@@ -16,5 +16,6 @@ Where the New Zealand Law Society or the New Zealand Society of Conveyancers rec
 
 ## History
 
+- Schedule 2 clause 6(d): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Schedule 2 clause 6(d): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Schedule 2 clause 6(e): amended, on 1 October 2008, pursuant to section 116(a)(iii) of the Policing Act 2008 (2008 No 72).
+- Schedule 2 clause 6(e): amended, on 1 October 2008, pursuant to section 116(a)﻿(iii) of the Policing Act 2008 (2008 No 72).

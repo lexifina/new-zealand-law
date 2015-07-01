@@ -12,11 +12,11 @@
 
   - **(b)** such other members of the Disciplinary Tribunal as are selected in accordance with this section by the chairperson of the Disciplinary Tribunal.
 
-- **(2)** The number of members of the Disciplinary Tribunal selected under subsection (1)(b) must be an even number that is not less than 4.
+- **(2)** The number of members of the Disciplinary Tribunal selected under subsection (1)﻿(b) must be an even number that is not less than 4.
 
-- **(3)** Half of the number of members selected under subsection (1)(b) must be lay members.
+- **(3)** Half of the number of members selected under subsection (1)﻿(b) must be lay members.
 
-- **(4)** Half of the number of members selected under subsection (1)(b)—
+- **(4)** Half of the number of members selected under subsection (1)﻿(b)—
 
   - **(a)** must, if the proceedings relate to a lawyer or former lawyer or an incorporated law firm or former incorporated law firm or an employee or former employee of a lawyer or an incorporated law firm, be members who hold office under section 228(d); or
 

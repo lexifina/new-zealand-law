@@ -18,7 +18,7 @@
 
   - **(c)** any person who is a director or shareholder of the incorporated law firm referred to in paragraph (a).
 
-- **(3)** Despite subsection (2), a person who is a shareholder of the incorporated law firm referred to in subsection (2)(a) is not personally liable under subsection (1) if—
+- **(3)** Despite subsection (2), a person who is a shareholder of the incorporated law firm referred to in subsection (2)﻿(a) is not personally liable under subsection (1) if—
 
   - **(a)** that shareholder does not hold any shares in the incorporated law firm that confer voting rights; and
 

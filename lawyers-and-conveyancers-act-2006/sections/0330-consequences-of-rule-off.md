@@ -14,7 +14,7 @@
 
   - **(b)** second, by distributing any residue that remains (after any amounts payable under paragraph (a) have been deducted) by paying, on a pro rata basis, all claimants who have, under subsection (3), payable claims.
 
-- **(3)** Claims that are subject to pro rata distribution under subsection (2)(b) are claims that, on the date the fund is ruled off,—
+- **(3)** Claims that are subject to pro rata distribution under subsection (2)﻿(b) are claims that, on the date the fund is ruled off,—
 
   - **(a)** are claims that have been approved for payment by the regulatory society that holds the fund; or
 

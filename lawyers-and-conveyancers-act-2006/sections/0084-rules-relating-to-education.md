@@ -32,7 +32,7 @@
 
 - **(2)** Without limiting subsection (1), rules of the kind described in that subsection—
 
-  - **(a)** may require that a candidate credited or exempted under rules of the kind described in subsection (1)(h) must pass an examination in the law of New Zealand relating to conveyancing or in the practice of law in New Zealand relating to conveyancing or in both:
+  - **(a)** may require that a candidate credited or exempted under rules of the kind described in subsection (1)﻿(h) must pass an examination in the law of New Zealand relating to conveyancing or in the practice of law in New Zealand relating to conveyancing or in both:
 
   - **(b)** may provide for the New Zealand Society of Conveyancers to charge any person or organisation reasonable fees in respect of—
 

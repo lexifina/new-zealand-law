@@ -24,7 +24,7 @@
 
   - **(a)** an officer or member of the Society by which the appointment is made; or
 
-  - **(b)** a chartered accountant; or
+  - **(b)** a qualified statutory accountant (within the meaning of section 5(1) of the Financial Reporting Act 2013); or
 
   - **(c)** in the case of an appointment to be made under subsection (1), a person who holds office as an inspector appointed to the Law Society inspectorate; or
 
@@ -33,3 +33,7 @@
 - **(4)** An appointment made under subsection (1) or subsection (2) must be in writing.
 
 - **(5)** Schedule 2 applies in relation to investigations conducted by persons appointed under this section.
+
+## History
+
+- Section 109(3)﻿(b): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).

@@ -11,4 +11,4 @@
 - [Clause 5: Restrictions on publication by New Zealand Law Society and New Zealand Society of Conveyancers](0005-restrictions-on-publication-by-new-zealand-law-society-and-new-zealand.md)
 - [Clause 6: Power of society to communicate contents of report](0006-power-of-society-to-communicate-contents-of-report.md)
 - [Clause 7: Power to give information to client](0007-power-to-give-information-to-client.md)
-- [Clause 8: Restrictions on publication by Council of New Zealand Institute of Chartered Accountants](0008-restrictions-on-publication-by-council-of-new-zealand-institute-of-cha.md)
+- [Clause 8: Restrictions on publication by Council of New Zealand Institute of Chartered Accountants or other accredited body](0008-restrictions-on-publication-by-council-of-new-zealand-institute-of-cha.md)

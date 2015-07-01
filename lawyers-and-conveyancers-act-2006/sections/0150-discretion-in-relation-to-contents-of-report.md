@@ -16,7 +16,7 @@ A Standards Committee that receives a report from an investigator may, in its di
 
 - **(e)** the Council of the New Zealand Law Society or the Council of the New Zealand Society of Conveyancers, as the case may require:
 
-- **(f)** a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996):
+- **(f)** a qualified statutory accountant (within the meaning of section 5(1) of the Financial Reporting Act 2013):
 
 - **(g)** any Police employee or member of the Serious Fraud Office acting in the performance of his or her duty:
 
@@ -26,5 +26,5 @@ A Standards Committee that receives a report from an investigator may, in its di
 
 ## History
 
-- Section 150(f): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 150(f): replaced, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 150(g): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

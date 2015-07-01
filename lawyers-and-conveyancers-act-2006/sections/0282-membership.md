@@ -16,8 +16,8 @@
 
   - **(g)** not more than 1 member nominated by the Council.
 
-- **(2)** All members of the Council other than those referred to in subsection (1)(d) are appointed by the Governor-General, on the advice of the Attorney-General.
+- **(2)** All members of the Council other than those referred to in subsection (1)﻿(d) are appointed by the Governor-General, on the advice of the Attorney-General.
 
 ## History
 
-- Section 282(1)(d): amended, on 20 November 2012, by section 26 of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 282(1)﻿(d): amended, on 20 November 2012, by section 26 of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).

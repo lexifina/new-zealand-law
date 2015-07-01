@@ -16,11 +16,11 @@
 
   - **(a)** may specify the terms and conditions upon which indemnity is to be available, and any circumstances in which the right to it is to be excluded or modified:
 
-  - **(b)** may provide for the management, administration, and protection of any fund maintained by virtue of subsection (2)(a) and require practitioners or any class of practitioners or incorporated firms or any class of incorporated firms to make payments to any such fund:
+  - **(b)** may provide for the management, administration, and protection of any fund maintained by virtue of subsection (2)﻿(a) and require practitioners or any class of practitioners or incorporated firms or any class of incorporated firms to make payments to any such fund:
 
-  - **(c)** may require practitioners or any class of practitioners or incorporated firms or any class of incorporated firms to make payments by way of premium on any insurance policy maintained by the New Zealand Law Society or the New Zealand Society of Conveyancers by virtue of subsection (2)(b):
+  - **(c)** may require practitioners or any class of practitioners or incorporated firms or any class of incorporated firms to make payments by way of premium on any insurance policy maintained by the New Zealand Law Society or the New Zealand Society of Conveyancers by virtue of subsection (2)﻿(b):
 
-  - **(d)** may specify the minimum terms and conditions that an insurance policy must satisfy for the purposes of subsection (2)(c):
+  - **(d)** may specify the minimum terms and conditions that an insurance policy must satisfy for the purposes of subsection (2)﻿(c):
 
   - **(e)** may specify circumstances in which practitioners or any class of practitioners or incorporated firms or any class of incorporated firms are exempt from the rules or any provision of them:
 

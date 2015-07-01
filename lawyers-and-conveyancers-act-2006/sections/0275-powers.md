@@ -16,8 +16,8 @@
 
     - **(iii)** enrolling for or sitting any examination conducted or proposed to be conducted by, or on behalf of, the Council.
 
-- **(3)** The Council may, in exercising its powers under subsection (2)(a),—
+- **(3)** The Council may, in exercising its powers under subsection (2)﻿(a),—
 
-  - **(a)** require that a candidate credited or exempted under subsection (2)(a) must pass an examination in the law of New Zealand or in the practice of law in New Zealand or in both; and
+  - **(a)** require that a candidate credited or exempted under subsection (2)﻿(a) must pass an examination in the law of New Zealand or in the practice of law in New Zealand or in both; and
 
   - **(b)** set and conduct, or arrange for the setting and conducting of, any examination required for the purposes of paragraph (a).

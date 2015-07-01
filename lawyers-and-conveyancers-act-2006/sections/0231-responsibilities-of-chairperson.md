@@ -14,4 +14,4 @@
 
   - **(f)** furnishing in each year a report under section 259.
 
-- **(2)** Despite subsection (1)(e), no member of the Disciplinary Tribunal is to be entitled, under the arrangements made under subsection (1)(e), to receive more than 2 days of training in any period of 12 months.
+- **(2)** Despite subsection (1)﻿(e), no member of the Disciplinary Tribunal is to be entitled, under the arrangements made under subsection (1)﻿(e), to receive more than 2 days of training in any period of 12 months.

@@ -18,4 +18,4 @@
 
 - **(4)** This section is subject to sections 314 and 317.
 
-- **(5)** Nothing in this section limits sections 311(1)(n) and 316.
+- **(5)** Nothing in this section limits sections 311(1)﻿(n) and 316.

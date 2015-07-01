@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to—
 
-  - **(a)** the rules made by the Council of the New Zealand Society of Conveyancers under section 81(2)(a); and
+  - **(a)** the rules made by the Council of the New Zealand Society of Conveyancers under section 81(2)﻿(a); and
 
   - **(b)** the practice rules made by the Council of the New Zealand Law Society or the Council of the New Zealand Society of Conveyancers, as the case may be.
 

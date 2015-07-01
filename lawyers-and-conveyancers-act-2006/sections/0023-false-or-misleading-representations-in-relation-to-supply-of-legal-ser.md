@@ -2,7 +2,7 @@
 
 - **(1)** A person commits an offence who, in connection with the supply or possible supply of legal services or with the promotion by any means of the supply or use of legal services, makes a false or misleading representation that the legal services are provided, or are to be provided, by, or under the direct supervision of, a person (being that person or any other person)—
 
-  - **(a)** who is entitled to provide legal services under the description of lawyer or any other term specified in subparagraphs (ii) to (viii) of section 21(1)(b); or
+  - **(a)** who is entitled to provide legal services under the description of lawyer or any other term specified in subparagraphs (ii) to (viii) of section 21(1)﻿(b); or
 
   - **(b)** who possesses any qualification in law or any branch of law.
 

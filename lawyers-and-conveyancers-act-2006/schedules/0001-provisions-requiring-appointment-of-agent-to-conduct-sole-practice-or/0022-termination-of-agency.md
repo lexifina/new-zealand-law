@@ -18,4 +18,4 @@
 
 - **(4)** No such release may be given by the Council of the appropriate society until it is satisfied by such proof as it requires that it is proper in all the circumstances to do so.
 
-- **(5)** A power of attorney given by a practitioner to whom this schedule applies by virtue of section 44(1)(a) or section 44(1)(c) is revoked by operation of law when the practitioner to whose practice it relates commences practice in partnership with any other practitioner or practitioners.
+- **(5)** A power of attorney given by a practitioner to whom this schedule applies by virtue of section 44(1)﻿(a) or section 44(1)﻿(c) is revoked by operation of law when the practitioner to whose practice it relates commences practice in partnership with any other practitioner or practitioners.

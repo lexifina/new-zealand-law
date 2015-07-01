@@ -4,7 +4,7 @@ Where, under section 373, assets and liabilities of a District Law Society becom
 
 - **(a)** as from the close of the period of 6 months beginning with the date of the commencement of section 373, each employee of the District Law Society ceases to be an employee of the District Law Society and becomes an employee of the incorporated society or the New Zealand Law Society, as the case may require, but, for the purposes of every enactment, law, determination, contract, and agreement relating to the employment of each such employee, his or her contract of employment is to be treated as unbroken and the period of his or her service with the District Law Society is to be treated as a period of service with the incorporated society or the New Zealand Law Society, as the case may require; and
 
-- **(b)** the terms and conditions of the employment of each transferred employee with the incorporated society or the New Zealand Law Society, as the case may require—
+- **(b)** the terms and conditions of the employment of each transferred employee with the incorporated society or the New Zealand Law Society, as the case may require,—
 
   - **(i)** are, as from the close of the period of 6 months beginning with the date of the commencement of section 373 (and thereafter until varied), to be identical with the terms and conditions of his or her employment with the District Law Society immediately before the close of that period and to be capable of variation in the same manner; and
 

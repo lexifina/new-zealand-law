@@ -10,10 +10,10 @@
 
   - **(b)** in any other case where he or she is a director of the company or is both a director and shareholder of the company, at least 1 other lawyer or 1 other conveyancing practitioner, as the case may require, who is actively involved in the provision of regulated services by the company is a director of the company.
 
-- **(2)** A company is not prevented from being an incorporated firm merely because of the application of any of the provisions of section 126(1)(b) to (d), (2), or (3) of the Companies Act 1993 to—
+- **(2)** A company is not prevented from being an incorporated firm merely because of the application of any of the provisions of section 126(1)﻿(b) to (d), (2), or (3) of the Companies Act 1993 to—
 
   - **(a)** a person who, in the case of an incorporated law firm, is not a lawyer who is actively involved in the provision by the incorporated law firm of regulated services; or
 
   - **(b)** a person who, in the case of an incorporated conveyancing firm, is not a conveyancing practitioner who is actively involved in the provision by that incorporated conveyancing firm of regulated services.
 
-- **(3)** Subsection (1)(b) is subject to section 16.
+- **(3)** Subsection (1)﻿(b) is subject to section 16.

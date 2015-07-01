@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **banker** means the manager or other person for the time being in charge of the office of a bank in which any account is kept
 
-**barrister** means a person enrolled as a barrister and solicitor of the High Court under or by virtue of this Act and practising as a barrister, whether or not he or she also practises as a solicitor; and, in relation to any country outside New Zealand, includes, for the purposes of sections 49(3)(a) and 53, any person authorised to exercise in that country functions similar to those exercised by barristers in New Zealand
+**barrister** means a person enrolled as a barrister and solicitor of the High Court under or by virtue of this Act and practising as a barrister, whether or not he or she also practises as a solicitor; and, in relation to any country outside New Zealand, includes, for the purposes of sections 49(3)﻿(a) and 53, any person authorised to exercise in that country functions similar to those exercised by barristers in New Zealand
 
 **chief executive**, in relation to a Crown organisation,—
 
@@ -80,7 +80,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** in relation to conveyancers, the course of study for any examination that is a qualification for registration as a conveyancer; and
 
-- **(b)** includes, in relation to any course of study to which paragraph (a)(i) or paragraph (a)(ii) applies, the structure of the course, the prescriptions for each subject, any prerequisites to the course or to any of the subjects of study in the course, and the examinations for the subjects
+- **(b)** includes, in relation to any course of study to which paragraph (a)﻿(i) or paragraph (a)﻿(ii) applies, the structure of the course, the prescriptions for each subject, any prerequisites to the course or to any of the subjects of study in the course, and the examinations for the subjects
 
 **Crown entity** has the meaning given to it by section 7(1) of the Crown Entities Act 2004
 
@@ -300,7 +300,7 @@ whether of New Zealand or any other country
 
 - **(c)** any material by means of which information is supplied to, or derived from, any such apparatus or equipment
 
-**registered conveyancer** means a person who is registered as a conveyancer under rules made under section 81(2)(a)
+**registered conveyancer** means a person who is registered as a conveyancer under rules made under section 81(2)﻿(a)
 
 **Registrar** means a Registrar of the High Court; and includes a Deputy Registrar
 
@@ -354,7 +354,7 @@ whether of New Zealand or any other country
 
   - **(i)** employs the practitioner to provide regulated services to the public; or
 
-  - **(ii)** is a director or shareholder of an incorporated law firm or incorporated conveyancing firm in which the practitioner practices
+  - **(ii)** is a director or shareholder of an incorporated law firm or incorporated conveyancing firm in which the practitioner practises
 
 **relative**, in relation to a conveyancing practitioner or lawyer, means, for the purposes of the definitions in this section of incorporated conveyancing firm and incorporated law firm, any of the following:
 
@@ -390,7 +390,7 @@ whether of New Zealand or any other country
 
 **shareholder**, in relation to an incorporated firm, means a shareholder as defined in section 96 of the Companies Act 1993
 
-**solicitor** means a person enrolled as a barrister and solicitor of the High Court under, or by virtue of, this Act and practising as a solicitor, whether or not he or she also practises as a barrister; and, in relation to any country outside New Zealand, includes, for the purposes of sections 49(3)(a) and 53, any person authorised to exercise in that country functions similar to those exercised by solicitors in New Zealand
+**solicitor** means a person enrolled as a barrister and solicitor of the High Court under, or by virtue of, this Act and practising as a solicitor, whether or not he or she also practises as a barrister; and, in relation to any country outside New Zealand, includes, for the purposes of sections 49(3)﻿(a) and 53, any person authorised to exercise in that country functions similar to those exercised by solicitors in New Zealand
 
 **Special Fund** means the fund continued in existence by section 289 and now known as the Lawyers and Conveyancers Special Fund
 
@@ -449,11 +449,11 @@ whether of New Zealand or any other country
 ## History
 
 - Section 6 *community law centre*: substituted, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
-- Section 6 *employee*: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 6 *employee*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 6 *employer organisation*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 6 *health professional organisation*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
-- Section 6 *incorporated conveyancing firm* paragraph (d)(i): amended, on 20 November 2012, by section 8(1) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
-- Section 6 *incorporated law firm* paragraph (d)(i): amended, on 20 November 2012, by section 8(2) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 6 *incorporated conveyancing firm* paragraph (d)﻿(i): amended, on 20 November 2012, by section 8(1) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 6 *incorporated law firm* paragraph (d)﻿(i): amended, on 20 November 2012, by section 8(2) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 6 *qualifying trust*: inserted, on 20 November 2012, by section 8(3) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 6 *relative* paragraph (e): amended, on 20 November 2012, by section 8(4) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 6 *union*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).

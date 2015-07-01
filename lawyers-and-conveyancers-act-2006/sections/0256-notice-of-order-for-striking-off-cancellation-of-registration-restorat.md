@@ -4,13 +4,13 @@
 
   - **(a)** the Disciplinary Tribunal makes—
 
-    - **(i)** an order under section 242(1)(c) striking the name of a lawyer or former lawyer from the roll; or
+    - **(i)** an order under section 242(1)﻿(c) striking the name of a lawyer or former lawyer from the roll; or
 
-    - **(ii)** an order under section 242(1)(d) cancelling the registration of a person as a conveyancer; or
+    - **(ii)** an order under section 242(1)﻿(d) cancelling the registration of a person as a conveyancer; or
 
-    - **(iii)** an order under section 242(1)(e) or (f) suspending a practitioner or former practitioner from practice; or
+    - **(iii)** an order under section 242(1)﻿(e) or (f) suspending a practitioner or former practitioner from practice; or
 
-    - **(iv)** an order under section 242(1)(h)(ii) or (iii) in respect of an employee or former employee of a practitioner or an incorporated firm; and
+    - **(iv)** an order under section 242(1)﻿(h)﻿(ii) or (iii) in respect of an employee or former employee of a practitioner or an incorporated firm; and
 
   - **(b)** no appeal to the High Court is commenced against the order within the time allowed for appeal,—
 
@@ -28,7 +28,7 @@
 
     - **(iv)** in a practitioner or former practitioner being suspended from practice; or
 
-    - **(v)** in an employee or former employee of a practitioner or an incorporated firm being made subject to an order of the kind described in section 242(1)(h)(ii) or (iii); and
+    - **(v)** in an employee or former employee of a practitioner or an incorporated firm being made subject to an order of the kind described in section 242(1)﻿(h)﻿(ii) or (iii); and
 
   - **(b)** no appeal to the Court of Appeal is commenced against the determination of the High Court within the time allowed,—
 
@@ -44,7 +44,7 @@
 
   - **(d)** in a practitioner or former practitioner being suspended from practice; or
 
-  - **(e)** in an employee or former employee of a practitioner or an incorporated firm being made subject to an order of the kind described in section 242(1)(h)(ii) or (iii),—
+  - **(e)** in an employee or former employee of a practitioner or an incorporated firm being made subject to an order of the kind described in section 242(1)﻿(h)﻿(ii) or (iii),—
 
   the chairperson of the Disciplinary Tribunal must forthwith cause a notice stating the date and effect of the determination to be published in the *Gazette*.
 
@@ -56,10 +56,10 @@
 
 ## History
 
-- Section 256(1)(a)(i): amended, on 20 November 2012, by section 21(1) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
-- Section 256(1)(a)(iii): amended, on 20 November 2012, by section 21(2) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
-- Section 256(2)(a)(i): amended, on 20 November 2012, by section 21(3) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
-- Section 256(2)(a)(iii): amended, on 20 November 2012, by section 21(4) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
-- Section 256(2)(a)(iv): amended, on 20 November 2012, by section 21(4) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
-- Section 256(3)(a): amended, on 20 November 2012, by section 21(5) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
-- Section 256(3)(d): amended, on 20 November 2012, by section 21(6) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(1)﻿(a)﻿(i): amended, on 20 November 2012, by section 21(1) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(1)﻿(a)﻿(iii): amended, on 20 November 2012, by section 21(2) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(2)﻿(a)﻿(i): amended, on 20 November 2012, by section 21(3) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(2)﻿(a)﻿(iii): amended, on 20 November 2012, by section 21(4) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(2)﻿(a)﻿(iv): amended, on 20 November 2012, by section 21(4) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(3)﻿(a): amended, on 20 November 2012, by section 21(5) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 256(3)﻿(d): amended, on 20 November 2012, by section 21(6) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).

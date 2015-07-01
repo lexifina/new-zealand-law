@@ -24,7 +24,7 @@
 
   - **(a)** sections 119A and 119B (as so substituted):
 
-  - **(b)** any regulations made under section 119(1)(c) and (e) to (g) (as so substituted).
+  - **(b)** any regulations made under section 119(1)﻿(c) and (e) to (g) (as so substituted).
 
 - **(6)** Subsections (3), (4), and (5) apply to the person whether or not after 2 December 2012 and under subsection (2) he or she uses, in relation to himself or herself, the words Queen's Counsel and the abbreviation QC.
 

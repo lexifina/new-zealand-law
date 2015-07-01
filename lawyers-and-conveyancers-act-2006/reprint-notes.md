@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Reporting Amendment Act 2014 (2014 No 64): section 17
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
 
 Companies Amendment Act 2013 (2013 No 111): section 14
@@ -39,7 +41,7 @@ New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74):
 
 Immigration Act 2009 (2009 No 51): section 406(1)
 
-Policing Act 2008 (2008 No 72): sections 116(a)(ii), (iii), 130(1)
+Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), (iii), 130(1)
 
 Real Estate Agents Act 2008 (2008 No 66): section 173
 

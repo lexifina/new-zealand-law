@@ -52,4 +52,4 @@
 
   - **(b)** the grounds on which it may be determined that a person does not have the qualifications or experience required for registration as a conveyancer; or
 
-  - **(c)** the criteria that may be prescribed by rules made under section 82(2)(a).
+  - **(c)** the criteria that may be prescribed by rules made under section 82(2)﻿(a).

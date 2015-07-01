@@ -14,9 +14,9 @@
 
   - **(a)** sections 118B, 119A, and 119B (as so substituted):
 
-  - **(b)** any regulations made under section 119(1)(c) and (e) to (g) (as so substituted).
+  - **(b)** any regulations made under section 119(1)﻿(c) and (e) to (g) (as so substituted).
 
-- **(5)** Despite subsection (4)(a), section 118B (as so substituted) does not apply, but section 118D(4) (as so substituted) does apply, to the person if after his or her appointment as a Queen's Counsel and before or on 1 April 2010 and under section 118(2)(b) of this Act (as repealed by section 6 of the Lawyers and Conveyancers Amendment Act 2012) or not inconsistently with an enactment in or under an earlier Act that corresponds to this Act he or she—
+- **(5)** Despite subsection (4)﻿(a), section 118B (as so substituted) does not apply, but section 118D(4) (as so substituted) does apply, to the person if after his or her appointment as a Queen's Counsel and before or on 1 April 2010 and under section 118(2)﻿(b) of this Act (as repealed by section 6 of the Lawyers and Conveyancers Amendment Act 2012) or not inconsistently with an enactment in or under an earlier Act that corresponds to this Act he or she—
 
   - **(a)** practised, or in the course of his or her practice provided regulated services, as a barrister and solicitor, or in partnership with any other lawyer; or
 

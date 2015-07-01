@@ -1,6 +1,6 @@
 # Section 26: Drafting court documents
 
-- **(1)** A person commits an offence who, for gain or reward (whether direct or indirect) and not being an authorised person within the meaning of subsection (2) drafts, settles, or revises for or on behalf of any person who is a party to proceedings before any court or tribunal or who proposes to intervene in, or become a party to, any such proceedings any document that is to be filed in those proceedings.
+- **(1)** A person commits an offence who, for gain or reward (whether direct or indirect) and not being an authorised person within the meaning of subsection (2), drafts, settles, or revises for or on behalf of any person who is a party to proceedings before any court or tribunal or who proposes to intervene in, or become a party to, any such proceedings any document that is to be filed in those proceedings.
 
 - **(2)** In this section,—
 

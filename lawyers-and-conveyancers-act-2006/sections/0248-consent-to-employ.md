@@ -8,7 +8,7 @@
 
   - **(c)** has had his or her registration as a conveyancing practitioner cancelled by an order made under this Act; or
 
-  - **(d)** is disqualified, by an order made under section 242(1)(h), from employment in connection with a practitioner's or incorporated firm's practice.
+  - **(d)** is disqualified, by an order made under section 242(1)﻿(h), from employment in connection with a practitioner's or incorporated firm's practice.
 
 - **(2)** The applicant must,—
 

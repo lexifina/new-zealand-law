@@ -8,10 +8,10 @@
 
   - **(c)** may require conveyancing practitioners, or any class of conveyancing practitioners, to undertake ongoing education relating to the law or the practice of conveyancing.
 
-- **(2)** Practice rules made pursuant to subsection (1)(c) may, without limitation,—
+- **(2)** Practice rules made pursuant to subsection (1)﻿(c) may, without limitation,—
 
   - **(a)** provide for the times or frequencies at which the education must be undertaken and the topics to be addressed:
 
   - **(b)** require that particular education be undertaken, or (in addition or as an alternative) require that the education comply with specified requirements:
 
-  - **(c)** exempt, or provide for the exemption of, any conveyancing practitioner or class of conveyancing practitioner from all or any rules made under section 94 pursuant to subsection (1)(c) of this section.
+  - **(c)** exempt, or provide for the exemption of, any conveyancing practitioner or class of conveyancing practitioner from all or any rules made under section 94 pursuant to subsection (1)﻿(c) of this section.
