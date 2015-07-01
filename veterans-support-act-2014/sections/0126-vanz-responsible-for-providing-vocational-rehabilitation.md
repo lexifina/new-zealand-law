@@ -12,4 +12,4 @@
 
     - **(iii)** on parental leave.
 
-- **(2)** Despite subsection (1)⁠(b)⁠(i), VANZ is responsible for providing vocational rehabilitation to a person who was entitled to weekly compensation and who would, but for section 104, continue to be entitled to weekly income compensation or weekly compensation.
+- **(2)** Despite subsection (1)﻿(b)﻿(i), VANZ is responsible for providing vocational rehabilitation to a person who was entitled to weekly compensation and who would, but for section 104, continue to be entitled to weekly income compensation or weekly compensation.

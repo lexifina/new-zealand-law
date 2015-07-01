@@ -12,7 +12,7 @@
 
   - **(b)** the period for which payments that the veteran is entitled to receive on ceasing employment and on which earner levy is payable constitute earnings under subclause (4).
 
-- **(3)** For the purposes of subclause (2)⁠(a)⁠(ii), the period is,—
+- **(3)** For the purposes of subclause (2)﻿(a)﻿(ii), the period is,—
 
   - **(a)** unless paragraph (b) applies, 3 months if the veteran had entered into an employment agreement, or had arranged to enter into an employment agreement, before the incapacity commenced; or
 
@@ -22,7 +22,7 @@
 
     - **(ii)** the employer confirms that the veteran could reasonably have expected to be re-employed in the season after the veteran’s incapacity commenced.
 
-- **(4)** A veteran, who is deemed by subclause (2)⁠(b) to continue to be in employment, is also deemed to be deriving earnings at the same rate as he or she derived earnings while in employment immediately before he or she ceased to be an employee, a self-employed person, or a shareholder-employee, as the case may be.
+- **(4)** A veteran, who is deemed by subclause (2)﻿(b) to continue to be in employment, is also deemed to be deriving earnings at the same rate as he or she derived earnings while in employment immediately before he or she ceased to be an employee, a self-employed person, or a shareholder-employee, as the case may be.
 
 - **(5)** For the purposes of calculating the veteran’s weekly earnings, the date his or her incapacity commenced is deemed to be the last date on which the veteran was in employment.
 

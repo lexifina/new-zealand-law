@@ -2,7 +2,7 @@
 
 - **(1)** An appeal made to the appeal board is a *de novo* appeal, and the appeal board is not bound by any findings of fact made by the decision maker whose decision is the subject of the appeal.
 
-- **(2)** Appeals must, in accordance with section 10(b)⁠(iv), be heard and determined without regard to legal or procedural technicalities.
+- **(2)** Appeals must, in accordance with section 10(b)﻿(iv), be heard and determined without regard to legal or procedural technicalities.
 
 - **(3)** The appeal board may, for the purposes of hearing an appeal,—
 

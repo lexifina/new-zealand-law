@@ -20,7 +20,7 @@
 
     - **(ii)** undergoing, at VANZ's expense, assessment of present and likely capabilities for the purposes of rehabilitation.
 
-- **(3)** If VANZ requires the veteran or other claimant to do so, he or she must provide the information referred to in subsection (2)⁠(a) in a form supplied or specified by VANZ.
+- **(3)** If VANZ requires the veteran or other claimant to do so, he or she must provide the information referred to in subsection (2)﻿(a) in a form supplied or specified by VANZ.
 
 - **(4)** If a veteran or other claimant fails to comply with a requirement under subsection (1) or (2), VANZ may cease payment of an entitlement to which the requirement relates.
 

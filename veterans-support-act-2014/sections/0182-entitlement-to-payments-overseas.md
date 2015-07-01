@@ -18,7 +18,7 @@
 
     - **(ii)** returns to New Zealand.
 
-- **(2)** For the purposes only of subsection (1)⁠(b)⁠(ii), a person does not return to New Zealand if—
+- **(2)** For the purposes only of subsection (1)﻿(b)﻿(ii), a person does not return to New Zealand if—
 
   - **(a)** he or she—
 
@@ -32,6 +32,6 @@
 
     - **(ii)** begin to receive New Zealand superannuation under the New Zealand Superannuation and Retirement Income Act 2001.
 
-- **(3)** Except to the extent provided by subsection (1)⁠(a)⁠(i) and (b)⁠(i), a person does not cease to be entitled to be paid a veteran's pension under that subsection by reason only of changing his or her intentions after leaving New Zealand.
+- **(3)** Except to the extent provided by subsection (1)﻿(a)﻿(i) and (b)﻿(i), a person does not cease to be entitled to be paid a veteran's pension under that subsection by reason only of changing his or her intentions after leaving New Zealand.
 
 - **(4)** Subsection (3) is for the avoidance of doubt.

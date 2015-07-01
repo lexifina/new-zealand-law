@@ -18,7 +18,7 @@
 
   - **(a)** any other payment under this Act for the purposes of this section:
 
-  - **(b)** the prescribed amount for the purposes of subsection (1)⁠(b):
+  - **(b)** the prescribed amount for the purposes of subsection (1)﻿(b):
 
   - **(c)** any limits on the extent to which VANZ provides or meets the cost of providing financial advice:
 

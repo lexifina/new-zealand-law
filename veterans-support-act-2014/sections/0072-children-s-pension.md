@@ -20,7 +20,7 @@
 
       - **(B)** a permanent disablement pension granted under subpart 3 in relation to whole-person impairment of 52% or more; or
 
-    - **(iii)** VANZ considers that, had the veteran not died, the veteran would have been eligible to receive a pension or other payment specified in paragraph (b)⁠(ii)⁠(A) or (B) (to the extent of impairment specified) had he or she applied for it immediately before his or her death.
+    - **(iii)** VANZ considers that, had the veteran not died, the veteran would have been eligible to receive a pension or other payment specified in paragraph (b)﻿(ii)﻿(A) or (B) (to the extent of impairment specified) had he or she applied for it immediately before his or her death.
 
 - **(3)** If the child suffers from any mental or physical infirmity, VANZ may, in its discretion, extend the entitlement beyond the date on which the child turns 18 years of age for as long as the child continues to suffer from the mental or physical infirmity.
 

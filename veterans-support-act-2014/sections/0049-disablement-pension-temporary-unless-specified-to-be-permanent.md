@@ -25,6 +25,6 @@
 
   - **(b)** the potential for the disablement to return or recur.
 
-- **(6)** If VANZ makes a determination under subsection (4)⁠(b), it must notify the veteran of a further date by which the veteran's disablement is to be reassessed.
+- **(6)** If VANZ makes a determination under subsection (4)﻿(b), it must notify the veteran of a further date by which the veteran's disablement is to be reassessed.
 
 - **(7)** For the purposes of the reassessment under subsection (6), subsection (4) applies with all necessary modifications as if the reference to the date in subsection (3) were a reference to the date specified under subsection (6).

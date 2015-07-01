@@ -110,7 +110,7 @@ In this Act, unless the context otherwise requires,—
 
 **review decision** means a decision made by a review officer, a review panel, or the general manager under subpart 2 of Part 7
 
-**review officer** means a member or a contractor of the Defence Force appointed by the general manager (or by the Chief of Defence Force if section 219(2)⁠(b) applies) to conduct reviews under subpart 2 of Part 7
+**review officer** means a member or a contractor of the Defence Force appointed by the general manager (or by the Chief of Defence Force if section 219(2)﻿(b) applies) to conduct reviews under subpart 2 of Part 7
 
 **review panel** means a Veterans' Service Review Panel established under section 223
 

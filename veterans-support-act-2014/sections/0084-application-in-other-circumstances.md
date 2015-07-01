@@ -2,7 +2,7 @@
 
 - **(1)** Subsection (2) applies to a claim that—
 
-  - **(a)** is made by or in relation to a veteran referred to in section 83(a)⁠(i); and
+  - **(a)** is made by or in relation to a veteran referred to in section 83(a)﻿(i); and
 
   - **(b)** relates to injury, illness, or death that is attributable in part to circumstances before 1 April 1974 and in part to circumstances on or after 1 April 1974.
 

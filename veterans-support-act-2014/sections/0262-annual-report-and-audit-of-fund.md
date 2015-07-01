@@ -4,7 +4,7 @@
 
   - **(a)** annual financial statements prepared in accordance with generally accepted accounting practice (within the meaning of section 2(1) of the Public Finance Act 1989); and
 
-  - **(b)** a report on the fund's implementation of the systems and procedures referred to in section 261(4)⁠(b).
+  - **(b)** a report on the fund's implementation of the systems and procedures referred to in section 261(4)﻿(b).
 
 - **(2)** The fund's annual report must include a statement of responsibility in respect of the fund's financial statements and the report on the fund's implementation of the systems and procedures.
 

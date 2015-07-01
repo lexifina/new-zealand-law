@@ -14,6 +14,6 @@
 
 - **(3)** A child who, immediately before the deceased veteran's death, was entitled to payments for child care because of the death of another deceased veteran has no entitlement for the subsequent death.
 
-- **(4)** However, VANZ must start counting the 5-year period referred to in subclause (2)⁠(a) at the date of the subsequent death.
+- **(4)** However, VANZ must start counting the 5-year period referred to in subclause (2)﻿(a) at the date of the subsequent death.
 
 - **(5)** This clause applies despite anything in this schedule.

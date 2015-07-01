@@ -18,6 +18,6 @@
 
   - **(c)** the vocational rehabilitation would be appropriate in the circumstances.
 
-- **(4)** Despite subsections (1)⁠(b) and (3)⁠(b), VANZ must not take into account as a factor against providing vocational rehabilitation that the veteran is, or may become, a person to whom section 65 or 104 (relationship between weekly compensation and New Zealand superannuation) applies.
+- **(4)** Despite subsections (1)﻿(b) and (3)﻿(b), VANZ must not take into account as a factor against providing vocational rehabilitation that the veteran is, or may become, a person to whom section 65 or 104 (relationship between weekly compensation and New Zealand superannuation) applies.
 
 - **(5)** This section is subject to any regulations made under section 267.

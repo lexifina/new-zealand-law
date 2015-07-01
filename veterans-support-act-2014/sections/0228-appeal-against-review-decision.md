@@ -18,4 +18,4 @@
 
   - **(c)** any application, written submissions, statements, reports, and other documents held by VANZ that relate to the review decision.
 
-- **(7)** VANZ must, at the time that it provides the documents specified in subsection (6)⁠(c) to the appeal board, provide a copy of the documents to the other party.
+- **(7)** VANZ must, at the time that it provides the documents specified in subsection (6)﻿(c) to the appeal board, provide a copy of the documents to the other party.
