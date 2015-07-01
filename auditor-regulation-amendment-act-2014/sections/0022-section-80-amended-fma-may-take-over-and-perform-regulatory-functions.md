@@ -7,5 +7,3 @@ Replace section 80(a) with:
   - **(i)** a class of its members; or
 
   - **(ii)** a class of audit firms that the accredited body has authorised the registration of under section 25; and
-
-.

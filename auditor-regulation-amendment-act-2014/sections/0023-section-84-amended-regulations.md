@@ -20,8 +20,6 @@
 
     - **(v)** professional indemnity insurance:
 
-  .
-
 - **(2)** After section 84(1), insert:
 
   - **(1A)** Any regulations made under subsection (1)﻿(ca) relating to professional indemnity insurance may, without limitation,—

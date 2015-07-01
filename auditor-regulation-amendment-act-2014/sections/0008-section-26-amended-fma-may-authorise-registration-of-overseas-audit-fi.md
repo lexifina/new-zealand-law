@@ -13,5 +13,3 @@ Replace section 26(1)﻿(a) with:
   - **(iii)** the firm is required, under the law or the regulatory requirements of the country, State, or territory in which it is incorporated, to comply with requirements for maintaining the firm's independence as an auditor, and that those requirements are equivalent to, or as satisfactory as, the requirements that apply to New Zealand auditors; and
 
   - **(iv)** the firm satisfies the requirements prescribed for the purposes of this subparagraph; and
-
-.

@@ -8,15 +8,11 @@
 
   - **(a)** no longer has at least 1 partner or director who is a licensed auditor; or
 
-  .
-
 - **(4)** After section 29(1)﻿(c), insert:
 
   - **(ca)** no longer satisfies the requirements prescribed for the purposes of section 25(1)﻿(b)﻿(iii) or 26(1)﻿(ab)﻿(iv); or
 
   - **(cb)** no longer satisfies the requirements of section 26(1)﻿(ab)﻿(ii) or (iii) (in the case of an overseas company); or
-
-  .
 
 - **(5)** Replace section 29(2) with:
 

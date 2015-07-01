@@ -8,8 +8,6 @@
 
   - **(b)** an overseas limited partnership within the meaning of the Limited Partnerships Act 2008
 
-  .
-
 - **(4)** In section 6(1), replace the definition of **overseas audit firm** with:
 
   **overseas audit firm** means an audit firm that is—
@@ -18,12 +16,8 @@
 
   - **(b)** an overseas company
 
-  .
-
 - **(5)** In section 6(1), insert in their appropriate alphabetical order:
 
   **company** has the same meaning as in section 2(1) of the Companies Act 1993
 
   **overseas company** means a body corporate that is incorporated outside New Zealand
-
-  .
