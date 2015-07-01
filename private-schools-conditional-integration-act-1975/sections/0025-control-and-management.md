@@ -15,6 +15,6 @@
 ## History
 
 - Section 25(1): repealed, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
-- Section 25(2): repealed, on 18 May 1989, by section 23(3)(a) of the School Trustees Act 1989 (1989 No 3).
+- Section 25(2): repealed, on 18 May 1989, by section 23(3)﻿(a) of the School Trustees Act 1989 (1989 No 3).
 - Section 25(3): repealed, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
 - Section 25(6): amended, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).

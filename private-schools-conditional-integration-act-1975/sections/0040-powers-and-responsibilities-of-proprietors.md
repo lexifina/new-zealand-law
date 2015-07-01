@@ -31,8 +31,8 @@
 ## History
 
 - Section 40(1): amended, on 29 July 1977, by section 8 of the Private Schools Conditional Integration Amendment Act 1977 (1977 No 10).
-- Section 40(2)(a): amended, on 19 December 1998, by section 13(1) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
-- Section 40(2)(c): amended, on 1 October 1989, pursuant to section 144(2) of the Education Act 1989 (1989 No 80).
-- Section 40(2)(d): amended, on 1 October 1989, pursuant to section 144(2) of the Education Act 1989 (1989 No 80).
-- Section 40(2)(e): amended, on 19 December 1998, by section 13(2) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
-- Section 40(2)(g): replaced, on 19 December 1998, by section 13(3) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
+- Section 40(2)﻿(a): amended, on 19 December 1998, by section 13(1) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
+- Section 40(2)﻿(c): amended, on 1 October 1989, pursuant to section 144(2) of the Education Act 1989 (1989 No 80).
+- Section 40(2)﻿(d): amended, on 1 October 1989, pursuant to section 144(2) of the Education Act 1989 (1989 No 80).
+- Section 40(2)﻿(e): amended, on 19 December 1998, by section 13(2) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
+- Section 40(2)﻿(g): replaced, on 19 December 1998, by section 13(3) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).

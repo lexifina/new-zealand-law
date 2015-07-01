@@ -1,6 +1,6 @@
 # Section 8: Effective date of integration agreement
 
-- **(1)** Every integration agreement shall specify a date on which the integration of the school shall take place (in this Act referred to as the *effective date*).
+- **(1)** Every integration agreement shall specify a date on which the integration of the school shall take place (in this Act referred to as the **effective date**).
 
 - **(1A)** An integrated school's controlling authority shall take office on the effective date.
 

@@ -93,7 +93,7 @@
 
 ### Part 8: Training, appointment, and employment of teachers
 
-> Heading: replaced, on 1 October 1989, pursuant to section 162(1)(b) of the Education Act 1989 (1989 No 80).
+> Heading: replaced, on 1 October 1989, pursuant to section 162(1)﻿(b) of the Education Act 1989 (1989 No 80).
 
 
 *Colleges of education*

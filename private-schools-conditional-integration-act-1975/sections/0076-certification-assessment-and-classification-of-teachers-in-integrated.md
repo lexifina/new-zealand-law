@@ -13,4 +13,4 @@
 - Section 76(1): amended, on 1 October 1989, pursuant to section 144(2) of the Education Act 1989 (1989 No 80).
 - Section 76(4): amended, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
 - Section 76(4): amended, on 1 October 1989, pursuant to section 144(2) of the Education Act 1989 (1989 No 80).
-- Section 76(4): amended, on 1 October 1989, pursuant to section 162(1)(b) of the Education Act 1989 (1989 No 80).
+- Section 76(4): amended, on 1 October 1989, pursuant to section 162(1)﻿(b) of the Education Act 1989 (1989 No 80).

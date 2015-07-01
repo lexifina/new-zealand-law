@@ -25,4 +25,4 @@
 
 ## History
 
-- Section 65(1)(d): replaced, on 15 August 1986, by section 3 of the Private Schools Conditional Integration Amendment Act 1986 (1986 No 11).
+- Section 65(1)﻿(d): replaced, on 15 August 1986, by section 3 of the Private Schools Conditional Integration Amendment Act 1986 (1986 No 11).

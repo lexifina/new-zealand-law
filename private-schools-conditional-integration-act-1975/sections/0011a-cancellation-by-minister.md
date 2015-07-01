@@ -1,6 +1,6 @@
 # Section 11A: Cancellation by Minister
 
-The Minister may cancel an integration agreement under section 11(1)(a) if—
+The Minister may cancel an integration agreement under section 11(1)﻿(a) if—
 
 - **(a)** it appears to the Minister on reasonable grounds that the proprietors or controlling authority of the integrated school are not sufficiently carrying out the functions and obligations accepted by them or it under this Act or under the integration agreement; and
 

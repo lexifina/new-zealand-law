@@ -42,4 +42,4 @@
 - Section 2(1) *integration agreement*: replaced, on 19 December 1998, by section 2(1) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
 - Section 2(1) *proprietor* or *proprietors*: replaced, on 19 December 1998, by section 2(2) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
 - Section 2(2): replaced, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
-- Section 2(3)(b): amended, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
+- Section 2(3)﻿(b): amended, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).

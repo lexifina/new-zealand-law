@@ -13,4 +13,4 @@
 - Section 72(3): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
 - Section 72(3): amended, on 1 August 1987, pursuant to section 359(a) of the Labour Relations Act 1987 (1987 No 77).
 - Section 72(3): amended, on 1 August 1987, pursuant to section 359(f) of the Labour Relations Act 1987 (1987 No 77).
-- Section 72(4): repealed, on 19 December 1998, by section 18(2)(a) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
+- Section 72(4): repealed, on 19 December 1998, by section 18(2)﻿(a) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).

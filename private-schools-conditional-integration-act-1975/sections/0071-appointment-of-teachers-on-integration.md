@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 71(1)(c): amended, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
+- Section 71(1)﻿(c): amended, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
 - Section 71(3): amended, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
-- Section 71(7): repealed, on 19 December 1998, by section 18(2)(a) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
+- Section 71(7): repealed, on 19 December 1998, by section 18(2)﻿(a) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).

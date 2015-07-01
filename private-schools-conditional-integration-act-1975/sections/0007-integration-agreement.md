@@ -2,7 +2,7 @@
 
 - **(1)** The Minister has the sole right to approve the establishment of a private school as an integrated school.
 
-- **(2)** The Minister must signify his or her approval by entering into a deed of agreement (an *integration agreement*) with the proprietors.
+- **(2)** The Minister must signify his or her approval by entering into a deed of agreement (an **integration agreement**) with the proprietors.
 
 - **(3)** No proprietors shall be competent to execute an integration agreement unless the proprietors are constituted as a body corporate empowered to own land under an enactment of the Parliament of New Zealand.
   Any such proprietors shall have all such powers as are necessary to enable them to enter into an integration agreement.
@@ -48,7 +48,7 @@
 - Section 7(1): replaced, on 19 December 1998, by section 4(1) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
 - Section 7(2): replaced, on 19 December 1998, by section 4(1) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
 - Section 7(3): amended, on 1 January 1987, pursuant to section 29(2) of the Constitution Act 1986 (1986 No 114).
-- Section 7(6)(b): amended, on 19 December 1998, by section 4(2) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
-- Section 7(6)(d): repealed, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
-- Section 7(6)(e): repealed, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
+- Section 7(6)﻿(b): amended, on 19 December 1998, by section 4(2) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
+- Section 7(6)﻿(d): repealed, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
+- Section 7(6)﻿(e): repealed, on 1 October 1989, by section 141 of the Education Act 1989 (1989 No 80).
 - Section 7(10): inserted, on 29 July 1977, by section 4(3) of the Private Schools Conditional Integration Amendment Act 1977 (1977 No 10).

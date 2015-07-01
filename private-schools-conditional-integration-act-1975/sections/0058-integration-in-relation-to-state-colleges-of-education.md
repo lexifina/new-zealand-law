@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 58 heading: amended, on 1 October 1989, pursuant to section 162(1)(b) of the Education Act 1989 (1989 No 80).
-- Section 58(1): amended, on 1 October 1989, pursuant to section 162(1)(b) of the Education Act 1989 (1989 No 80).
-- Section 58(2): amended, on 1 October 1989, pursuant to section 162(1)(b) of the Education Act 1989 (1989 No 80).
+- Section 58 heading: amended, on 1 October 1989, pursuant to section 162(1)﻿(b) of the Education Act 1989 (1989 No 80).
+- Section 58(1): amended, on 1 October 1989, pursuant to section 162(1)﻿(b) of the Education Act 1989 (1989 No 80).
+- Section 58(2): amended, on 1 October 1989, pursuant to section 162(1)﻿(b) of the Education Act 1989 (1989 No 80).

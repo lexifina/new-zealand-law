@@ -15,5 +15,5 @@
 
 ## History
 
-- Section 44(1)(a): amended, on 19 December 1998, by section 15(1) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
-- Section 44(1)(c): replaced, on 19 December 1998, by section 15(2) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
+- Section 44(1)﻿(a): amended, on 19 December 1998, by section 15(1) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
+- Section 44(1)﻿(c): replaced, on 19 December 1998, by section 15(2) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).

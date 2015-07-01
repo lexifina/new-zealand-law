@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 33(1): amended, on 1 January 1990, by section 15(7)(a) of the Education Amendment Act 1989 (1989 No 156).
-- Section 33(2): amended, on 1 January 1990, by section 15(7)(b) of the Education Amendment Act 1989 (1989 No 156).
+- Section 33(1): amended, on 1 January 1990, by section 15(7)﻿(a) of the Education Amendment Act 1989 (1989 No 156).
+- Section 33(2): amended, on 1 January 1990, by section 15(7)﻿(b) of the Education Amendment Act 1989 (1989 No 156).
