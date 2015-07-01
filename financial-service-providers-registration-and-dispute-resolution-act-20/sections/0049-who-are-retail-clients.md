@@ -28,7 +28,7 @@
 
   - **(h)** if the financial service is a financial adviser service or a broking service, a person who is a wholesale client in respect of that service under the Financial Advisers Act 2008.
 
-- **(3)** If subsection (2) applies to a person (*A*), it applies equally to any controlling owner, director, employee, agent, or other person acting in the course of, and for the purposes of, A's business to the same extent as it applies to A.
+- **(3)** If subsection (2) applies to a person (**A**), it applies equally to any controlling owner, director, employee, agent, or other person acting in the course of, and for the purposes of, A's business to the same extent as it applies to A.
 
 - **(4)** In this section,—
 

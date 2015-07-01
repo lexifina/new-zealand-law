@@ -14,8 +14,6 @@ In this Act, unless the context otherwise requires,—
 
 **business** includes any profession, trade, or undertaking, whether or not carried on with the intention of making a pecuniary profit
 
-**chartered accountant** has the same meaning as in section 2 of the Institute of Chartered Accountants of New Zealand Act 1996
-
 **chief executive** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **company** means a company, or an overseas company, within the meaning of section 2(1) of the Companies Act 1993
@@ -124,6 +122,8 @@ In this Act, unless the context otherwise requires,—
 
 **prescribed** means prescribed by this Act or by any regulations made under this Act
 
+**qualified statutory accountant** has the same meaning as in section 5(1) of the Financial Reporting Act 2013
+
 **real estate agent** means a person who is a licensee under the Real Estate Agents Act 2008
 
 **register** means the register of financial service providers established and maintained under section 24
@@ -145,7 +145,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *affiliated entity*: repealed, on 1 July 2014, by section 6(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *broker*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *broking service*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 4 *chartered accountant*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *chartered accountant*: repealed, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 4 *contract of insurance*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *conveyancing practitioner*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *credit contract* paragraph (b)﻿(ii): repealed, on 1 July 2014, by section 6(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
@@ -162,6 +162,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *licensed service*: replaced, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *licensing enactment*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 *person*: amended, on 1 July 2010, by section 7(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 *qualified statutory accountant*: inserted, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 4 *reserve scheme*: repealed, on 1 July 2014, by section 6(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *responsible financial service provider*: repealed, on 1 July 2014, by section 6(4) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 *retail client*: inserted, on 1 July 2010, by section 7(3) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

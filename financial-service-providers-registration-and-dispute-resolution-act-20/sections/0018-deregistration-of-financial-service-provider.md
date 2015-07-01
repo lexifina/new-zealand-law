@@ -19,7 +19,7 @@
 - **(2)** The Registrar must deregister a financial service provider if the provider so requests in writing, with effect from any future date requested.
   The Registrar must notify any relevant licensing authority of this deregistration.
 
-- **(3)** For the purposes of this section and sections 19 and 20, *notice period* means 20 working days from the date of the Registrar’s notification under section 19.
+- **(3)** For the purposes of this section and sections 19 and 20, **notice period** means 20 working days from the date of the Registrar’s notification under section 19.
 
 ## History
 

@@ -1,6 +1,6 @@
 # Section 79B: Compensation for contravention of wholesale certification requirement
 
-- **(1)** If the court orders a person to pay a pecuniary penalty under section 79A in respect of the contravention of a wholesale certification requirement, the court may, in addition, order a person to pay compensation to any person who has suffered, or is likely to suffer, loss or damage as a result of the contravention (the *aggrieved person*).
+- **(1)** If the court orders a person to pay a pecuniary penalty under section 79A in respect of the contravention of a wholesale certification requirement, the court may, in addition, order a person to pay compensation to any person who has suffered, or is likely to suffer, loss or damage as a result of the contravention (the **aggrieved person**).
 
 - **(2)** An application for orders under this section may be made by the FMA or any aggrieved person.
 
