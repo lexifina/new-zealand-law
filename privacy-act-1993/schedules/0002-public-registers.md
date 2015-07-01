@@ -24,11 +24,12 @@
 | Electoral Referendum Act 2010 |  | Sections 50 and 65 |
 | Electricity Act 1992 |  | Section 124 |
 | Financial Markets Conduct Act 2013 |  | Section 215 and clauses 1 and 4 of Schedule 2 |
+| Financial Reporting Act 2013 |  | Section 36N |
 | Financial Service Providers (Registration and Dispute Resolution) Act 2008 |  | Section 24 |
 | Fisheries Act 1996 |  | Sections 98 and 124 |
 | Friendly Societies and Credit Unions Act 1982 |  | Sections 5, 40, and 130 |
 | Gambling Act 2003 |  | Section 204 |
-| Health and Safety in Employment Act 1992 |  | section 19ZZB |
+| Health and Safety in Employment Act 1992 |  | Section 19ZZB |
 | Health Practitioners Competence Assurance Act 2003 |  | Section 137 |
 | Immigration Advisers Licensing Act 2007 |  | Section 77 |
 | Incorporated Societies Act 1908 |  | Section 33 |
@@ -43,8 +44,8 @@
 | Local Government (Rating) Act 2002 |  | Section 27 |
 | Marriage Act 1955 |  | Section 7 |
 | Motor Vehicle Sales Act 2003 |  | Sections 52 and 73 |
-| Patents Act 1953 |  | section 100 |
-| Patents Act 2013 |  | section 194 |
+| Patents Act 1953 |  | Section 100 |
+| Patents Act 2013 |  | Section 194 |
 | Personal Property Securities Act 1999 |  | Sections 139 and 171 to 174 |
 | Plumbers, Gasfitters, and Drainlayers Act 2006 |  | Section 70 |
 | Private Security Personnel and Private Investigators Act 2010 |  | Section 97 |
@@ -59,6 +60,8 @@
 | Trade Marks Act 2002 |  | Section 181 |
 | Veterinarians Act 2005 |  | Section 22 |
 | Wine Act 2003 |  | Sections 17, 47, and 82S |
+
+> Schedule 2 Part 1: amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 
 > Schedule 2 Part 1: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
@@ -166,4 +169,4 @@
 
 ### Part 2: Documents deemed to be public registers
 
-Documents held by local authorities and containing authorities for the carrying out of any work for or in connection with the construction, alteration, demolition, or removal of a building, where the authority was granted under any bylaw made under the authority of section 684(1)⁠(22) of the Local Government Act 1974 or any equivalent provision of any former enactment.
+Documents held by local authorities and containing authorities for the carrying out of any work for or in connection with the construction, alteration, demolition, or removal of a building, where the authority was granted under any bylaw made under the authority of section 684(1)﻿(22) of the Local Government Act 1974 or any equivalent provision of any former enactment.

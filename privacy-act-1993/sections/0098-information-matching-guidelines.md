@@ -1,6 +1,6 @@
 # Section 98: Information matching guidelines
 
-The following matters are the matters referred to in section 13(1)⁠(f) to which the Commissioner shall have particular regard, in examining any proposed legislation that makes provision for the collection of personal information by any public sector agency, or the disclosure of personal information by one public sector agency to any other public sector agency, in any case where the Commissioner considers that the information might be used for the purposes of an information matching programme:
+The following matters are the matters referred to in section 13(1)﻿(f) to which the Commissioner shall have particular regard, in examining any proposed legislation that makes provision for the collection of personal information by any public sector agency, or the disclosure of personal information by one public sector agency to any other public sector agency, in any case where the Commissioner considers that the information might be used for the purposes of an information matching programme:
 
 - **(a)** whether or not the objective of the programme relates to a matter of significant public importance:
 

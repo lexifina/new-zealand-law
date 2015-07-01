@@ -16,7 +16,7 @@
 
 - **(2)** Nothing in subsection (1) requires the Commissioner to include in any annual report, in respect of any authorised information matching programme, any information the disclosure of which would be likely to frustrate the objective of the programme.
 
-- **(3)** For the purposes of carrying out any assessment required by subsection (1)⁠(b), Part 9 shall apply, with such modifications as are necessary, as if the assessment were an investigation under Part 8.
+- **(3)** For the purposes of carrying out any assessment required by subsection (1)﻿(b), Part 9 shall apply, with such modifications as are necessary, as if the assessment were an investigation under Part 8.
 
 ## History
 

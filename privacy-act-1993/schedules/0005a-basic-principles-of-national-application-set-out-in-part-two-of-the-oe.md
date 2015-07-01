@@ -1,6 +1,6 @@
 # Schedule 5A: Basic principles of national application set out in Part Two of the OECD Guidelines
 
-*Made under s 114B(1)⁠(b)*
+*Made under s 114B(1)﻿(b)*
 
 ### Collection limitation principle
 

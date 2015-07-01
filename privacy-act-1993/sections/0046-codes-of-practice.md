@@ -42,9 +42,9 @@
 
 - **(5)** A code of practice may not limit or restrict the circumstances in which an individual is entitled,—
 
-  - **(a)** under subclause (1)⁠(a) of principle 6, to obtain confirmation of whether or not a public sector agency holds personal information; or
+  - **(a)** under subclause (1)﻿(a) of principle 6, to obtain confirmation of whether or not a public sector agency holds personal information; or
 
-  - **(b)** under subclause (1)⁠(b) of principle 6, to have access to personal information held by a public sector agency; or
+  - **(b)** under subclause (1)﻿(b) of principle 6, to have access to personal information held by a public sector agency; or
 
   - **(c)** under principle 7,—
 
@@ -62,4 +62,4 @@
 
 ## History
 
-- Section 46(2)⁠(aa): inserted, on 1 July 1994, by section 2 of the Privacy Amendment Act 1994 (1994 No 70).
+- Section 46(2)﻿(aa): inserted, on 1 July 1994, by section 2 of the Privacy Amendment Act 1994 (1994 No 70).

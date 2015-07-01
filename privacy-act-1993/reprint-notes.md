@@ -21,9 +21,13 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Amendment Order 2015 (LI 2015/62): clause 12
 
+Education Amendment Act 2015 (2015 No 1): section 45
+
 Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69): section 30
 
 Public Safety (Public Protection Orders) Act 2014 (2014 No 68): section 143
+
+Financial Reporting Amendment Act 2014 (2014 No 64): section 17
 
 Victims' Orders Against Violent Offenders Act 2014 (2014 No 45): section 30
 
@@ -93,7 +97,7 @@ Insurance (Prudential Supervision) Act 2010 (2010 No 111): section 241(2)
 
 Education Amendment Act 2010 (2010 No 25): section 78(2), (3)
 
-Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)⁠(b)
+Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)﻿(b)
 
 Insolvency Amendment Act 2009 (2009 No 52): section 21(2)
 
@@ -107,7 +111,7 @@ Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
 Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97): section 81
 
-Policing Act 2008 (2008 No 72): section 116(a)⁠(vii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(vii)
 
 Real Estate Agents Act 2008 (2008 No 66): section 173
 
@@ -177,7 +181,7 @@ Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70): section 89
 
 Taxation (Working for Families) Act 2004 (2004 No 52): sections 24(2)–(4), 25(1)
 
-Corrections Act 2004 (2004 No 50): sections 205(2)⁠(a), (3), 206
+Corrections Act 2004 (2004 No 50): sections 205(2)﻿(a), (3), 206
 
 Wine Act 2003 (2003 No 114): section 126
 

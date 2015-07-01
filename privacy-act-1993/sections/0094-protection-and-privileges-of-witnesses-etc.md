@@ -32,6 +32,6 @@
 
 - Section 94(1A): inserted, on 17 September 1997, by section 2 of the Privacy Amendment Act 1997 (1997 No 71).
 - Section 94(1B): inserted, on 17 September 1997, by section 2 of the Privacy Amendment Act 1997 (1997 No 71).
-- Section 94(1B)⁠(a)⁠(iii): amended, on 22 October 2003, by section 5(1) of the Privacy Amendment Act 2003 (2003 No 94).
-- Section 94(1B)⁠(b): amended, on 22 October 2003, by section 5(1) of the Privacy Amendment Act 2003 (2003 No 94).
-- Section 94(1B)⁠(b): amended, on 22 October 2003, by section 5(2) of the Privacy Amendment Act 2003 (2003 No 94).
+- Section 94(1B)﻿(a)﻿(iii): amended, on 22 October 2003, by section 5(1) of the Privacy Amendment Act 2003 (2003 No 94).
+- Section 94(1B)﻿(b): amended, on 22 October 2003, by section 5(1) of the Privacy Amendment Act 2003 (2003 No 94).
+- Section 94(1B)﻿(b): amended, on 22 October 2003, by section 5(2) of the Privacy Amendment Act 2003 (2003 No 94).

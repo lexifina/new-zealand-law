@@ -6,7 +6,7 @@
 
   - **(b)** a private sector agency.
 
-- **(2)** If an agreement is proposed to be entered into under subsection (1), any agency (except a department) that is a member of the class of agencies referred to in that subsection may become a party to the agreement by being sufficiently identified in a schedule to the agreement (a *Schedule of Parties*).
+- **(2)** If an agreement is proposed to be entered into under subsection (1), any agency (except a department) that is a member of the class of agencies referred to in that subsection may become a party to the agreement by being sufficiently identified in a schedule to the agreement (a **Schedule of Parties**).
 
 - **(3)** At any time after an agreement has been entered into the lead agency may, with or without the consent of any agency,—
 

@@ -52,7 +52,7 @@
 
     - **(ii)** connected more closely with the functions or activities of another agency.
 
-- **(3)** For the purposes of subsection (1)⁠(b), the term **evaluative material** means evaluative or opinion material compiled solely—
+- **(3)** For the purposes of subsection (1)﻿(b), the term **evaluative material** means evaluative or opinion material compiled solely—
 
   - **(a)** for the purpose of determining the suitability, eligibility, or qualifications of the individual to whom the material relates—
 
@@ -68,10 +68,10 @@
 
   - **(c)** for the purpose of deciding whether to insure any individual or property or to continue or renew the insurance of any individual or property.
 
-- **(4)** In subsection (1)⁠(c), **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)⁠(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
+- **(4)** In subsection (1)﻿(c), **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
 
 ## History
 
-- Section 29(1)⁠(g): amended, on 5 July 1996, by section 2 of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
-- Section 29(1)⁠(ia): inserted, on 29 June 2009, by section 39(1) of the Criminal Disclosure Act 2008 (2008 No 38).
+- Section 29(1)﻿(g): amended, on 5 July 1996, by section 2 of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
+- Section 29(1)﻿(ia): inserted, on 29 June 2009, by section 39(1) of the Criminal Disclosure Act 2008 (2008 No 38).
 - Section 29(4): inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

@@ -88,11 +88,11 @@
 - Section 103(1B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 103(1C): replaced, on 30 March 2013, by section 50 of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 103(2): amended, on 1 April 2005, by section 24(3) of the Taxation (Working for Families) Act 2004 (2004 No 52).
-- Section 103(2): amended, on 30 June 1993, by section 2(3)⁠(a) of the Privacy Amendment Act 1993 (1993 No 59).
+- Section 103(2): amended, on 30 June 1993, by section 2(3)﻿(a) of the Privacy Amendment Act 1993 (1993 No 59).
 - Section 103(2A): inserted, on 10 April 2006, by section 4(2) of the Privacy Amendment Act 2006 (2006 No 11).
-- Section 103(2A): amended, on 1 October 2008, pursuant to section 116(a)⁠(vii) of the Policing Act 2008 (2008 No 72).
+- Section 103(2A): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
 - Section 103(3): amended, on 1 April 2005, by section 24(4) of the Taxation (Working for Families) Act 2004 (2004 No 52).
-- Section 103(3): amended, on 30 June 1993, by section 2(3)⁠(b) of the Privacy Amendment Act 1993 (1993 No 59).
+- Section 103(3): amended, on 30 June 1993, by section 2(3)﻿(b) of the Privacy Amendment Act 1993 (1993 No 59).
 - Section 103(5): inserted, on 10 April 2006, by section 4(3) of the Privacy Amendment Act 2006 (2006 No 11).
 - Section 103(5) *amount of reparation*: inserted, on 13 February 2012, by section 4(3) of the Privacy Amendment Act 2011 (2011 No 44).
 - Section 103(5) *fine*: replaced, on 13 February 2012, by section 4(1) of the Privacy Amendment Act 2011 (2011 No 44).
