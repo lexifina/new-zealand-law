@@ -12,4 +12,4 @@
 
 ## History
 
-- Schedule 1 clause 8(1)(b): amended, on 25 November 2014, by section 16 of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Schedule 1 clause 8(1)﻿(b): amended, on 25 November 2014, by section 16 of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).

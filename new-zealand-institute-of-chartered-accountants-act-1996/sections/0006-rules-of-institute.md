@@ -22,6 +22,10 @@
 
   - **(j)** the actions that may be taken in respect of, and the penalties that may be imposed on, a member or former member by the Professional Conduct Committee or a disciplinary body for such conduct; and
 
+  - **(ja)** the recognition of persons for the purposes of sections 36(1)﻿(a) and 36C of the Financial Reporting Act 2013, for keeping such recognition under review, and for the cancellation and suspension of such recognition; and
+
+  - **(jb)** the powers of a person to whom functions are delegated under section 5B(2), the effect of a delegation on the Institute, and the revocation of a delegation; and
+
   - **(k)** the amendment and replacement of the rules.
 
 - **(2)** In addition to the provisions required by subsection (1), the rules may contain any other provisions that are not inconsistent with this Act or any other Act or any rule of law.
@@ -32,5 +36,7 @@
 
 ## History
 
-- Section 6(1)(d): repealed, on 25 November 2014, by section 8(1) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Section 6(1)﻿(d): repealed, on 25 November 2014, by section 8(1) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Section 6(1)﻿(ja): inserted, on 1 July 2015, by section 8(2) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
+- Section 6(1)﻿(jb): inserted, on 1 July 2015, by section 8(2) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).
 - Section 6(4): amended, on 25 November 2014, by section 8(3) of the New Zealand Institute of Chartered Accountants Amendment Act 2014 (2014 No 65).

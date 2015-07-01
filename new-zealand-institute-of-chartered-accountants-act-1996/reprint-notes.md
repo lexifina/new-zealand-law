@@ -25,8 +25,6 @@ Legislation Act 2012 (2012 No 119): section 77(3)
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Auditor Regulation Act 2011 (2011 No 21): section 82
-
 New Zealand Institute of Chartered Accountants Amendment Act 2010
 
 Property Law Act 2007 (2007 No 91): section 364(1)

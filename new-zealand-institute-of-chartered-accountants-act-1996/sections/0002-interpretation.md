@@ -2,7 +2,7 @@
 
 In this Act, unless the context otherwise requires,—
 
-**Appeals Council** means the Appeals Council referred to in section 6(1)(h)
+**Appeals Council** means the Appeals Council referred to in section 6(1)﻿(h)
 
 **certificate of public practice** means a certificate of public practice issued in accordance with the rules
 
@@ -10,21 +10,21 @@ In this Act, unless the context otherwise requires,—
 
 **code** means the code of ethics of the Institute referred to in section 7
 
-**Council** means the Council of the Institute referred to in section 6(1)(a)
+**Council** means the Council of the Institute referred to in section 6(1)﻿(a)
 
 **disciplinary body** or **body** means the Disciplinary Tribunal or the Appeals Council
 
-**Disciplinary Tribunal** means the Disciplinary Tribunal referred to in section 6(1)(g)
+**Disciplinary Tribunal** means the Disciplinary Tribunal referred to in section 6(1)﻿(g)
 
 **document** includes any book or paper
 
-**Executive Board** means the Executive Board of the Institute referred to in section 6(1)(e)
+**Executive Board** means the Executive Board of the Institute referred to in section 6(1)﻿(e)
 
 **Institute** means the New Zealand Institute of Chartered Accountants constituted under this Act
 
 **member** means a person who, under the rules of the Institute, is a full member or provisional member of the Institute
 
-**Professional Conduct Committee** means the Professional Conduct Committee referred to in section 6(1)(f)
+**Professional Conduct Committee** means the Professional Conduct Committee referred to in section 6(1)﻿(f)
 
 **Registrar** means the Registrar of Companies at Wellington
 

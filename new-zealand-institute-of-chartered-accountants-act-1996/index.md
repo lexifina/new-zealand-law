@@ -37,7 +37,7 @@
 *Offences*
 
 - [Section 14: Improper use of terms implying membership of Institute](sections/0014-improper-use-of-terms-implying-membership-of-institute.md)
-- [Section 15: Accountants and auditors must be qualified](sections/0015-accountants-and-auditors-must-be-qualified.md)
+- [Section 15: Accountants and auditors must be qualified](sections/0015-accountants-and-auditors-must-be-qualified.md) *(repealed)*
 - [Section 16: Failure to comply with summons of disciplinary body](sections/0016-failure-to-comply-with-summons-of-disciplinary-body.md)
 
 *Appointment of agent to conduct practice of sole practitioner*
