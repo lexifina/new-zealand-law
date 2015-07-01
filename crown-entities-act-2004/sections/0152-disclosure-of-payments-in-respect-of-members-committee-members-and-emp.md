@@ -21,6 +21,6 @@
 ## History
 
 - Section 152(1): amended, on 1 July 2014, by section 62(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
-- Section 152(1)(a): amended, on 1 July 2014, by section 62(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
-- Section 152(1)(b): amended, on 1 July 2014, by section 62(3) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 152(1)﻿(a): amended, on 1 July 2014, by section 62(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 152(1)﻿(b): amended, on 1 July 2014, by section 62(3) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 152(1A): inserted, on 1 July 2014, by section 62(4) of the Crown Entities Amendment Act 2013 (2013 No 51).

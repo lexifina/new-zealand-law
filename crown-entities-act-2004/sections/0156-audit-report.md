@@ -10,11 +10,11 @@
 
     - **(iii)** any other information that the Auditor-General has agreed, or is required, to audit; and
 
-  - **(b)** the Crown entity's annual report in a timely manner to enable the Auditor-General to review that report before providing the audit report required under subsection (2)(b).
+  - **(b)** the Crown entity's annual report in a timely manner to enable the Auditor-General to review that report before providing the audit report required under subsection (2)﻿(b).
 
 - **(2)** The Auditor-General must—
 
-  - **(a)** audit the statements and information referred to in subsection (1)(a); and
+  - **(a)** audit the statements and information referred to in subsection (1)﻿(a); and
 
   - **(b)** provide an audit report to the Crown entity within 4 months after the end of each financial year.
 

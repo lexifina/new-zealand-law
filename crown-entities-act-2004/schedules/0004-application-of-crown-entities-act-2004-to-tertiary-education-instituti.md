@@ -19,7 +19,7 @@
 | Section 220 Education Act 1989 |  | Laying before House of Representatives of financial statements |
 | Section 167 |  | Gifts |
 | Section 168(1) and (2) |  | Accounting records |
-| Sections 171(1)(b) and (2) and 172 |  | Offences and penalties |
+| Sections 171(1)﻿(b) and (2) and 172 |  | Offences and penalties |
 | Section 176 |  | Application of provisions of the Public Finance Act 1989 |
 | Section 178 |  | Application of Archives Act 1957 |
 | Sections 181, 188, 191, 193, 194, 198, 199, 200 |  | Transitional and savings provisions and associated consequential amendments |

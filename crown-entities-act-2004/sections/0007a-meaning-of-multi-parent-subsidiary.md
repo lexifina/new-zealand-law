@@ -12,7 +12,7 @@
 >
 > Crown entities A, B, and C each own 20% of the issued shares of Company Limited.
 > The remaining issued shares of Company Limited are not owned by Crown entities.
-> Because Crown entities A, B, and C collectively own more than half of the issued shares of Company Limited (*see* section 5(1)(a)(iii) of the Companies Act 1993), Company Limited is a multi-parent subsidiary.
+> Because Crown entities A, B, and C collectively own more than half of the issued shares of Company Limited (*see* section 5(1)﻿(a)﻿(iii) of the Companies Act 1993), Company Limited is a multi-parent subsidiary.
 
 ## History
 

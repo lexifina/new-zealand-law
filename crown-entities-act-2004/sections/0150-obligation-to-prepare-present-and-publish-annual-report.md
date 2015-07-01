@@ -22,7 +22,7 @@
 
 ## History
 
-- Section 150(1)(a): amended, on 1 July 2014, by section 59(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 150(1)﻿(a): amended, on 1 July 2014, by section 59(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 150(2): repealed, on 1 July 2014, by section 59(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 150(3): replaced, on 18 July 2013, by section 36(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 150(5): inserted, on 18 July 2013, by section 36(2) of the Crown Entities Amendment Act 2013 (2013 No 51).

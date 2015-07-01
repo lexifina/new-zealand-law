@@ -10,7 +10,7 @@
 
   - **(d)** a bank outside New Zealand if the conditions specified in subsection (2) are met.
 
-- **(2)** The conditions referred to in subsection (1)(d) are—
+- **(2)** The conditions referred to in subsection (1)﻿(d) are—
 
   - **(a)** the Crown entity, or the class of Crown entities to which the Crown entity belongs, must be authorised to establish, maintain, and operate 1 or more bank accounts at 1 or more banks outside New Zealand by—
 
@@ -32,7 +32,7 @@
 
   - **(c)** the entity's Act.
 
-- **(4)** The Minister of Finance must notify in the *Gazette* an authorisation or approval given under subsection (2)(a)(i) or, as the case may be, subsection (2)(b)(i).
+- **(4)** The Minister of Finance must notify in the *Gazette* an authorisation or approval given under subsection (2)﻿(a)﻿(i) or, as the case may be, subsection (2)﻿(b)﻿(i).
 
 - **(5)** A Crown entity must ensure that it does not establish, maintain, or operate a bank account other than as provided for in subsection (1).
 

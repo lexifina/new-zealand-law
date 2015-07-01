@@ -6,4 +6,4 @@
 
   - **(b)** any other method provided for in the delegation.
 
-- **(2)** A delegation under section 74(1)(b) may be revoked at will by written notice of the delegate to the subdelegate.
+- **(2)** A delegation under section 74(1)﻿(b) may be revoked at will by written notice of the delegate to the subdelegate.

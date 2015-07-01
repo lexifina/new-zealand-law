@@ -6,7 +6,7 @@
 
   - **(b)** the supply of the information would limit the ability of the Crown entity, or of any of its employees, members, or office holders, to act judicially, or to carry out the statutorily independent functions of the entity, in relation to a particular matter.
 
-- **(2)** The reason in subsection (1)(a) applies only if it is not out-weighed by the Minister's need to have the information in order to discharge the Minister's ministerial duties.
+- **(2)** The reason in subsection (1)﻿(a) applies only if it is not out-weighed by the Minister's need to have the information in order to discharge the Minister's ministerial duties.
 
 - **(3)** The information cannot be withheld other than for the reasons in subsection (1), and cannot be withheld at all if it could not properly be withheld under the Official Information Act 1982.
 

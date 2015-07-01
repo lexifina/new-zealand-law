@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 127(2)(b): amended, on 18 July 2013, by section 32 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 127(2)﻿(b): amended, on 18 July 2013, by section 32 of the Crown Entities Amendment Act 2013 (2013 No 51).

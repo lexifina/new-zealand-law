@@ -22,9 +22,9 @@
 
   - **(g)** a person who is disqualified under another Act.
 
-- **(3)** However, subsection (2)(f) does not disqualify a person who is elected (rather than appointed) to office as a member under any other Act.
+- **(3)** However, subsection (2)﻿(f) does not disqualify a person who is elected (rather than appointed) to office as a member under any other Act.
 
 ## History
 
-- Section 30(2)(b): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
-- Section 30(2)(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 30(2)﻿(b): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 30(2)﻿(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

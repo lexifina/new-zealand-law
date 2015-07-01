@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education Amendment Act 2015 (2015 No 1): section 42
+
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
 
 Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): section 26
@@ -85,4 +87,4 @@ New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63): secti
 
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
-Maritime Transport Amendment Act 2004 (2004 No 98): section 11(1)(a)
+Maritime Transport Amendment Act 2004 (2004 No 98): section 11(1)﻿(a)

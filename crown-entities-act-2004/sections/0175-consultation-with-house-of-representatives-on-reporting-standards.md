@@ -1,6 +1,6 @@
 # Section 175: Consultation with House of Representatives on reporting standards
 
-- **(1)** The Minister must prepare and submit to the Speaker of the House of Representatives a draft of any instruction proposed to be issued under section 174(1)(b).
+- **(1)** The Minister must prepare and submit to the Speaker of the House of Representatives a draft of any instruction proposed to be issued under section 174(1)﻿(b).
 
 - **(2)** The Speaker must present the draft instruction to the House of Representatives as soon as is reasonably practicable.
 

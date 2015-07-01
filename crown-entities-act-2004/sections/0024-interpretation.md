@@ -34,5 +34,5 @@ In sections 15 to 23, unless the context otherwise requires,—
 
 ## History
 
-- Section 24 *natural person act* paragraph (b)(i): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 24 *natural person act* paragraph (b)(ii): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 24 *natural person act* paragraph (b)﻿(i): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 24 *natural person act* paragraph (b)﻿(ii): repealed, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

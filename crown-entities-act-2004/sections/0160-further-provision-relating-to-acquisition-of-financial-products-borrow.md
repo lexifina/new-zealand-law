@@ -12,7 +12,7 @@
 
 - **(2)** Sections 161 to 164 apply to a Crown entity subsidiary in the same way as they apply to its parent.
 
-- **(3)** The Minister of Finance must notify in the *Gazette* an approval given under subsection (1)(b).
+- **(3)** The Minister of Finance must notify in the *Gazette* an approval given under subsection (1)﻿(b).
 
 ## History
 

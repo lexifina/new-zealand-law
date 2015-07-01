@@ -25,6 +25,6 @@
 ## History
 
 - Section 27(1): amended, on 18 July 2013, by section 9(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
-- Section 27(1)(f): replaced, on 1 July 2014, by section 43 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 27(1)﻿(f): replaced, on 1 July 2014, by section 43 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 27(3): inserted, on 18 July 2013, by section 9(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 27(4): inserted, on 18 July 2013, by section 9(2) of the Crown Entities Amendment Act 2013 (2013 No 51).

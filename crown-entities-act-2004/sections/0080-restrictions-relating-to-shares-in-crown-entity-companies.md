@@ -6,7 +6,7 @@
 
   - **(b)** permit shares in a Crown entity company to be allotted or issued to any person other than a shareholding Minister.
 
-- **(2)** However, despite subsection (1)(a), a Minister may dispose of shares—
+- **(2)** However, despite subsection (1)﻿(a), a Minister may dispose of shares—
 
   - **(a)** as part of a reconstruction or merger in which the Crown's interest in the shares of the company is not diluted; or
 

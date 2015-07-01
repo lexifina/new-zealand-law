@@ -8,11 +8,11 @@ A tick alongside the name of a Crown entity company means that the Crown entity 
 | *Name* |  | *Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules* |  | *Exemption from section 165 (net surplus payable to Crown)* |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
-| Crown Irrigation Investments Limited |  |  |  |  |  |  |  |
-| Crown Research Institutes |  |  |  |  |  |  |  |
-| New Zealand Venture Investment Fund Limited |  |  |  |  |  |  |  |
-| Radio New Zealand Limited |  |  |  |  |  |  |  |
-| Television New Zealand Limited |  |  |  |  |  |  |  |
+| Crown Irrigation Investments Limited |  | ✓ |  |  |  |  |  |
+| Crown Research Institutes |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
+| New Zealand Venture Investment Fund Limited |  | ✓ | ✓ | ✓ |  |  | ✓ |
+| Radio New Zealand Limited |  |  |  |  |  |  | ✓ |
+| Television New Zealand Limited |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 
 > Schedule 2 table heading: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 

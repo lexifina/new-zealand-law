@@ -28,7 +28,7 @@
 
     - **(ii)** the entities in the group have in common at least 1 significant characteristic that relates to the direction (for example, the characteristic could relate to the Crown entities' asset holdings or presence in a region).
 
-- **(2A)** For the purposes of subsection (2)(a), companies named in Schedule 4A of the Public Finance Act 1989 may be treated as a category of Crown entities.
+- **(2A)** For the purposes of subsection (2)﻿(a), companies named in Schedule 4A of the Public Finance Act 1989 may be treated as a category of Crown entities.
 
 - **(3)** No direction may be given under this section to Crown entity subsidiaries.
 
@@ -36,6 +36,6 @@
 
 - Section 107 heading: replaced, on 18 July 2013, by section 21(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 107(1): replaced, on 18 July 2013, by section 21(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
-- Section 107(2)(b): amended, on 18 July 2013, by section 21(3) of the Crown Entities Amendment Act 2013 (2013 No 51).
-- Section 107(2)(c): inserted, on 18 July 2013, by section 21(4) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 107(2)﻿(b): amended, on 18 July 2013, by section 21(3) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 107(2)﻿(c): inserted, on 18 July 2013, by section 21(4) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 107(2A): inserted, on 18 July 2013, by section 21(5) of the Crown Entities Amendment Act 2013 (2013 No 51).

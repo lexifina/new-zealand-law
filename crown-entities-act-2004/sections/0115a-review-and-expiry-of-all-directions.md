@@ -18,7 +18,7 @@
 
   - **(a)** the Crown entity or entities to which the direction applies; and
 
-  - **(b)** persons that were consulted under subsection (3)(b).
+  - **(b)** persons that were consulted under subsection (3)﻿(b).
 
 - **(5)** This section does not apply, in the case of directions given under another Act, if the other Act contains a procedure for reviewing directions.
 

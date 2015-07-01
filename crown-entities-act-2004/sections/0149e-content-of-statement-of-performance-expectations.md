@@ -4,7 +4,7 @@
 
   - **(a)** identify each reportable class of outputs for the financial year; and
 
-  - **(b)** identify each exemption granted under section 149F(1)(a) for the financial year; and
+  - **(b)** identify each exemption granted under section 149F(1)﻿(a) for the financial year; and
 
   - **(c)** state whether the entity proposes to supply any class of outputs in the financial year that is not a reportable class of outputs; and
 

@@ -10,12 +10,12 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | *Name* |  | *Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules* |  | *Exemption from section 165 (net surplus payable to Crown)* |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
-| Accident Compensation Corporation |  |  |  |  |  |  |  |
-| Callaghan Innovation |  |  |  |  |  |  |  |
+| Accident Compensation Corporation |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
+| Callaghan Innovation |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Careers New Zealand |  |  |  |  |  |  |  |
-| Civil Aviation Authority of New Zealand |  |  |  |  |  |  |  |
+| Civil Aviation Authority of New Zealand |  |  |  |  |  |  | ✓ |
 | District Health Boards |  |  |  |  |  |  |  |
-| Earthquake Commission |  |  |  |  |  |  |  |
+| Earthquake Commission |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Education New Zealand |  |  |  |  |  |  |  |
 | Energy Efficiency and Conservation Authority |  |  |  |  |  |  |  |
 | Environmental Protection Authority |  |  |  |  |  |  |  |
@@ -23,21 +23,21 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Health Quality and Safety Commission |  |  |  |  |  |  |  |
 | Health Research Council of New Zealand |  |  |  |  |  |  |  |
 | Housing New Zealand Corporation |  |  |  |  |  |  |  |
-| Maritime New Zealand |  |  |  |  |  |  |  |
+| Maritime New Zealand |  |  |  |  |  |  | ✓ |
 | New Zealand Antarctic Institute |  |  |  |  |  |  |  |
 | New Zealand Blood Service |  |  |  |  |  |  |  |
-| New Zealand Fire Service Commission |  |  |  |  |  |  |  |
-| New Zealand Qualifications Authority |  |  |  |  |  |  |  |
+| New Zealand Fire Service Commission |  |  |  |  |  |  | ✓ |
+| New Zealand Qualifications Authority |  |  |  |  |  |  | ✓ |
 | New Zealand Tourism Board |  |  |  |  |  |  |  |
 | New Zealand Trade and Enterprise |  |  |  |  |  |  |  |
 | New Zealand Transport Agency |  |  |  |  |  |  |  |
-| New Zealand Walking Access Commission |  |  |  |  |  |  |  |
+| New Zealand Walking Access Commission |  |  |  |  |  |  | ✓ |
 | Pharmaceutical Management Agency |  |  |  |  |  |  |  |
 | Real Estate Agents Authority |  |  |  |  |  |  |  |
 | Social Workers Registration Board |  |  |  |  |  |  |  |
-| Sport and Recreation New Zealand |  |  |  |  |  |  |  |
+| Sport and Recreation New Zealand |  |  |  |  |  |  | ✓ |
 | Tertiary Education Commission |  |  |  |  |  |  |  |
-| WorkSafe New Zealand |  |  |  |  |  |  |  |
+| WorkSafe New Zealand |  |  |  |  |  |  | ✓ |
 
 > Schedule 1 Part 1 table heading: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
@@ -67,7 +67,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 1 Legal Services Agency: repealed, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 
-> Schedule 1 Part 1 Maritime New Zealand: amended, on 1 July 2005, pursuant to section 11(1)(a) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+> Schedule 1 Part 1 Maritime New Zealand: amended, on 1 July 2005, pursuant to section 11(1)﻿(a) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 
 > Schedule 1 Part 1 New Zealand Transport Agency: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -86,19 +86,18 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | *Name* |  | *Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules* |  | *Exemption from section 165 (net surplus payable to Crown)* |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
-| Arts Council of New Zealand Toi Aotearoa |  |  |  |  |  |  |  |
+| Arts Council of New Zealand Toi Aotearoa |  |  |  |  |  |  | ✓ |
 | Broadcasting Commission |  |  |  |  |  |  |  |
 | Families Commission |  |  |  |  |  |  |  |
-| Government Superannuation Fund Authority |  |  |  |  |  |  |  |
+| Government Superannuation Fund Authority |  | ✓ | ✓ | ✓ | ✓ |  | ✓ |
 | Guardians of New Zealand Superannuation |  |  |  |  |  |  |  |
-| Heritage New Zealand Pouhere Taonga |  |  |  |  |  |  |  |
+| Heritage New Zealand Pouhere Taonga |  |  |  |  |  |  | ✓ |
 | Museum of New Zealand Te Papa Tongarewa Board |  |  |  |  |  |  |  |
 | New Zealand Artificial Limb Service |  |  |  |  |  |  |  |
-| New Zealand Film Commission |  |  |  |  |  |  |  |
-| New Zealand Lotteries Commission |  |  |  |  |  |  |  |
+| New Zealand Film Commission |  |  |  |  |  |  | ✓ |
+| New Zealand Lotteries Commission |  | ✓ |  |  |  |  | ✓ |
 | New Zealand Symphony Orchestra |  |  |  |  |  |  |  |
-| New Zealand Teachers Council |  |  |  |  |  |  |  |
-| Public Trust |  |  |  |  |  |  |  |
+| Public Trust |  | ✓ | ✓ | ✓ | ✓ |  |  |
 | Retirement Commissioner |  |  |  |  |  |  |  |
 | Standards Council |  |  |  |  |  |  |  |
 | Te Reo Whakapuaki Irirangi (Māori Broadcasting Funding Agency) |  |  |  |  |  |  |  |
@@ -121,6 +120,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 2 New Zealand Historic Places Trust (Pouhere Taonga): repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
+> Schedule 1 Part 2 New Zealand Teachers Council: repealed, on 1 July 2015, by section 42(2) of the Education Amendment Act 2015 (2015 No 1).
+
 ### Part 3: Independent Crown entities
 
 | *Name* |  | *Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules* |  | *Exemption from section 165 (net surplus payable to Crown)* |  |  |  |
@@ -131,7 +132,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Commerce Commission |  |  |  |  |  |  |  |
 | Drug Free Sport New Zealand |  |  |  |  |  |  |  |
 | Electoral Commission |  |  |  |  |  |  |  |
-| Electricity Authority |  |  |  |  |  |  |  |
+| Electricity Authority |  |  |  |  |  |  | ✓ |
 | External Reporting Board |  |  |  |  |  |  |  |
 | Financial Markets Authority |  |  |  |  |  |  |  |
 | Health and Disability Commissioner |  |  |  |  |  |  |  |

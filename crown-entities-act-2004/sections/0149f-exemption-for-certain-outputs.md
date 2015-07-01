@@ -4,7 +4,7 @@
 
   - **(a)** any statement of performance expectations required under section 149C or 149D; or
 
-  - **(b)** any statement of performance required under section 151(1)(b).
+  - **(b)** any statement of performance required under section 151(1)﻿(b).
 
 - **(2)** The Minister of Finance must not exempt a class of outputs from a statement of performance expectations or a statement of performance unless he or she is satisfied that—
 

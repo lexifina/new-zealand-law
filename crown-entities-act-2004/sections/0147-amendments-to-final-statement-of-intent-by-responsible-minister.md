@@ -1,6 +1,6 @@
 # Section 147: Amendments to final statement of intent by responsible Minister
 
-- **(1)** A responsible Minister of a Crown entity may direct a Crown entity to amend any provision that is included in the entity's final statement of intent under section 141(1) or (2)(a), (b), (d), or (e).
+- **(1)** A responsible Minister of a Crown entity may direct a Crown entity to amend any provision that is included in the entity's final statement of intent under section 141(1) or (2)﻿(a), (b), (d), or (e).
 
 - **(2)** Sections 113 to 115 (other than section 115(2)) apply to a direction under subsection (1).
 

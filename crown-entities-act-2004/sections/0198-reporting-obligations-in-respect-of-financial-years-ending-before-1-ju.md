@@ -6,7 +6,7 @@
 
 - **(3)** Despite subsections (1) and (2),—
 
-  - **(a)** section 87(2)(ca)(iv) and (v) of the Education Act 1989 applies in respect of each financial year that ends on or after 31 December 2004; and
+  - **(a)** section 87(2)﻿(ca)﻿(iv) and (v) of the Education Act 1989 applies in respect of each financial year that ends on or after 31 December 2004; and
 
   - **(b)** section 152 applies in respect of the financial year commencing on 1 July 2005 and each subsequent financial year.
 

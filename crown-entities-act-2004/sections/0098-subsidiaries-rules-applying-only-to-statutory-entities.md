@@ -19,4 +19,4 @@
 ## History
 
 - Section 98(1): amended, on 18 July 2013, by section 19(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
-- Section 98(1)(a): replaced, on 18 July 2013, by section 19(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 98(1)﻿(a): replaced, on 18 July 2013, by section 19(2) of the Crown Entities Amendment Act 2013 (2013 No 51).

@@ -8,7 +8,7 @@
 
   - **(b)** require the entity's first statement of performance expectations to cover the period from the date on which the entity is established until the end of the entity's first full financial year.
 
-- **(3)** The responsible Minister may, at any time before the entity's first statement of performance expectations becomes final (*see* section 149E(3)(c)), give directions to the Crown entity on any matters referred to in section 149E, other than the forecast financial statements referred to in section 149E(1)(d).
+- **(3)** The responsible Minister may, at any time before the entity's first statement of performance expectations becomes final (*see* section 149E(3)﻿(c)), give directions to the Crown entity on any matters referred to in section 149E, other than the forecast financial statements referred to in section 149E(1)﻿(d).
 
 - **(4)** The directions apply as if they were the Crown entity's statement of performance expectations until the entity's first statement of performance expectations becomes final.
 

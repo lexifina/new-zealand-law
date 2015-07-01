@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 88(1)(d): replaced, on 1 July 2014, by section 45 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 88(1)﻿(d): replaced, on 1 July 2014, by section 45 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 88(4): inserted, on 18 July 2013, by section 16 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 88(5): inserted, on 18 July 2013, by section 16 of the Crown Entities Amendment Act 2013 (2013 No 51).

@@ -8,4 +8,4 @@
 
   - **(c)** disclose to the responsible Minister the nature and extent (including monetary value, if quantifiable) of all interests that the person has at that time, or is likely to have, in matters relating to the statutory entity.
 
-- **(2)** The board of the entity must notify the responsible Minister of a failure to comply with subsection (1)(c) as soon as practicable after becoming aware of the failure.
+- **(2)** The board of the entity must notify the responsible Minister of a failure to comply with subsection (1)﻿(c) as soon as practicable after becoming aware of the failure.

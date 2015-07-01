@@ -8,4 +8,4 @@
 
   - **(c)** in any other case, the temporary deputy chairperson.
 
-- **(2)** A person referred to in subclause (1)(b) or (c) may exercise all the powers and functions of the chairperson for the purposes of the meeting.
+- **(2)** A person referred to in subclause (1)﻿(b) or (c) may exercise all the powers and functions of the chairperson for the purposes of the meeting.

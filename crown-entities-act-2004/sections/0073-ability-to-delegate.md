@@ -16,6 +16,6 @@
 
 - **(2)** Subsection (1) does not apply to any functions or powers specified in the entity's Act as not being capable of delegation.
 
-- **(3)** Subsection (1)(f) does not apply to any of the statutory entity's statutorily independent functions.
+- **(3)** Subsection (1)﻿(f) does not apply to any of the statutory entity's statutorily independent functions.
 
 - **(4)** The board must not delegate the general power of delegation.

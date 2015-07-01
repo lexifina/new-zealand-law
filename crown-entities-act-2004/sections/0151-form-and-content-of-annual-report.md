@@ -24,7 +24,7 @@
 
   - **(k)** any matters that relate to or affect the entity's operations that the entity is otherwise required, or has undertaken, or wishes to report on in its annual report.
 
-- **(1A)** However, subsection (1)(b) does not apply unless the Crown entity supplied 1 or more reportable classes of outputs in that financial year.
+- **(1A)** However, subsection (1)﻿(b) does not apply unless the Crown entity supplied 1 or more reportable classes of outputs in that financial year.
 
 - **(1B)** An annual report may contain end-of-year performance information that the Crown entity is required to prepare under section 19A of the Public Finance Act 1989.
 
@@ -34,9 +34,9 @@
 
 ## History
 
-- Section 151(1)(b): amended, on 1 July 2014, by section 61(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
-- Section 151(1)(c): replaced, on 1 July 2014, by section 61(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
-- Section 151(1)(f): replaced, on 18 July 2013, by section 37 of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 151(1)﻿(b): amended, on 1 July 2014, by section 61(1) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 151(1)﻿(c): replaced, on 1 July 2014, by section 61(2) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 151(1)﻿(f): replaced, on 18 July 2013, by section 37 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 151(1A): inserted, on 1 July 2014, by section 61(3) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 151(1B): inserted, on 1 July 2014, by section 61(3) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 151(2): amended, on 1 July 2014, by section 61(4) of the Crown Entities Amendment Act 2013 (2013 No 51).

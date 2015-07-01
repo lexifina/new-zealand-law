@@ -18,7 +18,7 @@
 
   - **(c)** the responsible Minister must not present a copy of an amendment to a statement of performance expectations to the House of Representatives before presenting a copy of the statement of performance expectations to the House of Representatives under section 149L; and
 
-  - **(d)** if Parliament is not in session, subsection (1)(b) does not apply, but the responsible Minister must present a copy of the amendment to the House of Representatives as soon as possible after the commencement of the next session of Parliament.
+  - **(d)** if Parliament is not in session, subsection (1)﻿(b) does not apply, but the responsible Minister must present a copy of the amendment to the House of Representatives as soon as possible after the commencement of the next session of Parliament.
 
 ## History
 

@@ -4,9 +4,9 @@
 
 - **(2)** However, if the Crown entity does not propose to supply any reportable classes of outputs in that financial year, the entity's statement of performance expectations—
 
-  - **(a)** must comply with section 149E(1)(b) to (d) and (3); but
+  - **(a)** must comply with section 149E(1)﻿(b) to (d) and (3); but
 
-  - **(b)** need not comply with section 149E(1)(a) or (2).
+  - **(b)** need not comply with section 149E(1)﻿(a) or (2).
 
 ## History
 

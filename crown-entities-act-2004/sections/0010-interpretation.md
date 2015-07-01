@@ -36,11 +36,11 @@
 
   **Crown entity** has the meaning set out in section 7(1)
 
-  **Crown entity company** has the meaning set out in column 2 of section 7(1)(b)
+  **Crown entity company** has the meaning set out in column 2 of section 7(1)﻿(b)
 
   **Crown entity group** has the meaning set out in section 136
 
-  **Crown entity subsidiary** has the meaning given in the second column of section 7(1)(c)
+  **Crown entity subsidiary** has the meaning given in the second column of section 7(1)﻿(c)
 
   **direction** means a direction given by a Minister under this Act or the entity's Act to an entity or to a member or employee or office holder of an entity (for example, a direction on government policy, a direction to perform an additional function, or a direction relating to the entity's statement of intent)
 
@@ -100,7 +100,7 @@
 
   - **(c)** means, in relation to a corporation sole, the person who is the sole member of that entity; and
 
-  - **(d)** means, in relation to a Crown entity company and Crown entity subsidiary, a director within the meaning of section 126(1)(a) of the Companies Act 1993; and
+  - **(d)** means, in relation to a Crown entity company and Crown entity subsidiary, a director within the meaning of section 126(1)﻿(a) of the Companies Act 1993; and
 
   - **(e)** means, in relation to a school board of trustees, a trustee; and
 
@@ -140,7 +140,7 @@
 
   - **(c)** in relation to a Crown entity subsidiary, a responsible Minister of the parent Crown entity of that Crown entity subsidiary
 
-  **school board of trustees** has the meaning set out in section 7(1)(d)
+  **school board of trustees** has the meaning set out in section 7(1)﻿(d)
 
   **shareholding Ministers** means the Ministers who hold shares in a Crown entity company under section 79
 
@@ -150,9 +150,9 @@
 
   - **(b)** Ministers of the Crown may not give directions
 
-  **statutory entity** has the meaning set out in column 2 of section 7(1)(a)
+  **statutory entity** has the meaning set out in column 2 of section 7(1)﻿(a)
 
-  **tertiary education institution** has the meaning set out in section 7(1)(e).
+  **tertiary education institution** has the meaning set out in section 7(1)﻿(e).
 
 - **(2)** In this Act, unless the context otherwise requires, references to a person performing functions and exercising powers, or carrying out responsibilities, includes carrying out duties.
 

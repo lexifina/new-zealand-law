@@ -4,7 +4,7 @@
 
 - **(2)**
 
-- **(3)** The responsible Minister may give directions to the Crown entity on any matters referred to in section 141(1) and (2)(a), (b), (d), and (e) at any time before the Crown entity's statement of intent is in force under section 144.
+- **(3)** The responsible Minister may give directions to the Crown entity on any matters referred to in section 141(1) and (2)﻿(a), (b), (d), and (e) at any time before the Crown entity's statement of intent is in force under section 144.
 
 - **(4)** The directions apply as if they were the Crown entity's statement of intent, until the Crown entity's statement of intent is in force.
 

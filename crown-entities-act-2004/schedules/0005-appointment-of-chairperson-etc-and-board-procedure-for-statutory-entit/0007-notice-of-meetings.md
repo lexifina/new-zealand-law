@@ -22,4 +22,4 @@
 
 ## History
 
-- Schedule 5 clause 7(4)(c): replaced, on 18 July 2013, by section 41(3) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Schedule 5 clause 7(4)﻿(c): replaced, on 18 July 2013, by section 41(3) of the Crown Entities Amendment Act 2013 (2013 No 51).
