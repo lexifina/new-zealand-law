@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Ombudsmen Amendment Act 2015
 
+Education Amendment Act 2015 (2015 No 1): section 44
+
 Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2014
 
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): section 78
@@ -109,11 +111,11 @@ Ombudsmen Act (Schedule 1—New Zealand Food Safety Authority) Order 2010
 
 Ombudsmen Act (Schedule 1) Order 2009
 
-Māori Trustee Amendment Act 2009 (2009 No 12): section 30(1), (2)(b)
+Māori Trustee Amendment Act 2009 (2009 No 12): section 30(1), (2)﻿(b)
 
 Walking Access Act 2008 (2008 No 101): section 82
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 
@@ -261,7 +263,7 @@ Health Amendment Act 1998 (1998 No 86): section 10
 
 Health and Disability Services Amendment Act 1998 (1998 No 74): section 5(4)
 
-Valuation Department (Restructuring) Act 1998 (1998 No 70): section 14(1)(a)
+Valuation Department (Restructuring) Act 1998 (1998 No 70): section 14(1)﻿(a)
 
 Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): section 4
 
@@ -431,7 +433,7 @@ Public Finance Act 1989 (1989 No 44): section 86(1)
 
 Broadcasting Act 1989 (1989 No 25): section 88
 
-School Trustees Act 1989 (1989 No 3): section 24(3)(a)
+School Trustees Act 1989 (1989 No 3): section 24(3)﻿(a)
 
 Ombudsmen Amendment Act (No 2) 1988 (1988 No 205)
 
@@ -453,7 +455,7 @@ State Sector Act 1988 (1988 No 20): section 90(a), (d)
 
 Independent Police Conduct Authority Act 1988 (1988 No 2): section 39(1)
 
-Finance Act 1987 (1987 No 200): section 2(1)(e)
+Finance Act 1987 (1987 No 200): section 2(1)﻿(e)
 
 Local Government Official Information and Meetings Act 1987 (1987 No 174): section 57(1)
 
@@ -461,7 +463,7 @@ New Zealand Horticulture Export Authority Act 1987 (1987 No 93): section 64(4)
 
 Gaming and Lotteries Amendment Act 1987 (1987 No 76): section 12
 
-Sport, Fitness, and Leisure Act 1987 (1987 No 13): section 40(1)(f)
+Sport, Fitness, and Leisure Act 1987 (1987 No 13): section 40(1)﻿(f)
 
 Official Information Amendment Act 1987 (1987 No 8): section 24(1)–(4)
 
@@ -489,7 +491,7 @@ Water and Soil Conservation Amendment Act 1983 (1983 No 151): section 2(4)
 
 New Zealand Forestry Council Act 1983 (1983 No 137): section 34(1)
 
-Government Life Insurance Corporation Act 1983 (1983 No 15): section 32(4)(a)
+Government Life Insurance Corporation Act 1983 (1983 No 15): section 32(4)﻿(a)
 
 Accident Compensation Act 1982 (1982 No 181): section 122(8)
 

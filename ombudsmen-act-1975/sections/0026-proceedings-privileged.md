@@ -21,13 +21,13 @@
 ## History
 
 - Section 26: replaced, on 1 July 1983, by section 5 of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
-- Section 26(1)(a): amended, on 22 October 2003, by section 5(1) of the Ombudsmen Amendment Act 2003 (2003 No 91).
-- Section 26(1)(a): amended, on 1 March 1988, by section 57(1) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
-- Section 26(1)(b): amended, on 22 October 2003, by section 5(1) of the Ombudsmen Amendment Act 2003 (2003 No 91).
-- Section 26(1)(b): amended, on 1 March 1988, by section 57(1) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
-- Section 26(2)(a): amended, on 1 July 1993, by section 4 of the Ombudsmen Amendment Act 1993 (1993 No 34).
-- Section 26(2)(b): amended, on 1 July 1993, by section 4 of the Ombudsmen Amendment Act 1993 (1993 No 34).
-- Section 26(2)(c): amended, on 1 July 1993, by section 4 of the Ombudsmen Amendment Act 1993 (1993 No 34).
+- Section 26(1)﻿(a): amended, on 22 October 2003, by section 5(1) of the Ombudsmen Amendment Act 2003 (2003 No 91).
+- Section 26(1)﻿(a): amended, on 1 March 1988, by section 57(1) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
+- Section 26(1)﻿(b): amended, on 22 October 2003, by section 5(1) of the Ombudsmen Amendment Act 2003 (2003 No 91).
+- Section 26(1)﻿(b): amended, on 1 March 1988, by section 57(1) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
+- Section 26(2)﻿(a): amended, on 1 July 1993, by section 4 of the Ombudsmen Amendment Act 1993 (1993 No 34).
+- Section 26(2)﻿(b): amended, on 1 July 1993, by section 4 of the Ombudsmen Amendment Act 1993 (1993 No 34).
+- Section 26(2)﻿(c): amended, on 1 July 1993, by section 4 of the Ombudsmen Amendment Act 1993 (1993 No 34).
 - Section 26(3): amended, on 22 October 2003, by section 5(1) of the Ombudsmen Amendment Act 2003 (2003 No 91).
 - Section 26(3): amended, on 1 March 1988, by section 57(1) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 26(4): replaced, on 1 February 1993, by section 56(1) of the Defamation Act 1992 (1992 No 105).
