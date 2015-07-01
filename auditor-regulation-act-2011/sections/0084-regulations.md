@@ -8,7 +8,25 @@
 
   - **(c)** prescribing information or documents for the purposes of section 14, 27, 43, 51, 85, 86, or 87:
 
-  - **(d)** prescribing conditions or matters that conditions may relate to for the purposes of section 49(2)(c):
+  - **(ca)** prescribing requirements for the purposes of section 25(1)﻿(b)﻿(iii) or 26(1)﻿(ab)﻿(iv), including (without limitation) requirements relating to a company's or an overseas company's—
+
+    - **(i)** ownership, including requirements relating to who may be a shareholder or member and who may exercise voting rights (for example, requiring all or a majority of voting rights to be held by members of the Institute or an accredited body):
+
+    - **(ii)** governance, including requirements relating to who may be a director or senior manager (for example, requiring all or a majority of directors to be members of the Institute or an accredited body):
+
+    - **(iii)** legal structure:
+
+    - **(iv)** systems, policies, and procedures that relate to any of the following:
+
+      - **(A)** promoting compliance with the requirements imposed by or under any enactment that relates to the conduct of FMC audits:
+
+      - **(B)** promoting compliance with auditing and assurance standards:
+
+      - **(C)** otherwise promoting reasonable care, diligence, and skill in the carrying out of FMC audits:
+
+    - **(v)** professional indemnity insurance:
+
+  - **(d)** prescribing conditions or matters that conditions may relate to for the purposes of section 49(2)﻿(c):
 
   - **(e)** prescribing the manner in which a quality review must be carried out (including prescribing matters that must be considered, reviewed, or tested):
 
@@ -46,12 +64,27 @@
 
   - **(l)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
+- **(1A)** Any regulations made under subsection (1)﻿(ca) relating to professional indemnity insurance may, without limitation,—
+
+  - **(a)** specify the terms and conditions upon which insurance is to be available, and any circumstances in which insurance cover may be excluded or modified:
+
+  - **(b)** specify the minimum terms and conditions that an insurance policy must satisfy:
+
+  - **(c)** specify circumstances in which a body corporate or any class of bodies corporate is exempt from the requirements:
+
+  - **(d)** require a body corporate to have arrangements in place that ensure that an accredited body can ascertain whether the insurance is being maintained in accordance with the regulations.
+
 - **(2)** The Registrar or the FMA may refuse to perform a function or exercise a power until a prescribed fee, charge, or cost is paid.
 
-- **(3)** Regulations made under subsection (1)(i) or (j) may—
+- **(3)** Regulations made under subsection (1)﻿(i) or (j) may—
 
   - **(a)** prescribe the method of payment of a fee, charge, or cost; and
 
   - **(b)** authorise the Registrar or the FMA to refund or waive, in whole or in part and on any prescribed conditions, payment of a fee, charge, or cost in relation to any person or class of persons.
 
 - **(4)** Any fee, charge, cost, or other amount payable to the Registrar or the FMA by or under this Act is recoverable by the Registrar or the FMA in any court of competent jurisdiction as a debt due to the Registrar or the FMA.
+
+## History
+
+- Section 84(1)﻿(ca): inserted, on 1 July 2015, by section 23(1) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 84(1A): inserted, on 1 July 2015, by section 23(2) of the Auditor Regulation Amendment Act 2014 (2014 No 62).

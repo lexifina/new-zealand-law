@@ -4,7 +4,7 @@
 
   - **(a)** decline to issue a licence to the person; or
 
-  - **(b)** include conditions under section 15(1)(b) or (c) on the person's licence or proposed licence (or to act under section 15(3)); or
+  - **(b)** include conditions under section 15(1)﻿(b) or (c) on the person's licence or proposed licence (or to act under section 15(3)); or
 
   - **(c)** suspend or cancel his or her licence; or
 
@@ -14,7 +14,7 @@
 
   - **(f)** make any other order under subpart 6 or 7 in respect of the person.
 
-- **(2)** A person may appeal to a District Court against any decision of a disciplinary body to cancel or suspend his or her licence unless the rules of the accredited body provide for an appeal against the decision to a body established to hear appeals against the decision (for example, the Appeals Council referred to in section 6(1)(h) of the New Zealand Institute of Chartered Accountants Act 1996).
+- **(2)** A person may appeal to a District Court against any decision of a disciplinary body to cancel or suspend his or her licence unless the rules of the accredited body provide for an appeal against the decision to a body established to hear appeals against the decision (for example, the Appeals Council referred to in section 6(1)﻿(h) of the New Zealand Institute of Chartered Accountants Act 1996).
 
 - **(3)** An appeal to a District Court under this section must be brought—
 

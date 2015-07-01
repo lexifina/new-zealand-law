@@ -22,7 +22,7 @@
 
 - [Section 8: Auditors in respect of FMC audits must be licensed](sections/0008-auditors-in-respect-of-fmc-audits-must-be-licensed.md)
 - [Section 9: Audit firms engaged or appointed to act as auditor in respect of FMC audits must be registered](sections/0009-audit-firms-engaged-or-appointed-to-act-as-auditor-in-respect-of-fmc-a.md)
-- [Section 10: Partners who are responsible if FMC audit not carried out in accordance with requirements](sections/0010-partners-who-are-responsible-if-fmc-audit-not-carried-out-in-accordanc.md)
+- [Section 10: Partners or directors who are responsible if FMC audit not carried out in accordance with requirements](sections/0010-partners-or-directors-who-are-responsible-if-fmc-audit-not-carried-out.md)
 - [Section 10A: Licence and registration requirements do not apply if FMA exemption applies](sections/0010a-licence-and-registration-requirements-do-not-apply-if-fma-exemption-ap.md)
 
 ### Part 2: Licences, registration, accreditation, and role of FMA
@@ -75,7 +75,7 @@
 - [Section 26: FMA may authorise registration of overseas audit firms](sections/0026-fma-may-authorise-registration-of-overseas-audit-firms.md)
 - [Section 27: Registration of audit firm](sections/0027-registration-of-audit-firm.md)
 - [Section 28: Registration subject to conditions](sections/0028-registration-subject-to-conditions.md)
-- [Section 29: Cancellation of registration](sections/0029-cancellation-of-registration.md)
+- [Section 29: Cancellation or suspension of registration](sections/0029-cancellation-or-suspension-of-registration.md)
 - [Section 30: Relevant body must give notice before exercising power](sections/0030-relevant-body-must-give-notice-before-exercising-power.md)
 - [Section 31: Appeals in respect of registration matters](sections/0031-appeals-in-respect-of-registration-matters.md)
 

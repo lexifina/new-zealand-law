@@ -14,7 +14,7 @@
 
     - **(ii)** cancelled; and
 
-  - **(c)** a notice may be given to the Registrar under section 29 to cancel the registration of the audit firm.
+  - **(c)** a notice may be given to the Registrar under section 29 to cancel or suspend the registration of the audit firm.
 
 - **(2)** If a licensed auditor fails to comply with a direction given to him or her under section 70,—
 
@@ -30,5 +30,6 @@
 
 ## History
 
-- Section 71(1)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 71(2)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 71(1)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 71(1)﻿(c): amended, on 1 July 2015, by section 17 of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 71(2)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

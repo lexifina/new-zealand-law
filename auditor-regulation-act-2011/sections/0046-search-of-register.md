@@ -22,8 +22,8 @@
 
   - **(b)** by a person for a purpose referred to in section 40.
 
-- **(4)** A person who searches the register for personal information in breach of this section must be treated, for the purposes of Part 8 of the Privacy Act 1993, as having breached an information privacy principle under section 66(1)(a)(i) of that Act.
+- **(4)** A person who searches the register for personal information in breach of this section must be treated, for the purposes of Part 8 of the Privacy Act 1993, as having breached an information privacy principle under section 66(1)﻿(a)﻿(i) of that Act.
 
 ## History
 
-- Section 46(2)(d): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 46(2)﻿(d): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

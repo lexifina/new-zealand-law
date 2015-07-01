@@ -6,4 +6,4 @@
 
   - **(b)** is otherwise a fit and proper person to hold a licence.
 
-- **(2)** The application must be accompanied by payment of the prescribed registration fee (which the accredited body must either send to the Registrar under section 14(1)(c) or refund to the applicant if the licence is not issued).
+- **(2)** The application must be accompanied by payment of the prescribed registration fee (which the accredited body must either send to the Registrar under section 14(1)﻿(c) or refund to the applicant if the licence is not issued).

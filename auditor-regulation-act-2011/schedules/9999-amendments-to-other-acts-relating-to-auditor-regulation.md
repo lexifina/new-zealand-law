@@ -10,8 +10,6 @@ Section 2(1): insert in their appropriate alphabetical order:
 
 **registered audit firm** has the same meaning as in section 6 of the Auditor Regulation Act 2011
 
-.
-
 Section 98(2): omit at the time of the appointment and substitute from time to time.
 
 Section 98: insert after subsection (2):
@@ -60,8 +58,6 @@ Section 199(1): insert after paragraph (a):
 
 - **(ab)** the person is a licensed auditor; or
 
-.
-
 Section 199: insert after subsection (1):
 
 - **(1A)** However, if the company is an issuer, a person must not be appointed or act as an auditor of the company unless he or she is a licensed auditor.
@@ -74,8 +70,6 @@ Definition of **law enforcement or regulatory agency** in section 4: add:
 
 - **(i)** an accredited body (within the meaning of section 6(1) of the Auditor Regulation Act 2011)
 
-.
-
 Part 1 of Schedule 1: insert before the item relating to the Financial Advisers Act 2008 Auditor Regulation Act 2011.
 
 ### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
@@ -85,8 +79,6 @@ Section 2: insert in their appropriate alphabetical order:
 **licensed auditor** has the same meaning as in section 6 of the Auditor Regulation Act 2011
 
 **registered audit firm** has the same meaning as in section 6 of the Auditor Regulation Act 2011
-
-.
 
 Section 63(1): repeal and substitute:
 
@@ -193,13 +185,13 @@ New section 15A: insert after section 15:
 
 Section 32: insert after subsection (1):
 
-- **(1A)** The Auditor-General must, before appointing a person to act as the auditor of an issuer under subsection (1)(a) or (b), be satisfied that the person—
+- **(1A)** The Auditor-General must, before appointing a person to act as the auditor of an issuer under subsection (1)﻿(a) or (b), be satisfied that the person—
 
   - **(a)** meets the prescribed minimum standards for the issue of a licence prescribed under subpart 3 of Part 2 of the Auditor Regulation Act 2011; or
 
   - **(b)** has the competence, qualifications, and experience that are equivalent to, or as satisfactory as, those standards.
 
-- **(1B)** The Auditor-General must, before appointing a partnership to act as the auditor of an issuer under subsection (1)(c), be satisfied that the partnership—
+- **(1B)** The Auditor-General must, before appointing a partnership to act as the auditor of an issuer under subsection (1)﻿(c), be satisfied that the partnership—
 
   - **(a)** meets the prescribed minimum standards for the registration of an audit firm prescribed under subpart 3 of Part 2 of the Auditor Regulation Act 2011; or
 
@@ -232,5 +224,3 @@ Definition of **auditor** in section 2(1): repeal and substitute:
 - **(a)** a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996); or
 
 - **(b)** a licensed auditor (within the meaning of section 6 of the Auditor Regulation Act 2011)
-
-.

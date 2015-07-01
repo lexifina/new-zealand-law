@@ -10,7 +10,7 @@
 
     - **(ii)** meeting the prescribed minimum standards; or
 
-    - **(iii)** being required to comply with the requirements referred to in section 12(1)(c); and
+    - **(iii)** being required to comply with the requirements referred to in section 12(1)﻿(c); and
 
   - **(b)** includes any change that may be prescribed.
 

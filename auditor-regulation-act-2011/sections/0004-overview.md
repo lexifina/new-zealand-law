@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 4(1)(a)(i): amended, on 1 April 2014, by section 128(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4(1)﻿(a)﻿(i): amended, on 1 April 2014, by section 128(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

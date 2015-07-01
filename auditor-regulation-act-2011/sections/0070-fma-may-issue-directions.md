@@ -22,7 +22,7 @@
 
   - **(b)** otherwise with reasonable care, diligence, and skill.
 
-- **(4)** The FMA may give directions to the audit firm or the licensed auditor that require the audit firm or the licensed auditor, within the time and in the manner specified by the FMA in the directions, to take reasonable steps to mitigate or remedy the failure to carry out the FMC audit in accordance with the matters referred to in subsection (3)(a) or otherwise with reasonable care, diligence, and skill (for example, by making a public announcement relating to the auditor's report).
+- **(4)** The FMA may give directions to the audit firm or the licensed auditor that require the audit firm or the licensed auditor, within the time and in the manner specified by the FMA in the directions, to take reasonable steps to mitigate or remedy the failure to carry out the FMC audit in accordance with the matters referred to in subsection (3)﻿(a) or otherwise with reasonable care, diligence, and skill (for example, by making a public announcement relating to the auditor's report).
 
 - **(5)** However, the FMA may not require a person, under subsection (4), to pay compensation to any other person in respect of the failure.
 
@@ -30,8 +30,8 @@
 
 ## History
 
-- Section 70(1)(a)(i): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 70(1)(b): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 70(1)﻿(a)﻿(i): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 70(1)﻿(b): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 70(3): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 70(3)(a)(i): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 70(3)﻿(a)﻿(i): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 70(4): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

@@ -2,13 +2,13 @@
 
 - **(1)** A licence issued to a person by an accredited body or the FMA—
 
-  - **(a)** must be subject to any applicable conditions of the kinds prescribed under section 32(1)(b)(i); and
+  - **(a)** must be subject to any applicable conditions of the kinds prescribed under section 32(1)﻿(b)﻿(i); and
 
-  - **(b)** may be subject to any other conditions of a kind prescribed under section 32(1)(b)(ii) that the accredited body or the FMA thinks fit; and
+  - **(b)** may be subject to any other conditions of a kind prescribed under section 32(1)﻿(b)﻿(ii) that the accredited body or the FMA thinks fit; and
 
   - **(c)** must specify a condition relating to the kinds of FMC audits in respect of which the person is authorised to act under the licence.
 
-- **(2)** The condition under subsection (1)(c) may specify that the person is authorised to act in respect of all kinds of FMC audits.
+- **(2)** The condition under subsection (1)﻿(c) may specify that the person is authorised to act in respect of all kinds of FMC audits.
 
 - **(3)** The accredited body or the FMA may, at any time after the licence is issued, vary, remove, add to, or substitute any conditions of the licence.
 
@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 15(1)(c): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 15(1)﻿(c): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 15(2): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

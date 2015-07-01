@@ -16,10 +16,16 @@
 
 - **(6)** If A was the relevant body under subpart 2 in respect of a registered audit firm,—
 
-  - **(a)** the cancellation or suspension of A's accreditation under section 59 does not result in the cancellation or suspension of the registration of the audit firm; but
+  - **(a)** the registration of the audit firm must be treated as cancelled if A's accreditation is cancelled under section 59; and
 
-  - **(b)** the FMA may order, on the terms and conditions that it thinks fit, that another accredited body may act as the relevant body under that subpart (and that other accredited body may be the FMA acting under section 91).
+  - **(b)** the registration of the audit firm must be treated as suspended during the period in which A's accreditation is suspended (if A's accreditation is suspended under section 59); but
+
+  - **(c)** the FMA may order that paragraph (a) or (b) does not apply in respect of 1 or more classes of audit firm.
+
+- **(7)** If 1 or more classes of audit firm continue to be registered as the result of an order under subsection (6)﻿(c), the FMA may order, on the terms and conditions that it thinks fit, that another accredited body may act as the relevant body under subpart 2 (and that other accredited body may be the FMA acting under section 91).
 
 ## History
 
 - Section 61(4): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 61(6): replaced, on 1 July 2015, by section 15 of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 61(7): inserted, on 1 July 2015, by section 15 of the Auditor Regulation Amendment Act 2014 (2014 No 62).

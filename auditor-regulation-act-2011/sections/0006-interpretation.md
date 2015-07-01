@@ -12,11 +12,13 @@
 
   **Auditor-General** has the same meaning as in section 4 of the Public Audit Act 2001
 
+  **company** has the same meaning as in section 2(1) of the Companies Act 1993
+
   **director** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
 
   **disciplinary body**,—
 
-  - **(a)** in relation to the Institute, means the Disciplinary Tribunal referred to in section 6(1)(g) of the New Zealand Institute of Chartered Accountants Act 1996:
+  - **(a)** in relation to the Institute, means the Disciplinary Tribunal referred to in section 6(1)﻿(g) of the New Zealand Institute of Chartered Accountants Act 1996:
 
   - **(b)** in relation to any other accredited body, means the tribunal, committee, or other body that has been—
 
@@ -24,7 +26,7 @@
 
     - **(ii)** approved by the FMA to act as the disciplinary body
 
-  **engagement partner**, in respect of an FMC audit where an audit firm is acting, means the partner or other person in the firm who is responsible for the audit and the performance of the audit, and for the audit report that is issued on behalf of the firm
+  **engagement partner or director**, in respect of an FMC audit where an audit firm is acting, means the partner, director, or other person in the firm who is responsible for the audit and the performance of the audit, and for the audit report that is issued on behalf of the firm
 
   **financial statements** has the same meaning as in section 6 of the Financial Reporting Act 2013
 
@@ -72,19 +74,21 @@
 
   - **(a)** a limited partnership that is registered under section 51 of the Limited Partnerships Act 2008; or
 
-  - **(b)** a partnership formed or incorporated outside New Zealand that is—
-
-    - **(i)** an overseas limited partnership within the meaning of the Limited Partnerships Act 2008; or
-
-    - **(ii)** a body corporate
+  - **(b)** an overseas limited partnership within the meaning of the Limited Partnerships Act 2008
 
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
   **member** means, in relation to an accredited body, a person to whom the accredited body has issued a licence
 
-  **overseas audit firm** means an audit firm that is a partnership where a majority of the partners are ordinarily resident in a country, state, or territory outside New Zealand
+  **overseas audit firm** means an audit firm that is—
+
+  - **(a)** a partnership where a majority of the partners are ordinarily resident in a country, state, or territory outside New Zealand; or
+
+  - **(b)** an overseas company
 
   **overseas auditor** means a person who is entitled to act as an auditor in a country, state, or territory outside New Zealand that is prescribed for the purposes of this definition
+
+  **overseas company** means a body corporate that is incorporated outside New Zealand
 
   **prescribed minimum standards** means the prescribed minimum standards for the issue of a licence or for the registration of an audit firm (as the case may be) prescribed under subpart 3 of Part 2
 
@@ -131,12 +135,18 @@
 ## History
 
 - Section 6(1) *auditing and assurance standard*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *company*: inserted, on 1 July 2015, by section 4(5) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 6(1) *director*: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 6(1) *engagement partner*: amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *engagement partner*: repealed, on 1 July 2015, by section 4(1) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 6(1) *engagement partner or director*: inserted, on 1 July 2015, by section 4(1) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 6(1) *engagement partner or director*: amended, on 1 July 2015, by section 4(2) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
 - Section 6(1) *financial statements*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *FMC audit*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *FMC reporting entity*: inserted, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *group financial statements*: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *issuer*: repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *issuer audit*: repealed, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 6(2)(a): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *limited partnership* paragraph (b): replaced, on 1 July 2015, by section 4(3) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 6(1) *overseas audit firm*: replaced, on 1 July 2015, by section 4(4) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 6(1) *overseas company*: inserted, on 1 July 2015, by section 4(5) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 6(2)﻿(a): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

@@ -28,7 +28,7 @@
 
   - **(c)** the date of registration; and
 
-  - **(d)** the names of all of the partners and employees of the firm that are licensed auditors; and
+  - **(d)** the names of all of the partners, directors, and employees of the firm that are licensed auditors; and
 
   - **(e)** the conditions placed on the registration that are currently in force; and
 
@@ -42,8 +42,9 @@
 
   - **(c)** any other information or documentation that the Registrar considers necessary or desirable for the purposes of the register.
 
-- **(4)** The Registrar must remove from the register information about a former licensed auditor contained in the register under subsection (3)(a) if the last licence held by the person was cancelled or expired more than 7 years ago.
+- **(4)** The Registrar must remove from the register information about a former licensed auditor contained in the register under subsection (3)﻿(a) if the last licence held by the person was cancelled or expired more than 7 years ago.
 
 ## History
 
-- Section 41(1)(f): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 41(1)﻿(f): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 41(2)﻿(d): amended, on 1 July 2015, by section 14 of the Auditor Regulation Amendment Act 2014 (2014 No 62).

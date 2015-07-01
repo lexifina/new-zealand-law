@@ -4,7 +4,7 @@
 
   - **(a)** will implement and maintain audit regulatory systems that are adequate and effective; and
 
-  - **(b)** meets the minimum standards for the grant of accreditation prescribed under section 32(1)(e); and
+  - **(b)** meets the minimum standards for the grant of accreditation prescribed under section 32(1)﻿(e); and
 
   - **(c)** is a fit and proper person to perform regulatory functions for the purposes of this Act.
 

@@ -1,6 +1,6 @@
 # Section 22: Procedure relating to exercise of cancellation or suspension powers
 
-- **(1)** A relevant authority must not cancel a licence under section 20(1)(b)(ii) to (vi) or (c) or suspend a licence under section 21(1) unless—
+- **(1)** A relevant authority must not cancel a licence under section 20(1)﻿(b)﻿(ii) to (vi) or (c) or suspend a licence under section 21(1) unless—
 
   - **(a)** the relevant authority gives the licensed auditor at least 10 working days' written notice of the following matters before it exercises the power:
 

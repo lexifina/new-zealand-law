@@ -18,11 +18,15 @@
 
   - **(b)** the accredited body has asked the FMA to act under this subpart in respect of the matter.
 
-- **(3)** In this subpart, an **investigation** is an investigation into the conduct of a licensed auditor in respect of 1 or more FMC audits (whether he or she holds a licence issued under section 11 or 12).
+- **(3)** In this subpart, an **investigation** is an investigation into the conduct of either or both of the following:
+
+  - **(a)** a licensed auditor in respect of 1 or more FMC audits (whether he or she holds a licence issued under section 11 or 12):
+
+  - **(b)** a registered audit firm in respect of 1 or more FMC audits (whether the firm's registration is authorised under section 25 or 26).
 
 - **(4)** This subpart does not limit any other powers of the FMA, under any other enactment, to investigate or inquire into any matter.
 
 ## History
 
 - Section 75(2): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 75(3): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 75(3): replaced, on 1 July 2015, by section 18 of the Auditor Regulation Amendment Act 2014 (2014 No 62).

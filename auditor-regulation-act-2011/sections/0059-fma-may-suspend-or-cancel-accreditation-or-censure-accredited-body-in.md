@@ -34,8 +34,8 @@
 
 - **(3)** However, the FMA may only cancel or suspend the accreditation of an accredited body if the FMA is satisfied on reasonable grounds that—
 
-  - **(a)** the failure or failures referred to in subsection (1)(a) (as the case may be) are serious or persistent; or
+  - **(a)** the failure or failures referred to in subsection (1)﻿(a) (as the case may be) are serious or persistent; or
 
-  - **(b)** in the case of subsection (1)(b), the audit regulatory systems of the accredited body are seriously inadequate or ineffective.
+  - **(b)** in the case of subsection (1)﻿(b), the audit regulatory systems of the accredited body are seriously inadequate or ineffective.
 
-- **(4)** The FMA may order that an order under subsection (2)(a), (b), or (c) is to take effect immediately or at some later time.
+- **(4)** The FMA may order that an order under subsection (2)﻿(a), (b), or (c) is to take effect immediately or at some later time.

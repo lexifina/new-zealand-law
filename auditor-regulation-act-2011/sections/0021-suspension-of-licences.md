@@ -8,7 +8,7 @@
 
     - **(ii)** has failed to comply with section 13, 85(3), or 86(3); or
 
-    - **(iii)** has not satisfied the requirements of a competence programme that he or she is required to complete (in the case of a licence issued under section 11) or has failed to comply with the requirements referred to in section 12(1)(c) (in the case of a licence issued under section 12); or
+    - **(iii)** has not satisfied the requirements of a competence programme that he or she is required to complete (in the case of a licence issued under section 11) or has failed to comply with the requirements referred to in section 12(1)﻿(c) (in the case of a licence issued under section 12); or
 
   - **(b)** that 1 or more FMC audits carried out by the person are not being, or have not been, carried out—
 
@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 21(1)(b): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 21(1)(b)(i): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 21(1)﻿(b): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 21(1)﻿(b)﻿(i): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

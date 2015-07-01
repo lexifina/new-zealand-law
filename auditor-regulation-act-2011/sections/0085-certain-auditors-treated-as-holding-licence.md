@@ -4,7 +4,7 @@
 
   - **(a)** immediately before the commencement of this section, is a chartered accountant who has, at any time within the 2-year period before that commencement, acted as the auditor in respect of an issuer audit; and
 
-  - **(b)** satisfies the transitional requirements prescribed under section 32(1)(g) for the purposes of this section.
+  - **(b)** satisfies the transitional requirements prescribed under section 32(1)﻿(g) for the purposes of this section.
 
 - **(2)** The person must, on and after the commencement of this section, be treated as holding a licence issued by the Institute under section 11 that—
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 85(2)(b): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 85(2)﻿(b): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

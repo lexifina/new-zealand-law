@@ -6,7 +6,7 @@ The purpose of the register is—
 
   - **(i)** determine whether a person is a licensed auditor and, if so, the status and relevant history of the person's licence; and
 
-  - **(ii)** determine whether a partnership is a registered audit firm and, if so, the status and relevant history of the firm's registration; and
+  - **(ii)** determine whether a partnership, a company, or an overseas company is a registered audit firm and, if so, the status and relevant history of the firm's registration; and
 
   - **(iii)** choose a suitable person or audit firm to carry out an FMC audit; and
 
@@ -16,4 +16,5 @@ The purpose of the register is—
 
 ## History
 
-- Section 40(a)(iii): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 40(a)﻿(ii): amended, on 1 July 2015, by section 13 of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 40(a)﻿(iii): amended, on 1 April 2014, by section 128(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

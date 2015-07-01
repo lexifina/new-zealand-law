@@ -32,7 +32,7 @@
 
   - **(b)** accompanied by payment of the prescribed fee for the application (if any); and
 
-  - **(c)** accompanied by payment of the prescribed registration fee (which the FMA must either send to the Registrar under section 14(1)(c) or refund to the applicant if the licence is not issued).
+  - **(c)** accompanied by payment of the prescribed registration fee (which the FMA must either send to the Registrar under section 14(1)﻿(c) or refund to the applicant if the licence is not issued).
 
 - **(4)** Every applicant under subsection (1) must provide to the FMA the information that is required by the FMA to assist it in determining the application.
 
@@ -40,5 +40,5 @@
 
 ## History
 
-- Section 12(1)(e)(i): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 12(1)(e)(iii): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 12(1)﻿(e)﻿(i): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 12(1)﻿(e)﻿(iii): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

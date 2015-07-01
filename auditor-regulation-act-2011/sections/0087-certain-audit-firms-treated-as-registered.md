@@ -6,7 +6,7 @@
 
   - **(b)** has, at any time within the 2-year period before that commencement, been appointed or engaged to act as the auditor in respect of an issuer audit; and
 
-  - **(c)** satisfies the transitional requirements prescribed under section 32(1)(g) for the purposes of this section.
+  - **(c)** satisfies the transitional requirements prescribed under section 32(1)﻿(g) for the purposes of this section.
 
 - **(2)** However, this section does not apply to an overseas audit firm or a limited partnership.
 

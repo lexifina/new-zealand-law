@@ -16,5 +16,5 @@ In prescribing matters under this subpart, the FMA must be guided by the followi
 
 ## History
 
-- Section 35(a)(i): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 35(a)﻿(i): amended, on 1 April 2014, by section 128(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 35(c): amended, on 1 April 2014, by section 128(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
