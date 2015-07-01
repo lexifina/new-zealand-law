@@ -2,7 +2,7 @@
 
 - **(1)** The rate of parental leave payment payable to any employee is the lesser of—
 
-  - **(a)** $325 per week (or any adjusted amount set under section 71N or any other amount set under section 71O); and
+  - **(a)** $516.85 per week (or any adjusted amount set under section 71N or any other amount set under section 71O); and
 
   - **(b)** the greater of—
 
@@ -12,7 +12,7 @@
 
 - **(1A)** The rate of parental leave payment payable to any self-employed person is the lesser of—
 
-  - **(a)** $357.30 per week (or any adjusted amount set under section 71N or any other amount set under section 71O); and
+  - **(a)** $516.85 per week (or any adjusted amount set under section 71N or any other amount set under section 71O); and
 
   - **(b)** the greater of—
 
@@ -27,12 +27,12 @@
 ## History
 
 - Section 71M: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 71M(1)(a): $504.10 is the adjusted amount for the purposes of section 71M(1)(a), on 1 July 2014, by regulation 3 of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2014 (LI 2014/174).
-- Section 71M(1)(a): amended, on 1 July 2006, by section 36(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71M(1)(b)(i): amended, on 1 July 2006, by section 36(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71M(1)(b)(i): amended, on 1 April 2004, by section 91(2) of the Holidays Act 2003 (2003 No 129).
+- Section 71M(1)﻿(a): $516.85 is the adjusted amount for the purposes of section 71M(1)﻿(a), on 1 July 2015, by regulation 3 of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109).
+- Section 71M(1)﻿(a): amended, on 1 July 2006, by section 36(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71M(1)﻿(b)﻿(i): amended, on 1 July 2006, by section 36(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71M(1)﻿(b)﻿(i): amended, on 1 April 2004, by section 91(2) of the Holidays Act 2003 (2003 No 129).
 - Section 71M(1A): inserted, on 1 July 2006, by section 36(3) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71M(1A)(a): $504.10 is the adjusted amount for the purposes of section 71M(1A)(a), on 1 July 2014, by regulation 3 of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2014 (LI 2014/174).
-- Section 71M(1A)(b)(ii): $142.50 is the minimum amount of parental leave payment for a self-employed person for the purposes of section 71M(1A)(b)(ii), on 1 July 2014, by regulation 4 of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2014 (LI 2014/174).
+- Section 71M(1A)﻿(a): $516.85 is the adjusted amount for the purposes of section 71M(1A)﻿(a), on 1 July 2015, by regulation 3 of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109).
+- Section 71M(1A)﻿(b)﻿(ii): $147.50 is the minimum amount of parental leave payment for a self-employed person for the purposes of section 71M(1A)﻿(b)﻿(ii), on 1 July 2015, by regulation 4 of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109).
 - Section 71M(1B): inserted, on 1 July 2006, by section 36(3) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71M(2): repealed, on 1 July 2006, by section 36(4) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).

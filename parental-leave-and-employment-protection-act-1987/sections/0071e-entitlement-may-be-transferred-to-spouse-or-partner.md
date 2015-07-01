@@ -1,6 +1,6 @@
 # Section 71E: Entitlement may be transferred to spouse or partner
 
-- **(1)** An eligible employee (within the meaning of section 71CA(1)(a) or (b)) or an eligible self-employed person may transfer all or part of his or her entitlement to a parental leave payment in respect of a child to his or her spouse or partner if any of subsections (2) to (4) applies to the spouse or partner.
+- **(1)** An eligible employee (within the meaning of section 71CA(1)﻿(a) or (b)) or an eligible self-employed person may transfer all or part of his or her entitlement to a parental leave payment in respect of a child to his or her spouse or partner if any of subsections (2) to (4) applies to the spouse or partner.
 
 - **(2)** The spouse or partner is an employee who—
 
@@ -8,7 +8,7 @@
 
   - **(b)** takes parental leave from his or her employment in respect of a child; and
 
-  - **(c)** meets the criteria for parental leave under any of sections 7(b), 8(1)(b), 17(c), 18(1)(b), 23(b), or 24(1)(b).
+  - **(c)** meets the criteria for parental leave under any of sections 7(b), 8(1)﻿(b), 17(c), 18(1)﻿(b), 23(b), or 24(1)﻿(b).
 
 - **(3)** The spouse or partner is a self-employed person who—
 

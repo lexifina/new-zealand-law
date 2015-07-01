@@ -1,6 +1,6 @@
 # Section 71O: Discretionary increases in payment amount by Order in Council
 
-- **(1)** The Governor-General may, at any time, by Order in Council made on the recommendation of the Minister, increase the rate of parental leave payment that applies under section 71M(1)(a) and section 71M(1A)(a).
+- **(1)** The Governor-General may, at any time, by Order in Council made on the recommendation of the Minister, increase the rate of parental leave payment that applies under section 71M(1)﻿(a) and section 71M(1A)﻿(a).
 
 - **(2)** The Minister, in making the recommendation, may base his or her decision on any factors that he or she thinks fit.
 

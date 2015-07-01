@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 49(1)(b)(ii): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 49(2)(b)(i): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 49(1)﻿(b)﻿(ii): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 49(2)﻿(b)﻿(i): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).

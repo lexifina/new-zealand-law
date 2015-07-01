@@ -8,7 +8,7 @@ Partner's/paternity leave may, at the option of the employee, begin—
 
   - **(ii)** ending with the close of the 21st day after the actual date of delivery or, where the child is discharged from a hospital or a similar establishment more than 21 days after the actual date of delivery, the close of the day on which the child is discharged from that hospital or establishment; or
 
-- **(b)** in the case of adoption, on any date in the period beginning on the 21st day before the date applicable under section 18(1)(b) and ending with the close of the 21st day after the date so applicable.
+- **(b)** in the case of adoption, on any date in the period beginning on the 21st day before the date applicable under section 18(1)﻿(b) and ending with the close of the 21st day after the date so applicable.
 
 ## History
 

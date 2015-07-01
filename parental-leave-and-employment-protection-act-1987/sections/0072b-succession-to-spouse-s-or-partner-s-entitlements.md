@@ -16,7 +16,7 @@
 
   - **(a)** an employee, and—
 
-    - **(i)** meets the criteria for parental leave under any of sections 7(b), 8(1)(b), 17(c), 18(1)(b), 23(b), or 24(1)(b); and
+    - **(i)** meets the criteria for parental leave under any of sections 7(b), 8(1)﻿(b), 17(c), 18(1)﻿(b), 23(b), or 24(1)﻿(b); and
 
     - **(ii)** gives reasonable notice to his or her employer, and to the department (if the employee had applied for a parental leave payment under Part 7A), of his or her wish to succeed under this section; or
 

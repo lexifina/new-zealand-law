@@ -19,7 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2014 (LI 2014/174): regulations 3, 4
+Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109): regulations 3, 4
 
 Parental Leave and Employment Protection Amendment Act 2014
 
@@ -33,7 +33,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Holidays Amendment Act 2010 (2010 No 126): section 18
 
-Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)(b)
+Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)﻿(b)
 
 Income Tax Act 2007 (2007 No 97): sections ZA 1(1), ZA 2(1)
 

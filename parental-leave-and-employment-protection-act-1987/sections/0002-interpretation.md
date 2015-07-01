@@ -40,7 +40,7 @@
 
     - **(ii)** any employment agreement
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
   **midwife** means a health practitioner who is, or is deemed to be, registered with the Midwifery Council established by section 114(3) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of midwifery
 
@@ -90,7 +90,7 @@
 
   **union** means a union registered under the Employment Relations Act 2000.
 
-- **(2)** Where it is necessary, for the purpose of applying any of the provisions of sections 7(b), 8(1)(b), 17(c), 18(1)(b), 23(b), 24(1)(b), and 43, to ascertain, in relation to any of the circumstances mentioned in clauses 1 to 5 of Schedule 1,—
+- **(2)** Where it is necessary, for the purpose of applying any of the provisions of sections 7(b), 8(1)﻿(b), 17(c), 18(1)﻿(b), 23(b), 24(1)﻿(b), and 43, to ascertain, in relation to any of the circumstances mentioned in clauses 1 to 5 of Schedule 1,—
 
   - **(a)** whether any employee has remained in the employment of the same employer during any period of time; or
 
@@ -98,7 +98,7 @@
 
   the provisions of Schedule 1 shall apply.
 
-- **(3)** Section 72A applies if it is necessary, for the purpose of applying any of the provisions of sections 7(b), 8(1)(b), 17(c), 18(1)(b), 23(b), and 24(1)(b), to ascertain whether an employee will have been in the employment of the same employer for at least an average of 10 hours a week during a 12-month period (or 6-month period, as the case may be).
+- **(3)** Section 72A applies if it is necessary, for the purpose of applying any of the provisions of sections 7(b), 8(1)﻿(b), 17(c), 18(1)﻿(b), 23(b), and 24(1)﻿(b), to ascertain whether an employee will have been in the employment of the same employer for at least an average of 10 hours a week during a 12-month period (or 6-month period, as the case may be).
 
 ## History
 
@@ -114,16 +114,16 @@
 - Section 2(1) *Employment Tribunal*: repealed, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) *expected date of delivery*: substituted, on 1 July 2002, by section 10 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(1) *extended leave* paragraph (b): amended, on 1 July 2002, by section 7(5) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) *extended leave* paragraph (b)(ii): amended, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) *extended leave* paragraph (b)﻿(ii): amended, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(1) *maternity leave* paragraph (b): amended, on 1 July 2002, by section 7(5) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) *maternity leave* paragraph (b)(ii): amended, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) *maternity leave* paragraph (b)﻿(ii): amended, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *midwife*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *Minister*: inserted, on 1 July 2002, by section 7(4) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(1) *parental leave* paragraph (a): substituted, on 1 July 2006, by section 8(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 2(1) *parental leave* paragraph (ab): inserted, on 1 July 2006, by section 8(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 2(1) *parental leave* paragraph (b): amended, on 1 July 2002, by section 7(5) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 2(1) *parental leave* paragraph (b)(ii): amended, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2(1) *parental leave* paragraph (b)﻿(ii): amended, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(1) *partner*: inserted, on 26 April 2005, by section 3(1) of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 - Section 2(1) *partner's/paternity leave*: inserted, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 2(1) *paternity leave*: repealed, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).

@@ -26,7 +26,7 @@
 
 - **(3)** The Minister must not make that recommendation without first consulting with any persons or organisations that the Minister considers appropriate, having regard to the subject matter of the proposed regulations.
 
-- **(4)** Regulations made under subsection (1)(ad) or (ae),—
+- **(4)** Regulations made under subsection (1)﻿(ad) or (ae),—
 
   - **(a)** if made on or before 30 June in any year, expire on the close of December of that year except in so far as they are expressly confirmed by Act of Parliament passed during that year; and
 
@@ -38,13 +38,13 @@
 
 ## History
 
-- Section 73(1)(aa): inserted, on 31 March 2002, by section 5(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 73(1)(ab): inserted, on 31 March 2002, by section 5(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 73(1)(aba): inserted, on 17 May 2006, by section 45(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 73(1)(ac): inserted, on 31 March 2002, by section 5(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 73(1)(ad): inserted, on 31 March 2002, by section 5(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 73(1)(ada): inserted, on 17 May 2006, by section 45(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 73(1)(ae): inserted, on 31 March 2002, by section 5(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(1)﻿(aa): inserted, on 31 March 2002, by section 5(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(1)﻿(ab): inserted, on 31 March 2002, by section 5(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(1)﻿(aba): inserted, on 17 May 2006, by section 45(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 73(1)﻿(ac): inserted, on 31 March 2002, by section 5(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(1)﻿(ad): inserted, on 31 March 2002, by section 5(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(1)﻿(ada): inserted, on 17 May 2006, by section 45(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 73(1)﻿(ae): inserted, on 31 March 2002, by section 5(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 73(2): added, on 31 March 2002, by section 5(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 73(3): added, on 31 March 2002, by section 5(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 73(4): added, on 31 March 2002, by section 5(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).

@@ -1,6 +1,6 @@
 # Section 44: Contributions to superannuation schemes
 
-Nothing in section 43(b)(ii)shall—
+Nothing in section 43(b)﻿(ii) shall—
 
 - **(a)** entitle an employee to have any period counted as service for the purposes of a superannuation scheme if the employee is required to pay contributions in respect of that period and has not done so; or
 

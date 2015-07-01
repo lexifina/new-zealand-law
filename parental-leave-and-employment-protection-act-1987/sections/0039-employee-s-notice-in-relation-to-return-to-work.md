@@ -4,8 +4,8 @@
 
 - **(2)** Where an employee chooses,—
 
-  - **(a)** pursuant to section 45(1)(f), to return to work before the date on which the employee is required to return to work at the end of the parental leave; or
+  - **(a)** pursuant to section 45(1)﻿(f), to return to work before the date on which the employee is required to return to work at the end of the parental leave; or
 
-  - **(b)** pursuant to section 45(1)(g), to end any period of parental leave and begin the period of preference before the date on which the period of preference would otherwise begin,—
+  - **(b)** pursuant to section 45(1)﻿(g), to end any period of parental leave and begin the period of preference before the date on which the period of preference would otherwise begin,—
 
   the employee shall give to the employer not less than 21 days' notice in writing of the date on which the employee intends to return to work or begin the period of preference, as the case may be.

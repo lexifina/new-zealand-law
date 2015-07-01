@@ -1,6 +1,6 @@
 # Section 71N: Annual adjustment of maximum rates of parental leave payment
 
-- **(1)** The rate of parental leave payment that applies under section 71M(1)(a)and section 71M(1A)(a) must be adjusted, by Order in Council, as at 1 July each year by any percentage movement upwards in average ordinary time weekly earnings.
+- **(1)** The rate of parental leave payment that applies under section 71M(1)﻿(a) and section 71M(1A)﻿(a) must be adjusted, by Order in Council, as at 1 July each year by any percentage movement upwards in average ordinary time weekly earnings.
 
 - **(2)** In this section, **average ordinary time weekly earnings** means average ordinary time weekly earnings (employees) as determined by the Quarterly Employment Survey published by Statistics New Zealand.
 

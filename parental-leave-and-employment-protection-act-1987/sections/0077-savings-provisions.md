@@ -26,8 +26,8 @@
 
   - **(b)** commenced after the repeal of the Maternity Leave and Employment Protection Act 1980 in relation to—
 
-    - **(i)** the rights, entitlements, or obligations of any female employee to whom subsection (2)(a) relates; or
+    - **(i)** the rights, entitlements, or obligations of any female employee to whom subsection (2)﻿(a) relates; or
 
-    - **(ii)** the obligations or rights of any employer to whom subsection (2)(b) relates,—
+    - **(ii)** the obligations or rights of any employer to whom subsection (2)﻿(b) relates,—
 
   may be continued and determined in accordance with the provisions of the Maternity Leave and Employment Protection Act 1980.

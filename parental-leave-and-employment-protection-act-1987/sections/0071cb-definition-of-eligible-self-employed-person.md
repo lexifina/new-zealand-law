@@ -26,9 +26,9 @@
 
   - **(c)** unable to work because of any other circumstances that are considered by a Labour Inspector not to disrupt the normal pattern of the person's self-employment.
 
-- **(3)** However, by virtue of subsection (1)(b), a self-employed person is not entitled to parental leave payments in respect of a child if he or she has previously received parental leave payments in respect of that child.
+- **(3)** However, by virtue of subsection (1)﻿(b), a self-employed person is not entitled to parental leave payments in respect of a child if he or she has previously received parental leave payments in respect of that child.
 
 ## History
 
 - Section 71CB: inserted, on 1 July 2006, by section 23 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71CB(2)(a): amended on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 71CB(2)﻿(a): amended on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).

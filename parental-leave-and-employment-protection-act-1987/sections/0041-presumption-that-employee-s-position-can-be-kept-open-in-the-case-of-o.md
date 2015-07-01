@@ -6,7 +6,7 @@
 
   - **(b)** because of the occurrence of a redundancy situation.
 
-- **(2)** In determining whether or not a position is a key position for the purposes of subsection (1)(a), regard may be had, among other things, to—
+- **(2)** In determining whether or not a position is a key position for the purposes of subsection (1)﻿(a), regard may be had, among other things, to—
 
   - **(a)** the size of the employer's enterprise; and
 
