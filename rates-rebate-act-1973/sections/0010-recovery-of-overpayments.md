@@ -19,9 +19,9 @@
 ## History
 
 - Section 10(1): amended, on 1 April 1979, by section 5(2) of the Rates Rebate Amendment Act 1978 (1978 No 35).
-- Section 10(1)(a): amended, on 1 April 1979, by section 5(2) of the Rates Rebate Amendment Act 1978 (1978 No 35).
-- Section 10(1)(a): amended, on 1 April 1979, by section 7 of the Rates Rebate Amendment Act 1978 (1978 No 35).
-- Section 10(1)(b): amended, on 1 April 1979, by section 5(2) of the Rates Rebate Amendment Act 1978 (1978 No 35).
+- Section 10(1)﻿(a): amended, on 1 April 1979, by section 5(2) of the Rates Rebate Amendment Act 1978 (1978 No 35).
+- Section 10(1)﻿(a): amended, on 1 April 1979, by section 7 of the Rates Rebate Amendment Act 1978 (1978 No 35).
+- Section 10(1)﻿(b): amended, on 1 April 1979, by section 5(2) of the Rates Rebate Amendment Act 1978 (1978 No 35).
 - Section 10(2): amended, on 1 April 1979, by section 5(2) of the Rates Rebate Amendment Act 1978 (1978 No 35).
-- Section 10(2)(a): amended, on 1 April 1979, by section 5(2) of the Rates Rebate Amendment Act 1978 (1978 No 35).
-- Section 10(2)(b): amended, on 1 April 1979, by section 5(2) of the Rates Rebate Amendment Act 1978 (1978 No 35).
+- Section 10(2)﻿(a): amended, on 1 April 1979, by section 5(2) of the Rates Rebate Amendment Act 1978 (1978 No 35).
+- Section 10(2)﻿(b): amended, on 1 April 1979, by section 5(2) of the Rates Rebate Amendment Act 1978 (1978 No 35).

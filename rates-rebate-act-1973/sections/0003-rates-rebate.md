@@ -6,9 +6,9 @@
 
     - **(i)** two-thirds of the amount by which those rates exceed $160, reduced by
 
-    - **(ii)** $1 for each $8 by which the ratepayer's income for the preceding tax year exceeded $24,250, that last-mentioned amount being increased by $500 in respect of each person who was a dependant of the ratepayer at the commencement of the rating year in respect of which the application is made; or
+    - **(ii)** $1 for each $8 by which the ratepayer's income for the preceding tax year exceeded $24,440, that last-mentioned amount being increased by $500 in respect of each person who was a dependant of the ratepayer at the commencement of the rating year in respect of which the application is made; or
 
-  - **(b)** $605,—
+  - **(b)** $610,—
 
   whichever amount is the less.
 
@@ -21,10 +21,10 @@
 
 - Section 3(1): replaced, on 1 April 1979, by section 3(1) of the Rates Rebate Amendment Act 1978 (1978 No 35).
 - Section 3(1): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 3(1)(a)(i): amended, on 6 May 1982, by clause 2 of the Rates Rebate Order 1982 (SR 1982/100).
-- Section 3(1)(a)(ii): amended, on 1 July 2014 (but a ratepayer’s entitlement to a rebate for a rating year ending before that date, and the amount (if any) of that rebate, must be determined as if this order had not been made), by clause 3(1) of the Rates Rebate (Specified Amounts) Order 2014 (LI 2014/170).
-- Section 3(1)(a)(ii): amended, on 1 July 2006, by clause 3(b) of the Rates Rebate Order 2006 (SR 2006/60).
-- Section 3(1)(a)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 3(1)(a)(ii): amended, on 1 July 1994, by section 3 of the Rates Rebate Amendment Act 1994 (1994 No 58).
-- Section 3(1)(b): amended, on 1 July 2014 (but a ratepayer’s entitlement to a rebate for a rating year ending before that date, and the amount (if any) of that rebate, must be determined as if this order had not been made), by clause 3(2) of the Rates Rebate (Specified Amounts) Order 2014 (LI 2014/170).
+- Section 3(1)﻿(a)﻿(i): amended, on 6 May 1982, by clause 2 of the Rates Rebate Order 1982 (SR 1982/100).
+- Section 3(1)﻿(a)﻿(ii): amended, on 1 July 2015 (but a ratepayer’s entitlement to a rebate for a rating year ending before that date, and the amount (if any) of that rebate, must be determined as if this order had not been made), by clause 3(1) of the Rates Rebate (Specified Amounts) Order 2015 (LI 2015/99).
+- Section 3(1)﻿(a)﻿(ii): amended, on 1 July 2006, by clause 3(b) of the Rates Rebate Order 2006 (SR 2006/60).
+- Section 3(1)﻿(a)﻿(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1)﻿(a)﻿(ii): amended, on 1 July 1994, by section 3 of the Rates Rebate Amendment Act 1994 (1994 No 58).
+- Section 3(1)﻿(b): amended, on 1 July 2015 (but a ratepayer’s entitlement to a rebate for a rating year ending before that date, and the amount (if any) of that rebate, must be determined as if this order had not been made), by clause 3(2) of the Rates Rebate (Specified Amounts) Order 2015 (LI 2015/99).
 - Section 3(1A): replaced, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).

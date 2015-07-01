@@ -19,9 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Veterans' Support Act 2014 (2014 No 56): section 278
+Rates Rebate (Specified Amounts) Order 2015
 
-Rates Rebate (Specified Amounts) Order 2014
+Veterans' Support Act 2014 (2014 No 56): section 278
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): sections 86, 97
 

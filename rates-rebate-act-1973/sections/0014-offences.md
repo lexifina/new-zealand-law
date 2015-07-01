@@ -12,8 +12,8 @@
 
 ## History
 
-- Section 14(1): amended, on 1 April 1977, by section 4(1)(a) of the Rates Rebate Amendment Act 1976 (1976 No 32).
-- Section 14(1)(a): amended, on 1 April 1977, by section 4(1)(b) of the Rates Rebate Amendment Act 1976 (1976 No 32).
+- Section 14(1): amended, on 1 April 1977, by section 4(1)﻿(a) of the Rates Rebate Amendment Act 1976 (1976 No 32).
+- Section 14(1)﻿(a): amended, on 1 April 1977, by section 4(1)﻿(b) of the Rates Rebate Amendment Act 1976 (1976 No 32).
 - Section 14(2): replaced, on 1 April 1977, by section 4(2) of the Rates Rebate Amendment Act 1976 (1976 No 32).
 - Section 14(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 14(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

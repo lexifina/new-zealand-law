@@ -17,6 +17,6 @@
 ## History
 
 - Section 13: replaced, on 1 April 1977, by section 3(1) of the Rates Rebate Amendment Act 1976 (1976 No 32).
-- Section 13(1)(c): repealed, on 1 July 1994, by section 5(1) of the Rates Rebate Amendment Act 1994 (1994 No 58).
-- Section 13(2): amended, on 1 July 1994, by section 5(2)(a) of the Rates Rebate Amendment Act 1994 (1994 No 58).
-- Section 13(2): amended, on 1 July 1994, by section 5(2)(b) of the Rates Rebate Amendment Act 1994 (1994 No 58).
+- Section 13(1)﻿(c): repealed, on 1 July 1994, by section 5(1) of the Rates Rebate Amendment Act 1994 (1994 No 58).
+- Section 13(2): amended, on 1 July 1994, by section 5(2)﻿(a) of the Rates Rebate Amendment Act 1994 (1994 No 58).
+- Section 13(2): amended, on 1 July 1994, by section 5(2)﻿(b) of the Rates Rebate Amendment Act 1994 (1994 No 58).
