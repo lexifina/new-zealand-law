@@ -19,4 +19,4 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Imprest Supply (First for 2014/15) Act 2014 (2014 No 44): section 3(1)
+Imprest Supply (First for 2014/15) Act 2014 (2014 No 44): section 3
