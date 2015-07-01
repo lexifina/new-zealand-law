@@ -5,3 +5,7 @@
 - **(2)** Section 18 and Part 3 come into force on a date or dates to be appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made appointing different dates for different provisions.
 
 - **(3)** Any provision not brought into force earlier comes into force 2 years after the date on which this Act receives the Royal assent.
+
+## History
+
+- Section 2(2): Part 3 brought into force, on 1 July 2015, by the Vulnerable Children Act Commencement Order 2015 (LI 2015/107).

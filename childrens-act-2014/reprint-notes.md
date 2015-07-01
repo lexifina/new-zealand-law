@@ -19,4 +19,6 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Vulnerable Children Act Commencement Order 2015
+
 Vulnerable Children (Children’s Worker Safety Checking—Indecency Offence) Amendment Act 2015
