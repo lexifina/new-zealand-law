@@ -8,9 +8,13 @@
 
   - **(b)** includes, in the case of an entity that is formed or incorporated under, or is affected by, an Act that specifies, refers to, or defines a financial year for the entity, that financial year
 
+  **accredited body** means a person that is granted accreditation, or is treated as having been granted accreditation, under subpart 5 of Part 2 of the Auditor Regulation Act 2011
+
   **applicable auditing and assurance standard**, in relation to an audit, means an auditing and assurance standard that applies to the audit in accordance with the standard
 
   **applicable financial reporting standard**, in relation to a reporting entity and to an accounting period or an interim accounting period of a reporting entity, means a financial reporting standard that applies to the reporting entity and to the accounting period or the interim accounting period in accordance with the financial reporting standard
+
+  **approved association** means an association of accountants that is approved for the time being by the Registrar under section 36(1)﻿(c)
 
   **auditing and assurance standard** means an auditing and assurance standard issued by the Board under section 12; and includes an amendment to an auditing and assurance standard that is issued by the Board
 
@@ -76,6 +80,8 @@
 
   **group financial statements** has the meaning given to it by section 7
 
+  **Institute** means the New Zealand Institute of Chartered Accountants constituted under the New Zealand Institute of Chartered Accountants Act 1996
+
   **interim accounting period**, in relation to a reporting entity, means a period ending on a date other than the balance date of the reporting entity
 
   **large** has the meaning given to it by section 45
@@ -88,7 +94,17 @@
 
   **overseas company** means a body corporate that is incorporated outside New Zealand
 
+  **qualified statutory accountant** means a person who is—
+
+  - **(a)** a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996); or
+
+  - **(b)** a member of an accredited body (other than the Institute) who holds the full professional designation of that body (for example, a certified practising accountant); or
+
+  - **(c)** recognised under section 36S
+
   **registered audit firm** has the same meaning as in section 6(1) of the Auditor Regulation Act 2011
+
+  **Registrar** means the Registrar of Companies appointed in accordance with section 357(1) of the Companies Act 1993
 
   **reporting entity** means an entity whose financial statements, group financial statements, reports, or other information is required by any enactment to comply, or be prepared in accordance, with generally accepted accounting practice or non-GAAP standards
 
@@ -106,3 +122,11 @@
   It does not limit those provisions.
 
 - **(3)** If an example and a provision to which it relates are inconsistent, the provision prevails.
+
+## History
+
+- Section 5(1) *accredited body*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 5(1) *approved association*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 5(1) *Institute*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 5(1) *qualified statutory accountant*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 5(1) *Registrar*: inserted, on 1 July 2015, by section 4 of the Financial Reporting Amendment Act 2014 (2014 No 64).

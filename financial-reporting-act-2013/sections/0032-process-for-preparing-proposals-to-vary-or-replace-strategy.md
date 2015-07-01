@@ -18,7 +18,7 @@
 
     - **(iii)** includes any other prescribed matters.
 
-- **(2)** The description under subsection (1)(b)(ii) may refer to—
+- **(2)** The description under subsection (1)﻿(b)﻿(ii) may refer to—
 
   - **(a)** a set of standards (for example, International Financial Reporting Standards and International Public Sector Accounting Standards):
 

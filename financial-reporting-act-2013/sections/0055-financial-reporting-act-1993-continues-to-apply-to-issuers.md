@@ -6,15 +6,15 @@
 
     - **(i)** every person who, immediately before the commencement of this section, was an issuer within the meaning of sections 4 to 6 of the Financial Reporting Act 1993; and
 
-    - **(ii)** every person who, after the commencement of this section, makes an offer of securities under the Securities Act 1978 (whether under Part 1 of Schedule 4 of the Financial Markets Conduct Act 2013 or otherwise) and who, if the Financial Reporting Act 1993 had not been repealed, would have been an issuer under section 4(1)(a) to (b) of that Act; and
+    - **(ii)** every person who, after the commencement of this section, makes an offer of securities under the Securities Act 1978 (whether under Part 1 of Schedule 4 of the Financial Markets Conduct Act 2013 or otherwise) and who, if the Financial Reporting Act 1993 had not been repealed, would have been an issuer under section 4(1)﻿(a) to (b) of that Act; and
 
-    - **(iii)** every person who, after the commencement of this section, becomes a person referred to in section 4(1)(ba) of the Financial Reporting Act 1993 as a result of an offer referred to in subparagraph (ii); and
+    - **(iii)** every person who, after the commencement of this section, becomes a person referred to in section 4(1)﻿(ba) of the Financial Reporting Act 1993 as a result of an offer referred to in subparagraph (ii); and
 
-    - **(iv)** every person who, after the commencement of this section, becomes a person referred to in section 4(1)(c) of the Financial Reporting Act 1993; but
+    - **(iv)** every person who, after the commencement of this section, becomes a person referred to in section 4(1)﻿(c) of the Financial Reporting Act 1993; but
 
   - **(b)** does not apply to either of the following:
 
-    - **(i)** an operator referred to in section 4(1)(e) of the Financial Reporting Act 1993 (unless the operator would otherwise be an issuer under that section):
+    - **(i)** an operator referred to in section 4(1)﻿(e) of the Financial Reporting Act 1993 (unless the operator would otherwise be an issuer under that section):
 
     - **(ii)** any other person of a prescribed class.
 
@@ -22,7 +22,7 @@
 
 > Example
 >
-> ABC Limited is an issuer under section 4(1)(a) of the Financial Reporting Act 1993 by virtue of an offer of securities to the public.
+> ABC Limited is an issuer under section 4(1)﻿(a) of the Financial Reporting Act 1993 by virtue of an offer of securities to the public.
 >
 > The directors of ABC Limited must continue to prepare and register financial statements and group financial statements for ABC Limited and to have those statements audited in accordance with the Financial Reporting Act 1993.
 > The duty ceases in respect of accounting periods that commence on or after a prescribed date.
@@ -39,7 +39,7 @@
 
   - **(a)** section 5 of that Act applies; and
 
-  - **(b)** subsection (2) does not apply to a subsequent accounting period after the accounting period referred to in section 5 of that Act (unless the person becomes an issuer again as referred to in subsection (1)(a)(ii) to (iv)).
+  - **(b)** subsection (2) does not apply to a subsequent accounting period after the accounting period referred to in section 5 of that Act (unless the person becomes an issuer again as referred to in subsection (1)﻿(a)﻿(ii) to (iv)).
 
 - **(7)** *See* clause 20 of Schedule 4 of the Financial Markets Conduct Act 2013 (which provides for Part 7 of that Act to apply on and after an effective date for a security).
 

@@ -2,7 +2,7 @@
 
 - **(1)** The Minister—
 
-  - **(a)** must review the monetary amounts specified in sections 45 and 46 of this Act, section 204(3) of the Companies Act 1993, and section 64(2) of the Friendly Societies and Credit Unions Act 1982 for the purpose of determining whether or not to recommend that an adjustment be made to those amounts in order to take into account any increase in the CPI during the period to which the review relates; and
+  - **(a)** must review the monetary amounts specified in sections 45 and 46 of this Act, section 42D of the Charities Act 2005, section 204(3) of the Companies Act 1993, and section 64(2) of the Friendly Societies and Credit Unions Act 1982 for the purpose of determining whether or not to recommend that an adjustment be made to those amounts in order to take into account any increase in the CPI during the period to which the review relates; and
 
   - **(b)** may, after conducting a review, make a recommendation for the purposes of section 49.
 
@@ -13,3 +13,7 @@
 - **(4)** The Minister may, in making a recommendation, make any rounding adjustments that he or she thinks fit.
 
 - **(5)** In this section, **CPI** means the Consumers Price Index (All Groups) published by Statistics New Zealand.
+
+## History
+
+- Section 48(1)﻿(a): amended, on 1 July 2015, by section 11 of the Financial Reporting Amendment Act 2014 (2014 No 64).

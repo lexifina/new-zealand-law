@@ -26,7 +26,11 @@
 
   - **(b)** in each of the 2 preceding accounting periods, the total revenue of the entity and its subsidiaries (if any) exceeds $10 million.
 
-- **(3)** Despite subsections (1) and (2), an entity is not large in respect of an accounting period if it was an inactive entity in respect of that period.
+- **(3)** Despite subsections (1) and (2), an entity is not large in respect of an accounting period (**period A**) if—
+
+  - **(a)** the entity was an inactive entity in respect of period A; and
+
+  - **(b)** the entity, within 5 months after the end of period A, delivers to the Registrar a declaration, in the prescribed form, stating that it was an inactive entity in respect of period A.
 
 - **(4)** In subsection (3), an entity is an **inactive entity** in respect of an accounting period if,—
 
@@ -47,3 +51,7 @@
   - **(b)** bank charges or other minimal administration costs totalling not more than $50 in the accounting period; or
 
   - **(c)** interest earned on any bank account during the accounting period, to the extent that the total interest does not exceed the total of any charges or costs incurred by the entity to which paragraph (b) applies.
+
+## History
+
+- Section 45(3): replaced, on 1 July 2015, by section 10 of the Financial Reporting Amendment Act 2014 (2014 No 64).

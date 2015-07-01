@@ -6,7 +6,7 @@
 
 - **(3)** In this subpart, **specified persons** means—
 
-  - **(a)** chartered accountants who hold a certificate of public practice or persons who apply for those certificates; and
+  - **(a)** qualified statutory accountants; and
 
   - **(b)** licensed auditors; and
 
@@ -35,3 +35,7 @@
     - **(v)** Industrial and Provident Societies Act 1908:
 
     - **(vi)** Limited Partnerships Act 2008.
+
+## History
+
+- Section 51(3)﻿(a): replaced, on 1 July 2015, by section 14 of the Financial Reporting Amendment Act 2014 (2014 No 64).

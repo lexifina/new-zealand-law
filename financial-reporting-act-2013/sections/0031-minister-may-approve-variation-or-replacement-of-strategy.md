@@ -4,6 +4,6 @@
 
 - **(2)** The Minister may decline to approve the variation or replacement only if, in his or her opinion,—
 
-  - **(a)** the Board has not had sufficient regard to the matters specified in section 32(1)(a); or
+  - **(a)** the Board has not had sufficient regard to the matters specified in section 32(1)﻿(a); or
 
   - **(b)** the Board has not adequately consulted on the proposal under section 33.

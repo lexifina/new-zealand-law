@@ -24,6 +24,6 @@
 
   - **(b)** specify conditions to which the authorisation is subject.
 
-- **(3)** The Minister may make a recommendation only if he or she is satisfied that it is desirable for standards referred to in subsection (2)(a) to be issued in order to provide for the integrated reporting of an entity's performance or position in terms of both financial and non-financial information.
+- **(3)** The Minister may make a recommendation only if he or she is satisfied that it is desirable for standards referred to in subsection (2)﻿(a) to be issued in order to provide for the integrated reporting of an entity's performance or position in terms of both financial and non-financial information.
 
 - **(4)** This section does not limit section 15.
