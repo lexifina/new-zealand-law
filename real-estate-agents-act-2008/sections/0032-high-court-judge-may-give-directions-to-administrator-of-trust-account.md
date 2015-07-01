@@ -16,7 +16,7 @@
 
   - **(b)** the banker with whom the trust account is kept:
 
-  - **(c)** a person who claims to be entitled to any money held in the trust account, but who has not been served under subsection (1)(c).
+  - **(c)** a person who claims to be entitled to any money held in the trust account, but who has not been served under subsection (1)﻿(c).
 
 - **(4)** On an application under this section, a High Court Judge may, by order—
 

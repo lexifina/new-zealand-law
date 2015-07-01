@@ -1,6 +1,6 @@
 # Section 93: Power of Committee to make orders
 
-- **((1))** If a Committee makes a determination under section 89(2)(b), the Committee may do 1 or more of the following:
+- **((1))** If a Committee makes a determination under section 89(2)﻿(b), the Committee may do 1 or more of the following:
 
   - **(a)** make an order censuring or reprimanding the licensee:
 

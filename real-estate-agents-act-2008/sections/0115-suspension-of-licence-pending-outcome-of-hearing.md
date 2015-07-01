@@ -18,7 +18,7 @@
 
     - **(iii)** state the proposed period, or otherwise describe the proposed duration, of the suspension; and
 
-  - **(c)** if any written representations are made by the licensee within the period referred to in paragraph (b)(ii), the Tribunal must take those representations into account in deciding whether to suspend the licence and the period or duration of any suspension; and
+  - **(c)** if any written representations are made by the licensee within the period referred to in paragraph (b)﻿(ii), the Tribunal must take those representations into account in deciding whether to suspend the licence and the period or duration of any suspension; and
 
   - **(d)** the Tribunal must then decide whether to suspend the licence, and notify the licensee accordingly, as soon as practicable.
 

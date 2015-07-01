@@ -50,4 +50,4 @@ Part 2 of Schedule 1: omit the item relating to the Real Estate Agents Act 1976.
 
 ### Unclaimed Money Act 1971 (1971 No 28)
 
-Section 5(1)(h): omit any real estate agent within the meaning of the Real Estate Agents Act 1976 and substitute any agent within the meaning of the Real Estate Agents Act 2008.
+Section 5(1)﻿(h): omit any real estate agent within the meaning of the Real Estate Agents Act 1976 and substitute any agent within the meaning of the Real Estate Agents Act 2008.

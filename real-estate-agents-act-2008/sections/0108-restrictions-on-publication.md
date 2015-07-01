@@ -10,4 +10,4 @@
 
 - **(2)** Unless it is reversed or modified in respect of its currency by the High Court on appeal under section 116, an order made under subsection (1) continues in force as specified in the order, or, if no time is specified, until the Disciplinary Tribunal, in its discretion, revokes it on the application of any party to the proceedings in which the order was made or of any other person.
 
-- **(3)** Subsection (1)(c) does not apply to any communications between the Disciplinary Tribunal and the Authority.
+- **(3)** Subsection (1)﻿(c) does not apply to any communications between the Disciplinary Tribunal and the Authority.

@@ -16,7 +16,7 @@
 
   - **(g)** prescribing any act or thing necessary to supplement or render more effectual the provisions of this Act as to the conduct of proceedings before the Disciplinary Tribunal:
 
-  - **(h)** prescribing for the appointment of auditors, auditing requirements, and conferring such powers, including the power of inspection of documents and records, as may be necessary or desirable for the purposes of carrying out an audit; and
+  - **(h)** prescribing for the appointment of auditors, auditing requirements, and conferring such powers, including the power of inspection of documents and records, as may be necessary or desirable for the purposes of carrying out an audit:
 
   - **(i)** prescribing the form in which a client’s consent must be given for the purposes of section 134:
 
@@ -34,7 +34,7 @@
 
   - **(n)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** Any regulations made under subsection (1)(a) exempting any person or class of persons from the requirement to be licensed under this Act may be made only on the recommendation of the Minister given in accordance with subsection (3).
+- **(2)** Any regulations made under subsection (1)﻿(a) exempting any person or class of persons from the requirement to be licensed under this Act may be made only on the recommendation of the Minister given in accordance with subsection (3).
 
 - **(3)** The Minister must not make a recommendation under subsection (2) unless the Minister—
 
@@ -48,4 +48,4 @@
 
 ## History
 
-- Section 156(1)(j): repealed, on 7 July 2010, by section 5 of the Real Estate Agents Amendment Act 2010 (2010 No 82).
+- Section 156(1)﻿(j): repealed, on 7 July 2010, by section 5 of the Real Estate Agents Amendment Act 2010 (2010 No 82).

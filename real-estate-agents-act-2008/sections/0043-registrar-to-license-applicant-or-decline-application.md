@@ -1,10 +1,10 @@
 # Section 43: Registrar to license applicant or decline application
 
-- **(1)** The Registrar must grant a licence to the applicant if, after considering or hearing any objection to the issue of a licence, the Registrar is satisfied that the applicant—
+- **(1)** The Registrar must grant a licence to the applicant if, after considering or hearing any objection to the issue of a licence, the Registrar is satisfied that—
 
-  - **(a)** is entitled to be licensed as an agent, branch manager, or salesperson under section 36; and
+  - **(a)** the applicant is entitled to be licensed as an agent, branch manager, or salesperson under section 36; and
 
-  - **(b)** is not prohibited from being licensed as an agent, branch manager, or salesperson under section 37; and
+  - **(b)** the applicant is not prohibited from being licensed as an agent, branch manager, or salesperson under section 37; and
 
   - **(c)** if the applicant is a company, any person who will be an officer of the company if the application is granted is, by reason of both his or her personal character and his or her financial position, a proper person to be an officer of a licensee company.
 
@@ -35,4 +35,4 @@
 ## History
 
 - Section 43(1): amended, on 5 December 2013, by section 7 of the Real Estate Agents Amendment Act 2013 (2013 No 129).
-- Section 43(1)(c): amended, on 12 December 2012, by section 5 of the Real Estate Agents Amendment Act 2012 (2012 No 112).
+- Section 43(1)﻿(c): amended, on 12 December 2012, by section 5 of the Real Estate Agents Amendment Act 2012 (2012 No 112).

@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 137(2)(h): replaced, on 12 December 2012, by section 7 of the Real Estate Agents Amendment Act 2012 (2012 No 112).
-- Section 137(2)(i): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 137(2)﻿(h): replaced, on 12 December 2012, by section 7 of the Real Estate Agents Amendment Act 2012 (2012 No 112).
+- Section 137(2)﻿(i): replaced, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

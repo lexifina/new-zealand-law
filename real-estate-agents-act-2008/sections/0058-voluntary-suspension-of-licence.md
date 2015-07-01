@@ -6,4 +6,4 @@
 
 - **(3)** A person whose licence is suspended under this section may, by written notice to the Registrar, request that the Registrar revive that person’s licence.
 
-- **(4)** The Registrar must then revive that person’s licence unless there is some other ground for cancellation or suspension of that person’s licence under section 54, 110(2)(c), or 115.
+- **(4)** The Registrar must then revive that person’s licence unless there is some other ground for cancellation or suspension of that person’s licence under section 54, 110(2)﻿(c), or 115.

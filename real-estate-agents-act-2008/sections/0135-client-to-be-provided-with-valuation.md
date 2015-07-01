@@ -6,7 +6,7 @@
 
   - **(a)** an independent registered valuer; or
 
-  - **(b)** in the case of a business, by an independent chartered accountant.
+  - **(b)** in the case of a business, by an independent qualified statutory accountant (within the meaning of section 5(1) of the Financial Reporting Act 2013).
 
 - **(3)** The licensee must give the client the valuation either—
 
@@ -18,6 +18,10 @@
 
 - **(5)** Any contract to which the client is a party and to which the consent relates is voidable at the option of the client if—
 
-  - **(a)** the client gives his or her consent in accordance with subsection (3)(b); and
+  - **(a)** the client gives his or her consent in accordance with subsection (3)﻿(b); and
 
   - **(b)** the valuation, when supplied, is greater than the valuation specified in the prescribed form of consent as the provisional valuation.
+
+## History
+
+- Section 135(2)﻿(b): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).

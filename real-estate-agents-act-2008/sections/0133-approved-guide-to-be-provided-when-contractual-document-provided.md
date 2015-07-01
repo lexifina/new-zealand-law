@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 133(2)(b): amended, on 5 December 2013, by section 9 of the Real Estate Agents Amendment Act 2013 (2013 No 129).
+- Section 133(2)﻿(b): amended, on 5 December 2013, by section 9 of the Real Estate Agents Amendment Act 2013 (2013 No 129).

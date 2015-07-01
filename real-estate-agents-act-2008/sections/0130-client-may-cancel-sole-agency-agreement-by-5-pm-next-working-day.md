@@ -1,6 +1,6 @@
 # Section 130: Client may cancel sole agency agreement by 5 pm next working day
 
-- **(1)** A client who is party to a sole agency agreement with an agent may, by 5 pm on the first working day after the day on which a copy of the agreement is given to the client under section 126(1)(c), cancel the agreement by written notice to the agent.
+- **(1)** A client who is party to a sole agency agreement with an agent may, by 5 pm on the first working day after the day on which a copy of the agreement is given to the client under section 126(1)﻿(c), cancel the agreement by written notice to the agent.
 
 - **(2)** A notice under subsection (1) may be served by fax or email.
 

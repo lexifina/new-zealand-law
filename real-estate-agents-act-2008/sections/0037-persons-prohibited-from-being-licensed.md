@@ -12,7 +12,7 @@
 
     - **(i)** whose licence has, within the preceding 5 years, been cancelled under section 54(c) to (h); or
 
-    - **(ii)** whose licence is currently suspended under section 110(2)(c) or 115:
+    - **(ii)** whose licence is currently suspended under section 110(2)﻿(c) or 115:
 
   - **(e)** a person subject to an order made, or a notice given, under the law of a country, State, or territory outside New Zealand, within the preceding 5 years who is prohibited from acting as an agent, branch manager, or salesperson (or equivalent) in that country, State, or territory, unless the person satisfies the Authority that he or she is a fit and proper person to hold a licence:
 
@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 37(1)(b): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
-- Section 37(1)(d): replaced, on 12 December 2012, by section 4 of the Real Estate Agents Amendment Act 2012 (2012 No 112).
-- Section 37(1)(g): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 37(1)﻿(b): amended, on 17 June 2014, by section 41(2) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 37(1)﻿(d): replaced, on 12 December 2012, by section 4 of the Real Estate Agents Amendment Act 2012 (2012 No 112).
+- Section 37(1)﻿(g): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

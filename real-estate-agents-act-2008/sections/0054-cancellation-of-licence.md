@@ -12,7 +12,7 @@ The Registrar must cancel a person’s licence and remove that person’s name f
 
 - **(e)** in accordance with section 99; or
 
-- **(f)** in accordance with section 110(2)(b); or
+- **(f)** in accordance with section 110(2)﻿(b); or
 
 - **(g)** if the licence was granted on the basis of any false or fraudulent representation or declaration made orally or in writing; or
 

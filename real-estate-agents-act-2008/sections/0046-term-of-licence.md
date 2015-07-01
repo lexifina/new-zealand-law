@@ -4,7 +4,7 @@
 
   - **(a)** the licence is cancelled under section 54; or
 
-  - **(b)** the licensee is suspended under section 58, 110(2)(c), or 115;
+  - **(b)** the licensee is suspended under section 58, 110(2)﻿(c), or 115; or
 
   - **(c)** the licence is surrendered under section 61.
 
