@@ -14,7 +14,7 @@
 
   - **(e)** in respect of the estate or any part of the estate of any person in respect of whom a property order is made under the Protection of Personal and Property Rights Act 1988, by order of the court made on the application of the manager of the protected estate or of any person on whose application the court would have power to make the protection order.
 
-- **(3)** Where a trustee acts with an advisory trustee the trust property shall be vested in the first-mentioned trustee (in this section referred to as the *responsible trustee*), who shall have the sole management and administration of the estate and its trusts as fully and effectually as if he were the sole trustee:
+- **(3)** Where a trustee acts with an advisory trustee the trust property shall be vested in the first-mentioned trustee (in this section referred to as the **responsible trustee**), who shall have the sole management and administration of the estate and its trusts as fully and effectually as if he were the sole trustee:
 
   provided that—
 
@@ -49,14 +49,14 @@
 - Section 49(1): amended, on 1 October 1988, pursuant to section 117(3) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
 - Section 49(1): amended, on 1 April 1970, pursuant to section 129(4) of the Mental Health Act 1969 (1969 No 16).
 - Section 49(1): amended, on 1 April 1970, pursuant to section 129(7) of the Mental Health Act 1969 (1969 No 16).
-- Section 49(2)(c): amended, on 15 November 1968, by section 14(a) of the Trustee Amendment Act 1968 (1968 No 24).
-- Section 49(2)(d): amended, on 1 October 1988, pursuant to section 113 of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
-- Section 49(2)(d): amended, on 1 April 1970, pursuant to section 129(4) of the Mental Health Act 1969 (1969 No 16).
-- Section 49(2)(d): amended, on 1 April 1970, pursuant to section 129(7) of the Mental Health Act 1969 (1969 No 16).
-- Section 49(2)(e): amended, on 1 October 1988, pursuant to section 113 of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
-- Section 49(2)(e): amended, on 1 October 1988, pursuant to section 117(3) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
+- Section 49(2)﻿(c): amended, on 15 November 1968, by section 14(a) of the Trustee Amendment Act 1968 (1968 No 24).
+- Section 49(2)﻿(d): amended, on 1 October 1988, pursuant to section 113 of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
+- Section 49(2)﻿(d): amended, on 1 April 1970, pursuant to section 129(4) of the Mental Health Act 1969 (1969 No 16).
+- Section 49(2)﻿(d): amended, on 1 April 1970, pursuant to section 129(7) of the Mental Health Act 1969 (1969 No 16).
+- Section 49(2)﻿(e): amended, on 1 October 1988, pursuant to section 113 of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
+- Section 49(2)﻿(e): amended, on 1 October 1988, pursuant to section 117(3) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
 - Section 49(3): amended, on 15 November 1968, by section 14(b) of the Trustee Amendment Act 1968 (1968 No 24).
-- Section 49(5)(a): replaced, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 49(5)(a): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 49(5)(aa): inserted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 49(5)﻿(a): replaced, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 49(5)﻿(a): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 49(5)﻿(aa): inserted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 49(6): repealed, on 4 December 1968, by section 11(a) of the Public Trust Office Amendment Act 1968 (1968 No 43).

@@ -58,7 +58,7 @@
 
   **trust** does not include the duties incidental to an estate conveyed by way of mortgage, but with this exception it extends to implied and constructive trusts, and to cases where the trustee has a beneficial interest in the trust property, and to the duties incidental to the office of an administrator within the meaning of the Administration Act 1969, or a manager or person authorised to administer the estate of any person under the Protection of Personal and Property Rights Act 1988, or a manager of a protected estate appointed under the Protection of Personal and Property Rights Act 1988; and **trustee** has a corresponding meaning and includes a trustee corporation and every other corporation in which property subject to a trust is vested and every person who immediately before the commencement of this Act was a trustee of the settlement or in any way a trustee under the Settled Land Act 1908; and **new trustee** includes an additional trustee:
 
-  provided that in sections 14, 15, 16, 21, 23, 31, 32, 40, 41, 42, 43, 44, 45, 46, 47, 51, 65, 66, and 67 the term *trust* does not include the duties incident to the office of a manager or person authorised to administer the estate of any person under the Protection of Personal and Property Rights Act 1988 or a manager of a protected estate appointed under the Protection of Personal and Property Rights Act 1988; and the term *trustee* is modified accordingly
+  provided that in sections 14, 15, 16, 21, 23, 31, 32, 40, 41, 42, 43, 44, 45, 46, 47, 51, 65, 66, and 67 the term **trust** does not include the duties incident to the office of a manager or person authorised to administer the estate of any person under the Protection of Personal and Property Rights Act 1988 or a manager of a protected estate appointed under the Protection of Personal and Property Rights Act 1988; and the term **trustee** is modified accordingly
 
   **trust for sale**, in relation to land, means an immediate binding trust for sale, whether or not exercisable at the request or with the consent of any person, and with or without power at discretion to postpone the sale; and **trustee for sale** means the person (including a personal representative) holding land on trust for sale
 
@@ -99,10 +99,10 @@
 - Section 2(1) *trust*: amended, on 15 November 1968, by section 2 of the Trustee Amendment Act 1968 (1968 No 24).
 - Section 2(1) *trust* proviso: amended, on 1 October 1988, pursuant to section 113 of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
 - Section 2(1) *trust* proviso: amended, on 1 April 1970, pursuant to section 129(7) of the Mental Health Act 1969 (1969 No 16).
-- Section 2(1) *trustee corporation*: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Maori Trustee Amendment Act 2009 (2009 No 12).
+- Section 2(1) *trustee corporation*: amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Maori Trustee Amendment Act 2009 (2009 No 12).
 - Section 2(1) *trustee corporation*: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 2(1) *trustee corporation*: amended, on 1 January 1987, pursuant to section 29(2) of the Constitution Act 1986 (1986 No 114).
-- Section 2(4): amended, on 25 October 1960, by section 8(1)(a) of the Trustee Amendment Act 1960 (1960 No 101).
-- Section 2(4): amended, on 25 October 1960, by section 8(1)(b) of the Trustee Amendment Act 1960 (1960 No 101).
-- Section 2(5): amended, on 25 October 1960, by section 8(1)(b) of the Trustee Amendment Act 1960 (1960 No 101).
+- Section 2(4): amended, on 25 October 1960, by section 8(1)﻿(a) of the Trustee Amendment Act 1960 (1960 No 101).
+- Section 2(4): amended, on 25 October 1960, by section 8(1)﻿(b) of the Trustee Amendment Act 1960 (1960 No 101).
+- Section 2(5): amended, on 25 October 1960, by section 8(1)﻿(b) of the Trustee Amendment Act 1960 (1960 No 101).
 - Section 2(5A): inserted, on 1 October 1988, by section 2(5) of the Trustee Amendment Act 1988 (1988 No 119).

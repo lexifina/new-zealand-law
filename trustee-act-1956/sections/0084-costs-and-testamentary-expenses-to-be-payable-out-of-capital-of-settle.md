@@ -1,6 +1,6 @@
 # Section 84: Costs and testamentary expenses to be payable out of capital of settled residuary estate of deceased
 
-- **(1)** Where, under the provisions of the will of a person dying after the commencement of this Act (in this section referred to as the *deceased*) any real or personal property included either by specific or general description in a residuary gift is settled by way of succession, no part of the income of that property shall be applicable in or towards the payment of the funeral, testamentary, and administration expenses, death duties, debts, legacies, and liabilities, or of the interest (if any) thereon up to the date of the death of the deceased:
+- **(1)** Where, under the provisions of the will of a person dying after the commencement of this Act (in this section referred to as the **deceased**) any real or personal property included either by specific or general description in a residuary gift is settled by way of succession, no part of the income of that property shall be applicable in or towards the payment of the funeral, testamentary, and administration expenses, death duties, debts, legacies, and liabilities, or of the interest (if any) thereon up to the date of the death of the deceased:
 
   provided that this subsection shall not apply to any commission which is payable to the trustee in respect of any such income or to any testamentary or administration expense which, apart from this subsection, would be payable wholly out of income.
 

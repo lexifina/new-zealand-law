@@ -30,7 +30,7 @@
 ## History
 
 - Section 72: replaced, on 25 October 1960, by section 10 of the Trustee Amendment Act 1960 (1960 No 101).
-- Section 72(1) proviso: repealed, on 6 April 1974, by section 13(2)(a) of the Trustee Amendment Act 1974 (1974 No 15).
+- Section 72(1) proviso: repealed, on 6 April 1974, by section 13(2)﻿(a) of the Trustee Amendment Act 1974 (1974 No 15).
 - Section 72(1A): inserted, on 6 April 1974, by section 13(1) of the Trustee Amendment Act 1974 (1974 No 15).
 - Section 72(2): replaced, on 6 April 1974, by section 13(1) of the Trustee Amendment Act 1974 (1974 No 15).
-- Section 72(3): amended, on 6 April 1974, by section 13(2)(b) of the Trustee Amendment Act 1974 (1974 No 15).
+- Section 72(3): amended, on 6 April 1974, by section 13(2)﻿(b) of the Trustee Amendment Act 1974 (1974 No 15).

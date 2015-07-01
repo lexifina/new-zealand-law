@@ -25,4 +25,4 @@
 ## History
 
 - Section 29(2A): inserted (with effect on 26 October 1967), on 15 November 1968, by section 11 of the Trustee Amendment Act 1968 (1968 No 24).
-- Section 29(2A)(b): amended, on 6 April 1974, by section 11 of the Trustee Amendment Act 1974 (1974 No 15).
+- Section 29(2A)﻿(b): amended, on 6 April 1974, by section 11 of the Trustee Amendment Act 1974 (1974 No 15).

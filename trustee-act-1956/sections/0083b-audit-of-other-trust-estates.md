@@ -1,6 +1,6 @@
 # Section 83B: Audit of other trust estates
 
-- **(1)** Subject to the provisions of any regulations made under this Act, and unless the court otherwise orders, the condition and accounts of any trust estate (being an estate which is not being administered by a trustee corporation) shall, on an application being made and notice thereof being given in the prescribed manner by or on behalf of any trustee or beneficiary in that estate, be investigated and audited by such solicitor or such chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996) as may be agreed on between the applicant trustee and his co-trustees and Public Trust, or between the applicant beneficiary and the trustees and Public Trust, as the case may be, or, in default of any such agreement, by a solicitor or a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996) appointed by Public Trust:
+- **(1)** Subject to the provisions of any regulations made under this Act, and unless the court otherwise orders, the condition and accounts of any trust estate (being an estate which is not being administered by a trustee corporation) shall, on an application being made and notice thereof being given in the prescribed manner by or on behalf of any trustee or beneficiary in that estate, be investigated and audited by such solicitor or such qualified statutory accountant as may be agreed on between the applicant trustee and his co-trustees and Public Trust, or between the applicant beneficiary and the trustees and Public Trust, as the case may be, or, in default of any such agreement, by a solicitor or a qualified statutory accountant appointed by Public Trust:
 
   provided that—
 
@@ -10,7 +10,9 @@
 
   - **(c)** Public Trust may require the applicant to deposit a sum of money covering the costs of the investigation and audit, as estimated by Public Trust, or to secure the same to Public Trust's satisfaction before proceeding with the application.
 
-- **(2)** The person making the investigation or audit (in this section called the *auditor*) shall have a right of access to the books, accounts, and vouchers of the trustees, and to any securities and documents of title held by them on account of the estate, and may require from them such information and explanations as may be necessary for the performance of his duties.
+- **(1A)** In subsection (1), **qualified statutory accountant** has the same meaning as in section 5(1) of the Financial Reporting Act 2013.
+
+- **(2)** The person making the investigation or audit (in this section called the **auditor**) shall have a right of access to the books, accounts, and vouchers of the trustees, and to any securities and documents of title held by them on account of the estate, and may require from them such information and explanations as may be necessary for the performance of his duties.
 
 - **(3)** Upon the completion of the investigation and audit, the auditor shall forward to the applicant, and to every trustee, and to Public Trust, a copy of the accounts of the estate, together with a report thereon, and a certificate signed by him to the effect that the accounts correctly show the state of the affairs of the estate, and that he has had the securities of the trust fund investments (if any) produced to and verified by him, or (as the case may be) that such accounts are deficient in such respects as may be specified in that certificate.
 
@@ -37,10 +39,11 @@
 ## History
 
 - Section 83B: inserted, on 18 October 1957, by section 10(1) of the Trustee Amendment Act 1957 (1957 No 37).
+- Section 83B(1): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 83B(1): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Section 83B(1): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 83B(1): amended, on 1 October 1996, by section 23 of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
 - Section 83B(1) proviso paragraph (c): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 83B(1A): inserted, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 83B(3): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 83B(6): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 83B(9): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

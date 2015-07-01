@@ -41,9 +41,9 @@
 ## History
 
 - Section 50 heading: amended, on 15 November 1968, by section 15 of the Trustee Amendment Act 1968 (1968 No 24).
-- Section 50(4)(a): replaced, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 50(4)(a): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 50(4)(aa): inserted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 50(4)(b): replaced, on 15 November 1968, by section 15 of the Trustee Amendment Act 1968 (1968 No 24).
-- Section 50(4)(c): inserted, on 15 November 1968, by section 15 of the Trustee Amendment Act 1968 (1968 No 24).
+- Section 50(4)﻿(a): replaced, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 50(4)﻿(a): amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 50(4)﻿(aa): inserted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 50(4)﻿(b): replaced, on 15 November 1968, by section 15 of the Trustee Amendment Act 1968 (1968 No 24).
+- Section 50(4)﻿(c): inserted, on 15 November 1968, by section 15 of the Trustee Amendment Act 1968 (1968 No 24).
 - Section 50(5): repealed, on 4 December 1968, by section 11(a) of the Public Trust Office Amendment Act 1968 (1968 No 43).

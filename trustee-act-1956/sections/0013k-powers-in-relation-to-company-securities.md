@@ -26,7 +26,7 @@
 
 - **(4)** A trustee may retain any securities accepted or subscribed for pursuant to this section for any period for which the trustee could properly have retained the original securities.
 
-- **(5)** The consideration for any assignment made under subsection (2)(b) shall be held as capital money of the trust.
+- **(5)** The consideration for any assignment made under subsection (2)﻿(b) shall be held as capital money of the trust.
 
 ## History
 

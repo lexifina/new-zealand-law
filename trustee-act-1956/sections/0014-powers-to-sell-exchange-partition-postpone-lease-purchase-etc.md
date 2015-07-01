@@ -62,7 +62,7 @@
 
 - **(6AA)** If there is more than 1 person whose consent would be required under subsection (6A), the consent of each of them is required.
 
-- **(6AB)** If, under a marriage settlement of land, there is a tenant for life in possession, a trustee may exercise a power conferred by subsection (1)(a) or (b) only at the request in writing of the tenant for life.
+- **(6AB)** If, under a marriage settlement of land, there is a tenant for life in possession, a trustee may exercise a power conferred by subsection (1)﻿(a) or (b) only at the request in writing of the tenant for life.
 
 - **(6B)** Where upon inquiry the court is satisfied that a partition of the real estate of a deceased person would be advantageous to the parties interested therein, the court may order a partition or may appoint 1 or more arbitrators to effect a partition, and to exercise in regard thereto, under its directions and control, such powers as it thinks fit; and if the report and final award of the arbitrator are approved by the court, the trustee shall, by conveyance or transfer, give effect to the same accordingly.
 
@@ -72,8 +72,8 @@
 
 ## History
 
-- Section 14(2)(a): replaced, on 28 August 1977, by section 2(1) of the Trustee Amendment Act 1977 (1977 No 21).
-- Section 14(2)(b): amended, on 15 November 1968, by section 5(1) of the Trustee Amendment Act 1968 (1968 No 24).
+- Section 14(2)﻿(a): replaced, on 28 August 1977, by section 2(1) of the Trustee Amendment Act 1977 (1977 No 21).
+- Section 14(2)﻿(b): amended, on 15 November 1968, by section 5(1) of the Trustee Amendment Act 1968 (1968 No 24).
 - Section 14(2A): inserted, on 18 October 1957, by section 4 of the Trustee Amendment Act 1957 (1957 No 37).
 - Section 14(2A): amended, on 15 November 1968, by section 5(2) of the Trustee Amendment Act 1968 (1968 No 24).
 - Section 14(2B): inserted, on 15 November 1968, by section 5(3) of the Trustee Amendment Act 1968 (1968 No 24).

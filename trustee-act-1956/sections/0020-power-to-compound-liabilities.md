@@ -22,4 +22,4 @@ and for any of those purposes may enter into, give, execute, and do such agreeme
 
 ## History
 
-- Section 20(dd): repealed, on 6 April 1974, by section 8(2)(a) of the Trustee Amendment Act 1974 (1974 No 15).
+- Section 20(dd): repealed, on 6 April 1974, by section 8(2)﻿(a) of the Trustee Amendment Act 1974 (1974 No 15).

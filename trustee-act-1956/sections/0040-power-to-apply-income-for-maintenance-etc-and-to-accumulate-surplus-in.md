@@ -32,12 +32,12 @@
 
 ## History
 
-- Section 40(1)(b): amended, on 1 January 1971, by section 6 of the Age of Majority Act 1970 (1970 No 137).
+- Section 40(1)﻿(b): amended, on 1 January 1971, by section 6 of the Age of Majority Act 1970 (1970 No 137).
 - Section 40(2): amended, on 1 October 1988, by section 11 of the Trustee Amendment Act 1988 (1988 No 119).
-- Section 40(2)(a): amended, on 26 April 2005, by section 4(3) of the Trustee Amendment Act 2005 (2005 No 23).
-- Section 40(2)(a)(i): amended, on 26 April 2005, by section 4(1) of the Trustee Amendment Act 2005 (2005 No 23).
-- Section 40(2)(a)(i): amended, on 26 April 2005, by section 4(2) of the Trustee Amendment Act 2005 (2005 No 23).
-- Section 40(2)(a)(i): amended, on 1 January 1971, by section 6 of the Age of Majority Act 1970 (1970 No 137).
-- Section 40(2)(a)(ii): amended, on 26 April 2005, by section 4(3) of the Trustee Amendment Act 2005 (2005 No 23).
-- Section 40(2)(a)(ii): amended, on 1 January 1971, by section 6 of the Age of Majority Act 1970 (1970 No 137).
+- Section 40(2)﻿(a): amended, on 26 April 2005, by section 4(3) of the Trustee Amendment Act 2005 (2005 No 23).
+- Section 40(2)﻿(a)﻿(i): amended, on 26 April 2005, by section 4(1) of the Trustee Amendment Act 2005 (2005 No 23).
+- Section 40(2)﻿(a)﻿(i): amended, on 26 April 2005, by section 4(2) of the Trustee Amendment Act 2005 (2005 No 23).
+- Section 40(2)﻿(a)﻿(i): amended, on 1 January 1971, by section 6 of the Age of Majority Act 1970 (1970 No 137).
+- Section 40(2)﻿(a)﻿(ii): amended, on 26 April 2005, by section 4(3) of the Trustee Amendment Act 2005 (2005 No 23).
+- Section 40(2)﻿(a)﻿(ii): amended, on 1 January 1971, by section 6 of the Age of Majority Act 1970 (1970 No 137).
 - Section 40(3): amended, on 1 January 1971, by section 83 of the Administration Act 1969 (1969 No 52).

@@ -26,7 +26,7 @@
 
   - **(h)** where land or any interest therein is vested in a trustee whether by way of mortgage or otherwise, and it appears to the court to be expedient—
 
-  the court may make an order (in this Act called a *vesting order*) vesting the land or interest therein in any such person in any such manner and for any such estate or interest as the court may direct, or releasing or disposing of the contingent right to such person as the court may direct.
+  the court may make an order (in this Act called a **vesting order**) vesting the land or interest therein in any such person in any such manner and for any such estate or interest as the court may direct, or releasing or disposing of the contingent right to such person as the court may direct.
 
 - **(2)** Where any such order is consequential on the appointment of a trustee, the land or interest therein shall be vested for such estate as the court may direct in the persons who on the appointment are the trustees.
 

@@ -31,5 +31,5 @@
 ## History
 
 - Section 83: replaced, on 18 October 1957, by section 9 of the Trustee Amendment Act 1957 (1957 No 37).
-- Section 83(1)(a): replaced, on 1 October 1988, by section 12(1) of the Trustee Amendment Act 1988 (1988 No 119).
-- Section 83(1)(b): amended, on 1 October 1988, by section 12(2) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 83(1)﻿(a): replaced, on 1 October 1988, by section 12(1) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 83(1)﻿(b): amended, on 1 October 1988, by section 12(2) of the Trustee Amendment Act 1988 (1988 No 119).

@@ -39,8 +39,8 @@
 
 ## History
 
-- Section 15(1)(b): amended, on 15 November 1968, by section 7 of the Trustee Amendment Act 1968 (1968 No 24).
-- Section 15(1)(b) proviso: repealed, on 28 August 1977, by section 3 of the Trustee Amendment Act 1977 (1977 No 21).
-- Section 15(1)(e): amended, on 1 April 1979, pursuant to section 28(1) of the Fencing Act 1978 (1978 No 50).
-- Section 15(1)(j) first proviso: amended, on 10 September 2008, by section 22(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 15(1)(g) second proviso: replaced, on 1 October 1988, by section 5 of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 15(1)﻿(b): amended, on 15 November 1968, by section 7 of the Trustee Amendment Act 1968 (1968 No 24).
+- Section 15(1)﻿(b) proviso: repealed, on 28 August 1977, by section 3 of the Trustee Amendment Act 1977 (1977 No 21).
+- Section 15(1)﻿(e): amended, on 1 April 1979, pursuant to section 28(1) of the Fencing Act 1978 (1978 No 50).
+- Section 15(1)﻿(j) first proviso: amended, on 10 September 2008, by section 22(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 15(1)﻿(g) second proviso: replaced, on 1 October 1988, by section 5 of the Trustee Amendment Act 1988 (1988 No 119).

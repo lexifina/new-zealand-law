@@ -22,9 +22,9 @@
 
 ## History
 
-- Section 51(2)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 51(2)(b): amended, on 1 January 1962, pursuant to section 412(2) of the Crimes Act 1961 (1961 No 43).
-- Section 51(2)(c): amended, on 1 November 1992, pursuant to section 137(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
-- Section 51(2)(c): amended, on 1 October 1988, pursuant to section 113 of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
-- Section 51(2)(c): amended, on 1 October 1988, pursuant to section 117(3) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
-- Section 51(2)(c): amended, on 1 April 1970, pursuant to section 129(4) of the Mental Health Act 1969 (1969 No 16).
+- Section 51(2)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 51(2)﻿(b): amended, on 1 January 1962, pursuant to section 412(2) of the Crimes Act 1961 (1961 No 43).
+- Section 51(2)﻿(c): amended, on 1 November 1992, pursuant to section 137(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Section 51(2)﻿(c): amended, on 1 October 1988, pursuant to section 113 of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
+- Section 51(2)﻿(c): amended, on 1 October 1988, pursuant to section 117(3) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
+- Section 51(2)﻿(c): amended, on 1 April 1970, pursuant to section 129(4) of the Mental Health Act 1969 (1969 No 16).

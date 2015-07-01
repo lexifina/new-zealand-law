@@ -1,6 +1,6 @@
 # Section 42: Protective trusts
 
-- **(1)** Where any income, including an annuity or other periodical income payment, is directed to be held on protective trusts for the benefit of any person (in this section called the *principal beneficiary*) for the period of his life or for any less period, then during that period (in this section called the *trust period*) the said income shall, without prejudice to any prior interest, be held on the following trusts, namely:
+- **(1)** Where any income, including an annuity or other periodical income payment, is directed to be held on protective trusts for the benefit of any person (in this section called the **principal beneficiary**) for the period of his life or for any less period, then during that period (in this section called the **trust period**) the said income shall, without prejudice to any prior interest, be held on the following trusts, namely:
 
   - **(a)** upon trust for the principal beneficiary during the trust period or until he, whether before or after the termination of any prior interest, does or attempts to do or suffers any act or thing, or until any event happens, other than an advance under any statutory or express power, whereby, if the said income were payable during the trust period to the principal beneficiary absolutely during that period, he would be deprived of the right to receive the same or any part thereof, in any of which cases, as well as on the termination of the trust period, whichever first happens, this trust of the said income shall fail or determine;
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 42(1)(b)(i): amended, on 26 April 2005, by section 5(1) of the Trustee Amendment Act 2005 (2005 No 23).
-- Section 42(1)(b)(ii): amended, on 26 April 2005, by section 5(2) of the Trustee Amendment Act 2005 (2005 No 23).
+- Section 42(1)﻿(b)﻿(i): amended, on 26 April 2005, by section 5(1) of the Trustee Amendment Act 2005 (2005 No 23).
+- Section 42(1)﻿(b)﻿(ii): amended, on 26 April 2005, by section 5(2) of the Trustee Amendment Act 2005 (2005 No 23).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Reporting Amendment Act 2014 (2014 No 64): section 17
+
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
@@ -31,7 +33,7 @@ Limitation Act 2010 (2010 No 110): section 58
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
 
-Māori Trustee Amendment Act 2009 (2009 No 12): section 30(1), (2)(a)
+Māori Trustee Amendment Act 2009 (2009 No 12): section 30(1), (2)﻿(a)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 22(2)
 
@@ -52,8 +54,6 @@ Personal Property Securities Act 1999 (1999 No 126): section 191(1)
 Interpretation Act 1999 (1999 No 85): section 38
 
 Estate Duty Repeal Act 1999 (1999 No 64): section 15(1)
-
-Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39): section 23
 
 Banking Act Repeal Act 1995 (1995 No 32): section 2(2)
 
