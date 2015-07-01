@@ -8,7 +8,7 @@
 
   - **(1B)** This section applies only to students enrolled at a state school that is not an integrated school.
 
-- **(2)** Section 25A(2)(a) of the principal Act is amended by inserting, after the word parent, the words or student (as the case may be).
+- **(2)** Section 25A(2)﻿(a) of the principal Act is amended by inserting, after the word parent, the words or student (as the case may be).
 
 - **(3)** Section 25A of the principal Act is amended by repealing subsection (3), and substituting the following subsection:
 

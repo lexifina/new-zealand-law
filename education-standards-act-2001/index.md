@@ -224,7 +224,7 @@
 
 ### Schedules
 
-- [Schedule : New Schedule 7 of principal Act substituted](schedules/9999-new-schedule-7-of-principal-act-substituted/index.md)
-- [Schedule : Consequential amendments to principal Act](schedules/9999-consequential-amendments-to-principal-act.md)
-- [Schedule : Further consequential amendments to principal Act](schedules/9999-further-consequential-amendments-to-principal-act.md)
-- [Schedule : Consequential amendments to other Acts](schedules/9999-consequential-amendments-to-other-acts.md)
+- [Schedule 1: New Schedule 7 of principal Act substituted](schedules/0001-new-schedule-7-of-principal-act-substituted/index.md)
+- [Schedule 2: Consequential amendments to principal Act](schedules/0002-consequential-amendments-to-principal-act.md)
+- [Schedule 3: Further consequential amendments to principal Act](schedules/0003-further-consequential-amendments-to-principal-act.md)
+- [Schedule 4: Consequential amendments to other Acts](schedules/0004-consequential-amendments-to-other-acts.md)

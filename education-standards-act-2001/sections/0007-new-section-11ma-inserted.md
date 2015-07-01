@@ -16,7 +16,7 @@ The principal Act is amended by inserting, after section 11M, the following sect
 
   - **(d)** adopt the amendment by resolution of the school's Board.
 
-- **(3)** A school may not adopt an amendment under subsection (2)(d) unless—
+- **(3)** A school may not adopt an amendment under subsection (2)﻿(d) unless—
 
   - **(a)** at least 1 month has passed since notice of the proposal was given; and
 

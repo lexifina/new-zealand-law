@@ -8,8 +8,6 @@
 
     - **(ii)** statements of government policy objectives for the school system:
 
-  .
-
 - **(2)** Section 60A(1) of the principal Act is amended by repealing paragraph (c), and substituting the following paragraph:
 
   - **(c)** national administration guidelines, which are guidelines relating to school administration and which may (without limitation)—

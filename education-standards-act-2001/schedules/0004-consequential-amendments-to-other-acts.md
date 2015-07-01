@@ -1,4 +1,4 @@
-# Schedule : Consequential amendments to other Acts
+# Schedule 4: Consequential amendments to other Acts
 
 *Made under s 83*
 

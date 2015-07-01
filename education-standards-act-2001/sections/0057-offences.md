@@ -12,6 +12,4 @@
 
     - **(iv)** institute of technology: or
 
-  .
-
-- **(2)** Section 292(4)(b) of the principal Act is amended by inserting, after the word Authority, the words or body subject to a delegation under section 254(5).
+- **(2)** Section 292(4)﻿(b) of the principal Act is amended by inserting, after the word Authority, the words or body subject to a delegation under section 254(5).

@@ -4,7 +4,7 @@ Section 11G of the principal Act is amended by repealing subsection (3), and sub
 
 - **(3)** The Secretary may issue guidelines to state schools about any or all of the following matters:
 
-  - **(a)** the basis on which the Secretary's powers in relation to enrolment schemes may be exercised (including, in particular, the power in section 11P(2)(a) relating to the determination of whether an applicant lives within a home zone or outside it):
+  - **(a)** the basis on which the Secretary's powers in relation to enrolment schemes may be exercised (including, in particular, the power in section 11P(2)﻿(a) relating to the determination of whether an applicant lives within a home zone or outside it):
 
   - **(b)** the kinds of amendments to enrolment schemes that are minor amendments for the purpose of section 11MA, or the criteria for deciding what is a minor amendment, or both:
 

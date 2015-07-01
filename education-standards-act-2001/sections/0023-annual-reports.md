@@ -4,7 +4,7 @@
 
   - **(a)** by omitting from subsection (1) the words a report on its operations for the year, and substituting the words an annual report in accordance with this section:
 
-  - **(b)** by adding to subsection (2)(b) the expression ; and.
+  - **(b)** by adding to subsection (2)﻿(b) the expression ; and.
 
 - **(2)** Section 87(2) of the principal Act is amended by adding the following paragraphs:
 
@@ -13,8 +13,6 @@
   - **(d)** the Board's annual financial statements; and
 
   - **(e)** a statement in which schools provide an analysis of any variance between the school's performance and the relevant aims, objectives, directions, priorities, or targets set out in the school charter:
-
-  .
 
 - **(3)** Section 87 of the principal Act is amended by adding the following subsections:
 

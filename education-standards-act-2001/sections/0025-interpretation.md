@@ -26,8 +26,6 @@
 
   **free kindergarten** means an early childhood centre (as defined in section 308) controlled by a free kindergarten association founded for the purpose of establishing and maintaining a kindergarten or kindergartens
 
-  .
-
 - **(2)** Section 120 of the principal Act is amended by repealing the definition of **general education system**, and substituting the following definition:
 
   **general education system** means the system of education provided in—
@@ -37,8 +35,6 @@
   - **(b)** early childhood services; and
 
   - **(c)** other educational institutions and services established or deemed to have been established, or provided, under this Act or the Education Act 1964
-
-  .
 
 - **(3)** Section 120 of the principal Act is amended by inserting, after the definition of **practising certificate**, the following definition:
 
@@ -50,15 +46,11 @@
 
   - **(c)** in the case of any other educational institution, the chief executive or person occupying an equivalent position
 
-  .
-
 - **(4)** Section 120 of the principal Act is amended by repealing paragraph (b) of the definition of **teaching position**, and substituting the following paragraphs:
 
   - **(b)** is the professional leader, deputy professional leader (however described), or assistant principal of a school; or
 
   - **(c)** is the professional leader of an early childhood service or other educational institution
-
-  .
 
 - **(5)** Section 120 of the principal Act is amended by adding, after the definition of **teaching position**, the following definition:
 

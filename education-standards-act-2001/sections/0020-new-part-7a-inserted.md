@@ -24,7 +24,7 @@ The purpose of this Part is to provide for a range of interventions that may be 
 
   - **(f)** the dissolution of a Board by the Secretary, and the appointment of a commissioner.
 
-- **(2)** The Minister or Secretary (as the case may be) may apply any of the interventions described in subsection (1)(b) to (e) to a school if he or she has reasonable grounds to believe that there is a risk to the operation of the school, or to the welfare or educational performance of its students.
+- **(2)** The Minister or Secretary (as the case may be) may apply any of the interventions described in subsection (1)﻿(b) to (e) to a school if he or she has reasonable grounds to believe that there is a risk to the operation of the school, or to the welfare or educational performance of its students.
 
 - **(3)** The Minister or Secretary (as the case may be) may apply any of the interventions described in subsection (1) to a school if either of the following requests an intervention:
 

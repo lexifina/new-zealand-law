@@ -16,4 +16,4 @@
 
 - **(4)** Section 144A(2) of the principal Act is amended by omitting the word statistical.
 
-- **(5)** Section 144A(2)(b) of the principal Act is repealed.
+- **(5)** Section 144A(2)﻿(b) of the principal Act is repealed.

@@ -1,4 +1,4 @@
-# Schedule : New Schedule 7 of principal Act substituted
+# Schedule 1: New Schedule 7 of principal Act substituted
 
 ### Seventh Schedule: New Zealand Teachers Council and members
 

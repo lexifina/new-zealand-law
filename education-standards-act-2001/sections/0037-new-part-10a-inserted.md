@@ -76,7 +76,7 @@ The purpose of this Part is to provide professional leadership in teaching, enha
 
   - **(e)** 1 person appointed by the Minister on the nomination of the New Zealand School Trustees Association.
 
-- **(2)** The elected members of the Teachers Council must be elected in accordance with rules made under section 139AJ(1)(a) by registered teachers who each hold a current practising certificate.
+- **(2)** The elected members of the Teachers Council must be elected in accordance with rules made under section 139AJ(1)﻿(a) by registered teachers who each hold a current practising certificate.
 
 - **(3)** The first elections for the elected members must be held as soon as practicable after the commencement of this section but, until the date on which the elected members take office following those elections, the positions of the elected members must be filled by persons appointed by the Minister.
 
@@ -328,7 +328,7 @@ The functions of the Teachers Council are as follows:
 
 ## 139AR: Complaints of misconduct
 
-- **(1)** A person who wishes to make a complaint about the conduct of a teacher must first make the complaint to the teacher's employer, unless 1 of the circumstances in subsection (2)(a) to (d) applies.
+- **(1)** A person who wishes to make a complaint about the conduct of a teacher must first make the complaint to the teacher's employer, unless 1 of the circumstances in subsection (2)﻿(a) to (d) applies.
 
 - **(2)** Any person (including a parent, employer, or member of the Teachers Council) may, at any time, make a written complaint to the Teachers Council about the conduct of a teacher—
 
@@ -428,7 +428,7 @@ The functions of the Teachers Council are as follows:
 
 - **(2)** Despite subsection (1), following a hearing that arises out of a report under section 139AP of the conviction of a teacher, the Disciplinary Tribunal may not do any of the things specified in paragraphs (d), (f), (h), or (i) of subsection (1).
 
-- **(3)** A fine imposed on a teacher, and a sum ordered to be paid to the Teachers Council under subsection (1)(i), are recoverable as debts due to the Teachers Council.
+- **(3)** A fine imposed on a teacher, and a sum ordered to be paid to the Teachers Council under subsection (1)﻿(i), are recoverable as debts due to the Teachers Council.
 
 ## 139AX: Evidence at hearings
 
@@ -492,7 +492,7 @@ A person commits an offence, and is liable on summary conviction to a fine not e
 
 ## 139AZC: Complaints about competence
 
-- **(1)** A person who wishes to make a complaint about a teacher's competence must first make the complaint to the teacher's employer, unless 1 of the circumstances in subsection (2)(a) to (d) applies.
+- **(1)** A person who wishes to make a complaint about a teacher's competence must first make the complaint to the teacher's employer, unless 1 of the circumstances in subsection (2)﻿(a) to (d) applies.
 
 - **(2)** Any person (including a parent, employer, or member of the Teachers Council) may, at any time, make a written complaint to the Teachers Council about the competence of a teacher—
 

@@ -1,6 +1,6 @@
 # Section 5: Effect of home zone
 
-Section 11D(2)(b) of the principal Act is amended by adding the word ; or and by adding the following paragraph:
+Section 11D(2)﻿(b) of the principal Act is amended by adding the word ; or and by adding the following paragraph:
 
 - **(c)** if—
 
