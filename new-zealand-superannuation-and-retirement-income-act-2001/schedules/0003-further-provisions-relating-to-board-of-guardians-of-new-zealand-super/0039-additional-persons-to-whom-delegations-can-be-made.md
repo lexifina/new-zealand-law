@@ -1,6 +1,6 @@
 # Clause 39: Additional persons to whom delegations can be made
 
-The board may delegate any of the functions or powers of the board or the entity to all or any of the following, despite section 73(1)(d) of the Crown Entities Act 2004:
+The board may delegate any of the functions or powers of the board or the entity to all or any of the following, despite section 73(1)﻿(d) of the Crown Entities Act 2004:
 
 - **(a)** a person appointed to undertake the investment of any part of the Fund under section 62:
 

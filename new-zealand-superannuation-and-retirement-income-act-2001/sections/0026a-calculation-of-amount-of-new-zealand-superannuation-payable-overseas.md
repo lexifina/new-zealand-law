@@ -20,20 +20,20 @@
 
     - **(ii)** while the person's spouse or partner was engaged in missionary work as a member of, or on behalf of, any religious body, and the person was with his or her spouse or partner; or
 
-  - **(c)** any period of absence from New Zealand while the person was treated under section 79(3)(a) of the Social Security Act 1964 as being resident and present in New Zealand; or
+  - **(c)** any period of absence from New Zealand while the person was treated under section 79(3)﻿(a) of the Social Security Act 1964 as being resident and present in New Zealand; or
 
-  - **(d)** any period of absence from New Zealand while, as the spouse or partner of a person treated under section 79(3)(a) of the Social Security Act 1964 as being resident and present in New Zealand, the person was also (by virtue of section 79(3)(b) of the Social Security Act 1964) treated as being resident and present in New Zealand.
+  - **(d)** any period of absence from New Zealand while, as the spouse or partner of a person treated under section 79(3)﻿(a) of the Social Security Act 1964 as being resident and present in New Zealand, the person was also (by virtue of section 79(3)﻿(b) of the Social Security Act 1964) treated as being resident and present in New Zealand.
 
 - **(3)** Subsection (2) applies to a period of absence only if the chief executive is satisfied that during it the person concerned remained ordinarily resident in New Zealand.
 
-- **(4)** Subsection (2)(b) applies to a period of absence only if the chief executive is satisfied that the person concerned either was born in New Zealand or—
+- **(4)** Subsection (2)﻿(b) applies to a period of absence only if the chief executive is satisfied that the person concerned either was born in New Zealand or—
 
-  - **(a)** in the case of a person to whom subsection (2)(b)(i) applies, was ordinarily resident in New Zealand immediately before leaving New Zealand to engage in the missionary work concerned:
+  - **(a)** in the case of a person to whom subsection (2)﻿(b)﻿(i) applies, was ordinarily resident in New Zealand immediately before leaving New Zealand to engage in the missionary work concerned:
 
-  - **(b)** in the case of a person to whom subsection (2)(b)(ii) applies, was ordinarily resident in New Zealand immediately before leaving New Zealand to accompany or join his or her spouse or partner.
+  - **(b)** in the case of a person to whom subsection (2)﻿(b)﻿(ii) applies, was ordinarily resident in New Zealand immediately before leaving New Zealand to accompany or join his or her spouse or partner.
 
 ## History
 
 - Section 26A: inserted, on 5 January 2010, by section 6 of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
-- Section 26A(2)(c): amended, on 10 April 2015, by section 12 of the Social Security Amendment Act 2015 (2015 No 41).
-- Section 26A(2)(d): amended, on 10 April 2015, by section 12 of the Social Security Amendment Act 2015 (2015 No 41).
+- Section 26A(2)﻿(c): amended, on 10 April 2015, by section 12 of the Social Security Amendment Act 2015 (2015 No 41).
+- Section 26A(2)﻿(d): amended, on 10 April 2015, by section 12 of the Social Security Amendment Act 2015 (2015 No 41).

@@ -26,7 +26,7 @@
 
     - **(ii)** returns to New Zealand.
 
-- **(3)** For the purposes only of subsection (2)(b)(ii), a person does not return to New Zealand if—
+- **(3)** For the purposes only of subsection (2)﻿(b)﻿(ii), a person does not return to New Zealand if—
 
   - **(a)** he or she—
 
@@ -36,7 +36,7 @@
 
   - **(b)** he or she does not while in New Zealand begin to receive New Zealand superannuation otherwise than under this section.
 
-- **(4)** Except to the extent provided by paragraphs (a)(i) and (b)(i) of subsection (2), a person does not cease to be entitled to be paid New Zealand superannuation under that subsection by reason only of changing his or her intentions after leaving New Zealand.
+- **(4)** Except to the extent provided by paragraphs (a)﻿(i) and (b)﻿(i) of subsection (2), a person does not cease to be entitled to be paid New Zealand superannuation under that subsection by reason only of changing his or her intentions after leaving New Zealand.
 
 - **(5)** Subsection (4) is for the avoidance of doubt.
 
@@ -51,4 +51,4 @@
 ## History
 
 - Section 26: substituted, on 5 January 2010, by section 6 of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
-- Section 26(1)(a): amended, on 5 December 2013, by section 13(2)(d) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 26(1)﻿(a): amended, on 5 December 2013, by section 13(2)﻿(d) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).

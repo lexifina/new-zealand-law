@@ -2,8 +2,12 @@
 
 No person is entitled to New Zealand superannuation unless the person—
 
-- **(a)** is ordinarily resident in New Zealand on the date of application for New Zealand superannuation; and
+- **(a)** is ordinarily resident in New Zealand on the date of application for New Zealand superannuation, unless section 31(4) of this Act or section 191(4) of the Veterans’ Support Act 2014 applies; and
 
 - **(b)** has been both resident and present in New Zealand for a period or periods aggregating not less than 10 years since attaining the age of 20 years; and
 
 - **(c)** has also been both resident and present in New Zealand for a period or periods aggregating not less than 5 years since attaining the age of 50 years.
+
+## History
+
+- Section 8(a): replaced, on 1 July 2015, by section 5 of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).

@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61):
+Part 2 subpart 1
+
 Social Security Amendment Act 2015 (2015 No 41): section 12
 
 Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33): clauses 5, 6(2)

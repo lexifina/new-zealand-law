@@ -8,7 +8,7 @@
 
   - **(b)** deliver to the Minister a report in writing on any retirement income issues that he or she considers the Minister should be advised of.
 
-- **(3)** The Minister must, as soon as practicable after receiving a report under subsection (2)(b), present a copy of that report to the House of Representatives.
+- **(3)** The Minister must, as soon as practicable after receiving a report under subsection (2)﻿(b), present a copy of that report to the House of Representatives.
 
 ## History
 

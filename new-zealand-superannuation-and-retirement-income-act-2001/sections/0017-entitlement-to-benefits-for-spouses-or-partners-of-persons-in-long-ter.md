@@ -21,9 +21,9 @@
 - Section 17 heading: amended, on 1 July 2006, by section 5(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).
 - Section 17 heading: amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 17(1): substituted, on 1 July 2006, by section 5(2) of the New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).
-- Section 17(2)(a): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 17(2)(b): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 17(2)(b)(ii): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 17(2)(c): amended, on 15 July 2013, by section 97 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 17(2)(c): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 17(2)﻿(a): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 17(2)﻿(b): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 17(2)﻿(b)﻿(ii): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 17(2)﻿(c): amended, on 15 July 2013, by section 97 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 17(2)﻿(c): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 17(3): substituted, on 1 July 2005, by section 12(2) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).

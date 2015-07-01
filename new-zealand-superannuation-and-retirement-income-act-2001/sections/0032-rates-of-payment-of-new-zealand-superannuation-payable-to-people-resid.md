@@ -23,13 +23,13 @@
 
 - **(2)** For the purposes of this section, the base rate is,—
 
-  - **(a)** in the case of a single person, the amount stated in clause (1)(b) of Schedule 1; and
+  - **(a)** in the case of a single person, the amount stated in clause (1)﻿(b) of Schedule 1; and
 
-  - **(b)** in the case of a person who is married or in a civil union or in a de facto relationship, the amount stated in clause (1)(c) of that schedule.
+  - **(b)** in the case of a person who is married or in a civil union or in a de facto relationship, the amount stated in clause (1)﻿(c) of that schedule.
 
 - **(3)** However, if section 70 of the Social Security Act 1964 applies, that amount must be reduced by the amount deducted in accordance with that section.
 
 ## History
 
-- Section 32(2)(b): amended, on 1 April 2007, by section 4 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 32(2)(b): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 32(2)﻿(b): amended, on 1 April 2007, by section 4 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 32(2)﻿(b): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).

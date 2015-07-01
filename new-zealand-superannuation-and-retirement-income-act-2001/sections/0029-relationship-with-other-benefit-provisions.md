@@ -2,13 +2,13 @@
 
 - **(1)**
 
-- **(2)** A person who is receiving New Zealand superannuation overseas under section 26 is not entitled to receive any supplementary or special benefit, temporary additional support, lump sum payment, or any other assistance under the Social Security Act 1964 or under any welfare programme approved under section 124(1)(d) of that Act.
+- **(2)** A person who is receiving New Zealand superannuation overseas under section 26 is not entitled to receive any supplementary or special benefit, temporary additional support, lump sum payment, or any other assistance under the Social Security Act 1964 or under any welfare programme approved under section 124(1)﻿(d) of that Act.
 
 - **(3)** Despite the provisions of section 80 of the Social Security Act 1964, on the death of a person who receives New Zealand superannuation overseas under section 26, the benefit terminates on a date to be determined by the chief executive, being a date not more than 4 weeks after the date of death.
 
 - **(4)**
 
-- **(4A)** Except as provided in this section, the Social Security Act 1964 (other than sections 69G to 69I, 70, 74(1)(a), 75, 75A, 76, 77, and 82(7)) applies to New Zealand superannuation being paid under section 26.
+- **(4A)** Except as provided in this section, the Social Security Act 1964 (other than sections 69G to 69I, 70, 74(1)﻿(a), 75, 75A, 76, 77, and 82(7)) applies to New Zealand superannuation being paid under section 26.
 
 - **(5)**
 

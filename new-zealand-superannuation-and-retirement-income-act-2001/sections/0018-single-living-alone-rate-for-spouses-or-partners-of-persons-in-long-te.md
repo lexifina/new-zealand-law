@@ -1,6 +1,6 @@
 # Section 18: Single living alone rate for spouses or partners of persons in long-term residential care in hospital or rest home
 
-However, every person to whom section 17(2)(a) or (b) applies is entitled to receive New Zealand superannuation at the single living alone rate if the person is living alone.
+However, every person to whom section 17(2)﻿(a) or (b) applies is entitled to receive New Zealand superannuation at the single living alone rate if the person is living alone.
 
 ## History
 

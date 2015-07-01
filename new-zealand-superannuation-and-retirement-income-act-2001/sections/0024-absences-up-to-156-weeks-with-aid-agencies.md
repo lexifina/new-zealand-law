@@ -17,4 +17,4 @@
 ## History
 
 - Section 24 heading: amended, on 1 July 2006, by section 7(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).
-- Section 24(1)(b): amended, on 1 July 2006, by section 7(2) of the New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).
+- Section 24(1)﻿(b): amended, on 1 July 2006, by section 7(2) of the New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).
