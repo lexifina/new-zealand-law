@@ -8,7 +8,7 @@
 
   - **(b)** at any reasonable time, examine any books, accounts, records, or other documents, or any machine or equipment, used for the purposes of racing betting or sports betting.
 
-- **(3)** An officer or employee of a racing club or the Board who is required under subsection (2)(a) to provide information must provide that information within 28 days.
+- **(3)** An officer or employee of a racing club or the Board who is required under subsection (2)﻿(a) to provide information must provide that information within 28 days.
 
 - **(4)** Every government inspector exercising any power under this section must produce his or her authority to act as a government inspector immediately upon request by any person to do so.
 

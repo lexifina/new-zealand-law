@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 34(5)(b): amended, on 17 May 2005, by section 4 of the Racing Amendment Act 2005 (2005 No 66).
+- Section 34(5)﻿(b): amended, on 17 May 2005, by section 4 of the Racing Amendment Act 2005 (2005 No 66).

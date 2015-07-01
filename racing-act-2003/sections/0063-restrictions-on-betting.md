@@ -14,19 +14,19 @@
 
   - **(c)** offers or provides credit to any person if he or she knows, or ought to know, that the credit is intended to be used to make a bet.
 
-- **(3)** It is a defence to a charge under subsection (2)(a) or (b) if the defendant proves that he or she had reasonable grounds to believe the person to whom the charge relates was 18 years or over.
+- **(3)** It is a defence to a charge under subsection (2)﻿(a) or (b) if the defendant proves that he or she had reasonable grounds to believe the person to whom the charge relates was 18 years or over.
 
 - **(4)** Without limiting subsection (3), reasonable grounds exist for the purposes of that subsection if the defendant proves that he or she had sighted an evidence of age document of the person to whom the charge relates, indicating that the person was 18 years or over.
 
 - **(5)** Every person who commits an offence against this section is liable on conviction to,—
 
-  - **(a)** in the case of an offence against subsection (1)(a), a fine not exceeding $500:
+  - **(a)** in the case of an offence against subsection (1)﻿(a), a fine not exceeding $500:
 
-  - **(b)** in the case of an offence against subsection (1)(b), a fine not exceeding $1,000:
+  - **(b)** in the case of an offence against subsection (1)﻿(b), a fine not exceeding $1,000:
 
-  - **(c)** in the case of an offence against subsection (2)(a) or (b), a fine not exceeding $5,000:
+  - **(c)** in the case of an offence against subsection (2)﻿(a) or (b), a fine not exceeding $5,000:
 
-  - **(d)** in the case of an offence against subsection (2)(c), a fine not exceeding $10,000.
+  - **(d)** in the case of an offence against subsection (2)﻿(c), a fine not exceeding $10,000.
 
 - **(6)** In this section and section 63A,—
 

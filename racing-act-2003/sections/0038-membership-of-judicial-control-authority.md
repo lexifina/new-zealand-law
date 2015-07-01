@@ -6,7 +6,7 @@
 
   - **(b)** for each racing code to which this section applies, 2 members appointed jointly by the chairperson of the Authority and the chairperson of the code.
 
-- **(2)** If the chairpersons referred to in subsection (1)(b) fail to agree upon the appointment of a member of the Authority, the chairperson of the Board must make the appointment.
+- **(2)** If the chairpersons referred to in subsection (1)﻿(b) fail to agree upon the appointment of a member of the Authority, the chairperson of the Board must make the appointment.
 
 - **(3)** A person must not hold office as a member of the Authority under subsection (1) if he or she is a member of the governing body of a racing code or a member of the Board.
 

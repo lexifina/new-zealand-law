@@ -12,7 +12,7 @@
 
   - **(e)** 3 persons appointed by the Minister on the advice of the nomination advisory panel referred to in section 12, and following the nomination and consultation process described in that section.
 
-- **(2)** A person who is a chairperson of a racing code may not be appointed or hold office as a member of the governing body under subsection (1)(b) to (e) unless the person resigns from that position before taking up the appointment, but any other person (including any member of the governing body of a code) may be appointed and hold office as such.
+- **(2)** A person who is a chairperson of a racing code may not be appointed or hold office as a member of the governing body under subsection (1)﻿(b) to (e) unless the person resigns from that position before taking up the appointment, but any other person (including any member of the governing body of a code) may be appointed and hold office as such.
 
 - **(3)** An appointment under subsection (1) is for a period not exceeding 3 years, but—
 

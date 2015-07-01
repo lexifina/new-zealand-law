@@ -1,6 +1,6 @@
 # Section 65E: Adoption and review of Board venue policy
 
-- **(1)** A policy on Board venues under section 65D must be adopted in accordance with the special consultative procedure in section 83 of the Local Government Act 2002 and, for the purpose of subsection (1)(e) of that section, the territorial authority must give notice of the proposed policy, in a manner that the territorial authority considers appropriate to—
+- **(1)** A policy on Board venues under section 65D must be adopted in accordance with the special consultative procedure in section 83 of the Local Government Act 2002 and, for the purpose of subsection (1)﻿(e) of that section, the territorial authority must give notice of the proposed policy, in a manner that the territorial authority considers appropriate to—
 
   - **(a)** the Board; and
 
@@ -8,7 +8,7 @@
 
 - **(2)** A policy may be amended or replaced only in accordance with the special consultative procedure, and this section applies to that amendment or replacement.
 
-- **(3)** Subsection (1)(b) does not affect the ability of a territorial authority to take similar action in respect of any other population group.
+- **(3)** Subsection (1)﻿(b) does not affect the ability of a territorial authority to take similar action in respect of any other population group.
 
 - **(4)** A territorial authority must, as soon as practicable after adopting, amending, or replacing a policy on Board venues, provide a copy of the policy to the Board and the Secretary.
 

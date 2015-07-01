@@ -4,7 +4,7 @@
 
   - **(a)** prepare financial statements for that year; and
 
-  - **(b)** have those financial statements audited by a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996).
+  - **(b)** have those financial statements audited by a qualified auditor (within the meaning of section 35 of the Financial Reporting Act 2013).
 
 - **(2)** The financial statements of the Board for a racing year must be prepared in accordance with generally accepted accounting practice and must include—
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 13(1)(b): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 13(1)﻿(b): replaced, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).

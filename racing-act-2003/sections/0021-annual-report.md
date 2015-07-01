@@ -6,6 +6,6 @@
 
   - **(a)** the financial statements of the Board and the audit report on those statements; and
 
-  - **(b)** information on the development and implementation under section 9(1)(f) of programmes relating to problem gambling.
+  - **(b)** information on the development and implementation under section 9(1)﻿(f) of programmes relating to problem gambling.
 
 - **(3)** The Minister must present the report and statements to the House of Representatives not later than 6 sitting days after they have been received by the Minister.

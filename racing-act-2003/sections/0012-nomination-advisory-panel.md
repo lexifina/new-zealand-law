@@ -8,7 +8,7 @@
 
   - **(c)** the 3 chairpersons of the racing codes.
 
-- **(2)** The nomination advisory panel must recommend to the Minister the appointment of 3 persons to the governing body under section 11(1)(e).
+- **(2)** The nomination advisory panel must recommend to the Minister the appointment of 3 persons to the governing body under section 11(1)﻿(e).
 
 - **(3)** The nomination advisory panel must not recommend the appointment of any person unless—
 
@@ -22,7 +22,7 @@
 
   - **(e)** the nomination advisory panel has met to consider the nominations, taking into account the outcome of the consultation with the recognised industry organisations and the desired skills and qualifications of nominees.
 
-- **(4)** For the purposes of subsection (3)(a) and (e), the desired skills and qualifications of nominees include a person's—
+- **(4)** For the purposes of subsection (3)﻿(a) and (e), the desired skills and qualifications of nominees include a person's—
 
   - **(a)** knowledge of, or experience in, the racing industry; and
 
@@ -36,7 +36,7 @@
 
   - **(b)** to be treated as a member of the nomination advisory panel for the purposes of the meeting.
 
-- **(6)** A person must not be appointed to serve on the Board under section 11(1)(e) without first being considered by the nomination advisory panel.
+- **(6)** A person must not be appointed to serve on the Board under section 11(1)﻿(e) without first being considered by the nomination advisory panel.
 
 ## History
 

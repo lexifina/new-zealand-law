@@ -16,12 +16,12 @@
 
 - **(3)** This section applies, with the necessary modifications, to a person carrying on business under any name or style except his or her own.
 
-- **(4)** Subsection (1)(a) and (b) does not apply to the Board.
+- **(4)** Subsection (1)﻿(a) and (b) does not apply to the Board.
 
-- **(5)** Subsection (1)(c) does not apply to New Zealand Thoroughbred Racing Incorporated.
+- **(5)** Subsection (1)﻿(c) does not apply to New Zealand Thoroughbred Racing Incorporated.
 
-- **(6)** Subsection (1)(d) does not apply to Harness Racing New Zealand Incorporated.
+- **(6)** Subsection (1)﻿(d) does not apply to Harness Racing New Zealand Incorporated.
 
-- **(7)** Subsection (1)(e) does not apply to the New Zealand Greyhound Racing Association (Incorporated).
+- **(7)** Subsection (1)﻿(e) does not apply to the New Zealand Greyhound Racing Association (Incorporated).
 
 - **(8)** Nothing in this section prevents a racing club from having or using a name containing the word or words racing, thoroughbred racing, harness racing, trotting, or greyhound racing in any form except those specified in subsection (1).

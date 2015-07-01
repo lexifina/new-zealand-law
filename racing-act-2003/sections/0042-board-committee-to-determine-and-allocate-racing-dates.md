@@ -1,6 +1,6 @@
 # Section 42: Board committee to determine and allocate racing dates
 
-- **(1)** The Board must establish and maintain a committee (the *dates committee*).
+- **(1)** The Board must establish and maintain a committee (the **dates committee**).
 
 - **(2)** The dates committee must, before the end of each racing year, determine—
 
