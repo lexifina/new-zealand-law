@@ -22,9 +22,9 @@
 
   - **(j)** authorise or carry out operations for managing and controlling the size of the population, including the payment of bounties, grants, or subsidies.
 
-- **(2)** The Minister must not specify a condition under subsection (1)(d) without first consulting with the Director-General and any persons or representative organisations that the Minister considers appropriate.
+- **(2)** The Minister must not specify a condition under subsection (1)﻿(d) without first consulting with the Director-General and any persons or representative organisations that the Minister considers appropriate.
 
-- **(3)** A condition specified under subsection (1)(d)—
+- **(3)** A condition specified under subsection (1)﻿(d)—
 
   - **(a)** must be notified in the *Gazette*; and
 

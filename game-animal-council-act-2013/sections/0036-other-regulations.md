@@ -16,9 +16,9 @@
 
     - **(ii)** for its administration.
 
-- **(2)** Regulations under subsection (1)(b) may prescribe that fees are to be payable to the Council.
+- **(2)** Regulations under subsection (1)﻿(b) may prescribe that fees are to be payable to the Council.
 
-- **(3)** Regulations may be made under subsection (1)(c) only on the recommendation of the Minister, given after—
+- **(3)** Regulations may be made under subsection (1)﻿(c) only on the recommendation of the Minister, given after—
 
   - **(a)** the Minister is satisfied that the code will be consistent with—
 
@@ -32,7 +32,7 @@
 
     - **(ii)** New Zealand's reputation as a hunting destination for international tourists.
 
-- **(4)** Regulations under subsection (1)(d) may, in relation to certified persons, prescribe—
+- **(4)** Regulations under subsection (1)﻿(d) may, in relation to certified persons, prescribe—
 
   - **(a)** minimum standards:
 

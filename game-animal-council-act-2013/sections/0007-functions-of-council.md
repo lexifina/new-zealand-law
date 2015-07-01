@@ -36,4 +36,4 @@
 
   - **(o)** to assess the costs of managing herds of special interest and make recommendations to the Minister on ways to recover those costs.
 
-- **(2)** In performing functions other than the functions in subsection (1)(a) and (f), the Council must have regard to any views expressed in writing by the Minister to the Council.
+- **(2)** In performing functions other than the functions in subsection (1)﻿(a) and (f), the Council must have regard to any views expressed in writing by the Minister to the Council.

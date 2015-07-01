@@ -6,7 +6,7 @@
 
   - **(b)** game trophy export levies.
 
-- **(2)** Regulations made under subsection (1)(b)—
+- **(2)** Regulations made under subsection (1)﻿(b)—
 
   - **(a)** may impose different rates of levies for different classes of game trophies; and
 

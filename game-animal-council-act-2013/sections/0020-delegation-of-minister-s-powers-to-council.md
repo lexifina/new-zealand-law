@@ -1,6 +1,6 @@
 # Section 20: Delegation of Minister's powers to Council
 
-- **(1)** The Minister may delegate in writing to the Council all or any of his or her powers under section 18 except the power under section 18(1)(e) to capture, convey, or liberate animals that are part of a herd of special interest.
+- **(1)** The Minister may delegate in writing to the Council all or any of his or her powers under section 18 except the power under section 18(1)﻿(e) to capture, convey, or liberate animals that are part of a herd of special interest.
 
 - **(2)** The Council may exercise any powers delegated under this section, subject to any general or special directions given or conditions attached by the Minister, in the same manner and with the same effect as if the powers had been conferred directly by this section and not by delegation.
 

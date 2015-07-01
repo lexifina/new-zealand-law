@@ -4,7 +4,7 @@
 
 - **(2)** The Minister may make a herd management plan for any game animals that the Minister proposes to designate as a herd of special interest.
 
-- **(3)** The purpose of a herd management plan is to set out objectives and strategies for the management of a herd of special interest to achieve the expected benefits provided for under section 16(3)(e).
+- **(3)** The purpose of a herd management plan is to set out objectives and strategies for the management of a herd of special interest to achieve the expected benefits provided for under section 16(3)﻿(e).
 
 - **(4)** Herd management plans must be consistent with the overriding considerations.
 

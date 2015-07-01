@@ -8,8 +8,6 @@ Section 175: insert after paragraph (c):
 
 - **(ca)** any game animal in accordance with the provisions of the Game Animal Council Act 2013; or
 
-.
-
 ### Biosecurity Act 1993 (1993 No 95)
 
 Section 7(5): replace Wild Animal Control Act 1977 do not apply with Wild Animal Control Act 1977 and the Game Animal Council Act 2013 do not apply.
@@ -41,5 +39,3 @@ Schedule 2: insert in its appropriate alphabetical order Game Animal Council.
 Definition of *wild animal* in section 2(1): add:
 
 - **(d)** does not include an animal that is part of a herd designated to be a herd of special interest under section 16 of the Game Animal Council Act 2013
-
-.
