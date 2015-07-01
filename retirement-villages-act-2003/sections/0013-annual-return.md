@@ -1,6 +1,6 @@
 # Section 13: Annual return
 
-- **(1)** An operator of a retirement village must ensure that there is delivered to the Registrar each year, for registration, during the month allocated to the retirement village for the purpose, an annual return for that village signed by the operator or by a solicitor or chartered accountant.
+- **(1)** An operator of a retirement village must ensure that there is delivered to the Registrar each year, for registration, during the month allocated to the retirement village for the purpose, an annual return for that village signed by the operator or by a solicitor or qualified statutory accountant (within the meaning of section 5(1) of the Financial Reporting Act 2013).
 
 - **(2)** The annual return must be in the prescribed form and must contain the prescribed information for the prescribed period.
 
@@ -26,6 +26,7 @@
 
 ## History
 
+- Section 13(1): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 13(3)﻿(b): replaced, on 1 April 2014, by section 114(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 13(3)﻿(ba): inserted, on 1 April 2014, by section 114(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 13(3)﻿(c)﻿(i): replaced, on 1 April 2014, by section 114(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

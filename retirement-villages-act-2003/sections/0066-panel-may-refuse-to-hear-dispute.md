@@ -16,7 +16,7 @@
 
   - **(a)** must hear and determine the dispute as if it were a disputes panel, and has all the powers and duties of a disputes panel under this Act:
 
-  - **(b)** in respect of any matter not otherwise provided for, may hear and determine the dispute in accordance with the District Courts Act 1948 and the District Courts Rules 1992.
+  - **(b)** in respect of any matter not otherwise provided for, may hear and determine the dispute in accordance with the District Courts Act 1947 and the District Courts Rules 1992.
 
 - **(5)** The panel at its discretion may award costs for the hearing to the point that the panel refuses to continue to hear the dispute, and must take into account the conduct of the parties.
 
