@@ -56,8 +56,8 @@
 
     - **(iv)** the time when the person's exception and exemption under this clause end under subclause (7).
 
-- **(6)** Despite subclause (5)(b), the chief executive may, in his or her discretion, decide that the period referred to in subclause (4) does not end at the time specified in subclause (5)(b)(ii) or (iii).
+- **(6)** Despite subclause (5)﻿(b), the chief executive may, in his or her discretion, decide that the period referred to in subclause (4) does not end at the time specified in subclause (5)﻿(b)﻿(ii) or (iii).
 
-- **(7)** The exception and exemption under subclause (4)(a) and (b) of a person to whom subclause (1) or (2) applies end under this subclause if the chief executive is satisfied at a time before 15 July 2015 that the amount of work (if any) passed by the person in any period (for example, a semester) in a course in which the person was enrolled was equivalent to half of, or less than half of, a full-time course.
+- **(7)** The exception and exemption under subclause (4)﻿(a) and (b) of a person to whom subclause (1) or (2) applies end under this subclause if the chief executive is satisfied at a time before 15 July 2015 that the amount of work (if any) passed by the person in any period (for example, a semester) in a course in which the person was enrolled was equivalent to half of, or less than half of, a full-time course.
 
 - **(8)** **Full-time course**, in subclause (7), has the same meaning as in regulation 2(1) of the Student Allowances Regulations 1998.

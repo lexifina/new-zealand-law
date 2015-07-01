@@ -49,7 +49,7 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 88A: inserted, on 1 July 2001, by section 19 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 88A *activity in the community*: repealed, on 2 July 2007, by section 14(1)(a) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 88A *activity in the community*: repealed, on 2 July 2007, by section 14(1)﻿(a) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 88A *controlled drug*: inserted, on 15 July 2013, by section 42 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 88A *drug test*: inserted, on 15 July 2013, by section 42 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 88A *evidential drug test*: inserted, on 15 July 2013, by section 42 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -57,5 +57,5 @@ In this Part, unless the context otherwise requires,—
 - Section 88A *job seeker agreement*: repealed, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 88A *job seeker development activity*: repealed, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 88A *pass*: inserted, on 15 July 2013, by section 42 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 88A *recognised community activity*: amended, on 2 July 2007, by section 14(1)(b) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 88A *recognised community activity*: amended, on 2 July 2007, by section 14(1)﻿(b) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 88A *screening drug test*: inserted, on 15 July 2013, by section 42 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

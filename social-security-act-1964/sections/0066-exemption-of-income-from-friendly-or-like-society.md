@@ -6,8 +6,8 @@
 
 ## History
 
-- Section 66(1): amended, on 15 July 2013, by section 85(4)(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 66(1): amended, on 15 July 2013, by section 96(1)(j) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 66(1): amended, on 15 July 2013, by section 85(4)﻿(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 66(1): amended, on 15 July 2013, by section 96(1)﻿(j) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 66(1): amended, on 15 July 2013, by section 103 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 66(1): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 66(1): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).

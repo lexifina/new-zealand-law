@@ -8,7 +8,7 @@
 
 - **(2)** The Minister must not recommend the making of regulations under subclause (1) unless satisfied that those regulations—
 
-  - **(a)** are reasonably necessary for either or both of the purposes in subclause (1)(a) and (b); and
+  - **(a)** are reasonably necessary for either or both of the purposes in subclause (1)﻿(a) and (b); and
 
   - **(b)** are consistent with the purposes of this Act.
 
@@ -18,6 +18,6 @@
 
   - **(b)** provide that, for a transitional period, in any circumstances, or subject to any conditions, specified in the regulations, 1 or more provisions repealed, amended, or revoked by those amendments to this Act are to continue to apply, or apply with modifications or additions, as if they had not been repealed, amended, or revoked:
 
-  - **(c)** provide for any other matter necessary for either or both of the purposes in subclause (1)(a) and (b).
+  - **(c)** provide for any other matter necessary for either or both of the purposes in subclause (1)﻿(a) and (b).
 
 - **(4)** No regulations made under this clause may be made, or continue in force, after the close of 14 July 2016.

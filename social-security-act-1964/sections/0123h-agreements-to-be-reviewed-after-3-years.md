@@ -18,7 +18,7 @@
 
     - **(ii)** otherwise than was expected by the parties when they entered into it; or
 
-    - **(iii)** otherwise than was expected by the Privacy Commissioner when he or she was consulted on it under section 123G(1)(a)(i); and
+    - **(iii)** otherwise than was expected by the Privacy Commissioner when he or she was consulted on it under section 123G(1)﻿(a)﻿(i); and
 
   - **(b)** the extent to which the agreement is facilitating the provision of services of a kind described in section 123E(a); and
 

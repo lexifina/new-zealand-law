@@ -40,7 +40,7 @@
 
   - **(a)** as if it were made by way of benefit under Parts 1A to 1P; and
 
-  - **(b)** as if the person to whom the payment was made were a beneficiary entitled to a benefit of the amount determined under section 124(2A)(b).
+  - **(b)** as if the person to whom the payment was made were a beneficiary entitled to a benefit of the amount determined under section 124(2A)﻿(b).
 
 ## History
 

@@ -4,4 +4,4 @@ The weekly contribution payable by a person whose income is assessed is the pers
 
 ## History
 
-- Schedule 27 Part 3 clause 8: amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 clause 8: amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

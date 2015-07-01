@@ -14,7 +14,7 @@
 
       - **(B)** the close of the day the course ends.
 
-- **(2)** While a young parent payment continues by virtue of subsection (1)(a), the young person concerned is not eligible to be granted the following benefits:
+- **(2)** While a young parent payment continues by virtue of subsection (1)﻿(a), the young person concerned is not eligible to be granted the following benefits:
 
   - **(a)** sole parent support:
 
@@ -29,7 +29,7 @@
 ## History
 
 - Section 168: inserted, on 20 August 2012, by section 24 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 168(2)(a): replaced, on 15 July 2013, by section 79 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 168(2)(b): repealed, on 15 July 2013, by section 79 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 168(2)(c): repealed, on 15 July 2013, by section 110 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 168(2)(e): replaced, on 15 July 2013, by section 128(1)(o) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 168(2)﻿(a): replaced, on 15 July 2013, by section 79 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 168(2)﻿(b): repealed, on 15 July 2013, by section 79 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 168(2)﻿(c): repealed, on 15 July 2013, by section 110 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 168(2)﻿(e): replaced, on 15 July 2013, by section 128(1)﻿(o) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

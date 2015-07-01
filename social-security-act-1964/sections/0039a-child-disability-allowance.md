@@ -8,7 +8,7 @@
 
   - **(c)** is likely to need such care and attention permanently or for a period exceeding 12 months.
 
-- **(2)** In determining for the purposes of subsection (1)(b) whether a child with a serious disability needs constant care and attention the chief executive shall consider whether the child requires—
+- **(2)** In determining for the purposes of subsection (1)﻿(b) whether a child with a serious disability needs constant care and attention the chief executive shall consider whether the child requires—
 
   - **(a)** from another person, frequent attention in connection with his bodily functions; or
 

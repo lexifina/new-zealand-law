@@ -2,7 +2,7 @@
 
 A person who is granted a supported living payment on the ground of sickness, injury, disability, or total blindness, must,—
 
-- **(a)** if section 60Q(1)(bb) applies to the person, comply with any requirements under section 60Q(3); and
+- **(a)** if section 60Q(1)﻿(bb) applies to the person, comply with any requirements under section 60Q(3); and
 
 - **(b)** if he or she is a person to whom section 60RA applies, comply with the person's social obligations under section 60RA(3).
 

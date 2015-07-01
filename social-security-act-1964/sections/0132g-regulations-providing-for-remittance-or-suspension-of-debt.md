@@ -29,4 +29,4 @@
 ## History
 
 - Section 132G: inserted, on 26 September 2002, by section 29 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 132G(1)(a): amended, on 7 July 2014, by section 30 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 132G(1)﻿(a): amended, on 7 July 2014, by section 30 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).

@@ -18,13 +18,13 @@
 
     - **(iv)** any other benefit or payment under this Act to which a young person is entitled specified for the purposes of this paragraph by the regulations; but
 
-  - **(b)** if no manner is for the time being stated for a benefit or payment of a kind referred to in paragraph (a)(i) to (iv), it must be paid to or on account of the young person entitled to it in accordance with section 82(3).
+  - **(b)** if no manner is for the time being stated for a benefit or payment of a kind referred to in paragraph (a)﻿(i) to (iv), it must be paid to or on account of the young person entitled to it in accordance with section 82(3).
 
 - **(5)** A manner stated under subsection (4) may include crediting an amount to a payment card, voucher, or device, that enables a young person to obtain goods or services from a particular supplier and enables the supplier to obtain payment from the department for the goods or services.
 
 - **(6)** Subsection (5) does not limit the generality of subsection (4).
 
-- **(7)** If the chief executive considers that the young person has met the criteria stated for the purposes of this section in regulations under this Act for managing his or her own payments, the chief executive may pay the whole or any part of the payments referred to in subsection (4)(a) to or on account of the young person personally until a sanction is imposed on the young person under section 173 or 174.
+- **(7)** If the chief executive considers that the young person has met the criteria stated for the purposes of this section in regulations under this Act for managing his or her own payments, the chief executive may pay the whole or any part of the payments referred to in subsection (4)﻿(a) to or on account of the young person personally until a sanction is imposed on the young person under section 173 or 174.
 
 - **(8)** No appeal under this Act lies against a determination by the chief executive under regulations made under this Act for the purposes of this section.
 

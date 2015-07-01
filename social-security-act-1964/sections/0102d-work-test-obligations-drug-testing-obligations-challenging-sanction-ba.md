@@ -16,7 +16,7 @@
 
   - **(a)** after the beneficiary is given under section 113 a written notice relating to the sanction to be imposed; and
 
-  - **(b)** after the beneficiary disputes the reduction, suspension, or cancellation (within the period for that purpose, of 5 working days from the giving of that written notice, that section 113(2)(e) requires to be stated in that written notice); and
+  - **(b)** after the beneficiary disputes the reduction, suspension, or cancellation (within the period for that purpose, of 5 working days from the giving of that written notice, that section 113(2)﻿(e) requires to be stated in that written notice); and
 
   - **(c)** within a period that starts when the beneficiary disputes the reduction, suspension, or cancellation, and is a reasonable period specified by the department for the purpose.
 
@@ -26,7 +26,7 @@
 
   - **(a)** a request under subsection (2) does not include the consent and authorisation required by subsection (4); and
 
-  - **(b)** that consent and authorisation is not provided in the period specified under subsection (3)(c).
+  - **(b)** that consent and authorisation is not provided in the period specified under subsection (3)﻿(c).
 
 - **(6)** If a request under subsection (2) is made to the department and includes the consent and authorisation required by subsection (4), then until the department is advised of the results of an evidential drug test of the beneficiary arranged by the department in accordance with the request,—
 
@@ -38,7 +38,7 @@
 
 - **(7)** The actual and reasonable costs incurred by a drug testing provider in doing an evidential drug test arranged by the department in accordance with a request under subsection (2) are payable by the department.
 
-- **(8)** If the beneficiary fails an evidential drug test arranged by the department in accordance with a request under subsection (2), that failure is for the purposes of section 116B(1)(e) treated as a new failure of the beneficiary’s work test and drug test obligations.
+- **(8)** If the beneficiary fails an evidential drug test arranged by the department in accordance with a request under subsection (2), that failure is for the purposes of section 116B(1)﻿(e) treated as a new failure of the beneficiary’s work test and drug test obligations.
 
 - **(9)** If the beneficiary fails an evidential drug test arranged by the department in accordance with a request under subsection (2), the following are a debt due to the Crown from the beneficiary for the purpose of section 85A(e):
 

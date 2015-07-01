@@ -23,6 +23,6 @@
 - Section 71A: replaced, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Section 71A(1): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 71A(1): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 71A(1)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 71A(1)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 71A(1)﻿(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 71A(1)﻿(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 71A(3): replaced, on 10 April 2015, by section 5 of the Social Security Amendment Act 2015 (2015 No 41).

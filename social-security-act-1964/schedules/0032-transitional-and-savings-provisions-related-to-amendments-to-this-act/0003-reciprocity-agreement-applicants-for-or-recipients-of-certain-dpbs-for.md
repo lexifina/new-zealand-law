@@ -6,9 +6,9 @@
 
   - **(a)** a widow's benefit under section 21; or
 
-  - **(b)** a domestic purposes benefit under section 27B for an applicant as defined in section 27B(1)(f).
+  - **(b)** a domestic purposes benefit under section 27B for an applicant as defined in section 27B(1)﻿(f).
 
-- **(2)** A widow or widower to whom subclause (1) applies may be granted the benefit in subclause (1)(a) or (b) (as the case requires) as if that benefit had not been abolished and as if the provisions on that benefit had not been repealed, and if granted to the widow or widower that benefit commences as it would have done had those provisions not been repealed, and continues so long as—
+- **(2)** A widow or widower to whom subclause (1) applies may be granted the benefit in subclause (1)﻿(a) or (b) (as the case requires) as if that benefit had not been abolished and as if the provisions on that benefit had not been repealed, and if granted to the widow or widower that benefit commences as it would have done had those provisions not been repealed, and continues so long as—
 
   - **(a)** the widow or widower continues to meet the conditions of entitlement to that benefit in those provisions; and
 
@@ -22,11 +22,11 @@
 
   - **(a)** a widow's benefit under section 21; or
 
-  - **(b)** a domestic purposes benefit under section 27B for an applicant as defined in section 27B(1)(f).
+  - **(b)** a domestic purposes benefit under section 27B for an applicant as defined in section 27B(1)﻿(f).
 
-- **(4)** Subclause (3) applies to a person even if the benefit in subclause (3)(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no benefit of the person that is continued by subclause (5) commences until the suspension or reduction would have ended, or the benefit in subclause (3)(a) or (b) would otherwise have become payable again.
+- **(4)** Subclause (3) applies to a person even if the benefit in subclause (3)﻿(a) or (b) was, immediately before 15 July 2013, 100% reduced or suspended under section 117 or another provision of this Act, but in that case no benefit of the person that is continued by subclause (5) commences until the suspension or reduction would have ended, or the benefit in subclause (3)﻿(a) or (b) would otherwise have become payable again.
 
-- **(5)** A person to whom subclause (3) applies is, subject to subclause (4) and to a review under section 81, entitled to the benefit in subclause (3)(a) or (b) (as the case requires) as if that benefit had not been abolished and as if the provisions on that benefit had not been repealed, and that benefit continues so long as—
+- **(5)** A person to whom subclause (3) applies is, subject to subclause (4) and to a review under section 81, entitled to the benefit in subclause (3)﻿(a) or (b) (as the case requires) as if that benefit had not been abolished and as if the provisions on that benefit had not been repealed, and that benefit continues so long as—
 
   - **(a)** the person continues to meet the conditions of entitlement to that benefit in those provisions; and
 

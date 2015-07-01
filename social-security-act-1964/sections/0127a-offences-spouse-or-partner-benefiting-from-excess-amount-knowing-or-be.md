@@ -10,7 +10,7 @@
 
     - **(ii)** obtained by the beneficiary by fraud.
 
-- **(2)** Subsection (1)(b) applies to the amount or part even if the spouse or partner—
+- **(2)** Subsection (1)﻿(b) applies to the amount or part even if the spouse or partner—
 
   - **(a)** does not benefit from it knowingly; and
 
@@ -22,11 +22,11 @@
 
 - **(4)** The excess amount is obtained by the beneficiary by fraud for the purposes of subsection (1) if—
 
-  - **(a)** the beneficiary obtained that amount by fraud (as defined in sections 83AA(4)(a) and 86AA(2)(a)); or
+  - **(a)** the beneficiary obtained that amount by fraud (as defined in sections 83AA(4)﻿(a) and 86AA(2)﻿(a)); or
 
   - **(b)** the beneficiary is convicted of a specified offence in respect of obtaining that amount.
 
-- **(5)** **Specified offence**, in subsection (4)(b), means an offence against section 127 (offences: false statements, misleading, or attempting to mislead, to receive or continue to receive benefits) of this Act, or an offence against all or any of the following provisions of the Crimes Act 1961:
+- **(5)** **Specified offence**, in subsection (4)﻿(b), means an offence against section 127 (offences: false statements, misleading, or attempting to mislead, to receive or continue to receive benefits) of this Act, or an offence against all or any of the following provisions of the Crimes Act 1961:
 
   - **(a)** section 228 (dishonestly taking or using document):
 

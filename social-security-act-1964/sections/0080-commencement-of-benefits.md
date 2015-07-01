@@ -20,7 +20,7 @@
 
     - **(i)** the applicant is subject to the non-entitlement period because of the application of section 60H; and
 
-    - **(ii)** that section applies to the applicant because he or she is a person described in section 60H(2)(a):
+    - **(ii)** that section applies to the applicant because he or she is a person described in section 60H(2)﻿(a):
 
   - **(b)** any other work-tested benefit commences on the later of—
 
@@ -98,51 +98,51 @@
 
 - Section 80: replaced, on 1 April 1997, by section 34 of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 80(1): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 80(1): amended, on 5 December 2013, by section 15(5)(h) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 80(1): amended, on 5 December 2013, by section 15(5)﻿(h) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 80(1): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 80(1): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 80(1): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 80(2): replaced, on 2 July 2007, by section 11(1) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 80(2)(a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 80(2)(a): amended, on 24 September 2007, by section 36(a) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 80(2)(a): amended, on 24 September 2007, by section 36(b) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 80(2)(b): amended, on 15 July 2013, by section 85(4)(d) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 80(2)(b): amended, on 15 July 2013, by section 96(1)(n) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 80(2)(b): amended, on 15 July 2013, by section 113(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(2)﻿(a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 80(2)﻿(a): amended, on 24 September 2007, by section 36(a) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 80(2)﻿(a): amended, on 24 September 2007, by section 36(b) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 80(2)﻿(b): amended, on 15 July 2013, by section 85(4)﻿(d) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(2)﻿(b): amended, on 15 July 2013, by section 96(1)﻿(n) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(2)﻿(b): amended, on 15 July 2013, by section 113(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 80(3): amended, on 2 July 2007, by section 11(2) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80(4): replaced, on 26 September 2002, by section 15(2) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 80(5): amended, on 3 June 1998, by section 8(2) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
-- Section 80(5)(a): replaced, on 1 October 1998, by section 49(2) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 80(5)(a): amended, on 15 July 2013, by section 36 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 80(5)(a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 80(5)(b): replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 80(5)(b): amended, on 15 July 2013, by section 85(1)(c) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 80(5)(b): amended, on 15 July 2013, by section 96(1)(n) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 80(5)(b): amended, on 15 July 2013, by section 113(2)(d) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 80(5)(b): amended, on 15 July 2013, by section 128(1)(m) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 80(5)(b): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 80(5)(b): amended, on 2 July 2007, by section 11(3) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 80(5)(c): amended, on 15 July 2013, by section 106(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 80(5)(c): amended, on 1 October 1998, by section 49(1)(b) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 80(5)(c)(ii): amended, on 15 July 2013, by section 106(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 80(5)(c)(ii): amended, on 1 October 1998, by section 49(1)(c) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 80(5)(ca): inserted, on 1 July 2004, by section 15 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 80(5)(ca): amended, on 15 July 2013, by section 96(2)(d) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 80(5)(ca)(i): amended, on 15 July 2013, by section 91 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 80(5)(ca)(ii): amended, on 15 July 2013, by section 96(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 80(5)(d)(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 80(5)(d)(ii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 80(6): repealed, on 1 July 2001, by section 43(2)(b) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 80(7): repealed, on 1 July 2001, by section 43(2)(b) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 80(5)﻿(a): replaced, on 1 October 1998, by section 49(2) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 80(5)﻿(a): amended, on 15 July 2013, by section 36 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(5)﻿(a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 80(5)﻿(b): replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 80(5)﻿(b): amended, on 15 July 2013, by section 85(1)﻿(c) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(5)﻿(b): amended, on 15 July 2013, by section 96(1)﻿(n) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(5)﻿(b): amended, on 15 July 2013, by section 113(2)﻿(d) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(5)﻿(b): amended, on 15 July 2013, by section 128(1)﻿(m) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(5)﻿(b): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 80(5)﻿(b): amended, on 2 July 2007, by section 11(3) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 80(5)﻿(c): amended, on 15 July 2013, by section 106(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(5)﻿(c): amended, on 1 October 1998, by section 49(1)﻿(b) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 80(5)﻿(c)﻿(ii): amended, on 15 July 2013, by section 106(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(5)﻿(c)﻿(ii): amended, on 1 October 1998, by section 49(1)﻿(c) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 80(5)﻿(ca): inserted, on 1 July 2004, by section 15 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 80(5)﻿(ca): amended, on 15 July 2013, by section 96(2)﻿(d) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(5)﻿(ca)﻿(i): amended, on 15 July 2013, by section 91 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(5)﻿(ca)﻿(ii): amended, on 15 July 2013, by section 96(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(5)﻿(d)﻿(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 80(5)﻿(d)﻿(ii): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 80(6): repealed, on 1 July 2001, by section 43(2)﻿(b) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 80(7): repealed, on 1 July 2001, by section 43(2)﻿(b) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80(8): amended, on 3 June 1998, by section 8(3) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
-- Section 80(8)(b): amended, on 1 July 2001, by section 43(2)(c) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 80(8)(c): replaced, on 7 July 2010, by section 13 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
+- Section 80(8)﻿(b): amended, on 1 July 2001, by section 43(2)﻿(c) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 80(8)﻿(c): replaced, on 7 July 2010, by section 13 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 80(9): repealed, on 2 July 2007, by section 11(4) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80(10): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 80(11): repealed, on 2 July 2007, by section 11(4) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80(12): repealed, on 2 July 2007, by section 11(4) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 80(14)(a): amended, on 15 July 2013, by section 85(5) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 80(14)(a): amended, on 15 July 2013, by section 106(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 80(14)(a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 80(14)(a): amended, on 1 October 1998, by section 49(1)(d) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 80(14)(b): replaced, on 15 July 2013, by section 96(1)(n) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(14)﻿(a): amended, on 15 July 2013, by section 85(5) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(14)﻿(a): amended, on 15 July 2013, by section 106(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80(14)﻿(a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 80(14)﻿(a): amended, on 1 October 1998, by section 49(1)﻿(d) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 80(14)﻿(b): replaced, on 15 July 2013, by section 96(1)﻿(n) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

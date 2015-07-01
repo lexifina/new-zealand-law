@@ -6,7 +6,7 @@
 
   - **(b)** is participating in 1 or more **approved activities**, which are any of the following approved by the chief executive for the purpose:
 
-    - **(i)** activities of the kind referred to in section 102A(1)(f):
+    - **(i)** activities of the kind referred to in section 102A(1)﻿(f):
 
     - **(ii)** recognised community activities:
 
@@ -18,7 +18,7 @@
 
   - **(b)** if the person wishes to again become entitled to a main benefit under this Act, the person must apply for the benefit and establish his or her eligibility for it.
 
-- **(3)** Despite subsection (2)(b), if the person applies for a main benefit under this Act, the chief executive must grant the person a main benefit under this Act during the person's satisfactory participation in the approved activity or activities.
+- **(3)** Despite subsection (2)﻿(b), if the person applies for a main benefit under this Act, the chief executive must grant the person a main benefit under this Act during the person's satisfactory participation in the approved activity or activities.
 
 - **(4)** Payment of a benefit granted under subsection (3) is subject to the condition that the person is liable to repay the whole of any amount paid during the non-entitlement period if he or she fails to complete a continuous period of 6 weeks of satisfactory participation in an approved activity or activities, or fails to continue satisfactory participation until the end of the non-entitlement period (whichever is earlier).
 
@@ -35,13 +35,13 @@
 ## History
 
 - Section 123B: replaced, on 1 July 2001, by section 41 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 123B(1)(a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 123B(1)(b)(i): replaced, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 123B(2)(b): amended, on 15 July 2013, by section 61(20) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 123B(1)﻿(a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 123B(1)﻿(b)﻿(i): replaced, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 123B(2)﻿(b): amended, on 15 July 2013, by section 61(20) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 123B(3): amended, on 15 July 2013, by section 61(21) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 123B(5)(a): amended, on 15 July 2013, by section 98(6) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 123B(5)(a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 123B(5)(a): amended, on 24 September 2007, by section 42(6) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 123B(5)(b): amended, on 15 July 2013, by section 98(7) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 123B(5)(b): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 123B(5)﻿(a): amended, on 15 July 2013, by section 98(6) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 123B(5)﻿(a): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 123B(5)﻿(a): amended, on 24 September 2007, by section 42(6) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 123B(5)﻿(b): amended, on 15 July 2013, by section 98(7) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 123B(5)﻿(b): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 123B(7): amended, on 7 July 2014, by section 27 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).

@@ -9,5 +9,5 @@ provided that an allowance shall not be granted under this section of such an am
 - Section 40J (former section 43) section number: replaced, on 15 July 2013, by section 19(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 40J heading: replaced, on 15 July 2013, by section 19(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 40J: amended, on 15 July 2013, by section 89 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 40J: amended, on 15 July 2013, by section 96(1)(e) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40J: amended, on 15 July 2013, by section 96(1)﻿(e) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 40J proviso: amended, on 1 April 1991, by section 11(1) of the Social Security Amendment Act 1991 (1991 No 1).

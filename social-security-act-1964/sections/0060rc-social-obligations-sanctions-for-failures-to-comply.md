@@ -2,7 +2,7 @@
 
 - **(1)** A beneficiary who fails without good and sufficient reason to comply with a social obligation is, except as provided in subsections (2) and (3), subject to the sanctions in section 117.
 
-- **(2)** A beneficiary's failure to comply with the social obligation in section 60RA(3)(c) (which relates to specified dependent children being enrolled at and regularly attending a registered school) cannot be the subject of sanctions under section 117 if that failure is the subject of a prosecution commenced against the beneficiary, and not withdrawn before it is finally determined, for an offence against—
+- **(2)** A beneficiary's failure to comply with the social obligation in section 60RA(3)﻿(c) (which relates to specified dependent children being enrolled at and regularly attending a registered school) cannot be the subject of sanctions under section 117 if that failure is the subject of a prosecution commenced against the beneficiary, and not withdrawn before it is finally determined, for an offence against—
 
   - **(a)** section 24(1) of the Education Act 1989 (failure to enrol); or (as the case requires)
 

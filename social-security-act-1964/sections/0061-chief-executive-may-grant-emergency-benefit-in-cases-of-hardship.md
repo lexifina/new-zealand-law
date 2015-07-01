@@ -25,31 +25,31 @@
 ## History
 
 - Section 61 heading: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 61(1): amended, on 1 July 2001, by section 15(3)(a) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 61(1): amended, on 1 July 2001, by section 15(3)﻿(a) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 61(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 61(1): amended, on 23 June 1987, by section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 61(1): amended, on 23 June 1987, by section 2(3)﻿(d) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 61(1): amended, on 6 September 1971, by section 2(1) of the Social Security Amendment Act 1971 (1971 No 8).
-- Section 61(1)(b): amended, on 15 July 2013, by section 61(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 61(1)(b): amended, on 1 March 1991, by section 17(a) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 61(1)﻿(b): amended, on 15 July 2013, by section 61(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1)﻿(b): amended, on 1 March 1991, by section 17(a) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 61(1) first proviso: amended, on 15 July 2013, by section 73 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 61(1) first proviso: amended, on 15 July 2013, by section 96(1)(h) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 61(1) first proviso: amended, on 15 July 2013, by section 113(1)(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 61(1) first proviso: amended, on 15 July 2013, by section 128(1)(g) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1) first proviso: amended, on 15 July 2013, by section 96(1)﻿(h) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1) first proviso: amended, on 15 July 2013, by section 113(1)﻿(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1) first proviso: amended, on 15 July 2013, by section 128(1)﻿(g) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61(1) first proviso: amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 61(1) first proviso: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 61(1) first proviso: amended, on 23 June 1987, by section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 61(1) first proviso: amended, on 23 June 1987, by section 2(3)﻿(d) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 61(1) second proviso: amended, on 15 July 2013, by section 73 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 61(1) second proviso: amended, on 15 July 2013, by section 96(1)(h) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 61(1) second proviso: amended, on 15 July 2013, by section 113(1)(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 61(1) second proviso: amended, on 15 July 2013, by section 128(1)(g) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1) second proviso: amended, on 15 July 2013, by section 96(1)﻿(h) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1) second proviso: amended, on 15 July 2013, by section 113(1)﻿(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1) second proviso: amended, on 15 July 2013, by section 128(1)﻿(g) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61(1) second proviso: amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 61(1) second proviso: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 61(1) second proviso: amended, on 23 June 1987, by section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 61(1) second proviso: amended, on 23 June 1987, by section 2(3)﻿(d) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 61(1A): inserted, on 1 October 1998, by section 41(2) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61(1A): amended, on 15 July 2013, by section 102 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61(1A): amended, on 15 July 2013, by section 121 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 61(1A): amended, on 15 July 2013, by section 128(1)(h) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61(1A): amended, on 15 July 2013, by section 128(1)﻿(h) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61(1A): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 61(1B): repealed, on 15 July 2013, by section 27(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61(1C): repealed, on 15 July 2013, by section 27(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

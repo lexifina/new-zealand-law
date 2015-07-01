@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may, by Order in Council, make regulations for the purpose of section 82(6) (which relates to advance payments of a benefit), including, without limitation, provisions that—
 
-  - **(a)** specify the manner and form in which an application for advance payments of a benefit may be made under that section, which may differ depending on the number of times the beneficiary has applied for advance payments of a benefit under that section, or for special assistance under section 124(1)(d), or for both:
+  - **(a)** specify the manner and form in which an application for advance payments of a benefit may be made under that section, which may differ depending on the number of times the beneficiary has applied for advance payments of a benefit under that section, or for special assistance under section 124(1)﻿(d), or for both:
 
   - **(b)** define the kinds of budgeting activities that the chief executive may require a person to undertake under section 82(6B) and the terms and conditions of those activities:
 

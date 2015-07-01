@@ -8,19 +8,19 @@
 
   - **(c)** a programme of early childhood education provided by a school that is currently designated under section 152(1) of the Education Act 1989 as a correspondence school.
 
-- **(2)** The active teaching out of school grounds mentioned in section 60RA(3)(b) on which a person to whom section 60RA applies would qualify for an exemption from some or all of the person's work test obligations in respect of a dependent child (aged 5 years or more but less than 6 years) of the person, are the grounds specified in—
+- **(2)** The active teaching out of school grounds mentioned in section 60RA(3)﻿(b) on which a person to whom section 60RA applies would qualify for an exemption from some or all of the person's work test obligations in respect of a dependent child (aged 5 years or more but less than 6 years) of the person, are the grounds specified in—
 
-  - **(a)** regulation 6(2)(c) of the Social Security (Exemptions under Section 105) Regulations 1998; or
+  - **(a)** regulation 6(2)﻿(c) of the Social Security (Exemptions under Section 105) Regulations 1998; or
 
   - **(b)** an enactment that, with or without modification, replaces, or that corresponds to, that enactment.
 
-- **(3)** Regulations made under section 132 that prescribe, for the purposes of section 60RA(3)(a)(ii) and (b)(i), the minimum extent of, or other required manner of, attending a recognised early childhood education programme may, without limitation,—
+- **(3)** Regulations made under section 132 that prescribe, for the purposes of section 60RA(3)﻿(a)﻿(ii) and (b)﻿(i), the minimum extent of, or other required manner of, attending a recognised early childhood education programme may, without limitation,—
 
   - **(a)** prescribe, for all or any recognised early childhood programmes, target numbers of hours of attendance:
 
   - **(b)** prescribe different minimum numbers of hours of attendance for all or any different recognised early childhood programmes.
 
-- **(4)** **Core check**, for a child and a programme to which section 60RA(3)(e) applies, means a check—
+- **(4)** **Core check**, for a child and a programme to which section 60RA(3)﻿(e) applies, means a check—
 
   - **(a)** of the child's health and well-being; and
 

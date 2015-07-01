@@ -22,13 +22,13 @@
 
   - **(b)** may, if the chief executive considers that the person's annual income has changed or is about to change, review the person's means assessment at any time.
 
-- **(3)** Nothing in subsection (2) or subsection (2A) obliges the chief executive to conduct a review of a means assessment following a change in the tests used in means assessments (such as an increase to applicable asset thresholds or a change to the personal allowance) unless the person to whom the means assessment relates applies for a review under subsection (1)(a).
+- **(3)** Nothing in subsection (2) or subsection (2A) obliges the chief executive to conduct a review of a means assessment following a change in the tests used in means assessments (such as an increase to applicable asset thresholds or a change to the personal allowance) unless the person to whom the means assessment relates applies for a review under subsection (1)﻿(a).
 
 - **(4)** A review must review the person's means assessment as to assets and, if necessary, the person's means assessment as to income unless subsection (4A) applies.
 
 - **(4A)** A review must review the person's means assessment as to income only (and not the person's means assessment as to assets) if the review is conducted under—
 
-  - **(a)** subsection (1)(a) and the person has been means assessed and found to have assets equal to or less than the applicable asset threshold; or
+  - **(a)** subsection (1)﻿(a) and the person has been means assessed and found to have assets equal to or less than the applicable asset threshold; or
 
   - **(b)** subsection (2A).
 

@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a work-tested beneficiary who has a work test obligation,—
 
-  - **(a)** under section 102A(1)(c), to attend and participate in an interview for any opportunity of suitable employment to which the beneficiary is referred by the chief executive; and
+  - **(a)** under section 102A(1)﻿(c), to attend and participate in an interview for any opportunity of suitable employment to which the beneficiary is referred by the chief executive; and
 
   - **(b)** that, under section 102A(1A), includes the drug testing obligations under section 102B(1).
 

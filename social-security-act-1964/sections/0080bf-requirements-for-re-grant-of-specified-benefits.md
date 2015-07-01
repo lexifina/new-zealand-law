@@ -10,7 +10,7 @@
 
   - **(b)** the beneficiary and the beneficiary's work-tested spouse or partner (if any) have participated, to the satisfaction of the chief executive, in a comprehensive work assessment of a kind specified by the chief executive.
 
-- **(2)** Subsection (1)(b) is subject to subsection (8).
+- **(2)** Subsection (1)﻿(b) is subject to subsection (8).
 
 - **(3)** If, in relation to a person, the requirements of subsection (1) are completed on or before the expiry date (as defined in section 80BE(5)) for the person's specified benefit,—
 
@@ -42,7 +42,7 @@
 
   - **(b)** were completed within that time but after that expiry date, and the chief executive is satisfied that there were no exceptional circumstances that prevented those requirements from being completed on or before that expiry date.
 
-- **(8)** For the purposes of this section, a failure of a beneficiary's work-tested spouse or partner to participate in a comprehensive work assessment in accordance with subsection (1)(b)—
+- **(8)** For the purposes of this section, a failure of a beneficiary's work-tested spouse or partner to participate in a comprehensive work assessment in accordance with subsection (1)﻿(b)—
 
   - **(a)** must not be treated as a failure to complete the requirements of subsection (1); but
 

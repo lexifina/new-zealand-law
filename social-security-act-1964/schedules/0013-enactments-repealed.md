@@ -48,7 +48,7 @@
 
 ### Social Security Amendment Act 1950 (1950 No 49) (1957 Reprint, Vol 14, p 597)
 
-### Social Security Amendment Act 1951 (1951 No 54) (1957 Reprint, Vol  14, p 600)
+### Social Security Amendment Act 1951 (1951 No 54) (1957 Reprint, Vol 14, p 600)
 
 ### Social Security Amendment Act 1954 (1954 No 69) (1957 Reprint, Vol 14, p 604)
 

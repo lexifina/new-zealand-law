@@ -19,7 +19,7 @@
 
   - **(c)** is suspended under any provision of this Act other than section 117.
 
-- **(4)** However, if at any time before the expiry date for that benefit any of the circumstances described in subsection (3) no longer exist, then the chief executive must, as soon as practicable, take reasonable steps to advise the beneficiary of the matters set out in subsection (2)(a) to (c).
+- **(4)** However, if at any time before the expiry date for that benefit any of the circumstances described in subsection (3) no longer exist, then the chief executive must, as soon as practicable, take reasonable steps to advise the beneficiary of the matters set out in subsection (2)﻿(a) to (c).
 
 - **(5)** In this section and section 80BF,—
 
@@ -29,9 +29,9 @@
 
   - **(a)** jobseeker support; or
 
-  - **(b)** sole parent support, supported living payment, or emergency benefit, unless that benefit is for the time being declared not to be a specified benefit for the purposes of this section and section 80BF by regulations under section 132M(1)(a).
+  - **(b)** sole parent support, supported living payment, or emergency benefit, unless that benefit is for the time being declared not to be a specified benefit for the purposes of this section and section 80BF by regulations under section 132M(1)﻿(a).
 
-- **(6)** Regulations under section 132M(1)(a) that declare a benefit referred to in subsection (5)(b) of this section not to be a specified benefit for the purposes of this section and section 80BF may, without limitation, declare not to be a specified benefit for those purposes either or both of the following:
+- **(6)** Regulations under section 132M(1)﻿(a) that declare a benefit referred to in subsection (5)﻿(b) of this section not to be a specified benefit for the purposes of this section and section 80BF may, without limitation, declare not to be a specified benefit for those purposes either or both of the following:
 
   - **(a)** that benefit as granted on only 1 or more specified available eligibility grounds:
 

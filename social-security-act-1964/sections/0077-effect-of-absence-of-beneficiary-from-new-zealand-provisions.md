@@ -18,7 +18,7 @@
 
   - **(c)** the chief executive is satisfied that the 1 or more absences do not affect the beneficiary's eligibility for the benefit.
 
-- **(2A)** The kinds of benefits referred to in subsections (2)(a) and (3)(a) are—
+- **(2A)** The kinds of benefits referred to in subsections (2)﻿(a) and (3)﻿(a) are—
 
   - **(a)** sole parent support for a work-tested beneficiary:
 
@@ -80,22 +80,22 @@
 - Section 77: replaced, on 1 August 1991, by section 19(1) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 77 heading: amended, on 15 July 2013, by section 33(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(1): replaced, on 15 July 2013, by section 33(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 77(1)(b): amended, on 5 December 2013, by section 15(4)(h) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 77(1)(d): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 77(1)﻿(b): amended, on 5 December 2013, by section 15(4)﻿(h) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 77(1)﻿(d): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 77(2): replaced, on 15 July 2013, by section 33(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(2A): inserted, on 15 July 2013, by section 33(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(3): replaced, on 15 July 2013, by section 33(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(3AA): inserted, on 15 July 2013, by section 33(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(3A): replaced, on 15 July 2013, by section 33(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 77(4)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 77(4)(a): amended, on 1 July 1993, pursuant to section 38(3)(a) of the Health Amendment Act 1993 (1993 No 24).
-- Section 77(4)(b): replaced, on 24 September 2007, by section 35 of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 77(4)(b): amended, on 15 July 2013, by section 96(1)(m) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 77(4)(b)(i): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 77(4)﻿(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 77(4)﻿(a): amended, on 1 July 1993, pursuant to section 38(3)﻿(a) of the Health Amendment Act 1993 (1993 No 24).
+- Section 77(4)﻿(b): replaced, on 24 September 2007, by section 35 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 77(4)﻿(b): amended, on 15 July 2013, by section 96(1)﻿(m) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 77(4)﻿(b)﻿(i): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 77(6): inserted, on 15 July 2013, by section 33(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(7): inserted, on 15 July 2013, by section 33(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(8): inserted, on 15 July 2013, by section 33(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 77(9): inserted, on 15 July 2013, by section 33(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 77(9)(b): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 77(9)(c): amended, on 5 December 2013, pursuant to section 4(1) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 77(9)﻿(b): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 77(9)﻿(c): amended, on 5 December 2013, pursuant to section 4(1) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).

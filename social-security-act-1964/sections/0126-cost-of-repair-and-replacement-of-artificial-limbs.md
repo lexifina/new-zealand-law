@@ -5,7 +5,7 @@ There shall from time to time be paid out of a Crown Bank Account out of money a
 ## History
 
 - Section 126: amended, on 5 December 2013, by section 29 of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 126: amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 126: amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 126: amended, on 15 April 2005, by section 15 of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 126: amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 126: amended, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).

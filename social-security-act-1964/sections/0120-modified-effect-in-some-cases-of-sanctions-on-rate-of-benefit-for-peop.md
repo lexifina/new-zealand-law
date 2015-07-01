@@ -18,7 +18,7 @@
 
   - **(b)** the spouses or partners are entitled to receive half that rate (and the appropriate income test applies to that rate).
 
-- **(3)** Section (2)(b) is subject to section 83.
+- **(3)** Section (2)﻿(b) is subject to section 83.
 
 ## History
 
@@ -28,5 +28,5 @@
 - Section 120(1A): inserted, on 27 September 2010, by section 27(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 120(1A): amended, on 15 July 2013, by section 64(6) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 120(2): amended, on 15 July 2013, by section 64(6) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 120(2): amended, on 27 September 2010, by section 27(3)(a) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 120(2): amended, on 27 September 2010, by section 27(3)(b) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 120(2): amended, on 27 September 2010, by section 27(3)﻿(a) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 120(2): amended, on 27 September 2010, by section 27(3)﻿(b) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

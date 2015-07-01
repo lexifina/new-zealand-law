@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 27 Part 1 clause 2: replaced, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by section 7 of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
+- Schedule 27 clause 2: replaced, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by section 7 of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).

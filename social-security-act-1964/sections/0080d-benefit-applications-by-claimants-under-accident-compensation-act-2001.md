@@ -19,6 +19,6 @@ whichever is the later date.
 ## History
 
 - Section 80D: inserted, on 1 July 1992, by section 172(2) of the Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13).
-- Section 80D heading: amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 80D heading: amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 80D: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 80D(a): replaced, on 10 April 2015, by section 7(2) of the Social Security Amendment Act 2015 (2015 No 41).

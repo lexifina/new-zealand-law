@@ -25,7 +25,7 @@
 ## History
 
 - Section 125A: inserted, on 27 July 2012, by section 21 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 125A(1)(a): amended, on 15 July 2013, by section 55(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 125A(1)(ab): inserted, on 15 July 2013, by section 55(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 125A(2)(b): amended, on 15 July 2013, by section 55(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 125A(1)﻿(a): amended, on 15 July 2013, by section 55(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 125A(1)﻿(ab): inserted, on 15 July 2013, by section 55(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 125A(2)﻿(b): amended, on 15 July 2013, by section 55(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 125(3): repealed, on 15 July 2013, by section 55(4) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

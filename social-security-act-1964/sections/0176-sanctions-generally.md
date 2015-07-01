@@ -14,11 +14,11 @@
 
   **third failure** means a failure that occurs after the young person concerned has satisfied the obligation to which a second failure related.
 
-- **(4)** If a young person whose youth support payment has been cancelled under section 173(1)(b) or 174(1)(b) is again granted a youth support payment,—
+- **(4)** If a young person whose youth support payment has been cancelled under section 173(1)﻿(b) or 174(1)﻿(b) is again granted a youth support payment,—
 
   - **(a)** except as provided in paragraph (b), any incentive payments that were payable to the young person before the cancellation must be paid with the youth payment or young parent payment; but
 
-  - **(b)** if the failure that led to the cancellation was a failure to comply with section 170(1)(a), an education incentive payment is payable only if the young person again meets the conditions of entitlement to that payment set out in regulations under this Act.
+  - **(b)** if the failure that led to the cancellation was a failure to comply with section 170(1)﻿(a), an education incentive payment is payable only if the young person again meets the conditions of entitlement to that payment set out in regulations under this Act.
 
 ## History
 

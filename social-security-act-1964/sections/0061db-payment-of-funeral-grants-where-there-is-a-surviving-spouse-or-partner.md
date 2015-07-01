@@ -25,7 +25,7 @@ the chief executive may, in the chief executive's discretion, pay a funeral gran
 - Section 61DB: amended, on 1 April 2015 (applying in respect of persons who die on or after that date), by clause 3(1) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 - Section 61DB: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61DB(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61DB(d)(ii): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61DB(d)(ii): amended, on 1 April 2005, by section 6(a) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 61DB(d)﻿(ii): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61DB(d)﻿(ii): amended, on 1 April 2005, by section 6(a) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61DB(e): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61DB(e): amended, on 1 April 2005, by section 6(b) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).

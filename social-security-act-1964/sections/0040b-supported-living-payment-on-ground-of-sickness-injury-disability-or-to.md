@@ -34,9 +34,9 @@
 - Section 40B section number: replaced, on 15 July 2013, by section 16(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 40B heading: replaced, on 15 July 2013, by section 16(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 40B(1): amended, on 15 July 2013, by section 16(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 40B(1)(aa): repealed, on 15 July 2013, by section 16(4) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 40B(1)(b): amended, on 15 July 2013, by section 16(5) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 40B(1)(b): amended, on 15 July 2013, by section 16(6) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40B(1)﻿(aa): repealed, on 15 July 2013, by section 16(4) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40B(1)﻿(b): amended, on 15 July 2013, by section 16(5) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40B(1)﻿(b): amended, on 15 July 2013, by section 16(6) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 40B(1A): inserted, on 15 July 2013, by section 16(7) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 40B(1B): inserted, on 15 July 2013, by section 16(7) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 40B(3A): inserted, on 1 July 2004, by section 5(2) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).

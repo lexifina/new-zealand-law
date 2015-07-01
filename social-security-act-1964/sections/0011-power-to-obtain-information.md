@@ -12,7 +12,7 @@
 
 - **(2)** The purposes specified in subsection (1) are—
 
-  - **(a)** determining whether a person who is receiving, or has received, or made a claim for, a benefit or payment under this Act or under Part 6 of the Veterans' Support Act 2014 or under the New Zealand Superannuation and Retirement Income Act 2001 or under a welfare programme approved by the Minister under section 124(1)(d) of this Act is or was entitled to receive that benefit or that payment; or
+  - **(a)** determining whether a person who is receiving, or has received, or made a claim for, a benefit or payment under this Act or under Part 6 of the Veterans' Support Act 2014 or under the New Zealand Superannuation and Retirement Income Act 2001 or under a welfare programme approved by the Minister under section 124(1)﻿(d) of this Act is or was entitled to receive that benefit or that payment; or
 
   - **(b)** determining the rate of benefit or payment that is or was applicable to that person; or
 
@@ -30,7 +30,7 @@
 
     - **(iii)** section 61CA of this Act; or
 
-  - **(f)** discharging the chief executive's functions under this Act or under any regulations in force under this Act or under the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 or Part 6 of the Veterans' Support Act 2014 or under the New Zealand Superannuation and Retirement Income Act 2001 or under any welfare programme approved by the Minister under section 124(1)(d) of this Act.
+  - **(f)** discharging the chief executive's functions under this Act or under any regulations in force under this Act or under the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 or Part 6 of the Veterans' Support Act 2014 or under the New Zealand Superannuation and Retirement Income Act 2001 or under any welfare programme approved by the Minister under section 124(1)﻿(d) of this Act.
 
 - **(3)** A person who—
 
@@ -67,26 +67,26 @@
 - Section 11: replaced, on 30 June 1993, by section 3 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 11(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 11(1): amended, on 17 September 1997, by section 4(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 11(1)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 11(2)(a): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 11(2)(a): amended, on 5 December 2013, by section 15(6)(a) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 11(2)(a): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 11(2)(a): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
-- Section 11(2)(a): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 11(2)(d): replaced, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 11(2)(da): inserted, on 17 September 1997, by section 4(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 11(2)(e)(i): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 11(2)(f): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 11(2)(f): amended, on 5 December 2013, by section 15(4)(c) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 11(2)(f): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 11(2)(f): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 11(2)(f): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
-- Section 11(2)(f): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11(1)﻿(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11(2)﻿(a): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 11(2)﻿(a): amended, on 5 December 2013, by section 15(6)﻿(a) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 11(2)﻿(a): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 11(2)﻿(a): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 11(2)﻿(a): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 11(2)﻿(d): replaced, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 11(2)﻿(da): inserted, on 17 September 1997, by section 4(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 11(2)﻿(e)﻿(i): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 11(2)﻿(f): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 11(2)﻿(f): amended, on 5 December 2013, by section 15(4)﻿(c) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 11(2)﻿(f): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 11(2)﻿(f): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 11(2)﻿(f): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 11(2)﻿(f): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 11(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 11(3): amended, on 17 September 1997, by section 4(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 11(4): replaced, on 17 September 1997, by section 4(4) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 11(6): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 11(6): amended, on 17 September 1997, by section 4(5)(a) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 11(6): amended, on 17 September 1997, by section 4(5)(b) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 11(6): amended, on 17 September 1997, by section 4(5)﻿(a) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 11(6): amended, on 17 September 1997, by section 4(5)﻿(b) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 11(7): repealed, on 17 September 1997, by section 4(6) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 11(8): replaced, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).

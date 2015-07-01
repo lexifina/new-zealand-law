@@ -54,5 +54,5 @@ In this Part and in Schedule 26,—
 - Section 157 *specified beneficiary* paragraph (a): repealed, on 15 July 2013, by section 93(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 157 *specified beneficiary* paragraph (b): amended, on 15 July 2013, by section 93(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 157 *specified beneficiary* paragraph (b): amended, on 15 July 2013, by section 108 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 157 *specified beneficiary* paragraph (b): amended, on 15 July 2013, by section 128(2)(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 157 *specified beneficiary* paragraph (b): amended, on 15 July 2013, by section 128(2)﻿(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 157 *specified beneficiary* paragraph (d): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).

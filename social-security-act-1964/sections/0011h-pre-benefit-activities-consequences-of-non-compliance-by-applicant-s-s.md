@@ -2,17 +2,17 @@
 
 - **(1)** In this section,—
 
-  **applicant** means a person who contacts the department in accordance with section 11E(1)(b)
+  **applicant** means a person who contacts the department in accordance with section 11E(1)﻿(b)
 
-  **applicant's spouse or partner** means an applicant's spouse or partner to whom section 11E(1)(b) applies
+  **applicant's spouse or partner** means an applicant's spouse or partner to whom section 11E(1)﻿(b) applies
 
-  **specified benefit** means the benefit to which section 11E(1)(b) applies.
+  **specified benefit** means the benefit to which section 11E(1)﻿(b) applies.
 
 - **(2)** This subsection applies to an applicant's spouse or partner if the chief executive considers that the applicant's spouse or partner—
 
   - **(a)** has failed to undertake a required pre-benefit activity within 20 working days after the date of the applicant's first contact; or
 
-  - **(b)** has failed without a good and sufficient reason to comply with a requirement under section 11E(2)(b) or (c).
+  - **(b)** has failed without a good and sufficient reason to comply with a requirement under section 11E(2)﻿(b) or (c).
 
 - **(3)** If subsection (2) applies to an applicant's spouse or partner, the applicant receives the following (if all or any of them is granted) at the following rate or rates only:
 

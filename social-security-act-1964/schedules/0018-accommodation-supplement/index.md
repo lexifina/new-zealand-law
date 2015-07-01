@@ -16,11 +16,11 @@
 
 > Schedule 18 Part 2 clause 1(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 1(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 1(a): amended, on 1 October 1996, by section 3(2)﻿(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 1(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 1(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 1(b): amended, on 1 October 1996, by section 3(2)﻿(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 1(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -34,11 +34,11 @@
 
 > Schedule 18 Part 2 clause 2(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 2(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 2(a): amended, on 1 October 1996, by section 3(2)﻿(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 2(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 2(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 2(b): amended, on 1 October 1996, by section 3(2)﻿(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 2(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -48,11 +48,11 @@
 
 > Schedule 18 Part 2 clause 3(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 3(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 3(a): amended, on 1 October 1996, by section 3(2)﻿(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 3(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 3(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 3(b): amended, on 1 October 1996, by section 3(2)﻿(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 3(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -68,11 +68,11 @@
 
 > Schedule 18 Part 2 clause 4(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 4(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 4(a): amended, on 1 October 1996, by section 3(2)﻿(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 4(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 4(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 4(b): amended, on 1 October 1996, by section 3(2)﻿(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 4(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -88,11 +88,11 @@
 
 > Schedule 18 Part 2 clause 5(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 5(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 5(a): amended, on 1 October 1996, by section 3(2)﻿(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 5(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 5(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 5(b): amended, on 1 October 1996, by section 3(2)﻿(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 5(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -104,11 +104,11 @@
 
 > Schedule 18 Part 2 clause 6(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 6(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 6(a): amended, on 1 October 1996, by section 3(2)﻿(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 6(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 6(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
+> Schedule 18 Part 2 clause 6(b): amended, on 1 October 1996, by section 3(2)﻿(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
 > Schedule 18 Part 2 clause 6(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 

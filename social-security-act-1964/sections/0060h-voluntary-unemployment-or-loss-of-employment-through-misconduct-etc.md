@@ -58,26 +58,26 @@
 
     - **(ii)** the chief executive, in his or her discretion, so directs.
 
-- **(7)** Any amount that the chief executive directs to be repayable under subsection (6)(b) is a debt due to the Crown under section 85A(b), and subject to recovery under section 86(1) (chief executive's duty to recover debt referred to in section 85A), from the person.
+- **(7)** Any amount that the chief executive directs to be repayable under subsection (6)﻿(b) is a debt due to the Crown under section 85A(b), and subject to recovery under section 86(1) (chief executive's duty to recover debt referred to in section 85A), from the person.
 
 ## History
 
 - Section 60H: replaced, on 1 April 1997, by section 17 of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 60H(1) *employment*: replaced, on 1 October 1998, by section 29(1)(a) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 60H(1) *employment*: replaced, on 1 October 1998, by section 29(1)﻿(a) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 60H(1) *employment* paragraph (c): replaced, on 1 July 2001, by section 15(6) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 60H(1) *rate of the benefit*: repealed, on 1 October 1998, by section 4(1) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- Section 60H(1) *regular*: repealed, on 1 October 1998, by section 29(1)(b) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 60H(1) *regular*: repealed, on 1 October 1998, by section 29(1)﻿(b) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 60H(1) *scheme*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(2): replaced, on 1 October 1998, by section 29(2) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 60H(2)(ab): replaced, on 15 July 2013, by section 101 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 60H(2)(b): amended, on 15 July 2013, by section 64(4) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 60H(2)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 60H(2)﻿(ab): replaced, on 15 July 2013, by section 101 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60H(2)﻿(b): amended, on 15 July 2013, by section 64(4) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 60H(2)﻿(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 60H(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(4): replaced, on 1 October 1998, by section 4(2) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 60H(5): replaced, on 1 October 1998, by section 4(2) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 60H(5): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 60H(6)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 60H(6)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 60H(6)(b)(ii): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 60H(6)﻿(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 60H(6)﻿(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 60H(6)﻿(b)﻿(ii): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 60H(7): amended, on 7 July 2014, by section 16 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 60H(7): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

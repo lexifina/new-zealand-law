@@ -5,7 +5,7 @@
 | *Row* | *Person* |  | *Decision* |
 | --- | --- | --- | --- |
 | 1 | An applicant or beneficiary affected by the decision (with beneficiary and affected having, in this row, the same meanings as in section 12J(1) read in the light of section 12J(4) and (5)) |  | A decision of the chief executive made under any enactment referred to in any of the paragraphs of section 12J(1) (but not being a decision referred to in section 12J(2) or (3)) |
-| 2 | An applicant or beneficiary or other person |  | A decision of the chief executive made—ain relation to the applicant or beneficiary or other person; andbusing a power under section 19D(1)(a) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (referred to in section 12J(7)) |
+| 2 | An applicant or beneficiary or other person |  | A decision of the chief executive made—ain relation to the applicant or beneficiary or other person; andbusing a power under section 19D(1)﻿(a) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (referred to in section 12J(7)) |
 | 3 | A beneficiary's spouse or partner |  | A decision of the chief executive made—ain relation to the beneficiary's spouse or partner; andbunder section 86(3) (referred to in section 12J(8), and including the component decisions specified in section 12J(9)) |
 | 4 | The personal representative of a deceased beneficiary |  | A decision of the chief executive made—ain relation to the estate of the deceased beneficiary; andbunder section 86(4) (referred to in section 12J(10)) |
 | 5 | The personal representative of a beneficiary's deceased spouse or partner |  | A decision of the chief executive made—ain relation to the estate of the beneficiary's deceased spouse or partner; andbunder section 86(5) (referred to in section 12J(11), and including the decision specified in section 12J(12)) |
@@ -35,7 +35,7 @@
 
     - **(ii)** in respect of the particular review.
 
-- **(4)** The member of the benefits review committee appointed under subsection (3)(a)—
+- **(4)** The member of the benefits review committee appointed under subsection (3)﻿(a)—
 
   - **(a)** shall hold office during the Minister's pleasure:
 
@@ -67,14 +67,14 @@
 - Section 10A(1B): inserted, on 23 November 2000, by section 8(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 - Section 10A(1C): repealed, on 7 July 2014, by section 4(3) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 10A(2): replaced, on 1 August 1991, by section 3 of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
-- Section 10A(2): amended, on 1 April 1992, pursuant to section 4(e)(i) of the Social Security Amendment Act 1992 (1992 No 15).
+- Section 10A(2): amended, on 1 April 1992, pursuant to section 4(e)﻿(i) of the Social Security Amendment Act 1992 (1992 No 15).
 - Section 10A(2): amended, on 1 April 1992, pursuant to section 4(g) of the Social Security Amendment Act 1992 (1992 No 15).
 - Section 10A(3): amended, on 1 April 1992, pursuant to section 4(g) of the Social Security Amendment Act 1992 (1992 No 15).
-- Section 10A(3)(a): replaced, on 1 April 1991, by section 3(1) of the Social Welfare (Transitional Provisions) Amendment Act 1991 (1991 No 4).
-- Section 10A(3)(a): amended, on 1 April 1992, pursuant to section 4(e)(i) of the Social Security Amendment Act 1992 (1992 No 15).
-- Section 10A(3)(b): repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 10A(3)(c): inserted, on 1 April 1997, by section 4 of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 10A(3)(c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 10A(3)﻿(a): replaced, on 1 April 1991, by section 3(1) of the Social Welfare (Transitional Provisions) Amendment Act 1991 (1991 No 4).
+- Section 10A(3)﻿(a): amended, on 1 April 1992, pursuant to section 4(e)﻿(i) of the Social Security Amendment Act 1992 (1992 No 15).
+- Section 10A(3)﻿(b): repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 10A(3)﻿(c): inserted, on 1 April 1997, by section 4 of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 10A(3)﻿(c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 10A(4): replaced, on 1 April 1991, by section 3(2) of the Social Welfare (Transitional Provisions) Amendment Act 1991 (1991 No 4).
 - Section 10A(4): amended, on 1 April 1992, pursuant to section 4(g) of the Social Security Amendment Act 1992 (1992 No 15).
-- Section 10A(4)(c): amended, on 1 April 1992, pursuant to section 4(g) of the Social Security Amendment Act 1992 (1992 No 15).
+- Section 10A(4)﻿(c): amended, on 1 April 1992, pursuant to section 4(g) of the Social Security Amendment Act 1992 (1992 No 15).

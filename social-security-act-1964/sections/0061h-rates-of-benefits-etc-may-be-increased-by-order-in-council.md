@@ -4,7 +4,7 @@
 
   - **(a)** amend sections 61DB, 61DC, 61DD, 61EC, and 125; and
 
-  - **(aa)** amend section 69C(1)(c); and
+  - **(aa)** amend section 69C(1)﻿(c); and
 
   - **(b)** amend the definitions, in section 3(1), of the terms Income Test 1, Income Test 2, Income Test 3, and Income Test 4; and
 
@@ -40,15 +40,15 @@
 - Section 61H(1): amended, on 4 June 2004, by section 12(b) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61H(1): amended, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 61H(1): amended, on 1 July 1997, by section 3(1) of the Social Security Amendment Act 1997 (1997 No 21).
-- Section 61H(1)(aa): inserted, on 1 April 2001, by section 11 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 61H(1)(b): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 61H(1)(c): repealed, on 5 December 2013, by section 15(8) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
-- Section 61H(1)(ca): inserted, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
-- Section 61H(1)(ca): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 61H(1)(d): replaced, on 1 February 1999, by section 74 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 61H(1)(d): amended, on 15 July 2013, by section 81(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 61H(1)(d): amended, on 15 July 2013, by section 95(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 61H(1)(d): amended, on 4 June 2004, by section 12(a) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 61H(1)﻿(aa): inserted, on 1 April 2001, by section 11 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 61H(1)﻿(b): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 61H(1)﻿(c): repealed, on 5 December 2013, by section 15(8) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 61H(1)﻿(ca): inserted, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Section 61H(1)﻿(ca): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 61H(1)﻿(d): replaced, on 1 February 1999, by section 74 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 61H(1)﻿(d): amended, on 15 July 2013, by section 81(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61H(1)﻿(d): amended, on 15 July 2013, by section 95(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61H(1)﻿(d): amended, on 4 June 2004, by section 12(a) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61H(1A): inserted, on 1 April 1997, by section 30(1) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 61H(2): amended, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 61H(2): amended, on 1 July 1997, by section 3(2) of the Social Security Amendment Act 1997 (1997 No 21).

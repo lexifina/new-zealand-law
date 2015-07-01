@@ -13,6 +13,6 @@
 ## History
 
 - Section 86E: replaced, on 30 June 1993, by section 26 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 86E(1)(b): amended, on 7 July 2014, by section 25(1) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 86E(1)﻿(b): amended, on 7 July 2014, by section 25(1) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86E(2): inserted, on 7 July 2014, by section 25(2) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86E(3): inserted, on 7 July 2014, by section 25(2) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).

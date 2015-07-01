@@ -2,9 +2,9 @@
 
 - **(1)** In this section,—
 
-  **applicant** means a person to whom section 11E(1)(a) applies
+  **applicant** means a person to whom section 11E(1)﻿(a) applies
 
-  **specified benefit** means the benefit to which section 11E(1)(a) applies.
+  **specified benefit** means the benefit to which section 11E(1)﻿(a) applies.
 
 - **(2)** The chief executive is not required to investigate under section 12 a claim for the specified benefit made by the applicant unless satisfied that the applicant has undertaken any required pre-benefit activities.
 
@@ -14,7 +14,7 @@
 
 - **(5)** Subsection (4) overrides section 11D(7).
 
-- **(6)** This subsection applies to an applicant if the chief executive considers that the applicant has, without a good and sufficient reason, failed to comply with a requirement under section 11E(2)(b) or (c).
+- **(6)** This subsection applies to an applicant if the chief executive considers that the applicant has, without a good and sufficient reason, failed to comply with a requirement under section 11E(2)﻿(b) or (c).
 
 - **(7)** If subsection (6) applies to an applicant, the chief executive must, as the case requires,—
 

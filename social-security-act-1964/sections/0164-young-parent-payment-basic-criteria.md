@@ -22,7 +22,7 @@
 
     - **(ii)** would be so available but for circumstances—
 
-      - **(A)** under which the obligation to undertake education or training or work-based learning in section 170(1)(a) would not, under section 170(3), apply to the young person; or
+      - **(A)** under which the obligation to undertake education or training or work-based learning in section 170(1)﻿(a) would not, under section 170(3), apply to the young person; or
 
       - **(B)** that would qualify the young person for an exemption under section 105 from that obligation; and
 
@@ -30,9 +30,9 @@
 
   - **(e)** has no income or an income of less than the amount that would fully abate the young parent payment.
 
-- **(3)** Nothing in subsection (2)(e) affects the entitlement of a young person to receive a young parent payment if, during a temporary period, the person has income sufficient to fully abate the payment but the person otherwise fulfils the conditions of entitlement to the payment.
+- **(3)** Nothing in subsection (2)﻿(e) affects the entitlement of a young person to receive a young parent payment if, during a temporary period, the person has income sufficient to fully abate the payment but the person otherwise fulfils the conditions of entitlement to the payment.
 
-- **(4)** For the purposes of subsection (2)(b), a dependent child of a young person who is married, in a civil union, or in a de facto relationship must also be treated as a dependent child of the young person’s spouse or partner.
+- **(4)** For the purposes of subsection (2)﻿(b), a dependent child of a young person who is married, in a civil union, or in a de facto relationship must also be treated as a dependent child of the young person’s spouse or partner.
 
 ## History
 

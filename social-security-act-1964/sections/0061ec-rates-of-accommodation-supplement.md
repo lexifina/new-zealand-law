@@ -36,17 +36,17 @@
 
 - **(4A)** For the period of 12 months referred to in subsection (3A), subsection (4) does not apply to any lump sum payment referred to in subsection (3A) received by the applicant or the applicant's spouse or partner.
 
-- **(5)** For the purposes of this section and Schedule 18, the income and assets of a person who is married or in a civil union or in a de facto relationship include the income and assets of that person's spouse or partner, except in the circumstances specified in section 61EA(4)(c).
+- **(5)** For the purposes of this section and Schedule 18, the income and assets of a person who is married or in a civil union or in a de facto relationship include the income and assets of that person's spouse or partner, except in the circumstances specified in section 61EA(4)﻿(c).
 
 ## History
 
 - Section 61EC: inserted, on 1 July 1993, by section 10(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 61EC(2)(a): replaced, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61EC(2)(a)(i): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61EC(3)(a): replaced, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61EC(3)(a)(i): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61EC(2)﻿(a): replaced, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61EC(2)﻿(a)﻿(i): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61EC(3)﻿(a): replaced, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61EC(3)﻿(a)﻿(i): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61EC(3A): inserted, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
-- Section 61EC(3A): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 61EC(3A): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 61EC(4): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61EC(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61EC(4A): inserted, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).

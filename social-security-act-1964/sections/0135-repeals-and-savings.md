@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 135(4): repealed, on 1 October 1987, by section 3(1)(b) of the Social Security (Reciprocity with Australia) Act 1987 (1987 No 71).
+- Section 135(4): repealed, on 1 October 1987, by section 3(1)﻿(b) of the Social Security (Reciprocity with Australia) Act 1987 (1987 No 71).
 - Section 135(5): replaced, on 12 December 2012, by section 6 of the Social Security Amendment Act (No 2) 2012 (2012 No 114).

@@ -47,10 +47,10 @@
 ## History
 
 - Section 155: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 155(1)(a): repealed, on 1 July 2006, by section 9 of the War Pensions Amendment Act 2006 (2006 No 32).
-- Section 155(1)(e): amended, on 22 November 2006, by section 18(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Section 155(1)(i): amended, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by section 5(1) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
-- Section 155(1)(k): amended, on 22 November 2006, by section 18(2) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 155(1)﻿(a): repealed, on 1 July 2006, by section 9 of the War Pensions Amendment Act 2006 (2006 No 32).
+- Section 155(1)﻿(e): amended, on 22 November 2006, by section 18(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 155(1)﻿(i): amended, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by section 5(1) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
+- Section 155(1)﻿(k): amended, on 22 November 2006, by section 18(2) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 155(2): amended, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by section 5(2) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
 - Section 155(2): amended, on 7 July 2010, by section 17 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 155(2): amended, on 22 November 2006, by section 18(3) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
@@ -58,4 +58,4 @@
 - Section 155(2A): amended, on 24 October 2012, by section 4 of the Social Security (Indexation—Budget Measures) Amendment Act 2012 (2012 No 24).
 - Section 155(2A): amended, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by section 5(3) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
 - Section 155(3): amended, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by section 5(4) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
-- Section 155(3)(b): amended, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by section 5(5) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
+- Section 155(3)﻿(b): amended, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by section 5(5) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).

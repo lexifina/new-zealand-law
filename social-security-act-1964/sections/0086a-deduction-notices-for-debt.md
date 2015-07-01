@@ -48,7 +48,7 @@
 - Section 86A(1A): inserted, on 17 September 1997, by section 23(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 86A(1A): amended, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
 - Section 86A(1B): replaced, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
-- Section 86A(1B): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 86A(1B): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 86A(1C): inserted, on 17 September 1997, by section 23(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 86A(2): amended, on 7 July 2014, by section 23(2) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86A(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

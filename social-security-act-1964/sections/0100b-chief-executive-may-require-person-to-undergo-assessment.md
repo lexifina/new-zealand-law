@@ -10,7 +10,7 @@
 
   - **(d)** jobseeker support.
 
-- **(2)** Subsection (1)(b) does not apply to a person receiving a supported living payment on the ground of sickness, injury, or disability if, in the chief executive’s opinion,—
+- **(2)** Subsection (1)﻿(b) does not apply to a person receiving a supported living payment on the ground of sickness, injury, or disability if, in the chief executive’s opinion,—
 
   - **(a)** the person is terminally ill; or
 
@@ -28,9 +28,9 @@
 
   - **(e)** whether the person, being a person who is subject to work test obligations or work preparation obligations under section 60Q, has the capacity to meet those obligations:
 
-  - **(f)** what is suitable employment for the person for the purposes of section 102A(1)(a), (b), or (c):
+  - **(f)** what is suitable employment for the person for the purposes of section 102A(1)﻿(a), (b), or (c):
 
-  - **(g)** what are suitable activities for the person for the purposes of section 60Q(3) or 102A(1)(f):
+  - **(g)** what are suitable activities for the person for the purposes of section 60Q(3) or 102A(1)﻿(f):
 
   - **(h)** what assistance and supports the person needs to obtain employment.
 

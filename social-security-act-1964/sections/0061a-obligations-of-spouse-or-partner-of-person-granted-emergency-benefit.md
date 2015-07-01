@@ -34,11 +34,11 @@
 
 - Section 61A: inserted, on 1 February 1999, by section 73 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61A heading: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61A(1)(a): amended, on 15 July 2013, by section 64(5) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 61A(1)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61A(1)(b): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 61A(1)﻿(a): amended, on 15 July 2013, by section 64(5) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61A(1)﻿(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61A(1)﻿(b): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 61A(1A): inserted, on 27 September 2010, by section 13 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 61A(1A): amended, on 15 July 2013, by section 64(5) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 61A(1A)(a): amended, on 15 July 2013, by section 29(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 61A(1A)﻿(a): amended, on 15 July 2013, by section 29(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61A(2): replaced, on 24 September 2007, by section 34 of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 61A(3): inserted, on 15 July 2013, by section 29(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

@@ -14,7 +14,7 @@
 
   - **(a)** a lump sum payable under section 61DB or section 61DC or section 61DD:
 
-  - **(b)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)(d)
+  - **(b)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)﻿(d)
 
   **fine** means—
 

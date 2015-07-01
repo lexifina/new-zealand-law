@@ -4,11 +4,11 @@ In this Part, **date of means assessment** means,—
 
 - **(a)** in the case of a first means assessment conducted under this Part, the date on which the application for the means assessment is received:
 
-- **(b)** in the case of a review of a means assessment for which the person has applied under section 150(1)(a), the date on which the application for the review is received:
+- **(b)** in the case of a review of a means assessment for which the person has applied under section 150(1)﻿(a), the date on which the application for the review is received:
 
-- **(c)** in the case of a review under section 150(1)(b), the date of means assessment that applied to the earlier, apparently mistaken, means assessment:
+- **(c)** in the case of a review under section 150(1)﻿(b), the date of means assessment that applied to the earlier, apparently mistaken, means assessment:
 
-- **(d)** in the case of a review under section 150(1)(c), the date, determined by the chief executive, on which the person's circumstances changed:
+- **(d)** in the case of a review under section 150(1)﻿(c), the date, determined by the chief executive, on which the person's circumstances changed:
 
 - **(e)** in the case of a review under section 150(2), the date on which the chief executive initiated the review:
 

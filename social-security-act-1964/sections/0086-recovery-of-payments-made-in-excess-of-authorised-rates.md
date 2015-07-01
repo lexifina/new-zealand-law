@@ -28,13 +28,13 @@
 
   - **(b)** deduct all or part of that debt from any amount payable to that person by the department as a benefit or a student allowance:
 
-  - **(c)** for a debt referred to in section 85A(d) (recoverable special assistance money under an approved welfare programme), deduct all or part of that debt from any payment of a grant of special assistance under a welfare programme approved under section 124(1)(d).
+  - **(c)** for a debt referred to in section 85A(d) (recoverable special assistance money under an approved welfare programme), deduct all or part of that debt from any payment of a grant of special assistance under a welfare programme approved under section 124(1)﻿(d).
 
-- **(1BC)** The Minister must give to the chief executive, and ensure that there are in force (as from time to time amended or replaced) at all times on and after the commencement of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014, directions for the purposes of subsection (1BA)(a) and (b), which, without limitation, may—
+- **(1BC)** The Minister must give to the chief executive, and ensure that there are in force (as from time to time amended or replaced) at all times on and after the commencement of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014, directions for the purposes of subsection (1BA)﻿(a) and (b), which, without limitation, may—
 
-  - **(a)** identify for subsection (1BA)(a) considerations that differ, or that contemplate different rates of recovery, or methods of recovery, or both, for determinations in respect of different kinds of debts referred to in section 85A:
+  - **(a)** identify for subsection (1BA)﻿(a) considerations that differ, or that contemplate different rates of recovery, or methods of recovery, or both, for determinations in respect of different kinds of debts referred to in section 85A:
 
-  - **(b)** identify for subsection (1BA)(b) different kinds of circumstances for different kinds of debts referred to in section 85A.
+  - **(b)** identify for subsection (1BA)﻿(b) different kinds of circumstances for different kinds of debts referred to in section 85A.
 
 - **(1BD)** Directions under subsection (1BC)—
 
@@ -54,7 +54,7 @@
 
 - **(2)** Subject to subsections (2A) and (2B), if any person has obtained any payment or received any credit or advance referred to in section 85A in excess of the amount to which he or she was entitled and, in the opinion of the chief executive, that payment or credit or advance in excess was obtained by fraud, the chief executive may, in his or her discretion, which discretion may be exercised in respect of any particular case or class or classes of case, recover from that person, by way of penalty, an amount not exceeding 3 times the amount in excess.
   Nothing in this subsection shall relieve that person from any other liability in respect of any fraud committed by him or her.
-  Any penalty under this subsection may be recovered by way of deduction from any instalments of the same or any other benefit or student allowance or payment thereafter becoming payable to that person under this Act or under section 124(1)(d) or under Part 6 of the Veterans' Support Act 2014 or under the New Zealand Superannuation and Retirement Income Act 2001; and may be recovered as a debt due to the Crown at the suit of the chief executive.
+  Any penalty under this subsection may be recovered by way of deduction from any instalments of the same or any other benefit or student allowance or payment thereafter becoming payable to that person under this Act or under section 124(1)﻿(d) or under Part 6 of the Veterans' Support Act 2014 or under the New Zealand Superannuation and Retirement Income Act 2001; and may be recovered as a debt due to the Crown at the suit of the chief executive.
 
 - **(2A)** The chief executive shall not impose any penalty on any person under subsection (2)—
 
@@ -140,7 +140,7 @@
 
   - **(a)** as if it were made by way of benefit under Parts 1A to 1P; and
 
-  - **(b)** as if the person to whom the payment was made were a beneficiary entitled to a benefit of the amount determined under section 124(2A)(b).
+  - **(b)** as if the person to whom the payment was made were a beneficiary entitled to a benefit of the amount determined under section 124(2A)﻿(b).
 
 - **(10)**
 
@@ -161,7 +161,7 @@
 - Section 86(2) heading: inserted, on 7 July 2014, by section 10(3) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(2): replaced, on 30 June 1993, by section 25(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 86(2): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 86(2): amended, on 5 December 2013, by section 15(6)(c) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 86(2): amended, on 5 December 2013, by section 15(6)﻿(c) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 86(2): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 86(2): amended, on 26 September 2002, by section 22(3) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(2): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
@@ -169,7 +169,7 @@
 - Section 86(2): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 86(2A): inserted, on 30 June 1993, by section 25(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 86(2A): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 86(2A)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 86(2A)﻿(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(2B): inserted, on 30 June 1993, by section 25(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 86(2B): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(2C): inserted, on 30 June 1993, by section 25(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
@@ -178,17 +178,17 @@
 - Section 86(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 86(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(3): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 86(3): amended, on 23 June 1987, by section 2(3)(c) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 86(3): amended, on 23 June 1987, by section 2(3)﻿(c) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 86(3A): inserted, on 7 July 2014, by section 10(6) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(4) heading: inserted, on 7 July 2014, by section 10(7) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(4): amended, on 7 July 2014, by section 10(8) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 86(4): amended, on 23 June 1987, by section 2(3)(c) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 86(4): amended, on 23 June 1987, by section 2(3)﻿(c) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 86(5) heading: inserted, on 7 July 2014, by section 10(9) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(5): amended, on 7 July 2014, by section 10(10) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(5): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 86(5): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 86(5): amended, on 23 June 1987, by section 2(3)(c) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 86(5): amended, on 23 June 1987, by section 2(3)﻿(c) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 86(6) heading: inserted, on 7 July 2014, by section 10(11) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(6): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 86(6): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -196,7 +196,7 @@
 - Section 86(7): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 86(7): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(7): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 86(8)(d): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 86(8)﻿(d): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(9A) heading: inserted, on 7 July 2014, by section 10(12) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(9A): replaced, on 26 September 2002, by section 22(4) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(9B): inserted, on 26 September 2002, by section 22(4) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).

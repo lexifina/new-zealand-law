@@ -24,7 +24,7 @@
 
   - **(e)** that the person falls within, or the person's circumstances fall within, another ground or other grounds specified for the purposes of this paragraph by regulations made under section 132.
 
-- **(3)** A beneficiary who has 1 or more dependent children has for the purposes of section 116B a good and sufficient reason for not participating in or completing any activity required under section 102A(1)(f) if the activity involves participation during hours when it would be unreasonable to expect any dependent child of the person to be without that person's supervision.
+- **(3)** A beneficiary who has 1 or more dependent children has for the purposes of section 116B a good and sufficient reason for not participating in or completing any activity required under section 102A(1)﻿(f) if the activity involves participation during hours when it would be unreasonable to expect any dependent child of the person to be without that person's supervision.
 
 - **(4)** This section does not limit the generality of section 116B.
 

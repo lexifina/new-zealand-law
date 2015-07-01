@@ -15,4 +15,4 @@ Notwithstanding anything to the contrary in this Act, where any person has let h
 - Section 68: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 68: amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 68: amended, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 68: amended, on 23 June 1987, by section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 68: amended, on 23 June 1987, by section 2(3)﻿(d) of the Social Security Amendment Act 1987 (1987 No 106).

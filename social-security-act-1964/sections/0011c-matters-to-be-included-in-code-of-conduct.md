@@ -16,14 +16,14 @@
 
   - **(d)** provisions otherwise restricting requirements under section 11(1) made to employers to specified information relating to that employment and the address of the employee or former employee.
 
-- **(2)** In subsection (1)(b), **reasonable cause** includes—
+- **(2)** In subsection (1)﻿(b), **reasonable cause** includes—
 
   - **(a)** cause to suspect that the beneficiary has committed an offence under this Act or has obtained by fraud any payment or credit or advance under this Act:
 
-  - **(b)** the fact that the beneficiary or a spouse or partner of that beneficiary has failed within a reasonable time, or refused, to provide any information or produce any document in accordance with a request or requirement made to that person in accordance with subsection (1)(a).
+  - **(b)** the fact that the beneficiary or a spouse or partner of that beneficiary has failed within a reasonable time, or refused, to provide any information or produce any document in accordance with a request or requirement made to that person in accordance with subsection (1)﻿(a).
 
 ## History
 
 - Section 11C: inserted, on 17 September 1997, by section 5 of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 11C(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 11C(2)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 11C(1)﻿(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 11C(2)﻿(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

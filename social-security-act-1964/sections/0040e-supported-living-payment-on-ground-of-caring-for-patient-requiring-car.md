@@ -4,11 +4,11 @@
 
   - **(a)** that the patient requires the applicant's full-time care and attention; and
 
-  - **(b)** that, but for that care and attention, the patient would have to receive care that is, or that is equivalent to, care of a kind specified in section 40D(1)(a) or (b).
+  - **(b)** that, but for that care and attention, the patient would have to receive care that is, or that is equivalent to, care of a kind specified in section 40D(1)﻿(a) or (b).
 
 - **(2)** The chief executive may, in the chief executive's discretion, require that the patient be examined by a medical practitioner to be nominated for the purpose by the chief executive.
 
-- **(3)** A medical practitioner nominated under subsection (2) must determine whether the patient would, but for the applicant's full-time care and attention, have to receive care that is, or is equivalent to, care of a kind specified in section 40D(1)(a) or (b).
+- **(3)** A medical practitioner nominated under subsection (2) must determine whether the patient would, but for the applicant's full-time care and attention, have to receive care that is, or is equivalent to, care of a kind specified in section 40D(1)﻿(a) or (b).
 
 ## History
 

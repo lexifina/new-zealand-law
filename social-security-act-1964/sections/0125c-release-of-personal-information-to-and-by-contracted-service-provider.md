@@ -4,7 +4,7 @@
 
   - **(a)** to authorise the department and any contracted service provider to disclose to each other relevant personal information about persons to whom the provider's contract under section 125A applies; and
 
-  - **(b)** to assist the department to exercise and perform powers and functions under the provisions specified in section 125A(1)(a) or, as the case requires, 125A(1)(ab) and the provider to provide services under the contract; and
+  - **(b)** to assist the department to exercise and perform powers and functions under the provisions specified in section 125A(1)﻿(a) or, as the case requires, 125A(1)﻿(ab) and the provider to provide services under the contract; and
 
   - **(c)** to enable the prescription of—
 
@@ -37,6 +37,6 @@
 ## History
 
 - Section 125C: inserted, on 20 August 2012, by section 22(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 125C(1)(a): amended, on 15 July 2013, by section 56(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 125C(1)(b): amended, on 15 July 2013, by section 56(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 125C(1)﻿(a): amended, on 15 July 2013, by section 56(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 125C(1)﻿(b): amended, on 15 July 2013, by section 56(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 125C(2): amended, on 15 July 2013, by section 56(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

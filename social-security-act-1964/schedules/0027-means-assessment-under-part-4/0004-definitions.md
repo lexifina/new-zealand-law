@@ -34,9 +34,9 @@ For the purpose of a means assessment as to assets conducted under section 146,�
 
 ## History
 
-- Schedule 27 Part 2 clause 4 *assets*: amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 2 clause 4 *assets* paragraph (c): repealed, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 2 clause 4 *exempt assets* paragraph (e): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Schedule 27 Part 2 clause 4 *exempt assets* paragraph (ea): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
-- Schedule 27 Part 2 clause 4 *exempt assets* paragraph (ea): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Schedule 27 Part 2 clause 4 *exempt assets* paragraph (ea)(ii): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 27 clause 4 *assets*: amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 clause 4 *assets* paragraph (c): repealed, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 clause 4 *exempt assets* paragraph (e): amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Schedule 27 clause 4 *exempt assets* paragraph (ea): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Schedule 27 clause 4 *exempt assets* paragraph (ea): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 27 clause 4 *exempt assets* paragraph (ea)﻿(ii): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

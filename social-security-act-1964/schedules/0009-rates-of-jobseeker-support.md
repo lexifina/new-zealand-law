@@ -63,7 +63,7 @@
 
 > Schedule 9 clause 1(c): amended, on 1 April 2015, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
 
-> Schedule 9 clause 1(c): amended, on 15 July 2013, by section 60(3)(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+> Schedule 9 clause 1(c): amended, on 15 July 2013, by section 60(3)﻿(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 > Schedule 9 clause 1(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
@@ -117,7 +117,7 @@
 
 > Schedule 9 clause 5B: inserted, on 15 July 2013, by section 60(4) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
-> Schedule 9 clause 6: repealed, on 1 October 1998, by section 40(2)(c) of the Social Security Amendment Act 1998 (1998 No 19).
+> Schedule 9 clause 6: repealed, on 1 October 1998, by section 40(2)﻿(c) of the Social Security Amendment Act 1998 (1998 No 19).
 
 ## History
 

@@ -26,7 +26,7 @@
 - [Clause 10: Transfer from DPBs for women alone to jobseeker support on 15 July 2013](0010-transfer-from-dpbs-for-women-alone-to-jobseeker-support-on-15-july-201.md)
 - [Clause 11: Appeals, and appeal boards, under section 53A](0011-appeals-and-appeal-boards-under-section-53a.md)
 - [Clause 12: Temporary exemption from full-time student ineligibility for certain transferees to jobseeker support](0012-temporary-exemption-from-full-time-student-ineligibility-for-certain-t.md)
-- [Clause 13: Residential requirements: overseas residents' entitlements under reciprocity agreements unaffected by section 74AA(1)(c)](0013-residential-requirements-overseas-residents-entitlements-under-recipro.md)
+- [Clause 13: Residential requirements: overseas residents' entitlements under reciprocity agreements unaffected by section 74AA(1)﻿(c)](0013-residential-requirements-overseas-residents-entitlements-under-recipro.md)
 - [Clause 14: When beneficiaries can be paid benefit while overseas: travel booked before, but occurring after, 15 July 2013](0014-when-beneficiaries-can-be-paid-benefit-while-overseas-travel-booked-be.md)
 - [Clause 15: Saving of failures and sanctions not saved by other clauses](0015-saving-of-failures-and-sanctions-not-saved-by-other-clauses.md)
 - [Clause 16: Unamended references to former benefits or amounts](0016-unamended-references-to-former-benefits-or-amounts.md)

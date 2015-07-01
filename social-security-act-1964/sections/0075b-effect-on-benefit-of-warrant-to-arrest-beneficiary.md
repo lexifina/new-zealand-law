@@ -48,7 +48,7 @@
 
   - **(b)** that the warrant has been resolved.
 
-- **(7)** Despite subsections (1)(c) and (3) to (6), the chief executive may suspend immediately the benefit of a beneficiary to whom subsection (1)(a) and (b) apply if satisfied that—
+- **(7)** Despite subsections (1)﻿(c) and (3) to (6), the chief executive may suspend immediately the benefit of a beneficiary to whom subsection (1)﻿(a) and (b) apply if satisfied that—
 
   - **(a)** the department has received from the New Zealand Police a written request to suspend the beneficiary's benefit on the ground that the Commissioner of Police on reasonable grounds considers the beneficiary to be a risk to public safety; and
 
@@ -68,7 +68,7 @@
 
   - **(c)** section 121 (effect of sanctions on benefit of sole parent).
 
-- **(10)** However, section 120(1) (which protects a spouse or partner), but no other provision of section 120, ceases to apply under subsection (9)(b) to the benefit at the close of the 28th day after the date on which it becomes not payable under subsection (6) or, as the case requires, is suspended under subsection (7).
+- **(10)** However, section 120(1) (which protects a spouse or partner), but no other provision of section 120, ceases to apply under subsection (9)﻿(b) to the benefit at the close of the 28th day after the date on which it becomes not payable under subsection (6) or, as the case requires, is suspended under subsection (7).
 
 ## History
 

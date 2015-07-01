@@ -19,6 +19,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61):
+Part 2 subpart 3
+
+Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2015
+
 Social Security Amendment Act 2015
 
 Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33): clauses 3, 4, 6(1)
@@ -73,7 +78,7 @@ Social Security Amendment Act (No 2) 2010
 
 Social Security Amendment Act 2010
 
-Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)(b)
+Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)﻿(b)
 
 Immigration Act 2009 (2009 No 51): section 406(1)
 
@@ -99,7 +104,7 @@ Social Security (Long-term Residential Care) Amendment Act 2006
 
 KiwiSaver Act 2006 (2006 No 40): section 231
 
-Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34): section 5(2)(h)
+Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34): section 5(2)﻿(h)
 
 War Pensions Amendment Act 2006 (2006 No 32): section 9
 
@@ -165,7 +170,7 @@ Accident Insurance Act 1998 (1998 No 114): section 415(1)
 
 Social Security Amendment Act (No 3) 1998
 
-Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): sections 10(1)(a), 11
+Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): sections 10(1)﻿(a), 11
 
 Social Security (Work Test) Amendment Act 1998 (1998 No 94)
 
@@ -211,7 +216,7 @@ Land Transfer Amendment Act 1993 (1993 No 124): section 3
 
 Social Security Amendment Act (No 3) 1993 (1993 No 57)
 
-Health Amendment Act 1993 (1993 No 24): section 38(3)(a)
+Health Amendment Act 1993 (1993 No 24): section 38(3)﻿(a)
 
 Health Sector (Transfers) Act 1993 (1993 No 23): section 24(1)
 
@@ -271,7 +276,7 @@ Social Security Amendment Act 1981 (1981 No 46)
 
 Social Security Amendment Act (No 2) 1980 (1980 No 158)
 
-Family Proceedings Act 1980 (1980 No 94): section 189(1), (2)(a)
+Family Proceedings Act 1980 (1980 No 94): section 189(1), (2)﻿(a)
 
 District Courts Amendment Act 1979 (1979 No 125): section 18(2)
 
@@ -287,7 +292,7 @@ Social Security Amendment Act 1976 (1976 No 40)
 
 Social Security Amendment Act 1975 (1975 No 123)
 
-Disabled Persons Community Welfare Act 1975 (1975 No 122): section 28(3)(a)
+Disabled Persons Community Welfare Act 1975 (1975 No 122): section 28(3)﻿(a)
 
 Social Security Amendment Act 1974 (1974 No 46)
 

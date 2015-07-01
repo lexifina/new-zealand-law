@@ -16,7 +16,7 @@ Notwithstanding anything to the contrary in this Act,—
 
   shall be granted any benefit:
 
-  provided further that any person may receive a supported living payment on the ground of sickness, injury, disability, or total blindness, or jobseeker support on the ground of sickness, injury, or disability, or a youth payment or young parent payment granted pursuant to section 158(2)(c)(ii) or 164(2)(c)(ii) to a person who qualifies for an exemption under section 105 from the obligation to undertake education or training or work-based learning in section 170(1)(a) on the ground of his or her sickness, injury, or disability or a child disability allowance, in addition to a children’s pension under section 72 of the Veterans' Support Act 2014:
+  provided further that any person may receive a supported living payment on the ground of sickness, injury, disability, or total blindness, or jobseeker support on the ground of sickness, injury, or disability, or a youth payment or young parent payment granted pursuant to section 158(2)﻿(c)﻿(ii) or 164(2)﻿(c)﻿(ii) to a person who qualifies for an exemption under section 105 from the obligation to undertake education or training or work-based learning in section 170(1)﻿(a) on the ground of his or her sickness, injury, or disability or a child disability allowance, in addition to a children’s pension under section 72 of the Veterans' Support Act 2014:
 
 - **(c)** where any part of a benefit is payable in respect of the spouse or partner of an applicant, that part shall not be paid for any period when a personal benefit is payable in respect of the spouse or partner.
 
@@ -28,19 +28,19 @@ Notwithstanding anything to the contrary in this Act,—
 - Section 72(a): amended, on 7 July 2010, by section 9 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 72(a): amended, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 72(b): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 72(b)(i): amended, on 1 April 1990, by section 14(11)(a) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (1990 No 26).
-- Section 72(b)(ia): inserted, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 72(b)(ia): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 72(b)(ii): replaced, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 72(b)(iii): amended, on 7 June 1967, by section 2(a) of the Social Security Amendment Act 1967 (1967 No 4).
-- Section 72(b) first proviso: repealed, on 1 April 1990, by section 14(11)(b) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (1990 No 26).
+- Section 72(b)﻿(i): amended, on 1 April 1990, by section 14(11)﻿(a) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (1990 No 26).
+- Section 72(b)﻿(ia): inserted, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 72(b)﻿(ia): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 72(b)﻿(ii): replaced, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 72(b)﻿(iii): amended, on 7 June 1967, by section 2(a) of the Social Security Amendment Act 1967 (1967 No 4).
+- Section 72(b) first proviso: repealed, on 1 April 1990, by section 14(11)﻿(b) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (1990 No 26).
 - Section 72(b) second proviso: repealed, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 72(b) third proviso: inserted, on 20 October 1972, by section 24(3) of the Social Security Amendment Act 1972 (1972 No 133).
 - Section 72(b) third proviso: amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 72(b) third proviso: amended, on 1 July 2001, by section 15(1)(d) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 72(b) third proviso: amended, on 1 July 2001, by section 15(1)﻿(d) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 72(b) third proviso: amended, on 1 October 1998, by section 47 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 72(b) third proviso: amended, on 1 September 1998, by section 12(4)(c) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 72(b) third proviso: amended, on 1 September 1998, by section 12(4)﻿(c) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 72(b) third proviso: amended, on 1 January 1998, by section 10(1) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
 - Section 72(b) third proviso: amended, on 11 October 1978, by section 21(2) of the Social Security Amendment Act 1978 (1978 No 58).
-- Section 72(c): replaced, on 1 April 1990, by section 14(11)(c) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (1990 No 26).
+- Section 72(c): replaced, on 1 April 1990, by section 14(11)﻿(c) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (1990 No 26).
 - Section 72(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

@@ -19,9 +19,9 @@
 - Section 40A: inserted, as section 39F, on 1 September 1998, by section 13 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 40A section number: replaced, on 15 July 2013, by section 15(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 40A heading: replaced, on 15 July 2013, by section 15(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 40A(1): amended, on 15 July 2013, by section 15(3)(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 40A(1): amended, on 15 July 2013, by section 15(3)(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 40A(1)(a): amended, on 15 July 2013, by section 15(4) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 40A(1)(b): amended, on 15 July 2013, by section 15(5) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 40A(1)(c): inserted, on 15 July 2013, by section 15(6) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40A(1): amended, on 15 July 2013, by section 15(3)﻿(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40A(1): amended, on 15 July 2013, by section 15(3)﻿(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40A(1)﻿(a): amended, on 15 July 2013, by section 15(4) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40A(1)﻿(b): amended, on 15 July 2013, by section 15(5) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40A(1)﻿(c): inserted, on 15 July 2013, by section 15(6) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 40A(2): replaced, on 15 July 2013, by section 15(7) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

@@ -6,7 +6,7 @@
 
   - **(b)** requested, and undertaken, lawfully (in particular, for a lawful health or safety purpose, or other lawful purpose), even though the employer or provider is not authorised or required by or under this Act to compel the candidate to undertake it.
 
-- **(2)** A drug test is of a kind described in this subsection for the purposes of subsection (1)(a) if the drug test is—
+- **(2)** A drug test is of a kind described in this subsection for the purposes of subsection (1)﻿(a) if the drug test is—
 
   - **(a)** a screening drug test of the candidate undertaken without any associated later evidential drug test of the candidate; or
 
@@ -14,7 +14,7 @@
 
   - **(c)** an evidential drug test of the candidate undertaken without any associated prior screening drug test of the candidate.
 
-- **(3)** A drug test undertaken by a candidate for employment or training on a request by the potential employer or training provider is for the purposes of subsection (1)(b) presumed to be requested, and undertaken, lawfully, unless the contrary is proved.
+- **(3)** A drug test undertaken by a candidate for employment or training on a request by the potential employer or training provider is for the purposes of subsection (1)﻿(b) presumed to be requested, and undertaken, lawfully, unless the contrary is proved.
 
 - **(4)** A candidate for employment or training is taken for the purposes of this Act to have failed an evidential drug test requested by a potential employer or a training provider if the candidate—
 

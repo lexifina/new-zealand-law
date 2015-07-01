@@ -16,7 +16,7 @@
 
   - **(a)** must consider the privacy implications of the proposed agreement; and
 
-  - **(b)** may make any submissions under subsection (1)(a)(i) that he or she thinks fit.
+  - **(b)** may make any submissions under subsection (1)﻿(a)﻿(i) that he or she thinks fit.
 
 ## History
 

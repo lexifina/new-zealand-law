@@ -28,21 +28,21 @@
 
   - **(h)**
 
-- **(1A)** The drug testing obligations under section 102B(1) are included in, and form part of, each of the work test obligations under subsection (1)(a), (c), and (f)(ii) and (iv) (each of which obligations is extended, and not limited, by this subsection).
+- **(1A)** The drug testing obligations under section 102B(1) are included in, and form part of, each of the work test obligations under subsection (1)﻿(a), (c), and (f)﻿(ii) and (iv) (each of which obligations is extended, and not limited, by this subsection).
 
-- **(2)** Subsection (1)(f) applies whether or not a beneficiary is subject to a sanction for failing to comply with the work test.
+- **(2)** Subsection (1)﻿(f) applies whether or not a beneficiary is subject to a sanction for failing to comply with the work test.
 
 - **(3)** A person cannot be required under subsection (1) to undertake activity in the community.
 
 - **(4)**
 
-- **(5)** If the chief executive requires a beneficiary to undertake an activity under subsection (1)(f), the chief executive must take reasonable steps to arrange for the beneficiary to undertake that activity.
+- **(5)** If the chief executive requires a beneficiary to undertake an activity under subsection (1)﻿(f), the chief executive must take reasonable steps to arrange for the beneficiary to undertake that activity.
 
 ## History
 
 - Section 102A: replaced, on 27 September 2010, by section 20 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 102A(1)(g): amended, on 15 July 2013, by section 131(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 102A(1)(h): repealed, on 15 July 2013, by section 131(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 102A(1)﻿(g): amended, on 15 July 2013, by section 131(1) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 102A(1)﻿(h): repealed, on 15 July 2013, by section 131(2) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 102A(1A): inserted, on 15 July 2013, by section 45 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 102A(3): amended, on 15 July 2013, by section 131(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 102A(4): repealed, on 15 July 2013, by section 131(4) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

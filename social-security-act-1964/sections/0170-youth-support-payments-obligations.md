@@ -44,7 +44,7 @@
 
 - **(3)** Except as provided in subsection (4), the obligations in subsections (1) and (2) apply to a young person receiving a youth support payment from the time that it is first paid to the young person.
 
-- **(4)** Where a young person receiving a young parent payment is the principal caregiver of his or her youngest dependent child and the child is aged under 12 months, the obligation in subsection (1)(a) begins to apply (in relation to the young person) only on the earlier of the following days:
+- **(4)** Where a young person receiving a young parent payment is the principal caregiver of his or her youngest dependent child and the child is aged under 12 months, the obligation in subsection (1)﻿(a) begins to apply (in relation to the young person) only on the earlier of the following days:
 
   - **(a)** the first day on which—
 
@@ -61,4 +61,4 @@
 ## History
 
 - Section 170: inserted, on 20 August 2012, by section 24 of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 170(2)(c): amended, on 15 July 2013, by section 117 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 170(2)﻿(c): amended, on 15 July 2013, by section 117 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

@@ -8,7 +8,7 @@
 
   - **(c)** is not a young person on whom obligations are placed under section 171(1) or (2).
 
-- **(2)** A dependent child (as defined in section 3(1)) of a person granted a benefit described in subsection (1)(b) is (despite section 3) for the purposes of this section and of all related provisions in this Act (for example, for the purposes of section 60RC) also a dependent child of that person’s spouse or partner (if any).
+- **(2)** A dependent child (as defined in section 3(1)) of a person granted a benefit described in subsection (1)﻿(b) is (despite section 3) for the purposes of this section and of all related provisions in this Act (for example, for the purposes of section 60RC) also a dependent child of that person’s spouse or partner (if any).
 
 - **(3)** A person to whom this section applies has the following social obligations:
 

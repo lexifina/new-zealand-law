@@ -20,13 +20,13 @@
 
       - **(C)** a higher qualification; or
 
-    - **(ii)** would be so available but for circumstances that would qualify the young person for an exemption under section 105 from the obligation to undertake education or training or work-based learning in section 170(1)(a); and
+    - **(ii)** would be so available but for circumstances that would qualify the young person for an exemption under section 105 from the obligation to undertake education or training or work-based learning in section 170(1)﻿(a); and
 
   - **(d)** meets the residential requirements set out in section 74AA; and
 
   - **(e)** has no income or an income of less than the amount that would fully abate the youth payment.
 
-- **(3)** Nothing in subsection (2)(e) affects the entitlement of a young person to receive a youth payment if, during a temporary period, the person has income sufficient to abate the payment fully but the person otherwise fulfils the conditions of entitlement to the payment.
+- **(3)** Nothing in subsection (2)﻿(e) affects the entitlement of a young person to receive a youth payment if, during a temporary period, the person has income sufficient to abate the payment fully but the person otherwise fulfils the conditions of entitlement to the payment.
 
 ## History
 

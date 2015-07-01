@@ -25,7 +25,7 @@ commits an offence and shall be liable on conviction to imprisonment for a term 
 - Section 127: amended, on 23 December 1977, by section 29 of the Social Security Amendment Act (No 2) 1977 (1977 No 133).
 - Section 127(a): replaced, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 - Section 127(a): amended, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 127(a): amended, on 5 December 2013, by section 15(5)(j) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 127(a): amended, on 5 December 2013, by section 15(5)﻿(j) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 127(a): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 127(a): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 127(a): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).

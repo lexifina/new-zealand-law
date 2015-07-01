@@ -6,7 +6,7 @@
 
   - **(a)** any of the provisions of Parts 1A to 1P, Part 2, Part 4, or Part 5; or
 
-  - **(b)** a welfare programme approved by the Minister under section 124(1)(d); or
+  - **(b)** a welfare programme approved by the Minister under section 124(1)﻿(d); or
 
   - **(c)**
 
@@ -18,9 +18,9 @@
 
   - **(f)** any regulations in force under section 132A or 155 of this Act.
 
-- **(2)** No appeal lies under subsection (1)(a) against a decision under section 88I(2) or (7) against which an appeal lies under section 10B(1)(h) or (i) to the medical board.
+- **(2)** No appeal lies under subsection (1)﻿(a) against a decision under section 88I(2) or (7) against which an appeal lies under section 10B(1)﻿(h) or (i) to the medical board.
 
-- **(3)** No appeal lies under subsection (1)(a) against a decision under section 116C(2)(a) against which an appeal lies under section 10B(1)(k) to the medical board.
+- **(3)** No appeal lies under subsection (1)﻿(a) against a decision under section 116C(2)﻿(a) against which an appeal lies under section 10B(1)﻿(k) to the medical board.
 
 - **(4)** Subsection (1) applies to a person in respect of whom a decision or determination is made under Part 4 or under regulations made under section 155 as if the person were a beneficiary.
 
@@ -34,11 +34,11 @@
 
 ### Decisions under mutual assistance provisions in reciprocity agreements
 
-- **(7)** An applicant or beneficiary or other person may appeal to the Appeal Authority against a decision that was made in relation to that person by the chief executive under the power conferred by section 19D(1)(a) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
+- **(7)** An applicant or beneficiary or other person may appeal to the Appeal Authority against a decision that was made in relation to that person by the chief executive under the power conferred by section 19D(1)﻿(a) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
 
 ### Decisions under section 86(3) to recover excess amount from spouse or partner
 
-- **(8)** A beneficiary's spouse or partner may appeal to the Appeal Authority against a decision that was made by the chief executive under section 86(3) to recover from that spouse or partner (under sections 85A and  86(1)) an amount in excess of the amount to which the beneficiary was by law entitled.
+- **(8)** A beneficiary's spouse or partner may appeal to the Appeal Authority against a decision that was made by the chief executive under section 86(3) to recover from that spouse or partner (under sections 85A and 86(1)) an amount in excess of the amount to which the beneficiary was by law entitled.
 
 - **(9)** A decision referred to in subsection (8), and made by the chief executive under section 86(3), includes, without limitation, the following component decisions:
 
@@ -48,11 +48,11 @@
 
 ### Decisions under section 86(4) to recover excess amount from deceased beneficiary's estate
 
-- **(10)** The personal representative of a deceased beneficiary may appeal to the Appeal Authority against a decision that was made by the chief executive under section 86(4) to recover from the beneficiary's estate (under sections 85A and  86(1)) an amount in excess of the amount to which the beneficiary was by law entitled.
+- **(10)** The personal representative of a deceased beneficiary may appeal to the Appeal Authority against a decision that was made by the chief executive under section 86(4) to recover from the beneficiary's estate (under sections 85A and 86(1)) an amount in excess of the amount to which the beneficiary was by law entitled.
 
 ### Decisions under section 86(5) to recover excess amount from deceased spouse's or partner's estate
 
-- **(11)** The personal representative of a beneficiary's deceased spouse or partner may appeal to the Appeal Authority against a decision that was made by the chief executive under section 86(5) to recover from that spouse's or partner's estate (under sections 85A and  86(1)) an amount in excess of the amount to which the beneficiary was by law entitled.
+- **(11)** The personal representative of a beneficiary's deceased spouse or partner may appeal to the Appeal Authority against a decision that was made by the chief executive under section 86(5) to recover from that spouse's or partner's estate (under sections 85A and 86(1)) an amount in excess of the amount to which the beneficiary was by law entitled.
 
 - **(12)** Subsection (11) gives the personal representative of a beneficiary's deceased spouse or partner, without limitation, a right to appeal against the decision that the beneficiary was paid an amount in excess of the amount to which he or she was by law entitled.
 
@@ -89,5 +89,5 @@
 ## History
 
 - Section 12J: replaced, on 7 July 2014, by section 5 of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
-- Section 12J(1)(c): repealed, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
-- Section 12J(1)(cb): inserted, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 12J(1)﻿(c): repealed, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 12J(1)﻿(cb): inserted, on 7 December 2014, by section 278 of the Veterans’ Support Act 2014 (2014 No 56).

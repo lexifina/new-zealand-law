@@ -29,22 +29,22 @@
 - Section 75: replaced, on 28 September 1982, by section 12(1) of the Social Security Amendment Act 1982 (1982 No 16).
 - Section 75(1): replaced, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 75(1): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 75(2): amended, on 15 July 2013, by section 61(4)(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 75(2): amended, on 15 July 2013, by section 61(4)(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 75(2): amended, on 15 July 2013, by section 61(4)(c) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 75(2): amended, on 15 July 2013, by section 61(4)﻿(a) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 75(2): amended, on 15 July 2013, by section 61(4)﻿(b) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 75(2): amended, on 15 July 2013, by section 61(4)﻿(c) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 75(2): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(2): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(3): replaced, on 6 November 1985, by section 17(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
 - Section 75(3): amended, on 15 July 2013, by section 61(5) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 75(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 75(4): amended, on 23 June 1987, by section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 75(4)(a): amended, on 10 September 2008, by section 18(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 75(4)(a): amended, on 6 November 1985, by section 17(2)(a) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
-- Section 75(4)(b): repealed, on 10 September 2008, by section 18(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 75(4): amended, on 23 June 1987, by section 2(3)﻿(d) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 75(4)﻿(a): amended, on 10 September 2008, by section 18(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 75(4)﻿(a): amended, on 6 November 1985, by section 17(2)﻿(a) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
+- Section 75(4)﻿(b): repealed, on 10 September 2008, by section 18(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 75(5): replaced, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(5): amended, on 15 July 2013, by section 61(6) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 75(5): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 75(5)(b): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 75(5)﻿(b): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(7): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(7): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(8): repealed, on 15 July 2013, by section 61(7) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).

@@ -38,20 +38,20 @@
 - Section 61EA(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61EA(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61EA(2): replaced, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 61EA(2)(c): inserted, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 61EA(2)﻿(c): inserted, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 61EA(2A): replaced, on 14 April 2014, by section 25 of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 61EA(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61EA(3): amended, on 15 April 2005, by section 5 of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 61EA(3): amended, on 1 April 2005, by section 9(a) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61EA(3): amended, on 1 April 2005, by section 9(b) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61EA(3): amended, on 1 April 1994, pursuant to section 2(1) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 61EA(4)(a): amended, on 1 October 1998, pursuant to regulation 49 of the Student Allowances Regulations 1998 (SR 1998/277).
-- Section 61EA(4)(ab): inserted, on 10 April 2015, by section 4(1) of the Social Security Amendment Act 2015 (2015 No 41).
-- Section 61EA(4)(b): amended, on 10 April 2015, by section 4(2) of the Social Security Amendment Act 2015 (2015 No 41).
-- Section 61EA(4)(b): amended, on 1 October 1998, pursuant to regulation 49 of the Student Allowances Regulations 1998 (SR 1998/277).
-- Section 61EA(4)(c): replaced, on 1 July 2005, by section 4(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 61EA(4)(d): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61EA(4)(d): amended (with effect on 1 July 1995), on 17 September 1997, by section 14(1)(a) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 61EA(4)(e): inserted (with effect on 1 July 1995), on 17 September 1997, by section 14(1)(b) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 61EA(4)(e)(i): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 61EA(4)(e)(ii): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 61EA(4)﻿(a): amended, on 1 October 1998, pursuant to regulation 49 of the Student Allowances Regulations 1998 (SR 1998/277).
+- Section 61EA(4)﻿(ab): inserted, on 10 April 2015, by section 4(1) of the Social Security Amendment Act 2015 (2015 No 41).
+- Section 61EA(4)﻿(b): amended, on 10 April 2015, by section 4(2) of the Social Security Amendment Act 2015 (2015 No 41).
+- Section 61EA(4)﻿(b): amended, on 1 October 1998, pursuant to regulation 49 of the Student Allowances Regulations 1998 (SR 1998/277).
+- Section 61EA(4)﻿(c): replaced, on 1 July 2005, by section 4(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 61EA(4)﻿(d): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61EA(4)﻿(d): amended (with effect on 1 July 1995), on 17 September 1997, by section 14(1)﻿(a) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 61EA(4)﻿(e): inserted (with effect on 1 July 1995), on 17 September 1997, by section 14(1)﻿(b) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 61EA(4)﻿(e)﻿(i): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 61EA(4)﻿(e)﻿(ii): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

@@ -46,13 +46,13 @@
 
   - **(b)** the beneficiary is taking active steps to identify who is in law the other parent; or
 
-  - **(ba)** the beneficiary or any of the beneficiary's children would be at risk of violence if the beneficiary carried out or took steps to carry out any of the actions referred to in subparagraphs (i) to (iii) of subsection (1)(c); or
+  - **(ba)** the beneficiary or any of the beneficiary's children would be at risk of violence if the beneficiary carried out or took steps to carry out any of the actions referred to in subparagraphs (i) to (iii) of subsection (1)﻿(c); or
 
-  - **(bb)** there is a compelling circumstance, other than a circumstance mentioned elsewhere in this subsection, for the beneficiary's failure or refusal to carry out any of the actions set out in subparagraphs (i) to (iii) of subsection (1)(c), and, even if the beneficiary carried out the action, there is no real likelihood of child support being collected in the foreseeable future from the other parent, or, as the case may be, the other parent's estate; or
+  - **(bb)** there is a compelling circumstance, other than a circumstance mentioned elsewhere in this subsection, for the beneficiary's failure or refusal to carry out any of the actions set out in subparagraphs (i) to (iii) of subsection (1)﻿(c), and, even if the beneficiary carried out the action, there is no real likelihood of child support being collected in the foreseeable future from the other parent, or, as the case may be, the other parent's estate; or
 
   - **(c)** the child was conceived as a result of incest or sexual violation.
 
-- **(4)** A reduction of the rate of benefit under subsection (2) in respect of a dependent child in the care of the beneficiary ceases to apply to a beneficiary who subsequently carries out the action referred to in subparagraph (i), (ii), or (iii) of subsection (1)(c) that the beneficiary failed or refused to carry out in respect of that child.
+- **(4)** A reduction of the rate of benefit under subsection (2) in respect of a dependent child in the care of the beneficiary ceases to apply to a beneficiary who subsequently carries out the action referred to in subparagraph (i), (ii), or (iii) of subsection (1)﻿(c) that the beneficiary failed or refused to carry out in respect of that child.
 
 - **(5)** If a beneficiary's rate of benefit has been reduced under subsection (2), it must be reduced by a further $6 if the circumstances in subsection (6) exist.
 
@@ -60,9 +60,9 @@
 
   - **(a)** a period of not less than 13 weeks has elapsed after the date on which the beneficiary's rate of benefit was reduced under subsection (2); and
 
-  - **(b)** during the period referred to in paragraph (a), the chief executive has given the beneficiary a reasonable opportunity to reconsider his or her decision not to carry out the action referred to in subparagraphs (i) to (iii) of subsection (1)(c) that led to that reduction.
+  - **(b)** during the period referred to in paragraph (a), the chief executive has given the beneficiary a reasonable opportunity to reconsider his or her decision not to carry out the action referred to in subparagraphs (i) to (iii) of subsection (1)﻿(c) that led to that reduction.
 
-- **(7)** A further reduction made under subsection (5) to a beneficiary's rate of benefit must not exceed $6, regardless of the number of the beneficiary's dependent children to whom subsection (1)(c) applies.
+- **(7)** A further reduction made under subsection (5) to a beneficiary's rate of benefit must not exceed $6, regardless of the number of the beneficiary's dependent children to whom subsection (1)﻿(c) applies.
 
 - **(8)** A reduction of the rate of benefit under subsection (5) ceases to apply where the rate of benefit has ceased to be reduced under subsection (2).
 
@@ -73,18 +73,18 @@
 ## History
 
 - Section 70A: replaced, on 1 July 1992, by section 9(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-- Section 70A(1)(b)(i): replaced, on 15 July 2013, by section 74 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 70A(1)(b)(ii): repealed, on 15 July 2013, by section 74 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 70A(1)(b)(iii): replaced, on 15 July 2013, by section 90 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 70A(1)(b)(iiia): repealed, on 15 April 2005, by section 7(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 70A(1)(b)(iv): repealed, on 15 July 2013, by section 104 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 70A(1)(b)(v): amended, on 15 July 2013, by section 128(1)(k) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 70A(1)(b)(va): replaced, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 70A(1)(c): replaced, on 15 April 2005, by section 7(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 70A(1)﻿(b)﻿(i): replaced, on 15 July 2013, by section 74 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 70A(1)﻿(b)﻿(ii): repealed, on 15 July 2013, by section 74 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 70A(1)﻿(b)﻿(iii): replaced, on 15 July 2013, by section 90 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 70A(1)﻿(b)﻿(iiia): repealed, on 15 April 2005, by section 7(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 70A(1)﻿(b)﻿(iv): repealed, on 15 July 2013, by section 104 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 70A(1)﻿(b)﻿(v): amended, on 15 July 2013, by section 128(1)﻿(k) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 70A(1)﻿(b)﻿(va): replaced, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 70A(1)﻿(c): replaced, on 15 April 2005, by section 7(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(2): amended, on 1 October 1993, by section 92(5) of the Income Tax Amendment Act (No 3) 1993 (1993 No 130).
 - Section 70A(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 70A(3)(ba): inserted, on 1 July 2005, by section 7(3) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 70A(3)(bb): inserted, on 1 July 2005, by section 7(3) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 70A(3)﻿(ba): inserted, on 1 July 2005, by section 7(3) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 70A(3)﻿(bb): inserted, on 1 July 2005, by section 7(3) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(4): replaced, on 15 April 2005, by section 7(4) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(5): inserted, on 15 April 2005, by section 7(4) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(6): inserted, on 15 April 2005, by section 7(4) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
