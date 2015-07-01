@@ -28,15 +28,15 @@
 
 - **(2)** If subsection (1) applies to a person (**A**), it applies equally to any controlling owner, director, employee, agent, or other person acting in the course of, and for the purposes of, A's business to the same extent as it applies to A.
 
-- **(3)** The relevant time, for the purposes of applying Schedule 1 of the Financial Markets Conduct Act 2013 under subsection (1)(f), must be treated as the time immediately before the service is received by the client.
+- **(3)** The relevant time, for the purposes of applying Schedule 1 of the Financial Markets Conduct Act 2013 under subsection (1)﻿(f), must be treated as the time immediately before the service is received by the client.
 
 ## History
 
 - Section 5C: inserted, on 1 July 2010, by section 9 of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5C(1)(c): repealed, on 1 December 2014, by section 14(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5C(1)(d): amended, on 1 December 2014, by section 14(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5C(1)(f): replaced, on 1 December 2014, by section 14(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5C(1)(g): replaced, on 1 December 2014, by section 14(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5C(1)(ga): inserted, on 1 December 2014, by section 14(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5C(1)(gb): inserted, on 1 December 2014, by section 14(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5C(1)﻿(c): repealed, on 1 December 2014, by section 14(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5C(1)﻿(d): amended, on 1 December 2014, by section 14(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5C(1)﻿(f): replaced, on 1 December 2014, by section 14(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5C(1)﻿(g): replaced, on 1 December 2014, by section 14(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5C(1)﻿(ga): inserted, on 1 December 2014, by section 14(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5C(1)﻿(gb): inserted, on 1 December 2014, by section 14(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5C(3): replaced, on 1 December 2014, by section 14(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

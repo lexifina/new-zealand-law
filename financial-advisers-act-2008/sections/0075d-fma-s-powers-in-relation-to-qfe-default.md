@@ -28,9 +28,9 @@
 
   - **(g)** take no further action.
 
-- **(3)** The FMA may take only 1 of the actions specified in subsection (2), except that it may order the QFE to pay a fine not exceeding $50,000 in addition to taking an action under subsection (2)(d) or (f).
+- **(3)** The FMA may take only 1 of the actions specified in subsection (2), except that it may order the QFE to pay a fine not exceeding $50,000 in addition to taking an action under subsection (2)﻿(d) or (f).
 
-- **(4)** All partner entities of a QFE are jointly and severally liable for the payment of a fine that the QFE is ordered to pay under subsection (2)(e).
+- **(4)** All partner entities of a QFE are jointly and severally liable for the payment of a fine that the QFE is ordered to pay under subsection (2)﻿(e).
 
 - **(5)** The FMA must not order the QFE to pay a fine in relation to an act or omission that constitutes an offence for which the QFE or any partner entity of the QFE has been convicted by a court.
 
@@ -43,10 +43,10 @@
 - Section 75D: inserted, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 75D heading: amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 75D(1): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 75D(1)(d): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 75D(1)(e): substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 75D(1)﻿(d): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 75D(1)﻿(e): substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 75D(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 75D(2)(c): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 75D(2)﻿(c): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 75D(3): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 75D(5): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 75D(6): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

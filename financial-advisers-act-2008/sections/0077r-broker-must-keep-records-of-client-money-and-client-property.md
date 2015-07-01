@@ -25,6 +25,6 @@
 - Section 77R: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 77R(1): amended, on 1 April 2014, by section 44(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 77R(2): amended, on 1 April 2014, by section 44(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 77R(2)(c): amended, on 1 April 2014, by section 44(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 77R(2)﻿(c): amended, on 1 April 2014, by section 44(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 77R(2A): inserted, on 1 April 2014, by section 44(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 77R(3): replaced, on 1 April 2014, by section 44(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

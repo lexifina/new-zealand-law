@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 78(2)(a): repealed, on 1 May 2011, by section 6 of the Financial Advisers Amendment Act 2011 (2011 No 9).
+- Section 78(2)﻿(a): repealed, on 1 May 2011, by section 6 of the Financial Advisers Amendment Act 2011 (2011 No 9).

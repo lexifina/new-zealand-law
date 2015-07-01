@@ -25,7 +25,7 @@
 - Section 77V(1): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 77V(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 77V(3): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 77V(4)(c): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 77V(4)(c): amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 77V(4)﻿(c): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 77V(4)﻿(c): amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 77V(5): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 77V(6): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

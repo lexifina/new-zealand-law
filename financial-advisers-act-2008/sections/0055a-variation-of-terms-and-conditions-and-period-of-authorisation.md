@@ -24,7 +24,7 @@
 
   - **(c)** propose further terms and conditions by giving the authorised financial adviser a notice under subsection (3).
 
-- **(8)** The FMA must give the authorised financial adviser notice of any decision taken under subsection (7)(a) or (b).
+- **(8)** The FMA must give the authorised financial adviser notice of any decision taken under subsection (7)﻿(a) or (b).
 
 ## History
 

@@ -26,12 +26,12 @@
 
 ## History
 
-- Section 3(1): amended, on 1 July 2010, by section 6(1)(a) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 3(1): amended, on 1 July 2010, by section 6(1)(b) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 3(1)(a): repealed, on 1 July 2010, by section 6(1)(c) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 3(1)(b): repealed, on 1 July 2010, by section 6(1)(c) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 3(1)(c): repealed, on 1 July 2010, by section 6(1)(c) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 3(1): amended, on 1 July 2010, by section 6(1)﻿(a) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 3(1): amended, on 1 July 2010, by section 6(1)﻿(b) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 3(1)﻿(a): repealed, on 1 July 2010, by section 6(1)﻿(c) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 3(1)﻿(b): repealed, on 1 July 2010, by section 6(1)﻿(c) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 3(1)﻿(c): repealed, on 1 July 2010, by section 6(1)﻿(c) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 3(1A): inserted, on 1 April 2014, by section 11(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(2): added, on 1 July 2010, by section 6(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 3(2): amended, on 1 April 2014, by section 11(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 3(2)(b)(iia): inserted, on 1 April 2014, by section 11(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 3(2)﻿(b)﻿(iia): inserted, on 1 April 2014, by section 11(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

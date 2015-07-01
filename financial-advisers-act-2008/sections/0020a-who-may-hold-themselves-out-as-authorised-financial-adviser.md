@@ -2,7 +2,7 @@
 
 - **(1)** A person (**A**) must not hold out (whether directly or indirectly) that A or any other person (**B**) is an authorised financial adviser unless A or B (as applicable) is an authorised financial adviser.
 
-- **(1A)** A person (*A*) must not hold out (whether directly or indirectly) that A, or any other person (*B*), is authorised for any financial adviser service unless that service is within the scope of A's or B's (as applicable) authorisation.
+- **(1A)** A person (**A**) must not hold out (whether directly or indirectly) that A, or any other person (**B**), is authorised for any financial adviser service unless that service is within the scope of A's or B's (as applicable) authorisation.
 
 - **(2)** Contraventions of this section may give rise to an offence (*see* section 115).
 

@@ -10,11 +10,11 @@
 
   - **(d)** the FMA cancels its QFE status under section 75D(2).
 
-- **(2)** The FMA must notify the Registrar in writing of the termination of QFE status under subsection (1)(a), (b), or (d).
+- **(2)** The FMA must notify the Registrar in writing of the termination of QFE status under subsection (1)﻿(a), (b), or (d).
 
 ## History
 
 - Section 75A: inserted, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 75A(1)(b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 75A(1)(d): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 75A(1)﻿(b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 75A(1)﻿(d): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 75A(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

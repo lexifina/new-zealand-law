@@ -10,7 +10,7 @@
 
   - **(d)** providing, in any case that is specified in the regulations for the purposes of this paragraph, services of the kind referred to in paragraph (a) or (b) or both, but in relation to any category 2 product, specified category 2 products, or specified classes of category 2 products.
 
-- **(1A)** If the scope of discretionary investment management services that may be authorised under this Act is limited by the regulations, a new or renewed authorisation for that service under subsection (1)(b) must not exceed that prescribed scope.
+- **(1A)** If the scope of discretionary investment management services that may be authorised under this Act is limited by the regulations, a new or renewed authorisation for that service under subsection (1)﻿(b) must not exceed that prescribed scope.
 
 - **(2)** The authorisation may be subject to terms and conditions relating to financial adviser services or broking services or to both (and may apply to services provided by an authorised financial adviser even if the adviser is providing that service as, or on behalf of the business of, a DIMS licensee under the Financial Markets Conduct Act 2013).
 
@@ -34,17 +34,17 @@
 
     - **(ii)** the applicant’s right of appeal against the decision.
 
-- **(6)** Subsection (1)(d) does not limit or affect anything in section 18.
+- **(6)** Subsection (1)﻿(d) does not limit or affect anything in section 18.
 
 ## History
 
 - Section 55: substituted, on 1 July 2010, by section 21 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 55 heading: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 55(1): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 55(1)(b): amended, on 1 December 2014, by section 33(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 55(1)﻿(b): amended, on 1 December 2014, by section 33(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 55(1A): inserted, on 1 December 2014, by section 33(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 55(2): amended, on 1 December 2014, by section 33(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 55(3): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 55(4): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 55(5): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 55(5)(a): amended, on 1 December 2014, by section 33(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 55(5)﻿(a): amended, on 1 December 2014, by section 33(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

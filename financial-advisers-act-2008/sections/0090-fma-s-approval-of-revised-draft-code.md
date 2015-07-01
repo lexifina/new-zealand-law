@@ -22,7 +22,7 @@
 
 - Section 90 heading: amended, on 1 May 2011, by section 12(2) of the Financial Advisers Amendment Act 2011 (2011 No 9).
 - Section 90(1): amended, on 1 May 2011, by section 12(1) of the Financial Advisers Amendment Act 2011 (2011 No 9).
-- Section 90(1)(b): amended, on 1 May 2011, by section 12(1) of the Financial Advisers Amendment Act 2011 (2011 No 9).
-- Section 90(1)(b)(i): amended, on 1 May 2011, by section 12(1) of the Financial Advisers Amendment Act 2011 (2011 No 9).
+- Section 90(1)﻿(b): amended, on 1 May 2011, by section 12(1) of the Financial Advisers Amendment Act 2011 (2011 No 9).
+- Section 90(1)﻿(b)﻿(i): amended, on 1 May 2011, by section 12(1) of the Financial Advisers Amendment Act 2011 (2011 No 9).
 - Section 90(2): amended, on 1 May 2011, by section 12(1) of the Financial Advisers Amendment Act 2011 (2011 No 9).
-- Section 90(2)(a): amended, on 1 May 2011, by section 12(2) of the Financial Advisers Amendment Act 2011 (2011 No 9).
+- Section 90(2)﻿(a): amended, on 1 May 2011, by section 12(2) of the Financial Advisers Amendment Act 2011 (2011 No 9).

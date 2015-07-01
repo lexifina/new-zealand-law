@@ -6,7 +6,7 @@
 
   - **(b)** a number of partner entities that are each registered and jointly have QFE status.
 
-- **(2)** For the purposes of any powers or rights conferred, or obligations or liabilities imposed, on QFEs by this Act, a QFE described in subsection (1)(b) is taken to be a separate entity and a person.
+- **(2)** For the purposes of any powers or rights conferred, or obligations or liabilities imposed, on QFEs by this Act, a QFE described in subsection (1)﻿(b) is taken to be a separate entity and a person.
 
 - **(3)** Subsection (2) does not limit any obligation or liability imposed on a partner entity.
 

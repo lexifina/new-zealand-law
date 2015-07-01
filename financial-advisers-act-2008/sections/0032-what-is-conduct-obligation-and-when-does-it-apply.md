@@ -15,4 +15,4 @@
 ## History
 
 - Section 32: substituted, on 1 July 2010, by section 13 of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 32(2)(c): replaced, on 1 December 2014, by section 28 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 32(2)﻿(c): replaced, on 1 December 2014, by section 28 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

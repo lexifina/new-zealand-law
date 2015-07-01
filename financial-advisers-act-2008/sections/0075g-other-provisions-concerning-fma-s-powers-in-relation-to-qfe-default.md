@@ -1,6 +1,6 @@
 # Section 75G: Other provisions concerning FMA's powers in relation to QFE default
 
-- **(1)** A fine imposed by the FMA under section 75D(2)(e) is recoverable in any court as a debt due to the FMA.
+- **(1)** A fine imposed by the FMA under section 75D(2)﻿(e) is recoverable in any court as a debt due to the FMA.
 
 - **(2)** At the end of a period of suspension of QFE status, a QFE's status is immediately revived, unless its QFE status has been further suspended or has been cancelled.
 

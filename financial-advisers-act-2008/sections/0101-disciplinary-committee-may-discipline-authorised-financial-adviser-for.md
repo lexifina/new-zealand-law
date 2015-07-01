@@ -26,7 +26,7 @@
 
   - **(h)** take no action.
 
-- **(4)** No fine may be imposed under subsection (3)(g) in relation to an act or omission that constitutes an offence for which A has been convicted by a court.
+- **(4)** No fine may be imposed under subsection (3)﻿(g) in relation to an act or omission that constitutes an offence for which A has been convicted by a court.
 
 - **(5)** In any case to which subsection (2) applies, the disciplinary committee may order that A must pay costs and expenses of, and incidental to, the investigation by the FMA and the disciplinary committee’s proceeding.
 
@@ -36,7 +36,7 @@
 
 ## History
 
-- Section 101(3)(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 101(3)(b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 101(3)(c): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 101(3)﻿(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 101(3)﻿(b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 101(3)﻿(c): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 101(5): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

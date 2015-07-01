@@ -31,5 +31,5 @@
 ## History
 
 - Section 77F: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 77F(1)(f)(iii): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 77F(1)(g): replaced, on 1 April 2014, by section 37 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 77F(1)﻿(f)﻿(iii): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 77F(1)﻿(g): replaced, on 1 April 2014, by section 37 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

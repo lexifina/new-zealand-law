@@ -16,11 +16,11 @@
 
 > Example
 >
-> If a company employee (*A*) gives financial advice to the board of directors on investments to be made by the company, the directors are not clients of A. However, if A, in the course of business, gives that same financial advice to another employee (*B*) in relation to B's own investments, B would be a client of A for the purposes of this Act.
+> If a company employee (**A**) gives financial advice to the board of directors on investments to be made by the company, the directors are not clients of A. However, if A, in the course of business, gives that same financial advice to another employee (**B**) in relation to B's own investments, B would be a client of A for the purposes of this Act.
 
 - **(2)** Subsection (1) applies whether the person providing or receiving the service is the person carrying on the business, a controlling owner, a director, an agent, or any other person.
 
 ## History
 
 - Section 5A: inserted, on 1 July 2010, by section 9 of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5A(1)(b): amended, on 1 April 2014, by section 13 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5A(1)﻿(b): amended, on 1 April 2014, by section 13 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

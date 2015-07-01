@@ -2,11 +2,11 @@
 
 - **(1)** This section amends the Securities Act 1978.
 
-- **(2)** Section 10(1)(b) is amended by inserting financial advisers, after securities, in the first place where it appears.
+- **(2)** Section 10(1)﻿(b) is amended by inserting financial advisers, after securities, in the first place where it appears.
 
-- **(3)** Section 10(1)(c) is amended by inserting and financial advisers after securities.
+- **(3)** Section 10(1)﻿(c) is amended by inserting and financial advisers after securities.
 
-- **(4)** Section 10(1)(d) is amended by inserting and the law and practice relating to financial advisers after securities.
+- **(4)** Section 10(1)﻿(d) is amended by inserting and the law and practice relating to financial advisers after securities.
 
 - **(5)** Section 11(1) is amended by omitting 10 and substituting 11.
 

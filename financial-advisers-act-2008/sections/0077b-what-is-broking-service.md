@@ -4,7 +4,7 @@
 
   - **(a)** is the receipt of client money or client property by a person and the holding, payment, or transfer of that client money or client property; and
 
-  - **(b)** includes the holding of client money or client property by a person (*A*) in trust for, or on behalf of, a client (*C*), or another person nominated by C, under an arrangement between A and C or between A and another person with whom C has an arrangement (whether or not there are also other parties to any such arrangement).
+  - **(b)** includes the holding of client money or client property by a person (**A**) in trust for, or on behalf of, a client (**C**), or another person nominated by C, under an arrangement between A and C or between A and another person with whom C has an arrangement (whether or not there are also other parties to any such arrangement).
 
 - **(2)** In this Act,—
 
@@ -12,15 +12,15 @@
 
   - **(a)** received in connection with acquiring, holding, or disposing of a financial product or otherwise in connection with a financial product; and
 
-  - **(b)** received from, or on account of, a client by a person (*A*) (and not on A's own account)
+  - **(b)** received from, or on account of, a client by a person (**A**) (and not on A's own account)
 
   **client property** means property (other than money) to which the following applies:
 
   - **(a)** the property is a financial product, is a beneficial interest in a financial product, or is received in connection with a financial product; and
 
-  - **(b)** the property is received from, or on account of, the client by a person (*A*) (and not on A's own account)
+  - **(b)** the property is received from, or on account of, the client by a person (**A**) (and not on A's own account)
 
-  **custodial service** means the type of broking service referred to in subsection (1)(b).
+  **custodial service** means the type of broking service referred to in subsection (1)﻿(b).
 
 - **(3)** The mere transmission of a non-transferable instrument payable to another person is not a broking service.
 

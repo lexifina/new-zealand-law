@@ -116,8 +116,6 @@ In this Act, unless the context otherwise requires,—
 
 - **(l)** a renewal or variation of the terms or conditions of any existing category 2 product
 
-**chartered accountant** has the same meaning as in section 2 of the New Zealand Institute of Chartered Accountants Act 1996
-
 **class of financial products** means a group of financial products with similar characteristics
 
 **class service** has the meaning set out in section 15(3)
@@ -238,7 +236,7 @@ In this Act, unless the context otherwise requires,—
 
 **investment planning service** has the meaning set out in section 11
 
-**issuer** has the same meaning as in section 11(1)(b) of the Financial Markets Conduct Act 2013
+**issuer** has the same meaning as in section 11(1)﻿(b) of the Financial Markets Conduct Act 2013
 
 **lawyer** has the same meaning as in section 6 of the Lawyers and Conveyancers Act 2006
 
@@ -294,7 +292,7 @@ In this Act, unless the context otherwise requires,—
 
 **promoter** means, in relation to an FMCA financial product, a person who is instrumental in the formulation of a plan or programme pursuant to which the product is offered
 
-**QFE** or **qualifying financial entity** means an entity described in section 63(1)(a) or a number of partner entities described in section 63(1)(b)
+**QFE** or **qualifying financial entity** means an entity described in section 63(1)﻿(a) or a number of partner entities described in section 63(1)﻿(b)
 
 **QFE adviser** means an individual who is not an authorised financial adviser and who is—
 
@@ -307,6 +305,8 @@ In this Act, unless the context otherwise requires,—
 - **(a)** the partner entities that are part of a QFE and the associated entities of that QFE, if any; or
 
 - **(b)** in the case of a QFE that does not come within paragraph (a), that QFE and its associated entities
+
+**qualified statutory accountant** has the same meaning as in section 5(1) of the Financial Reporting Act 2013
 
 **real estate agent** means a person who is a licensee under the Real Estate Agents Act 2008
 
@@ -398,7 +398,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *category 1 product*: replaced, on 1 December 2014, by section 12(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *category 2 product*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *category 2 product* paragraph (ja): inserted, on 1 December 2014, by section 12(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5 *chartered accountant*: amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 5 *chartered accountant*: repealed, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5 *class of financial products*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *class service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *client*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
@@ -453,6 +453,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *QFE* or *qualifying financial entity*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *QFE adviser*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *QFE group*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *qualified statutory accountant*: inserted, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 5 *registered*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *registered exchange*: repealed, on 1 December 2014, by section 12(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 *registered legal executive*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).

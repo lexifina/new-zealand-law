@@ -24,7 +24,7 @@
 
   - **(gd)** prescribing eligibility criteria for authorisation for a service (including any preconditions or requirements that apply, or could be imposed by regulations, in relation to an application for a licence under subpart 2 of Part 6 of the Financial Markets Conduct Act 2013 if the service was a market service):
 
-  - **(h)** specifying, for the purposes of section 55(1)(d), cases in which an authorisation under that paragraph may be granted and, for the purposes of section 55(1A), limits on the scope of discretionary investment management services (whether by funds under management, number of clients, nature of services, or other matters) that may be authorised under this Act:
+  - **(h)** specifying, for the purposes of section 55(1)﻿(d), cases in which an authorisation under that paragraph may be granted and, for the purposes of section 55(1A), limits on the scope of discretionary investment management services (whether by funds under management, number of clients, nature of services, or other matters) that may be authorised under this Act:
 
   - **(i)** providing for disclosure by brokers under sections 77E and 77F:
 
@@ -66,7 +66,7 @@
 
 - **(4)** The Minister must consult with the FMA before making a recommendation under subsection (1).
 
-- **(5)** The Minister must not recommend the making of regulations under subsection (1)(a) or (gc) unless the Minister is satisfied that—
+- **(5)** The Minister must not recommend the making of regulations under subsection (1)﻿(a) or (gc) unless the Minister is satisfied that—
 
   - **(a)** the regulations are consistent with the purposes of the Act; and
 
@@ -87,21 +87,21 @@
 ## History
 
 - Section 154: substituted, on 1 July 2010, by section 46 of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 154(1)(b): amended, on 1 December 2014, by section 61(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 154(1)(ga): inserted, on 1 April 2014, by section 61(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 154(1)(gb): inserted, on 1 April 2014, by section 61(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 154(1)(gc): inserted, on 1 April 2014, by section 61(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 154(1)(gd): inserted, on 1 April 2014, by section 61(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 154(1)(h): amended, on 1 April 2014, by section 61(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 154(1)(l)(i): replaced, on 1 April 2014, by section 61(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 154(1)(l)(ia): inserted, on 1 April 2014, by section 61(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 154(1)(l)(ii): replaced, on 1 April 2014, by section 61(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 154(1)(l)(iii): amended, on 1 April 2014, by section 61(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 154(1)(l)(iv): inserted, on 1 April 2014, by section 61(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 154(1)(r): repealed, on 1 July 2013, by section 154(7).
-- Section 154(1)(s): repealed, on 1 July 2013, by section 154(7).
+- Section 154(1)﻿(b): amended, on 1 December 2014, by section 61(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(1)﻿(ga): inserted, on 1 April 2014, by section 61(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(1)﻿(gb): inserted, on 1 April 2014, by section 61(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(1)﻿(gc): inserted, on 1 April 2014, by section 61(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(1)﻿(gd): inserted, on 1 April 2014, by section 61(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(1)﻿(h): amended, on 1 April 2014, by section 61(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(1)﻿(l)﻿(i): replaced, on 1 April 2014, by section 61(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(1)﻿(l)﻿(ia): inserted, on 1 April 2014, by section 61(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(1)﻿(l)﻿(ii): replaced, on 1 April 2014, by section 61(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(1)﻿(l)﻿(iii): amended, on 1 April 2014, by section 61(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(1)﻿(l)﻿(iv): inserted, on 1 April 2014, by section 61(6) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(1)﻿(r): repealed, on 1 July 2013, by section 154(7).
+- Section 154(1)﻿(s): repealed, on 1 July 2013, by section 154(7).
 - Section 154(4): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 154(5): amended, on 1 April 2014, by section 61(7) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 154(5)(a): amended, on 1 April 2014, by section 61(8) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 154(5)(b): amended, on 1 April 2014, by section 61(9) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 154(5)(c): replaced, on 1 April 2014, by section 61(10) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(5)﻿(a): amended, on 1 April 2014, by section 61(8) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(5)﻿(b): amended, on 1 April 2014, by section 61(9) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(5)﻿(c): replaced, on 1 April 2014, by section 61(10) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

@@ -10,7 +10,7 @@
 
   - **(c)** a member of Parliament providing a relevant service in the course of his or her duties as a member of Parliament:
 
-  - **(d)** a lawyer, incorporated law firm, conveyancing practitioner, chartered accountant, tax agent, real estate agent, registered legal executive, registered valuer, or any other exempted class of service provider (as specified in the regulations) providing a relevant service in the ordinary course of business of that kind:
+  - **(d)** a lawyer, incorporated law firm, conveyancing practitioner, qualified statutory accountant, tax agent, real estate agent, registered legal executive, registered valuer, or any other exempted class of service provider (as specified in the regulations) providing a relevant service in the ordinary course of business of that kind:
 
 ### Crown-related organisations and other statutory officers and organisations
 
@@ -44,7 +44,7 @@
 
     - **(i)** covered by a market services licence for discretionary investment management services under the Financial Markets Conduct Act 2013; or
 
-    - **(ii)** exempted, by section 389 (other than by section 389(2)(b)) of that Act or otherwise by or under that Act, from the licensing requirement under section 388(c) of that Act:
+    - **(ii)** exempted, by section 389 (other than by section 389(2)﻿(b)) of that Act or otherwise by or under that Act, from the licensing requirement under section 388(c) of that Act:
 
   - **(l)** an approved rating agency providing a relevant service in connection with a rating given or to be given by it:
 
@@ -72,15 +72,16 @@
 
 - **(2)** If subsection (1) applies to a person (**A**), it applies equally to any controlling owner, director, employee, agent, or other person acting in the course of, and for the purposes of, A's business to the same extent as it applies to A.
 
-- **(2A)** However, subsections (1)(ka) and (2) do not limit the application of the terms and conditions of authorisation or the code to an authorised financial adviser (*see* sections 55(2) and 86(6)).
+- **(2A)** However, subsections (1)﻿(ka) and (2) do not limit the application of the terms and conditions of authorisation or the code to an authorised financial adviser (*see* sections 55(2) and 86(6)).
 
 - **(3)** In this section, **relevant service** means a service that, but for subsection (1), would be a financial adviser service.
 
 ## History
 
 - Section 14: substituted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 14(1)(ka): inserted, on 1 December 2014, by section 18(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 14(1)(m): replaced, on 1 December 2014, by section 18(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 14(1)(n): repealed, on 1 December 2014, by section 18(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 14(1)(o)(i): replaced, on 1 December 2014, by section 18(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(1)﻿(d): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 14(1)﻿(ka): inserted, on 1 December 2014, by section 18(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(1)﻿(m): replaced, on 1 December 2014, by section 18(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(1)﻿(n): repealed, on 1 December 2014, by section 18(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(1)﻿(o)﻿(i): replaced, on 1 December 2014, by section 18(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 14(2A): inserted, on 1 December 2014, by section 18(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

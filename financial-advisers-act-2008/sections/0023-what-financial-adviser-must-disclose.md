@@ -4,7 +4,7 @@
 
   - **(a)** for authorised financial advisers, in relation to any or all of the matters referred to in subsection (2).
 
-  - **(b)** for other financial advisers, in relation to any or all of the matters referred to in subsection (2)(a) to (g).
+  - **(b)** for other financial advisers, in relation to any or all of the matters referred to in subsection (2)﻿(a) to (g).
 
 - **(2)** The matters are—
 
@@ -41,5 +41,5 @@
 ## History
 
 - Section 23: substituted, on 1 July 2010, by section 11 of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 23(2)(ca): inserted, on 1 December 2014, by section 25 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 23(2)(k): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 23(2)﻿(ca): inserted, on 1 December 2014, by section 25 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 23(2)﻿(k): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -25,8 +25,8 @@
 ## History
 
 - Section 18: substituted, on 1 July 2010, by section 10 of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 18(1)(a): amended, on 1 December 2014, by section 21(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 18(1)(a)(ii): replaced, on 1 December 2014, by section 21(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 18(1)(c): amended, on 1 December 2014, by section 21(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 18(1)(d): inserted, on 1 December 2014, by section 21(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 18(1)﻿(a): amended, on 1 December 2014, by section 21(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 18(1)﻿(a)﻿(ii): replaced, on 1 December 2014, by section 21(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 18(1)﻿(c): amended, on 1 December 2014, by section 21(3) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 18(1)﻿(d): inserted, on 1 December 2014, by section 21(4) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 18(2): repealed, on 1 December 2014, by section 21(5) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

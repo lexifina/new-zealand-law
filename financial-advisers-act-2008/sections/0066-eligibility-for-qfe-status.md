@@ -14,7 +14,7 @@
 
     - **(iii)** maintain procedures to ensure that retail clients of the QFE receive adequate consumer protection.
 
-- **(2)** In determining under subsection (1)(c) whether clients receive adequate consumer protection, the FMA must, in relation to QFE advisers who provide personalised services that relate to category 1 products,—
+- **(2)** In determining under subsection (1)﻿(c) whether clients receive adequate consumer protection, the FMA must, in relation to QFE advisers who provide personalised services that relate to category 1 products,—
 
   - **(a)** consider whether the clients will receive protection of a similar standard to that provided by advisers who are subject to the code; and
 

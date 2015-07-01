@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 95(1)(b): amended, on 1 May 2011, by section 12(1) of the Financial Advisers Amendment Act 2011 (2011 No 9).
+- Section 95(1)﻿(b): amended, on 1 May 2011, by section 12(1) of the Financial Advisers Amendment Act 2011 (2011 No 9).

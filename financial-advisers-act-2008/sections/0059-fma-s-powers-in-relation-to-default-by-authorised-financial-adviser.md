@@ -8,7 +8,7 @@
 
   - **(c)** has breached or is in breach of a term or condition of his or her authorisation; or
 
-  - **(d)** is the subject of a recommendation by the disciplinary committee under section 101(3)(a), (b), or (c); or
+  - **(d)** is the subject of a recommendation by the disciplinary committee under section 101(3)﻿(a), (b), or (c); or
 
   - **(e)** has failed to pay a fee as required by this Act or the regulations or a levy as required by section 68 of the Financial Markets Authority Act 2011 or regulations made under that section.
 
@@ -36,9 +36,9 @@
 
 - Section 59 heading: amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 59(1): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 59(1)(e): substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 59(1)﻿(e): substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 59(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 59(2)(c): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 59(2)﻿(c): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 59(3): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 59(4): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 59(5): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

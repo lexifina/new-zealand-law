@@ -29,4 +29,4 @@
 ## History
 
 - Section 29(1): amended, on 1 December 2014, by section 26(1) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 29(2)(b)(iv): amended, on 1 December 2014, by section 26(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 29(2)﻿(b)﻿(iv): amended, on 1 December 2014, by section 26(2) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

@@ -14,12 +14,12 @@
 
   - **(c)** a financial adviser, a QFE, or a broker signs a written acceptance of the certification in accordance with section 5E.
 
-- **(2)** A certification may be specific to a particular service or class of services or may be general (but is effective only in relation to services provided after all of the requirements of subsection (1)(a) to (c) are met).
+- **(2)** A certification may be specific to a particular service or class of services or may be general (but is effective only in relation to services provided after all of the requirements of subsection (1)﻿(a) to (c) are met).
 
-- **(3)** A certification relating only to a discretionary investment management service or a broking service (or both) does not need to certify as to the matters referred to in subsection (1)(a)(i).
+- **(3)** A certification relating only to a discretionary investment management service or a broking service (or both) does not need to certify as to the matters referred to in subsection (1)﻿(a)﻿(i).
 
 ## History
 
 - Section 5D: inserted, on 1 July 2010, by section 9 of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5D(1)(a)(i): replaced, on 1 December 2014, by section 15 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5D(1)(a)(ia): inserted, on 1 December 2014, by section 15 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5D(1)﻿(a)﻿(i): replaced, on 1 December 2014, by section 15 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 5D(1)﻿(a)﻿(ia): inserted, on 1 December 2014, by section 15 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

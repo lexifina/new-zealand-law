@@ -24,11 +24,11 @@
 
   - **(i)** comply with its other obligations under this Act and the regulations.
 
-- **(2)** A contravention of subsection (1)(e) gives rise to the offences described in section 133.
+- **(2)** A contravention of subsection (1)﻿(e) gives rise to the offences described in section 133.
 
 ## History
 
 - Section 76: substituted, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 76(1)(f): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 76(1)(g): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 76(1)(h): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 76(1)﻿(f): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 76(1)﻿(g): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 76(1)﻿(h): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
