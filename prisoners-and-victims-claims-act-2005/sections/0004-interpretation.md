@@ -196,9 +196,9 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 4 *Court Martial*: inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 4 *Court Martial*: inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 4 *home detention*: repealed, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4 *person under control or supervision*: substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4 *person under control or supervision* paragraph (h): inserted, on 1 July 2013, by section 6 of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
-- Section 4 *service detainee* paragraph (a): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 4 *service prisoner* paragraph (a): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 4 *service detainee* paragraph (a): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 4 *service prisoner* paragraph (a): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).

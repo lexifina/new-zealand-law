@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 24(3)﻿(a): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 24(3)﻿(a): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).

@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 30(5): substituted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 30(5): substituted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).

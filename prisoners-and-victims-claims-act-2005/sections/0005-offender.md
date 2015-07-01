@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 5(1)﻿(a)﻿(i): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
-- Section 5(1)﻿(a)﻿(ii): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
-- Section 5(1)﻿(b): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 5(2): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 5(1)﻿(a)﻿(i): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 5(1)﻿(a)﻿(ii): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 5(1)﻿(b): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 5(2): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).

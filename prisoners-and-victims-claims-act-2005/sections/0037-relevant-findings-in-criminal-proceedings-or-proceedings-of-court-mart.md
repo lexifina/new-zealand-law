@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 37 heading: amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
+- Section 37 heading: amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
