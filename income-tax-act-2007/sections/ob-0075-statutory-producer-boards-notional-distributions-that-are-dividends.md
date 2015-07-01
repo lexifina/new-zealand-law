@@ -38,6 +38,6 @@
 
 ## History
 
-- Section OB 75(3)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OB 75(6) heading: added, on 1 April 2008, by section 501 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OB 75(6): added, on 1 April 2008, by section 501 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 75(3)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 75(6) heading: added, on 1 April 2008, by section 501 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 75(6): added, on 1 April 2008, by section 501 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

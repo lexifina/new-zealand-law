@@ -10,5 +10,5 @@ This Part identifies the tax credits to which a person is entitled—
 
 ## History
 
-- Section MA 1: substituted, on 1 April 2008, by section 453 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 1: substituted, on 1 April 2008, by section 453 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 1(c): repealed, on 1 April 2013, by section 6 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).

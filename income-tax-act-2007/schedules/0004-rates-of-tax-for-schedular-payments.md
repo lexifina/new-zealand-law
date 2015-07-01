@@ -44,9 +44,9 @@ In this part, **examiner’s fee** means fees or remuneration for work or servic
 
 - **(d)** examining a candidate’s practical work or performance.
 
-> Schedule 4 part B heading: amended (with effect on 1 April 2008), on 7 September 2010, by section 121(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+> Schedule 4 part B heading: amended (with effect on 1 April 2008), on 7 September 2010, by section 121(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
-> Schedule 4 part B clause 1B: inserted (with effect on 1 April 2008), on 7 September 2010, by section 121(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+> Schedule 4 part B clause 1B: inserted (with effect on 1 April 2008), on 7 September 2010, by section 121(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 ### Part C: Payments for work or services relating to primary production
 
@@ -108,7 +108,7 @@ In this part,—
 
 - **(g)** threshing, chaffcutting, hay making, hay baling, or harvesting or gathering crops
 
-> Schedule 4 part C clause 2 *cultivation contract work*: substituted (with effect on 1 April 2010), on 7 September 2010, by section 121(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+> Schedule 4 part C clause 2 *cultivation contract work*: substituted (with effect on 1 April 2010), on 7 September 2010, by section 121(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 > Schedule 4 part C clause 2 *horticultural contract work*: repealed, on 1 April 2010, by section 579(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -326,7 +326,7 @@ In this part,—
 
 ### Part I: Personal service rehabilitation payments
 
-> Schedule 4 part I: added, on 1 April 2008, by section 556 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 4 part I: added, on 1 April 2008, by section 556 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 ## 1
 
@@ -336,4 +336,4 @@ A personal service rehabilitation payment for a person under the Accident Compen
 
 > Schedule 4 part I clause 1: amended, on 1 October 2010, by section 38 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
-> Schedule 4 part I clause 1: amended, on 1 October 2008, by section 51 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+> Schedule 4 part I clause 1: amended, on 1 October 2008, by section 51 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

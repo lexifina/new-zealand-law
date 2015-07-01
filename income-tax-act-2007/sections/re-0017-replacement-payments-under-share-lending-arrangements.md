@@ -28,4 +28,4 @@
 
 ## History
 
-- Section RE 17(3)﻿(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 17(3)﻿(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

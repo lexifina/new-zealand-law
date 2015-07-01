@@ -42,7 +42,7 @@
 
   **loan** means,—
 
-  - **(a)** for money lent, to a person, on or after 1 January 1974 and on or before 22 January 1985, money that—
+  - **(a)** for money lent, to a person, on or after 1 January 1974 and on or before 22 January 1985, money that—
 
     - **(i)** was lent with the consent of the Minister under the Capital Issues (Overseas) Regulations 1965 or the Overseas Investment Regulations 1974 or with the consent of the Reserve Bank under the Exchange Control Regulations 1978, as applicable; and
 
@@ -50,7 +50,7 @@
 
     - **(iii)** was expressed to be repayable in a currency other than New Zealand currency:
 
-  - **(b)** for money lent, by a person, on or after 1 January 1974 and on or before 22 January 1985, money that—
+  - **(b)** for money lent, by a person, on or after 1 January 1974 and on or before 22 January 1985, money that—
 
     - **(i)** was lent with the consent of the Reserve Bank under the Exchange Control Regulations 1978 if required; and
 

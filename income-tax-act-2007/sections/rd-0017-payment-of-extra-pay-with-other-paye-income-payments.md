@@ -57,9 +57,9 @@
 - Section RD 17(1): substituted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(1B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 17(2) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 17(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 17(3) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 17(3): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 17(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 17(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17(2) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17(3) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17(3): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

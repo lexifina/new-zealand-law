@@ -70,8 +70,8 @@
 
 - **(8)** **Pre-1983 investments**, for a group investment fund at any time, means investments and funds that were invested in the group investment fund at 22 June 1983, other than designated source investments, as if those investments and funds had continued to be invested at the time, including—
 
-  - **(a)** money deposited between 15 June and 23 June 1983 with the trustee of the group investment fund for investment in the fund; and
+  - **(a)** money deposited between 15 June and 23 June 1983 with the trustee of the group investment fund for investment in the fund; and
 
-  - **(b)** money deposited between 22 June and 16 July 1983 with the trustee of the group investment fund for investment in the fund, which, on or before 22 June 1983, was subject to a binding commitment to deposit that money.
+  - **(b)** money deposited between 22 June and 16 July 1983 with the trustee of the group investment fund for investment in the fund, which, on or before 22 June 1983, was subject to a binding commitment to deposit that money.
 
 *Defined in this Act: amount, business, category A income, category B income, Commissioner, current value, designated group investment fund, designated source investments, designated sources, group investment fund, income, income year, New Zealand, pre-1983 investments, trustee*

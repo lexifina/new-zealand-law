@@ -4,7 +4,7 @@
 
 - **(1)** This section applies for a life insurer immediately before a day (the *application day*) that is—
 
-  - **(a)** 1 July 2010, if the life insurer does not have an early life regime application day; or
+  - **(a)** 1 July 2010, if the life insurer does not have an early life regime application day; or
 
   - **(b)** their early life regime application day, if the life insurer does have an early life regime application day.
 
@@ -20,5 +20,5 @@
 
 ## History
 
-- Section EZ 63: added, on 30 June 2010, by section 200 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EZ 63: added, on 30 June 2010, by section 200 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EZ 63 list of defined terms *portfolio-listed company*: repealed (with effect on 30 June 2010), on 2 November 2012, by section 66 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

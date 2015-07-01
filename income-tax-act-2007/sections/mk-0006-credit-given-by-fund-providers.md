@@ -7,4 +7,4 @@ The provider must use the contribution allocation for a member to credit the amo
 
 ## History
 
-- Section MK 6: amended, on 1 April 2008, by section 130 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 6: amended, on 1 April 2008, by section 130 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

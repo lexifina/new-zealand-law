@@ -12,7 +12,7 @@
 
 ### No liability for interest for period
 
-- **(2)** The person is not liable to pay interest under Part 7 of the Tax Administration Act 1994 in relation to the resulting liability for the period beginning with 1 July 2009 and ending on the later of—
+- **(2)** The person is not liable to pay interest under Part 7 of the Tax Administration Act 1994 in relation to the resulting liability for the period beginning with 1 July 2009 and ending on the later of—
 
   - **(a)** 30 June 2012:
 

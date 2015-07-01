@@ -11,11 +11,11 @@
 
   - **(a)** section DZ 4; or
 
-  - **(b)** sections 214D to 214M of the Income Tax Act 1976 as they were immediately before their repeal by section 15 of the Income Tax Amendment Act (No 5) 1992.
+  - **(b)** sections 214D to 214M of the Income Tax Act 1976 as they were immediately before their repeal by section 15 of the Income Tax Amendment Act (No 5) 1992.
 
 ### Timing of deduction
 
-- **(3)** The deduction is allocated under section EZ 3 (Petroleum development expenditure from 1 October 1990 to 15 December 1991).
+- **(3)** The deduction is allocated under section EZ 3 (Petroleum development expenditure from 1 October 1990 to 15 December 1991).
 
 ### Meaning of petroleum mining development expenditure
 

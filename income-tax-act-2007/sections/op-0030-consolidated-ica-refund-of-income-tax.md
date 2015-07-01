@@ -30,11 +30,11 @@
 
 ## History
 
-- Section OP 30(2) heading: substituted, on 1 July 2010, by section 452(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 30(2): substituted, on 1 July 2010, by section 452(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 30(3): amended, on 1 July 2010, by section 452(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 30(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 452(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 30(5): added (with effect on 1 April 2008), on 6 October 2009, by section 452(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 30 list of defined terms *life insurer*: inserted, on 1 July 2010, by section 452(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 30 list of defined terms *schedular income tax liability*: added, on 1 July 2010, by section 452(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 30 list of defined terms *schedular policyholder base income*: added, on 1 July 2010, by section 452(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 30(2) heading: substituted, on 1 July 2010, by section 452(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 30(2): substituted, on 1 July 2010, by section 452(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 30(3): amended, on 1 July 2010, by section 452(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 30(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 452(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 30(5): added (with effect on 1 April 2008), on 6 October 2009, by section 452(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 30 list of defined terms *life insurer*: inserted, on 1 July 2010, by section 452(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 30 list of defined terms *schedular income tax liability*: added, on 1 July 2010, by section 452(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 30 list of defined terms *schedular policyholder base income*: added, on 1 July 2010, by section 452(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

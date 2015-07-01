@@ -38,19 +38,19 @@
 
 ## History
 
-- Section MD 1 heading: substituted, on 1 April 2008, by section 466(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 1(1): amended, on 1 April 2008, by section 466(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 1(2) formula: amended, on 1 April 2008, by section 466(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 1(2) formula: amended, on 1 April 2008, by section 466(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 1(2) formula: amended, on 1 April 2008, by section 466(3)﻿(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 1(3)﻿(a): amended, on 1 April 2008, by section 466(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 1(3)﻿(b): amended, on 1 April 2008, by section 466(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 1(3)﻿(b)﻿(i): amended, on 1 April 2008, by section 466(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 1(3)﻿(b)﻿(ii): amended, on 1 April 2008, by section 466(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 1(3)﻿(d): substituted, on 1 April 2008, by section 466(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 1 heading: substituted, on 1 April 2008, by section 466(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 1(1): amended, on 1 April 2008, by section 466(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 1(2) formula: amended, on 1 April 2008, by section 466(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 1(2) formula: amended, on 1 April 2008, by section 466(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 1(2) formula: amended, on 1 April 2008, by section 466(3)﻿(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 1(3)﻿(a): amended, on 1 April 2008, by section 466(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 1(3)﻿(b): amended, on 1 April 2008, by section 466(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 1(3)﻿(b)﻿(i): amended, on 1 April 2008, by section 466(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 1(3)﻿(b)﻿(ii): amended, on 1 April 2008, by section 466(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 1(3)﻿(d): substituted, on 1 April 2008, by section 466(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 1(3)﻿(d)﻿(i): replaced, on 1 April 2015 (applying for dependent children born on or after that date), by section 4(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
-- Section MD 1 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 466(7)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 1 list of defined terms *family support*: repealed, on 1 April 2008, by section 466(7)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 1 list of defined terms *family tax credit*: inserted, on 1 April 2008, by section 466(7)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 1 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 466(7)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 1 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 466(7)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 1 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 466(7)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 1 list of defined terms *family support*: repealed, on 1 April 2008, by section 466(7)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 1 list of defined terms *family tax credit*: inserted, on 1 April 2008, by section 466(7)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 1 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 466(7)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 1 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 466(7)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

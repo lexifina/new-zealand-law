@@ -4,7 +4,7 @@
 
 ### *Public Acts repealed*
 
-### Income Tax Act 2004 (2004 No 35)
+### Income Tax Act 2004 (2004 No 35)
 
 ### *Regulations revoked*
 

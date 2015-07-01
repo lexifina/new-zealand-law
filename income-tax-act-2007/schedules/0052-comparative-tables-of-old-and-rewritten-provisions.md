@@ -3163,7 +3163,7 @@ Notes
 | Schedule 22A |  | schedule 51 |
 | Schedule 23 |  | schedule 52 |
 | *Other legislation and regulations* |  |  |
-| Income Tax Amendment Act (No 5) 1988, s 9 |  | HC 1(2)﻿(d) |
+| Income Tax Amendment Act (No 5) 1988, s 9 |  | HC 1(2)﻿(d) |
 | Income Tax (Withholding Payments) Regulations 1979, regs 2, 4, 6–8 |  | RD 8 |
 | Income Tax (Withholding Payments) Regulations 1979, reg 3 |  | RD 10(3) |
 | Income Tax (Withholding Payments) Regulations 1979, reg 5 |  | TAA 24M |
@@ -4731,7 +4731,7 @@ Notes
 | HA 43 |  | OB 1 effective interest |
 | HA 44 |  | HG 2 |
 | *Subpart HC* |  |  |
-| HC 1 |  | GC 14, HH 1(8), (9), HH 3(6), HH 4(8), Income Tax Amendment Act (No 5) 1988, s 9 |
+| HC 1 |  | GC 14, HH 1(8), (9), HH 3(6), HH 4(8), Income Tax Amendment Act (No 5) 1988, s 9 |
 | HC 2 |  | HD 1(1)﻿(a) |
 | HC 3 |  | HH 1A |
 | HC 4 |  | OB 1 corpus |

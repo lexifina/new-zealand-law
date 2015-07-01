@@ -105,7 +105,7 @@
 - Section RD 5(1)﻿(c)﻿(v): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 126(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 5(1)﻿(c)﻿(v): substituted (with effect on 1 April 2008), on 6 October 2009, by section 504(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(1)﻿(c)﻿(vi): amended, on 1 April 2012, by section 8(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
-- Section RD 5(1)﻿(c)﻿(vi): amended, on 1 April 2008, by section 133 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section RD 5(1)﻿(c)﻿(vi): amended, on 1 April 2008, by section 133 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section RD 5(1)﻿(d): repealed, on 1 April 2012, by section 8(2) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section RD 5(3B) heading: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 126(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 5(3B): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 126(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

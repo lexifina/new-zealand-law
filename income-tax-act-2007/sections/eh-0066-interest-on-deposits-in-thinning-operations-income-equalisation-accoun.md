@@ -16,7 +16,7 @@
 
 - **(4)** Interest on a deposit accrues until the earlier of—
 
-  - **(a)** 31 March in each year; and
+  - **(a)** 31 March in each year; and
 
   - **(b)** the date the deposit is refunded.
 

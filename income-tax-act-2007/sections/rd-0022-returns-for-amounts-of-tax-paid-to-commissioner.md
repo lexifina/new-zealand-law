@@ -77,17 +77,17 @@
 - Section RD 22(2B): inserted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 127(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 22(3) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 514(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22(3) heading: amended (with effect on 1 April 2009), on 6 October 2009, by section 514(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 22(3) heading: amended, on 1 April 2009, by section 15(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 22(3) heading: amended, on 1 April 2009, by section 15(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RD 22(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 514(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22(3): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 127(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section RD 22(3): amended, on 1 April 2009, by section 15(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 22(3): amended, on 1 April 2009, by section 15(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RD 22(3B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 514(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22(3B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 514(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22(3B)﻿(b): amended (with effect on 1 April 2009), on 6 October 2009, by section 514(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22(4): substituted (with effect on 1 April 2008), on 6 October 2009, by section 514(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22(4): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 127(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RD 22(4): amended (with effect on 1 April 2009), on 6 October 2009, by section 514(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 22(4): amended, on 1 April 2009, by section 15(c) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 22(4): amended, on 1 April 2009, by section 15(c) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RD 22(6): substituted (with effect on 1 April 2008), on 6 October 2009, by section 514(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22 list of defined terms *employer monthly schedule*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 514(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 514(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

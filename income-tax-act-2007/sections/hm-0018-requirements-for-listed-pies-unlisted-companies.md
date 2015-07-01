@@ -35,7 +35,7 @@
 - Section HM 18: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 18(1)﻿(c): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section HM 18(1)﻿(c): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section HM 18(3) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 48(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section HM 18(3): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 48(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section HM 18(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 48(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section HM 18(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 48(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 18(3) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 48(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 18(3): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 48(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 18(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 48(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 18(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 48(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

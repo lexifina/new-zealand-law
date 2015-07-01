@@ -21,6 +21,6 @@
 
 ## History
 
-- Section DV 11(1): amended (with effect on 1 April 2010), on 7 September 2010, by section 24(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section DV 11(2): amended (with effect on 1 April 2010), on 7 September 2010, by section 24(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section DV 11(3): amended (with effect on 1 April 2010), on 7 September 2010, by section 24(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DV 11(1): amended (with effect on 1 April 2010), on 7 September 2010, by section 24(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DV 11(2): amended (with effect on 1 April 2010), on 7 September 2010, by section 24(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DV 11(3): amended (with effect on 1 April 2010), on 7 September 2010, by section 24(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

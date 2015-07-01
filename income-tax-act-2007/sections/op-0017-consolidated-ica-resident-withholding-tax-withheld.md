@@ -16,5 +16,5 @@
 
 ## History
 
-- Section OP 17(1): amended, on 1 July 2010, by section 449(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 17 list of defined terms *policyholder base income*: inserted, on 1 July 2010, by section 449(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 17(1): amended, on 1 July 2010, by section 449(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 17 list of defined terms *policyholder base income*: inserted, on 1 July 2010, by section 449(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

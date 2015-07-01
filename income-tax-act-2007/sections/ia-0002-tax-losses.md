@@ -58,19 +58,19 @@
 
 ## History
 
-- Section IA 2(2): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(1)﻿(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(2): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(1)﻿(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(4)﻿(b): substituted (with effect on 1 April 2008), on 7 December 2009, by section 54(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(4)﻿(c): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(4)﻿(d): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(4)﻿(e): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(4)﻿(f): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(4)﻿(f): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(4)﻿(g): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(6) heading: repealed (with effect on 1 April 2008), on 7 December 2009, pursuant to section 54(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(6): repealed (with effect on 1 April 2008), on 7 December 2009, by section 54(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(7): substituted (with effect on 1 April 2008), on 7 December 2009, by section 54(9) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2 list of defined terms *corresponding income year*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2 list of defined terms *schedular income*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2 list of defined terms *schedular income tax liability*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2 list of defined terms *trustee*: added (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(2): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(1)﻿(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(2): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(1)﻿(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)﻿(b): substituted (with effect on 1 April 2008), on 7 December 2009, by section 54(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)﻿(c): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)﻿(d): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)﻿(e): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)﻿(f): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)﻿(f): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)﻿(g): amended (with effect on 1 April 2008), on 7 December 2009, by section 54(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(6) heading: repealed (with effect on 1 April 2008), on 7 December 2009, pursuant to section 54(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(6): repealed (with effect on 1 April 2008), on 7 December 2009, by section 54(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(7): substituted (with effect on 1 April 2008), on 7 December 2009, by section 54(9) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2 list of defined terms *corresponding income year*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2 list of defined terms *schedular income*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2 list of defined terms *schedular income tax liability*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2 list of defined terms *trustee*: added (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

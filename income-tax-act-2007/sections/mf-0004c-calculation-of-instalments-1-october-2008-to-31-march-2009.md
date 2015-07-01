@@ -1,4 +1,4 @@
-# Section MF 4C: Calculation of instalments: 1 October 2008 to 31 March 2009
+# Section MF 4C: Calculation of instalments: 1 October 2008 to 31 March 2009
 
 *[repealed]*
 

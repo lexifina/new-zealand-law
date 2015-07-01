@@ -12,5 +12,5 @@ An amount paid to a person for an income year as a personal service rehabilitati
 
 ## History
 
-- Section CW 35: substituted, on 1 July 2008, by section 329 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 35: substituted, on 1 July 2008, by section 329 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CW 35(a): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

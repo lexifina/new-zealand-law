@@ -52,4 +52,4 @@
 
 ## History
 
-- Section EY 7(1)﻿(b): amended, on 1 July 2010, by section 187(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 7(1)﻿(b): amended, on 1 July 2010, by section 187(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

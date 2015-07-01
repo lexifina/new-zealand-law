@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections CE 1B, CW 16B to CW 16F, and CW 17CB (which relate to expenditure on accommodation and work-related meals) when an employer provides accommodation or incurs expenditure that meets the requirements of those provisions in the period that starts on 1 January 2011 or 1 April 2011, as applicable, and ends on 31 March 2015.
+- **(1)** This section applies for the purposes of sections CE 1B, CW 16B to CW 16F, and CW 17CB (which relate to expenditure on accommodation and work-related meals) when an employer provides accommodation or incurs expenditure that meets the requirements of those provisions in the period that starts on 1 January 2011 or 1 April 2011, as applicable, and ends on 31 March 2015.
 
 ### Transitional period: accommodation
 
-- **(2)** Despite the commencement and application provisions in the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 relating to the accommodation provisions, the employer may choose to apply those provisions to the expenditure incurred in the period, but only if they have not, before 6 December 2012, taken a tax position that the accommodation expenditure is taxable.
+- **(2)** Despite the commencement and application provisions in the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 relating to the accommodation provisions, the employer may choose to apply those provisions to the expenditure incurred in the period, but only if they have not, before 6 December 2012, taken a tax position that the accommodation expenditure is taxable.
 
 ### Transitional period: work-related meals
 
@@ -24,9 +24,9 @@
 
 - **(5)** For the purposes of this section, the commencement and application provisions in sections 2, 15, 24, and 26 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 are treated as—
 
-  - **(a)** commencing on 1 January 2011 for the accommodation provisions, and 1 April 2011 for the work-related meal provisions:
+  - **(a)** commencing on 1 January 2011 for the accommodation provisions, and 1 April 2011 for the work-related meal provisions:
 
-  - **(b)** applying for the person's income year that includes 1 January 2011 or 1 April 2011, as applicable, and for all later income years.
+  - **(b)** applying for the person's income year that includes 1 January 2011 or 1 April 2011, as applicable, and for all later income years.
 
 *Defined in this Act: accommodation, distant workplace, employee, employer, out-of-town secondment, period of continuous work, project of limited duration, tax*
 

@@ -38,7 +38,7 @@
 
 ## History
 
-- Section RC 7(6): substituted, on 1 April 2008, by section 527 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 7(6): substituted, on 1 April 2008, by section 527 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 7(7) heading: repealed, on 6 October 2009, pursuant to section 499(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RC 7(7): repealed, on 6 October 2009, by section 499(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RC 7 list of defined terms *qualifying event*: repealed, on 6 October 2009, by section 499(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

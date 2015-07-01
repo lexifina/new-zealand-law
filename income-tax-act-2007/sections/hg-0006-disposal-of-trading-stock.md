@@ -32,5 +32,5 @@
 
 ## History
 
-- Section HG 6: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section HG 6: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section HG 6(6): amended (with effect on 1 April 2008), on 6 October 2009, by section 272(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

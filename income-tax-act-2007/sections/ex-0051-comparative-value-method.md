@@ -53,11 +53,11 @@
 
 ## History
 
-- Section EX 51(4): amended, on 1 April 2008, by section 393 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 51(5): substituted (with effect on 1 April 2008), on 6 October 2009, by section 176(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 51(4): amended, on 1 April 2008, by section 393 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 51(5): substituted (with effect on 1 April 2008), on 6 October 2009, by section 176(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 51(6)﻿(a): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 96(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section EX 51(7) heading: substituted (with effect on 1 April 2009), on 6 October 2009, by section 176(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 51(7) heading: substituted (with effect on 1 April 2009), on 6 October 2009, by section 176(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 51(7): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 36(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 51(8) heading: substituted (with effect on 1 April 2009), on 6 October 2009, by section 176(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 51(8): substituted (with effect on 1 April 2009), on 6 October 2009, by section 176(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 51(8) heading: substituted (with effect on 1 April 2009), on 6 October 2009, by section 176(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 51(8): substituted (with effect on 1 April 2009), on 6 October 2009, by section 176(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 51 list of defined terms *direct income interest*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 36(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

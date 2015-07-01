@@ -22,4 +22,4 @@
 - Section HM 14(1): amended, on 2 November 2012, by section 92 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 14(2) heading: substituted, on 29 August 2011, by section 61(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 14(2): amended, on 29 August 2011, by section 61(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section HM 14(3): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 46(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 14(3): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 46(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

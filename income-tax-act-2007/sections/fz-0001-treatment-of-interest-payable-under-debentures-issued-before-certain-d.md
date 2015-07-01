@@ -10,7 +10,7 @@
 
 ### Fixed rates of interest
 
-- **(3)** Section FA 2(2) applies to a profit-related debenture issued before 8 pm New Zealand standard time on 23 October 1986.
+- **(3)** Section FA 2(2) applies to a profit-related debenture issued before 8 pm New Zealand standard time on 23 October 1986.
 
 *Defined in this Act: company, debenture, dividend, interest, pay, profit-related debenture*
 

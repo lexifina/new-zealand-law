@@ -1,6 +1,6 @@
 # Section EW 10: Financial arrangements to which financial arrangements rules apply
 
-### Entered into on or after 20 May 1999
+### Entered into on or after 20 May 1999
 
 - **(1)** The financial arrangements rules apply to a financial arrangement that all its parties enter into on or after 20 May 1999.
 
@@ -12,7 +12,7 @@
 
 - **(3)** The financial arrangements rules apply to a financial arrangement that is rolled over or extended, or under which an advance is made, on or after 20 May 1999, under a binding contract entered into before 20 May 1999.
 
-### Binding contract before 20 May 1999
+### Binding contract before 20 May 1999
 
 - **(4)** However, the financial arrangements rules do not apply to a financial arrangement if—
 
@@ -30,7 +30,7 @@
 
   - **(c)** it is transferred under a relationship agreement on or after 20 May 1999.
 
-### Binding contract before 20 May 1999 and transfer under relationship agreement
+### Binding contract before 20 May 1999 and transfer under relationship agreement
 
 - **(6)** However, the financial arrangements rules do not apply to a financial arrangement if—
 

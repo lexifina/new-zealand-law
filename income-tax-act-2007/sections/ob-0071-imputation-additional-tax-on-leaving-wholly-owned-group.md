@@ -71,14 +71,14 @@
 
 ## History
 
-- Section OB 71(1)﻿(b): repealed (with effect on 1 April 2008), on 6 October 2009, by section 398(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OB 71(1B) heading: inserted (with effect on 1 April 2008), on 7 September 2010, by section 100(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section OB 71(1B): inserted (with effect on 1 April 2008), on 7 September 2010, by section 100(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section OB 71(2) heading: substituted (with effect on 1 April 2008), on 7 September 2010, by section 100(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section OB 71(4) heading: substituted (with effect on 1 April 2008), on 7 September 2010, by section 100(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section OB 71(4): substituted (with effect on 1 April 2008), on 7 September 2010, by section 100(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section OB 71(4)﻿(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 398(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 71(1)﻿(b): repealed (with effect on 1 April 2008), on 6 October 2009, by section 398(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 71(1B) heading: inserted (with effect on 1 April 2008), on 7 September 2010, by section 100(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 71(1B): inserted (with effect on 1 April 2008), on 7 September 2010, by section 100(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 71(2) heading: substituted (with effect on 1 April 2008), on 7 September 2010, by section 100(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 71(4) heading: substituted (with effect on 1 April 2008), on 7 September 2010, by section 100(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 71(4): substituted (with effect on 1 April 2008), on 7 September 2010, by section 100(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 71(4)﻿(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 398(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 72(5)﻿(a)﻿(ii): amended (with effect on 1 April 2013), on 17 July 2013, by section 80 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section OB 71(5)﻿(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 398(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OB 71(6): amended (with effect on 1 April 2008), on 7 September 2010, by section 100(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section OB 71(9): amended (with effect on 1 April 2008), on 6 October 2009, by section 398(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 71(5)﻿(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 398(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 71(6): amended (with effect on 1 April 2008), on 7 September 2010, by section 100(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OB 71(9): amended (with effect on 1 April 2008), on 6 October 2009, by section 398(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

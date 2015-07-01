@@ -28,9 +28,9 @@ If an employee has notified their employer that the employee’s tax code is M o
 
 - **(c)** **weekly PAYE table amount** means the amount that results from applying the Commissioner’s weekly PAYE table to the weekly portion of the payment (described in paragraph (b)) using the employee’s tax code, as if the weekly portion is a payment for a weekly pay period.
 
-> Schedule 2 part A clause 2 heading: amended, on 1 April 2013, by section 8(2)﻿(a) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+> Schedule 2 part A clause 2 heading: amended, on 1 April 2013, by section 8(2)﻿(a) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
-> Schedule 2 part A clause 2: amended, on 1 April 2013, by section 8(2)﻿(b) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+> Schedule 2 part A clause 2: amended, on 1 April 2013, by section 8(2)﻿(b) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
 > Schedule 2 part A clause 2 formula: substituted (with effect on 1 April 2008), on 7 December 2009, by section 123(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -76,7 +76,7 @@ If an employee has notified their employer that the employee's tax code is SB un
 
 > Schedule 2 part A clause 9: amended, on 1 October 2010, by section 36(e) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
-> Schedule 2 part A clause 9: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 123(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+> Schedule 2 part A clause 9: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 123(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 ### Part B: Extra pays
 

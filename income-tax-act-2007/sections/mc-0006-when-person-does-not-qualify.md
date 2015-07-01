@@ -17,15 +17,15 @@ Despite sections MC 3 to MC 5, a person does not qualify for—
 ## History
 
 - Section MC 6(a): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
-- Section MC 6(a): amended, on 1 April 2008, by section 460(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MC 6(b): amended, on 1 April 2008, by section 460(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MC 6(b)﻿(ii): repealed (with effect on 1 April 2008), on 6 October 2009, by section 355(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MC 6(a): amended, on 1 April 2008, by section 460(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6(b): amended, on 1 April 2008, by section 460(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6(b)﻿(ii): repealed (with effect on 1 April 2008), on 6 October 2009, by section 355(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MC 6(b)﻿(iii): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).
-- Section MC 6 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 460(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MC 6 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 460(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MC 6 list of defined terms *family tax credit*: repealed, on 1 April 2008, by section 460(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MC 6 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 460(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MC 6 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 460(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MC 6 list of defined terms *parental tax credit*: inserted, on 1 April 2008, by section 460(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 460(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 460(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6 list of defined terms *family tax credit*: repealed, on 1 April 2008, by section 460(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 460(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 460(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6 list of defined terms *parental tax credit*: inserted, on 1 April 2008, by section 460(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 6 list of defined terms *veteran's pension*: repealed, on 27 February 2014, by section 113 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section MC 6 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by section 355(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MC 6 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by section 355(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

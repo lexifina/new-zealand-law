@@ -1,6 +1,6 @@
 # Section YZ 1: Source rule for interest
 
-### Application from 29 July 1983
+### Application from 29 July 1983
 
 - **(1)** Section YD 4(11)﻿(a) and (b) (Classes of income treated as having New Zealand source) applies to—
 

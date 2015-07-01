@@ -32,7 +32,7 @@
 
 ## History
 
-- Section HG 9: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section HG 9: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section HG 9 heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 275(1)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 9(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 275(1)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HG 9(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 275(1)﻿(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

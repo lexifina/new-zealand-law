@@ -13,18 +13,18 @@
 
 ## History
 
-- Section LB 4 heading: substituted, on 1 April 2008, by section 437(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LB 4: amended, on 1 April 2008, by section 437(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LB 4: amended, on 1 April 2008, by section 437(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LB 4: amended, on 1 April 2008, by section 437(2)﻿(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LB 4: amended, on 1 April 2008, by section 437(2)﻿(d) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LB 4 heading: substituted, on 1 April 2008, by section 437(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LB 4: amended, on 1 April 2008, by section 437(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LB 4: amended, on 1 April 2008, by section 437(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LB 4: amended, on 1 April 2008, by section 437(2)﻿(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LB 4: amended, on 1 April 2008, by section 437(2)﻿(d) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LB 4(1) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 314(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LB 4(2) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 314(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LB 4(2): added (with effect on 1 April 2008), on 6 October 2009, by section 314(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LB 4 list of defined terms *amount of tax*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 314(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LB 4 list of defined terms *corresponding income year*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 314(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LB 4 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 437(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LB 4 list of defined terms *family tax credit*: repealed, on 1 April 2008, by section 437(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LB 4 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 437(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LB 4 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 437(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LB 4 list of defined terms *family tax credit*: repealed, on 1 April 2008, by section 437(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LB 4 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 437(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LB 4 list of defined terms *pay*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 314(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LB 4 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by section 314(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

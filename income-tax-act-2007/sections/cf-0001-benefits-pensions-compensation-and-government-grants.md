@@ -90,4 +90,4 @@
 - Section CF 1(2) *accident compensation payment* paragraph (h): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CF 1(2) *accident compensation payment* paragraph (i): repealed, on 31 March 2015, by section 11(3) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CF 1 list of defined terms *living alone payment*: repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by section 16(1) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
-- Section CF 1 list of defined terms *personal service rehabilitation payment*: inserted, on 1 July 2008, by section 320(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CF 1 list of defined terms *personal service rehabilitation payment*: inserted, on 1 July 2008, by section 320(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

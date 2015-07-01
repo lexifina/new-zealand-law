@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a public unit trust or a group investment fund that derives category A income—
 
-  - **(a)** is in existence between 17 October 2002 and 30 September 2003 (both dates inclusive); and
+  - **(a)** is in existence between 17 October 2002 and 30 September 2003 (both dates inclusive); and
 
   - **(b)** has redeemed a unit in the trust or fund; and
 
@@ -65,5 +65,5 @@
 ## History
 
 - Section OZ 5(1)﻿(d): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 121(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OZ 5(6)﻿(a): substituted (with effect on 30 June 2009), on 6 October 2009, by section 485(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OZ 5(6)﻿(a): substituted (with effect on 30 June 2009), on 6 October 2009, by section 485(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OZ 5 compare note: amended (with effect on 1 April 2008), on 29 August 2011, by section 121(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

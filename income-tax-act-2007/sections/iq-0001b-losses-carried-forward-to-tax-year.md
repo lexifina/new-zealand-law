@@ -7,4 +7,4 @@ Section IA 5 (Restrictions on companies' loss balances carried forward) applies
 
 ## History
 
-- Section IQ 1B: inserted (with effect on 1 April 2008), on 7 December 2009, by section 61(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IQ 1B: inserted (with effect on 1 April 2008), on 7 December 2009, by section 61(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

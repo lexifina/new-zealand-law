@@ -42,7 +42,7 @@
 - Section OA 18(1)﻿(d): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 90(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 18(1)﻿(e): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 90(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 18(3): substituted (with effect on 1 April 2008), on 7 December 2009, by section 85(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section OA 18(4) heading: added, on 1 April 2008, by section 492 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OA 18(4): added, on 1 April 2008, by section 492 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OA 18(4) heading: added, on 1 April 2008, by section 492 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OA 18(4): added, on 1 April 2008, by section 492 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OA 18 list of defined terms *CTR credit*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 90(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 18 list of defined terms *pay*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

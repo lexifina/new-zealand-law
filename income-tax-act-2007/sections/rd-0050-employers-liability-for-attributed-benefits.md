@@ -30,9 +30,9 @@
 
 ## History
 
-- Section RD 50(3)﻿(a): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RD 50(3)﻿(a): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RD 50(4): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 64(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 50(4): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 64(1)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 50(4): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 64(1)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 50(5): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 64(2)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 50(5): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 64(1)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 50(5): amended, on 1 April 2009, by section 29(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 50(5): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 64(1)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 50(5): amended, on 1 April 2009, by section 29(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).

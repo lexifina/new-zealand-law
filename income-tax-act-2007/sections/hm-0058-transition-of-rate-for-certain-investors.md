@@ -8,9 +8,9 @@
 
 - **(2)** On and after 1 October 2010, the person's notified investor rate is—
 
-  - **(a)** 10.5%, if it was 12.5% on 30 September 2010:
+  - **(a)** 10.5%, if it was 12.5% on 30 September 2010:
 
-  - **(b)** 17.5%, if it was 19.5% or 21% on 30 September 2010:
+  - **(b)** 17.5%, if it was 19.5% or 21% on 30 September 2010:
 
   - **(c)** 28%, if it was 30% on 30 September 2010.
 

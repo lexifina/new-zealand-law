@@ -6,18 +6,18 @@
 
 | *Month of balance date* | *A* | *B* | *C* | *D* | *E* | *F* | *G* | *H* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| October | 28 Jan | 28 Mar | 28 May | 28 Jul | 28 Sep | 28 Nov | Sep | Nov |
-| November | 28 Feb | 7 May | 28 Jun | 28 Aug | 28 Oct | 15 Jan | Oct | Dec |
-| December | 28 Mar | 28 May | 28 Jul | 28 Sep | 28 Nov | 28 Jan | Nov | Jan |
-| January | 7 May | 28 Jun | 28 Aug | 28 Oct | 15 Jan | 28 Feb | Dec | Feb |
-| February | 28 May | 28 Jul | 28 Sep | 28 Nov | 28 Jan | 28 Mar | Jan | Mar |
-| March | 28 Jun | 28 Aug | 28 Oct | 15 Jan | 28 Feb | 7 May | Feb | Apr |
-| April | 28 Jul | 28 Sep | 28 Nov | 28 Jan | 28 Mar | 28 May | Feb | Apr |
-| May | 28 Aug | 28 Oct | 15 Jan | 28 Feb | 7 May | 28 Jun | Feb | Apr |
-| June | 28 Sep | 28 Nov | 28 Jan | 28 Mar | 28 May | 28 Jul | Feb | Apr |
-| July | 28 Oct | 15 Jan | 28 Feb | 7 May | 28 Jun | 28 Aug | Feb | Apr |
-| August | 28 Nov | 28 Jan | 28 Mar | 28 May | 28 Jul | 28 Sep | Feb | Apr |
-| September | 15 Jan | 28 Feb | 7 May | 28 Jun | 28 Aug | 28 Oct | Feb | Apr |
+| October | 28 Jan | 28 Mar | 28 May | 28 Jul | 28 Sep | 28 Nov | Sep | Nov |
+| November | 28 Feb | 7 May | 28 Jun | 28 Aug | 28 Oct | 15 Jan | Oct | Dec |
+| December | 28 Mar | 28 May | 28 Jul | 28 Sep | 28 Nov | 28 Jan | Nov | Jan |
+| January | 7 May | 28 Jun | 28 Aug | 28 Oct | 15 Jan | 28 Feb | Dec | Feb |
+| February | 28 May | 28 Jul | 28 Sep | 28 Nov | 28 Jan | 28 Mar | Jan | Mar |
+| March | 28 Jun | 28 Aug | 28 Oct | 15 Jan | 28 Feb | 7 May | Feb | Apr |
+| April | 28 Jul | 28 Sep | 28 Nov | 28 Jan | 28 Mar | 28 May | Feb | Apr |
+| May | 28 Aug | 28 Oct | 15 Jan | 28 Feb | 7 May | 28 Jun | Feb | Apr |
+| June | 28 Sep | 28 Nov | 28 Jan | 28 Mar | 28 May | 28 Jul | Feb | Apr |
+| July | 28 Oct | 15 Jan | 28 Feb | 7 May | 28 Jun | 28 Aug | Feb | Apr |
+| August | 28 Nov | 28 Jan | 28 Mar | 28 May | 28 Jul | 28 Sep | Feb | Apr |
+| September | 15 Jan | 28 Feb | 7 May | 28 Jun | 28 Aug | 28 Oct | Feb | Apr |
 
 For the purposes of this schedule, **balance date**, in relation to provisional tax or terminal tax payable by a person for a tax year to which an income year corresponds, means—
 

@@ -63,9 +63,9 @@
 - Section OA 6(4) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 83(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6(4): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 83(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6(5): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by section 83(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OA 6(7) heading: repealed, on 1 July 2010, pursuant to section 374(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OA 6(7): repealed, on 1 July 2010, by section 374(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 6(7) heading: repealed, on 1 July 2010, pursuant to section 374(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 6(7): repealed, on 1 July 2010, by section 374(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 6 list of defined terms *BETA company*: repealed, on 1 July 2012, by section 83(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6 list of defined terms *consolidated BETA group*: repealed, on 1 July 2012, by section 83(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6 list of defined terms *CTR debit*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 83(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OA 6 list of defined terms *policyholder debit*: repealed, on 1 July 2010, by section 374(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 6 list of defined terms *policyholder debit*: repealed, on 1 July 2010, by section 374(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

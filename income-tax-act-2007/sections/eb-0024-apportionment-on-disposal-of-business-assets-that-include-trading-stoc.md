@@ -35,4 +35,4 @@
 
 ## History
 
-- Section EB 24(1): amended (with effect on 1 April 2008), on 7 September 2010, by section 27(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EB 24(1): amended (with effect on 1 April 2008), on 7 September 2010, by section 27(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

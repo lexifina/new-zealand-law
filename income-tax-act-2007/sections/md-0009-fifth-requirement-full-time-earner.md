@@ -49,7 +49,7 @@
 
   - **(a)** they receive a child tax credit for an entitlement period ending on 31 March 2006; and
 
-  - **(b)** on or after 1 January 2006, they or their spouse, civil union partner, or de facto partner suffers an incapacity due to personal injury by accident within the meaning of section 26 of the Accident Compensation Act 2001; and
+  - **(b)** on or after 1 January 2006, they or their spouse, civil union partner, or de facto partner suffers an incapacity due to personal injury by accident within the meaning of section 26 of the Accident Compensation Act 2001; and
 
   - **(c)** weekly compensation within the meaning of section 6 of the Accident Compensation Act 2001, is or will be paid for the incapacity; and
 
@@ -77,6 +77,6 @@
 - Section MD 9(4)﻿(c): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MD 9 list of defined terms *close company*: inserted (with effect on 1 April 2011), on 2 November 2012, by section 126(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 9 list of defined terms *income year*: inserted (with effect on 1 April 2011), on 2 November 2012, by section 126(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section MD 9 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 474(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 9 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 474(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 9 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 474(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 9 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 474(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 9 list of defined terms *major shareholder*: inserted (with effect on 1 April 2011), on 2 November 2012, by section 126(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

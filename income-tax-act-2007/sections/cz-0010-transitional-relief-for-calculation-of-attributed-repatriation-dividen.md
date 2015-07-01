@@ -18,11 +18,11 @@
 
 - **(2)** The loan to the New Zealand resident associated person is treated as if it were in existence at the start of the accounting period of the CFC in which it is in fact made.
 
-### Property acquired under contract binding before 2 July 1992
+### Property acquired under contract binding before 2 July 1992
 
 - **(3)** Subsection (4) applies for the purposes of calculating attributed repatriation from a CFC if the CFC—
 
-  - **(a)** acquires any property (including an amount accruing on a financial arrangement) under a binding contract entered into before 8.00 pm New Zealand standard time on 2 July 1992; and
+  - **(a)** acquires any property (including an amount accruing on a financial arrangement) under a binding contract entered into before 8.00 pm New Zealand standard time on 2 July 1992; and
 
   - **(b)** the acquisition is not as a result of any voluntary action taken by the CFC after that time.
 

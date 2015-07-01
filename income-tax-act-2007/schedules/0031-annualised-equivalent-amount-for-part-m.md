@@ -67,10 +67,10 @@
 
 > Schedule 31: amended (with effect on 1 April 2012), on 7 May 2012, by section 138 of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-> Schedule 31: amended, on 1 October 2008, by section 52(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+> Schedule 31: amended, on 1 October 2008, by section 52(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
-> Schedule 31: amended, on 1 October 2008, by section 52(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+> Schedule 31: amended, on 1 October 2008, by section 52(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
-> Schedule 31: amended, on 1 October 2008, by section 52(c) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+> Schedule 31: amended, on 1 October 2008, by section 52(c) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
-> Schedule 31: amended, on 1 October 2008, by section 52(d) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+> Schedule 31: amended, on 1 October 2008, by section 52(d) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

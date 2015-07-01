@@ -22,7 +22,7 @@
 
 ## History
 
-- Section OZ 10: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OZ 10: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OZ 10(1)﻿(a): amended, on 1 October 2010, by section 17(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 10(1)﻿(b)﻿(i): amended, on 1 October 2010, by section 17(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 10(1)﻿(b)﻿(i): amended, on 1 October 2010, by section 17(2)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -31,5 +31,5 @@
 - Section OZ 10(1)﻿(b)﻿(iii): amended, on 1 October 2010, by section 17(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 10(1)﻿(b)﻿(iii): amended, on 1 October 2010, by section 17(2)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 10(2): amended, on 1 October 2010, by section 17(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 10(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 486(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OZ 10(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 486(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OZ 10 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by section 119 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

@@ -22,5 +22,5 @@
 
 ## History
 
-- Section OP 44: substituted, on 1 July 2010, by section 458(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 44: substituted, on 1 July 2010, by section 458(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 44(1): replaced (with effect on 1 July 2010), on 27 February 2014, by section 122(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

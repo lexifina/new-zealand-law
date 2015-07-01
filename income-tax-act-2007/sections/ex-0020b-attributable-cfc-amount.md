@@ -310,7 +310,7 @@
 
 ## History
 
-- Section EX 20B: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20B: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20B(1) formula: replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(2): amended (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 86(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 20B(3)﻿(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -341,7 +341,7 @@
 - Section EX 20B(11)﻿(a): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(11)﻿(b): substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B(11)﻿(b): amended, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
-- Section EX 20B(11)﻿(b)﻿(i): amended (with effect on 30 June 2009), on 7 September 2010 (applying for the income years beginning on or after 1 July 2009), by section 43(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EX 20B(11)﻿(b)﻿(i): amended (with effect on 30 June 2009), on 7 September 2010 (applying for the income years beginning on or after 1 July 2009), by section 43(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EX 20B(11)﻿(c): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(11)﻿(d): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 19(8) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

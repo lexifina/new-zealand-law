@@ -41,5 +41,5 @@
 - Section RE 14 heading: replaced (with effect on 1 October 2012), on 2 November 2012, by section 147(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 14(1): replaced (with effect on 1 October 2012), on 2 November 2012, by section 147(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 14(2) formula: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 141(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section RE 14(3)﻿(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 14(3)﻿(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 14 list of defined terms *profit distribution plan*: inserted (with effect on 1 October 2012), on 2 November 2012, by section 147(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

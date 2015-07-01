@@ -14,7 +14,7 @@
 
 ### Relationship with section DZ 3
 
-- **(3)** This section is overridden by section DZ 3 (Petroleum mining: development expenditure from 1 October 1990 to 15 December 1991).
+- **(3)** This section is overridden by section DZ 3 (Petroleum mining: development expenditure from 1 October 1990 to 15 December 1991).
 
 ### Link with subpart DA
 

@@ -4,16 +4,16 @@
 
 ### *Public Acts*
 
-### Animal Products Act 1999 (1999 No 93)
+### Animal Products Act 1999 (1999 No 93)
 
 Sections 22(1)﻿(c) and 54(3)﻿(a): section OE 1 or section OE 2 of the Income Tax Act 2004 is replaced by section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007 in each place where it appears.
 
-### Carter Observatory Act 1938 (1938 No 9)
+### Carter Observatory Act 1938 (1938 No 9)
 
 Section 22(2):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Charities Act 2005 (2005 No 39)
+### Charities Act 2005 (2005 No 39)
 
 Section 13(2)﻿(a)﻿(i): section CW 34 of the Income Tax Act 2004 is replaced by section CW 41 of the Income Tax Act 2007.
 
@@ -31,7 +31,7 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 Section 73(2): section KC 5 of the Income Tax Act 2004 is replaced by subpart LD of the Income Tax Act 2007.
 
-### Child Support Act 1991 (1991 No 142)
+### Child Support Act 1991 (1991 No 142)
 
 Section 2, definitions of **employee** and **employer**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007 in each place where it appears.
 
@@ -75,32 +75,32 @@ Section 166(3): section OB 1 of the Income Tax Act 2004 is replaced by section Y
 Section 216(5):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Companies Act 1993 (1993 No 105)
+### Companies Act 1993 (1993 No 105)
 
 Schedule 7, clause 1(5), paragraphs (b) to (d):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
 
-### Companies (Bondholders Incorporation) Act 1934–35 (1934–35 No 39)
+### Companies (Bondholders Incorporation) Act 1934–35 (1934–35 No 39)
 
 Section 37:
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Consumer Guarantees Act 1993 (1993 No 91)
+### Consumer Guarantees Act 1993 (1993 No 91)
 
 Section 5(1)﻿(c)﻿(i):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Co-operative Companies Act 1996 (1996 No 24)
+### Co-operative Companies Act 1996 (1996 No 24)
 
 Section 24(1):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Corporations (Investigation and Management) Act 1989 (1989 No 11)
+### Corporations (Investigation and Management) Act 1989 (1989 No 11)
 
 Sections 71(7) and 71A(2):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
 
-### Dairy Industry Restructuring Act 2001 (2001 No 51)
+### Dairy Industry Restructuring Act 2001 (2001 No 51)
 
 Sections 151(1):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
@@ -134,16 +134,16 @@ Section 156(3)﻿(c): section CW 43 is replaced by section CW 51.
 Section 157(1) and (2):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
 
-### Disabled Persons Employment Promotion Repeal Act 2007 (2007 No 11)
+### Disabled Persons Employment Promotion Repeal Act 2007 (2007 No 11)
 
 Section 9: and section CW 33(1)﻿(d) of the Income Tax Act 2007 is inserted after Income Tax Act 2004.
 
-### Earthquake Commission Act 1993 (1993 No 84)
+### Earthquake Commission Act 1993 (1993 No 84)
 
 Section 10(1):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Education Act 1989 (1989 No 80)
+### Education Act 1989 (1989 No 80)
 
 Sections 205(2)﻿(a), 218(2)﻿(a), 219(2)﻿(a), 244(2)﻿(a), 294(2)﻿(a), 298(2)﻿(a), and 300(2)﻿(a): section IF 1(1)﻿(a) of the Income Tax Act 2004 is replaced by section IA 5(2) of the Income Tax Act 2007 in each place where it appears.
 
@@ -153,7 +153,7 @@ Sections 205(2)﻿(c), 218(2)﻿(c), 219(2)﻿(c), 244(2)﻿(c), 294(2)﻿(c), 2
 
 Section 307A(1), definition of **tax file number**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
-### Electricity Industry Reform Act 1998 (1998 No 88)
+### Electricity Industry Reform Act 1998 (1998 No 88)
 
 Section 60(d):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
@@ -165,7 +165,7 @@ Section 66(1) and (2): sections CB 3 and CB 4 of the Income Tax Act 2004 is repl
 
 Section 67(1): section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
-### Energy Companies Act 1992 (1992 No 56)
+### Energy Companies Act 1992 (1992 No 56)
 
 Section 54(2), words before paragraph (a): sections IE 1, IF 1, IG 2(1) and IG 2(2)﻿(e) of the Income Tax Act 2004 is replaced by section IA 5 of the Income Tax Act 2007.
 
@@ -183,7 +183,7 @@ Section 62(3): section OB 1 of the Income Tax Act 2004 is replaced by section YA
 Section 62(5):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Energy Resources Levy Act 1976 (1976 No 71)
+### Energy Resources Levy Act 1976 (1976 No 71)
 
 Section 17(3):
 Income Tax Act 2004 or the Tax Administration Act 1994, the provisions of section MH 1 of the Income Tax Act 2004 is replaced by Income Tax Act 2007 or the Tax Administration Act 1994, the provisions of section RA 7 of the Income Tax Act 2007.
@@ -191,7 +191,7 @@ Income Tax Act 2004 or the Tax Administration Act 1994, the provisions of sectio
 Section 27:
 Income Tax Act 2004, section HK 11 is replaced by Income Tax Act 2007, section HD 15.
 
-### Estate and Gift Duties Act 1968 (1968 No 35)
+### Estate and Gift Duties Act 1968 (1968 No 35)
 
 Section 74A:
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
@@ -217,12 +217,12 @@ Section 75B(1)﻿(a): section OB 1 of the Income Tax Act 2004 is replaced by sec
 Section 75B(1)﻿(c):
 Income Tax Act 2004 is replaced by that Act.
 
-### Fencing of Swimming Pools Act 1987 (1987 No 178)
+### Fencing of Swimming Pools Act 1987 (1987 No 178)
 
 Section 2, definition of **owner**, paragraph (a):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Finance Act 1987 (1987 No 200)
+### Finance Act 1987 (1987 No 200)
 
 Section 6(2):
 Neither of subsection (1) nor subsection (6) of section IF 1 of the Income Tax Act 2004 applies is replaced by Sections IA 5 and IZ 5 of the Income Tax Act 2007 do not apply.
@@ -233,11 +233,11 @@ Income Tax Act 2004, no deduction shall be made under section IG 2(2) is replace
 Section 6(4):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Finance Act 1988 (1988 No 107)
+### Finance Act 1988 (1988 No 107)
 
 Section 7: fringe benefit tax (within the meaning of the Income Tax Act 2004) is replaced by FBT (within the meaning of the Income Tax Act 2007).
 
-### Finance Act (No 2) 1988 (1988 No 128)
+### Finance Act (No 2) 1988 (1988 No 128)
 
 Section 23: replace by the following:
 
@@ -245,7 +245,7 @@ Section 23: replace by the following:
 
 The Income Tax Act 2007 is amended by omitting from schedule 36 the item Crown Forestry Management Limited.
 
-### Finance Act 1991 (1991 No 93)
+### Finance Act 1991 (1991 No 93)
 
 Section 26: replace by the following:
 
@@ -253,13 +253,13 @@ Section 26: replace by the following:
 
 The Income Tax Act 2007 is amended by omitting from schedule 36 the item Timberlands West Coast Limited.
 
-### Fisheries Act 1996 (1996 No 88)
+### Fisheries Act 1996 (1996 No 88)
 
 Section 59(10)﻿(c): section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
 Section 59(10)﻿(d): section OD 7 of the Income Tax Act 2004, except that paragraph (e) of the definition of **market value circumstance** in section OB 1 is replaced by subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions), except that paragraph (e) of the definition of **market value circumstance** in section YA 1.
 
-### Goods and Services Tax Act 1985 (1985 No 141)
+### Goods and Services Tax Act 1985 (1985 No 141)
 
 Section 2, definition of **hire purchase agreement**: section OB 1 of the Income Tax Act 2004; but includes an agreement that would be a hire purchase agreement but for the exclusion in paragraph (g) is replaced by section YA 1 of the Income Tax Act 2007; but includes an agreement that would be a hire purchase agreement but for the exclusion in paragraph (f).
 
@@ -313,11 +313,11 @@ Section HK 11 of the Income Tax Act 2004 is replaced by Section HD 15 of the Inc
 Section 61A:
 Section OB1 of the Income Tax Act 2004 is replaced by Section YA 1 of the Income Tax Act 2007.
 
-### Government Superannuation Fund Act 1956 (1956 No 47)
+### Government Superannuation Fund Act 1956 (1956 No 47)
 
 Section 15D(2): section HJ 1 of the Income Tax Act 2004 is replaced by section HR 4 of the Income Tax Act 2007.
 
-### Government Superannuation Fund Amendment Act 1990 (1990 No 30)
+### Government Superannuation Fund Amendment Act 1990 (1990 No 30)
 
 Section 10(1)﻿(b) and (3):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
@@ -328,11 +328,11 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007.
 Section 33(1)﻿(b) and (3):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
 
-### Health and Safety in Employment Act 1992 (1992 No 96)
+### Health and Safety in Employment Act 1992 (1992 No 96)
 
 Section 59(2)﻿(c): section OB 2(2) of the Income Tax Act 2004 is replaced by section RD 3(2) to (4) of the Income Tax Act 2007.
 
-### Health Sector (Transfers) Act 1993 (1993 No 23)
+### Health Sector (Transfers) Act 1993 (1993 No 23)
 
 Section 8(4): sections CB 5 to CB 21 or EE 37 to EE 44 of the Income Tax Act 2004 is replaced by sections CB 6 to CB 23 or EE 44 to EE 52 of the Income Tax Act 2007.
 
@@ -341,7 +341,7 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 Section 8(6): sections EE 34 to EE 36 of the Income Tax Act 2004 is replaced by sections EE 41 to EE 43 of the Income Tax Act 2007.
 
-### Home Ownership Savings Act 1974 (1974 No 51)
+### Home Ownership Savings Act 1974 (1974 No 51)
 
 Section 14A(1):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
@@ -352,7 +352,7 @@ Section 14L(b): subpart ID of the Income Tax Act 2004 is replaced by sections RZ
 
 Section 14M(1), words before paragraph (a): subpart ID of the Income Tax Act 2004 is replaced by sections RZ 7 to RZ 10 of the Income Tax Act 2007.
 
-### Hop Industry Restructuring Act 2003 (2003 No 16)
+### Hop Industry Restructuring Act 2003 (2003 No 16)
 
 Section 11:
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
@@ -363,11 +363,11 @@ OD 5(5) is replaced by YC 10.
 Section 11(3):
 OB 1 is replaced by YA 1.
 
-### Housing Corporation Act 1974 (1974 No 19)
+### Housing Corporation Act 1974 (1974 No 19)
 
 Section 56(2)﻿(a): subparagraphs (v) and (vi) of section FE 6(5)﻿(a) and subparagraphs (iv) and (v) of section FE 7(1)﻿(a) of the Income Tax Act 2004 is replaced by section FO 12(1)﻿(b) and (d) of the Income Tax Act 2007.
 
-### Housing Restructuring and Tenancy Matters Act 1992 (1992 No 76)
+### Housing Restructuring and Tenancy Matters Act 1992 (1992 No 76)
 
 Section 42(1), definition of **standard tax**: section NC 8 of the Income Tax Act 2004 is replaced by section 24B of the Tax Administration Act 1994.
 
@@ -375,7 +375,7 @@ Section 46(2)﻿(c) and (3)﻿(b): subpart KD of the Income Tax Act 2004 is repl
 
 Schedule 2, clauses 5, 9(c), and 10(a)﻿(ii): subpart KD of the Income Tax Act 2004 is replaced by subparts MA to MF and MZ of the Income Tax Act 2007 in each place where it appears.
 
-### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
+### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
 
 Section 6, definition of **close company**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
@@ -487,23 +487,23 @@ Schedule 4, clause 22: is replaced by the following:
 
 - **(22)** For the purposes of this schedule, **combined tax and earner-related payment, Commissioner, employee, employer, income tax, PAYE intermediary, PAYE income payment, salary or wages**, and **shareholder-employee** have the same meanings as in the Income Tax Act 2007.
 
-### Insolvency Act 2006 (2006 No 55)
+### Insolvency Act 2006 (2006 No 55)
 
 Section 182(1): section OD 1 of the Income Tax Act 2004 is replaced by section YC 1 of the Income Tax Act 2007.
 
 Section 274(5)﻿(b) to (d):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
 
-### Insurance Companies Deposits Act 1953 (1953 No 50)
+### Insurance Companies Deposits Act 1953 (1953 No 50)
 
 Section 22A, definition of **New Zealand person**: section OE 1 of the Income Tax Act 2004 is replaced by section YD 1 of the Income Tax Act 2007.
 
-### Investment Advisers (Disclosure) Act 1996 (1996 No 104)
+### Investment Advisers (Disclosure) Act 1996 (1996 No 104)
 
 Section 2(3)﻿(a):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Kiwifruit Industry Restructuring Act 1999 (1999 No 95)
+### Kiwifruit Industry Restructuring Act 1999 (1999 No 95)
 
 Section 23(1), (2), (3), (4), and (6):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
@@ -517,7 +517,7 @@ OB 1 is replaced by YA 1.
 Section 23(4):
 HF 1(9) is replaced by HE 3.
 
-### KiwiSaver Act 2006 (2006 No 40)
+### KiwiSaver Act 2006 (2006 No 40)
 
 Section 4, definition of **employer monthly schedule**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
@@ -625,11 +625,11 @@ Section 215(4)﻿(b): specified superannuation contribution withholding tax is r
 Section 227(a):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Legal Services Act 2000 (2000 No 42)
+### Legal Services Act 2000 (2000 No 42)
 
 Schedule 1, clause 2(1)﻿(e): subparts MA to MF and MZ of the Income Tax Act 2007 or is inserted before subpart KD of the Income Tax Act 2004.
 
-### Local Government Act 1974 (1974 No 66
+### Local Government Act 1974 (1974 No 66)
 
 Section 707ZZZS(2)﻿(b): section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
@@ -638,12 +638,12 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it ap
 
 Section 707ZZZT(b): sections IG 1 and IG 2 is replaced by section IA 6.
 
-### Local Government Amendment Act 1989 (1989 No 1)
+### Local Government Amendment Act 1989 (1989 No 1)
 
 Section 29A:
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Local Government Act 2002 (2002 No 84)
+### Local Government Act 2002 (2002 No 84)
 
 Schedule 3, clause 69(6):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
@@ -654,15 +654,15 @@ Schedule 9, clause 6(1) and (2): sections CB 5 to CB 21 of the Income Tax Act 20
 
 Schedule 9, clause 6(3): sections EE 34(1) to (3) and EZ 11 of the Income Tax Act 2004 is replaced by sections EE 41(1) to (3) and EZ 12 of the Income Tax Act 2007.
 
-### Local Government (Auckland) Amendment Act 2004 (2004 No 57)
+### Local Government (Auckland) Amendment Act 2004 (2004 No 57)
 
 Section 30(5): section YA 1 of the Income Tax Act 2007 and in is inserted before section OB 1 of the Income Tax Act 1994.
 
-### Maori Reserved Land Amendment Act 1997 (1997 No 101)
+### Maori Reserved Land Amendment Act 1997 (1997 No 101)
 
 Section 22(2): section CW 28(1)﻿(g) of the Income Tax Act 2004 is replaced by section CW 34(1)﻿(g) of the Income Tax Act 2007.
 
-### Maori Trust Boards Act 1955 (1955 No 37)
+### Maori Trust Boards Act 1955 (1955 No 37)
 
 Section 24B(2):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
@@ -670,11 +670,11 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007.
 Section 41A(1):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Misuse of Drugs Amendment Act 2005 (2005 No 81)
+### Misuse of Drugs Amendment Act 2005 (2005 No 81)
 
 Section 31, definition of **manufacturer**: section OD 7 of the Income Tax Act 2004 is replaced by subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions).
 
-### Motor Vehicle Sales Act 2003 (2003 No 12)
+### Motor Vehicle Sales Act 2003 (2003 No 12)
 
 Section 6(1), in the definition of **hire purchase agreement**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
@@ -688,7 +688,7 @@ Section 35(2)﻿(b): section IG 1 of the Income Tax Act 2004 is replaced by sect
 
 Section 35(2)﻿(c): dividend withholding payment account, or branch equivalent tax account under section ME 5 or section MF 4 or section MG 5 of the Income Tax Act 2004 is replaced by FDP account, or branch equivalent tax account under section OA 6(2), (3), or (5), as described in table O2, table O4, or table O8 of the Income Tax Act 2007.
 
-### National Provident Fund Restructuring Amendment Act 1997 (1997 No 83)
+### National Provident Fund Restructuring Amendment Act 1997 (1997 No 83)
 
 Schedule 2, clause 8(a): section IF 1(1)﻿(a) of the Income Tax Act 2004 is replaced by section IA 5(2) of the Income Tax Act 2007.
 
@@ -699,7 +699,7 @@ Schedule 2, clause 8(c): dividend withholding payment account, or branch equival
 Schedule 2, clause 9(a):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84)
+### New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84)
 
 Section 5(1), definition of **net cost**: any tax deduction made or required to be made under the PAYE rules in the Income Tax Act 2004 is replaced by any amount of tax deducted or withheld, or required to be deducted or withheld under the PAYE rules in the Income Tax Act 2007.
 
@@ -714,16 +714,16 @@ Section 76(4): section ME 1 of the Income Tax Act 2004 is replaced by section OB
 
 Schedule 1: section NC 8 of the Income Tax Act 2004 is replaced by section 24B of the Tax Administration Act 1994.
 
-### New Zealand Tourism Board Act 1991 (1991 No 110)
+### New Zealand Tourism Board Act 1991 (1991 No 110)
 
 Schedule 1, clause 21:
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Parental Leave and Employment Protection Act 1987 (1987 No 129)
+### Parental Leave and Employment Protection Act 1987 (1987 No 129)
 
 Section 71C, definition of **net income**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
-### Perpetuities Act 1964 (1964 No 47)
+### Perpetuities Act 1964 (1964 No 47)
 
 Section 19(1): section DC 6 of the Income Tax Act 2004 is replaced by section DC 7 of that Act.
 
@@ -732,34 +732,34 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it ap
 
 Section 19(1A): section OB 1 is replaced by section YA 1.
 
-### Petroleum Sector Reform Act 1988 (1988 No 95)
+### Petroleum Sector Reform Act 1988 (1988 No 95)
 
 Section 3, heading and provisions:
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
 
-### Port Companies Act 1988 (1988 No 91)
+### Port Companies Act 1988 (1988 No 91)
 
 Section 38(4)﻿(a): section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
-### Privacy Act 1993 (1993 No 28)
+### Privacy Act 1993 (1993 No 28)
 
 Section 6, principle 12(2): section OD 7 of the Income Tax Act 2004 is replaced by subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions).
 
 Section 103(1B): subpart KD of the Income Tax Act 2004 is replaced by subparts MA to MF and MZ of the Income Tax Act 2007.
 
-### Public Audit Act 2001 (2001 No 10)
+### Public Audit Act 2001 (2001 No 10)
 
 Section 43: sections CW 31 and CW 32 of the Income Tax Act 2004 is replaced by sections CW 38 and CW 39 of the Income Tax Act 2007.
 
-### Public Service Investment Society Management Act (No 2) 1979 (1979 No 9)
+### Public Service Investment Society Management Act (No 2) 1979 (1979 No 9)
 
 Section 2(2): section OD 1 of the Income Tax Act 2004 is replaced by section YC 1 of the Income Tax Act 2007.
 
-### Radiocommunications Act 1989 (1989 No 148)
+### Radiocommunications Act 1989 (1989 No 148)
 
 Sections 153(2) and 161(2): section OD 7 of the Income Tax Act 2004 is replaced by subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions) in each place where it appears.
 
-### Rates Rebate Act 1973 (1973 No 5)
+### Rates Rebate Act 1973 (1973 No 5)
 
 Section 2(1), definition of *income*, paragraphs (c) and (d)﻿(vi):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
@@ -767,7 +767,7 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it ap
 Section 2(2):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Securities Act 1978 (1978 No 103)
+### Securities Act 1978 (1978 No 103)
 
 Section 2, definition of **associated persons** or **persons associated with each other**:
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
@@ -779,15 +779,15 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 Section 5(1)﻿(h): section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
-### Sentencing Act 2002 (2002 No 9)
+### Sentencing Act 2002 (2002 No 9)
 
 Section 127(1), definition of **hire purchase agreement**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
-### Smoke-free Environments Act 1990 (1990 No 108)
+### Smoke-free Environments Act 1990 (1990 No 108)
 
 Section 2(1), definition of **manufacturer**: section OD 7 of the Income Tax Act 2004 is replaced by subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions).
 
-### Social Security Act 1964 (1964 No 136)
+### Social Security Act 1964 (1964 No 136)
 
 Section 3(1), definition of **income**, paragraph (f)﻿(xviii): subparts MA to MF and MZ of the Income Tax Act 2007 or is inserted before subpart KD of the Income Tax Act 2004.
 
@@ -837,7 +837,7 @@ Schedule 18, clause 1, definition of **base rate**, paragraphs (e)﻿(ii) and (g
 
 Schedule 22, clause 2: deducted pursuant to tax code G (as specified in section NC 8 of the Income Tax Act 2004) is replaced by withheld pursuant to tax code M (as specified in section 24B(3) of the Tax Administration Act 1994).
 
-### Stamp and Cheque Duties Act 1971 (1971 No 51)
+### Stamp and Cheque Duties Act 1971 (1971 No 51)
 
 Section 86F, definition of **approved issuer**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
@@ -853,7 +853,7 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it ap
 Section 86L(2):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### State Insurance Act 1990 (1990 No 36)
+### State Insurance Act 1990 (1990 No 36)
 
 Section 13(5): section MD 2 of the Income Tax Act 2004 is replaced by sections RM 13 to RM 17 of the Income Tax Act 2007.
 
@@ -862,7 +862,7 @@ Section 13(6): section ME 5 of the Income Tax Act 2004 is replaced by section OA
 Section 13(7):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### State-Owned Enterprises Act 1986 (1986 No 124)
+### State-Owned Enterprises Act 1986 (1986 No 124)
 
 Section 10A(2)﻿(c):
 Schedule 18 of the Income Tax Act 2004 is replaced by schedule 36 of the Income Tax Act 2007.
@@ -870,7 +870,7 @@ Schedule 18 of the Income Tax Act 2004 is replaced by schedule 36 of the Income 
 Section 12(2)﻿(d):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
 
-### State-Owned Enterprises Amendment Act 1996 (1996 No 82)
+### State-Owned Enterprises Amendment Act 1996 (1996 No 82)
 
 Section 6, heading and provision:
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
@@ -878,17 +878,17 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it ap
 Section 6:
 Schedule 18 is replaced by schedule 36.
 
-### State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007 (2007 No 21)
+### State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007 (2007 No 21)
 
 Section 8(1)﻿(a):
 Schedule 18 of the Income Tax Act 2004 is replaced by Schedule 36 of the Income Tax Act 2006.
 
-### State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act 1999 (1999 No 65)
+### State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act 1999 (1999 No 65)
 
 Section 3(9):
 Income Tax Act 2004 is amended by omitting from Schedule 18 is replaced by Income Tax Act 2007 is amended by omitting from schedule 36.
 
-### Student Loan Scheme Act 1992 (1992 No 141)
+### Student Loan Scheme Act 1992 (1992 No 141)
 
 Section 2, definition of **employee**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
@@ -984,44 +984,44 @@ Section 44A(4)﻿(b): schedule 13, part A, of the Income Tax Act 2004 is replace
 Section 55B(4):
 Section NC 14 of the Income Tax Act 2004 is replaced by Section 24F of the Tax Administration Act 1994.
 
-### Superannuation Schemes Act 1989 (1989 No 10)
+### Superannuation Schemes Act 1989 (1989 No 10)
 
 Section 23(1): section GD 8 of the Income Tax Act 2004 is replaced by section EY 11 of the Income Tax Act 2007.
 
 Section 30(a): section GD 8 of the Income Tax Act 2004 is replaced by section EY 11 of the Income Tax Act 2007.
 
-### Takeovers Act 1993 (1993 No 107)
+### Takeovers Act 1993 (1993 No 107)
 
 Section 44L, definition of *associated person*, paragraph (a):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Tarawera Forest Act 1967 (1967 No 45)
+### Tarawera Forest Act 1967 (1967 No 45)
 
 Section 16, heading: *Income Tax Act 1976* is replaced by *Income Tax Act 2007*.
 
 Section 16: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
-### Taxation Review Authorities Act 1994 (1994 No 165)
+### Taxation Review Authorities Act 1994 (1994 No 165)
 
 Section 3(2):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 Section 17(4), definition of **widely-held company**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
-### Te Arawa Lakes Settlement Act 2006 (2006 No 43)
+### Te Arawa Lakes Settlement Act 2006 (2006 No 43)
 
 Section 84(2), definitions of **market value** and **voting interest**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007 in each place where it appears.
 
-### Trustee Companies Management Act 1975 (1975 No 25)
+### Trustee Companies Management Act 1975 (1975 No 25)
 
 Section 2(2): section OD 1 of the Income Tax Act 2004 is replaced by section YC 1 of the Income Tax Act 2007.
 
-### Tutae-Ka-Wetoweto Forest Act 2001 (2001 No 48)
+### Tutae-Ka-Wetoweto Forest Act 2001 (2001 No 48)
 
 Section 10:
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Unit Trusts Act 1960 (1960 No 99)
+### Unit Trusts Act 1960 (1960 No 99)
 
 Section 2(1), definition of **unit trust**, paragraph (g): section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
@@ -1031,7 +1031,7 @@ Section 6A(b): section OD 1 of the Income Tax Act 2004 is replaced by section YC
 
 Section 6C(b): section OD 1 of the Income Tax Act 2004 is replaced by section YC 1 of the Income Tax Act 2007.
 
-### War Pensions Act 1954 (1954 No 54)
+### War Pensions Act 1954 (1954 No 54)
 
 Section 67(1), definition of **employment income**, paragraph (a)﻿(i): section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
@@ -1042,7 +1042,7 @@ Section 67(1), definition of **employment income**, paragraph (b): section OB 1 
 
 Section 74C(1), definition of **standard tax**: section NC 8 of the Income Tax Act 2004 is replaced by section 24B of the Tax Administration Act 1994.
 
-### Wool Industry Restructuring Act 2003 (2003 No 40)
+### Wool Industry Restructuring Act 2003 (2003 No 40)
 
 Section 36(1)﻿(b) and (c):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
@@ -1074,7 +1074,7 @@ Section 39(2) and (3): section OB 1 of the Income Tax Act 2004 is replaced by se
 
 > Schedule 49 *Insolvency Act 2006* section 274(5)﻿(b) to (d): item amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
-> Schedule 49 *KiwiSaver Act 2006* section 153(d): item repealed (with effect from 1 November 2007), on 19 December 2007, by section 137 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 49 *KiwiSaver Act 2006* section 153(d): item repealed (with effect from 1 November 2007), on 19 December 2007, by section 137 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 > Schedule 49 *National Provident Fund Restructuring Amendment Act 1997* schedule 2, clause 8(c): item amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
@@ -1082,39 +1082,39 @@ Section 39(2) and (3): section OB 1 of the Income Tax Act 2004 is replaced by se
 
 ### *Private Acts*
 
-### ANZ Banking Group (New Zealand) Act 1979 (1979 No 1)
+### ANZ Banking Group (New Zealand) Act 1979 (1979 No 1)
 
 Section 7(4): section OE 4(1)﻿(m) of the Income Tax Act 2004 is replaced by section YD 4(11)﻿(a) of the Income Tax Act 2007.
 
-### Countrywide Banking Corporation Limited Act 1994 (1994 No 1)
+### Countrywide Banking Corporation Limited Act 1994 (1994 No 1)
 
 Section 9(2):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Museum of Transport and Technology Act 2000 (2000 No 1)
+### Museum of Transport and Technology Act 2000 (2000 No 1)
 
 Section 19(4): sections EE 41 to EE 44 of the Income Tax Act 2004 is replaced by sections EE 48 to EE 52 of the Income Tax Act 2007.
 
-### National Bank of New Zealand Limited Act 1994 (1994 No 3)
+### National Bank of New Zealand Limited Act 1994 (1994 No 3)
 
 Section 9(2):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Public Service Investment Society Limited Act 1998 (1998 No 3)
+### Public Service Investment Society Limited Act 1998 (1998 No 3)
 
 Section 13(3):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Southland Flood Relief Committee Empowering Act 1992 (1992 No 1)
+### Southland Flood Relief Committee Empowering Act 1992 (1992 No 1)
 
 Section 8:
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Sydenham Money Club Act 2001 (2001 No 2)
+### Sydenham Money Club Act 2001 (2001 No 2)
 
 Section 18(2) and (3): section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007 in each place where it appears.
 
-### Te Runanga O Ngai Tahu Act 1996 (1996 No 1)
+### Te Runanga O Ngai Tahu Act 1996 (1996 No 1)
 
 Section 30(1)﻿(c):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
@@ -1122,7 +1122,7 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007.
 Section 31(3)﻿(c):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Tower Corporation Act 1990 (1990 No 2)
+### Tower Corporation Act 1990 (1990 No 2)
 
 Section 26(2)﻿(a): section IF 1(1)﻿(a) of the Income Tax Act 2004 is replaced by section IA 5(2) of the Income Tax Act 2007.
 
@@ -1135,19 +1135,19 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 ### *Local Acts*
 
-### Auckland War Memorial Museum Act 1996 (1996 No 4)
+### Auckland War Memorial Museum Act 1996 (1996 No 4)
 
 Section 21(4): sections EE 37 to EE 44 of the Income Tax Act 2004 is replaced by sections EE 44 to EE 52 of the Income Tax Act 2007.
 
 Section 21(5):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Hawke’s Bay Crematorium Act 1944 (1944 No 7)
+### Hawke’s Bay Crematorium Act 1944 (1944 No 7)
 
 Section 5(3):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
-### Hawke’s Bay Regional Council (Surplus Funds Distribution) Empowering Act 1999 (1999 No 4)
+### Hawke’s Bay Regional Council (Surplus Funds Distribution) Empowering Act 1999 (1999 No 4)
 
 Section 5(2): section ME 8 of the Income Tax Act 2004 is replaced by sections OB 60 and OB 61 of the Income Tax Act 2007.
 
@@ -1160,7 +1160,7 @@ Section 17(1): sections CB 5 to CB 21 of the Income Tax Act 2004 is replaced by 
 Section 17(2), (4), and (5):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
 
-### Westpac New Zealand Act 2006 (2006 No 3)
+### Westpac New Zealand Act 2006 (2006 No 3)
 
 Section 4, definition of **Inland Revenue Acts**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
@@ -1411,13 +1411,13 @@ Regulation 1(2)﻿(a): after 2004, insert or the Income Tax Act 2007.
 
 Regulation 2, definition of *subvention payment*: section IG 1 of the Income Tax Act 2004 is replaced by sections IA 6 and IC 1 to IC 6 of the Income Tax Act 2007.
 
-> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Earners’ Levy) Regulations 2006*: item repealed, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Earners’ Levy) Regulations 2006*: item repealed, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Earners' Levy) Regulations 2007*: item inserted, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Earners' Levy) Regulations 2007*: item inserted, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Self-Employed Work Account Levies) Regulations 2006*: item repealed, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Self-Employed Work Account Levies) Regulations 2006*: item repealed, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2007*: item inserted, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2007*: item inserted, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 49 *Taxation (Abated Interim Payments of Part KD Credit) Regulations 2002* regulation 1: item amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 

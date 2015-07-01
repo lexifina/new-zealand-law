@@ -24,7 +24,7 @@
 
   - **(b)** is a non-resident, a matter determined without applying section YD 1(3) (Residence of natural persons); and
 
-  - **(c)** is not present in New Zealand on more than 365 days in any 2-year period that starts on or after 28 May 2002; and
+  - **(c)** is not present in New Zealand on more than 365 days in any 2-year period that starts on or after 28 May 2002; and
 
   - **(d)** is not in New Zealand unlawfully under the Immigration Act 2009
 

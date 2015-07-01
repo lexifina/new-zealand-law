@@ -64,5 +64,5 @@
 ## History
 
 - Section YA 2(5): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 133(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section YA 2(6) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 558(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 2(6): repealed (with effect on 30 June 2009), on 6 October 2009, by section 558(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 2(6) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 558(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 2(6): repealed (with effect on 30 June 2009), on 6 October 2009, by section 558(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

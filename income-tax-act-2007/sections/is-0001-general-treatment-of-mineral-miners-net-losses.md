@@ -19,10 +19,10 @@
 - Section IS 1 heading: replaced, on 1 April 2014, by section 97(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 1(1): amended, on 1 April 2014, by section 97(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 1(2): amended, on 1 April 2014, by section 97(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section IS 1(2): amended (with effect on 1 April 2008), on 7 December 2009, by section 68(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IS 1(3) heading: added (with effect on 1 April 2008), on 7 December 2009, by section 68(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 1(2): amended (with effect on 1 April 2008), on 7 December 2009, by section 68(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 1(3) heading: added (with effect on 1 April 2008), on 7 December 2009, by section 68(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IS 1(3): replaced, on 1 April 2014, by section 97(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 1 list of defined terms *mining company*: repealed, on 1 April 2014, by section 97(5)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IS 1 list of defined terms *mineral miner*: inserted, on 1 April 2014, by section 97(5)﻿(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section IS 1 list of defined terms *net mining loss*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IS 1 list of defined terms *tax loss*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 1 list of defined terms *net mining loss*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 1 list of defined terms *tax loss*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -44,7 +44,7 @@
 
   - **(a)** in the form and by the means prescribed by the Commissioner; and
 
-  - **(b)** no later than the later of 30 November 2012 and the day by which the person is required to make a return of income for the corresponding tax year.
+  - **(b)** no later than the later of 30 November 2012 and the day by which the person is required to make a return of income for the corresponding tax year.
 
 *Defined in this Act: Commissioner, generally accepted accounting practice, income year, return of income, total group assets*
 

@@ -50,4 +50,4 @@
 
 - Section RC 5(4): amended (with effect on 1 October 2010), on 21 December 2010, by section 121 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RC 5(4): amended, on 1 October 2010, by section 25 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RC 5(4): amended, on 1 October 2008, by section 39 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RC 5(4): amended, on 1 October 2008, by section 39 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

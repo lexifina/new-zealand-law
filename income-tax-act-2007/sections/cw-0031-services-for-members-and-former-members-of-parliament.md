@@ -8,7 +8,7 @@ An amount is exempt income of a person to the extent that it is income of the pe
 
   - **(ii)** provided to a member of Parliament (including in his or her capacity as a member of the Executive), a qualifying electoral candidate, or a family member of one of those persons:
 
-- **(b)** the travel entitlements of a former member of Parliament (including the travel entitlements that apply in respect of a former member's spouse or partner) and is paid under section 39 of the Members of Parliament (Remuneration and Services) Act 2013 after 30 June 2014:
+- **(b)** the travel entitlements of a former member of Parliament (including the travel entitlements that apply in respect of a former member's spouse or partner) and is paid under section 39 of the Members of Parliament (Remuneration and Services) Act 2013 after 30 June 2014:
 
 - **(c)** the travel entitlements of a former Prime Minister (including the travel entitlements that apply in respect of a former Prime Minister's spouse or partner) and is paid under section 44 of the Members of Parliament (Remuneration and Services) Act 2013:
 

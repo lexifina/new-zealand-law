@@ -57,7 +57,7 @@
 
     - **(ii)** created on an intestacy or partial intestacy; or
 
-    - **(iii)** on which no settlement has been made after 17 December 1987; or
+    - **(iii)** on which no settlement has been made after 17 December 1987; or
 
   - **(c)** a distribution from a trust other than a non-complying trust that is settled by a natural person who makes an election under section HC 30(2).
 

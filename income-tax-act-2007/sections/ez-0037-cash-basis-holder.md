@@ -94,4 +94,4 @@
 
 ## History
 
-- Section EZ 37(10): repealed, on 1 April 2008, by section 15(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section EZ 37(10): repealed, on 1 April 2008, by section 15(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

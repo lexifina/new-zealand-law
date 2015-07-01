@@ -12,7 +12,7 @@ An amount that a person derives from disposing of land is income of the person i
 
   - **(i)** the day that is 12 months after the day on which the person acquires the land:
 
-  - **(ii)** 24 June 2006; and
+  - **(ii)** 24 June 2006; and
 
 - **(e)** the person makes an election under paragraph (d) for all land that the person acquires and uses as a landfill; and
 

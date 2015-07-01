@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies if, in a tax year, a person has an attributed CFC net loss that, under section 38 of the Income Tax Amendment Act (No 2) 1993, becomes a FIF net loss.
+- **(1)** This section applies if, in a tax year, a person has an attributed CFC net loss that, under section 38 of the Income Tax Amendment Act (No 2) 1993, becomes a FIF net loss.
 
 ### Treatment of net losses
 

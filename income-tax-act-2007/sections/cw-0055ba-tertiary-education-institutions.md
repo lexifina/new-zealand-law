@@ -6,4 +6,4 @@ An amount of income derived by a tertiary education institution that is establis
 
 ## History
 
-- Section CW 55BA: inserted, on 1 July 2008, by section 23 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 55BA: inserted, on 1 July 2008, by section 23 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

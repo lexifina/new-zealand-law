@@ -39,9 +39,9 @@
 
 ## History
 
-- Section RD 10(2)﻿(a): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 10(2)﻿(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 10(2)﻿(c): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 10(2B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 10(2B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 10(2)﻿(a): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 10(2)﻿(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 10(2)﻿(c): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 10(2B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 10(2B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(3)﻿(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by section 124(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

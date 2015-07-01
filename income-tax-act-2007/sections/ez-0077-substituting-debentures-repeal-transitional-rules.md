@@ -6,7 +6,7 @@
 
 ### Substituting debenture: last day
 
-- **(2)** On 31 March 2015—
+- **(2)** On 31 March 2015—
 
   - **(a)** the substituting debenture is treated as cancelled; and
 
@@ -14,7 +14,7 @@
 
 ### Financial arrangement: first day
 
-- **(3)** On 1 April 2015, the debenture's issuer and holder are treated as entering into the financial arrangement on the same terms and conditions as the debenture described in subsection (2), except that the amount of principal treated as advanced to the issuer is an amount equal to the amount described in subsection (2)﻿(b).
+- **(3)** On 1 April 2015, the debenture's issuer and holder are treated as entering into the financial arrangement on the same terms and conditions as the debenture described in subsection (2), except that the amount of principal treated as advanced to the issuer is an amount equal to the amount described in subsection (2)﻿(b).
 
 ### Subsections (2) and (3) modified
 

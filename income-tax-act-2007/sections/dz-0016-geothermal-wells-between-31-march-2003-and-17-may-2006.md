@@ -10,7 +10,7 @@
 
     - **(i)** both started and completed between 31 March 2003 and 17 May 2006:
 
-    - **(ii)** acquired between 31 March 2003 and 17 May 2006; and
+    - **(ii)** acquired between 31 March 2003 and 17 May 2006; and
 
   - **(c)** a deduction for expenditure on the well is denied under another provision.
 

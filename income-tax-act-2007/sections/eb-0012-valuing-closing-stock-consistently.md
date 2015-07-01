@@ -6,5 +6,5 @@ In determining the value of closing stock at cost, discounted selling price, or 
 
 ## History
 
-- Section EB 12: amended, on 1 April 2008, by section 351(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EB 12 list of defined terms *NZIAS 8*: inserted, on 1 April 2008, by section 351(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 12: amended, on 1 April 2008, by section 351(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 12 list of defined terms *NZIAS 8*: inserted, on 1 April 2008, by section 351(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

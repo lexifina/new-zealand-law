@@ -26,4 +26,4 @@
 
 ## History
 
-- Section FM 8(3)﻿(b)﻿(ii): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years, except for a tax position that is inconsistent with subsection (1) and is taken in a tax return filed before 14 September 2011), by section 72(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section FM 8(3)﻿(b)﻿(ii): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years, except for a tax position that is inconsistent with subsection (1) and is taken in a tax return filed before 14 September 2011), by section 72(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

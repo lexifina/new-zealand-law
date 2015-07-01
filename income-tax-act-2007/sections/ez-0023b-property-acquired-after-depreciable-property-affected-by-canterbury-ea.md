@@ -118,7 +118,7 @@
 
 - **(9)** A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from the insurance or compensation for affected property must give written notice to the Commissioner—
 
-  - **(a)** for the earliest income year (the *estimate year*) in which the amount of the insurance or compensation for the affected property can be reasonably estimated, by the later of 31 January 2012 and the date on which the return of income is filed for the estimate year; and
+  - **(a)** for the earliest income year (the *estimate year*) in which the amount of the insurance or compensation for the affected property can be reasonably estimated, by the later of 31 January 2012 and the date on which the return of income is filed for the estimate year; and
 
   - **(b)** if the current year is after the estimate year,—
 

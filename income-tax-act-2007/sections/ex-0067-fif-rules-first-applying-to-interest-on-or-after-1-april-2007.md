@@ -42,10 +42,10 @@
 
 ## History
 
-- Section EX 67(1) heading: substituted, on 1 April 2008, by section 400(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 67(1): substituted, on 1 April 2008, by section 400(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 67(3): amended, on 1 April 2008, by section 400(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 67(3)﻿(a)﻿(i): amended, on 1 April 2008, by section 400(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 67(3)﻿(a)﻿(ii): amended, on 1 April 2008, by section 400(2)﻿(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 67(3)﻿(a)﻿(iii): amended, on 1 April 2008, by section 400(2)﻿(d) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 67(3)﻿(b): amended, on 1 April 2008, by section 400(2)﻿(e) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 67(1) heading: substituted, on 1 April 2008, by section 400(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 67(1): substituted, on 1 April 2008, by section 400(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 67(3): amended, on 1 April 2008, by section 400(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 67(3)﻿(a)﻿(i): amended, on 1 April 2008, by section 400(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 67(3)﻿(a)﻿(ii): amended, on 1 April 2008, by section 400(2)﻿(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 67(3)﻿(a)﻿(iii): amended, on 1 April 2008, by section 400(2)﻿(d) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 67(3)﻿(b): amended, on 1 April 2008, by section 400(2)﻿(e) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

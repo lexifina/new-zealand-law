@@ -47,14 +47,14 @@
 
 ## History
 
-- Section RD 60(1): substituted, on 1 April 2009, by section 18(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 60(1): substituted, on 1 April 2009, by section 18(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RD 60(1)﻿(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 517(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 60(1)﻿(a): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 86(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RD 60(1)﻿(a): amended (with effect on 1 April 2009), on 6 October 2009, by section 517(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 60(2)﻿(b): amended, on 1 April 2009, by section 18(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 60(2)﻿(b): amended, on 1 April 2009, by section 18(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RD 60(3)﻿(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 69(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 60(3)﻿(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 69(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 60(3)﻿(a): amended, on 1 April 2009, by section 8(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 60(3)﻿(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 69(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 60(3)﻿(a): amended, on 1 April 2009, by section 8(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section RD 60(6): amended (with effect on 1 April 2008), on 6 October 2009, by section 517(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 60 list of defined terms *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 517(4)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 60 list of defined terms *employer's superannuation contribution*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 517(4)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

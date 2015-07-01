@@ -53,8 +53,8 @@
 
 ## History
 
-- Section EY 5: substituted, on 1 July 2010, by section 185(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 5(3) heading: amended (with effect on 1 July 2010), on 7 September 2010, by section 45(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 5: substituted, on 1 July 2010, by section 185(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 5(3) heading: amended (with effect on 1 July 2010), on 7 September 2010, by section 45(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 5(3B) heading: inserted, on 1 April 2014, by section 57(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 5(3B): inserted, on 1 April 2014, by section 57(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 5(3C) heading: inserted, on 1 April 2014, by section 57(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -62,10 +62,10 @@
 - Section EY 5(4): amended, on 1 April 2014, by section 57(2)﻿(a) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 5(4): amended, on 1 April 2014, by section 57(2)﻿(b) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 5(4): amended (with effect on 1 July 2010), on 2 November 2012, by section 53(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EY 5(4): amended (with effect on 1 July 2010), on 7 September 2010, by section 45(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 5(4): amended (with effect on 1 July 2010), on 7 September 2010, by section 45(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 5(4B) heading: inserted, on 1 April 2014, by section 57(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 5(4B): inserted, on 1 April 2014, by section 57(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EY 5(6) heading: substituted (with effect on 1 July 2010), on 7 September 2010, by section 45(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EY 5(6): substituted (with effect on 1 July 2010), on 7 September 2010, by section 45(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EY 5(7) heading: repealed (with effect on 1 July 2010), on 7 September 2010, by section 45(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EY 5(7): repealed (with effect on 1 July 2010), on 7 September 2010, by section 45(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 5(6) heading: substituted (with effect on 1 July 2010), on 7 September 2010, by section 45(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 5(6): substituted (with effect on 1 July 2010), on 7 September 2010, by section 45(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 5(7) heading: repealed (with effect on 1 July 2010), on 7 September 2010, by section 45(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 5(7): repealed (with effect on 1 July 2010), on 7 September 2010, by section 45(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

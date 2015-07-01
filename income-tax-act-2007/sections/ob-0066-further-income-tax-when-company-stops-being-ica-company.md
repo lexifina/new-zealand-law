@@ -20,5 +20,5 @@
 
 ## History
 
-- Section OB 66(2): substituted, on 1 April 2008, by section 499(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OB 66 list of defined terms *portfolio investment entity*: inserted, on 1 April 2008, by section 499(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 66(2): substituted, on 1 April 2008, by section 499(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 66 list of defined terms *portfolio investment entity*: inserted, on 1 April 2008, by section 499(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -280,7 +280,7 @@
 
 ## History
 
-- Section EX 21E: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21E: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21E(2)﻿(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 91(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(2)﻿(c): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(3)﻿(b): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

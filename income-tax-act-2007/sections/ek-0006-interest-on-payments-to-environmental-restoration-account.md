@@ -16,7 +16,7 @@
 
 - **(3)** Interest that has accrued on a payment is payable to the person who has the environmental restoration account on the earlier of—
 
-  - **(a)** 31 March in each year:
+  - **(a)** 31 March in each year:
 
   - **(b)** the day on which the payment is included in a refund under section EK 12 or in a transfer under section EK 15, EK 16, or EK 19.
 

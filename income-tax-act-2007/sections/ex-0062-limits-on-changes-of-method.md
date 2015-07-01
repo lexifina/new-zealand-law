@@ -108,7 +108,7 @@
 
 ## History
 
-- Section EX 62(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 182(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 62(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 182(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 62(2)﻿(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62(2)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62(2)﻿(b): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 50(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -122,16 +122,16 @@
 - Section EX 62(7) heading: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(9) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62(7): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(9) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62(7)﻿(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(9) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 62(8)﻿(a): substituted, on 1 April 2008, by section 398 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 62(8)﻿(b): substituted, on 1 April 2008, by section 398 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 62(8)﻿(c): substituted, on 1 April 2008, by section 398 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 62(8)﻿(d): substituted, on 1 April 2008, by section 398 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 62(9) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 182(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 62(9): added (with effect on 1 April 2008), on 6 October 2009, by section 182(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 62(8)﻿(a): substituted, on 1 April 2008, by section 398 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 62(8)﻿(b): substituted, on 1 April 2008, by section 398 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 62(8)﻿(c): substituted, on 1 April 2008, by section 398 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 62(8)﻿(d): substituted, on 1 April 2008, by section 398 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 62(9) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 182(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 62(9): added (with effect on 1 April 2008), on 6 October 2009, by section 182(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 62(10) heading: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(10) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62(10): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(10) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 41(11)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 41(11)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 62 list of defined terms *return*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 182(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 62 list of defined terms *return of income*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 182(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 62 list of defined terms *tax year*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 182(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 62 list of defined terms *return*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 182(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 62 list of defined terms *return of income*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 182(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 62 list of defined terms *tax year*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 182(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -20,6 +20,6 @@
 
 ## History
 
-- Section EW 16(1): amended, on 1 April 2008, by section 367(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 16(2): amended, on 1 April 2008, by section 367(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 16 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 367(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 16(1): amended, on 1 April 2008, by section 367(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 16(2): amended, on 1 April 2008, by section 367(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 16 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 367(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

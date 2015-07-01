@@ -16,6 +16,6 @@
 
 ## History
 
-- Section OZ 8: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OZ 8: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OZ 8(2): amended, on 1 October 2010, by section 15 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 8 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by section 119 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

@@ -66,6 +66,6 @@
 
 ## History
 
-- Section OB 73(5)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OB 73(9) heading: added, on 1 April 2008, by section 500 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OB 73(9): added, on 1 April 2008, by section 500 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 73(5)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 73(9) heading: added, on 1 April 2008, by section 500 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 73(9): added, on 1 April 2008, by section 500 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

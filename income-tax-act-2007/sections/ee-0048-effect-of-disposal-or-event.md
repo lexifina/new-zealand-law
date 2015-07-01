@@ -51,11 +51,11 @@
 ## History
 
 - Section EE 48(1): amended (with effect on 4 September 2010), on 29 August 2011, by section 27(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EE 48(1)﻿(b): substituted (with effect on 20 May 2010), on 28 May 2010, by section 80(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 48(1B) heading: inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 48(1B): inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 48(1C) heading: inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 48(1C): inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48(1)﻿(b): substituted (with effect on 20 May 2010), on 28 May 2010, by section 80(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48(1B) heading: inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48(1B): inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48(1C) heading: inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48(1C): inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 48(2): amended (with effect on 4 September 2010), on 29 August 2011, by section 27(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 48(2B) heading: inserted (with effect on 4 September 2010), on 29 August 2011, by section 27(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 48(2B): inserted (with effect on 4 September 2010), on 29 August 2011, by section 27(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -63,5 +63,5 @@
 - Section EE 48(3)﻿(a): substituted (with effect on 4 September 2010), on 29 August 2011, by section 27(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 48(3)﻿(b): repealed (with effect on 4 September 2010), on 29 August 2011, by section 27(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 48(3)﻿(c): substituted (with effect on 4 September 2010), on 29 August 2011, by section 27(7) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EE 48 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 48 list of defined terms *capital contribution*: inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48 list of defined terms *capital contribution*: inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

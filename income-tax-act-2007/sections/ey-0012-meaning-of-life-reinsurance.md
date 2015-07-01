@@ -78,16 +78,16 @@
 
 ## History
 
-- Section EY 12(1) heading: substituted, on 1 July 2010, by section 189(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 12(1): substituted, on 1 July 2010, by section 189(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 12(1B) heading: inserted, on 1 July 2010, by section 189(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 12(1B): inserted, on 1 July 2010, by section 189(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 12(4) heading: substituted, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 12(4): substituted, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 12(5) heading: added, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 12(5): added, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 12(6) heading: added, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 12(6): added, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 12 list of defined terms *financial arrangement*: inserted, on 1 July 2010, by section 189(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 12 list of defined terms *financial risk*: inserted, on 1 July 2010, by section 189(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 12 list of defined terms *life financial reinsurance*: inserted, on 1 July 2010, by section 189(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(1) heading: substituted, on 1 July 2010, by section 189(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(1): substituted, on 1 July 2010, by section 189(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(1B) heading: inserted, on 1 July 2010, by section 189(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(1B): inserted, on 1 July 2010, by section 189(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(4) heading: substituted, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(4): substituted, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(5) heading: added, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(5): added, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(6) heading: added, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12(6): added, on 1 July 2010, by section 189(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12 list of defined terms *financial arrangement*: inserted, on 1 July 2010, by section 189(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12 list of defined terms *financial risk*: inserted, on 1 July 2010, by section 189(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 12 list of defined terms *life financial reinsurance*: inserted, on 1 July 2010, by section 189(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

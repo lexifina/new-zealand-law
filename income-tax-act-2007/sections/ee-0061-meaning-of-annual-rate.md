@@ -63,15 +63,15 @@
 
 ## History
 
-- Section EE 61(2): amended (with effect on 20 May 2010), on 28 May 2010, by section 81(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 61(3): amended (with effect on 20 May 2010), on 28 May 2010, by section 81(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 61(2): amended (with effect on 20 May 2010), on 28 May 2010, by section 81(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 61(3): amended (with effect on 20 May 2010), on 28 May 2010, by section 81(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61(3B) heading: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 81(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61(3B): inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 81(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61(7B) heading: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 81(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61(7B): inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 81(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 61(8) heading: inserted, on 1 April 2008, by section 358 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EE 61(8): inserted, on 1 April 2008, by section 358 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EE 61 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 61(8) heading: inserted, on 1 April 2008, by section 358 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EE 61(8): inserted, on 1 April 2008, by section 358 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EE 61 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61 list of defined terms *economic rate*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 81(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61 list of defined terms *estimated useful life*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 81(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61 list of defined terms *provisional rate*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 81(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

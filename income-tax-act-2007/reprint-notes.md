@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Income Tax (Maximum Pooling Value) Order 2015
+
 Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40): sections 11–14
 
 Income Tax (Minimum Family Tax Credit) Order 2014 (LI 2014/350): clause 3

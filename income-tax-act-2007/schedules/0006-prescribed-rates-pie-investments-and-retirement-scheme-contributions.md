@@ -13,21 +13,11 @@ The prescribed investor rate for a person who is an investor in a multi-rate PIE
 | --- | --- | --- |
 | 1 | For a natural person who is resident in New Zealand, other than a person described in row 4 or 6. | 0.280 |
 | 2 | For a non-resident person other than a person described in row 7B or 9. | 0.280 |
-| 3 | For a person who— |  |
-|  | ais resident in New Zealand and who derives income for the relevant tax year as a trustee of a trust other than a trust with income that is exempt income under section CW 41 or CW 42; and |  |
-|  | bnotifies this rate for the relevant tax year. | 0.280 |
-| 4 | For a natural person who is resident in New Zealand and is not a person described in row 6 and who, in either of the 2 income years before the relevant tax year, derives— |  |
-|  | a$48,000 or less in taxable income; and |  |
-|  | b$70,000 or less in the sum of their taxable income and attributed PIE income after subtracting any attributable PIE loss | 0.175 |
-| 5 | For a person who— |  |
-|  | ais resident in New Zealand and derives income for the relevant tax year as a trustee of a trust other than a trust with income that is exempt income under section CW 41 or CW 42; and |  |
-|  | bnotifies this rate for the relevant tax year. | 0.175 |
-| 6 | For a natural person who is resident in New Zealand and who, in either of the 2 income years before the relevant tax year, derives— |  |
-|  | a$14,000 or less in taxable income; and |  |
-|  | b$48,000 or less in the sum of their taxable income and attributed PIE income after subtracting any attributable PIE loss. | 0.105 |
-| 7 | For a person who— |  |
-|  | ais resident in New Zealand and derives income for the relevant tax year as a trustee of a testamentary trust to which section HC 37 applies other than a trust with income that is exempt income under section CW 41 or CW 42; and |  |
-|  | bnotifies this rate for the relevant tax year. | 0.105 |
+| 3 | For a person who—ais resident in New Zealand and who derives income for the relevant tax year as a trustee of a trust other than a trust with income that is exempt income under section CW 41 or CW 42; andbnotifies this rate for the relevant tax year. | 0.280 |
+| 4 | For a natural person who is resident in New Zealand and is not a person described in row 6 and who, in either of the 2 income years before the relevant tax year, derives—a$48,000 or less in taxable income; andb$70,000 or less in the sum of their taxable income and attributed PIE income after subtracting any attributable PIE loss | 0.175 |
+| 5 | For a person who—ais resident in New Zealand and derives income for the relevant tax year as a trustee of a trust other than a trust with income that is exempt income under section CW 41 or CW 42; andbnotifies this rate for the relevant tax year. | 0.175 |
+| 6 | For a natural person who is resident in New Zealand and who, in either of the 2 income years before the relevant tax year, derives—a$14,000 or less in taxable income; andb$48,000 or less in the sum of their taxable income and attributed PIE income after subtracting any attributable PIE loss. | 0.105 |
+| 7 | For a person who—ais resident in New Zealand and derives income for the relevant tax year as a trustee of a testamentary trust to which section HC 37 applies other than a trust with income that is exempt income under section CW 41 or CW 42; andbnotifies this rate for the relevant tax year. | 0.105 |
 | 7B | For a non-resident person who is a notified foreign investor in a foreign investment variable-rate PIE, *see* *table 1B* for the applicable rate for the amount of income. | variable |
 | 8 | For a person who is a zero-rated investor or an investor treated under section HM 61 as zero-rated. | 0.000 |
 | 9 | For a non-resident person who is a notified foreign investor in a foreign investment zero-rate PIE. | 0.000 |
@@ -36,7 +26,7 @@ The prescribed investor rate for a person who is an investor in a multi-rate PIE
 | *How to use this table*Find the applicable condition, in the second column, in order to find the relevant rate to apply, in the third column. |
 | --- |
 
-> Schedule 6 table 1: substituted (with effect on 1 April 2010), on 7 September 2010, by section 122 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+> Schedule 6 table 1: substituted (with effect on 1 April 2010), on 7 September 2010, by section 122 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 > Schedule 6 table 1 row 1: amended, on 1 October 2010, by section 39(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
@@ -117,4 +107,4 @@ The retirement scheme prescribed rate for a person in relation to a retirement s
 
 ## History
 
-- Schedule 6: inserted, on 1 April 2010 (applying to income years beginning on or after 1 April 2010), by section 124(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Schedule 6: inserted, on 1 April 2010 (applying to income years beginning on or after 1 April 2010), by section 124(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

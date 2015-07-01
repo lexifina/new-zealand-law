@@ -24,4 +24,4 @@
 
 ## History
 
-- Section CB 17(1): amended, on 1 April 2008, by section 310 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CB 17(1): amended, on 1 April 2008, by section 310 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

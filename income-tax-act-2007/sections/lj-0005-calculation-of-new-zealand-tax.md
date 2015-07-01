@@ -74,5 +74,5 @@
 - Section LJ 5(4C) heading: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(4C): inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 101(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LJ 5(6)﻿(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 338(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LJ 5(6)﻿(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LJ 5(6)﻿(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LJ 5 list of defined terms *New Zealand*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 338(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

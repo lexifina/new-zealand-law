@@ -20,9 +20,9 @@
 
 ## History
 
-- Section MF 4(1): amended, on 1 April 2008, by section 486(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 4(1)﻿(b)﻿(ii): amended, on 1 April 2008, by section 486(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 4 list of defined terms *family support*: repealed, on 1 April 2008, by section 486(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 4 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 486(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 4 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 486(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 4 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 486(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 4(1): amended, on 1 April 2008, by section 486(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 4(1)﻿(b)﻿(ii): amended, on 1 April 2008, by section 486(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 4 list of defined terms *family support*: repealed, on 1 April 2008, by section 486(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 4 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 486(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 4 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 486(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 4 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 486(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

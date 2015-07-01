@@ -4,7 +4,7 @@
 
 - **(1)** **Excluded depreciable property** means, for a person,—
 
-  - **(a)** depreciable property for whose purchase or construction the person entered into a binding contract before 16 December 1991; or
+  - **(a)** depreciable property for whose purchase or construction the person entered into a binding contract before 16 December 1991; or
 
   - **(b)** depreciable property that the person used or had available for use for any purpose whatever within New Zealand, other than as trading stock, before 1 April 1993; or
 

@@ -10,7 +10,7 @@
 
 ### Deduction
 
-- **(3)** The farm-in party is allowed a deduction for the farm-in expenditure that is incurred under the farm-out arrangement on or after 16 December 1991.
+- **(3)** The farm-in party is allowed a deduction for the farm-in expenditure that is incurred under the farm-out arrangement on or after 16 December 1991.
 
 ### Relationship with section DZ 5
 

@@ -34,8 +34,8 @@
 
 ## History
 
-- Section CW 43(4): amended, on 1 July 2008, by section 22(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section CW 43(5): amended, on 1 July 2008, by section 22(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section CW 43(6): amended, on 1 July 2008, by section 22(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section CW 43 list of defined terms *registered as a charitable entity*: repealed, on 1 July 2008, by section 22(4) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section CW 43 list of defined terms *tax charity*: inserted, on 1 July 2008, by section 22(4) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 43(4): amended, on 1 July 2008, by section 22(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 43(5): amended, on 1 July 2008, by section 22(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 43(6): amended, on 1 July 2008, by section 22(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 43 list of defined terms *registered as a charitable entity*: repealed, on 1 July 2008, by section 22(4) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 43 list of defined terms *tax charity*: inserted, on 1 July 2008, by section 22(4) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

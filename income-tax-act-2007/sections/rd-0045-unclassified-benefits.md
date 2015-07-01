@@ -44,9 +44,9 @@
 
 ## History
 
-- Section RD 45(2)﻿(a): amended, on 1 April 2009, by section 16(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 45(2)﻿(b): amended, on 1 April 2009, by section 16(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 45(3)﻿(a): amended, on 1 April 2009, by section 16(c) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 45(3)﻿(b): amended, on 1 April 2009, by section 16(d) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 45(4)﻿(a): amended, on 1 April 2009, by section 16(e) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 45(4)﻿(b): amended, on 1 April 2009, by section 16(f) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 45(2)﻿(a): amended, on 1 April 2009, by section 16(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 45(2)﻿(b): amended, on 1 April 2009, by section 16(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 45(3)﻿(a): amended, on 1 April 2009, by section 16(c) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 45(3)﻿(b): amended, on 1 April 2009, by section 16(d) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 45(4)﻿(a): amended, on 1 April 2009, by section 16(e) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 45(4)﻿(b): amended, on 1 April 2009, by section 16(f) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).

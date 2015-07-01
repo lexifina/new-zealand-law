@@ -36,7 +36,7 @@
 
 > Example
 >
-> On 31 March 2013, Boat Co has a boat with an acquisition cost of $85,000.
+> On 31 March 2013, Boat Co has a boat with an acquisition cost of $85,000.
 > The boat meets the various requirements set out in subpart DG.
 > All the shares in BoatCo are owned by Michelle.
 > The boat has a market value of $75,000, and an adjusted tax value of $55,000.

@@ -38,7 +38,7 @@
 
   - **(b)** a trustee or trustee of a trust, a society, or an institution (the *entity*), that—
 
-    - **(i)** has started, before 1 July 2008, to take reasonable steps in the process of preparing an application for registering the entity as a charitable entity under the Charities Act 2005; and
+    - **(i)** has started, before 1 July 2008, to take reasonable steps in the process of preparing an application for registering the entity as a charitable entity under the Charities Act 2005; and
 
     - **(ii)** intends to complete the process of preparing an application described in subparagraph (i); and
 
@@ -57,12 +57,12 @@
 ## History
 
 - Section CW 41(1)﻿(aa): inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years; and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that subsections (1), (2), and (3) of section 30 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 apply for the relevant income year), on 30 June 2014, by section 30(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CW 41(2): amended, on 1 July 2008, by section 20(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section CW 41(4): substituted, on 1 April 2008, by section 331 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CW 41(5) heading: added, on 1 July 2008, by section 20(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section CW 41(5): added, on 1 July 2008, by section 20(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 41(2): amended, on 1 July 2008, by section 20(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 41(4): substituted, on 1 April 2008, by section 331 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 41(5) heading: added, on 1 July 2008, by section 20(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 41(5): added, on 1 July 2008, by section 20(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section CW 41(5)﻿(c): amended (with effect on 14 April 2014), on 30 June 2014, by section 30(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 41(5)﻿(d): inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years; and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that subsections (1), (2), and (3) of section 30 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 apply for the relevant income year), on 30 June 2014, by section 30(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 41 list of defined terms *day of final decision*: inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years; and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that subsections (1), (2), and (3) of section 30 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 apply for the relevant income year), on 30 June 2014, by section 30(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CW 41 list of defined terms *registered as a charitable entity*: repealed, on 1 July 2008, by section 20(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section CW 41 list of defined terms *tax charity*: inserted, on 1 July 2008, by section 20(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 41 list of defined terms *registered as a charitable entity*: repealed, on 1 July 2008, by section 20(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 41 list of defined terms *tax charity*: inserted, on 1 July 2008, by section 20(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

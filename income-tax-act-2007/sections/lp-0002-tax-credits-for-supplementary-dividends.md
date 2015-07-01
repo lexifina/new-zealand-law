@@ -66,8 +66,8 @@
 - Section LP 2(2): amended, on 1 April 2011, by section 78(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(2) formula: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 88(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section LP 2(2) formula: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 91(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section LP 2(2) formula: amended (with effect from 1 April 2008), on 29 May 2008, by section 32(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section LP 2(2) formula: amended, on 1 April 2008, by section 450(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LP 2(2) formula: amended (with effect from 1 April 2008), on 29 May 2008, by section 32(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section LP 2(2) formula: amended, on 1 April 2008, by section 450(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LP 2(3B) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 118(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section LP 2(3B): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 118(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section LP 2(4) heading: repealed, on 1 April 2013 (applying for the 2013–14 and later income years), pursuant to section 78(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -77,7 +77,7 @@
 - Section LP 2(6) heading: repealed, on 1 April 2011, by section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(6): repealed, on 1 April 2011, by section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(7) heading: inserted (with effect on 1 April 2008), on 17 July 2013, by section 71 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section LP 2(7): added, on 1 April 2008, by section 450(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LP 2(7): added, on 1 April 2008, by section 450(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LP 2 list of defined terms *direct voting interest*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2 list of defined terms *post-treaty tax rate*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2 list of defined terms *supplementary dividend holding company*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

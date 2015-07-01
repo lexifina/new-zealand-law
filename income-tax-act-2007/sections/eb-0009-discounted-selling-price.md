@@ -43,5 +43,5 @@
 
 ## History
 
-- Section EB 9(3)﻿(a): amended, on 1 April 2008, by section 350(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EB 9 list of defined terms *NZIAS 2*: inserted, on 1 April 2008, by section 350(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 9(3)﻿(a): amended, on 1 April 2008, by section 350(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 9 list of defined terms *NZIAS 2*: inserted, on 1 April 2008, by section 350(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

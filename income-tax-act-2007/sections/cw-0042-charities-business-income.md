@@ -121,11 +121,11 @@
 
 ## History
 
-- Section CW 42(1)﻿(b): amended, on 1 July 2008, by section 21(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section CW 42(2): substituted, on 1 April 2008, by section 332 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 42(1)﻿(b): amended, on 1 July 2008, by section 21(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 42(2): substituted, on 1 April 2008, by section 332 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CW 42(5): amended (with effect on 14 April 2014), on 30 June 2014, by section 31(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 42(6): amended (with effect on 14 April 2014), on 30 June 2014, by section 31(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 42(7): amended (with effect on 14 April 2014), on 30 June 2014, by section 31(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 42(8): amended (with effect on 14 April 2014), on 30 June 2014, by section 31(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 42(9): amended (with effect on 1 April 2008), on 6 October 2009, by section 48 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CW 42 list of defined terms *tax charity*: inserted, on 1 July 2008, by section 21(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 42 list of defined terms *tax charity*: inserted, on 1 July 2008, by section 21(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

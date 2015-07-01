@@ -30,10 +30,10 @@ A person’s rights in a FIF in an income year are not an attributing interest i
 
 ## History
 
-- Section EX 37(d): substituted, on 1 April 2008, by section 388(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 37(e): substituted, on 1 April 2008, by section 388(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 37(e): amended (with effect on 1 April 2008), on 6 October 2009, by section 171(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 37(f): substituted (with effect on 1 April 2008), on 6 October 2009, by section 171(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 37(g)﻿(i): substituted, on 1 April 2008, by section 388(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 37(g)﻿(ii): substituted, on 1 April 2008, by section 388(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 37 list of defined terms *voting interest*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 171(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 37(d): substituted, on 1 April 2008, by section 388(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 37(e): substituted, on 1 April 2008, by section 388(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 37(e): amended (with effect on 1 April 2008), on 6 October 2009, by section 171(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 37(f): substituted (with effect on 1 April 2008), on 6 October 2009, by section 171(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 37(g)﻿(i): substituted, on 1 April 2008, by section 388(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 37(g)﻿(ii): substituted, on 1 April 2008, by section 388(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 37 list of defined terms *voting interest*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 171(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

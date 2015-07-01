@@ -22,4 +22,4 @@
 
 ## History
 
-- Section CG 8: added (with effect on 20 May 2010), on 28 May 2010 (applying for capital contributions derived after 20 May 2010), by section 75(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section CG 8: added (with effect on 20 May 2010), on 28 May 2010 (applying for capital contributions derived after 20 May 2010), by section 75(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

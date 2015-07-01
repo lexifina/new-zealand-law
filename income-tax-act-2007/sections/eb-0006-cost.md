@@ -25,12 +25,12 @@
 
 ## History
 
-- Section EB 6(1): amended, on 1 April 2008, by section 349(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EB 6(1B) heading: inserted, on 1 April 2008, by section 349(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EB 6(1B): inserted, on 1 April 2008, by section 349(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EB 6(2): amended, on 1 April 2008, by section 349(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EB 6(3) heading: inserted, on 1 April 2008, by section 349(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EB 6(3): inserted, on 1 April 2008, by section 349(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 6(1): amended, on 1 April 2008, by section 349(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 6(1B) heading: inserted, on 1 April 2008, by section 349(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 6(1B): inserted, on 1 April 2008, by section 349(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 6(2): amended, on 1 April 2008, by section 349(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 6(3) heading: inserted, on 1 April 2008, by section 349(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 6(3): inserted, on 1 April 2008, by section 349(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EB 6(3): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section EB 6 list of defined terms *NZIAS 2*: inserted, on 1 April 2008, by section 349(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EB 6 list of defined terms *NZIAS 41*: inserted, on 1 April 2008, by section 349(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 6 list of defined terms *NZIAS 2*: inserted, on 1 April 2008, by section 349(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 6 list of defined terms *NZIAS 41*: inserted, on 1 April 2008, by section 349(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

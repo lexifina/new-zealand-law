@@ -64,7 +64,7 @@
 
   - **(b)** *days* is the number of days in the entitlement period excluding the days of any calendar months in which the person receives protected family tax credit as described in section MD 14 (Person receiving protected family tax credit).
 
-### When 56-day period includes 31 March
+### When 56-day period includes 31 March
 
 - **(9)** If a person who qualifies under section MC 2receives instalments of the parental tax credit in a 56-day period that includes 31 March, the formula is applied so that—
 
@@ -106,4 +106,4 @@
 
 ## History
 
-- Section MF 4E: inserted (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 63(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section MF 4E: inserted (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 63(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

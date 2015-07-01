@@ -38,7 +38,7 @@
 
 ## History
 
-- Section MD 16: added, on 1 April 2008, by section 478 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 16: added, on 1 April 2008, by section 478 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 16(1)﻿(b): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 118(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MD 16(1)﻿(c): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 118(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MD 16(1)﻿(c): amended, on 1 April 2015 (applying for dependent children born on or after that date), by section 9(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).

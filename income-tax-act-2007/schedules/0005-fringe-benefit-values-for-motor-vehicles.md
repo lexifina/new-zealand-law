@@ -40,7 +40,7 @@ In this schedule, a motor vehicle’s tax value in a quarter, tax year, or incom
 
 > Schedule 5 clause 3(a): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
-> Schedule 5 clause 3(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 580(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 5 clause 3(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 580(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ## 4
 

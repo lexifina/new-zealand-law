@@ -10,7 +10,7 @@
 
   - **(a)** starts on 1 April in the earlier of those years; and
 
-  - **(b)** ends on 31 March in the later of those years.
+  - **(b)** ends on 31 March in the later of those years.
 
 ### Income year identified by 2 years
 

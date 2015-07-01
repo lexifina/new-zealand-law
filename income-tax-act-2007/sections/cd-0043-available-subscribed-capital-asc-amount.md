@@ -10,7 +10,7 @@
 
 - **(2)** In the formula in subsection (1),—
 
-  - **(a)** **1 July 1994 balance** is,—
+  - **(a)** **1 July 1994 balance** is,—
 
     - **(i)** if the company existed before 1 July 1994, the amount calculated under subsection (3); and
 
@@ -22,11 +22,11 @@
 
   - **(d)** *look-through company returns* is the total amount of consideration that the company paid, before the calculation time, on the cancellation or buyback of shares in the relevant class while the company was a look-through company, ignoring section HB 1.
 
-### 1 July 1994 balance
+### 1 July 1994 balance
 
-- **(3)** The 1 July 1994 balance is calculated using the formula—
+- **(3)** The 1 July 1994 balance is calculated using the formula—
 
-> ((paid-up capital + premiums) ÷ all shares issued) × 30 June 1994 shares.
+> ((paid-up capital + premiums) ÷ all shares issued) × 30 June 1994 shares.
 
 ### Definition of items in formula
 
@@ -38,9 +38,9 @@
 
   - **(c)** **all shares issued** is the number of shares in the class ever issued at the end of 30 June 1994:
 
-  - **(d)** **30 June 1994 shares** is the number of shares in the class on issue at the end of 30 June 1994.
+  - **(d)** **30 June 1994 shares** is the number of shares in the class on issue at the end of 30 June 1994.
 
-### 1 July 1994 balance: bonus issues after 30 September 1988
+### 1 July 1994 balance: bonus issues after 30 September 1988
 
 - **(5)** The capital amount included in calculating the 1 July 1994 amount does not include an amount paid up by way of a bonus issue made after 30 September 1988, unless—
 
@@ -168,7 +168,7 @@
 
 - **(20)** The subscriptions amount of a company that is a group investment fund includes the value of the interest of a superannuation fund in the group investment fund at the end of 31 March 1999.
 
-### 1 July 1994 and subscriptions amount: foreign currency conversions
+### 1 July 1994 and subscriptions amount: foreign currency conversions
 
 - **(21)** If an amount of consideration that a company receives for the issue of shares is payable in a foreign currency, the amount paid is treated, for the purposes of this section, as if it were converted into New Zealand currency at the calculation time.
 
@@ -231,8 +231,8 @@
 - Section CD 43(6)﻿(b): amended (with effect on 1 October 2012), on 2 November 2012, by section 10(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CD 43(7)﻿(a): amended (with effect on 1 October 2012), on 2 November 2012, by section 10(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CD 43(8)﻿(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 20(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CD 43(9)﻿(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 10(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section CD 43(27)﻿(b): amended, on 1 April 2008, by section 316 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CD 43(9)﻿(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 10(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CD 43(27)﻿(b): amended, on 1 April 2008, by section 316 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 43 list of defined terms *consideration*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 20(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 43 list of defined terms *look-through company*: inserted, on 1 April 2011, by section 29(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CD 43 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 20(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

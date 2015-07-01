@@ -6,7 +6,7 @@
 
 ### Exclusion
 
-- **(2)** This section does not apply to a premium or contribution described in section CZ 15 (Accident insurance contracts before 1 July 2000).
+- **(2)** This section does not apply to a premium or contribution described in section CZ 15 (Accident insurance contracts before 1 July 2000).
 
 ### Meaning of specified insurance premium
 

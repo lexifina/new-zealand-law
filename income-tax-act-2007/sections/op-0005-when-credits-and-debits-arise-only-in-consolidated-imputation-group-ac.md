@@ -58,10 +58,10 @@
 
 ## History
 
-- Section OP 5(2)﻿(bb): inserted, on 1 April 2008, by section 513 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OP 5(2)﻿(d): amended (with effect on 1 April 2009), on 6 October 2009, by section 445(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 5(2)﻿(e): repealed (with effect on 1 April 2009), on 6 October 2009, by section 445(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 5(4)﻿(d): amended (with effect on 1 April 2008), on 7 September 2010, by section 105 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section OP 5(4)﻿(db): inserted, on 1 July 2010, by section 445(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 5(4)﻿(k): amended, on 1 July 2010, by section 445(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 5(4)﻿(l): added, on 1 July 2010, by section 445(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 5(2)﻿(bb): inserted, on 1 April 2008, by section 513 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OP 5(2)﻿(d): amended (with effect on 1 April 2009), on 6 October 2009, by section 445(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 5(2)﻿(e): repealed (with effect on 1 April 2009), on 6 October 2009, by section 445(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 5(4)﻿(d): amended (with effect on 1 April 2008), on 7 September 2010, by section 105 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section OP 5(4)﻿(db): inserted, on 1 July 2010, by section 445(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 5(4)﻿(k): amended, on 1 July 2010, by section 445(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 5(4)﻿(l): added, on 1 July 2010, by section 445(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

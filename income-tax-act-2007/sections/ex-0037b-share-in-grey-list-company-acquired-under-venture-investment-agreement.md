@@ -14,4 +14,4 @@ A person's rights in a FIF in an income year are not an attributing interest if�
 
 ## History
 
-- Section EX 37B: inserted, on 1 April 2008, by section 389 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 37B: inserted, on 1 April 2008, by section 389 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

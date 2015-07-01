@@ -74,7 +74,7 @@
 
 ## History
 
-- Section EY 28: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 28: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 28(8) *existing business* paragraph (a): amended (with effect on 1 July 2010), on 2 November 2012, by section 54(1)﻿(a) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EY 28(8) *existing business* paragraph (b)﻿(ii): amended (with effect on 1 July 2010), on 2 November 2012, by section 54(1)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EY 28(8) *existing business* paragraph (c): inserted (with effect on 1 July 2010), on 2 November 2012, by section 54(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

@@ -60,23 +60,23 @@
 
 ## History
 
-- Section OP 6(2)﻿(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 446(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6(2)﻿(ab): inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6(2)﻿(ac): inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6(4) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6(4): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6(5): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6(6) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6(6): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6(7): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(2)﻿(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 446(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(2)﻿(ab): inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(2)﻿(ac): inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(4) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(4): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(5) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(5): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(6) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(6): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6(7): added (with effect on 1 April 2008), on 6 October 2009, by section 446(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6(7): amended (with effect on 1 April 2013), on 17 July 2013, by section 83 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section OP 6 list of defined terms *Commissioner*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6 list of defined terms *consolidated group*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6 list of defined terms *ICA company*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6 list of defined terms *imputation additional tax*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6 list of defined terms *imputation group*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6 list of defined terms *income tax*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6 list of defined terms *notify*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 6 list of defined terms *tax*: added (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6 list of defined terms *Commissioner*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6 list of defined terms *consolidated group*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6 list of defined terms *ICA company*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6 list of defined terms *imputation additional tax*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6 list of defined terms *imputation group*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6 list of defined terms *income tax*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6 list of defined terms *notify*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 6 list of defined terms *tax*: added (with effect on 1 April 2008), on 6 October 2009, by section 446(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

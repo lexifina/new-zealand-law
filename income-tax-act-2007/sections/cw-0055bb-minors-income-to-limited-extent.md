@@ -20,7 +20,7 @@
 
     - **(i)** was a person to whom paragraph (b) applied during the previous tax year; and
 
-    - **(ii)** turned 18 on or after 1 January in that previous tax year; and
+    - **(ii)** turned 18 on or after 1 January in that previous tax year; and
 
     - **(iii)** continues to attend a school of a kind referred to in paragraph (b).
 

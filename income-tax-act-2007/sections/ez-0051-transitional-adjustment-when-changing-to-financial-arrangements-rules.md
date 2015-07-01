@@ -6,7 +6,7 @@
 
 - **(3)** Despite subsections (1) and (2), a person must apply section EZ 38 if that section applies to a financial arrangement in the income year in which the election is made.
 
-- **(4)** Once an election is made, the financial arrangement is subject to the financial arrangements rules and is treated in the same way as a financial arrangement that was entered into on or after 20 May 1999.
+- **(4)** Once an election is made, the financial arrangement is subject to the financial arrangements rules and is treated in the same way as a financial arrangement that was entered into on or after 20 May 1999.
 
 - **(5)** A person who makes an election must calculate a transitional adjustment for the income year of election and return the resulting income or expenditure.
 

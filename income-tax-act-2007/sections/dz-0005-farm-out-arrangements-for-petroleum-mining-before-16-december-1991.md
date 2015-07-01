@@ -28,7 +28,7 @@
 
 ### Amount of reduction
 
-- **(5)** The amount of the reduction under subsection (4), in an income year, is the same amount as would have been determined under section 214I(2) and (3) of the Income Tax Act 1976 immediately before its repeal by section 15 of the Income Tax Amendment Act (No 5) 1992, as if references in section 214I(2) and (3) to deferred deductions were references to any deductions, deferred or not, attributable to the relevant permit or asset, except deductions for—
+- **(5)** The amount of the reduction under subsection (4), in an income year, is the same amount as would have been determined under section 214I(2) and (3) of the Income Tax Act 1976 immediately before its repeal by section 15 of the Income Tax Amendment Act (No 5) 1992, as if references in section 214I(2) and (3) to deferred deductions were references to any deductions, deferred or not, attributable to the relevant permit or asset, except deductions for—
 
   - **(a)** residual expenditure; and
 

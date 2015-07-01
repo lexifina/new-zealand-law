@@ -2,7 +2,7 @@
 
 *Made under s ZA 2*
 
-### Tax Administration Act 1994 (1994 No 166)
+### Tax Administration Act 1994 (1994 No 166)
 
 ### **Section 2**
 
@@ -1254,7 +1254,7 @@ Section 49, heading and subsection (1): replace by the following:
 
   - **(b)** pays to, or is required to pay to, the Commissioner under section RF 10 of the Income Tax Act 2007 NRWT for non-resident passive income that is a dividend.
 
-- **(1B)** The person must prepare and provide to the Commissioner, no later than 31 May in the following year, in the form approved by the Commissioner,—
+- **(1B)** The person must prepare and provide to the Commissioner, no later than 31 May in the following year, in the form approved by the Commissioner,—
 
   - **(a)** an NRWT withholding certificate for all NRWT withheld or paid in relation to each recipient during the year; and
 
@@ -1968,7 +1968,7 @@ A notice of entitlement issued under section 80KD—
 
 - **(3)** The Commissioner must provide the summary—
 
-  - **(a)** for a non-filing taxpayer, on or before 20 May next following the last day of the tax year in which the payment is made; and
+  - **(a)** for a non-filing taxpayer, on or before 20 May next following the last day of the tax year in which the payment is made; and
 
   - **(b)** for a filing taxpayer, on the same date that the Commissioner issues the person with an income statement for the tax year in which the payment is made.
 
@@ -3411,7 +3411,7 @@ After section 225A: insert the following:
 
   - **(d)** omitting types of income for a country or territory outside New Zealand.
 
-- **(2)** An amendment by Order in Council under subsection (1)﻿(a) or (b) is repealed on 31 December in the tax year following the tax year in which the Order in Council is made, unless Parliament otherwise enacts.
+- **(2)** An amendment by Order in Council under subsection (1)﻿(a) or (b) is repealed on 31 December in the tax year following the tax year in which the Order in Council is made, unless Parliament otherwise enacts.
 
 ### Section 226
 
@@ -3426,14 +3426,14 @@ Schedule: add Income Tax Act 2007.
 
 > Schedule 50 Part 2B: item repealed (with effect on 1 April 2008), on 6 October 2009, by section 591(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 50 section 33A(1)﻿(a)﻿(iiic): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 50 section 33A(1)﻿(a)﻿(iiic): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Schedule 50 section 33C(1)﻿(b): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 50 section 33C(1)﻿(b): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 50 section 61: item amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
-> Schedule 50 section 120KE(6)﻿(a): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 50 section 120KE(6)﻿(a): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 50 section 125(d): item repealed (with effect on 1 April 2008), on 6 October 2009, by section 591(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 50 section 141B: item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 50 section 141B: item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

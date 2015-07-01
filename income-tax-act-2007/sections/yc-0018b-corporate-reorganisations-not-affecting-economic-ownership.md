@@ -52,6 +52,6 @@
 
 ## History
 
-- Section YC 18B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 570 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YC 18B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 570 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YC 18B(2)﻿(c): amended, on 2 November 2012, by section 157 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YC 18B(3): amended, on 1 July 2012 (applying for income years beginning on or after that date), by section 134(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

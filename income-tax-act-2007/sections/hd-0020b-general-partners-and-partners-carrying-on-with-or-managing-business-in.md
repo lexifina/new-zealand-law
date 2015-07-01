@@ -16,6 +16,6 @@
 
 ## History
 
-- Section HD 20B: inserted, on 1 April 2008, by section 18(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section HD 20B: inserted, on 1 April 2008, by section 18(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section HD 20B(1) heading: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HD 20B(2) heading: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

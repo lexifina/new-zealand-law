@@ -64,12 +64,12 @@
 
 ## History
 
-- Section EE 37(3)﻿(a): substituted (with effect on 20 May 2010), on 28 May 2010, by section 79(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 37(3)﻿(ab): substituted (with effect on 20 May 2010), on 28 May 2010, by section 79(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3)﻿(a): substituted (with effect on 20 May 2010), on 28 May 2010, by section 79(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3)﻿(ab): substituted (with effect on 20 May 2010), on 28 May 2010, by section 79(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 37(3)﻿(ab)﻿(i): substituted (with effect on 20 May 2010), on 21 December 2010, by section 50 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section EE 37(3B) heading: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 37(3B): inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 37 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 37 list of defined terms *grandparented structure*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 37 list of defined terms *international aircraft*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 37 list of defined terms *New Zealand*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3B) heading: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3B): inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37 list of defined terms *grandparented structure*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37 list of defined terms *international aircraft*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37 list of defined terms *New Zealand*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

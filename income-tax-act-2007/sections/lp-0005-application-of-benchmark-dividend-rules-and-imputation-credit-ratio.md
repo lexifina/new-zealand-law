@@ -17,4 +17,4 @@
 ## History
 
 - Section LP 5(3) heading: inserted (with effect on 1 April 2008), on 17 July 2013, by section 72 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section LP 5(3): added, on 1 April 2008, by section 451 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LP 5(3): added, on 1 April 2008, by section 451 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

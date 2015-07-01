@@ -38,9 +38,9 @@
 
     - **(i)** 28 days after the end of the part period, unless subparagraph (ii) or (iii) applies; or
 
-    - **(ii)** by 15 January if the part-period falls in November; or
+    - **(ii)** by 15 January if the part-period falls in November; or
 
-    - **(iii)** by 7 May if the part period falls in March.
+    - **(iii)** by 7 May if the part period falls in March.
 
 ### Aligning taxable periods
 
@@ -50,4 +50,4 @@
 
 ## History
 
-- Section RC 25(6): substituted, on 1 April 2008, by section 536 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 25(6): substituted, on 1 April 2008, by section 536 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

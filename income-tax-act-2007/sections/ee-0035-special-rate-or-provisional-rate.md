@@ -20,9 +20,9 @@
 
 ## History
 
-- Section EE 35(2) heading: substituted (with effect on 20 May 2010), on 28 May 2010, by section 78(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 35(2) heading: substituted (with effect on 20 May 2010), on 28 May 2010, by section 78(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 35(2): substituted (with effect on 20 May 2010), on 28 May 2010, by section 78(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 35(4) heading: inserted, on 1 April 2008, by section 356 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EE 35(4): inserted, on 1 April 2008, by section 356 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EE 35 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 35 list of defined terms *special excluded depreciable property*: inserted (with effect on 20 May 2010), on 28 May 2010, by section 78(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 35(4) heading: inserted, on 1 April 2008, by section 356 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EE 35(4): inserted, on 1 April 2008, by section 356 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EE 35 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 35 list of defined terms *special excluded depreciable property*: inserted (with effect on 20 May 2010), on 28 May 2010, by section 78(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

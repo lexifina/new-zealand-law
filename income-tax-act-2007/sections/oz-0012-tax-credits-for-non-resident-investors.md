@@ -34,7 +34,7 @@
 
 ## History
 
-- Section OZ 12: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OZ 12: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OZ 12(1)﻿(b)﻿(i): amended, on 1 October 2010, by section 19(1)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 12(1)﻿(b)﻿(i): amended, on 1 October 2010, by section 19(1)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 12(1)﻿(b)﻿(ii): amended, on 1 October 2010, by section 19(1)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -42,11 +42,11 @@
 - Section OZ 12(2): amended, on 1 October 2010, by section 111(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OZ 12(2): amended, on 1 October 2010, by section 19(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 12(2): amended, on 1 October 2010, by section 19(2)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 12(2): amended (with effect from 1 April 2008), on 29 May 2008, by section 37(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section OZ 12(2): amended (with effect from 1 April 2008), on 29 May 2008, by section 37(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section OZ 12(3): amended, on 1 October 2010, by section 111(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OZ 12(3): amended, on 1 October 2010, by section 19(3)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 12(3): amended, on 1 October 2010, by section 19(3)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 12(3): amended (with effect from 1 April 2008), on 29 May 2008, by section 37(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section OZ 12(3): amended (with effect from 1 April 2008), on 29 May 2008, by section 37(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section OZ 12(4): amended, on 1 October 2010, by section 19(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 12(5): amended, on 1 October 2010, by section 19(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 12 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by section 119 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

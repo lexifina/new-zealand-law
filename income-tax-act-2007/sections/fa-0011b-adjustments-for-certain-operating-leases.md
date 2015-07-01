@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a lease is an operating lease that—
 
-  - **(a)** is entered into on or after 20 May 1999 and before 20 June 2007; and
+  - **(a)** is entered into on or after 20 May 1999 and before 20 June 2007; and
 
   - **(b)** is an arrangement, or part of an arrangement that, on 20 June 2007, meets the requirements of paragraph (c)﻿(i) to (iii) of the definition of *finance lease*; and
 
@@ -42,4 +42,4 @@
 
 ## History
 
-- Section FA 11B: inserted, on 1 April 2008, by section 406 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section FA 11B: inserted, on 1 April 2008, by section 406 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -30,4 +30,4 @@
 
 ## History
 
-- Section IS 5(2): substituted (with effect on 1 April 2008), on 7 December 2009, by section 71(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 5(2): substituted (with effect on 1 April 2008), on 7 December 2009, by section 71(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -27,5 +27,5 @@
 
 ## History
 
-- Section OB 19(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 387(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OB 19(2)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 19(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 387(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 19(2)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -32,6 +32,6 @@ The following property is not **depreciable property**:
 - Section EE 7(ab): inserted, on 1 April 2015, by section 65(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EE 7(c): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by section 65(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EE 7(e): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 46(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section EE 7 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 7 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 7 list of defined terms *depreciable intangible property*: inserted (with effect on 1 April 2008), on 17 July 2013, by section 46(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EE 7 list of defined terms *land*: inserted (with effect on 1 April 2008), on 17 July 2013, by section 46(3) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

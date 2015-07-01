@@ -85,13 +85,13 @@
 ## History
 
 - Section DB 34(2): substituted (with effect on 1 April 2008), on 7 December 2009, by section 11(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section DB 34(2): amended, on 1 April 2008, by section 338(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section DB 34(3) heading: repealed, on 1 April 2008, pursuant to section 338(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section DB 34(3): repealed, on 1 April 2008, by section 338(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section DB 34(4)﻿(a): amended, on 1 April 2008, by section 338(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 34(2): amended, on 1 April 2008, by section 338(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 34(3) heading: repealed, on 1 April 2008, pursuant to section 338(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 34(3): repealed, on 1 April 2008, by section 338(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 34(4)﻿(a): amended, on 1 April 2008, by section 338(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 34(4)﻿(b): substituted (with effect on 1 April 2008), on 7 December 2009, by section 11(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section DB 34(4)﻿(b): substituted, on 1 April 2008, by section 338(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section DB 34(5)﻿(b): substituted, on 1 April 2008, by section 338(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 34(4)﻿(b): substituted, on 1 April 2008, by section 338(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 34(5)﻿(b): substituted, on 1 April 2008, by section 338(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 34 list of defined terms *new reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 34 list of defined terms *old reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 34 list of defined terms *reporting standard*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

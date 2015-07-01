@@ -20,11 +20,11 @@
 
 ## History
 
-- Section EJ 7 heading: amended (with effect on 1 January 2010), on 7 September 2010, by section 34(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EJ 7 heading: amended, on 1 January 2010, by section 125(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EJ 7 heading: amended, on 1 April 2008, by section 362(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EJ 7(1): substituted, on 1 April 2008, by section 362(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EJ 7(1)﻿(a): substituted, on 1 January 2010, by section 125(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EJ 7(1)﻿(a): amended (with effect on 1 January 2010), on 7 September 2010, by section 34(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EJ 7 list of defined terms *government screen production payment*: repealed (with effect on 1 January 2010), on 7 September 2010, by section 34(3)﻿(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EJ 7 list of defined terms *large budget film grant*: inserted (with effect on 1 January 2010), on 7 September 2010, by section 34(3)﻿(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EJ 7 heading: amended (with effect on 1 January 2010), on 7 September 2010, by section 34(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EJ 7 heading: amended, on 1 January 2010, by section 125(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 7 heading: amended, on 1 April 2008, by section 362(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EJ 7(1): substituted, on 1 April 2008, by section 362(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EJ 7(1)﻿(a): substituted, on 1 January 2010, by section 125(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 7(1)﻿(a): amended (with effect on 1 January 2010), on 7 September 2010, by section 34(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EJ 7 list of defined terms *government screen production payment*: repealed (with effect on 1 January 2010), on 7 September 2010, by section 34(3)﻿(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EJ 7 list of defined terms *large budget film grant*: inserted (with effect on 1 January 2010), on 7 September 2010, by section 34(3)﻿(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

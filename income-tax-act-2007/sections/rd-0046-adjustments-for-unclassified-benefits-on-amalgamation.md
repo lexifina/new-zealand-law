@@ -33,11 +33,11 @@
 
 ## History
 
-- Section RD 46(2): amended, on 1 April 2009, by section 17(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 46(2) formula: amended, on 1 April 2009, by section 17(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 46(3): amended, on 1 April 2009, by section 17(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 46(3) formula: amended, on 1 April 2009, by section 17(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 46(4): amended, on 1 April 2009, by section 17(c) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 46(4) formula: amended, on 1 April 2009, by section 17(c) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 46(5): amended, on 1 April 2009, by section 17(d) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section RD 46(5) formula: amended, on 1 April 2009, by section 17(d) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 46(2): amended, on 1 April 2009, by section 17(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 46(2) formula: amended, on 1 April 2009, by section 17(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 46(3): amended, on 1 April 2009, by section 17(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 46(3) formula: amended, on 1 April 2009, by section 17(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 46(4): amended, on 1 April 2009, by section 17(c) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 46(4) formula: amended, on 1 April 2009, by section 17(c) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 46(5): amended, on 1 April 2009, by section 17(d) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 46(5) formula: amended, on 1 April 2009, by section 17(d) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).

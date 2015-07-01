@@ -19,5 +19,5 @@ An investor (a *zero-rated investor*) in a multi-rate PIE has a prescribed inves
 
 ## History
 
-- Section HM 57: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 49(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 57: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 49(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 57(d): repealed, on 2 November 2012, by section 108 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

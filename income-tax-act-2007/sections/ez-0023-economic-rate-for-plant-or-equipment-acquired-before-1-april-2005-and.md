@@ -10,9 +10,9 @@
 
     - **(i)** plant or equipment acquired before 1 April 2005:
 
-    - **(ii)** buildings acquired before 19 May 2005:
+    - **(ii)** buildings acquired before 19 May 2005:
 
-    - **(iii)** buildings acquired on or after 19 May 2005, as relationship property or from a company in the same wholly-owned group of companies, from a person who applied to the item an economic depreciation rate set under this section or a corresponding provision.
+    - **(iii)** buildings acquired on or after 19 May 2005, as relationship property or from a company in the same wholly-owned group of companies, from a person who applied to the item an economic depreciation rate set under this section or a corresponding provision.
 
 ### Rate set by Commissioner
 

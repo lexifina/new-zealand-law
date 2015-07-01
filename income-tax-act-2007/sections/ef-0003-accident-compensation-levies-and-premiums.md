@@ -8,9 +8,9 @@
 
 - **(2)** If a deduction for an ACC levy or premium has been allocated to an income year earlier than the income year in which the levy or premium becomes due and payable and, because of the time bar or for another reason, the Commissioner cannot lawfully amend the assessment for the income year, the deduction is allocated to the income year in which it was allowed.
 
-### Balance dates between 1 October and 6 April
+### Balance dates between 1 October and 6 April
 
-- **(3)** If a person’s income year ends on a balance date falling between 1 October and 6 April (both dates inclusive), an ACC levy or premium that is due on a date in schedule 3, part A, column H (Payment of provisional tax and terminal tax) is treated as if it were due and payable on the relevant date in schedule 3, part A, column G for the person’s corresponding income year.
+- **(3)** If a person’s income year ends on a balance date falling between 1 October and 6 April (both dates inclusive), an ACC levy or premium that is due on a date in schedule 3, part A, column H (Payment of provisional tax and terminal tax) is treated as if it were due and payable on the relevant date in schedule 3, part A, column G for the person’s corresponding income year.
 
 ### References to dates in schedule 3
 

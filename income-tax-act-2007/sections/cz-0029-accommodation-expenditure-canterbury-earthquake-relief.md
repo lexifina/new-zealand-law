@@ -44,7 +44,7 @@
 
 - **(7)** For the purposes of this section, the commencement and application provisions in sections 2 and 24 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 are treated as—
 
-  - **(a)** commencing on 4 September 2010:
+  - **(a)** commencing on 4 September 2010:
 
   - **(b)** applying for the person's income year that includes 4 September 2010 and for all later income years.
 

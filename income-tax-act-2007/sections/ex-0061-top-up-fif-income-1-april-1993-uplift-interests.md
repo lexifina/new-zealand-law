@@ -6,7 +6,7 @@
 
   - **(a)** has an attributing interest in a FIF for a period; and
 
-  - **(b)** held the interest on 2 July 1992; and
+  - **(b)** held the interest on 2 July 1992; and
 
   - **(c)** calculated their FIF income from the interest in the period starting on 1 April 1993 under the comparative value method or the deemed rate of return method; and
 

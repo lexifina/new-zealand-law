@@ -17,4 +17,4 @@
 ## History
 
 - Section OB 16(1): amended, on 1 April 2011, by section 96 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section OB 16(1): amended, on 1 April 2008, by section 496 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 16(1): amended, on 1 April 2008, by section 496 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

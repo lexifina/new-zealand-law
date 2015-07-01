@@ -14,7 +14,7 @@
 
   - **(a)** the day before that on which the election takes effect were the original balance date of the entity; and
 
-  - **(b)** the next 31 March after the election takes effect were a new balance date approved by the Commissioner for the entity.
+  - **(b)** the next 31 March after the election takes effect were a new balance date approved by the Commissioner for the entity.
 
 *Defined in this Act: Commissioner, non-standard income year, pay, PIE, quarter*
 

@@ -34,9 +34,9 @@
 
 ## History
 
-- Section IQ 7(1)﻿(a): amended (with effect on 1 April 2008), on 7 December 2009, by section 66(1)﻿(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IQ 7(1)﻿(b): amended (with effect on 1 April 2008), on 7 December 2009, by section 66(1)﻿(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IQ 7(2)﻿(a): amended (with effect on 1 April 2008), on 7 December 2009, by section 66(2)﻿(a)﻿(i) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IQ 7(2)﻿(a): amended (with effect on 1 April 2008), on 7 December 2009, by section 66(2)﻿(a)﻿(ii) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IQ 7(2)﻿(b): amended (with effect on 1 April 2008), on 7 December 2009, by section 66(2)﻿(b)﻿(i) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IQ 7(2)﻿(b): amended (with effect on 1 April 2008), on 7 December 2009, by section 66(2)﻿(b)﻿(ii) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IQ 7(1)﻿(a): amended (with effect on 1 April 2008), on 7 December 2009, by section 66(1)﻿(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IQ 7(1)﻿(b): amended (with effect on 1 April 2008), on 7 December 2009, by section 66(1)﻿(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IQ 7(2)﻿(a): amended (with effect on 1 April 2008), on 7 December 2009, by section 66(2)﻿(a)﻿(i) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IQ 7(2)﻿(a): amended (with effect on 1 April 2008), on 7 December 2009, by section 66(2)﻿(a)﻿(ii) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IQ 7(2)﻿(b): amended (with effect on 1 April 2008), on 7 December 2009, by section 66(2)﻿(b)﻿(i) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IQ 7(2)﻿(b): amended (with effect on 1 April 2008), on 7 December 2009, by section 66(2)﻿(b)﻿(ii) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

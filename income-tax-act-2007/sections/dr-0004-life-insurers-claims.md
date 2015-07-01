@@ -21,7 +21,7 @@
 
 ## History
 
-- Section DR 4: added, on 1 July 2010, by section 94(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DR 4: added, on 1 July 2010, by section 94(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DR 4 heading: replaced (with effect on 1 July 2010), on 27 February 2014, by section 39(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DR 4(2): replaced, on 27 February 2014, by section 39(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DR 4(3): amended (with effect on 1 July 2010), on 27 February 2014, by section 39(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

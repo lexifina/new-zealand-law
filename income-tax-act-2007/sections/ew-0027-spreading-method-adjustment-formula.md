@@ -46,5 +46,5 @@
 
 ## History
 
-- Section EW 27(9) heading: added, on 26 September 2010, by section 40 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EW 27(9): added, on 26 September 2010, by section 40 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EW 27(9) heading: added, on 26 September 2010, by section 40 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EW 27(9): added, on 26 September 2010, by section 40 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

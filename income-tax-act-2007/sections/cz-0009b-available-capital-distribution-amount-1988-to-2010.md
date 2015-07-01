@@ -67,6 +67,6 @@
 ## History
 
 - Section CZ 9B: inserted, on 1 April 2010, by section 67 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CZ 9B(2)﻿(c): amended (with effect on 1 April 2010), on 7 September 2010, by section 19 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section CZ 9B(6) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 9(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section CZ 9B(6): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 9(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section CZ 9B(2)﻿(c): amended (with effect on 1 April 2010), on 7 September 2010, by section 19 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CZ 9B(6) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 9(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section CZ 9B(6): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 9(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

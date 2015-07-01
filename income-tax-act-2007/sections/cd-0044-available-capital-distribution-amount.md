@@ -42,7 +42,7 @@
 
 - **(5)** A capital gain amount is treated as still being available for distribution to the extent to which—
 
-  - **(a)** it has been applied to pay up a bonus issue made after 30 September 1988; and
+  - **(a)** it has been applied to pay up a bonus issue made after 30 September 1988; and
 
   - **(b)** the bonus issue is a non-taxable bonus issue; and
 
@@ -59,9 +59,9 @@
 
 - **(7)** For the purposes of this section, a company derives a capital gain amount if,—
 
-  - **(a)** after 31 March 1988, it disposes of capital property for an amount of consideration that is more than the cost of the property to the company, including a disposal that the company is treated as making under section DB 26 (Amount from profit-making undertaking or scheme and not already in income) or DB 27 (Amount from major development or division and not already in income); the capital gain amount is the excess; or
+  - **(a)** after 31 March 1988, it disposes of capital property for an amount of consideration that is more than the cost of the property to the company, including a disposal that the company is treated as making under section DB 26 (Amount from profit-making undertaking or scheme and not already in income) or DB 27 (Amount from major development or division and not already in income); the capital gain amount is the excess; or
 
-  - **(b)** after 31 March 1988, it receives a capital gain, including a gift, and no part is assessable income of the company; the capital gain amount is the amount of the capital gain; or
+  - **(b)** after 31 March 1988, it receives a capital gain, including a gift, and no part is assessable income of the company; the capital gain amount is the amount of the capital gain; or
 
   - **(c)** an amount is derived by the company from another company on liquidation of the other company that is excluded from being a dividend as a result of section CD 26(2)﻿(b) and this section; or
 

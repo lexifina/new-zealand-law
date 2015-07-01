@@ -35,7 +35,7 @@
 
 ## History
 
-- Section IA 5(1): substituted (with effect on 1 April 2008), on 7 December 2009, by section 57(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 5(4): substituted (with effect on 1 April 2008), on 7 December 2009, by section 57(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 5(6) *minimum market value interest*: amended (with effect on 1 April 2008), on 7 December 2009, by section 57(3)﻿(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 5(6) *minimum voting interest*: amended (with effect on 1 April 2008), on 7 December 2009, by section 57(3)﻿(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 5(1): substituted (with effect on 1 April 2008), on 7 December 2009, by section 57(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 5(4): substituted (with effect on 1 April 2008), on 7 December 2009, by section 57(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 5(6) *minimum market value interest*: amended (with effect on 1 April 2008), on 7 December 2009, by section 57(3)﻿(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 5(6) *minimum voting interest*: amended (with effect on 1 April 2008), on 7 December 2009, by section 57(3)﻿(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

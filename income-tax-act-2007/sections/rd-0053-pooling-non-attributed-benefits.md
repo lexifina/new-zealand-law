@@ -39,7 +39,7 @@
 ## History
 
 - Section RD 53(4)﻿(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 66(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 53(4)﻿(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 66(1)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 53(4)﻿(a): amended, on 1 April 2009, by section 31(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 53(4)﻿(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 66(1)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 53(4)﻿(a): amended, on 1 April 2009, by section 31(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RD 53(4)﻿(b): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 66(2)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section RD 53(4)﻿(b): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 66(1)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 53(4)﻿(b): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 66(1)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

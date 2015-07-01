@@ -6,4 +6,4 @@ In an income year in which a company that is not a qualifying company becomes a 
 
 ## History
 
-- Section HA 21: amended (with effect on 1 April 2008), on 7 December 2009, by section 42 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HA 21: amended (with effect on 1 April 2008), on 7 December 2009, by section 42 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

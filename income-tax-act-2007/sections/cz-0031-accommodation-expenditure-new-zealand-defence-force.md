@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the period that starts on 6 December 2012 and ends on 31 March 2015 for the purposes of section CE 1(1B) (Amounts derived in connection with employment) when—
+- **(1)** This section applies for the period that starts on 6 December 2012 and ends on 31 March 2015 for the purposes of section CE 1(1B) (Amounts derived in connection with employment) when—
 
   - **(a)** accommodation is provided to a person who is a member of the Defence Force by the Navy, Army, or Air Force, as those terms are defined in the Defence Act 1990; and
 

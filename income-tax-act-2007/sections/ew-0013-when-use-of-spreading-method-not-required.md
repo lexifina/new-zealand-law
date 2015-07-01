@@ -16,5 +16,5 @@
 
 ## History
 
-- Section EW 13(2): substituted, on 1 April 2009, by section 6(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 13(2): substituted, on 1 April 2009, by section 6(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section EW 13(2): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

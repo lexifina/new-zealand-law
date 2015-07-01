@@ -24,7 +24,7 @@
 ### Assessment of average value
 
 - **(4)** For the purpose of calculating a herd value ratio, a person must obtain from a recognised livestock valuer an assessment of the value of an average animal of that person in each applicable class of livestock.
-  The value is determined as at the 30 April that is closest to the day on which the national average market values are set.
+  The value is determined as at the 30 April that is closest to the day on which the national average market values are set.
 
 ### Calculation of herd value ratio
 

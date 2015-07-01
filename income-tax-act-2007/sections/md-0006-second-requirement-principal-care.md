@@ -16,8 +16,8 @@
 
 ## History
 
-- Section MD 6(1): amended, on 1 April 2008, by section 471(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 6(1): amended, on 1 April 2008, by section 471(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 6(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 358(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 6(3): added (with effect on 1 April 2008), on 6 October 2009, by section 358(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section MD 6 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 471(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 6 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 471(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 6 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 471(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 6 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 471(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

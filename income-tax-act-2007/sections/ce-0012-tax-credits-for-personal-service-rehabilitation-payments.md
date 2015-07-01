@@ -12,4 +12,4 @@
 
 ## History
 
-- Section CE 12: substituted, on 1 July 2008, by section 319 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CE 12: substituted, on 1 July 2008, by section 319 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

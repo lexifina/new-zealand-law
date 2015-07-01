@@ -4,11 +4,11 @@
 
 - **(1)** This section applies to—
 
-  - **(a)** interest derived from money lent under a binding contract entered into on or after 29 July 1983; and
+  - **(a)** interest derived from money lent under a binding contract entered into on or after 29 July 1983; and
 
   - **(b)** a redemption payment made on a commercial bill to which both the following apply; **issue** is defined in section 2 of the Bills of Exchange Act 1908:
 
-    - **(i)** it was issued on or after 29 July 1983; and
+    - **(i)** it was issued on or after 29 July 1983; and
 
     - **(ii)** it was not issued under a binding contract entered into before that date.
 

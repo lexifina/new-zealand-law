@@ -26,7 +26,7 @@
 
 ## History
 
-- Section DB 35(1): substituted, on 1 April 2008, by section 339 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 35(1): substituted, on 1 April 2008, by section 339 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 35(1) *new reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 12 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 35(1) *new reporting standard*: amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section DB 35(1) *old reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 12 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

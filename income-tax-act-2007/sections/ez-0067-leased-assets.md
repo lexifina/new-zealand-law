@@ -12,4 +12,4 @@
 
 ## History
 
-- Section EZ 67: inserted (with effect on 31 December 2012), on 17 July 2013, by section 54 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EZ 67: inserted (with effect on 31 December 2012), on 17 July 2013, by section 54 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

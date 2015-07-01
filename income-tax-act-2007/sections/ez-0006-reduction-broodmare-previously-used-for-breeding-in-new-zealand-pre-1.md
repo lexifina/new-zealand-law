@@ -4,7 +4,7 @@
 
 - **(1)** This section applies to a broodmare that section EC 39(1) or (2) (First income year in breeding business) applies to,—
 
-  - **(a)** before 1 August 2006; or
+  - **(a)** before 1 August 2006; or
 
   - **(b)** for an income year ending on or after 1 August 2006, if a requirement of paragraphs (a) to (c) of section EC 39(1) or (2) is first met before 1 August 2006.
 

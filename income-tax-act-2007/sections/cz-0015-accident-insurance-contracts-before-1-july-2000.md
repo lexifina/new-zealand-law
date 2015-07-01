@@ -1,4 +1,4 @@
-# Section CZ 15: Accident insurance contracts before 1 July 2000
+# Section CZ 15: Accident insurance contracts before 1 July 2000
 
 A premium or contribution referred to in section CX 16(2) (Contributions to life or health insurance) is—
 

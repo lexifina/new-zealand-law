@@ -16,5 +16,5 @@
 
 ## History
 
-- Section EB 23 heading: amended, on 1 April 2009, by section 5(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
-- Section EB 23(1)﻿(b): amended, on 1 April 2009, by section 5(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EB 23 heading: amended, on 1 April 2009, by section 5(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EB 23(1)﻿(b): amended, on 1 April 2009, by section 5(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).

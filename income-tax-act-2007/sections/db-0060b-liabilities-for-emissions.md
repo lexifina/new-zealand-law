@@ -21,5 +21,5 @@
 ## History
 
 - Section DB 60B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 81(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DB 60B(1): substituted (with effect on 1 January 2009), on 7 September 2010, by section 21(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section DB 60B list of defined terms *emissions unit*: inserted (with effect on 1 January 2009), on 7 September 2010, by section 21(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DB 60B(1): substituted (with effect on 1 January 2009), on 7 September 2010, by section 21(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section DB 60B list of defined terms *emissions unit*: inserted (with effect on 1 January 2009), on 7 September 2010, by section 21(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

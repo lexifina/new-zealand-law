@@ -34,7 +34,7 @@
 
 ## History
 
-- Section LF 1(1): amended, on 1 April 2008, by section 445 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LF 1(1): amended, on 1 April 2008, by section 445 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LF 1(4) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 328(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LF 1(4): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 328(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LF 1 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 328(2)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

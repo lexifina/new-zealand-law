@@ -32,9 +32,9 @@
 
 ## History
 
-- Section EY 19: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 19: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 19(1)﻿(a): amended (with effect on 1 July 2010), on 27 February 2014, by section 61(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 19(1)﻿(d): amended (with effect on 1 July 2010), on 27 February 2014, by section 61(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EY 19(1)﻿(db): inserted (with effect on 1 July 2010), on 27 February 2014, by section 61(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section EY 19(2): amended, on 1 July 2010 (applying for all income years beginning on or after 1 July 2010), by section 35(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 19(2): amended, on 1 July 2010 (applying for all income years beginning on or after 1 July 2010), by section 35(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 19(3): amended, on 27 February 2014, by section 61(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

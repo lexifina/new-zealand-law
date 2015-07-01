@@ -10,7 +10,7 @@
 
 - **(2)** **Reinsurance grandparenting start day** means—
 
-  - **(a)** 1 July 2010, if the life insurer does not have an early life regime application day; or
+  - **(a)** 1 July 2010, if the life insurer does not have an early life regime application day; or
 
   - **(b)** a life insurer's early life regime application day, if the life insurer has an early life regime application day.
 

@@ -40,16 +40,16 @@
 
 ## History
 
-- Section MD 2(1): amended, on 1 April 2008, by section 467(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 2(2)﻿(a): amended, on 1 April 2008, by section 467(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 2(2)﻿(c)﻿(i): amended, on 1 April 2008, by section 467(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 2(2)﻿(c)﻿(ii): amended, on 1 April 2008, by section 467(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 2(1): amended, on 1 April 2008, by section 467(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 2(2)﻿(a): amended, on 1 April 2008, by section 467(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 2(2)﻿(c)﻿(i): amended, on 1 April 2008, by section 467(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 2(2)﻿(c)﻿(ii): amended, on 1 April 2008, by section 467(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 2(3) heading: replaced, on 1 April 2015 (applying for dependent children born on or after that date), by section 5(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 2(3): replaced, on 1 April 2015 (applying for dependent children born on or after that date), by section 5(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 2(4) heading: inserted, on 1 April 2015 (applying for dependent children born on or after that date), by section 5(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 2(4): inserted, on 1 April 2015 (applying for dependent children born on or after that date), by section 5(1) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
-- Section MD 2 list of defined terms *family support*: repealed, on 1 April 2008, by section 467(6)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 2 list of defined terms *family tax credit*: inserted, on 1 April 2008, by section 467(6)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 2 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 467(6)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 2 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 467(6)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 2 list of defined terms *family support*: repealed, on 1 April 2008, by section 467(6)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 2 list of defined terms *family tax credit*: inserted, on 1 April 2008, by section 467(6)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 2 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 467(6)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 2 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 467(6)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 2 list of defined terms *parental entitlement period*: inserted, on 1 April 2015 (applying for dependent children born on or after that date), by section 5(2) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).

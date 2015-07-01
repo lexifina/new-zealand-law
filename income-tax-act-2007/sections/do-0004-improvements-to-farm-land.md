@@ -58,7 +58,7 @@
 
 ### Amount, and timing, for non-listed horticultural plants
 
-- **(6)** When non-listed horticultural plants described in schedule 20, part A, clause 9 have ceased to exist, or to be used in deriving income, on or after 16 December 1991,—
+- **(6)** When non-listed horticultural plants described in schedule 20, part A, clause 9 have ceased to exist, or to be used in deriving income, on or after 16 December 1991,—
 
   - **(a)** subsection (4) does not apply; and
 

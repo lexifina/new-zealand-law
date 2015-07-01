@@ -73,7 +73,7 @@
 
 > Heading: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 26(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
-> Heading: added, on 1 April 2008, by section 5(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+> Heading: added, on 1 April 2008, by section 5(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 > Heading: substituted (with effect on 1 January 2009), on 6 October 2009, by section 10 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -564,7 +564,7 @@
 
 > Heading: amended, on 1 April 2014, by section 18 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-> Heading: inserted, on 1 April 2008, by section 8(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+> Heading: inserted, on 1 April 2008, by section 8(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 > Heading: inserted (with effect on 31 December 2012), on 17 July 2013, by section 18 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
@@ -698,7 +698,7 @@
 
 > Heading: inserted (with effect on 26 September 2008), on 6 October 2009, by section 61 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: added, on 1 April 2008, by section 9(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+> Heading: added, on 1 April 2008, by section 9(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 > Heading: added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 36 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
@@ -849,7 +849,7 @@
 
 #### Subpart CZ: Terminating provisions
 
-- [Section CZ 1: Share purchase agreement income before 19 July 1968](sections/cz-0001-share-purchase-agreement-income-before-19-july-1968.md)
+- [Section CZ 1: Share purchase agreement income before 19 July 1968](sections/cz-0001-share-purchase-agreement-income-before-19-july-1968.md)
 - [Section CZ 2: Mining company’s 1970–71 tax year](sections/cz-0002-mining-companys-197071-tax-year.md) *(repealed)*
 - [Section CZ 3: Exchange variations on 8 August 1975](sections/cz-0003-exchange-variations-on-8-august-1975.md)
 - [Section CZ 4: Mineral mining: company making loan before 1 April 1979](sections/cz-0004-mineral-mining-company-making-loan-before-1-april-1979.md) *(repealed)*
@@ -864,7 +864,7 @@
 - [Section CZ 12: General insurance with risk period straddling 1 July 1993](sections/cz-0012-general-insurance-with-risk-period-straddling-1-july-1993.md)
 - [Section CZ 13: Treatment of units and interests in unit trusts and group investment funds on issue as at 1 April 1996](sections/cz-0013-treatment-of-units-and-interests-in-unit-trusts-and-group-investment-f.md)
 - [Section CZ 14: Treatment of superannuation fund interests in group investment funds on 1 April 1999](sections/cz-0014-treatment-of-superannuation-fund-interests-in-group-investment-funds-o.md)
-- [Section CZ 15: Accident insurance contracts before 1 July 2000](sections/cz-0015-accident-insurance-contracts-before-1-july-2000.md)
+- [Section CZ 15: Accident insurance contracts before 1 July 2000](sections/cz-0015-accident-insurance-contracts-before-1-july-2000.md)
 - [Section CZ 16: Interest payable to exiting company: 2001](sections/cz-0016-interest-payable-to-exiting-company-2001.md)
 - [Section CZ 17: Dividend of exiting company: 2001](sections/cz-0017-dividend-of-exiting-company-2001.md)
 - [Section CZ 18: Benefit provider approved within 6 months of 25 November 2003](sections/cz-0018-benefit-provider-approved-within-6-months-of-25-november-2003.md)
@@ -902,17 +902,17 @@
 
 > Heading: inserted (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 21(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
-> Heading: inserted, on 1 April 2008, by section 341 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Heading: inserted, on 1 April 2008, by section 341 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Heading: repealed (with effect on 30 June 2009 and applying for a person and income years beginning on or after 1 July 2009, except if the person meets the following requirements: applying for a person and the 2015–16 and later income years if the person takes a tax position, for an income year beginning on or after 1 July 2009, inconsistent with section 49(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014, and in a tax return filed before 22 November 2013), on 30 June 2014, pursuant to section 49(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 > Heading: substituted (with effect on 1 January 2009), on 6 October 2009, by section 80 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: added, on 1 April 2009, by section 4 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+> Heading: added, on 1 April 2009, by section 4 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 
 > Heading: inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 50(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
-> Heading: added (with effect on 20 May 2010), on 28 May 2010 (applying for capital contributions derived after 20 May 2010), by section 76(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+> Heading: added (with effect on 20 May 2010), on 28 May 2010 (applying for capital contributions derived after 20 May 2010), by section 76(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 
 *Taxes and other amounts*
@@ -1326,7 +1326,7 @@
 
 #### Subpart DV: Expenditure specific to certain entities
 
-> Heading: inserted, on 1 April 2008, by section 10(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+> Heading: inserted, on 1 April 2008, by section 10(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 > Heading: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 45(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
@@ -1465,7 +1465,7 @@
 
 #### Subpart EC: Valuation of livestock
 
-> Heading: inserted (with effect on 1 April 2009), on 6 October 2009, by section 114(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted (with effect on 1 April 2009), on 6 October 2009, by section 114(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Introductory provisions*
@@ -2107,17 +2107,17 @@
 
 #### Subpart EX: Controlled foreign company and foreign investment fund rules
 
-> Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 160 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 160 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 163(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 163(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted (with effect on 30 June 2009), on 2 November 2012, by section 52(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+> Heading: inserted (with effect on 30 June 2009), on 2 November 2012, by section 52(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 
 *Controlled foreign company (CFC) rules*
@@ -2289,23 +2289,23 @@
 
 #### Subpart EY: Life insurance rules
 
-> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Introductory provisions*
@@ -2875,7 +2875,7 @@
 
 #### Subpart FZ: Terminating provisions
 
-> Heading: inserted (with effect on 4 September 2010), on 2 November 2012 (applying for income years ending after 4 September 2010 and before the 2016–17 income year), by section 73(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+> Heading: inserted (with effect on 4 September 2010), on 2 November 2012 (applying for income years ending after 4 September 2010 and before the 2016–17 income year), by section 73(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 
 *Debentures*
@@ -2912,9 +2912,9 @@
 
 > Heading: replaced, on 1 April 2014, by section 77 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
-> Heading: substituted, on 1 April 2008, by section 408(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Heading: substituted, on 1 April 2008, by section 408(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Heading: added, on 1 April 2008, by section 17(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+> Heading: added, on 1 April 2008, by section 17(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 > Heading: inserted, on 1 April 2015, by section 120 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
@@ -3335,11 +3335,11 @@
 
 #### Subpart HG: Joint venturers, partners, and partnerships
 
-> Subpart HG: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+> Subpart HG: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
-> Heading: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+> Heading: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
-> Heading: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+> Heading: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 
 *Joint venturers*
@@ -3647,7 +3647,7 @@
 
 > Heading: added (with effect on 1 April 2008), on 6 October 2009, by section 294(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: amended (with effect on 1 June 2010), on 7 September 2010, by section 76 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+> Heading: amended (with effect on 1 June 2010), on 7 September 2010, by section 76 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 > Heading: inserted (with effect on 14 April 2014), on 30 June 2014, by section 128 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
@@ -3846,7 +3846,7 @@
 
 #### Subpart LB: Tax credits for payments, deductions, and family payments
 
-> Subpart LB heading: substituted, on 1 April 2008, by section 436 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Subpart LB heading: substituted, on 1 April 2008, by section 436 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 - [Section LB 1: Tax credits for PAYE income payments](sections/lb-0001-tax-credits-for-paye-income-payments.md)
 - [Section LB 2: Tax credits for provisional tax payments](sections/lb-0002-tax-credits-for-provisional-tax-payments.md)
@@ -3859,7 +3859,7 @@
 
 #### Subpart LC: Tax credits for natural persons
 
-> Heading: repealed (with effect from 1 April 2008), on 29 May 2008, by section 24(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+> Heading: repealed (with effect from 1 April 2008), on 29 May 2008, by section 24(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 > Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)﻿(a) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
@@ -3871,7 +3871,7 @@
 
 > Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)﻿(i) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
-> Heading: added, on 1 April 2009, by section 31 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+> Heading: added, on 1 April 2009, by section 31 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 
 *Tax credits for persons on low incomes*
@@ -3963,7 +3963,7 @@
 
 #### Subpart LH: Tax credits for expenditure on research and development
 
-> Subpart LH: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Subpart LH: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 - [Section LH 1: Who this subpart applies to](sections/lh-0001-who-this-subpart-applies-to.md) *(repealed)*
 - [Section LH 2: Tax credits relating to expenditure on research and development](sections/lh-0002-tax-credits-relating-to-expenditure-on-research-and-development.md) *(repealed)*
@@ -4183,13 +4183,13 @@
 
 #### Subpart MD: Abating WFF tax credits
 
-> Subpart MD heading: substituted, on 1 April 2008, by section 465 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Subpart MD heading: substituted, on 1 April 2008, by section 465 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Heading: substituted, on 1 April 2008, by section 468(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Heading: substituted, on 1 April 2008, by section 468(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Heading: substituted, on 1 April 2008, by section 469(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Heading: substituted, on 1 April 2008, by section 469(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Heading: substituted, on 1 April 2008, by section 476(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Heading: substituted, on 1 April 2008, by section 476(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 
 *Calculating amount of credit*
@@ -4225,7 +4225,7 @@
 
 #### Subpart ME: Minimum family tax credit
 
-> Subpart ME heading: substituted, on 1 April 2008, by section 479 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Subpart ME heading: substituted, on 1 April 2008, by section 479 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 - [Section ME 1: Minimum family tax credit](sections/me-0001-minimum-family-tax-credit.md)
 - [Section ME 2: Meaning of employment for this subpart](sections/me-0002-meaning-of-employment-for-this-subpart.md)
@@ -4238,7 +4238,7 @@
 - [Section MF 3: Calculating amount of interim WFF tax credit](sections/mf-0003-calculating-amount-of-interim-wff-tax-credit.md)
 - [Section MF 4: Requirements for calculating instalment of tax credit](sections/mf-0004-requirements-for-calculating-instalment-of-tax-credit.md)
 - [Section MF 4B: Calculation of instalments: 1 April 2008 to 30 September 2008](sections/mf-0004b-calculation-of-instalments-1-april-2008-to-30-september-2008.md) *(repealed)*
-- [Section MF 4C: Calculation of instalments: 1 October 2008 to 31 March 2009](sections/mf-0004c-calculation-of-instalments-1-october-2008-to-31-march-2009.md) *(repealed)*
+- [Section MF 4C: Calculation of instalments: 1 October 2008 to 31 March 2009](sections/mf-0004c-calculation-of-instalments-1-october-2008-to-31-march-2009.md) *(repealed)*
 - [Section MF 4D: Calculation of instalments: 1 April 2010 to 30 September 2010](sections/mf-0004d-calculation-of-instalments-1-april-2010-to-30-september-2010.md)
 - [Section MF 4E: Calculation of instalments: 1 October 2010 to 31 March 2011](sections/mf-0004e-calculation-of-instalments-1-october-2010-to-31-march-2011.md)
 - [Section MF 5: Recovery of overpaid tax credit](sections/mf-0005-recovery-of-overpaid-tax-credit.md)
@@ -4247,9 +4247,9 @@
 
 #### Subpart MK: Tax credits for KiwiSaver schemes and complying superannuation funds
 
-> Heading: inserted, on 1 April 2008, by section 126 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Heading: inserted, on 1 April 2008, by section 126 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Heading: repealed, on 1 April 2009, by section 54 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+> Heading: repealed, on 1 April 2009, by section 54 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 - [Section MK 1: Tax credits for superannuation contributions](sections/mk-0001-tax-credits-for-superannuation-contributions.md)
 
@@ -4462,25 +4462,25 @@
 
 #### Subpart OC: Foreign dividend payment accounts (FDPA)
 
-> Heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 412 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 412 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: repealed, on 1 July 2010, by section 418(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed, on 1 July 2010, by section 418(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O3 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O3 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O3 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O3 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O3 row 5: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O3 row 5: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O3 row 6: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O3 row 6: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O3 row 7: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O3 row 7: repealed (with effect on 30 June 2009), on 6 October 2009, by section 419(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O4 row 5: substituted (with effect on 1 April 2008), on 6 October 2009, by section 420(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O4 row 5: substituted (with effect on 1 April 2008), on 6 October 2009, by section 420(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O4 row 8: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 133(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
-> Table O4 row 9: substituted, on 1 July 2010, by section 420(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O4 row 9: substituted, on 1 July 2010, by section 420(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O4 row 10: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
@@ -4626,13 +4626,13 @@
 
 > Heading: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 109(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 433(1) the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 433(1) the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: repealed (with effect on 30 June 2009), on 7 September 2010, by section 104 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+> Heading: repealed (with effect on 30 June 2009), on 7 September 2010, by section 104 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 > Table O7: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 110(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-> Table O8: repealed (with effect on 30 June 2009), on 6 October 2009, by section 437(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O8: repealed (with effect on 30 June 2009), on 6 October 2009, by section 437(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Introductory provision*
@@ -4729,7 +4729,7 @@
 
 #### Subpart OJ: Policyholder credit accounts (PCA)
 
-> Subpart OJ: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Subpart OJ: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -4745,7 +4745,7 @@
 
 > Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -4755,7 +4755,7 @@
 
 > Table O15: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O16: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O16: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Introductory provision*
@@ -4817,7 +4817,7 @@
 
 #### Subpart OK: Maori authority credit accounts (MACA)
 
-> Table O18 row 6B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 444(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O18 row 6B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 444(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O18 row 7: amended (with effect on 1 April 2008), on 7 December 2009, by section 94 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -4872,29 +4872,29 @@
 
 #### Subpart OP: Memorandum accounts of consolidated groups
 
-> Table O20 row 7B: inserted, on 1 July 2010, by section 460(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O20 row 7B: inserted, on 1 July 2010, by section 460(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O20 row 9: substituted (with effect on 1 April 2008), on 6 October 2009, by section 460(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O20 row 9: substituted (with effect on 1 April 2008), on 6 October 2009, by section 460(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O20 row 12: repealed (with effect on 30 June 2009), on 6 October 2009, by section 460(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O20 row 12: repealed (with effect on 30 June 2009), on 6 October 2009, by section 460(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O20 row 16: amended (with effect on 1 April 2008), on 7 December 2009, by section 96 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
-> Table O20 row 18: substituted, on 1 July 2010, by section 460(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O20 row 18: substituted, on 1 July 2010, by section 460(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O21 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 468(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O21 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 468(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O21 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by section 468(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O21 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by section 468(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O21 row 7: repealed (with effect on 30 June 2009), on 6 October 2009, by section 468(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O21 row 7: repealed (with effect on 30 June 2009), on 6 October 2009, by section 468(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O21 row 8: repealed (with effect on 30 June 2009), on 6 October 2009, by section 468(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O21 row 8: repealed (with effect on 30 June 2009), on 6 October 2009, by section 468(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O22 row 8: repealed (with effect on 30 June 2009), on 6 October 2009, by section 469(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O22 row 8: repealed (with effect on 30 June 2009), on 6 October 2009, by section 469(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O22 row 11: amended (with effect on 1 April 2008), on 7 December 2009, by section 98 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
-> Table O22 row 12: substituted, on 1 July 2010, by section 469(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O22 row 12: substituted, on 1 July 2010, by section 469(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 112(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
@@ -4918,25 +4918,25 @@
 
 > Heading: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 122(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 479(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 479(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: repealed (with effect on 30 June 2009), on 7 September 2010, by section 110 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+> Heading: repealed (with effect on 30 June 2009), on 7 September 2010, by section 110 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 > Table O25: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by section 124(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-> Table O26: repealed (with effect on 30 June 2009), on 6 October 2009, by section 482(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O26: repealed (with effect on 30 June 2009), on 6 October 2009, by section 482(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: repealed, on 1 July 2010, by section 483(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed, on 1 July 2010, by section 483(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: repealed, on 1 July 2010, by section 483(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed, on 1 July 2010, by section 483(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: repealed, on 1 July 2010, by section 483(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed, on 1 July 2010, by section 483(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: repealed, on 1 July 2010, by section 483(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed, on 1 July 2010, by section 483(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O27: repealed, on 1 July 2010, by section 484(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O27: repealed, on 1 July 2010, by section 484(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O28: repealed, on 1 July 2010, by section 484(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O28: repealed, on 1 July 2010, by section 484(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Introductory provisions*
@@ -5570,9 +5570,9 @@
 
 #### Subpart RH: Withholding tax on retirement scheme contributions
 
-> Subpart RH: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Subpart RH: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Heading: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Heading: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 - [Section RH 1: RSCT rules and their application](sections/rh-0001-rsct-rules-and-their-application.md)
 - [Section RH 2: Retirement scheme contributions](sections/rh-0002-retirement-scheme-contributions.md)
@@ -5895,7 +5895,8 @@
 
 ## Other content
 
-| *Flowchart B2: Calculating and satisfying income tax liabilities* |
-| --- |
+### **Flowchart B1: Outline of Part______**
+
+### **Flowchart B2: Calculating and satisfying income tax liabilities**
 
 > Flowchart B2: amended (with effect on 1 April 2008), on 7 December 2009, by section 4 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

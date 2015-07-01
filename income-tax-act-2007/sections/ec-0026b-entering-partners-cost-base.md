@@ -37,4 +37,4 @@
 
 ## History
 
-- Section EC 26B: inserted (with effect on 1 April 2009), on 6 October 2009, by section 114(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EC 26B: inserted (with effect on 1 April 2009), on 6 October 2009, by section 114(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

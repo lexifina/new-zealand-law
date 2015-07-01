@@ -17,4 +17,4 @@
 
 ## History
 
-- Section OP 74: substituted, on 1 July 2010, by section 467(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 74: substituted, on 1 July 2010, by section 467(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

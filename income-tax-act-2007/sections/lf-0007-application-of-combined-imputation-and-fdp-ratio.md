@@ -24,5 +24,5 @@
 
 ## History
 
-- Section LF 7(3) heading: added, on 1 April 2008, by section 447 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LF 7(3): added, on 1 April 2008, by section 447 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LF 7(3) heading: added, on 1 April 2008, by section 447 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LF 7(3): added, on 1 April 2008, by section 447 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

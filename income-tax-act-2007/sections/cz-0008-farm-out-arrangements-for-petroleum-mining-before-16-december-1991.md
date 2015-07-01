@@ -2,7 +2,7 @@
 
 ### Excluded income
 
-- **(1)** Excess expenditure under a farm-out arrangement entered into before 16 December 1991 is excluded income of the transferor.
+- **(1)** Excess expenditure under a farm-out arrangement entered into before 16 December 1991 is excluded income of the transferor.
 
 ### Some definitions
 

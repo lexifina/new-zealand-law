@@ -12,4 +12,4 @@ For the purposes of this subpart, a group of persons described in 1 of the follo
 
 ## History
 
-- Section MK 15: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 15: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

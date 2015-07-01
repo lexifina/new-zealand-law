@@ -6,4 +6,4 @@ A person who is a partner has an amount of excluded income to the extent to whic
 
 ## History
 
-- Section CX 62: added, on 1 April 2008, by section 9(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section CX 62: added, on 1 April 2008, by section 9(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

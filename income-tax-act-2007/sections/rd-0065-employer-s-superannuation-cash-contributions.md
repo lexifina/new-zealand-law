@@ -73,20 +73,20 @@
 - Section RD 65(3): amended (with effect on 1 April 2012), on 2 November 2012, by section 140(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RD 65(4) heading: repealed, on 1 April 2012, pursuant to section 9(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section RD 65(4): repealed, on 1 April 2012, by section 9(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
-- Section RD 65(5) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section RD 65(5): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section RD 65(6) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section RD 65(6): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section RD 65(7) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section RD 65(7): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section RD 65(8) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section RD 65(8): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section RD 65(9) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section RD 65(9): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section RD 65(10) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section RD 65(10): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section RD 65(11) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section RD 65(11): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(5) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(5): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(6) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(6): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(7) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(7): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(8) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(8): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(9) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(9): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(10) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(10): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(11) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(11): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section RD 65(12) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 519(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 65(12): repealed (with effect on 1 April 2008), on 6 October 2009, by section 519(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 65(13) heading: repealed, on 1 April 2012, pursuant to section 9(2) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).

@@ -16,15 +16,15 @@
 
   - **(a)** has force and effect despite any provision in this Act or any other Inland Revenue Act:
 
-  - **(b)** may come into force on or after 1 July 2005:
+  - **(b)** may come into force on or after 1 July 2005:
 
-  - **(c)** may apply for Australian financial years commencing on or after 1 July 2005.
+  - **(c)** may apply for Australian financial years commencing on or after 1 July 2005.
 
 ### Definitions
 
 - **(3)** In this section,—
 
-  **Australian financial year** means a year starting on and including 1 July
+  **Australian financial year** means a year starting on and including 1 July
 
   **wine** has the meaning given in section 31-1 of A New Tax System (Wine Equalisation Tax) Act 1999 (Aust) and regulations made under that Act.
 

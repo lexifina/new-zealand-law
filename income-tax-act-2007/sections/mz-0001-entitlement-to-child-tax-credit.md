@@ -10,7 +10,7 @@
 
 ### Entitlement
 
-- **(2)** If the person maintains continuously their entitlement after 31 March 2006, they remain entitled to receive the child tax credit for entitlement periods after that date.
+- **(2)** If the person maintains continuously their entitlement after 31 March 2006, they remain entitled to receive the child tax credit for entitlement periods after that date.
 
 ### When another person entitled to credit
 
@@ -20,7 +20,7 @@
 
 ## History
 
-- Section MZ 1(1)﻿(b): amended, on 1 April 2008, by section 491(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MZ 1(3): amended, on 1 April 2008, by section 491(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MZ 1 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 491(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MZ 1 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 491(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MZ 1(1)﻿(b): amended, on 1 April 2008, by section 491(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MZ 1(3): amended, on 1 April 2008, by section 491(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MZ 1 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 491(3)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MZ 1 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 491(3)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

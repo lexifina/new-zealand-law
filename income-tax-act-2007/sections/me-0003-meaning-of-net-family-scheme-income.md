@@ -41,6 +41,6 @@
 - Section ME 3(3)﻿(a)﻿(i): substituted (with effect on 1 April 2008), on 6 October 2009, by section 363(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ME 3(3)﻿(a)﻿(i): amended (with effect on 1 April 2013 and applying for the 2013–14 and later tax years), on 17 July 2013, by section 79(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section ME 3(3)﻿(b): repealed (with effect on 1 April 2008), on 6 October 2009, by section 363(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section ME 3(3)﻿(c)﻿(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 34(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section ME 3(3)﻿(c)﻿(ii): repealed (with effect from 1 April 2008), on 29 May 2008, by section 34(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section ME 3(3)﻿(c)﻿(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 34(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section ME 3(3)﻿(c)﻿(ii): repealed (with effect from 1 April 2008), on 29 May 2008, by section 34(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section ME 3 list of defined terms *family scheme income*: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later tax years), on 17 July 2013, by section 79(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

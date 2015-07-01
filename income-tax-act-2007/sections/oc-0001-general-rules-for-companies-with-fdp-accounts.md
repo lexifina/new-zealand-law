@@ -39,7 +39,7 @@
 ## History
 
 - Section OC 1(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 401(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 1(3) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 401(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 1(3): repealed (with effect on 30 June 2009), on 6 October 2009, by section 401(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 1(3) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 401(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 1(3): repealed (with effect on 30 June 2009), on 6 October 2009, by section 401(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OC 1 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 401(3)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OC 1 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 401(3)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

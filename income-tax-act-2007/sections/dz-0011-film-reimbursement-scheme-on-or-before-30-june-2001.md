@@ -14,13 +14,13 @@
 
   - **(c)** the film had not been completed before 7 July 1999; and
 
-  - **(d)** before 7 July 1999,—
+  - **(d)** before 7 July 1999,—
 
     - **(i)** 1 or more contracts had been entered into for the supply of goods or services in New Zealand in relation to the film; and
 
     - **(ii)** at least $1,000,000 of expenditure had been incurred under the contract or contracts; and
 
-  - **(e)** on or before 1 November 1999, a person who entered into a contract referred to in paragraph (d)﻿(i) gave notice to the Commissioner that the requirements of paragraphs (c) and (d) were met; and
+  - **(e)** on or before 1 November 1999, a person who entered into a contract referred to in paragraph (d)﻿(i) gave notice to the Commissioner that the requirements of paragraphs (c) and (d) were met; and
 
   - **(f)** the expenditure for which persons are allowed a deduction under section DS 1 (Acquiring film rights) or DS 2 (Film production expenditure) is no more than 140% of the physical cost of production of the film; and
 

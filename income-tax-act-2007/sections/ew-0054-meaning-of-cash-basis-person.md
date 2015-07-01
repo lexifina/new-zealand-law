@@ -20,4 +20,4 @@
 
 ## History
 
-- Section EW 54: substituted, on 1 April 2009, by section 9(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 54: substituted, on 1 April 2009, by section 9(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).

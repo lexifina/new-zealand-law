@@ -73,8 +73,8 @@
 ## History
 
 - Section RD 51(3)﻿(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 515 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 51(3)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RD 51(3)﻿(b)﻿(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 43(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section RD 51(3)﻿(b)﻿(ii): repealed, on 1 April 2008, by section 43(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section RD 51(4)﻿(b)﻿(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 43(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section RD 51(4)﻿(b)﻿(ii): repealed, on 1 April 2008, by section 43(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RD 51(3)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RD 51(3)﻿(b)﻿(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 43(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RD 51(3)﻿(b)﻿(ii): repealed, on 1 April 2008, by section 43(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RD 51(4)﻿(b)﻿(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 43(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RD 51(4)﻿(b)﻿(ii): repealed, on 1 April 2008, by section 43(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

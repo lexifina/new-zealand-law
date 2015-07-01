@@ -28,11 +28,11 @@
 
 ## History
 
-- Section EW 15(1)﻿(a): amended, on 1 April 2008, by section 365(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 15(1)﻿(a)﻿(i): inserted, on 1 April 2008, by section 365(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15(1)﻿(a): amended, on 1 April 2008, by section 365(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15(1)﻿(a)﻿(i): inserted, on 1 April 2008, by section 365(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15(1)﻿(a)﻿(ii): amended (with effect on 1 April 2008), on 29 August 2011, by section 31(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EW 15(1)﻿(b): amended, on 1 April 2008, by section 365(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 15(1)﻿(b)﻿(i): inserted, on 1 April 2008, by section 365(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15(1)﻿(b): amended, on 1 April 2008, by section 365(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15(1)﻿(b)﻿(i): inserted, on 1 April 2008, by section 365(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 15(1)﻿(b)﻿(ii): amended (with effect on 1 April 2008), on 29 August 2011, by section 31(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EW 15 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 365(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 15 list of defined terms *non-integral fee*: inserted, on 1 April 2008, by section 365(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 365(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15 list of defined terms *non-integral fee*: inserted, on 1 April 2008, by section 365(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
