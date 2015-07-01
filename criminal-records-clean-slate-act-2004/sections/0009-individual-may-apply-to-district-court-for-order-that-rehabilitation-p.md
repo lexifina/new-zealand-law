@@ -8,4 +8,4 @@
 
   - **(c)** he or she is no longer subject to the non-custodial sentence.
 
-- **(2)** If an application is made to a District Court under subsection (1), a registrar must make an order that an individual need not complete a rehabilitation period for the purposes of section 7(1)(a) if the applicant provides evidence of the matters in subsection (1)(a) to (c).
+- **(2)** If an application is made to a District Court under subsection (1), a registrar must make an order that an individual need not complete a rehabilitation period for the purposes of section 7(1)﻿(a) if the applicant provides evidence of the matters in subsection (1)﻿(a) to (c).

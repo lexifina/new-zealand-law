@@ -34,5 +34,5 @@
 
 ## History
 
-- Section 19(3)(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 19(3)(d)(iii): amended, on 1 October 2008, by section 123(2) of the Policing Act 2008 (2008 No 72).
+- Section 19(3)﻿(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 19(3)﻿(d)﻿(iii): amended, on 1 October 2008, by section 123(2) of the Policing Act 2008 (2008 No 72).

@@ -48,7 +48,7 @@ In this Act, unless the context otherwise requires,—
 
     - **(D)** orders imposed on an offender as a result of a conviction; but
 
-  - **(ii)** does not include details in a marriage certificate or civil union certificate of a conviction for bigamy recorded under section 60 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (or any corresponding provision of an earlier enactment) or section 62F of that Act and included in the certificate under regulations made under section 88(1)(b) of that Act
+  - **(ii)** does not include details in a marriage certificate or civil union certificate of a conviction for bigamy recorded under section 60 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (or any corresponding provision of an earlier enactment) or section 62F of that Act and included in the certificate under regulations made under section 88(1)﻿(b) of that Act
 
 **custodial sentence** means a sentence of imprisonment imposed under the Sentencing Act 2002 or under any earlier corresponding enactment; and includes—
 
@@ -182,7 +182,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iv)** section 42(3) of the Criminal Justice Act 1954; or
 
-  - **(v)** section 18(1)(b) of the Offenders Probation Act 1920; or
+  - **(v)** section 18(1)﻿(b) of the Offenders Probation Act 1920; or
 
   - **(vi)** a corresponding provision in any other enactment; or
 
@@ -194,7 +194,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iii)** section 41 of the Criminal Justice Act 1954; or
 
-  - **(iv)** section 92(1)(b) of the Justices of the Peace Act 1927; or
+  - **(iv)** section 92(1)﻿(b) of the Justices of the Peace Act 1927; or
 
   - **(v)** a corresponding provision in any other enactment; or
 
@@ -216,11 +216,11 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 4 *conviction* paragraph (b): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
-- Section 4 *criminal record* paragraph (b)(ii): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 4 *criminal record* paragraph (b)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 4 *non-custodial sentence*: amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4 *conviction* paragraph (b): substituted, on 1 July 2009, by section 81 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 4 *criminal record* paragraph (b)﻿(ii): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 4 *criminal record* paragraph (b)﻿(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 4 *non-custodial sentence*: amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4 *offence*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 4 *prison officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 4 *security officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 4 *specified offence*: substituted, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).
+- Section 4 *prison officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 4 *security officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 4 *specified offence*: substituted, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).

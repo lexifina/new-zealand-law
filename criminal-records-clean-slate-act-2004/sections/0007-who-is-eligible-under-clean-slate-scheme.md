@@ -6,7 +6,7 @@
 
   - **(b)** no custodial sentence has ever been imposed on him or her; and
 
-  - **(c)** no order has ever been made in relation to him or her under section 34(1)(b) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, section 118 of the Criminal Justice Act 1985, or section 39J of the Criminal Justice Act 1954 (being an order imposed, instead of passing sentence, that the offender be treated or cared for in a manner that the offender's mental impairment requires, either in the offender's interest, or for the safety of the public, or for the safety of a person or class of person); and
+  - **(c)** no order has ever been made in relation to him or her under section 34(1)﻿(b) of the Criminal Procedure (Mentally Impaired Persons) Act 2003, section 118 of the Criminal Justice Act 1985, or section 39J of the Criminal Justice Act 1954 (being an order imposed, instead of passing sentence, that the offender be treated or cared for in a manner that the offender's mental impairment requires, either in the offender's interest, or for the safety of the public, or for the safety of a person or class of person); and
 
   - **(d)** he or she has not been convicted of a specified offence; and
 
@@ -16,4 +16,4 @@
 
   - **(g)** no order has ever been made disqualifying him or her from holding or obtaining a driver licence under section 65 of the Land Transport Act 1998 or a driver's licence under section 30A of the Transport Act 1962.
 
-- **(2)** An individual in relation to whom a disqualification order has been made under either of the sections referred to in subsection (1)(g) does not become eligible to have the clean slate scheme apply to him or her as a consequence of the Director removing, or having removed, the disqualification under section 100 of the Land Transport Act 1998 or section 30C of the Transport Act 1962.
+- **(2)** An individual in relation to whom a disqualification order has been made under either of the sections referred to in subsection (1)﻿(g) does not become eligible to have the clean slate scheme apply to him or her as a consequence of the Director removing, or having removed, the disqualification under section 100 of the Land Transport Act 1998 or section 30C of the Transport Act 1962.

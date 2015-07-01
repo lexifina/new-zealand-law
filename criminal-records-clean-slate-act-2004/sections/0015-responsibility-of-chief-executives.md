@@ -8,4 +8,4 @@
 
   - **(b)** does not use the criminal records of eligible individuals other than for a purpose authorised under this Act.
 
-- **(3)** Subsection (2)(a) is subject to the exceptions in section 19.
+- **(3)** Subsection (2)﻿(a) is subject to the exceptions in section 19.
