@@ -9,7 +9,8 @@ This is a reprint of the Unclaimed Money Act 1971 that incorporates all the amen
 ### 2: Legal status
 
 Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under section 17(1) of that Act.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3: Editorial and format changes
 
@@ -18,21 +19,19 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Reporting Amendment Act 2014 (2014 No 64): section 17
+
 Auctioneers Act 2013 (2013 No 148): section 28(3)
 
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
-
 Real Estate Agents Act 2008 (2008 No 66): section 173
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
 
 Motor Vehicle Sales Act 2003 (2003 No 12): section 145
-
-New Zealand Institute of Chartered Accountants Act 1996 (1996 No 39): section 23
 
 Income Tax Act 1994 (1994 No 164): section YB 1
 
