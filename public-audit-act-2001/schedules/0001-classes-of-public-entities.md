@@ -1,6 +1,6 @@
 # Schedule 1: Classes of public entities
 
-*Made under s 5(1)(c)*
+*Made under s 5(1)﻿(c)*
 
 Administering bodies as defined in section 2(1) of the Reserves Act 1977, except any Board as defined in that section.
 
@@ -38,7 +38,7 @@ Port companies as defined in section 2 of the Port Companies Act 1988.
 
 Provincial Patriotic Councils constituted by section 15 of the Patriotic and Canteen Funds Act 1947.
 
-Sinking Fund Commissioners whose establishment is preserved by section 21(1)(h) of the Local Government Amendment Act (No 3) 1996.
+Sinking Fund Commissioners whose establishment is preserved by section 21(1)﻿(h) of the Local Government Amendment Act (No 3) 1996.
 
 State enterprises as listed in Schedule 1 of the State-Owned Enterprises Act 1986.
 

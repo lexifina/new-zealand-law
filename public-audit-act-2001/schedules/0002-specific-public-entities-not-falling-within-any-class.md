@@ -1,6 +1,6 @@
 # Schedule 2: Specific public entities not falling within any class
 
-*Made under s 5(1)(d)*
+*Made under s 5(1)﻿(d)*
 
 Armed Forces Canteen Council
 
@@ -118,7 +118,7 @@ Winston Churchill Memorial Trust
 
 > Schedule 2 Chartered Professional Engineers Council: inserted, on 1 July 2002, by section 69(2) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 
-> Schedule 2 Electricity Ashburton Limited: repealed, on 8 August 2001, by section 22(2)(a) of the Electricity Amendment Act 2001 (2001 No 40).
+> Schedule 2 Electricity Ashburton Limited: repealed, on 8 August 2001, by section 22(2)﻿(a) of the Electricity Amendment Act 2001 (2001 No 40).
 
 > Schedule 2 Engineers Registration Board: repealed, on 1 January 2004, by section 75(4) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 
@@ -136,7 +136,7 @@ Winston Churchill Memorial Trust
 
 > Schedule 2 New Zealand Registered Architects’ Board: inserted, on 1 July 2005, by section 82(2) of the Registered Architects Act 2005 (2005 No 38).
 
-> Schedule 2 Otago Power Limited: repealed, on 8 August 2001, by section 22(2)(b) of the Electricity Amendment Act 2001 (2001 No 40).
+> Schedule 2 Otago Power Limited: repealed, on 8 August 2001, by section 22(2)﻿(b) of the Electricity Amendment Act 2001 (2001 No 40).
 
 > Schedule 2 Overseas Investment Commission: repealed, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 

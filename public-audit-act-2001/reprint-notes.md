@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Reporting Amendment Act 2014 (2014 No 64): section 17
+
 Veterans’ Support Act 2014 (2014 No 56): section 278
 
 Te Urewera Act 2014 (2014 No 51): section 138
@@ -67,7 +69,7 @@ Maori Fisheries Act 2004 (2004 No 78): section 214
 
 Building Act 2004 (2004 No 72): section 414
 
-Local Government (Auckland) Amendment Act 2004 (2004 No 57): section 48(1)(c)
+Local Government (Auckland) Amendment Act 2004 (2004 No 57): section 48(1)﻿(c)
 
 Sale of Liquor Amendment Act 2004 (2004 No 21): section 8(2)
 

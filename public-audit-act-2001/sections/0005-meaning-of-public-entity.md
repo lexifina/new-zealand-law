@@ -4,7 +4,7 @@
 
   - **(a)** the Crown:
 
-  - **(b)** each office of Parliament, except where another auditor has been appointed for that office under section 45F(1)(b) of the Public Finance Act 1989:
+  - **(b)** each office of Parliament, except where another auditor has been appointed for that office under section 45F(1)﻿(b) of the Public Finance Act 1989:
 
   - **(c)** an entity of a class described in Schedule 1:
 
@@ -14,7 +14,7 @@
 
   - **(f)** an entity which is controlled by 1 or more entities of the kinds referred to in paragraphs (a) to (e).
 
-- **(2)** For the purposes of subsection (1)(f), an entity is controlled by 1 or more other entities if—
+- **(2)** For the purposes of subsection (1)﻿(f), an entity is controlled by 1 or more other entities if—
 
   - **(a)** the entity is a subsidiary of any of those other entities; or
 
@@ -24,7 +24,7 @@
 
 - **(3)** Despite subsections (1) and (2), an entity is not a public entity if,—
 
-  - **(a)** but for this subsection, it would be a public entity only by virtue of the application of both subsection (1)(f) and subsection (2)(c); and
+  - **(a)** but for this subsection, it would be a public entity only by virtue of the application of both subsection (1)﻿(f) and subsection (2)﻿(c); and
 
   - **(b)** it is specifically referred to in an enactment (either by name or otherwise); and
 
@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 5(1)(b): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 5(2)(b): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 5(1)﻿(b): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 5(2)﻿(b): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
