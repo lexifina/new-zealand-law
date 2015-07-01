@@ -68,7 +68,7 @@ The Treasury
 
 > Schedule 1 Customs Department: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 
-> Schedule 1 Department for Courts: repealed, on 1 October 2003, by section 7(1)(a) of the State Sector Amendment Act 2003 (2003 No 41).
+> Schedule 1 Department for Courts: repealed, on 1 October 2003, by section 7(1)﻿(a) of the State Sector Amendment Act 2003 (2003 No 41).
 
 > Schedule 1 Department of Building and Housing: repealed, on 1 July 2012, by clause 4(1) of the State Sector (Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/91).
 
@@ -84,13 +84,13 @@ The Treasury
 
 > Schedule 1 Department of Scientific and Industrial Research: repealed, on 10 April 1998, by section 48(3) of the Crown Research Institutes Act 1992 (1992 No 47).
 
-> Schedule 1 Department of Social Welfare: repealed (with effect on 1 October 2001), on 2 August 2003, by section 7(1)(c) of the State Sector Amendment Act 2003 (2003 No 41).
+> Schedule 1 Department of Social Welfare: repealed (with effect on 1 October 2001), on 2 August 2003, by section 7(1)﻿(c) of the State Sector Amendment Act 2003 (2003 No 41).
 
 > Schedule 1 Department of Statistics: repealed, on 15 December 1994, by section 2(6) of the Statistics Amendment Act 1994 (1994 No 159).
 
 > Schedule 1 Department of Survey and Land Information: repealed, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 
-> Schedule 1 Department of Work and Income: repealed (with effect on 1 October 2001), on 2 August 2003, by section 7(1)(d) of the State Sector Amendment Act 2003 (2003 No 41).
+> Schedule 1 Department of Work and Income: repealed (with effect on 1 October 2001), on 2 August 2003, by section 7(1)﻿(d) of the State Sector Amendment Act 2003 (2003 No 41).
 
 > Schedule 1 Government Communications Security Bureau: inserted, on 2 April 2003, by section 33(3) of the Government Communications Security Bureau Act 2003 (2003 No 9).
 
@@ -150,7 +150,7 @@ The Treasury
 
 > Schedule 1 Ministry of Science and Innovation: repealed, on 1 July 2012, by clause 4(1) of the State Sector (Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/91).
 
-> Schedule 1 Ministry of Social Development: inserted (with effect on 1 October 2001), on 2 August 2003, by section 7(1)(b) of the State Sector Amendment Act 2003 (2003 No 41).
+> Schedule 1 Ministry of Social Development: inserted (with effect on 1 October 2001), on 2 August 2003, by section 7(1)﻿(b) of the State Sector Amendment Act 2003 (2003 No 41).
 
 > Schedule 1 Ministry of Youth Affairs: repealed, on 1 October 2003, by clause 3 of the State Sector (Ministry of Youth Affairs) Order 2003 (SR 2003/240).
 

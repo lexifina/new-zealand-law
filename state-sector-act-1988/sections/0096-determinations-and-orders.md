@@ -26,7 +26,7 @@
 
 - **(8)** The Commission may make an adjustment, with effect from the commencement of 1 April 1988, to the salaries of any person or group of persons who, at the commencement of this Act,—
 
-  - **(a)** held positions to which section 12(1)(a) of the Higher Salaries Commission Act 1977 applied; or
+  - **(a)** held positions to which section 12(1)﻿(a) of the Higher Salaries Commission Act 1977 applied; or
 
   - **(b)** belonged to a group or class of employees whose salary scale had been the subject of an adjustment that took effect on 10 November 1987 but who have not received an adjustment of at least 7% to their salaries as a result of that adjustment.
 

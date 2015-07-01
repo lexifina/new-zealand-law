@@ -22,7 +22,7 @@
 
   - **(b)** must be followed by the person.
 
-- **(6)** The Commissioner may give any notice that, as a result of a direction under subsection (4)(b), is required to be given to an employee under section 6(3)(b) of the Wages Protection Act 1983.
+- **(6)** The Commissioner may give any notice that, as a result of a direction under subsection (4)﻿(b), is required to be given to an employee under section 6(3)﻿(b) of the Wages Protection Act 1983.
 
 - **(7)** Subsection (1)—
 

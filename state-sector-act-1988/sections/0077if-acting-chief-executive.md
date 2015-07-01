@@ -16,6 +16,6 @@
 
 - Section 77IF: inserted, on 19 December 1989, by section 22 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 77IF(1): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 77IF(1)(a): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 77IF(1)(b): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 77IF(1)﻿(a): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 77IF(1)﻿(b): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 77IF(3): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

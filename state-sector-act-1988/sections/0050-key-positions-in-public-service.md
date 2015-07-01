@@ -2,7 +2,7 @@
 
 - **(1)** After consulting the chief executive of a department or departmental agency, the Commissioner may designate a position in the department or departmental agency that meets the criteria in subsection (2) as a key position.
 
-- **(2)** For the purposes of this section and section 33(2)(a), **key position** means a position in a department or departmental agency that, in the opinion of the Commissioner, is key—
+- **(2)** For the purposes of this section and section 33(2)﻿(a), **key position** means a position in a department or departmental agency that, in the opinion of the Commissioner, is key—
 
   - **(a)** because of its potential to develop senior leaders; or
 

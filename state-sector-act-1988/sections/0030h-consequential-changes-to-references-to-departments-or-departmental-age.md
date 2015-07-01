@@ -19,18 +19,18 @@
 - Section 30H: inserted, on 2 August 2003, by section 4 of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 30H heading: amended, on 18 July 2013, by section 21(1) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 30H heading: amended, on 18 July 2013, by section 21(2) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30H(1): amended, on 18 July 2013, by section 21(3)(a) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30H(1): amended, on 18 July 2013, by section 21(3)(b) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30H(1): amended, on 18 July 2013, by section 21(3)(c) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30H(2): amended, on 18 July 2013, by section 21(4)(a) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30H(2): amended, on 18 July 2013, by section 21(4)(b) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30H(2): amended, on 18 July 2013, by section 21(4)(c) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30H(2): amended, on 18 July 2013, by section 21(4)(d) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30H(3): amended, on 18 July 2013, by section 21(5)(a) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30H(3): amended, on 18 July 2013, by section 21(5)(b) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30H(3): amended, on 18 July 2013, by section 21(5)(c) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(1): amended, on 18 July 2013, by section 21(3)﻿(a) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(1): amended, on 18 July 2013, by section 21(3)﻿(b) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(1): amended, on 18 July 2013, by section 21(3)﻿(c) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(2): amended, on 18 July 2013, by section 21(4)﻿(a) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(2): amended, on 18 July 2013, by section 21(4)﻿(b) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(2): amended, on 18 July 2013, by section 21(4)﻿(c) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(2): amended, on 18 July 2013, by section 21(4)﻿(d) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(3): amended, on 18 July 2013, by section 21(5)﻿(a) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(3): amended, on 18 July 2013, by section 21(5)﻿(b) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(3): amended, on 18 July 2013, by section 21(5)﻿(c) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 30H(3A): inserted, on 18 July 2013, by section 21(6) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 30H(3B): inserted, on 18 July 2013, by section 21(6) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 30H(3C): inserted, on 18 July 2013, by section 21(6) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30H(4): amended, on 18 July 2013, by section 21(7)(a) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30H(4): amended, on 18 July 2013, by section 21(7)(b) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(4): amended, on 18 July 2013, by section 21(7)﻿(a) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30H(4): amended, on 18 July 2013, by section 21(7)﻿(b) of the State Sector Amendment Act 2013 (2013 No 49).

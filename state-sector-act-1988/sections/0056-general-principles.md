@@ -39,6 +39,6 @@
 ## History
 
 - Section 56(1): substituted, on 25 January 2005, by section 10(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 56(2)(c): amended, on 18 July 2013, by section 45 of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 56(2)(f): substituted, on 25 January 2005, by section 10(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 56(2)﻿(c): amended, on 18 July 2013, by section 45 of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 56(2)﻿(f): substituted, on 25 January 2005, by section 10(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 56(4): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

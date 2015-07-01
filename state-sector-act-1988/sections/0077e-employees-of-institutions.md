@@ -11,4 +11,4 @@
 ## History
 
 - Section 77E: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
-- Section 77E(1)(b): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 77E(1)﻿(b): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

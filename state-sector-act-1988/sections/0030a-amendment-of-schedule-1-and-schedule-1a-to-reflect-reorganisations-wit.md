@@ -12,5 +12,5 @@
 - Section 30A heading: amended, on 18 July 2013, by section 19(1) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 30A(1): amended, on 18 July 2013, by section 19(2) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 30A(1A): inserted, on 18 July 2013, by section 19(3) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30A(2): amended, on 18 July 2013, by section 19(4)(a) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30A(2): amended, on 18 July 2013, by section 19(4)(b) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30A(2): amended, on 18 July 2013, by section 19(4)﻿(a) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30A(2): amended, on 18 July 2013, by section 19(4)﻿(b) of the State Sector Amendment Act 2013 (2013 No 49).

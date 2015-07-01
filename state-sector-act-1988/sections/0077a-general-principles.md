@@ -42,4 +42,4 @@
 
 - Section 77A: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
 - Section 77A(1): substituted, on 25 January 2005, by section 13(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 77A(2)(f): substituted, on 25 January 2005, by section 13(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 77A(2)﻿(f): substituted, on 25 January 2005, by section 13(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

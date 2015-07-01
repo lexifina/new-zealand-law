@@ -13,5 +13,5 @@
 ## History
 
 - Section 15: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 15(1)(a): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 15(1)﻿(a): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 15(2): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

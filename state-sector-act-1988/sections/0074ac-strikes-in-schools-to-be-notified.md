@@ -31,5 +31,5 @@
 ## History
 
 - Section 74AC: inserted, on 6 April 2004, by section 4 of the State Sector Amendment Act 2004 (2004 No 15).
-- Section 74AC(2)(c): replaced, on 6 March 2015, by section 78 of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 74AC(2)﻿(c): replaced, on 6 March 2015, by section 78 of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 74AC(4A): inserted, on 6 March 2015, by section 78 of the Employment Relations Amendment Act 2014 (2014 No 61).

@@ -21,7 +21,7 @@
 ## History
 
 - Section 30J: inserted, on 2 August 2003, by section 4 of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 30J(1)(a): amended, on 18 July 2013, by section 23(1) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30J(1)﻿(a): amended, on 18 July 2013, by section 23(1) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 30J(2): amended, on 18 July 2013, by section 23(1) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 30J(3): amended, on 18 July 2013, by section 23(1) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 30J(3): amended, on 18 July 2013, by section 23(2) of the State Sector Amendment Act 2013 (2013 No 49).

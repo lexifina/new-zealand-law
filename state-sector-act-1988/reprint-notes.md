@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education Amendment Act 2015 (2015 No 1): section 46(2)
+
 State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014
 
 Employment Relations Amendment Act 2014 (2014 No 61): section 78

@@ -20,5 +20,5 @@
 
 - Section 11: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 11(4): substituted, on 25 January 2005, by section 8(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 11(5)(a): amended, on 25 January 2005, by section 8(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 11(5)﻿(a): amended, on 25 January 2005, by section 8(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 11(6): added, on 25 January 2005, by section 8(3) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

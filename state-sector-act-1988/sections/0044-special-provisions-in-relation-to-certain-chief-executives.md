@@ -32,16 +32,16 @@
 
 ## History
 
-- Section 44(1): amended, on 18 July 2013, by section 39(1)(a) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 44(1): amended, on 18 July 2013, by section 39(1)(b) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 44(1)(a): repealed, on 18 July 2013, by section 39(2) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 44(1)(b): repealed, on 18 July 2013, by section 39(2) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 44(1)(c): repealed, on 18 July 2013, by section 39(2) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 44(1)(d): substituted, on 2 April 2003, by section 33(1) of the Government Communications Security Bureau Act 2003 (2003 No 9).
-- Section 44(1)(e): added, on 2 April 2003, by section 33(1) of the Government Communications Security Bureau Act 2003 (2003 No 9).
+- Section 44(1): amended, on 18 July 2013, by section 39(1)﻿(a) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 44(1): amended, on 18 July 2013, by section 39(1)﻿(b) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 44(1)﻿(a): repealed, on 18 July 2013, by section 39(2) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 44(1)﻿(b): repealed, on 18 July 2013, by section 39(2) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 44(1)﻿(c): repealed, on 18 July 2013, by section 39(2) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 44(1)﻿(d): substituted, on 2 April 2003, by section 33(1) of the Government Communications Security Bureau Act 2003 (2003 No 9).
+- Section 44(1)﻿(e): added, on 2 April 2003, by section 33(1) of the Government Communications Security Bureau Act 2003 (2003 No 9).
 - Section 44(1A): inserted, on 18 July 2013, by section 39(3) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 44(2)(b): repealed, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).
-- Section 44(2)(c): amended, on 19 December 1989, pursuant to section 33(2) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 44(2)(c): amended, on 19 December 1989, pursuant to section 33(3) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 44(2)(d): repealed, on 18 July 2013, by section 39(4) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 44(2)(e): added, on 2 April 2003, by section 33(2) of the Government Communications Security Bureau Act 2003 (2003 No 9).
+- Section 44(2)﻿(b): repealed, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).
+- Section 44(2)﻿(c): amended, on 19 December 1989, pursuant to section 33(2) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 44(2)﻿(c): amended, on 19 December 1989, pursuant to section 33(3) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 44(2)﻿(d): repealed, on 18 July 2013, by section 39(4) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 44(2)﻿(e): added, on 2 April 2003, by section 33(2) of the Government Communications Security Bureau Act 2003 (2003 No 9).

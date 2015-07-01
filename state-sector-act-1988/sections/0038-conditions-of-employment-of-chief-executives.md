@@ -13,7 +13,7 @@
 ## History
 
 - Section 38(1AA): inserted, on 18 July 2013, by section 34(1) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 38(3): amended, on 18 July 2013, by section 34(2)(a) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 38(3): amended, on 18 July 2013, by section 34(2)(b) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 38(3): amended, on 18 July 2013, by section 34(2)﻿(a) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 38(3): amended, on 18 July 2013, by section 34(2)﻿(b) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 38(3): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 38(4): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).

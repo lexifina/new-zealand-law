@@ -11,12 +11,12 @@
 ## History
 
 - Section 30I: inserted, on 2 August 2003, by section 4 of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 30I(1): amended, on 18 July 2013, by section 22(1)(a) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30I(1): amended, on 18 July 2013, by section 22(1)(b) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30I(1): amended, on 18 July 2013, by section 22(1)(c) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30I(2): amended, on 18 July 2013, by section 22(2)(a) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30I(2): amended, on 18 July 2013, by section 22(2)(b) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30I(2): amended, on 18 July 2013, by section 22(2)(c) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30I(3): amended, on 18 July 2013, by section 22(3)(a) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 30I(3): amended, on 18 July 2013, by section 22(3)(b) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30I(1): amended, on 18 July 2013, by section 22(1)﻿(a) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30I(1): amended, on 18 July 2013, by section 22(1)﻿(b) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30I(1): amended, on 18 July 2013, by section 22(1)﻿(c) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30I(2): amended, on 18 July 2013, by section 22(2)﻿(a) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30I(2): amended, on 18 July 2013, by section 22(2)﻿(b) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30I(2): amended, on 18 July 2013, by section 22(2)﻿(c) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30I(3): amended, on 18 July 2013, by section 22(3)﻿(a) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 30I(3): amended, on 18 July 2013, by section 22(3)﻿(b) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 30I(4): amended, on 18 July 2013, by section 22(4) of the State Sector Amendment Act 2013 (2013 No 49).

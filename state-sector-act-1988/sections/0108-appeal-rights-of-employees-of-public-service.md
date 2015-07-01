@@ -4,7 +4,7 @@
 
 - **(2)** Notwithstanding anything in this Act, if, immediately before 1 April 1988,—
 
-  - **(a)** an appeal under section 64(1)(a) of the State Services Act 1962 is pending; or
+  - **(a)** an appeal under section 64(1)﻿(a) of the State Services Act 1962 is pending; or
 
   - **(b)** there is a right to such an appeal,—
 

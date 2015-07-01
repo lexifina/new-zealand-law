@@ -4,7 +4,7 @@
 
 - **(2)** Before the chief executive of the Ministry of Education prescribes any matters under subsection (1), the chief executive of the Ministry shall consult with—
 
-  - **(a)** the New Zealand Teachers Council; and
+  - **(a)** the Education Council of Aotearoa New Zealand; and
 
   - **(b)** the chief executive of the Education Review Office; and
 
@@ -20,7 +20,7 @@
 
 - Section 77C: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
 - Section 77C(1): amended, on 18 July 2013, by section 56 of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 77C(2)(a): amended, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
+- Section 77C(2)﻿(a): amended, on 1 July 2015, by section 46(2) of the Education Amendment Act 2015 (2015 No 1).
 - Section 77C(4): added, on 19 December 1989, by section 20 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 77C(4): amended, on 17 May 2006, by section 58 of the Education Amendment Act 2006 (2006 No 19).
 - Section 77C(4): amended, on 25 January 2005, by section 17(c) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

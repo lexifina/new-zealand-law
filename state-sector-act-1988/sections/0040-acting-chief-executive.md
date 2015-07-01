@@ -28,16 +28,16 @@
 
 - Section 40(1): substituted, on 19 December 1989, by section 7 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 40(1): amended, on 18 July 2013, by section 36(1) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 40(1): amended, on 18 July 2013, by section 36(4)(a) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 40(1): amended, on 18 July 2013, by section 36(4)(b) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 40(1): amended, on 18 July 2013, by section 36(4)(c) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 40(1)(c): amended, on 18 July 2013, by section 36(2) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 40(1)(d): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 40(1)(e): replaced, on 18 July 2013, by section 36(3) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(1): amended, on 18 July 2013, by section 36(4)﻿(a) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(1): amended, on 18 July 2013, by section 36(4)﻿(b) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(1): amended, on 18 July 2013, by section 36(4)﻿(c) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(1)﻿(c): amended, on 18 July 2013, by section 36(2) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(1)﻿(d): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 40(1)﻿(e): replaced, on 18 July 2013, by section 36(3) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 40(1A): inserted, on 18 July 2013, by section 36(5) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 40(1B): inserted, on 18 July 2013, by section 36(5) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 40(2): amended, on 18 July 2013, by section 36(6) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 40(3): amended, on 18 July 2013, by section 36(7)(a) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 40(3): amended, on 18 July 2013, by section 36(7)(b) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 40(3): amended, on 18 July 2013, by section 36(7)(c) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(3): amended, on 18 July 2013, by section 36(7)﻿(a) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(3): amended, on 18 July 2013, by section 36(7)﻿(b) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 40(3): amended, on 18 July 2013, by section 36(7)﻿(c) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 40(3): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).

@@ -20,7 +20,7 @@
 
 - **(3)** The Minister of Education may determine whether a school is directly affected by a closure or merger, and that determination is binding on all parties.
 
-- **(4)** Subsection (1)(b) is subject to any contrary provision in an employment agreement that provides for a payment on the ground that the employee's position has ceased to exist, but only if that payment is less than the amount that would otherwise be payable in any case to which subsection (1) does not apply.
+- **(4)** Subsection (1)﻿(b) is subject to any contrary provision in an employment agreement that provides for a payment on the ground that the employee's position has ceased to exist, but only if that payment is less than the amount that would otherwise be payable in any case to which subsection (1) does not apply.
 
 - **(5)** A collective employment agreement that binds employees in schools may provide, consistently with subsections (1) and (2), for the manner in which those subsections are to apply to those employees.
 

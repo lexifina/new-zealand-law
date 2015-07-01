@@ -64,11 +64,11 @@
 - Section 35(1): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 35(2): amended, on 18 July 2013, by section 30(2) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 35(2): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 35(2)(b): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 35(2)﻿(b): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 35(3): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 35(4): substituted, on 19 December 1989, by section 5 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 35(4)(a): amended, on 18 July 2013, by section 30(3) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 35(4)(b): amended, on 18 July 2013, by section 30(4) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 35(4)﻿(a): amended, on 18 July 2013, by section 30(3) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 35(4)﻿(b): amended, on 18 July 2013, by section 30(4) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 35(4AA): inserted, on 18 July 2013, by section 30(5) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 35(4A): inserted, on 19 December 1989, by section 5 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 35(4A): amended, on 18 July 2013, by section 30(6) of the State Sector Amendment Act 2013 (2013 No 49).
@@ -86,5 +86,5 @@
 - Section 35(10): amended, on 18 July 2013, by section 30(7) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 35(10): amended, on 18 July 2013, by section 30(9) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 35(11): amended, on 18 July 2013, by section 30(9) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 35(11)(a): amended, on 18 July 2013, by section 30(7) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 35(11)﻿(a): amended, on 18 July 2013, by section 30(7) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 35(12): repealed, on 18 July 2013, by section 30(10) of the State Sector Amendment Act 2013 (2013 No 49).

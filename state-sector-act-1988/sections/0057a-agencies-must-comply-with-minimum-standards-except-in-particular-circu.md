@@ -2,7 +2,7 @@
 
 - **(1)** An agency (including its employees and individuals working as contractors or secondees in relation to a function, duty, or power of the agency) must comply with any standards that apply to it under section 57.
 
-- **(2)** However, an agency referred to in section 57(1)(b) to (d) may derogate from a particular standard if the agency has—
+- **(2)** However, an agency referred to in section 57(1)﻿(b) to (d) may derogate from a particular standard if the agency has—
 
   - **(a)** obtained the prior written approval of its responsible Minister to the derogation; and
 

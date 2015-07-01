@@ -102,7 +102,7 @@ In this Act, unless the context otherwise requires,—
 
 **lockout** has the meaning given to it by section 82 of the Employment Relations Act 2000
 
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **Minister** means the Minister of State Services
 
@@ -185,13 +185,13 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *department*: replaced, on 18 July 2013, by section 6(4) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 *departmental agency*: inserted, on 18 July 2013, by section 6(7) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 *education service*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2 *education service* paragraph (a)(iii): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *education service* paragraph (a)﻿(iii): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 *education service* paragraph (b): amended, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
 - Section 2 *education service* paragraph (c): added, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
-- Section 2 *employee* paragraph (b): amended, on 18 July 2013, by section 6(5)(a) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 2 *employee* paragraph (b)(i): repealed, on 18 July 2013, by section 6(5)(b) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 2 *employee* paragraph (b)(ii): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 *employer* paragraph (a)(ii): amended, on 22 October 2003, by section 3 of the State Sector Amendment Act (No 2) 2003 (2003 No 98).
+- Section 2 *employee* paragraph (b): amended, on 18 July 2013, by section 6(5)﻿(a) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 2 *employee* paragraph (b)﻿(i): repealed, on 18 July 2013, by section 6(5)﻿(b) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 2 *employee* paragraph (b)﻿(ii): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *employer* paragraph (a)﻿(ii): amended, on 22 October 2003, by section 3 of the State Sector Amendment Act (No 2) 2003 (2003 No 98).
 - Section 2 *employer* paragraph (b): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2 *employer* paragraph (b): amended, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
 - Section 2 *employer* paragraph (c): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
@@ -213,7 +213,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *State services* paragraph (aba): inserted, on 18 July 2013, by section 6(6) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 *State services* paragraph (ac): inserted, on 25 January 2005, by section 4(3) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 *State services* paragraph (b): amended, on 1 January 2001, by section 108(b) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 2 *State services* paragraph (c)(vi): substituted, on 25 January 2005, by section 4(4) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *State services* paragraph (c)﻿(vi): substituted, on 25 January 2005, by section 4(4) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 *stewardship*: inserted, on 18 July 2013, by section 6(7) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 *strike*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 2 *tertiary education institution*: inserted, on 25 January 2005, by section 4(5) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
