@@ -8,6 +8,4 @@
 
   - **(jb)** the powers of a person to whom functions are delegated under section 5B(2), the effect of a delegation on the Institute, and the revocation of a delegation; and
 
-  .
-
 - **(3)** In section 6(4), replace Council with Executive Board.
