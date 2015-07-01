@@ -4,6 +4,4 @@
 
   - **(ba)** if it is satisfied on reasonable grounds that the establishment has failed or refused to comply with any relevant duties or obligations under this Act, including, but not limited to, the obligations relating to student fee protection; or
 
-  .
-
 - **(2)** In section 233D(4), after registration, insert under this section.

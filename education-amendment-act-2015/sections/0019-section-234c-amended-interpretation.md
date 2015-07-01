@@ -11,5 +11,3 @@ In section 234C(1), replace the definition of **refund period** with:
   - **(ii)** any other day that the establishment permits the student to begin attendance:
 
 - **(b)** in relation to a domestic student who, before 1 January 2015, is enrolled in a programme or part of a programme, or enrolled in a training scheme, the 7 days after the first day of the programme or scheme for which the attendance of the student at the establishment is required
-
-.

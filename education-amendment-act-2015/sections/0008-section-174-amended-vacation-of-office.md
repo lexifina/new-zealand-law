@@ -9,5 +9,3 @@
 - **(3)** In subsection (3), before paragraph (a), insert:
 
   - **(aa)** has, after the commencement of section 7 of the Education Amendment Act 2015, been removed as a member of the council of some other institution; or
-
-  .

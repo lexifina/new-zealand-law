@@ -6,8 +6,6 @@
 
   - **(pb)** prescribing the types of programmes and training schemes that are exempt from the requirements specified in section 234E(1):
 
-  .
-
 - **(2)** After section 253(3), insert:
 
   - **(3A)** Rules made under subsection (1)﻿(pb) before the day 12 months after the day on which the Education Amendment Act 2015 received the Royal assent come into force—

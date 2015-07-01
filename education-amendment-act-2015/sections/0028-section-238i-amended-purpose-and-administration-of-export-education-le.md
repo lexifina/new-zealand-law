@@ -3,5 +3,3 @@
 After subsection (1)﻿(b), insert:
 
 - **(ba)** the funding of the operation of the International Student Contract Dispute Resolution Scheme provided for by section 238J:
-
-.
