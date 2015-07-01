@@ -1,7 +1,7 @@
 # Section 139AJB: Chief executive
 
-The Council must from time to time appoint a chief executive, on terms and conditions agreed between the Council and the person appointed, in accordance with section 117 of the Crown Entities Act 2004.
+*[repealed]*
 
 ## History
 
-- Section 139AJB: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AJB: repealed, on 1 July 2015, by section 6 of the Education Amendment Act 2015 (2015 No 1).

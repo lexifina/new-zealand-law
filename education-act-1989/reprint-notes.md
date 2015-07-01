@@ -19,7 +19,11 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education (Specified Institutions) Order 2015
+
 Education Amendment Act 2015
+
+Financial Reporting Amendment Act 2014 (2014 No 64): section 17
 
 Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): sections 23, 25, 26
 
@@ -55,7 +59,7 @@ Education Amendment Act (No 3) 2010
 
 Research, Science, and Technology Act 2010 (2010 No 131): section 18
 
-Education Amendment Act (No 2) 2010
+Education Amendment Act (No 2) 2010
 
 Education Amendment Act 2010
 
@@ -67,7 +71,7 @@ Education (National Standards) Amendment Act 2008
 
 Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
-Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 4
+Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 4
 
 Education (Tertiary Reforms) Amendment Act 2007
 
@@ -90,8 +94,6 @@ Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 State-Owned Enterprises Amendment Act 2004 (2004 No 116): section 5
 
 Crown Entities Act 2004 (2004 No 115): section 200
-
-State Sector Amendment Act (No 2) 2004 (2004 No 114): section 18
 
 Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 
@@ -139,7 +141,7 @@ Education Amendment Act (No 2) 1998
 
 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): section 11
 
-Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90)
+Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90)
 
 Education Amendment Act 1998
 

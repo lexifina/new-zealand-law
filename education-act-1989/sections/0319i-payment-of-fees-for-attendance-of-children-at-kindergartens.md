@@ -8,7 +8,7 @@
 
   - **(b)** anything in the constitution of any body corporate; or
 
-  - **(c)** any contract or undertaking to the contrary entered into or given before the commencement of the Education Amendment Act (No 3) 1990.
+  - **(c)** any contract or undertaking to the contrary entered into or given before the commencement of the Education Amendment Act (No 3) 1990.
 
 ## History
 

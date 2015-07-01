@@ -55,12 +55,12 @@
 - Section 303: inserted, on 23 July 1990, by section 48 of the Education Amendment Act 1990 (1990 No 60).
 - Section 303(2)﻿(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 303(3A): inserted, on 17 May 2006, by section 47 of the Education Amendment Act 2006 (2006 No 19).
-- Section 303(3B): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
-- Section 303(3C): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
+- Section 303(3B): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
+- Section 303(3C): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
 - Section 303(3C): amended, on 24 October 2012, by section 3 of the Education (Student Allowances Indexation—Budget Measures) Amendment Act 2012 (2012 No 79).
-- Section 303(3D): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
-- Section 303(3E): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
-- Section 303(3F): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
+- Section 303(3D): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
+- Section 303(3E): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
+- Section 303(3F): inserted, on 27 September 2010, by section 4 of the Education Amendment Act (No 2) 2010 (2010 No 103).
 - Section 303(4): inserted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 303(4)﻿(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 303(4)﻿(b): replaced, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

@@ -1,13 +1,7 @@
 # Section 127A: Voluntary deregistration
 
-- **(1)** The Teachers Council must deregister a person if—
-
-  - **(a)** the Teachers Council receives a written request from the person seeking deregistration; and
-
-  - **(b)** the Teachers Council is satisfied that the person is not the subject of an investigation under Part 10A.
-
-- **(2)** This section applies to both teachers and holders of limited authorities to teach.
+*[repealed]*
 
 ## History
 
-- Section 127A: inserted, on 17 May 2006, by section 21 of the Education Amendment Act 2006 (2006 No 19).
+- Section 127A: repealed, on 1 July 2015, by section 6 of the Education Amendment Act 2015 (2015 No 1).

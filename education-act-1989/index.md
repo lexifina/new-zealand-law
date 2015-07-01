@@ -384,50 +384,52 @@
 
 ### Part 10: Teacher registration
 
-> Heading: inserted, on 1 January 1997, by section 4 of the Education Amendment Act 1996 (1996 No 98).
+> Part 10: repealed, on 1 July 2015, by section 6 of the Education Amendment Act 2015 (2015 No 1).
 
-> Heading: inserted, on 1 January 1997, by section 10(2) of the Education Amendment Act 1996 (1996 No 98).
+> Heading: repealed, on 1 July 2015, by section 6 of the Education Amendment Act 2015 (2015 No 1).
 
-> Heading: inserted, on 1 January 1997, by section 8 of the Education Amendment Act 1996 (1996 No 98).
+> Heading: repealed, on 1 July 2015, by section 6 of the Education Amendment Act 2015 (2015 No 1).
+
+> Heading: repealed, on 1 July 2015, by section 6 of the Education Amendment Act 2015 (2015 No 1).
 
 > Heading: repealed, on 1 February 2002, by section 33 of the Education Standards Act 2001 (2001 No 88).
 
-- [Section 120: Interpretation](sections/0120-interpretation.md)
+- [Section 120: Interpretation](sections/0120-interpretation.md) *(repealed)*
 
 *Restrictions on appointment and employment of teaching staff*
 
-- [Section 120A: Restrictions on appointment of teachers](sections/0120a-restrictions-on-appointment-of-teachers.md)
-- [Section 120B: Restrictions on continued employment of teachers](sections/0120b-restrictions-on-continued-employment-of-teachers.md)
-- [Section 120C: Restrictions on activities of teachers whose practising certificate or limited authority to teach subject to interim suspension](sections/0120c-restrictions-on-activities-of-teachers-whose-practising-certificate-or.md)
+- [Section 120A: Restrictions on appointment of teachers](sections/0120a-restrictions-on-appointment-of-teachers.md) *(repealed)*
+- [Section 120B: Restrictions on continued employment of teachers](sections/0120b-restrictions-on-continued-employment-of-teachers.md) *(repealed)*
+- [Section 120C: Restrictions on activities of teachers whose practising certificate or limited authority to teach subject to interim suspension](sections/0120c-restrictions-on-activities-of-teachers-whose-practising-certificate-or.md) *(repealed)*
 
 *Teacher registration*
 
-- [Section 121: Applications for registration as teacher](sections/0121-applications-for-registration-as-teacher.md)
-- [Section 122: Full registration](sections/0122-full-registration.md)
-- [Section 123: Provisional registration](sections/0123-provisional-registration.md)
-- [Section 124: Registration of experienced teachers](sections/0124-registration-of-experienced-teachers.md)
-- [Section 124A: Determining whether or not training satisfactory](sections/0124a-determining-whether-or-not-training-satisfactory.md)
-- [Section 124B: Determining good character and fitness to be teacher](sections/0124b-determining-good-character-and-fitness-to-be-teacher.md)
-- [Section 125: Determining whether or not employment satisfactorily completed](sections/0125-determining-whether-or-not-employment-satisfactorily-completed.md)
-- [Section 126: Appeals from decisions of Teachers Council](sections/0126-appeals-from-decisions-of-teachers-council.md)
-- [Section 127: Expiry of teacher registration](sections/0127-expiry-of-teacher-registration.md)
-- [Section 127A: Voluntary deregistration](sections/0127a-voluntary-deregistration.md)
-- [Section 128: Teachers Council to keep register](sections/0128-teachers-council-to-keep-register.md)
-- [Section 128A: Matching of register information and information about payment of teacher salaries at payrolled schools](sections/0128a-matching-of-register-information-and-information-about-payment-of-teac.md)
-- [Section 129: Cancellation of registration as teacher and cancellation of limited authority to teach](sections/0129-cancellation-of-registration-as-teacher-and-cancellation-of-limited-au.md)
-- [Section 129A: Reclassification of teacher's registration](sections/0129a-reclassification-of-teacher-s-registration.md)
-- [Section 130: Practising certificates](sections/0130-practising-certificates.md)
+- [Section 121: Applications for registration as teacher](sections/0121-applications-for-registration-as-teacher.md) *(repealed)*
+- [Section 122: Full registration](sections/0122-full-registration.md) *(repealed)*
+- [Section 123: Provisional registration](sections/0123-provisional-registration.md) *(repealed)*
+- [Section 124: Registration of experienced teachers](sections/0124-registration-of-experienced-teachers.md) *(repealed)*
+- [Section 124A: Determining whether or not training satisfactory](sections/0124a-determining-whether-or-not-training-satisfactory.md) *(repealed)*
+- [Section 124B: Determining good character and fitness to be teacher](sections/0124b-determining-good-character-and-fitness-to-be-teacher.md) *(repealed)*
+- [Section 125: Determining whether or not employment satisfactorily completed](sections/0125-determining-whether-or-not-employment-satisfactorily-completed.md) *(repealed)*
+- [Section 126: Appeals from decisions of Teachers Council](sections/0126-appeals-from-decisions-of-teachers-council.md) *(repealed)*
+- [Section 127: Expiry of teacher registration](sections/0127-expiry-of-teacher-registration.md) *(repealed)*
+- [Section 127A: Voluntary deregistration](sections/0127a-voluntary-deregistration.md) *(repealed)*
+- [Section 128: Teachers Council to keep register](sections/0128-teachers-council-to-keep-register.md) *(repealed)*
+- [Section 128A: Matching of register information and information about payment of teacher salaries at payrolled schools](sections/0128a-matching-of-register-information-and-information-about-payment-of-teac.md) *(repealed)*
+- [Section 129: Cancellation of registration as teacher and cancellation of limited authority to teach](sections/0129-cancellation-of-registration-as-teacher-and-cancellation-of-limited-au.md) *(repealed)*
+- [Section 129A: Reclassification of teacher's registration](sections/0129a-reclassification-of-teacher-s-registration.md) *(repealed)*
+- [Section 130: Practising certificates](sections/0130-practising-certificates.md) *(repealed)*
 
 *Limited authority to teach*
 
-- [Section 130A: Purpose of limited authority to teach](sections/0130a-purpose-of-limited-authority-to-teach.md)
-- [Section 130B: Limited authority to teach](sections/0130b-limited-authority-to-teach.md)
-- [Section 130C: Determining character and likely teaching ability](sections/0130c-determining-character-and-likely-teaching-ability.md)
-- [Section 130D: Appeals from decisions](sections/0130d-appeals-from-decisions.md)
-- [Section 130E: Period of authorisation](sections/0130e-period-of-authorisation.md)
-- [Section 130F: Teachers Council to keep list](sections/0130f-teachers-council-to-keep-list.md)
+- [Section 130A: Purpose of limited authority to teach](sections/0130a-purpose-of-limited-authority-to-teach.md) *(repealed)*
+- [Section 130B: Limited authority to teach](sections/0130b-limited-authority-to-teach.md) *(repealed)*
+- [Section 130C: Determining character and likely teaching ability](sections/0130c-determining-character-and-likely-teaching-ability.md) *(repealed)*
+- [Section 130D: Appeals from decisions](sections/0130d-appeals-from-decisions.md) *(repealed)*
+- [Section 130E: Period of authorisation](sections/0130e-period-of-authorisation.md) *(repealed)*
+- [Section 130F: Teachers Council to keep list](sections/0130f-teachers-council-to-keep-list.md) *(repealed)*
 - [Section 130G: Cancellation of authorisation](sections/0130g-cancellation-of-authorisation.md) *(repealed)*
-- [Section 130H: Fees and costs](sections/0130h-fees-and-costs.md)
+- [Section 130H: Fees and costs](sections/0130h-fees-and-costs.md) *(repealed)*
 
 *Teacher Registration Board*
 
@@ -436,79 +438,79 @@
 - [Section 133: Certain people ineligible to be members](sections/0133-certain-people-ineligible-to-be-members.md) *(repealed)*
 - [Section 134: Co-opted members](sections/0134-co-opted-members.md) *(repealed)*
 - [Section 135: Powers of Registration Board](sections/0135-powers-of-registration-board.md) *(repealed)*
-- [Section 135A: Teachers Council may disclose certain information](sections/0135a-teachers-council-may-disclose-certain-information.md)
-- [Section 136: Teachers Council may charge fees and impose costs](sections/0136-teachers-council-may-charge-fees-and-impose-costs.md)
-- [Section 137: Offences](sections/0137-offences.md)
+- [Section 135A: Teachers Council may disclose certain information](sections/0135a-teachers-council-may-disclose-certain-information.md) *(repealed)*
+- [Section 136: Teachers Council may charge fees and impose costs](sections/0136-teachers-council-may-charge-fees-and-impose-costs.md) *(repealed)*
+- [Section 137: Offences](sections/0137-offences.md) *(repealed)*
 - [Section 138: Council to notify cancellations](sections/0138-council-to-notify-cancellations.md) *(repealed)*
 - [Section 138A: Notification of convictions](sections/0138a-notification-of-convictions.md) *(repealed)*
 - [Section 138B: Notification by certain employers](sections/0138b-notification-by-certain-employers.md) *(repealed)*
-- [Section 139: Transitional provisions](sections/0139-transitional-provisions.md)
+- [Section 139: Transitional provisions](sections/0139-transitional-provisions.md) *(repealed)*
 
 ### Part 10A: New Zealand Teachers Council
 
-> Part 10A: inserted, on 1 February 2002, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
+> Part 10A: repealed, on 1 July 2015, by section 6 of the Education Amendment Act 2015 (2015 No 1).
 
-> Heading: inserted, on 1 February 2002, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
+> Heading: repealed, on 1 July 2015, by section 6 of the Education Amendment Act 2015 (2015 No 1).
 
-> Heading: inserted, on 1 September 2004, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
+> Heading: repealed, on 1 July 2015, by section 6 of the Education Amendment Act 2015 (2015 No 1).
 
-> Heading: inserted, on 1 September 2004, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
+> Heading: repealed, on 1 July 2015, by section 6 of the Education Amendment Act 2015 (2015 No 1).
 
-> Heading: inserted, on 1 September 2004, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
+> Heading: repealed, on 1 July 2015, by section 6 of the Education Amendment Act 2015 (2015 No 1).
 
-> Heading: inserted, on 1 February 2002, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
+> Heading: repealed, on 1 July 2015, by section 6 of the Education Amendment Act 2015 (2015 No 1).
 
-- [Section 139AA: Purpose of Part](sections/0139aa-purpose-of-part.md)
-- [Section 139AB: Interpretation](sections/0139ab-interpretation.md)
+- [Section 139AA: Purpose of Part](sections/0139aa-purpose-of-part.md) *(repealed)*
+- [Section 139AB: Interpretation](sections/0139ab-interpretation.md) *(repealed)*
 
 *Teachers Council*
 
-- [Section 139AC: New Zealand Teachers Council established](sections/0139ac-new-zealand-teachers-council-established.md)
-- [Section 139AD: Composition of Teachers Council](sections/0139ad-composition-of-teachers-council.md)
-- [Section 139AE: Functions of Teachers Council](sections/0139ae-functions-of-teachers-council.md)
-- [Section 139AF: Powers of Teachers Council](sections/0139af-powers-of-teachers-council.md)
-- [Section 139AG: Ministerial directions](sections/0139ag-ministerial-directions.md)
-- [Section 139AH: Advisory groups](sections/0139ah-advisory-groups.md)
-- [Section 139AI: Code of ethics](sections/0139ai-code-of-ethics.md)
-- [Section 139AJ: Teachers Council to make rules](sections/0139aj-teachers-council-to-make-rules.md)
-- [Section 139AJA: Delegations](sections/0139aja-delegations.md)
-- [Section 139AJB: Chief executive](sections/0139ajb-chief-executive.md)
-- [Section 139AJC: Superannuation](sections/0139ajc-superannuation.md)
+- [Section 139AC: New Zealand Teachers Council established](sections/0139ac-new-zealand-teachers-council-established.md) *(repealed)*
+- [Section 139AD: Composition of Teachers Council](sections/0139ad-composition-of-teachers-council.md) *(repealed)*
+- [Section 139AE: Functions of Teachers Council](sections/0139ae-functions-of-teachers-council.md) *(repealed)*
+- [Section 139AF: Powers of Teachers Council](sections/0139af-powers-of-teachers-council.md) *(repealed)*
+- [Section 139AG: Ministerial directions](sections/0139ag-ministerial-directions.md) *(repealed)*
+- [Section 139AH: Advisory groups](sections/0139ah-advisory-groups.md) *(repealed)*
+- [Section 139AI: Code of ethics](sections/0139ai-code-of-ethics.md) *(repealed)*
+- [Section 139AJ: Teachers Council to make rules](sections/0139aj-teachers-council-to-make-rules.md) *(repealed)*
+- [Section 139AJA: Delegations](sections/0139aja-delegations.md) *(repealed)*
+- [Section 139AJB: Chief executive](sections/0139ajb-chief-executive.md) *(repealed)*
+- [Section 139AJC: Superannuation](sections/0139ajc-superannuation.md) *(repealed)*
 
 *Mandatory reporting*
 
-- [Section 139AK: Mandatory reporting of dismissals and resignations](sections/0139ak-mandatory-reporting-of-dismissals-and-resignations.md)
-- [Section 139AL: Mandatory reporting of complaints received about former employees](sections/0139al-mandatory-reporting-of-complaints-received-about-former-employees.md)
-- [Section 139AM: Mandatory reporting of possible serious misconduct](sections/0139am-mandatory-reporting-of-possible-serious-misconduct.md)
-- [Section 139AN: Mandatory reporting of failure to reach required level of competence](sections/0139an-mandatory-reporting-of-failure-to-reach-required-level-of-competence.md)
-- [Section 139AO: Offence to fail to report](sections/0139ao-offence-to-fail-to-report.md)
-- [Section 139AP: Mandatory reporting of convictions](sections/0139ap-mandatory-reporting-of-convictions.md)
+- [Section 139AK: Mandatory reporting of dismissals and resignations](sections/0139ak-mandatory-reporting-of-dismissals-and-resignations.md) *(repealed)*
+- [Section 139AL: Mandatory reporting of complaints received about former employees](sections/0139al-mandatory-reporting-of-complaints-received-about-former-employees.md) *(repealed)*
+- [Section 139AM: Mandatory reporting of possible serious misconduct](sections/0139am-mandatory-reporting-of-possible-serious-misconduct.md) *(repealed)*
+- [Section 139AN: Mandatory reporting of failure to reach required level of competence](sections/0139an-mandatory-reporting-of-failure-to-reach-required-level-of-competence.md) *(repealed)*
+- [Section 139AO: Offence to fail to report](sections/0139ao-offence-to-fail-to-report.md) *(repealed)*
+- [Section 139AP: Mandatory reporting of convictions](sections/0139ap-mandatory-reporting-of-convictions.md) *(repealed)*
 
 *Disciplinary functions*
 
-- [Section 139AQ: Disciplinary bodies](sections/0139aq-disciplinary-bodies.md)
-- [Section 139AR: Complaints of misconduct](sections/0139ar-complaints-of-misconduct.md)
-- [Section 139AS: Complaints and reports relating to teacher conduct](sections/0139as-complaints-and-reports-relating-to-teacher-conduct.md)
-- [Section 139AT: Powers of Complaints Assessment Committee](sections/0139at-powers-of-complaints-assessment-committee.md)
-- [Section 139AU: Interim suspension until matter about or involving possible serious misconduct concluded](sections/0139au-interim-suspension-until-matter-about-or-involving-possible-serious-mi.md)
-- [Section 139AUA: Duration of interim suspension](sections/0139aua-duration-of-interim-suspension.md)
-- [Section 139AV: Investigation by Complaints Assessment Committee of reports of convictions](sections/0139av-investigation-by-complaints-assessment-committee-of-reports-of-convict.md)
-- [Section 139AW: Powers of Disciplinary Tribunal](sections/0139aw-powers-of-disciplinary-tribunal.md)
-- [Section 139AX: Evidence at hearings](sections/0139ax-evidence-at-hearings.md)
-- [Section 139AY: Powers of Disciplinary Tribunal in relation to witnesses](sections/0139ay-powers-of-disciplinary-tribunal-in-relation-to-witnesses.md)
-- [Section 139AZ: Offences](sections/0139az-offences.md)
-- [Section 139AZA: Privileges and immunities](sections/0139aza-privileges-and-immunities.md)
-- [Section 139AZB: Appeals](sections/0139azb-appeals.md)
+- [Section 139AQ: Disciplinary bodies](sections/0139aq-disciplinary-bodies.md) *(repealed)*
+- [Section 139AR: Complaints of misconduct](sections/0139ar-complaints-of-misconduct.md) *(repealed)*
+- [Section 139AS: Complaints and reports relating to teacher conduct](sections/0139as-complaints-and-reports-relating-to-teacher-conduct.md) *(repealed)*
+- [Section 139AT: Powers of Complaints Assessment Committee](sections/0139at-powers-of-complaints-assessment-committee.md) *(repealed)*
+- [Section 139AU: Interim suspension until matter about or involving possible serious misconduct concluded](sections/0139au-interim-suspension-until-matter-about-or-involving-possible-serious-mi.md) *(repealed)*
+- [Section 139AUA: Duration of interim suspension](sections/0139aua-duration-of-interim-suspension.md) *(repealed)*
+- [Section 139AV: Investigation by Complaints Assessment Committee of reports of convictions](sections/0139av-investigation-by-complaints-assessment-committee-of-reports-of-convict.md) *(repealed)*
+- [Section 139AW: Powers of Disciplinary Tribunal](sections/0139aw-powers-of-disciplinary-tribunal.md) *(repealed)*
+- [Section 139AX: Evidence at hearings](sections/0139ax-evidence-at-hearings.md) *(repealed)*
+- [Section 139AY: Powers of Disciplinary Tribunal in relation to witnesses](sections/0139ay-powers-of-disciplinary-tribunal-in-relation-to-witnesses.md) *(repealed)*
+- [Section 139AZ: Offences](sections/0139az-offences.md) *(repealed)*
+- [Section 139AZA: Privileges and immunities](sections/0139aza-privileges-and-immunities.md) *(repealed)*
+- [Section 139AZB: Appeals](sections/0139azb-appeals.md) *(repealed)*
 
 *Review of competence*
 
-- [Section 139AZC: Complaints about competence](sections/0139azc-complaints-about-competence.md)
-- [Section 139AZCA: Investigation of mandatory reports about competence](sections/0139azca-investigation-of-mandatory-reports-about-competence.md)
-- [Section 139AZCB: Powers of Teachers Council after finding required level of competence not attained](sections/0139azcb-powers-of-teachers-council-after-finding-required-level-of-competence.md)
+- [Section 139AZC: Complaints about competence](sections/0139azc-complaints-about-competence.md) *(repealed)*
+- [Section 139AZCA: Investigation of mandatory reports about competence](sections/0139azca-investigation-of-mandatory-reports-about-competence.md) *(repealed)*
+- [Section 139AZCB: Powers of Teachers Council after finding required level of competence not attained](sections/0139azcb-powers-of-teachers-council-after-finding-required-level-of-competence.md) *(repealed)*
 
 *Police vetting*
 
-- [Section 139AZD: Teachers Council must co-ordinate Police vetting](sections/0139azd-teachers-council-must-co-ordinate-police-vetting.md)
+- [Section 139AZD: Teachers Council must co-ordinate Police vetting](sections/0139azd-teachers-council-must-co-ordinate-police-vetting.md) *(repealed)*
 
 ### Part 11: Miscellaneous
 
@@ -1132,7 +1134,7 @@
 
 ### Part 19: Vice-Chancellors Committee
 
-> Part 19: inserted, on 23 July 1990, by section 41 of the Education Amendment Act 1990 (1990 No 60).
+> Part 19: inserted, on 23 July 1990, by section 41 of the Education Amendment Act 1990 (1990 No 60).
 
 - [Section 239: Definitions](sections/0239-definitions.md)
 - [Section 240: Establishment of Committee](sections/0240-establishment-of-committee.md)
@@ -1372,6 +1374,7 @@
 - [Section 298: Taxes and duties in relation to certain property of former University Grants Committee](sections/0298-taxes-and-duties-in-relation-to-certain-property-of-former-university.md)
 - [Section 299: Transitional provisions consequential on repeal of Vocational Awards Act 1979](sections/0299-transitional-provisions-consequential-on-repeal-of-vocational-awards-a.md)
 - [Section 299A: Transitional and savings provisions relating to councils of tertiary institutions consequential on enactment of Education Amendment Act 2015](sections/0299a-transitional-and-savings-provisions-relating-to-councils-of-tertiary-i.md)
+- [Section 299B: Transitional and savings provisions relating to other matters consequential on enactment of Education Amendment Act 2015](sections/0299b-transitional-and-savings-provisions-relating-to-other-matters-conseque.md)
 - [Section 300: Taxes and duties in relation to property of former Authority for Advanced Vocational Awards](sections/0300-taxes-and-duties-in-relation-to-property-of-former-authority-for-advan.md)
 - [Section 301: Regulations](sections/0301-regulations.md)
 - [Section 301A: Change of names of education entities](sections/0301a-change-of-names-of-education-entities.md)
@@ -1557,6 +1560,127 @@
 - [Section 346: Offences](sections/0346-offences.md)
 - [Section 347: Regulations](sections/0347-regulations.md)
 
+### Part 31: Teacher registration
+
+> Part 31: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+
+> Heading: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+
+> Heading: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+
+> Heading: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+
+> Heading: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+
+- [Section 348: Interpretation](sections/0348-interpretation.md)
+
+*Restrictions on appointment and employment of teaching staff*
+
+- [Section 349: Restrictions on appointment of teachers](sections/0349-restrictions-on-appointment-of-teachers.md)
+- [Section 350: Restrictions on continued employment of teachers](sections/0350-restrictions-on-continued-employment-of-teachers.md)
+- [Section 351: Restrictions on activities of teachers whose practising certificate or limited authority to teach is subject to interim suspension](sections/0351-restrictions-on-activities-of-teachers-whose-practising-certificate-or.md)
+
+*Teacher registration*
+
+- [Section 352: Applications for registration as teacher](sections/0352-applications-for-registration-as-teacher.md)
+- [Section 353: Registration](sections/0353-registration.md)
+- [Section 354: Determining whether training satisfactory](sections/0354-determining-whether-training-satisfactory.md)
+- [Section 355: Determining good character and fitness to be teacher](sections/0355-determining-good-character-and-fitness-to-be-teacher.md)
+- [Section 356: Appeals from decisions of Education Council](sections/0356-appeals-from-decisions-of-education-council.md)
+- [Section 357: Cancellation of registration as teacher](sections/0357-cancellation-of-registration-as-teacher.md)
+- [Section 358: Voluntary deregistration](sections/0358-voluntary-deregistration.md)
+- [Section 359: Education Council to keep register of people registered as teachers](sections/0359-education-council-to-keep-register-of-people-registered-as-teachers.md)
+- [Section 360: Matching of register information and information about payment of teacher salaries at payrolled schools](sections/0360-matching-of-register-information-and-information-about-payment-of-teac.md)
+- [Section 361: Practising certificates](sections/0361-practising-certificates.md)
+- [Section 362: Cancellation of practising certificate](sections/0362-cancellation-of-practising-certificate.md)
+- [Section 363: Determining whether employment satisfactorily completed](sections/0363-determining-whether-employment-satisfactorily-completed.md)
+- [Section 364: Fees and costs for registration and practising certificates](sections/0364-fees-and-costs-for-registration-and-practising-certificates.md)
+
+*Limited authority to teach*
+
+- [Section 365: Purpose of limited authority to teach](sections/0365-purpose-of-limited-authority-to-teach.md)
+- [Section 366: Limited authority to teach](sections/0366-limited-authority-to-teach.md)
+- [Section 367: Cancellation of limited authority to teach](sections/0367-cancellation-of-limited-authority-to-teach.md)
+- [Section 368: Determining character or fitness to hold limited authority to teach](sections/0368-determining-character-or-fitness-to-hold-limited-authority-to-teach.md)
+- [Section 369: Appeals from decisions](sections/0369-appeals-from-decisions.md)
+- [Section 370: Period of authorisation](sections/0370-period-of-authorisation.md)
+- [Section 371: Education Council to keep list of persons who have limited authority to teach](sections/0371-education-council-to-keep-list-of-persons-who-have-limited-authority-t.md)
+- [Section 372: Fees and costs for granting limited authority to teach](sections/0372-fees-and-costs-for-granting-limited-authority-to-teach.md)
+
+*Miscellaneous provisions*
+
+- [Section 373: Education Council may disclose certain information](sections/0373-education-council-may-disclose-certain-information.md)
+- [Section 374: Offences](sections/0374-offences.md)
+- [Section 375: Periods of registration before commencement of this section](sections/0375-periods-of-registration-before-commencement-of-this-section.md)
+
+### Part 32: Education Council
+
+> Part 32: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+
+> Heading: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+
+> Heading: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+
+> Heading: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+
+> Heading: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+
+> Heading: inserted, on 1 July 2015, by section 40 of the Education Amendment Act 2015 (2015 No 1).
+
+- [Section 376: Purpose of Part](sections/0376-purpose-of-part.md)
+- [Section 377: Purpose of Education Council](sections/0377-purpose-of-education-council.md)
+- [Section 378: Interpretation](sections/0378-interpretation.md)
+
+*Education Council*
+
+- [Section 379: Education Council of Aotearoa New Zealand established](sections/0379-education-council-of-aotearoa-new-zealand-established.md)
+- [Section 380: Composition of Education Council](sections/0380-composition-of-education-council.md)
+- [Section 381: Duties of members of Education Council](sections/0381-duties-of-members-of-education-council.md)
+- [Section 382: Functions of Education Council](sections/0382-functions-of-education-council.md)
+- [Section 383: Powers of Education Council](sections/0383-powers-of-education-council.md)
+- [Section 384: Ministerial powers](sections/0384-ministerial-powers.md)
+- [Section 385: Reports](sections/0385-reports.md)
+- [Section 386: Advisory boards](sections/0386-advisory-boards.md)
+- [Section 387: Code of conduct](sections/0387-code-of-conduct.md)
+- [Section 388: Education Council to make rules](sections/0388-education-council-to-make-rules.md)
+- [Section 389: Delegations](sections/0389-delegations.md)
+- [Section 390: Chief executive and employees](sections/0390-chief-executive-and-employees.md)
+- [Section 391: Superannuation](sections/0391-superannuation.md)
+
+*Mandatory reporting*
+
+- [Section 392: Mandatory reporting of dismissals and resignations](sections/0392-mandatory-reporting-of-dismissals-and-resignations.md)
+- [Section 393: Mandatory reporting of complaints received about former employees](sections/0393-mandatory-reporting-of-complaints-received-about-former-employees.md)
+- [Section 394: Mandatory reporting of possible serious misconduct](sections/0394-mandatory-reporting-of-possible-serious-misconduct.md)
+- [Section 395: Mandatory reporting of failure to reach required level of competence](sections/0395-mandatory-reporting-of-failure-to-reach-required-level-of-competence.md)
+- [Section 396: Offence of failing to report](sections/0396-offence-of-failing-to-report.md)
+- [Section 397: Mandatory reporting of convictions](sections/0397-mandatory-reporting-of-convictions.md)
+
+*Disciplinary functions*
+
+- [Section 398: Disciplinary bodies](sections/0398-disciplinary-bodies.md)
+- [Section 399: Complaints about conduct](sections/0399-complaints-about-conduct.md)
+- [Section 400: Complaints and reports relating to teacher conduct](sections/0400-complaints-and-reports-relating-to-teacher-conduct.md)
+- [Section 401: Powers of Complaints Assessment Committee](sections/0401-powers-of-complaints-assessment-committee.md)
+- [Section 402: Interim suspension until matter about or involving possible serious misconduct concluded](sections/0402-interim-suspension-until-matter-about-or-involving-possible-serious-mi.md)
+- [Section 403: Duration of interim suspension](sections/0403-duration-of-interim-suspension.md)
+- [Section 404: Powers of Disciplinary Tribunal](sections/0404-powers-of-disciplinary-tribunal.md)
+- [Section 405: Evidence at Disciplinary Tribunal hearings](sections/0405-evidence-at-disciplinary-tribunal-hearings.md)
+- [Section 406: Powers of Disciplinary Tribunal in relation to witnesses](sections/0406-powers-of-disciplinary-tribunal-in-relation-to-witnesses.md)
+- [Section 407: Offences](sections/0407-offences.md)
+- [Section 408: Privileges and immunities](sections/0408-privileges-and-immunities.md)
+- [Section 409: Appeals](sections/0409-appeals.md)
+
+*Review of competence*
+
+- [Section 410: Complaints about competence](sections/0410-complaints-about-competence.md)
+- [Section 411: Investigation of mandatory reports about competence](sections/0411-investigation-of-mandatory-reports-about-competence.md)
+- [Section 412: Powers of Education Council after finding required level of competence not attained](sections/0412-powers-of-education-council-after-finding-required-level-of-competence.md)
+
+*Police vetting*
+
+- [Section 413: Education Council must co-ordinate Police vetting](sections/0413-education-council-must-co-ordinate-police-vetting.md)
+
 ### Schedules
 
 - [Schedule 1: Transitional provisions relating to special education](schedules/0001-transitional-provisions-relating-to-special-education.md) *(repealed)*
@@ -1580,3 +1704,5 @@
 - [Schedule 17: Administrative provisions applying to the Service continued by section 279](schedules/0017-administrative-provisions-applying-to-the-service-continued-by-section.md) *(repealed)*
 - [Schedule 18: Administrative provisions applying to Tertiary Research Board](schedules/0018-administrative-provisions-applying-to-tertiary-research-board.md) *(repealed)*
 - [Schedule 19: Transitional and savings provisions relating to councils of tertiary institutions](schedules/0019-transitional-and-savings-provisions-relating-to-councils-of-tertiary-i/index.md)
+- [Schedule 20: Transitional and savings provisions relating to other matters](schedules/0020-transitional-and-savings-provisions-relating-to-other-matters/index.md)
+- [Schedule 21: Governance provisions of Education Council](schedules/0021-governance-provisions-of-education-council/index.md)

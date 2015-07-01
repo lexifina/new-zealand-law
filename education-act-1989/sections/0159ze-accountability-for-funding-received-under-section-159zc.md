@@ -18,7 +18,7 @@
 
   - **(c)** any information necessary to demonstrate compliance with any condition attached to the funding.
 
-- **(3)** A report required under subsection (2)﻿(a) must be prepared in accordance with generally accepted accounting practice and must be audited by an independent chartered accountant.
+- **(3)** A report required under subsection (2)﻿(a) must be prepared in accordance with generally accepted accounting practice and must be audited by a qualified auditor (within the meaning of section 35 of the Financial Reporting Act 2013).
 
 - **(4)** The Commission may exempt any organisation, group of organisations, or type of organisation from complying with 1 or more of the requirements set out in subsections (2) and (3).
 
@@ -37,3 +37,4 @@
 ## History
 
 - Section 159ZE: replaced, on 1 January 2008, by section 21 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159ZE(3): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
