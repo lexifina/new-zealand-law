@@ -6,4 +6,4 @@
 
   - **(b)** A has opted in to this exemption by written notice to the FMA (and not withdrawn the notice by further written notice to the FMA).
 
-- **(2)** Subsection (1) does not apply if A is currently declared by the FMA, by notice under section 562(1)(i), to be a person that is not exempt under this section.
+- **(2)** Subsection (1) does not apply if A is currently declared by the FMA, by notice under section 562(1)﻿(i), to be a person that is not exempt under this section.

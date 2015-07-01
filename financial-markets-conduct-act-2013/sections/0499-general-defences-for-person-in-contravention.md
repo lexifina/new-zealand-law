@@ -10,6 +10,6 @@
 
     - **(ii)** A took reasonable precautions and exercised due diligence to avoid the contravention.
 
-- **(2)** For the purposes of subsection (1)(a) and (b), **another person** does not include a director, an employee, or an agent of A.
+- **(2)** For the purposes of subsection (1)﻿(a) and (b), **another person** does not include a director, an employee, or an agent of A.
 
-- **(3)** Subsection (1)(b) does not apply to a contravention of section 82, 99, or 427 or clause 27 of Schedule 1 (but *see* the defences in sections 500 and 501).
+- **(3)** Subsection (1)﻿(b) does not apply to a contravention of section 82, 99, or 427 or clause 27 of Schedule 1 (but *see* the defences in sections 500 and 501).

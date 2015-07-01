@@ -48,11 +48,9 @@
 
   **business** includes any profession, trade, or undertaking, whether or not carried on with the intention of making a pecuniary profit
 
-  **business rules** means the rules for a financial product market that deal with the matters set out in section 328(4)(a) to (d)
+  **business rules** means the rules for a financial product market that deal with the matters set out in section 328(4)﻿(a) to (d)
 
   **category 2 product** has the same meaning as in section 5 of the Financial Advisers Act 2008
-
-  **chartered accountant** has the meaning set out in section 19 of the New Zealand Institute of Chartered Accountants Act 1996
 
   **civil liability order** has the meaning set out in section 484
 
@@ -94,7 +92,7 @@
 
   **continuous issuer** means an issuer that in the ordinary course of its business continuously offers financial products
 
-  **contributor** means a person who makes a contribution to, or investment in, a KiwiSaver scheme, superannuation scheme, or any other scheme referred to in section 11(2)(a) (whether or not that person is a scheme participant)
+  **contributor** means a person who makes a contribution to, or investment in, a KiwiSaver scheme, superannuation scheme, or any other scheme referred to in section 11(2)﻿(a) (whether or not that person is a scheme participant)
 
   **controlling owner**, in relation to any person, has the meaning set out in section 4 of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 (applied to that person as if it were a financial service provider even if it is not)
 
@@ -350,9 +348,9 @@
 
   - **(a)** has the same meaning as in section 6 of the Insurance (Prudential Supervision) Act 2010; but
 
-  - **(b)** in Part 7, does not include a Lloyd's underwriter (within the meaning of that Act) or an insurer that is included in a class of insurers that is the subject of an exemption under section 238(1)(b) of that Act
+  - **(b)** in Part 7, does not include a Lloyd's underwriter (within the meaning of that Act) or an insurer that is included in a class of insurers that is the subject of an exemption under section 238(1)﻿(b) of that Act
 
-  **licensed market** means a financial product market that is licensed under Part 5 (subject to any regulations made under section 351(1)(d))
+  **licensed market** means a financial product market that is licensed under Part 5 (subject to any regulations made under section 351(1)﻿(d))
 
   **licensed market operator** means a person that is authorised to operate a licensed market under a financial product market licence
 
@@ -368,7 +366,7 @@
 
   - **(b)** a person to which paragraph (a) previously applied, in respect of any action or event or circumstance to which this Act applied at that time
 
-  **listing rules** means the rules for a financial product market that deal with the matters set out in section 328(3)(a) to (e)
+  **listing rules** means the rules for a financial product market that deal with the matters set out in section 328(3)﻿(a) to (e)
 
   **local authority** has the meaning set out in section 5(1) of the Local Government Act 2002 (and *see also* section 8 of the Local Government Borrowing Act 2011)
 
@@ -498,6 +496,8 @@
 
   **qualified auditor** has the meaning set out in section 461E
 
+  **qualified statutory accountant** has the same meaning as in section 5(1) of the Financial Reporting Act 2013
+
   **quoted**, in relation to—
 
   - **(a)** financial products of a listed issuer, means financial products of the issuer that are approved for trading on a licensed market (and, to avoid doubt, financial products do not cease to be quoted merely because trading in those products is suspended):
@@ -548,7 +548,7 @@
 
   - **(a)** to acquire the financial products or an increased interest in the financial products; or
 
-  - **(b)** as a further contribution or investment or a further deposit as referred to in section 11(2)(c)
+  - **(b)** as a further contribution or investment or a further deposit as referred to in section 11(2)﻿(c)
 
   **reporting period** has the meaning set out in section 337
 
@@ -646,7 +646,7 @@
 
   - **(b)** includes a supplying shareholder within the meaning of section 34 of that Act
 
-  **underlying**, in relation to a derivative, means the underlying asset, rate, index, commodity, or other thing referred to in section 8(4)(a)(iii)
+  **underlying**, in relation to a derivative, means the underlying asset, rate, index, commodity, or other thing referred to in section 8(4)﻿(a)﻿(iii)
 
   **unsolicited offer** has the meaning set out in section 381(1)
 
@@ -726,6 +726,7 @@
 - Section 6(1) *applicable auditing and assurance standard*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *applicable financial reporting standard*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *balance date*: replaced, on 1 April 2014, by section 46(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *chartered accountant*: repealed, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 6(1) *financial statements*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *FMC reporting entity*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *generally accepted accounting practice*: inserted, on 1 April 2014, by section 46(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -736,4 +737,5 @@
 - Section 6(1) *NBDT*: inserted, on 1 May 2014, by section 102 of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) *Part 7 financial reporting provision*: replaced, on 1 April 2014, by section 46(3) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) *qualified auditor*: replaced, on 1 April 2014, by section 46(4) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) *qualified statutory accountant*: inserted, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 6(1) *subsidiary*: replaced, on 1 April 2014, by section 46(5) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

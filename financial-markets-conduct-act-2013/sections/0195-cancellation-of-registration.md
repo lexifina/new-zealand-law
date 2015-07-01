@@ -14,7 +14,7 @@
 
   - **(d)** if the scheme has been wound up or dissolved or has otherwise ceased to exist.
 
-- **(2)** The FMA must not direct cancellation under subsection (1)(a) or (b) unless—
+- **(2)** The FMA must not direct cancellation under subsection (1)﻿(a) or (b) unless—
 
   - **(a)** the FMA gives the manager of the scheme no less than 20 working days' written notice of the following matters before it exercises the power:
 

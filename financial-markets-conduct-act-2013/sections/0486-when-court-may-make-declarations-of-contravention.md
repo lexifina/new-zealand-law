@@ -6,4 +6,4 @@
 
   - **(b)** been involved in a contravention of a civil liability provision.
 
-- **(2)** The court may also make a declaration of contravention under section 489(2)(b).
+- **(2)** The court may also make a declaration of contravention under section 489(2)﻿(b).

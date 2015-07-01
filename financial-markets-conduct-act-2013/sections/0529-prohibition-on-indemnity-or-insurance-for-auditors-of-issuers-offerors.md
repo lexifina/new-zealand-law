@@ -6,7 +6,7 @@
 
   - **(b)** costs incurred by that auditor in defending or settling any claim or proceeding relating to that liability.
 
-- **(2)** However, a specified person, or a related body corporate, may indemnify an auditor referred to in subsection (1) for any costs incurred by him or her in defending or settling a proceeding that relates to liability of a kind referred to in subsection (1)(a) if—
+- **(2)** However, a specified person, or a related body corporate, may indemnify an auditor referred to in subsection (1) for any costs incurred by him or her in defending or settling a proceeding that relates to liability of a kind referred to in subsection (1)﻿(a) if—
 
   - **(a)** judgment is given in his or her favour or if he or she is acquitted; or
 

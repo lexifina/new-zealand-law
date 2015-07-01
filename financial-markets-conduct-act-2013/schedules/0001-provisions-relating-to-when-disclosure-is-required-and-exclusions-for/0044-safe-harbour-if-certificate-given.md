@@ -4,9 +4,9 @@
 
   - **(a)** an offeror (or other relevant person) that a person is a wholesale investor of the kind referred to in clause 3(2); or
 
-  - **(b)** a provider (or other relevant person) that a person is a wholesale investor of the kind referred to in clause 36(b)(i) to (iv).
+  - **(b)** a provider (or other relevant person) that a person is a wholesale investor of the kind referred to in clause 36(b)﻿(i) to (iv).
 
-- **(2)** A person (**A**) must be treated as being a wholesale investor as referred to in subclause (1)(a) or (b) (as the case may be) if A—
+- **(2)** A person (**A**) must be treated as being a wholesale investor as referred to in subclause (1)﻿(a) or (b) (as the case may be) if A—
 
   - **(a)** certifies in writing that A—
 

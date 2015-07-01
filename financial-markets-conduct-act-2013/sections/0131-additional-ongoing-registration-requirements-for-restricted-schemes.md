@@ -24,7 +24,7 @@
 
   - **(e)** the trustees of the scheme must be designated or appointed to manage the scheme under the governing document (or this Act).
 
-- **(2)** The classes of persons for the purpose of subsection (1)(b)(i) are—
+- **(2)** The classes of persons for the purpose of subsection (1)﻿(b)﻿(i) are—
 
   - **(a)** persons who are employed by a particular employer:
 

@@ -14,4 +14,4 @@
 
   - **(f)** the scheme property must be held by the supervisor or another person who meets the custodianship requirements in section 156 (to the extent that it is not held directly by scheme participants).
 
-- **(2)** However, subsection (1)(c) to (e) do not apply to a restricted scheme (and any reference in this Act to a supervisor in relation to a registered scheme does not apply in relation to a restricted scheme (unless the context otherwise requires)).
+- **(2)** However, subsection (1)﻿(c) to (e) do not apply to a restricted scheme (and any reference in this Act to a supervisor in relation to a registered scheme does not apply in relation to a restricted scheme (unless the context otherwise requires)).

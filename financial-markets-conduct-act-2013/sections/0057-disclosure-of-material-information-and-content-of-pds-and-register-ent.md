@@ -26,6 +26,6 @@
 
     - **(iv)** complies with section 60 (consent for expert statements or endorsements).
 
-- **(2)** Subsection (1)(b)(ii) does not limit subsection (1)(a).
+- **(2)** Subsection (1)﻿(b)﻿(ii) does not limit subsection (1)﻿(a).
 
-- **(3)** Subsection (1)(b)(ii) does not apply in the prescribed circumstances (which may include, for example, certain offers to existing product holders or certain situations in which information about an offer is available by means of a continuous disclosure obligation).
+- **(3)** Subsection (1)﻿(b)﻿(ii) does not apply in the prescribed circumstances (which may include, for example, certain offers to existing product holders or certain situations in which information about an offer is available by means of a continuous disclosure obligation).

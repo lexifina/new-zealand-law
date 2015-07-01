@@ -26,4 +26,4 @@
 
   - **(c)** in relation to an offer of a derivative for issue or sale, the notional value of the derivative is at least $5 million (*see* clause 49).
 
-- **(4)** In calculating the amount payable, or paid, for financial products for the purposes of subclause (3)(b)(i) or (ii), any amount payable, or paid, must be disregarded to the extent to which it is to be paid, or was paid, out of money lent by the offeror or any associated person of the offeror.
+- **(4)** In calculating the amount payable, or paid, for financial products for the purposes of subclause (3)﻿(b)﻿(i) or (ii), any amount payable, or paid, must be disregarded to the extent to which it is to be paid, or was paid, out of money lent by the offeror or any associated person of the offeror.

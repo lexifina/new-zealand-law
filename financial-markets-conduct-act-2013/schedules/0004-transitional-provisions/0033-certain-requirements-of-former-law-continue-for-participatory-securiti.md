@@ -22,4 +22,4 @@
 
   - **(d)** the Securities Trustees and Statutory Supervisors Act 2011.
 
-- **(4)** For the purposes of this clause, the Governor-General may, by Order in Council, make regulations under section 70(1)(g) of the 1978 Act (as if that Act continued in force) for the purpose of replacing any regulations made under that paragraph (and those regulations that are replaced then cease to apply under subclause (3)).
+- **(4)** For the purposes of this clause, the Governor-General may, by Order in Council, make regulations under section 70(1)﻿(g) of the 1978 Act (as if that Act continued in force) for the purpose of replacing any regulations made under that paragraph (and those regulations that are replaced then cease to apply under subclause (3)).

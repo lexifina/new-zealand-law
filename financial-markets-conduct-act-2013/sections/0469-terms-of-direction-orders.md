@@ -12,6 +12,6 @@ A direction order may—
 
   - **(iii)** complying in accordance with the order with a prohibition or restriction on the making of any statement or the distribution of any document by, or on behalf of, the relevant person for the purpose of preventing a contravention or further contravention of the provision:
 
-- **(c)** in the case of section 468(1)(j), prohibit the relevant person from relying on the exemption:
+- **(c)** in the case of section 468(1)﻿(j), prohibit the relevant person from relying on the exemption:
 
 - **(d)** require the relevant person to report to the FMA within the time specified in the order stating how and when the order has been or will be implemented.

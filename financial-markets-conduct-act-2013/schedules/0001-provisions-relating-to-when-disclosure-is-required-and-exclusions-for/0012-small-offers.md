@@ -4,9 +4,9 @@
 
   - **(a)** the financial products are equity securities or debt securities; and
 
-  - **(b)** none of the offers results in a breach of the 20-investor limit under subclause (2)(a) or (3)(a); and
+  - **(b)** none of the offers results in a breach of the 20-investor limit under subclause (2)﻿(a) or (3)﻿(a); and
 
-  - **(c)** none of the offers results in a breach of the $2 million limit under subclause (2)(b) or (3)(b).
+  - **(c)** none of the offers results in a breach of the $2 million limit under subclause (2)﻿(b) or (3)﻿(b).
 
 - **(2)** An offer by a person to issue financial products—
 

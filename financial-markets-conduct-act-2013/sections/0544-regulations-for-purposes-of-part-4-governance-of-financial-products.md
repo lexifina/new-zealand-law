@@ -54,42 +54,42 @@
 
   - **(t)** prescribing requirements for the purposes of section 189:
 
-  - **(u)** prescribing circumstances for the purposes of section 190(2)(b):
+  - **(u)** prescribing circumstances for the purposes of section 190(2)﻿(b):
 
 ### Registers and keeping copies of documents
 
   - **(v)** prescribing matters for the purposes of subpart 4 of Part 4, including—
 
-    - **(i)** matters for the purposes of section 215(1)(b):
+    - **(i)** matters for the purposes of section 215(1)﻿(b):
 
-    - **(ii)** types of derivatives for the purposes of section 215(2)(a):
+    - **(ii)** types of derivatives for the purposes of section 215(2)﻿(a):
 
-    - **(iii)** financial products for the purposes of section 215(2)(b):
+    - **(iii)** financial products for the purposes of section 215(2)﻿(b):
 
-    - **(iv)** circumstances for the purposes of section 215(2)(c):
+    - **(iv)** circumstances for the purposes of section 215(2)﻿(c):
 
     - **(v)** requirements for the purposes of section 215(3), including requirements relating to the keeping of records in respect of derivatives, the audit or review of those records, the inspection of those records, and making copies of, or extracts from, those records available:
 
-    - **(vi)** particulars for the purposes of section 217(1)(f):
+    - **(vi)** particulars for the purposes of section 217(1)﻿(f):
 
     - **(vii)** circumstances for the purposes of section 217(2):
 
     - **(viii)** requirements for the purposes of section 218, including when an audit or a review must be carried out, the prescribed manner in which the audit or review must be carried out, and the required scope or extent of the audit or review:
 
-    - **(ix)** circumstances for the purposes of section 221(2)(c):
+    - **(ix)** circumstances for the purposes of section 221(2)﻿(c):
 
-    - **(x)** purposes for the purposes of section 225(3)(a):
+    - **(x)** purposes for the purposes of section 225(3)﻿(a):
 
-    - **(xi)** requirements for the purposes of section 227(1)(b):
+    - **(xi)** requirements for the purposes of section 227(1)﻿(b):
 
 ### Miscellaneous
 
   - **(w)** prescribing the form of, or information that must or must not be contained in or attached to, any information required to be provided or made available by or under Part 4 and the manner in which it may be made available or given.
 
-- **(2)** A provision prescribed for the purposes of subsection (1)(d) or (h) may, without limitation, do any of the following (including to supplement, or to add to, duties and powers prescribed by this Act, the Financial Markets Supervisors Act 2011, and, in relation to KiwiSaver schemes, the KiwiSaver Act 2006):
+- **(2)** A provision prescribed for the purposes of subsection (1)﻿(d) or (h) may, without limitation, do any of the following (including to supplement, or to add to, duties and powers prescribed by this Act, the Financial Markets Supervisors Act 2011, and, in relation to KiwiSaver schemes, the KiwiSaver Act 2006):
 
   - **(a)** specify the duties and powers of the supervisor of the debt security or the scheme:
 
   - **(b)** specify the duties of the issuer of the debt security or the manager of the scheme.
 
-- **(3)** Subsection (1)(k), (o), (r), (s), and (v)(iii), (iv), and (ix) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those subparagraphs).
+- **(3)** Subsection (1)﻿(k), (o), (r), (s), and (v)﻿(iii), (iv), and (ix) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those subparagraphs).

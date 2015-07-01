@@ -22,4 +22,4 @@
 
   - **(d)** performing or exercising any other functions, powers, and duties conferred or imposed on the supervisor by or under this Act, the Financial Markets Supervisors Act 2011, and the governing document.
 
-- **(2)** The supervisor must not delegate its functions under subsection (1) (except as expressly permitted by section 156 in relation to its function under subsection (1)(c) and otherwise by this Act or as permitted by, and then subject to, conditions imposed under the Financial Markets Supervisors Act 2011).
+- **(2)** The supervisor must not delegate its functions under subsection (1) (except as expressly permitted by section 156 in relation to its function under subsection (1)﻿(c) and otherwise by this Act or as permitted by, and then subject to, conditions imposed under the Financial Markets Supervisors Act 2011).

@@ -18,9 +18,9 @@
 
   - **(a)** have regard to the matters set out in section 308; and
 
-  - **(b)** be satisfied, in relation to any recommendation relating to subsection (1)(a) or (d), that the extent to which the regulations disapply any enactment to a licensed market is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
+  - **(b)** be satisfied, in relation to any recommendation relating to subsection (1)﻿(a) or (d), that the extent to which the regulations disapply any enactment to a licensed market is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
 
 ## History
 
 - Section 351 heading: amended, on 1 April 2014, by section 47(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 351(1)(ab): inserted, on 1 April 2014, by section 47(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 351(1)﻿(ab): inserted, on 1 April 2014, by section 47(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

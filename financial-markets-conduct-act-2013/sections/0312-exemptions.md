@@ -12,7 +12,7 @@
 
   - **(c)** it is a prescribed exempt market.
 
-- **(2)** The **relevant transactions on the market** for the purpose of subsection (1)(a) are—
+- **(2)** The **relevant transactions on the market** for the purpose of subsection (1)﻿(a) are—
 
   - **(a)** if the market has been in operation for a full financial year of the market operator, the transactions entered into on the market during that financial year:
 

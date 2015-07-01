@@ -6,7 +6,7 @@
 
   - **(b)** that the information is not generally available to the market; and
 
-  - **(c)** in the case of a contravention of section 242, of any of the matters set out in section 242(1)(a) or (b) or (2)(a) or (b).
+  - **(c)** in the case of a contravention of section 242, of any of the matters set out in section 242(1)﻿(a) or (b) or (2)﻿(a) or (b).
 
 - **(2)** A person who commits an offence under subsection (1) is liable on conviction,—
 

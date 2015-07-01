@@ -12,6 +12,6 @@
 
   - **(b)** B took all reasonable and proper steps to ensure that A complied with the provision.
 
-- **(3)** For the purposes of subsection (2)(a), **another person** does not include a director, an employee, or an agent of B.
+- **(3)** For the purposes of subsection (2)﻿(a), **another person** does not include a director, an employee, or an agent of B.
 
 - **(4)** To avoid doubt, this section applies to an involvement in the contravention of any civil liability provision, including sections 82, 99, and 427 and clause 27 of Schedule 1.

@@ -10,7 +10,7 @@
 
   - **(c)** in accordance with regulations made under section 230 of the KiwiSaver Act 2006 (despite anything to the contrary in the governing document), if the old scheme is a default KiwiSaver scheme that is subject to a terminating event under section 138 of the KiwiSaver Act 2006.
 
-- **(3)** However, the FMA may permit a transfer to occur under subsection (2)(a) without the scheme participant's consent if the FMA is satisfied that—
+- **(3)** However, the FMA may permit a transfer to occur under subsection (2)﻿(a) without the scheme participant's consent if the FMA is satisfied that—
 
   - **(a)** the manager of the old scheme has taken all reasonable steps to contact all of the relevant scheme participants, but has not been able to do so; and
 

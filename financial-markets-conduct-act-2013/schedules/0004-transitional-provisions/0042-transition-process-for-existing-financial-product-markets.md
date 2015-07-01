@@ -26,7 +26,7 @@
 
   - **(a)** treat the commencement of this subclause as the date on which the deemed licence was issued; and
 
-  - **(b)** formulate, in consultation with the existing exchange, the conditions of the deemed licence, being conditions of the kind described in section 318(1)(a) to (d) (and, for that purpose, the references to the Minister in section 318(1)(d) must be treated as being references to the FMA); and
+  - **(b)** formulate, in consultation with the existing exchange, the conditions of the deemed licence, being conditions of the kind described in section 318(1)﻿(a) to (d) (and, for that purpose, the references to the Minister in section 318(1)﻿(d) must be treated as being references to the FMA); and
 
   - **(c)** determine whether the deemed licence is deemed to have been issued under section 316 or 317.
 

@@ -18,6 +18,6 @@
 
   - **(d)** a person referred to in section 60 who has consented as referred to in that section.
 
-- **(3)** A person referred to in subsection (2)(d) is required to notify the offeror of matters under this section only if the matters relate to the expert statement or endorsement to which the person's consent relates.
+- **(3)** A person referred to in subsection (2)﻿(d) is required to notify the offeror of matters under this section only if the matters relate to the expert statement or endorsement to which the person's consent relates.
 
 - **(4)** In subsection (1), **application period** means the period in which applications for financial products under the PDS may be made.

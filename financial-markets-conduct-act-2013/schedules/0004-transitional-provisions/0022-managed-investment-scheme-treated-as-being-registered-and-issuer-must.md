@@ -14,7 +14,7 @@
 
     - **(iii)** all other prescribed information relating to the managed investment product and the scheme.
 
-- **(2)** *See* subpart 3 of Part 8 of this Act, which provides for civil liability for a contravention of subclause (1)(b) or (c).
+- **(2)** *See* subpart 3 of Part 8 of this Act, which provides for civil liability for a contravention of subclause (1)﻿(b) or (c).
 
 - **(3)** Nothing in this clause or clause 23 prevents the FMA from—
 

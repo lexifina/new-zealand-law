@@ -12,14 +12,14 @@
 
   - **(b)** a later date specified by the FMA by notice to the issuer, offeror, or service provider to which the order relates.
 
-- **(3)** For the purposes of subsection (2)(b),—
+- **(3)** For the purposes of subsection (2)﻿(b),—
 
-  - **(a)** the FMA may specify a later date if the FMA is of the opinion that it is not reasonably practicable for it to complete its consideration as referred to in subsection (1)(a) within the 15-working-day period referred to in subsection (2)(a); and
+  - **(a)** the FMA may specify a later date if the FMA is of the opinion that it is not reasonably practicable for it to complete its consideration as referred to in subsection (1)﻿(a) within the 15-working-day period referred to in subsection (2)﻿(a); and
 
   - **(b)** the later date must be a date that is no more than 30 working days after the day on which the interim stop order is made.
 
 - **(4)** The FMA—
 
-  - **(a)** may act under subsection (1) or (2)(b) without giving the issuer, offeror, or service provider to which the order relates an opportunity to make submissions to, or be heard before, the FMA in respect of the matter (and, accordingly, section 475 does not apply); but
+  - **(a)** may act under subsection (1) or (2)﻿(b) without giving the issuer, offeror, or service provider to which the order relates an opportunity to make submissions to, or be heard before, the FMA in respect of the matter (and, accordingly, section 475 does not apply); but
 
-  - **(b)** must, after acting under subsection (1) or (2)(b), give that issuer, offeror, or service provider or that person's representative an opportunity to make written submissions and to be heard on the matter.
+  - **(b)** must, after acting under subsection (1) or (2)﻿(b), give that issuer, offeror, or service provider or that person's representative an opportunity to make written submissions and to be heard on the matter.

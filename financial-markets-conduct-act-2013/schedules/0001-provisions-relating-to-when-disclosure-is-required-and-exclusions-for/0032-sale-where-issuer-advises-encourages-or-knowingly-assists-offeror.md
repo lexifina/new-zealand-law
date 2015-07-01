@@ -12,9 +12,9 @@
 
   - **(b)** to an offer of quoted financial products for sale; or
 
-  - **(c)** to an offer of financial products for sale through a facility that is described in section 309(2)(b).
+  - **(c)** to an offer of financial products for sale through a facility that is described in section 309(2)﻿(b).
 
-- **(3)** In subclause (2)(a), **relevant instrument**, in relation to an offer of financial products, means—
+- **(3)** In subclause (2)﻿(a), **relevant instrument**, in relation to an offer of financial products, means—
 
   - **(a)** the constitution of the issuer; or
 

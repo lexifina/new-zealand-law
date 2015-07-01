@@ -14,21 +14,21 @@
 
     - **(iv)** prescribing the documents that must, or must not, accompany a PDS; and
 
-    - **(v)** prescribing circumstances for the purposes of sections 51(1)(c) and 57(3); and
+    - **(v)** prescribing circumstances for the purposes of sections 51(1)﻿(c) and 57(3); and
 
     - **(vi)** prescribing information for the purposes of section 63; and
 
     - **(vii)** prescribing circumstances and requirements for the purposes of sections 71(2), 80(4), and 85(6); and
 
-    - **(viii)** prescribing circumstances in which an offeror is permitted to act under section 80(1)(d) and a period for the purposes of that paragraph; and
+    - **(viii)** prescribing circumstances in which an offeror is permitted to act under section 80(1)﻿(d) and a period for the purposes of that paragraph; and
 
     - **(ix)** prescribing matters for the purposes of section 84; and
 
     - **(x)** prescribing circumstances in which a register entry is not required for a regulated offer; and
 
-    - **(xi)** declaring classes of PDSs to be simplified disclosure PDSs for the purposes of section 470 and prescribing provisions for the purposes of section 470(1)(c); and
+    - **(xi)** declaring classes of PDSs to be simplified disclosure PDSs for the purposes of section 470 and prescribing provisions for the purposes of section 470(1)﻿(c); and
 
-    - **(xii)** prescribing provisions for the purposes of section 474(1)(c):
+    - **(xii)** prescribing provisions for the purposes of section 474(1)﻿(c):
 
   - **(b)** amending any of the dollar amounts specified in Schedule 1 (other than the amounts in clause 12 of that schedule (small offers)) by increasing those amounts:
 
@@ -52,35 +52,35 @@
 
   - **(e)** prescribing the information that must be made available under section 96 or 97, the times or events referred to in either of those sections, the persons who may make a request under section 96, the persons to whom information must be made available under section 96, and the manner of making the information available (including prescribing the manner in which the information is to be presented, calculated, or prepared):
 
-  - **(f)** prescribing circumstances for the purposes of section 98(2)(b):
+  - **(f)** prescribing circumstances for the purposes of section 98(2)﻿(b):
 
   - **(g)** prescribing matters for the purposes of section 100, including prescribing circumstances, prescribing the manner of providing the product or confirmation information, and prescribing information as confirmation information:
 
 ### Miscellaneous
 
-  - **(h)** prescribing matters in connection with money relating to financial products that is held in trust (including prescribing, for the purposes of section 87(3)(a), requirements relating to the investment of money that is held in trust and providing for how interest or other income from that investment is to be paid, retained, or otherwise dealt with):
+  - **(h)** prescribing matters in connection with money relating to financial products that is held in trust (including prescribing, for the purposes of section 87(3)﻿(a), requirements relating to the investment of money that is held in trust and providing for how interest or other income from that investment is to be paid, retained, or otherwise dealt with):
 
   - **(i)** prescribing financial products for the purposes of the definition of specified financial products in clause 8(2) of Schedule 1:
 
-  - **(j)** prescribing schemes for the purposes of clause 11(3)(a) of Schedule 1:
+  - **(j)** prescribing schemes for the purposes of clause 11(3)﻿(a) of Schedule 1:
 
   - **(k)** prescribing markets and persons for the purposes of clause 20(4) of Schedule 1:
 
   - **(l)** prescribing kinds of category 2 products or currency forwards for the purposes of clause 21(c) or (d) of Schedule 1:
 
-  - **(la)** prescribing circumstances for the purposes of section 453(b)(ii):
+  - **(la)** prescribing circumstances for the purposes of section 453(b)﻿(ii):
 
   - **(lb)** prescribing circumstances for the purposes of clause 27A of Schedule 1:
 
-  - **(m)** prescribing circumstances for the purposes of clause 31(1)(c)(ii) or (2)(d)(ii) or 34(1)(d)(ii) of Schedule 1:
+  - **(m)** prescribing circumstances for the purposes of clause 31(1)﻿(c)﻿(ii) or (2)﻿(d)﻿(ii) or 34(1)﻿(d)﻿(ii) of Schedule 1:
 
   - **(n)** prescribing matters for the purposes of the definitions of relevant person, relevant time, and prescribed transaction in clause 49 of Schedule 1:
 
   - **(o)** prescribing forms and information for the purposes of clause 46 of Schedule 1.
 
-- **(2)** Subsection (1)(a)(v) and (x) and (f) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those provisions).
+- **(2)** Subsection (1)﻿(a)﻿(v) and (x) and (f) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those provisions).
 
 ## History
 
-- Section 543(1)(la): inserted, on 1 April 2014, by section 54 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 543(1)(lb): inserted, on 1 April 2014, by section 54 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 543(1)﻿(la): inserted, on 1 April 2014, by section 54 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 543(1)﻿(lb): inserted, on 1 April 2014, by section 54 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

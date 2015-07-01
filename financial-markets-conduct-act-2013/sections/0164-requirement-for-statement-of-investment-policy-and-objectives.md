@@ -8,6 +8,6 @@
 
   - **(c)** the methodology used for developing and amending the investment strategy and for measuring performance against the investment objectives of the scheme.
 
-- **(2)** However, if there are no limits on a matter referred to in subsection (1)(a) or (b), the statement of investment policy and objectives must clearly disclose that fact.
+- **(2)** However, if there are no limits on a matter referred to in subsection (1)﻿(a) or (b), the statement of investment policy and objectives must clearly disclose that fact.
 
 - **(3)** The statement must provide for the matters set out in this section in accordance with the frameworks and methodologies specified in notices issued by the FMA under subpart 4 of Part 9 that apply to it (if any).

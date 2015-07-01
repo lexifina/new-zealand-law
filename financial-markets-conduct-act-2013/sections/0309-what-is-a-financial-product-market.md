@@ -20,4 +20,4 @@
 
   - **(d)** any other conduct of a kind prescribed by the regulations.
 
-- **(3)** Subsection (2)(a) does not apply if the conduct of a person is declared by the FMA, by notice under section 562(1)(i), to be conduct that is not exempt under that paragraph.
+- **(3)** Subsection (2)﻿(a) does not apply if the conduct of a person is declared by the FMA, by notice under section 562(1)﻿(i), to be conduct that is not exempt under that paragraph.

@@ -24,7 +24,7 @@
 
   - **(c)** made available in printed form for purchase on request by members of the public.
 
-- **(4)** A notification in the *Gazette* for the purpose of subsection (3)(b) does not have to include the text of the instrument.
+- **(4)** A notification in the *Gazette* for the purpose of subsection (3)﻿(b) does not have to include the text of the instrument.
 
 - **(5)** The FMA's reasons for making an instrument (including why the instrument is appropriate) must be published together with the instrument.
 
@@ -48,4 +48,4 @@
 
 ## History
 
-- Section 571(2)(ab): inserted, on 1 April 2014, by section 59 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 571(2)﻿(ab): inserted, on 1 April 2014, by section 59 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

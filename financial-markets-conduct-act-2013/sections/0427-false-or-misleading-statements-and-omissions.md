@@ -16,6 +16,6 @@
 
 - **(4)** This section does not limit sections 423 to 426.
 
-- **(5)** The licensee or authorised body may provide the service to the person if a new disclosure statement is provided to the person that is not defective in terms of subsection (1)(a) and (b).
+- **(5)** The licensee or authorised body may provide the service to the person if a new disclosure statement is provided to the person that is not defective in terms of subsection (1)﻿(a) and (b).
 
 - **(6)** *See* section 511 (offence to knowingly or recklessly contravene this section).

@@ -20,7 +20,7 @@
 
   - **(f)** A has been prohibited in an overseas jurisdiction from carrying on activities that the court is satisfied are substantially similar to any of the activities referred to in section 518 in connection with a contravention of any law relating to the offering or trading of financial products or the supply of financial services.
 
-- **(2)** Subsection (1)(d)(iii) applies in respect of the Acts specified in Part 2 of Schedule 1 of the Financial Markets Authority Act 2011 only if the entity is, or has been, a financial markets participant.
+- **(2)** Subsection (1)﻿(d)﻿(iii) applies in respect of the Acts specified in Part 2 of Schedule 1 of the Financial Markets Authority Act 2011 only if the entity is, or has been, a financial markets participant.
 
 - **(3)** An **entitled person** is—
 

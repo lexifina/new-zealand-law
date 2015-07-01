@@ -10,7 +10,7 @@
 
   - **(b)** A states in the certificate the grounds for this certification; and
 
-  - **(c)** an authorised financial adviser, a chartered accountant, or a lawyer signs a written confirmation of the certification in accordance with clause 43.
+  - **(c)** an authorised financial adviser, a qualified statutory accountant, or a lawyer signs a written confirmation of the certification in accordance with clause 43.
 
 - **(2)** In relation to an offer of financial products (or a class of those transactions), A must certify that A has previous experience in acquiring or disposing of financial products that allows A to assess—
 
@@ -31,3 +31,7 @@
 - **(4)** In relation to any other relevant transaction (or a class of those transactions), A must certify as to A's experience and other matters prescribed for the purposes of this subclause.
 
 - **(5)** The certification must specify the offer of financial products, market service, or other relevant transaction or class of relevant transactions to which it applies.
+
+## History
+
+- Schedule 1 clause 41(1)﻿(c): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).

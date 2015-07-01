@@ -4,7 +4,7 @@
 
   - **(a)** to acquire the financial products or an increased interest in the financial products; or
 
-  - **(b)** as a further contribution or investment or a further deposit as referred to in section 11(2)(c).
+  - **(b)** as a further contribution or investment or a further deposit as referred to in section 11(2)﻿(c).
 
 - **(2)** The issuer or offeror must hold the money in trust for A until—
 

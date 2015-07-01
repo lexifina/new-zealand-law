@@ -26,7 +26,7 @@
 
   - **(b)** prescribed financial products.
 
-- **(3)** In calculating the total number of specified financial products issued or transferred under all of the issuer's employee share purchase schemes to eligible persons for the purposes of subclause (1)(c), an issue or a sale to a person must be disregarded if the issue or sale results from an offer that—
+- **(3)** In calculating the total number of specified financial products issued or transferred under all of the issuer's employee share purchase schemes to eligible persons for the purposes of subclause (1)﻿(c), an issue or a sale to a person must be disregarded if the issue or sale results from an offer that—
 
   - **(a)** does not require disclosure under Part 3 of this Act because of any other exclusion under this schedule; or
 

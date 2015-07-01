@@ -14,7 +14,7 @@
 
     - **(iv)** a derivative, the derivatives issuer that entered into the derivative.
 
-- **(2)** Despite subsection (1)(a),—
+- **(2)** Despite subsection (1)﻿(a),—
 
   - **(a)** a managed investment product that is an interest in a superannuation scheme, KiwiSaver scheme, workplace savings scheme, or other prescribed scheme is issued to a person when the person becomes a member of the scheme:
 
@@ -30,7 +30,7 @@
 
     - **(iv)** A engaging in conduct specified in regulations made for the purposes of this subparagraph in relation to a financial product already held by A.
 
-- **(3)** Despite subsection (1)(b), if a debt security is offered for the purposes of a managed investment scheme, the manager of the scheme is the issuer for the purposes of this Act.
+- **(3)** Despite subsection (1)﻿(b), if a debt security is offered for the purposes of a managed investment scheme, the manager of the scheme is the issuer for the purposes of this Act.
 
 - **(4)** If each person that enters into a derivative is a derivatives issuer, each of those persons is the issuer.
 
@@ -43,14 +43,14 @@
 >
 > Although both parties are issuers, whether any particular party has disclosure or other obligations will depend on the circumstances.
 >
-> If both A and B hold a market services licence, both A and B will be wholesale investors under clause 37(1)(f) of Schedule 1.
+> If both A and B hold a market services licence, both A and B will be wholesale investors under clause 37(1)﻿(f) of Schedule 1.
 > Accordingly, neither party will be required to make disclosure under Part 3 to the other party.
 
 - **(5)** In this Act, a reference to an issuer in relation to events, circumstances, or other matters before the financial products are issued is a reference to the person that will be, or is intended to be, the issuer when those products are issued.
 
 - **(6)** In this Act, a person ceases to be an issuer in relation to financial products when those products are cancelled, redeemed, or forfeited, or all of the obligations owing under those products have been discharged.
 
-- **(7)** Subsections (1) to (6) are subject to a declaration under section 562(1)(g).
+- **(7)** Subsections (1) to (6) are subject to a declaration under section 562(1)﻿(g).
 
 - **(8)** For the purposes of this Act, the issue of a financial product is not a sale of the financial product.
 

@@ -8,6 +8,6 @@
 
   - **(c)** the conditions imposed by regulations (if any).
 
-- **(2)** The condition in subsection (1)(a) is subject to the limits and restrictions imposed under section 403(3)(a).
+- **(2)** The condition in subsection (1)﻿(a) is subject to the limits and restrictions imposed under section 403(3)﻿(a).
 
 - **(3)** The licensee and every authorised body must comply with the conditions imposed on the licensee's licence.

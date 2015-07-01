@@ -10,7 +10,7 @@
 
 - **(2)** An application under this section must be made in the manner specified by the FMA.
 
-- **(3)** The approval period is 40 working days, or (if extended under subsection (1)(b)) 60 working days, after the FMA receives the application.
+- **(3)** The approval period is 40 working days, or (if extended under subsection (1)﻿(b)) 60 working days, after the FMA receives the application.
 
 - **(4)** If, during the approval period, the applicant revises and resubmits the proposed market rules or rule change, then this does not result in the commencement of a new approval period under this section if the revision—
 

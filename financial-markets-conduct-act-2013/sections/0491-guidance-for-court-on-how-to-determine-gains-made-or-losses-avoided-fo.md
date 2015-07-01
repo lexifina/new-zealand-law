@@ -1,6 +1,6 @@
 # Section 491: Guidance for court on how to determine gains made or losses avoided for purposes of maximum amount
 
-- **(1)** For the purposes of section 490(1)(b), a person must be treated as—
+- **(1)** For the purposes of section 490(1)﻿(b), a person must be treated as—
 
   - **(a)** making a gain if the person acquires a financial product for less than its value:
 

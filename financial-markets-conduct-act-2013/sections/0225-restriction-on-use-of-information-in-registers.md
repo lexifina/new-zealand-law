@@ -26,4 +26,4 @@
 
   - **(b)** disclose information of that kind knowing that the information is likely to be used for any such purpose.
 
-- **(4)** Subsection (3)(a)(ii) does not apply to a person who makes a request under section 223(1) for information about that person.
+- **(4)** Subsection (3)﻿(a)﻿(ii) does not apply to a person who makes a request under section 223(1) for information about that person.

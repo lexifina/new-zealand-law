@@ -4,26 +4,26 @@
 
   - **(a)** subsection (2), have regard to the main and additional purposes of this Act set out in sections 3 and 4; and
 
-  - **(b)** subsection (2)(a), (b), or (e), be satisfied that the extent to which requirements are disapplied is not broader than is reasonably necessary to address the matters that gave rise to the regulations; and
+  - **(b)** subsection (2)﻿(a), (b), or (e), be satisfied that the extent to which requirements are disapplied is not broader than is reasonably necessary to address the matters that gave rise to the regulations; and
 
-  - **(c)** subsection (2)(c), (d), and (f), be satisfied that the extent of the exemption or exclusion is not broader than is reasonably necessary to address the matters that gave rise to the regulations; and
+  - **(c)** subsection (2)﻿(c), (d), and (f), be satisfied that the extent of the exemption or exclusion is not broader than is reasonably necessary to address the matters that gave rise to the regulations; and
 
-  - **(d)** subsection (2)(g), be satisfied that the extent to which the application of section 534 is reduced is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
+  - **(d)** subsection (2)﻿(g), be satisfied that the extent to which the application of section 534 is reduced is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
 
 - **(2)** The provisions are—
 
-  - **(a)** sections 543(1)(a)(v) and (x), and (f), and 548(1)(b) (regulations may prescribe circumstances in which requirements do not apply):
+  - **(a)** sections 543(1)﻿(a)﻿(v) and (x), and (f), and 548(1)﻿(b) (regulations may prescribe circumstances in which requirements do not apply):
 
-  - **(b)** section 544(1)(k), (o), (r), (s), and (v)(iii), (iv), and (ix) (regulations may prescribe circumstances in which requirements do not apply):
+  - **(b)** section 544(1)﻿(k), (o), (r), (s), and (v)﻿(iii), (iv), and (ix) (regulations may prescribe circumstances in which requirements do not apply):
 
-  - **(c)** section 545(1)(a), (g), (j), and (m) (regulations may provide for exemptions from certain requirements):
+  - **(c)** section 545(1)﻿(a), (g), (j), and (m) (regulations may provide for exemptions from certain requirements):
 
-  - **(d)** section 546(1)(b) and (c) (regulations may prescribe exemptions relating to requirement to be licensed):
+  - **(d)** section 546(1)﻿(b) and (c) (regulations may prescribe exemptions relating to requirement to be licensed):
 
-  - **(e)** section 546(1)(o) (regulations may prescribe circumstances in which requirements do not apply):
+  - **(e)** section 546(1)﻿(o) (regulations may prescribe circumstances in which requirements do not apply):
 
-  - **(f)** section 548(1)(d)(i), (ii), and (v) (regulations relating to definitions):
+  - **(f)** section 548(1)﻿(d)﻿(i), (ii), and (v) (regulations relating to definitions):
 
-  - **(g)** section 548(1)(h) (regulations may prescribe circumstances in which section 534 does not apply).
+  - **(g)** section 548(1)﻿(h) (regulations may prescribe circumstances in which section 534 does not apply).
 
-- **(3)** The Minister must, before making a recommendation in relation to section 548(1)(d)(iii) (regulations relating to definition of retirement scheme) in relation to any enactment, have regard to the purposes of that enactment and be satisfied that the extent of the exclusion is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
+- **(3)** The Minister must, before making a recommendation in relation to section 548(1)﻿(d)﻿(iii) (regulations relating to definition of retirement scheme) in relation to any enactment, have regard to the purposes of that enactment and be satisfied that the extent of the exclusion is not broader than is reasonably necessary to address the matters that gave rise to the regulations.

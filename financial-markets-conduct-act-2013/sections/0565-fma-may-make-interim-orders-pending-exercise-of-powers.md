@@ -20,9 +20,9 @@
 
 - **(4)** The FMA—
 
-  - **(a)** may act under subsection (1) or section 566(1)(b) without giving the offeror or service provider to which the order relates an opportunity to make submissions to, or be heard before, the FMA in respect of the matter; but
+  - **(a)** may act under subsection (1) or section 566(1)﻿(b) without giving the offeror or service provider to which the order relates an opportunity to make submissions to, or be heard before, the FMA in respect of the matter; but
 
-  - **(b)** must, after acting under subsection (1) or section 566(1)(b), give that offeror or service provider or that person's representative an opportunity to make written submissions and to be heard on the matter.
+  - **(b)** must, after acting under subsection (1) or section 566(1)﻿(b), give that offeror or service provider or that person's representative an opportunity to make written submissions and to be heard on the matter.
 
 - **(5)** The FMA must, immediately after making the order, notify each of the following that the order has been made and the reasons for the order:
 

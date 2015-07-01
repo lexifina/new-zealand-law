@@ -8,7 +8,7 @@ In this Act, **FMC reporting entity** means—
 
 - **(c)** every licensed supervisor:
 
-- **(d)** every listed issuer (but *see* section 351(1)(ab)):
+- **(d)** every listed issuer (but *see* section 351(1)﻿(ab)):
 
 - **(e)** every operator of a licensed market (other than a market licensed under section 317 (overseas-regulated markets)):
 

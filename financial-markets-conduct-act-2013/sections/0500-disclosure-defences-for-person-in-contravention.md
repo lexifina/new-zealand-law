@@ -12,4 +12,4 @@
 
   - **(b)** after doing so, believed on reasonable grounds that there was no omission from the disclosure document or register entry in relation to that matter.
 
-- **(3)** In any proceeding under this subpart against a person (**A**) for a contravention of section 82 because of a circumstance referred to in section 82(1)(a)(iii), it is a defence if A proves that A was not aware of the matter.
+- **(3)** In any proceeding under this subpart against a person (**A**) for a contravention of section 82 because of a circumstance referred to in section 82(1)﻿(a)﻿(iii), it is a defence if A proves that A was not aware of the matter.

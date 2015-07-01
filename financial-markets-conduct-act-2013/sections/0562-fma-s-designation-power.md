@@ -26,7 +26,7 @@
 >
 > The FMA may declare that disclosure under Part 3 is required despite the exclusion (and, accordingly, the offer is a regulated offer).
 
-  - **(e)** declare that an offer of financial products for sale that would not otherwise require disclosure under Part 3 does require disclosure under Part 3 (*see* section 563(1)(c)):
+  - **(e)** declare that an offer of financial products for sale that would not otherwise require disclosure under Part 3 does require disclosure under Part 3 (*see* section 563(1)﻿(c)):
 
 > Example
 >
@@ -42,7 +42,7 @@
 
   - **(h)** declare a person, service, or conduct to be not exempt under any exemption that would otherwise apply under section 389(2) (and accordingly the licensing requirement under this Act applies):
 
-  - **(i)** declare a person, service, or conduct to be not exempt under any exemption or exclusion that would otherwise apply under section 238(1)(a) to (h) (in relation to either subpart 5 or 6 of Part 5), or under section 285, 287, or 309.
+  - **(i)** declare a person, service, or conduct to be not exempt under any exemption or exclusion that would otherwise apply under section 238(1)﻿(a) to (h) (in relation to either subpart 5 or 6 of Part 5), or under section 285, 287, or 309.
 
 - **(2)** A declaration may specify terms and conditions relating to—
 

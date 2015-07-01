@@ -2,7 +2,7 @@
 
 - **(1)** The FMA may issue a notice that specifies an FMC reporting entity, or a class of FMC reporting entities, for the purposes of—
 
-  - **(a)** section 461K(1)(h); or
+  - **(a)** section 461K(1)﻿(h); or
 
   - **(b)** section 461K(2).
 

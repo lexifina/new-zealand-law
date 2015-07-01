@@ -40,4 +40,4 @@
 
   - **(c)** an individual who is employed or engaged in that industry.
 
-- **(3)** However, a workplace savings scheme may meet the requirements in subsection (1)(b) to (f) in respect of a section of the scheme only, and, in that case, the scheme is a workplace savings scheme in respect of that section of the scheme.
+- **(3)** However, a workplace savings scheme may meet the requirements in subsection (1)﻿(b) to (f) in respect of a section of the scheme only, and, in that case, the scheme is a workplace savings scheme in respect of that section of the scheme.

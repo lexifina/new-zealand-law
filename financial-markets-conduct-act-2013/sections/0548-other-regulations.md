@@ -6,7 +6,7 @@
 
   - **(a)** declaring financial products (within the meaning of section 5 of the Financial Advisers Act 2008) as financial products for the purposes of any provision of Part 2 or section 464:
 
-  - **(b)** prescribing circumstances for the purposes of section 34(2)(e):
+  - **(b)** prescribing circumstances for the purposes of section 34(2)﻿(e):
 
   - **(c)** prescribing kinds of entities for the purposes of the definition of co-operative in section 34(4):
 
@@ -26,9 +26,9 @@
 
     - **(vi)** prescribing circumstances for the purposes of section 6(3) (whether in relation to the redemption date, the interest rate, or both):
 
-    - **(vii)** prescribing matters for the purposes of section 8(4)(a)(ii):
+    - **(vii)** prescribing matters for the purposes of section 8(4)﻿(a)﻿(ii):
 
-  - **(e)** prescribing kinds of schemes and deposit products for the purposes of section 11(2) and specifying conduct for the purposes of section 11(2)(c)(iv) (definitions relating to issued and issuer):
+  - **(e)** prescribing kinds of schemes and deposit products for the purposes of section 11(2) and specifying conduct for the purposes of section 11(2)﻿(c)﻿(iv) (definitions relating to issued and issuer):
 
   - **(f)** prescribing circumstances for the purposes of section 13(3):
 
@@ -94,16 +94,16 @@
 
   - **(q)** prescribing, for the purposes of provisions of this Act that require money to be repaid with interest, the rate of interest or method for determining the rate of interest:
 
-  - **(r)** prescribing kinds of schemes for the purposes of paragraph (b) of the definition of special resolution in section 6(1) and section 161(1)(c):
+  - **(r)** prescribing kinds of schemes for the purposes of paragraph (b) of the definition of special resolution in section 6(1) and section 161(1)﻿(c):
 
-  - **(s)** prescribing a date or dates for the purposes of clause 57(1)(a) of Schedule 4:
+  - **(s)** prescribing a date or dates for the purposes of clause 57(1)﻿(a) of Schedule 4:
 
   - **(t)** prescribing clauses of Schedule 1 for the purposes of clause 59(1) of Schedule 4:
 
   - **(u)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** Subsection (1)(b), (d)(i), (ii), (iii), and (v), and (h) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those subparagraphs).
+- **(2)** Subsection (1)﻿(b), (d)﻿(i), (ii), (iii), and (v), and (h) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those subparagraphs).
 
-- **(3)** Subsection (1)(d)(iii) is repealed on 1 April 2017 (but any regulations made under that subparagraph continue in force despite that repeal).
+- **(3)** Subsection (1)﻿(d)﻿(iii) is repealed on 1 April 2017 (but any regulations made under that subparagraph continue in force despite that repeal).
 
-- **(4)** Nothing in sections 543 to 547, or in any other provision that authorises regulations to be made under this Act, limits subsection (1)(p).
+- **(4)** Nothing in sections 543 to 547, or in any other provision that authorises regulations to be made under this Act, limits subsection (1)﻿(p).

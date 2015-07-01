@@ -2,7 +2,7 @@
 
 - **(1)** A specified person, or a related body corporate, may, if expressly authorised by its constitution and with the prior approval of its board of directors, effect insurance for a director or an employee of the specified person in respect of—
 
-  - **(a)** liability (other than criminal liability) of a kind referred to in section 526(1)(a); or
+  - **(a)** liability (other than criminal liability) of a kind referred to in section 526(1)﻿(a); or
 
   - **(b)** costs incurred by that director or employee in defending or settling any claim or proceeding relating to that liability; or
 

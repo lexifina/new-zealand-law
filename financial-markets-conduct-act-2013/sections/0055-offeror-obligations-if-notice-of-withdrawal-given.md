@@ -14,4 +14,4 @@
 
   - **(c)** if money owed by the offeror is not repaid within 1 month after the notice is given, the offeror and the directors of the offeror are jointly and severally liable to repay the money together with interest at a prescribed rate from the date on which the notice was given.
 
-- **(3)** For the purposes of subsection (2)(b), an amount of money due from one party must be set off against an amount due from the other party.
+- **(3)** For the purposes of subsection (2)﻿(b), an amount of money due from one party must be set off against an amount due from the other party.

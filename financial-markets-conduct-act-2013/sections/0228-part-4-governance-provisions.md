@@ -26,7 +26,7 @@
 
   - **(e)** section 133 (manager must ensure that ongoing registration requirements are complied with):
 
-  - **(f)** section 134(5)(b) (manager must notify scheme participants of direction):
+  - **(f)** section 134(5)﻿(b) (manager must notify scheme participants of direction):
 
   - **(g)** section 139(2) (changes to governing document):
 
@@ -56,7 +56,7 @@
 
   - **(t)** section 190 (former manager must hand over records and give reasonable assistance):
 
-  - **(u)** section 195(3)(b) (manager must notify scheme participants of direction):
+  - **(u)** section 195(3)﻿(b) (manager must notify scheme participants of direction):
 
   - **(v)** sections 198 to 200, and 202 to 204 (duties to report problems):
 

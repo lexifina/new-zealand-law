@@ -10,7 +10,7 @@
 
   - **(d)** disclosure of inside information to an independent adviser to enable that adviser to make a report required by the Takeovers Code.
 
-- **(2)** A person's reliance on subsection (1)(a) to (c) is subject to the conditions that—
+- **(2)** A person's reliance on subsection (1)﻿(a) to (c) is subject to the conditions that—
 
   - **(a)** the recipient of the information is bound by an obligation of confidentiality in respect of the information; and
 

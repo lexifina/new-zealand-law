@@ -18,4 +18,4 @@
 
   - **(a)** the FMA may shorten these steps in accordance with section 476; and
 
-  - **(b)** in the case of a stop order under section 463(c), the FMA does not have to give the notice referred to in subsection (1)(a) to any associated persons of the issuer, offeror, or service provider.
+  - **(b)** in the case of a stop order under section 463(c), the FMA does not have to give the notice referred to in subsection (1)﻿(a) to any associated persons of the issuer, offeror, or service provider.

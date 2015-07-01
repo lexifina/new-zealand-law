@@ -16,4 +16,4 @@ A licensed market operator must,—
 
 - **(c)** have sufficient resources (including financial, technological, and human resources) to operate its licensed markets properly; and
 
-- **(d)** have adequate arrangements for ensuring that the criteria specified in section 316(c) or 317(1)(d), as the case may be, continue to be met.
+- **(d)** have adequate arrangements for ensuring that the criteria specified in section 316(c) or 317(1)﻿(d), as the case may be, continue to be met.

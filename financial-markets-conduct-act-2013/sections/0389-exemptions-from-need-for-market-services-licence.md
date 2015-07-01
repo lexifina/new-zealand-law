@@ -15,7 +15,7 @@
 > Example
 >
 > A financial services firm may provide a discretionary investment management service to a number of investors using a model portfolio.
-> As long as no retail investor is within the relevant class of investors, the firm need not be a DIMS licensee (and, as a result of section 14(1)(ka)(ii) of the Financial Advisers Act 2008, the firm need not come within sections 17 to 20 of the Financial Advisers Act 2008 either).
+> As long as no retail investor is within the relevant class of investors, the firm need not be a DIMS licensee (and, as a result of section 14(1)﻿(ka)﻿(ii) of the Financial Advisers Act 2008, the firm need not come within sections 17 to 20 of the Financial Advisers Act 2008 either).
 
   - **(b)** the person provides the service under sections 17 to 20 of the Financial Advisers Act 2008; or
 

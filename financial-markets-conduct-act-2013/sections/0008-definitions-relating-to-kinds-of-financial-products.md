@@ -1,6 +1,6 @@
 # Section 8: Definitions relating to kinds of financial products
 
-- **(1)** In this Act, subject to subsection (5)(a) and (b), **debt security**—
+- **(1)** In this Act, subject to subsection (5)﻿(a) and (b), **debt security**—
 
   - **(a)** means a right to be repaid money or paid interest on money that is, or is to be, deposited with, lent to, or otherwise owing by, any person; and
 
@@ -16,11 +16,11 @@
 
     - **(i)** a share in a co-operative company that is issued or transferred to a transacting shareholder and that is, or may become, subject to the right of a transacting shareholder to surrender the share under section 20 of the Co-operative Companies Act 1996; or
 
-    - **(ii)** a derivative of the kind referred to in subsection (4)(b); or
+    - **(ii)** a derivative of the kind referred to in subsection (4)﻿(b); or
 
     - **(iii)** a unit, proportionate interest, or membership interest in a registered scheme.
 
-- **(2)** In this Act, subject to subsection (5)(a) and (b), **equity security**—
+- **(2)** In this Act, subject to subsection (5)﻿(a) and (b), **equity security**—
 
   - **(a)** means—
 
@@ -32,7 +32,7 @@
 
   - **(b)** does not include a debt security.
 
-- **(3)** In this Act, subject to subsection (5)(a) and (b), **managed investment product**—
+- **(3)** In this Act, subject to subsection (5)﻿(a) and (b), **managed investment product**—
 
   - **(a)** means the interest in a managed investment scheme referred to in paragraph (b) of the definition of that term in section 9(1); but
 
@@ -42,7 +42,7 @@
 
     - **(ii)** a debt security.
 
-- **(4)** In this Act, subject to subsection (5)(a) and (b) and section 10, **derivative**—
+- **(4)** In this Act, subject to subsection (5)﻿(a) and (b) and section 10, **derivative**—
 
   - **(a)** means an agreement in relation to which the following conditions are satisfied:
 

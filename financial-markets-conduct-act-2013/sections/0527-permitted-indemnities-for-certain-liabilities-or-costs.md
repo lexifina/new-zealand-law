@@ -1,6 +1,6 @@
 # Section 527: Permitted indemnities for certain liabilities or costs
 
-- **(1)** A specified person, or a related body corporate, may, if expressly authorised by its constitution, indemnify a director or an employee of the specified person for any costs incurred by him or her in defending or settling a proceeding that relates to liability of a kind referred to in section 526(1)(a) if—
+- **(1)** A specified person, or a related body corporate, may, if expressly authorised by its constitution, indemnify a director or an employee of the specified person for any costs incurred by him or her in defending or settling a proceeding that relates to liability of a kind referred to in section 526(1)﻿(a) if—
 
   - **(a)** judgment is given in his or her favour or if he or she is acquitted; or
 

@@ -18,7 +18,7 @@
 
     - **(ii)** an offer made, in the prescribed circumstances, in reliance upon clause 19.
 
-- **(2)** Financial products must be taken to be sold with the view referred to in subclause (1)(b) if there are reasonable grounds for concluding that the products were sold with that view (whether or not there may have been other reasons or purposes for the sale).
+- **(2)** Financial products must be taken to be sold with the view referred to in subclause (1)﻿(b) if there are reasonable grounds for concluding that the products were sold with that view (whether or not there may have been other reasons or purposes for the sale).
 
 - **(3)** In this clause,—
 

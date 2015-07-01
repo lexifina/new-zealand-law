@@ -30,7 +30,7 @@
 
     - **(iii)** under an offer outside New Zealand under an application regime under subpart 6 of Part 9 of this Act.
 
-- **(3)** Financial products must be taken to be issued with the view referred to in subclause (1)(a) or (2)(b) if there are reasonable grounds for concluding that the products were issued with the view (whether or not there may have been other reasons or purposes for the issue).
+- **(3)** Financial products must be taken to be issued with the view referred to in subclause (1)﻿(a) or (2)﻿(b) if there are reasonable grounds for concluding that the products were issued with the view (whether or not there may have been other reasons or purposes for the issue).
 
 - **(4)** In this clause,—
 

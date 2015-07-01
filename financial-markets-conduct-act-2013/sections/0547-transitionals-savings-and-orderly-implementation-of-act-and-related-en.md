@@ -6,7 +6,7 @@
 
   - **(b)** providing that, subject to any conditions stated in the regulations, specified provisions of the specified enactments (including definitions and any transitional provisions in the specified enactments), or provisions of other enactments amended, revoked, or repealed by the specified enactments, do not apply, or continue to apply or apply with modifications or additions, or both, during the whole or any part of the transitional implementation period ending on the 5-year date:
 
-  - **(c)** prescribing circumstances for the purposes of clause 7(2)(b) of Schedule 4.
+  - **(c)** prescribing circumstances for the purposes of clause 7(2)﻿(b) of Schedule 4.
 
 - **(2)** The Minister must not recommend the making of regulations under this section unless the Minister is satisfied that the regulations—
 
@@ -36,7 +36,7 @@
 
 ## History
 
-- Section 547(1)(a): amended, on 1 April 2014, by section 55(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 547(1)(b): amended, on 1 April 2014, by section 55(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 547(6)(ab): inserted, on 1 April 2014, by section 55(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 547(6)(ac): inserted, on 1 April 2014, by section 55(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 547(1)﻿(a): amended, on 1 April 2014, by section 55(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 547(1)﻿(b): amended, on 1 April 2014, by section 55(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 547(6)﻿(ab): inserted, on 1 April 2014, by section 55(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 547(6)﻿(ac): inserted, on 1 April 2014, by section 55(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

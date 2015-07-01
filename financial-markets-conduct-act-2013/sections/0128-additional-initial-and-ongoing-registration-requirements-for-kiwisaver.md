@@ -40,6 +40,6 @@
 
 - **(4)** If the KiwiSaver scheme is a restricted scheme,—
 
-  - **(a)** subsection (1)(g) does not apply; but
+  - **(a)** subsection (1)﻿(g) does not apply; but
 
   - **(b)** at least 1 of the trustees or 1 of the directors of the corporate trustee of the scheme must be a New Zealand resident for tax purposes.

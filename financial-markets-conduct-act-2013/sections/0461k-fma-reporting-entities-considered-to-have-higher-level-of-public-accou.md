@@ -16,11 +16,11 @@
 
   - **(g)** building societies:
 
-  - **(h)** an FMC reporting entity, or a class of FMC reporting entities, specified for the purposes of this paragraph by a notice issued under section 461L(1)(a).
+  - **(h)** an FMC reporting entity, or a class of FMC reporting entities, specified for the purposes of this paragraph by a notice issued under section 461L(1)﻿(a).
 
-- **(2)** However, an FMC reporting entity, or a class of FMC reporting entities, is not considered to have a higher level of public accountability than other FMC reporting entities if the entity or class is specified for the purposes of this subsection by a notice issued under section 461L(1)(b).
+- **(2)** However, an FMC reporting entity, or a class of FMC reporting entities, is not considered to have a higher level of public accountability than other FMC reporting entities if the entity or class is specified for the purposes of this subsection by a notice issued under section 461L(1)﻿(b).
 
-- **(3)** Subsection (1)(b) does not limit subsection (1)(h).
+- **(3)** Subsection (1)﻿(b) does not limit subsection (1)﻿(h).
 
 ## History
 

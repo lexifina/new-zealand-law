@@ -18,10 +18,10 @@
 
   - **(b)** in the case of the supervisor, the supervisor certifies to that effect and certifies, or obtains a certificate from a lawyer, that the governing document, as amended or replaced, will comply with sections 135 to 137 on the basis set out in the certificate.
 
-- **(3)** The approval of scheme participants for the purposes of subsection (2)(a) must consist of,—
+- **(3)** The approval of scheme participants for the purposes of subsection (2)﻿(a) must consist of,—
 
   - **(a)** in the case of an amendment to or a replacement of a governing document of a defined benefit scheme or a superannuation scheme or workplace savings scheme that is registered under clause 22 of Schedule 4 that reduces, postpones, or otherwise adversely affects the benefits, whether vested, contingent, or discretionary, that may in due course flow from, or are attributable to, membership of the scheme up to the date the amendment or replacement is made, the written consent of all scheme participants who would be adversely affected by the amendment or replacement; or
 
   - **(b)** in any other case, a special resolution of the scheme participants or each class of scheme participants that is or may be adversely affected by the amendment or replacement.
 
-- **(4)** Subsection (2) is subject to section 153(2)(b).
+- **(4)** Subsection (2) is subject to section 153(2)﻿(b).

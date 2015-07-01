@@ -30,7 +30,7 @@
 
   - **(l)** if the relevant person is an individual, an order prohibiting that person from leaving New Zealand without the consent of the court.
 
-- **(2)** A reference in subsection (1)(f) or (h) to property of a person includes a reference to property that the person holds otherwise than as sole beneficial owner, for example,—
+- **(2)** A reference in subsection (1)﻿(f) or (h) to property of a person includes a reference to property that the person holds otherwise than as sole beneficial owner, for example,—
 
   - **(a)** as trustee for, as nominee for, or otherwise on behalf of or on account of, another person; or
 

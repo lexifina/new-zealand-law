@@ -24,7 +24,7 @@
 
   - **(g)** an unsolicited offer provision:
 
-  - **(h)** clause 21, 22(1)(b) or (c), or 25 of Schedule 4 (transitional requirements).
+  - **(h)** clause 21, 22(1)﻿(b) or (c), or 25 of Schedule 4 (transitional requirements).
 
 - **(3)** The maximum amount of a pecuniary penalty for a contravention, or involvement in a contravention, of any other civil liability provision is—
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 490(2)(f): amended, on 1 April 2014, by section 51 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 490(2)﻿(f): amended, on 1 April 2014, by section 51 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

@@ -10,4 +10,4 @@
 
     - **(ii)** this Act, the Takeovers Act 1993, or any enactment made under either of those Acts.
 
-- **(2)** The FMA must notify the licensed market operator of its decision to take, or not to take, any action in relation to a notification under subsection (1)(b)(ii).
+- **(2)** The FMA must notify the licensed market operator of its decision to take, or not to take, any action in relation to a notification under subsection (1)﻿(b)﻿(ii).

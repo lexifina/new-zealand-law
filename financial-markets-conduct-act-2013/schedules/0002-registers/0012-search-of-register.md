@@ -12,4 +12,4 @@
 
   - **(c)** an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual.
 
-- **(4)** A person who searches the register for personal information in breach of this clause must be treated, for the purposes of Part 8 of the Privacy Act 1993, as having breached an information privacy principle under section 66(1)(a)(i) of that Act.
+- **(4)** A person who searches the register for personal information in breach of this clause must be treated, for the purposes of Part 8 of the Privacy Act 1993, as having breached an information privacy principle under section 66(1)﻿(a)﻿(i) of that Act.

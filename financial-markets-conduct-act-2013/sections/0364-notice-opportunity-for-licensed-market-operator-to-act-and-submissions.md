@@ -20,4 +20,4 @@
 
   - **(d)** the FMA still considers that it is appropriate to give the direction to the licensed market operator.
 
-- **(2)** A reasonable period in subsection (1)(b) is, in the case of a continuous disclosure direction, 2 trading days (or any longer time the FMA wishes to allow) and, in the case of any other direction, any longer time that is reasonable in the circumstances.
+- **(2)** A reasonable period in subsection (1)﻿(b) is, in the case of a continuous disclosure direction, 2 trading days (or any longer time the FMA wishes to allow) and, in the case of any other direction, any longer time that is reasonable in the circumstances.

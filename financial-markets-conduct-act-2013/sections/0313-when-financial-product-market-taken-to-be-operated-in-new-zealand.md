@@ -8,6 +8,6 @@
 
   - **(c)** the financial product market is promoted to investors in New Zealand by or on behalf of the operator of that market or by or on behalf of an associated person of that operator.
 
-- **(2)** For the purposes of subsection (1)(c), a financial product market is not promoted to investors in New Zealand merely because it is accessible by those investors.
+- **(2)** For the purposes of subsection (1)﻿(c), a financial product market is not promoted to investors in New Zealand merely because it is accessible by those investors.
 
 - **(3)** Subsection (1) does not limit the circumstances in which a financial product market is operated in New Zealand for the purposes of this subpart.

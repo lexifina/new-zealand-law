@@ -38,7 +38,7 @@
 
   - **(h)** any provision of section 388, 391, or 423 has been, or is likely to be, contravened in respect of the supply of market services.
 
-- **(2)** If the FMA is satisfied that a provision referred to in subsection (1)(b) to (d) or (h) is likely to be contravened by a person (**A**) in the future, the FMA may make a stop order—
+- **(2)** If the FMA is satisfied that a provision referred to in subsection (1)﻿(b) to (d) or (h) is likely to be contravened by a person (**A**) in the future, the FMA may make a stop order—
 
   - **(a)** whether or not A has previously contravened the provision; and
 
@@ -46,4 +46,4 @@
 
 ## History
 
-- Section 462(1)(ga): inserted, on 1 April 2014, by section 49 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 462(1)﻿(ga): inserted, on 1 April 2014, by section 49 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

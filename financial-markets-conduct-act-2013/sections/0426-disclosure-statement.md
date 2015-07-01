@@ -18,4 +18,4 @@
 
 - **(3)** The disclosure statement must comply with all requirements of the regulations relating to the form and presentation of the statement.
 
-- **(4)** Subsection (2) does not apply to the minimum prescribed disclosure statement referred to in section 424(3)(a).
+- **(4)** Subsection (2) does not apply to the minimum prescribed disclosure statement referred to in section 424(3)﻿(a).

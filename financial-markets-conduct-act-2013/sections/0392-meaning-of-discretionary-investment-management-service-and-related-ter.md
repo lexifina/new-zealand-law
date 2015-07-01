@@ -10,7 +10,7 @@
 
   - **(b)** A provides financial advice in the ordinary course of, and incidentally to, providing a discretionary investment management service under paragraph (a) (for example, as to the appropriate scope of an investment authority).
 
-- **(2)** In determining whether A has an authority under subsection (1)(a)(ii), it does not matter if B has the right to be consulted on, or to countermand, A's decisions.
+- **(2)** In determining whether A has an authority under subsection (1)﻿(a)﻿(ii), it does not matter if B has the right to be consulted on, or to countermand, A's decisions.
 
 - **(3)** In this Act,—
 

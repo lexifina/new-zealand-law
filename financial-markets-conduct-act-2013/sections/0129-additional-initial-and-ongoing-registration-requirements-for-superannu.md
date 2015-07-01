@@ -24,9 +24,9 @@
 
   - **(g)** it must not be registered as a KiwiSaver scheme.
 
-- **(2)** However, a superannuation scheme may meet the requirements in subsection (1)(b) to (f) in respect of a section of the scheme only, and, in that case, the scheme is a superannuation scheme in respect of that section of the scheme.
+- **(2)** However, a superannuation scheme may meet the requirements in subsection (1)﻿(b) to (f) in respect of a section of the scheme only, and, in that case, the scheme is a superannuation scheme in respect of that section of the scheme.
 
-- **(3)** Subsection (1)(b), (c), and (f) do not apply to a scheme, or a section of a scheme, that is closed to new members at the time of its registration (a **legacy scheme**), and instead it must meet the following registration requirements:
+- **(3)** Subsection (1)﻿(b), (c), and (f) do not apply to a scheme, or a section of a scheme, that is closed to new members at the time of its registration (a **legacy scheme**), and instead it must meet the following registration requirements:
 
   - **(a)** its principal purpose must be to provide retirement benefits directly or indirectly to individuals; and
 

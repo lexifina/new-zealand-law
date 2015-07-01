@@ -10,7 +10,7 @@
 
     - **(ii)** there is no material adverse effect on scheme participants from the removal.
 
-- **(2)** The FMA must not direct removal under subsection (1)(a) unless—
+- **(2)** The FMA must not direct removal under subsection (1)﻿(a) unless—
 
   - **(a)** the FMA gives the manager of the scheme no less than 10 working days' written notice of the following matters before it exercises the power:
 
@@ -22,7 +22,7 @@
 
 - **(3)** The FMA may direct that a registered scheme be registered as a particular type of scheme on the written request of the manager of the scheme if the FMA is satisfied that the scheme meets the registration requirements for that type of scheme that apply to it under sections 128 to 132.
 
-- **(4)** A direction under subsection (1)(a) in relation to the removal of a registration as a restricted scheme must not take effect before the expiry of 6 months after the direction is made (unless the manager consents to an earlier date).
+- **(4)** A direction under subsection (1)﻿(a) in relation to the removal of a registration as a restricted scheme must not take effect before the expiry of 6 months after the direction is made (unless the manager consents to an earlier date).
 
 - **(5)** If the FMA makes a direction under this section,—
 

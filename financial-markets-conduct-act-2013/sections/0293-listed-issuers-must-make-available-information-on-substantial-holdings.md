@@ -2,9 +2,9 @@
 
 - **(1)** Every listed issuer must, in accordance with this section, make available the following information:
 
-  - **(a)** the names of all persons who, according to the issuer's records and disclosures made under section 280(1)(b), are substantial product holders in the listed issuer as at each balance date; and
+  - **(a)** the names of all persons who, according to the issuer's records and disclosures made under section 280(1)﻿(b), are substantial product holders in the listed issuer as at each balance date; and
 
-  - **(b)** the number and class of quoted voting products of the listed issuer that, according to the issuer's records and disclosures made under section 280(1)(b), form part of each substantial holding in the listed issuer as at each balance date; and
+  - **(b)** the number and class of quoted voting products of the listed issuer that, according to the issuer's records and disclosures made under section 280(1)﻿(b), form part of each substantial holding in the listed issuer as at each balance date; and
 
   - **(c)** the total number of voting products in each of those classes as at each balance date.
 

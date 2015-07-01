@@ -10,17 +10,17 @@
 
     - **(i)** the trustee's licence expires or is cancelled under Part 6; or
 
-    - **(ii)** the trustee is removed by the FMA if it is satisfied that the trustee no longer meets the requirements in section 131(1)(d); or
+    - **(ii)** the trustee is removed by the FMA if it is satisfied that the trustee no longer meets the requirements in section 131(1)﻿(d); or
 
   - **(d)** the manager is substituted by the court under section 209; or
 
   - **(e)** the manager is otherwise removed or resigns in accordance with the governing document.
 
-- **(2)** Subsection (1)(a) and (b) do not apply to a restricted scheme.
+- **(2)** Subsection (1)﻿(a) and (b) do not apply to a restricted scheme.
 
 - **(3)** However, a licensed independent trustee may not—
 
-  - **(a)** be removed or resign under subsection (1)(e) unless—
+  - **(a)** be removed or resign under subsection (1)﻿(e) unless—
 
     - **(i)** all functions and duties of the position have been performed; or
 
@@ -28,6 +28,6 @@
 
     - **(iii)** the court consents:
 
-  - **(b)** (despite anything in the governing document) be removed under subsection (1)(e) without the FMA's consent.
+  - **(b)** (despite anything in the governing document) be removed under subsection (1)﻿(e) without the FMA's consent.
 
 - **(4)** If a manager ceases to hold office under subsection (1), the manager and any delegate of the manager must immediately desist from all activities relating to the registered scheme unless the supervisor agrees to the contrary.

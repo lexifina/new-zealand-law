@@ -22,14 +22,14 @@
 
 - **(2)** The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the FMA,—
 
-  - **(a)** designate a scheme as a restricted scheme for the purposes of subclause (1)(d) or (g):
+  - **(a)** designate a scheme as a restricted scheme for the purposes of subclause (1)﻿(d) or (g):
 
-  - **(b)** designate a scheme as a legacy scheme for the purposes of subclause (1)(e):
+  - **(b)** designate a scheme as a legacy scheme for the purposes of subclause (1)﻿(e):
 
-  - **(c)** designate a scheme as a workplace savings scheme for the purposes of subclause (1)(f):
+  - **(c)** designate a scheme as a workplace savings scheme for the purposes of subclause (1)﻿(f):
 
   - **(d)** designate any scheme that will be a restricted scheme under this section as being an employer-related scheme for the purposes of section 172.
 
-- **(3)** A scheme may be designated under subclause (2)(b) or (c) as a type of scheme in respect of a section of the scheme only and, in that case, subclause (1) treats the scheme as being on the register of managed investment schemes as that type in respect of that section of the scheme.
+- **(3)** A scheme may be designated under subclause (2)﻿(b) or (c) as a type of scheme in respect of a section of the scheme only and, in that case, subclause (1) treats the scheme as being on the register of managed investment schemes as that type in respect of that section of the scheme.
 
-- **(4)** Section 131(1)(c) (which prevents certain changes without the FMA's consent to the conditions of entry of scheme participants) applies to a restricted scheme on and after the date on which a designation by Order in Council comes into force under subclause (2) in all cases as if that date of designation were the date of the scheme's registration under this Part.
+- **(4)** Section 131(1)﻿(c) (which prevents certain changes without the FMA's consent to the conditions of entry of scheme participants) applies to a restricted scheme on and after the date on which a designation by Order in Council comes into force under subclause (2) in all cases as if that date of designation were the date of the scheme's registration under this Part.

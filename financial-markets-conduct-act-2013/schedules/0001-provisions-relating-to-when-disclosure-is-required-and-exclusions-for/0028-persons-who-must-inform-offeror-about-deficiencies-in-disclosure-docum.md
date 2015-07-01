@@ -12,9 +12,9 @@
 
   - **(b)** the issuer (if the offeror is not the issuer) and each director of the issuer:
 
-  - **(c)** a person who is required to give a consent or an approval as referred to in clause 26(2)(c).
+  - **(c)** a person who is required to give a consent or an approval as referred to in clause 26(2)﻿(c).
 
-- **(3)** A person referred to in subclause (2)(c) is required to notify the offeror of matters under this clause only if the matters relate to the matter to which the person's consent or approval relates.
+- **(3)** A person referred to in subclause (2)﻿(c) is required to notify the offeror of matters under this clause only if the matters relate to the matter to which the person's consent or approval relates.
 
 - **(4)** In this clause,—
 

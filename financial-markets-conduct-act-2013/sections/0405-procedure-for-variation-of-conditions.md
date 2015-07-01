@@ -1,6 +1,6 @@
 # Section 405: Procedure for variation of conditions
 
-The FMA must not exercise a power under section 403(1)(b) (except on an application under section 404), or refuse an application for a variation under section 404, unless—
+The FMA must not exercise a power under section 403(1)﻿(b) (except on an application under section 404), or refuse an application for a variation under section 404, unless—
 
 - **(a)** the FMA gives the licensee no less than 10 working days' written notice of the following matters before it exercises the power:
 

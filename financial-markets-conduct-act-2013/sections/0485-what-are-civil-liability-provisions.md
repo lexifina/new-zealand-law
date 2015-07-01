@@ -18,4 +18,4 @@ In this subpart, a **civil liability provision** is—
 
 - **(h)** section 479(1) (failing to comply with FMA's orders):
 
-- **(i)** clause 21, 22(1)(b) or (c), 25, or 39 of Schedule 4 (transitional requirements).
+- **(i)** clause 21, 22(1)﻿(b) or (c), 25, or 39 of Schedule 4 (transitional requirements).

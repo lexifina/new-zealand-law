@@ -18,11 +18,11 @@
 
 - **(3)** A person that contravenes—
 
-  - **(a)** subsection (1)(a) commits an offence:
+  - **(a)** subsection (1)﻿(a) commits an offence:
 
-  - **(b)** subsection (1)(b) commits an offence:
+  - **(b)** subsection (1)﻿(b) commits an offence:
 
-  - **(c)** subsection (1)(d) commits an offence.
+  - **(c)** subsection (1)﻿(d) commits an offence.
 
 - **(4)** A person that commits an offence under subsection (3) is liable on conviction to a fine not exceeding $50,000.
 

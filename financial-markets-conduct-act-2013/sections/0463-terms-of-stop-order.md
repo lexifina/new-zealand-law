@@ -10,7 +10,7 @@ A stop order may, in relation to the offer, financial products, registered schem
 
   - **(i)** a PDS or any other disclosure document:
 
-  - **(ii)** a restricted communication referred to in section 462(1)(f):
+  - **(ii)** a restricted communication referred to in section 462(1)﻿(f):
 
   - **(iii)** any restricted communication that relates to the offer of financial products, or supply of financial services, specified in the order:
 

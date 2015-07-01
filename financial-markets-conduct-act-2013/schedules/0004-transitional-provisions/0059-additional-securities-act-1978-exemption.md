@@ -4,7 +4,7 @@
 
 - **(2)** If a person makes an offer in reliance upon subclause (1), clauses 26 to 28 of Schedule 1 apply to the person and the offer with all necessary modifications as if it were an offer made in reliance upon any of the clauses of Schedule 1 referred to in subclause (1) (and, accordingly, a contravention of clauses 26 to 28 gives rise to civil liability under Part 8 of this Act).
 
-- **(3)** Conditions, requirements, and other matters may be prescribed under section 543(1)(c) that apply to the exemption referred to in subclause (1) regardless of whether or not those conditions, requirements, or other matters apply to any exclusion in Schedule 1 of this Act.
+- **(3)** Conditions, requirements, and other matters may be prescribed under section 543(1)﻿(c) that apply to the exemption referred to in subclause (1) regardless of whether or not those conditions, requirements, or other matters apply to any exclusion in Schedule 1 of this Act.
 
 - **(4)** Regulations may be made under section 70AAA of the Securities Act 1978 in respect of the exemption in subclause (1).
 

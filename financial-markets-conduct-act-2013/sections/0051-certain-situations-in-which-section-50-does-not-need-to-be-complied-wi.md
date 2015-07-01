@@ -8,4 +8,4 @@
 
   - **(c)** in any other prescribed circumstances.
 
-- **(2)** For the purposes of subsection (1)(a), immaterial differences in the information that is contained in the PDS that has been given to A and the PDS referred to in section 50 may be disregarded.
+- **(2)** For the purposes of subsection (1)﻿(a), immaterial differences in the information that is contained in the PDS that has been given to A and the PDS referred to in section 50 may be disregarded.

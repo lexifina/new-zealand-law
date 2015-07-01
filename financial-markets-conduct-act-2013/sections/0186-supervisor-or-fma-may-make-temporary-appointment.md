@@ -6,9 +6,9 @@
 
 - **(3)** That person must be,—
 
-  - **(a)** if the appointment is by the supervisor, a person who meets the requirements in section 127(1)(c) and (e):
+  - **(a)** if the appointment is by the supervisor, a person who meets the requirements in section 127(1)﻿(c) and (e):
 
-  - **(b)** if the appointment is by the FMA, a person whom the FMA considers appropriate (but who need not be a person who meets the requirements in section 127(1)(c) and (e) or (in the case of an independent trustee) section 131(1)(d)).
+  - **(b)** if the appointment is by the FMA, a person whom the FMA considers appropriate (but who need not be a person who meets the requirements in section 127(1)﻿(c) and (e) or (in the case of an independent trustee) section 131(1)﻿(d)).
 
 - **(4)** However, the FMA may act under this section only if—
 
@@ -20,4 +20,4 @@
 
   - **(d)** there is no supervisor.
 
-- **(5)** If the FMA appoints a person who does not meet the requirements of section 127(1)(c) and (e) or 131(1)(d), that person does not contravene section 388, and the scheme does not fail to meet those registration requirements, as a result of that appointment.
+- **(5)** If the FMA appoints a person who does not meet the requirements of section 127(1)﻿(c) and (e) or 131(1)﻿(d), that person does not contravene section 388, and the scheme does not fail to meet those registration requirements, as a result of that appointment.

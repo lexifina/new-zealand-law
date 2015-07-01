@@ -8,6 +8,6 @@
 
   - **(a)** if the person was appointed by the FMA, the person ceases to be appointed by the FMA for the purposes of sections 186 to 188; and
 
-  - **(b)** must meet the requirements in section 127(1)(c) and (e) or 131(1)(d) (if applicable).
+  - **(b)** must meet the requirements in section 127(1)﻿(c) and (e) or 131(1)﻿(d) (if applicable).
 
 - **(4)** The supervisor or trustees must, when acting under this section, comply with the prescribed requirements (if any).

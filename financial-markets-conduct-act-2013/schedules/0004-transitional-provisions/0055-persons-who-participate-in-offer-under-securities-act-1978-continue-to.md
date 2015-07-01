@@ -22,8 +22,8 @@
 
 - **(2)** The service referred to in—
 
-  - **(a)** subclause (1)(a) must be treated as being a service referred to in section 5(1)(i) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008:
+  - **(a)** subclause (1)﻿(a) must be treated as being a service referred to in section 5(1)﻿(i) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008:
 
-  - **(b)** subclause (1)(b) must be treated as being a service referred to in section 5(1)(ia) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
+  - **(b)** subclause (1)﻿(b) must be treated as being a service referred to in section 5(1)﻿(ia) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008.
 
-- **(3)** The references in subclause (1)(a) and (b) to an offer to the public under the Securities Act 1978 include an offer to which the Securities Act 1978 applies in accordance with Part 1 of this schedule.
+- **(3)** The references in subclause (1)﻿(a) and (b) to an offer to the public under the Securities Act 1978 include an offer to which the Securities Act 1978 applies in accordance with Part 1 of this schedule.

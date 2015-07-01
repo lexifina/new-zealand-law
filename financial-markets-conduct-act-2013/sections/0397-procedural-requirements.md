@@ -10,7 +10,7 @@
 
   - **(d)** consult all prescribed persons or classes of prescribed persons (if any).
 
-- **(2)** The FMA must not refuse to issue a licence, or include limits or restrictions under section 403(3)(a) that are materially more restrictive than those requested in the application, unless—
+- **(2)** The FMA must not refuse to issue a licence, or include limits or restrictions under section 403(3)﻿(a) that are materially more restrictive than those requested in the application, unless—
 
   - **(a)** the FMA gives the applicant no less than 10 working days' written notice of the following matters before it exercises the power:
 

@@ -8,7 +8,7 @@
 
     - **(ii)** is reasonably likely to induce persons to apply for financial products or request the supply of a financial service; or
 
-    - **(iii)** is reasonably likely to induce persons to make further contributions, investments, or deposits referred to in section 11(2)(c); and
+    - **(iii)** is reasonably likely to induce persons to make further contributions, investments, or deposits referred to in section 11(2)﻿(c); and
 
   - **(b)** that is authorised or instigated by, or on behalf of, the offeror, the issuer, the service provider, or an associated person of the offeror or issuer or service provider or that is prepared with the co-operation of, or by arrangement with, any of those persons; and
 

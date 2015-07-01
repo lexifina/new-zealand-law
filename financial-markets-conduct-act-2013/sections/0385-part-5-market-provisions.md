@@ -32,7 +32,7 @@
 
   - **(f)** section 342 (Minister may give market operator obligations direction to licensed market operator):
 
-  - **(g)** section 346(1)(a) (effect of exceeding control limit):
+  - **(g)** section 346(1)﻿(a) (effect of exceeding control limit):
 
   - **(h)** any provision of regulations made under section 351 that is stated by those regulations to be a Part 5 market provision and to give rise to civil liability under this subsection:
 

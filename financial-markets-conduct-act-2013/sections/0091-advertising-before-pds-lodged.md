@@ -14,4 +14,4 @@
 
     - **(ii)** that no indication of interest will involve an obligation or a commitment to acquire the financial products.
 
-- **(2)** A statement required under subsection (1)(a) to (c) and (d)(ii) must be reasonably prominent.
+- **(2)** A statement required under subsection (1)﻿(a) to (c) and (d)﻿(ii) must be reasonably prominent.

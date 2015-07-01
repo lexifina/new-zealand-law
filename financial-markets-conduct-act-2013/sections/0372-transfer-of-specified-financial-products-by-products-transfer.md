@@ -20,10 +20,14 @@
 
   - **(b)** a lawyer in practice on his or her own account:
 
-  - **(c)** a chartered accountant:
+  - **(c)** a qualified statutory accountant:
 
   - **(d)** a trustee corporation (as defined in section 2(1) of the Trustee Act 1956):
 
   - **(e)** a registered bank:
 
   - **(f)** a person prescribed for the purposes of this definition.
+
+## History
+
+- Section 372(3)﻿(c): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).

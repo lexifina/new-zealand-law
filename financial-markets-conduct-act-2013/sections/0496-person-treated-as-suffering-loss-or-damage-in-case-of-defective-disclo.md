@@ -18,10 +18,10 @@
 
 - **(4)** In this section, the **relevant statement, omission, or circumstance** is, as the case may be,—
 
-  - **(a)** the statement that is false or misleading or is likely to be misleading referred to in section 82(1)(a)(i) or 99(1)(a)(i) or clause 27(1)(a)(i) of Schedule 1; or
+  - **(a)** the statement that is false or misleading or is likely to be misleading referred to in section 82(1)﻿(a)﻿(i) or 99(1)﻿(a)﻿(i) or clause 27(1)﻿(a)﻿(i) of Schedule 1; or
 
-  - **(b)** the omission referred to in section 82(1)(a)(ii) or 99(1)(a)(ii) or clause 27(1)(a)(ii) of Schedule 1; or
+  - **(b)** the omission referred to in section 82(1)﻿(a)﻿(ii) or 99(1)﻿(a)﻿(ii) or clause 27(1)﻿(a)﻿(ii) of Schedule 1; or
 
-  - **(c)** the circumstance referred to in section 82(1)(a)(iii).
+  - **(c)** the circumstance referred to in section 82(1)﻿(a)﻿(iii).
 
 - **(5)** This section does not limit section 495 (which provides for the court to make any order it thinks just to compensate an aggrieved person for the loss or damage in whole or in part).

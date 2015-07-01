@@ -18,10 +18,10 @@
 
   - **(b)** the supervisor certifies to that effect and certifies, or obtains a certificate from a lawyer, that the trust deed, as amended or replaced, will comply with sections 104 to 106 on the basis set out in the certificate.
 
-- **(3)** The approval of the holders of the debt security for the purposes of subsection (2)(a) must be the approval of a special resolution of—
+- **(3)** The approval of the holders of the debt security for the purposes of subsection (2)﻿(a) must be the approval of a special resolution of—
 
   - **(a)** the holders of the debt security; or
 
   - **(b)** each class of holders of the debt security that is or may be adversely affected by the amendment or replacement.
 
-- **(4)** Subsection (2) is subject to section 112(2)(b).
+- **(4)** Subsection (2) is subject to section 112(2)﻿(b).

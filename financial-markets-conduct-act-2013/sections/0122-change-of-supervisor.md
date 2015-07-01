@@ -10,7 +10,7 @@
 
 - **(2)** However, a supervisor may not—
 
-  - **(a)** be removed or resign under subsection (1)(b) or (c) unless—
+  - **(a)** be removed or resign under subsection (1)﻿(b) or (c) unless—
 
     - **(i)** all functions and duties of the position have been performed; or
 
@@ -18,4 +18,4 @@
 
     - **(iii)** the court consents:
 
-  - **(b)** (despite anything in the trust deed) be removed by an issuer of the debt security under subsection (1)(c) without the FMA's consent.
+  - **(b)** (despite anything in the trust deed) be removed by an issuer of the debt security under subsection (1)﻿(c) without the FMA's consent.

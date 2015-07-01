@@ -6,7 +6,7 @@
 
 - **(3)** It is a defence to the claim if the defendant proves that the date on which the claim is filed is at least 6 years after the date of the act or omission on which the claim is based.
 
-- **(4)** The claim has both a late knowledge period and a longstop period, and sections 11(3)(a) and (b) and 14 of the Limitation Act 2010 apply to it—
+- **(4)** The claim has both a late knowledge period and a longstop period, and sections 11(3)﻿(a) and (b) and 14 of the Limitation Act 2010 apply to it—
 
   - **(a)** as if it were a money claim; and
 

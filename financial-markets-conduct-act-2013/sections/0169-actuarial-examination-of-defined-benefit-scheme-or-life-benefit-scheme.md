@@ -16,6 +16,6 @@
 
   - **(c)** if there is a supervisor, the manager also gives a copy of the report to the FMA within 20 working days after its receipt by the supervisor.
 
-- **(4)** A manager that contravenes subsection (3)(b) or (c) commits an offence and is liable on conviction to a fine not exceeding $50,000.
+- **(4)** A manager that contravenes subsection (3)﻿(b) or (c) commits an offence and is liable on conviction to a fine not exceeding $50,000.
 
 - **(5)** The offence in subsection (4) is an infringement offence (*see* subpart 5 of Part 8).

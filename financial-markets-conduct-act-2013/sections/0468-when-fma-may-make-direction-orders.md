@@ -18,7 +18,7 @@
 
   - **(h)** an obligation under Schedule 3 or under a trust deed for a Schedule 3 scheme:
 
-  - **(i)** clause 21, 22(1)(b) or (c), 25, or 39 of Schedule 4 (transitional requirements):
+  - **(i)** clause 21, 22(1)﻿(b) or (c), 25, or 39 of Schedule 4 (transitional requirements):
 
   - **(j)** a term or condition of an exemption granted under subpart 2 of Part 9.
 

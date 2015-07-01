@@ -14,14 +14,14 @@
 
   - **(e)** all other prescribed conditions (if any) are complied with (for example, restrictions on advertising and publicity, a requirement to keep records, or a requirement to provide information relating to the offer to the Registrar or the FMA).
 
-- **(3)** A must perform the duty under subclause (2)(a) in the prescribed manner.
+- **(3)** A must perform the duty under subclause (2)﻿(a) in the prescribed manner.
 
-- **(4)** The disclosure document under subclause (2)(a) must—
+- **(4)** The disclosure document under subclause (2)﻿(a) must—
 
   - **(a)** contain, or be accompanied by, the prescribed information (if any); and
 
   - **(b)** comply with all requirements of the regulations relating to the form and presentation of the document.
 
-- **(5)** Subclauses (2)(a) and (3) apply only if the regulations require a disclosure document to be provided.
+- **(5)** Subclauses (2)﻿(a) and (3) apply only if the regulations require a disclosure document to be provided.
 
 - **(6)** A contravention of this clause does not prevent the exclusion referred to in subclause (1) from continuing to apply (but may give rise to consequences under Part 8 of this Act).

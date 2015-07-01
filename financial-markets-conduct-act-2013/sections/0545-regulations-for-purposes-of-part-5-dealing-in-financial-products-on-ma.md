@@ -58,7 +58,7 @@
 
   - **(j)** exempting (on terms and conditions, if any) classes of persons, classes of transactions, or classes of relevant interests, acquisitions, or disposals from compliance with any provisions of that subpart or regulations made under paragraph (h) or (i):
 
-  - **(k)** prescribing acquisitions or disposals for the purposes of section 297(2)(a)(vi):
+  - **(k)** prescribing acquisitions or disposals for the purposes of section 297(2)﻿(a)﻿(vi):
 
 ### Licensed markets
 
@@ -80,6 +80,6 @@
 
     - **(iv)** persons for the purposes of paragraph (f) of the definition of authorised transaction in section 372(3).
 
-- **(2)** Subsection (1)(a), (g), (j), and (m) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those paragraphs).
+- **(2)** Subsection (1)﻿(a), (g), (j), and (m) are subject to section 550 (which provides for certain procedural requirements relating to regulations made under those paragraphs).
 
-- **(3)** Before making a recommendation in relation to subsection (1)(l) or (m), the Minister must have regard to the matters set out in section 308.
+- **(3)** Before making a recommendation in relation to subsection (1)﻿(l) or (m), the Minister must have regard to the matters set out in section 308.

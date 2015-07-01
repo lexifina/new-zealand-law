@@ -18,4 +18,4 @@
 
   - **(e)** may also give notice to any other person of those matters.
 
-- **(2)** In the case of a stop order of the kind referred to in section 463(c), the FMA does not have to give the notice referred to in subsection (1)(a) to any associated persons of the issuer, offeror, or service provider (but the issuer, offeror, or service provider may be required to do so).
+- **(2)** In the case of a stop order of the kind referred to in section 463(c), the FMA does not have to give the notice referred to in subsection (1)﻿(a) to any associated persons of the issuer, offeror, or service provider (but the issuer, offeror, or service provider may be required to do so).

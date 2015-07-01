@@ -6,8 +6,8 @@
 
   - **(b)** a later date specified by the FMA by notice to the offeror or service provider to which the order relates.
 
-- **(2)** For the purposes of subsection (1)(b),—
+- **(2)** For the purposes of subsection (1)﻿(b),—
 
-  - **(a)** the FMA may specify a later date if the FMA is of the opinion that it is not reasonably practicable for it to complete its consideration as referred to in section 565(1)(a) within the 15-working-day period referred to in subsection (1)(a):
+  - **(a)** the FMA may specify a later date if the FMA is of the opinion that it is not reasonably practicable for it to complete its consideration as referred to in section 565(1)﻿(a) within the 15-working-day period referred to in subsection (1)﻿(a):
 
   - **(b)** the later date must be a date that is no more than 30 working days after the day on which the interim order is made.

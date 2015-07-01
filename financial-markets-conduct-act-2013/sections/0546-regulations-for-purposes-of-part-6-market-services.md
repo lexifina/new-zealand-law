@@ -14,13 +14,13 @@
 
     - **(iv)** persons or classes of persons whom the FMA must consult:
 
-    - **(v)** information for the purposes of section 401(2)(e):
+    - **(v)** information for the purposes of section 401(2)﻿(e):
 
-    - **(vi)** eligibility criteria to be met by a DIMS licensee before a custodian of investor money or investor property is, subject to conditions imposed, under paragraph (d)(iii), permitted to be an associated person of the DIMS licensee:
+    - **(vi)** eligibility criteria to be met by a DIMS licensee before a custodian of investor money or investor property is, subject to conditions imposed, under paragraph (d)﻿(iii), permitted to be an associated person of the DIMS licensee:
 
-  - **(b)** prescribing overseas markets and circumstances for the purposes of section 389(1)(c):
+  - **(b)** prescribing overseas markets and circumstances for the purposes of section 389(1)﻿(c):
 
-  - **(c)** exempting (on terms and conditions, if any) services from the licensing requirement for providers of discretionary investment management services for the purposes of section 389(2)(c):
+  - **(c)** exempting (on terms and conditions, if any) services from the licensing requirement for providers of discretionary investment management services for the purposes of section 389(2)﻿(c):
 
 ### Conditions of licences
 
@@ -72,6 +72,6 @@
 
   - **(s)** prescribing the form or contents of any certificate or other document referred to in Part 6, and the manner in which it may be made or given.
 
-- **(2)** Subsection (1)(b), (c), and (o) is subject to section 550 (which provides for certain procedural requirements relating to regulations made under that paragraph).
+- **(2)** Subsection (1)﻿(b), (c), and (o) is subject to section 550 (which provides for certain procedural requirements relating to regulations made under that paragraph).
 
-- **(3)** A provision prescribed for the purposes of subsection (1)(m) may, without limitation, specify the duties of the licensee or authorised body under the client agreement (including to supplement, or to add to, any duties prescribed by this Act).
+- **(3)** A provision prescribed for the purposes of subsection (1)﻿(m) may, without limitation, specify the duties of the licensee or authorised body under the client agreement (including to supplement, or to add to, any duties prescribed by this Act).
