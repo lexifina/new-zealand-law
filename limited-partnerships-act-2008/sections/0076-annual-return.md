@@ -6,7 +6,7 @@
 
 - **(3)** The annual return must be dated as at a day within the month during which the return is required to be delivered to the Registrar and the information required to be contained in it must be compiled as at that date.
 
-- **(4)** The annual return must be signed by a general partner of the limited partnership or by a lawyer or chartered accountant authorised for that purpose.
+- **(4)** The annual return must be signed by a general partner of the limited partnership or by a lawyer or qualified statutory accountant (within the meaning of section 5(1) of the Financial Reporting Act 2013) authorised for that purpose.
 
 - **(5)** On registration of a limited partnership under this Act, the Registrar must allocate a month to the limited partnership for the purposes of this section.
 
@@ -22,4 +22,5 @@
 
 - Section 76(1): amended, on 1 September 2014, by section 13(1) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 76(2): repealed, on 1 September 2014, by section 13(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 76(4): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 76(9): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
