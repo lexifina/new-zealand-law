@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 10(1)(b)(v): substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 10(1)(b)(vii): added, on 1 October 2009, by section 163(6) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 10(1)﻿(b)﻿(v): substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 10(1)﻿(b)﻿(vii): added, on 1 October 2009, by section 163(6) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
