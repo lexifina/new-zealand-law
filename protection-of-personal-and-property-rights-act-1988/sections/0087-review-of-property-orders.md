@@ -10,9 +10,9 @@
 
 - **(1A)** The reports required by subsection (1) shall,—
 
-  - **(a)** where subsection (1)(a) applies, be filed not earlier than 2 years nor later than 3 years after the date of the filing of the application; or
+  - **(a)** where subsection (1)﻿(a) applies, be filed not earlier than 2 years nor later than 3 years after the date of the filing of the application; or
 
-  - **(b)** where subsection (1)(b) applies, be filed by the date specified in the programme drawn up in accordance with the Protection of Personal and Property Rights Regulations 1988.
+  - **(b)** where subsection (1)﻿(b) applies, be filed by the date specified in the programme drawn up in accordance with the Protection of Personal and Property Rights Regulations 1988.
 
 - **(1B)** The reports required under subsection (1) comprise—
 
@@ -32,9 +32,9 @@
 
   the court may order that the order be discharged or that the order be extended with such variation, if any, as the court may direct.
 
-- **(1D)** Notwithstanding subsections (1) to (1C), where the reports are filed under subsection (1)(a), the court may if it thinks fit, either on its own motion or on the application of a person specified in subsection (2), direct that a full review of the case be undertaken and subsections (3) to (10) shall apply with any necessary modification to every such review as if the original application filed in the court were an order made by the court.
+- **(1D)** Notwithstanding subsections (1) to (1C), where the reports are filed under subsection (1)﻿(a), the court may if it thinks fit, either on its own motion or on the application of a person specified in subsection (2), direct that a full review of the case be undertaken and subsections (3) to (10) shall apply with any necessary modification to every such review as if the original application filed in the court were an order made by the court.
 
-- **(1E)** Notwithstanding subsections (1) to (1C), where the reports are filed under subsection (1)(b), the court may if it thinks fit, either on its own motion or on the application of a person specified in subsection (2), direct that a full review of the case be undertaken and subsections (3) to (10) shall apply.
+- **(1E)** Notwithstanding subsections (1) to (1C), where the reports are filed under subsection (1)﻿(b), the court may if it thinks fit, either on its own motion or on the application of a person specified in subsection (2), direct that a full review of the case be undertaken and subsections (3) to (10) shall apply.
 
 - **(1F)** In any case other than a case in which reports have been filed under subsection (1) in relation to a person subject to a property order, any person who, under a property order, is the manager of any property and who is of the opinion that the property order should be discharged may file in the court—
 
@@ -92,17 +92,17 @@
 
 ## History
 
-- Section 87(1): substituted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
-- Section 87(1A): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
-- Section 87(1B): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
-- Section 87(1B)(a): substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 87(1C): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
-- Section 87(1D): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
-- Section 87(1E): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
-- Section 87(1F): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
-- Section 87(1F)(a): substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 87(1G): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
-- Section 87(1H): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
-- Section 87(2): amended, on 1 July 1994, by section 9(2) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
-- Section 87(3): amended, on 1 July 1994, by section 9(3) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
-- Section 87(10): added, on 1 July 1994, by section 9(4) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 87(1): substituted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 87(1A): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 87(1B): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 87(1B)﻿(a): substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 87(1C): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 87(1D): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 87(1E): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 87(1F): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 87(1F)﻿(a): substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 87(1G): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 87(1H): inserted, on 1 July 1994, by section 9(1) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 87(2): amended, on 1 July 1994, by section 9(2) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 87(3): amended, on 1 July 1994, by section 9(3) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 87(10): added, on 1 July 1994, by section 9(4) of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).

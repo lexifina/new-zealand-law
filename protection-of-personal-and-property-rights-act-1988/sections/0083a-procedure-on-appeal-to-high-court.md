@@ -4,4 +4,4 @@ The High Court Rules and sections 75 to 78 of the District Courts Act 1947, with
 
 ## History
 
-- Sections 83A: substituted, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
+- Sections 83A: substituted, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).

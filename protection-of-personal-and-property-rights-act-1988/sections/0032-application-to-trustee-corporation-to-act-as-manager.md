@@ -22,7 +22,7 @@
 
     - **(ii)** a statutory declaration by the applicant that the applicant has received independent legal advice about, and understands the nature, purpose, and consequences of, the application and the applicant's right under section 34(c) to declare that the trustee corporation shall no longer act as manager; and
 
-  - **(d)** be made to the trustee corporation within 30 days after the date of the earlier of the 2 medical certificates referred to in paragraph (c)(i), or of the date of the statutory declaration referred to in paragraph (c)(ii), whichever is the earlier.
+  - **(d)** be made to the trustee corporation within 30 days after the date of the earlier of the 2 medical certificates referred to in paragraph (c)﻿(i), or of the date of the statutory declaration referred to in paragraph (c)﻿(ii), whichever is the earlier.
 
 - **(3)** If the trustee corporation is satisfied that—
 
@@ -40,4 +40,4 @@
 
 ## History
 
-- Section 32(2)(c)(i): substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 32(2)﻿(c)﻿(i): substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

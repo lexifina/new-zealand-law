@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 93A: inserted, on 25 September 2008, by section 6 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 93A: inserted, on 25 September 2008, by section 6 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).

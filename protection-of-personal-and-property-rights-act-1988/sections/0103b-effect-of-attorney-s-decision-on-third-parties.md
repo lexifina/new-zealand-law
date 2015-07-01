@@ -8,4 +8,4 @@ A person dealing with an attorney acting under an enduring power of attorney in 
 
 ## History
 
-- Section 103B: inserted, on 25 September 2008, by section 18 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 103B: inserted, on 25 September 2008, by section 18 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).

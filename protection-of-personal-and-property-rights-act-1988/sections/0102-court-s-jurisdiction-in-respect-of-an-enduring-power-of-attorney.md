@@ -52,13 +52,13 @@
 
     - **(ii)** there is no express provision to the contrary in the enduring power of attorney.
 
-- **(2A)** For the purposes of any application for the exercise of the court's jurisdiction under subsection (2)(j), section 55 applies as if every reference to a manager were a reference to the attorney, and every reference to a person subject to a property order were a reference to the donor.
+- **(2A)** For the purposes of any application for the exercise of the court's jurisdiction under subsection (2)﻿(j), section 55 applies as if every reference to a manager were a reference to the attorney, and every reference to a person subject to a property order were a reference to the donor.
 
 - **(3)** Nothing in the foregoing provisions of this section shall limit or affect the jurisdiction of any other court.
 
 ## History
 
-- Section 102(2)(c)(v): amended, on 25 September 2008, by section 16(1) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
-- Section 102(2)(ga): inserted, on 25 September 2008, by section 16(2) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
-- Section 102(2)(j): added, on 25 September 2008, by section 16(3) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
-- Section 102(2A): inserted, on 25 September 2008, by section 16(4) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 102(2)﻿(c)﻿(v): amended, on 25 September 2008, by section 16(1) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 102(2)﻿(ga): inserted, on 25 September 2008, by section 16(2) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 102(2)﻿(j): added, on 25 September 2008, by section 16(3) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 102(2A): inserted, on 25 September 2008, by section 16(4) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).

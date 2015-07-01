@@ -22,4 +22,4 @@ Any 1 or more of the following persons may apply to a court for the exercise of 
 
 ## History
 
-- Section 26(g): substituted, on 25 September 2008, by section 5 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 26(g): substituted, on 25 September 2008, by section 5 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).

@@ -32,10 +32,10 @@
 
     - **(iii)** a representative of any group that is engaged, otherwise than for commercial gain, in the provision of services and facilities for the welfare of persons in respect of whom the court has jurisdiction in accordance with section 6, and that, in the opinion of the welfare guardian, is interested in the welfare of the person and competent to advise the welfare guardian in relation to the personal care and welfare of that person.
 
-- **(5)** In addition to subsection (4)(c), where the person for whom the welfare guardian is acting is subject to a property order, the welfare guardian shall consult on a regular basis with the manager of that person's property to ensure that the interests of that person are not prejudiced through any breakdown in communication between the welfare guardian and the manager.
+- **(5)** In addition to subsection (4)﻿(c), where the person for whom the welfare guardian is acting is subject to a property order, the welfare guardian shall consult on a regular basis with the manager of that person's property to ensure that the interests of that person are not prejudiced through any breakdown in communication between the welfare guardian and the manager.
 
 - **(6)** A welfare guardian may apply to a court for directions relating to the exercise of the powers of the welfare guardian, and the court may give such directions as it thinks fit.
 
 ## History
 
-- Section 18(1)(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 18(1)﻿(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

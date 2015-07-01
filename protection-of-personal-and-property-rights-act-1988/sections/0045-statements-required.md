@@ -10,7 +10,7 @@
 
   - **(c)** within 30 days after the date on which the manager ceases in accordance with section 52 to hold office as manager, a statement relating to the property, as at that date, of the person for whom the manager was acting and to the management of that property by the manager during the period commencing with the expiry of the last complete year of his or her managership and ending with that date.
 
-- **(2A)** Notwithstanding anything in subsections (1) and (2)(b), the court may specify both the period of 12 months that, in relation to any managership, is to constitute a year for the purposes of any statement required to be filed under subsection (2)(b) and the transitional arrangements that, in relation to statements required to be filed under subsection (2)(b), are to apply in relation to a change of balance date.
+- **(2A)** Notwithstanding anything in subsections (1) and (2)﻿(b), the court may specify both the period of 12 months that, in relation to any managership, is to constitute a year for the purposes of any statement required to be filed under subsection (2)﻿(b) and the transitional arrangements that, in relation to statements required to be filed under subsection (2)﻿(b), are to apply in relation to a change of balance date.
 
 - **(3)** Every manager commits an offence and is liable upon conviction to imprisonment for a term not exceeding 3 years who, in a statement filed under this section, includes any particular knowing it to be false.
 
@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 45(2A): inserted, on 1 July 1994, by section 5 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 45(2A): inserted, on 1 July 1994, by section 5 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Section 45(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 45(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

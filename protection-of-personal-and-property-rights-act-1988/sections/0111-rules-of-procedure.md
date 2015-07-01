@@ -10,4 +10,4 @@ Rules may be made regulating the practice and procedure of courts in proceedings
 
 ## History
 
-- Section 111: substituted, on 13 September 2002, by section 6 of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 111: substituted, on 13 September 2002, by section 6 of the Family Courts Amendment Act 2000 (2000 No 65).

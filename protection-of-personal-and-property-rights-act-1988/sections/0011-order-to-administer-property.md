@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 11(2): substituted, on 28 July 1997, by section 2 of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
-- Section 11(2)(a): amended, on 1 August 2007, by clause 3 of the Protection of Personal and Property Rights Order 2007 (SR 2007/196).
+- Section 11(2): substituted, on 28 July 1997, by section 2 of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
+- Section 11(2)﻿(a): amended, on 1 August 2007, by clause 3 of the Protection of Personal and Property Rights Order 2007 (SR 2007/196).

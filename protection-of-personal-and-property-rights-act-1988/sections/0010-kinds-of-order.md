@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 10(1)(a): repealed, on 28 March 2007, by section 11 of the Disabled Persons Employment Promotion Repeal Act 2007 (2007 No 11).
+- Section 10(1)﻿(a): repealed, on 28 March 2007, by section 11 of the Disabled Persons Employment Promotion Repeal Act 2007 (2007 No 11).

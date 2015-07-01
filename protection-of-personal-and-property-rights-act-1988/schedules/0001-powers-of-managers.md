@@ -122,23 +122,23 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 
 - **(y)** concur or join with any other person or persons in doing any 1 or more of the foregoing things.
 
-> Schedule 1 clause 1(a)(ii): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+> Schedule 1 clause 1(a)﻿(ii): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 
-> Schedule 1 clause 1(a)(iii): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+> Schedule 1 clause 1(a)﻿(iii): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
-> Schedule 1 clause 1(a)(vii): added, on 1 July 1994, by section 13 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+> Schedule 1 clause 1(a)﻿(vii): added, on 1 July 1994, by section 13 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 
-> Schedule 1 clause 1(b)(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+> Schedule 1 clause 1(b)﻿(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
-> Schedule 1 clause 1(b)(iii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+> Schedule 1 clause 1(b)﻿(iii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
-> Schedule 1 clause 1(b)(iv): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+> Schedule 1 clause 1(b)﻿(iv): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
-> Schedule 1 clause 1(k): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+> Schedule 1 clause 1(k): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
-> Schedule 1 clause 1(k): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+> Schedule 1 clause 1(k): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
-> Schedule 1 clause 1(l): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+> Schedule 1 clause 1(l): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 > Schedule 1 clause 1(r) proviso: amended (with effect on 1 October 1988), on 12 December 1989, by section 3 of the Protection of Personal and Property Rights Amendment Act 1989 (1989 No 133).
 
@@ -150,4 +150,4 @@ For the purpose of exercising the powers conferred by this Act, where appropriat
 
 In this schedule the expression **the specified sum** means $120,000 or such other amount as is, from time to time, prescribed by Order in Council for the purposes of this clause.
 
-> Schedule 1 clause 3: amended, on 28 July 1997, by section 4 of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
+> Schedule 1 clause 3: amended, on 28 July 1997, by section 4 of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).

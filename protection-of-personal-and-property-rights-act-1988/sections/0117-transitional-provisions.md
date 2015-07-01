@@ -18,9 +18,9 @@
 
 - **(8)** The repeal by section 116 of this Act of Part 7 of the Mental Health Act 1969 shall not affect any of the provisions of section 90 of that Act, and those provisions shall continue to apply, in respect of any period that has not expired at the commencement of this Act.
 
-- **(9)** Nothing in section 45(2)(a) shall apply to any person who is deemed by subsection (3) of this section to be a manager appointed under this Act.
+- **(9)** Nothing in section 45(2)﻿(a) shall apply to any person who is deemed by subsection (3) of this section to be a manager appointed under this Act.
 
-- **(10)** For the purposes of section 45(2)(b),—
+- **(10)** For the purposes of section 45(2)﻿(b),—
 
   - **(a)** a person who was the manager of the estate of a protected person under the Aged and Infirm Persons Protection Act 1912 and who is deemed by subsection (3) to be a manager appointed under this Act shall be deemed to have been so appointed on the expiry of the period referred to in subsection (7); and
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 117(4A): inserted (with effect on 1 October 1988), on 12 December 1989, by section 2 of the Protection of Personal and Property Rights Amendment Act 1989 (1989 No 133).
+- Section 117(4A): inserted (with effect on 1 October 1988), on 12 December 1989, by section 2 of the Protection of Personal and Property Rights Amendment Act 1989 (1989 No 133).

@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 38(3): added, on 1 July 1994, by section 4 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 38(3): added, on 1 July 1994, by section 4 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).

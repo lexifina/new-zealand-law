@@ -48,7 +48,7 @@
 
   - **(b)** the witness has no reason to suspect that the donor was or may have been mentally incapable at the time the donor signed the instrument; and
 
-  - **(c)** the witness is independent of the attorney (or of each attorney) or that subsection (8)(a) or (b) applies.
+  - **(c)** the witness is independent of the attorney (or of each attorney) or that subsection (8)﻿(a) or (b) applies.
 
 - **(8)** Despite subsection (4),—
 
@@ -68,5 +68,5 @@
 
 ## History
 
-- Section 94A: inserted, on 25 September 2008, by section 7 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 94A: inserted, on 25 September 2008, by section 7 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
 - Section 94A(4A): inserted, on 7 July 2010, by section 4 of the Protection of Personal and Property Rights Amendment Act 2010 (2010 No 77).

@@ -1,6 +1,6 @@
 # Section 103C: Effect of attorney's actions, etc, before notice of revocation or suspension received
 
-- **(1)** This section applies, instead of section 20(1) to (4) of the Property Law Act 2007, to enduring powers of attorney executed before or after the commencement of section 18 of the Protection of Personal and Property Rights Amendment Act 2007, but subject to section 20(5)(b) of the Property Law Act 2007.
+- **(1)** This section applies, instead of section 20(1) to (4) of the Property Law Act 2007, to enduring powers of attorney executed before or after the commencement of section 18 of the Protection of Personal and Property Rights Amendment Act 2007, but subject to section 20(5)﻿(b) of the Property Law Act 2007.
 
 - **(2)** An enduring power of attorney continues in force until notice of an event revoking the power is received by the attorney.
 
@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 103C: inserted, on 25 September 2008, by section 18 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 103C: inserted, on 25 September 2008, by section 18 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
 - Section 103C(7): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

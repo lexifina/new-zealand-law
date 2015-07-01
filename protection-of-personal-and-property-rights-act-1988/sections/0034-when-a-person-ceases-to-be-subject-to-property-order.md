@@ -12,7 +12,7 @@
 
   - **(a)** a trustee corporation is acting as manager pursuant to section 32 or section 33; and
 
-  - **(b)** the trustee corporation receives from the person for whom it is so acting a notice of a kind referred to in subsection (1)(c); and
+  - **(b)** the trustee corporation receives from the person for whom it is so acting a notice of a kind referred to in subsection (1)﻿(c); and
 
   - **(c)** the trustee corporation knows that a welfare guardian or an attorney is acting for that person,—
 

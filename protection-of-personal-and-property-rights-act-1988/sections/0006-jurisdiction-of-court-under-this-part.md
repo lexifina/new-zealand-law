@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 6(2): substituted, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 6(2): substituted, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).

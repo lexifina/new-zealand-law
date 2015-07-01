@@ -16,8 +16,8 @@ provided that Public Trust shall not, without the consent of the court, advance 
 
 In this schedule the expression **the specified sum** means $120,000 or such other amount as is, from time to time, prescribed by Order in Council for the purposes of this clause.
 
-> Schedule 2 clause 2: amended, on 28 July 1997, by section 5 of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
+> Schedule 2 clause 2: amended, on 28 July 1997, by section 5 of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
 
 ## History
 
-- Schedule 2 heading: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Schedule 2 heading: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

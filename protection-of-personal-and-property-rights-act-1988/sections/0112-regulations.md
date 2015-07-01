@@ -20,10 +20,10 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ## History
 
-- Section 112: substituted, on 1 July 1994, by section 12 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 112: substituted, on 1 July 1994, by section 12 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Section 112(a): amended, on 31 March 2014, by section 10 of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
-- Section 112(ba): inserted, on 26 September 2007, by section 24 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
-- Section 112(bb): inserted, on 26 September 2007, by section 24 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
-- Section 112(bc): inserted, on 26 September 2007, by section 24 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
-- Section 112(bd): inserted, on 26 September 2007, by section 24 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
-- Section 112(be): inserted, on 26 September 2007, by section 24 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(ba): inserted, on 26 September 2007, by section 24 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(bb): inserted, on 26 September 2007, by section 24 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(bc): inserted, on 26 September 2007, by section 24 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(bd): inserted, on 26 September 2007, by section 24 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(be): inserted, on 26 September 2007, by section 24 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).

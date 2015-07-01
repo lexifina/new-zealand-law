@@ -19,60 +19,62 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Reporting Amendment Act 2014 (2014 No 64): section 17
+
 Protection of Personal and Property Rights Amendment Act 2013
 
-Companies Amendment Act 2013 (2013 No 111): section 14
+Companies Amendment Act 2013 (2013 No 111): section 14
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Protection of Personal and Property Rights Amendment Act 2010
 
-Māori Trustee Amendment Act 2009 (2009 No 12): section 30(1), (2)(a)
+Māori Trustee Amendment Act 2009 (2009 No 12): section 30(1), (2)﻿(a)
 
 Protection of Personal and Property Rights Amendment Act 2008
 
-Property Law Act 2007 (2007 No 91): section 364(1)
+Property Law Act 2007 (2007 No 91): section 364(1)
 
 Protection of Personal and Property Rights Amendment Act 2007
 
-Wills Act 2007 (2007 No 36): section 41
+Wills Act 2007 (2007 No 36): section 41
 
 Protection of Personal and Property Rights Order 2007 (SR 2007/196)
 
-Disabled Persons Employment Promotion Repeal Act 2007 (2007 No 11): section 11
+Disabled Persons Employment Promotion Repeal Act 2007 (2007 No 11): section 11
 
-Insolvency Act 2006 (2006 No 55): section 445
+Insolvency Act 2006 (2006 No 55): section 445
 
-Relationships (Statutory References) Act 2005 (2005 No 3): section 7
+Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
-Care of Children Act 2004 (2004 No 90): section 151
+Care of Children Act 2004 (2004 No 90): section 151
 
-Supreme Court Act 2003 (2003 No 53): section 48(1)
+Supreme Court Act 2003 (2003 No 53): section 48(1)
 
-Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
 
-District Courts Amendment Act 2002 (2002 No 63): section 4
+District Courts Amendment Act 2002 (2002 No 63): section 4
 
-Public Trust Act 2001 (2001 No 100): section 170(1)
+Public Trust Act 2001 (2001 No 100): section 170(1)
 
-Property (Relationships) Amendment Act 2001 (2001 No 5): section 64(2)
+Property (Relationships) Amendment Act 2001 (2001 No 5): section 64(2)
 
-Family Courts Amendment Act 2000 (2000 No 65): section 6
+Family Courts Amendment Act 2000 (2000 No 65): section 6
 
-Department of Child, Youth and Family Services Act 1999 (1999 No 82): section 13
+Department of Child, Youth and Family Services Act 1999 (1999 No 82): section 13
 
 Protection of Personal and Property Rights Amendment Act 1998
 
 Protection of Personal and Property Rights Amendment Act 1997
 
-Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54)
+Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54)
 
-Te Ture Whenua Maori Act 1993 (1993 No 4): section 362(1)
+Te Ture Whenua Maori Act 1993 (1993 No 4): section 362(1)
 
-Social Welfare (Transitional Provisions) Act 1990 (1990 No 26): section 36(5)
+Social Welfare (Transitional Provisions) Act 1990 (1990 No 26): section 36(5)
 
 Protection of Personal and Property Rights Amendment Act 1989 (1989 No 133)
 
-Public Finance Act 1989 (1989 No 44): sections 83(7), 86(1)
+Public Finance Act 1989 (1989 No 44): sections 83(7), 86(1)
 
 Family Courts Act 1980 (1980 No 161): section 17A(i)

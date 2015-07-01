@@ -16,7 +16,7 @@
 
   - **(g)** any other person specified by the court.
 
-- **(2)** The court may dispense with service under subsection (1)(a) where it is satisfied that—
+- **(2)** The court may dispense with service under subsection (1)﻿(a) where it is satisfied that—
 
   - **(a)** the person in respect of whom the application is made wholly lacks the capacity to understand the nature and purpose of the proceedings; or
 

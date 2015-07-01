@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 95(1): substituted, on 25 September 2008, by section 8(1) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
-- Section 95(2): substituted, on 25 September 2008, by section 8(2) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 95(1): substituted, on 25 September 2008, by section 8(1) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 95(2): substituted, on 25 September 2008, by section 8(2) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).

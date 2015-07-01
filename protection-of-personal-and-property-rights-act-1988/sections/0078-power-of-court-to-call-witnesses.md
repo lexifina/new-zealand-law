@@ -14,4 +14,4 @@
 
 - Section 78(3): amended, on 31 March 2014, by section 7 of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 78(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 78(5): amended, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
+- Section 78(5): amended, on 1 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).

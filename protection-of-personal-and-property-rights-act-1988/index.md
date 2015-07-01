@@ -169,7 +169,7 @@
 
 ### Part 9A: Payment of money or damages
 
-> Part 9A: inserted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+> Part 9A: inserted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 
 - [Section 108A: Interpretation](sections/0108a-interpretation.md)
 - [Section 108B: Approval of court required to settle claims of specified persons](sections/0108b-approval-of-court-required-to-settle-claims-of-specified-persons.md)

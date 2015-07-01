@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 83: substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 83: substituted, on 24 November 2003, by section 4 of the District Courts Amendment Act 2002 (2002 No 63).

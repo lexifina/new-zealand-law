@@ -64,6 +64,6 @@
 
 ## History
 
-- Section 62(4): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 62(6)(d)(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 62(8): amended, on 13 September 2002, by section 6 of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 62(4): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 62(6)﻿(d)﻿(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 62(8): amended, on 13 September 2002, by section 6 of the Family Courts Amendment Act 2000 (2000 No 65).

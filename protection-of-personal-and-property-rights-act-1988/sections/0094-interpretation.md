@@ -40,4 +40,4 @@
 
 ## History
 
-- Section 94: substituted, on 25 September 2008, by section 7 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 94: substituted, on 25 September 2008, by section 7 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).

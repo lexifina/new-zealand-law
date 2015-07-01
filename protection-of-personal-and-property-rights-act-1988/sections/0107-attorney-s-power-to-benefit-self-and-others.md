@@ -4,7 +4,7 @@
 
   - **(a)** the donor has specified a power to so act in the enduring power of attorney; or
 
-  - **(b)** the court authorises the attorney to so act in an order under section 102(2)(g) or (ga); or
+  - **(b)** the court authorises the attorney to so act in an order under section 102(2)﻿(g) or (ga); or
 
   - **(c)** the attorney's actions relate to 1 or more of the following matters and the enduring power of attorney does not expressly provide otherwise:
 
@@ -14,7 +14,7 @@
 
     - **(iii)** if acting under an enduring power of attorney in relation to the donor's property, any loan or advance or other investment of the donor's property that a trustee could make of trust funds under section 13A of the Trustee Act 1956.
 
-- **(2)** The payments referred to in subsection (1)(c)(ii) are payments (being payments for which receipts or other evidence are provided by the attorney) of—
+- **(2)** The payments referred to in subsection (1)﻿(c)﻿(ii) are payments (being payments for which receipts or other evidence are provided by the attorney) of—
 
   - **(a)** out-of-pocket expenses (other than lost wages or remuneration) reasonably incurred by an attorney; or
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 107: substituted, on 25 September 2008, by section 22 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 107: substituted, on 25 September 2008, by section 22 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).

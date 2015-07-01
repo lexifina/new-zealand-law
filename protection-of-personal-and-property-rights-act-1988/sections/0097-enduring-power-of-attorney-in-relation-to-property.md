@@ -12,10 +12,10 @@
 
   - **(b)** authorise the enduring power of attorney to have effect only if the donor becomes mentally incapable.
 
-- **(5)** If subsection (4)(b) applies, the attorney must not act in relation to the donor's property unless a relevant health practitioner has certified, or the court has determined, that the donor is mentally incapable.
+- **(5)** If subsection (4)﻿(b) applies, the attorney must not act in relation to the donor's property unless a relevant health practitioner has certified, or the court has determined, that the donor is mentally incapable.
 
 ## History
 
-- Section 97(3): added, on 1 July 1994, by section 11 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
-- Section 97(4): added, on 25 September 2008, by section 9 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
-- Section 97(5): added, on 25 September 2008, by section 9 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 97(3): added, on 1 July 1994, by section 11 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 97(4): added, on 25 September 2008, by section 9 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 97(5): added, on 25 September 2008, by section 9 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).

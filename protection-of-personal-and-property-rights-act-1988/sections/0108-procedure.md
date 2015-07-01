@@ -10,4 +10,4 @@ For the purpose of proceedings under this Part, the provisions of Part 6 (except
 
 ## History
 
-- Section 108(b): amended, on 13 September 2002, by section 6 of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 108(b): amended, on 13 September 2002, by section 6 of the Family Courts Amendment Act 2000 (2000 No 65).

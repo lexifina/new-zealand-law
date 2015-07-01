@@ -38,6 +38,6 @@
 
 ## History
 
-- Section 33(1): amended, on 28 July 1997, by section 3(1) of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
-- Section 33(3)(c): substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 33(7): amended, on 28 July 1997, by section 3(2) of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
+- Section 33(1): amended, on 28 July 1997, by section 3(1) of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).
+- Section 33(3)﻿(c): substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 33(7): amended, on 28 July 1997, by section 3(2) of the Protection of Personal and Property Rights Amendment Act 1997 (1997 No 52).

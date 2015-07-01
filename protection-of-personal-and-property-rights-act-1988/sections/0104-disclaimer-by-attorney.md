@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 104(2): substituted, on 25 September 2008, by section 19(1) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
-- Section 104(3): amended, on 25 September 2008, by section 19(2) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 104(2): substituted, on 25 September 2008, by section 19(1) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 104(3): amended, on 25 September 2008, by section 19(2) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).

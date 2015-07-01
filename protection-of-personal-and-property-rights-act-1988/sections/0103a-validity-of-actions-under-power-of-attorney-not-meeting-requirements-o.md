@@ -8,4 +8,4 @@ The fact that a power of attorney is not an enduring power of attorney because o
 
 ## History
 
-- Section 103A: inserted, on 25 September 2008, by section 18 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 103A: inserted, on 25 September 2008, by section 18 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).

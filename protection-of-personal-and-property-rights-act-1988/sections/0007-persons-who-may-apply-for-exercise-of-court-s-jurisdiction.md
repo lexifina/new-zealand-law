@@ -20,4 +20,4 @@ Any 1 or more of the following persons may apply to a court for the exercise of 
 
 ## History
 
-- Section 7(f): substituted, on 25 September 2008, by section 4 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 7(f): substituted, on 25 September 2008, by section 4 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
