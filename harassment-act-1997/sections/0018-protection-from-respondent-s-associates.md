@@ -8,7 +8,7 @@
 
   - **(b)** the following requirements are met:
 
-    - **(i)** the person's behaviour causes the applicant distress, or threatens to cause the applicant distress; and
+    - **(i)** the person's behaviour causes the applicant distress or threatens to cause the applicant distress; and
 
     - **(ii)** that behaviour would cause distress, or would threaten to cause distress, to a reasonable person in the applicant's particular circumstances; and
 

@@ -2,7 +2,7 @@
 
 - **(1)** The fact that an application for a restraining order is made, on a person's behalf, by a representative appointed under section 13 does not prevent the person on whose behalf the application is made from being heard in the proceedings.
 
-- **(2)** If,—
+- **(2)** If—
 
   - **(a)** a representative appointed under section 13 applies, on another person's behalf, for a restraining order; and
 

@@ -14,7 +14,7 @@
 
   - **(b)** a body of persons, whether corporate or unincorporated.
 
-- **(4)** If an application for the appointment of a representative is made under subsection (2), the court or Registrar must make the appointment sought if the court or, as the case requires, the Registrar is satisfied,—
+- **(4)** If an application for the appointment of a representative is made under subsection (2), the court or Registrar must make the appointment sought if the court or, as the case requires, the Registrar is satisfied—
 
   - **(a)** that reasonable steps have been taken to ascertain the wishes of the person to whom the application relates in relation to the matter; and
 
@@ -30,7 +30,7 @@
 
     - **(ii)** where that person is unwilling to make the application for a restraining order personally, that it is appropriate to make the appointment; and
 
-  - **(d)** that the proposed appointee,—
+  - **(d)** that the proposed appointee—
 
     - **(i)** consents in writing to the appointment; and
 
@@ -40,4 +40,4 @@
 
 ## History
 
-- Section 13(1)(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 13(1)﻿(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

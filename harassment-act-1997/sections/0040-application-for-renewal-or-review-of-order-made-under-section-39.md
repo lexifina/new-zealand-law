@@ -1,6 +1,6 @@
 # Section 40: Application for renewal or review of order made under section 39
 
-- **(1)** If the court makes an order under section 39(1)(a) or section 39(1)(b), any person may at any time apply to the court—
+- **(1)** If the court makes an order under section 39(1)﻿(a) or section 39(1)﻿(b), any person may at any time apply to the court—
 
   - **(a)** for a renewal of the order, if the order was made for a limited time:
 

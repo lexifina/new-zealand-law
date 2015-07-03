@@ -4,7 +4,7 @@
 
 - **(2)** If the person who is eligible to apply for a restraining order is a minor under 16 years of age, the application must be made by a representative in accordance with section 11(2).
 
-- **(3)** If the person who is eligible to apply for a restraining order is unable or unwilling, in the circumstances specified in section 13(1)(b), to make the application personally, a representative appointed in accordance with section 13 may make an application on that person's behalf.
+- **(3)** If the person who is eligible to apply for a restraining order is unable or unwilling, in the circumstances specified in section 13(1)﻿(b), to make the application personally, a representative appointed in accordance with section 13 may make an application on that person's behalf.
 
 - **(4)** A person who is or has been in a domestic relationship with another person may not apply under this Act for a restraining order in respect of that other person.
 

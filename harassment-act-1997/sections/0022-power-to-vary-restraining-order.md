@@ -1,6 +1,6 @@
 # Section 22: Power to vary restraining order
 
-- **(1)** The court may, if it thinks fit, on the application of the applicant or the respondent, vary a restraining order,—
+- **(1)** The court may, if it thinks fit, on the application of the applicant or the respondent, vary a restraining order—
 
   - **(a)** by varying or discharging any special condition:
 

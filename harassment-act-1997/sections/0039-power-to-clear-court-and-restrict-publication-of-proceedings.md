@@ -20,7 +20,7 @@
 
 - **(3)** Every application to the court for an order under this section may be heard in open court or in chambers.
 
-- **(4)** An order made under subsection (1)(a) or subsection (1)(b),—
+- **(4)** An order made under subsection (1)﻿(a) or subsection (1)﻿(b),—
 
   - **(a)** may be made for a limited period or permanently; and
 

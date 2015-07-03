@@ -2,7 +2,7 @@
 
 - **(1)** A restraining order may be made for such period (whether longer or shorter than 1 year) as the court considers necessary to protect the applicant from further harassment.
 
-- **(2)** A restraining order continues in force until,—
+- **(2)** A restraining order continues in force until—
 
   - **(a)** it is discharged under section 23; or
 
