@@ -105,7 +105,7 @@ The information privacy principles are as follows:
 | Principle 10 |  |  |  |
 | *Limits on use of personal information* |  |  |  |
 | An agency that holds personal information that was obtained in connection with one purpose shall not use the information for any other purpose unless the agency believes, on reasonable grounds,— |  |  |  |
-|  | (a) | that the source of the information is a publicly available publication; or |  |
+|  | (a) | that the source of the information is a publicly available publication and that, in the circumstances of the case, it would not be unfair or unreasonable to use the information; or |  |
 |  | (b) | that the use of the information for that other purpose is authorised by the individual concerned; or |  |
 |  | (c) | that non-compliance is necessary— |  |
 |  |  | (i) | to avoid prejudice to the maintenance of the law by any public sector agency, including the prevention, detection, investigation, prosecution, and punishment of offences; or |
@@ -125,7 +125,7 @@ The information privacy principles are as follows:
 | *Limits on disclosure of personal information* |  |  |  |
 | An agency that holds personal information shall not disclose the information to a person or body or agency unless the agency believes, on reasonable grounds,— |  |  |  |
 | (a) | that the disclosure of the information is one of the purposes in connection with which the information was obtained or is directly related to the purposes in connection with which the information was obtained; or |  |  |
-| (b) | that the source of the information is a publicly available publication; or |  |  |
+| (b) | that the source of the information is a publicly available publication and that, in the circumstances of the case, it would not be unfair or unreasonable to disclose the information; or |  |  |
 | (c) | that the disclosure is to the individual concerned; or |  |  |
 | (d) | that the disclosure is authorised by the individual concerned; or |  |  |
 | (e) | that non-compliance is necessary— |  |  |
@@ -153,8 +153,10 @@ The information privacy principles are as follows:
 
 - Section 6 principle 2(2)﻿(d)﻿(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 3(4)﻿(c)﻿(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 6 principle 10(a): amended, on 3 July 2015, by section 40(1) of the Harmful Digital Communications Act 2015 (2015 No 63).
 - Section 6 principle 10(c)﻿(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 10(d): amended, on 27 February 2013, by section 5(1) of the Privacy Amendment Act 2013 (2013 No 1).
+- Section 6 principle 11(b): amended, on 3 July 2015, by section 40(2) of the Harmful Digital Communications Act 2015 (2015 No 63).
 - Section 6 principle 11(e)﻿(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 11(f): amended, on 27 February 2013, by section 5(2) of the Privacy Amendment Act 2013 (2013 No 1).
 - Section 6 principle 12(2): amended, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
