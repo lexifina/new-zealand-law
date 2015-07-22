@@ -280,7 +280,7 @@
 
   **medical expenses** means the expenses incurred by a medical practitioner or medical officer in taking a blood specimen
 
-  **medical laboratory technologist** means a health practitioner who is, or is deemed to be, registered with the Medical Sciences Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science
+  **medical laboratory technologist** means a health practitioner who is, or is deemed to be, registered with the Medical Sciences Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science
 
   **medical officer** means—
 
@@ -290,7 +290,7 @@
 
   - **(c)** a medical laboratory technologist
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
   **member** means a person appointed as a member of the Agency
 
@@ -374,13 +374,13 @@
 
   **novice driver** has the meaning specified by the rules
 
-  **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
+  **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
   **offence against this Act** includes an offence against or prescribed by the regulations
 
   **operate**, in relation to a vehicle, means to drive or use the vehicle on a road, or to cause or permit the vehicle to be on a road or to be driven on a road, whether or not the person is present with the vehicle; and **operator** has a corresponding meaning
 
-  **optometrist** means a health practitioner who is, or is deemed to be, registered with the Optometrists and Dispensing Opticians Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of optometry
+  **optometrist** means a health practitioner who is, or is deemed to be, registered with the Optometrists and Dispensing Opticians Board continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of optometry
 
   **organised criminal activity** means an activity that—
 
@@ -480,7 +480,7 @@
 
   **proceedings**, in relation to an infringement offence, means proceedings under the Criminal Procedure Act 2011 or the Summary Proceedings Act 1957; and includes the issue of an infringement notice under section 139
 
-  **qualifying bylaw** means a bylaw made by a road controlling authority under section 22AB(1)(a) of this Act, or section 145 of the Local Government Act 2002 for the stated purpose of—
+  **qualifying bylaw** means a bylaw made by a road controlling authority under section 22AB(1)﻿(a) of this Act, or section 145 of the Local Government Act 2002 for the stated purpose of—
 
   - **(a)** restricting or placing conditions on the racing of motor vehicles or any associated activities:
 
@@ -568,7 +568,7 @@
 
     - **(ii)** any prescription medicine; but
 
-  - **(c)** excludes any substance, preparation, mixture, or article specified in paragraph (a) or (b)(i) if it is excluded by regulations made under this Act
+  - **(c)** excludes any substance, preparation, mixture, or article specified in paragraph (a) or (b)﻿(i) if it is excluded by regulations made under this Act
 
   **rail operator** has the same meaning as in section 4(1) of the Railways Act 2005
 
@@ -656,7 +656,7 @@
 
     - **(i)** any Act or regulation; or
 
-    - **(ii)** any bylaw made under section 22AB(1)(m) to (o):
+    - **(ii)** any bylaw made under section 22AB(1)﻿(m) to (o):
 
   - **(b)** any offence specified as a stationary vehicle offence in regulations made under this Act
 
@@ -904,7 +904,7 @@
 - Section 2(1) *enforcement authority* paragraph (ba): inserted, on 10 May 2011, by section 4(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *enforcement authority* paragraph (c): repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *enforcement authority* paragraph (d): substituted, on 10 May 2011, by section 4(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *enforcement officer* paragraph (b): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *financial year*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *goods service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -942,11 +942,11 @@
 - Section 2(1) *mobility device*: inserted, on 22 June 2005, by section 4(4) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *mobility device* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *moped*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) *motor vehicle* paragraph (c)(ii): repealed, on 22 June 2005, by section 4(9) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *motor vehicle* paragraph (c)(vi): amended, on 22 June 2005, by section 4(10) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *motor vehicle* paragraph (c)(vii): added, on 22 June 2005, by section 4(10) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *motor vehicle* paragraph (c)(vii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 2(1) *motor vehicle* paragraph (c)(viii): added, on 22 June 2005, by section 4(10) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *motor vehicle* paragraph (c)﻿(ii): repealed, on 22 June 2005, by section 4(9) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *motor vehicle* paragraph (c)﻿(vi): amended, on 22 June 2005, by section 4(10) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *motor vehicle* paragraph (c)﻿(vii): added, on 22 June 2005, by section 4(10) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *motor vehicle* paragraph (c)﻿(vii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *motor vehicle* paragraph (c)﻿(viii): added, on 22 June 2005, by section 4(10) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *motorcycle*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *moving vehicle offence* paragraph (c): amended, on 10 May 2011, by section 4(6) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *moving vehicle offence* paragraph (c): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
@@ -962,7 +962,7 @@
 - Section 2(1) *parking warden*: amended, on 10 May 2011, by section 4(7) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *parking warden* second definition: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *passenger service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *passenger service* paragraph (b)(iii): amended, on 10 May 2011, by section 4(8) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *passenger service* paragraph (b)﻿(iii): amended, on 10 May 2011, by section 4(8) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *passenger service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *passenger service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *performance agreement*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
@@ -974,10 +974,10 @@
 - Section 2(1) *prescription medicine*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *proceedings*: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) *qualifying bylaw*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 2(1) *qualifying bylaw*: amended, on 10 May 2011, by section 4(10)(a) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) *qualifying bylaw*: amended, on 10 May 2011, by section 4(10)(b) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *qualifying bylaw*: amended, on 10 May 2011, by section 4(10)﻿(a) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *qualifying bylaw*: amended, on 10 May 2011, by section 4(10)﻿(b) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *qualifying drug*: inserted, on 1 November 2009, by section 4(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 2(1) *qualifying drug* paragraph (a)(i): amended, on 9 August 2011, by section 12(2) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 2(1) *qualifying drug* paragraph (a)﻿(i): amended, on 9 August 2011, by section 12(2) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 2(1) *rail operator*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *rail participant*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *rail service operator*: repealed, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
@@ -1014,7 +1014,7 @@
 - Section 2(1) *traction engine* paragraph (b): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) *Transit* and *Transit New Zealand*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *transport service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *transport service* paragraph (b)(i): substituted, on 10 May 2011, by section 4(13) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *transport service* paragraph (b)﻿(i): substituted, on 10 May 2011, by section 4(13) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *transport service driver*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service operator*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -1022,11 +1022,11 @@
 - Section 2(1) *transport service vehicle* paragraph (a): substituted, on 10 May 2011, by section 4(14) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *transport service vehicle* paragraph (f): amended, on 10 May 2011, by section 4(15) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *unlicensed*: inserted, on 22 June 2005, by section 4(4) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *vehicle* paragraph (c)(iv): repealed, on 22 June 2005, by section 4(11) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *vehicle* paragraph (c)(viii): amended, on 22 June 2005, by section 4(12) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *vehicle* paragraph (c)(x): added, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 2(1) *vehicle* paragraph (c)﻿(iv): repealed, on 22 June 2005, by section 4(11) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *vehicle* paragraph (c)﻿(viii): amended, on 22 June 2005, by section 4(12) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *vehicle* paragraph (c)﻿(x): added, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *vehicle recovery service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *vehicle recovery service* paragraph (b)(vii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *vehicle recovery service* paragraph (b)﻿(vii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *vehicle recovery service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *vehicle recovery service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *work time*: substituted, on 10 May 2011, by section 4(16) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

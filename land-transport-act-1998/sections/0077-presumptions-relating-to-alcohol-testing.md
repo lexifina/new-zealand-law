@@ -18,7 +18,7 @@
 
     - **(ii)** complies with section 72(2).
 
-- **(3A)** The consequences referred to in subsection (3)(a)(ii) are—
+- **(3A)** The consequences referred to in subsection (3)﻿(a)﻿(ii) are—
 
   - **(a)** that the positive test could of itself be conclusive evidence to lead to that person's conviction for an offence against this Act if—
 
@@ -32,7 +32,7 @@
 
 - **(3B)** Subsection (3) does not apply if the result of a positive evidential breath test indicates that the proportion of alcohol in a person's breath (other than a person who is apparently younger than 20 or who holds an alcohol interlock licence or a zero alcohol licence) exceeds 250 micrograms of alcohol per litre of breath, but does not exceed 400 micrograms of alcohol per litre of breath.
 
-- **(4)** Subsection (3)(a) does not apply if the person who underwent the test fails or refuses to remain at the place where the person underwent the test until the person can be advised of the result of the test.
+- **(4)** Subsection (3)﻿(a) does not apply if the person who underwent the test fails or refuses to remain at the place where the person underwent the test until the person can be advised of the result of the test.
 
 - **(5)**
 

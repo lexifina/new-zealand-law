@@ -26,10 +26,10 @@
 
 - Section 200(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 200(1): amended, on 16 January 2006, by section 84(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 200(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 200(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 200(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 200(2A): inserted, on 16 January 2006, by section 84(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 200(2A)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 200(2A)(a)(i): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 200(2A)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 200(2A)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 200(2A)﻿(a)﻿(i): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 200(2A)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 200(4): added, on 16 January 2006, by section 84(3) of the Land Transport Amendment Act 2005 (2005 No 77).

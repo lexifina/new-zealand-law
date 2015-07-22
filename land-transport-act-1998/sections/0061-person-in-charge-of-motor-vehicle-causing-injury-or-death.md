@@ -18,7 +18,7 @@
 
     - **(ii)** the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken under section 72 or 73, contains evidence of the use of a qualifying drug.
 
-- **(2A)** To avoid doubt, subsection (2)(b) or (2)(c) does not limit subsection (2)(a).
+- **(2A)** To avoid doubt, subsection (2)﻿(b) or (2)﻿(c) does not limit subsection (2)﻿(a).
 
 - **(3)** If a person is convicted of an offence against subsection (1) or (2) that causes bodily injury to another person,—
 
@@ -46,13 +46,13 @@
 - Section 61(1): amended, on 16 January 2006, by section 34(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(2): substituted, on 1 November 2009, by section 11 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 61(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 61(2)(b): amended, on 9 August 2011, by section 12(4) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
-- Section 61(2)(b): amended, on 10 May 2011, by section 27(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 61(2)(c): added, on 10 May 2011, by section 27(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 61(2)﻿(b): amended, on 9 August 2011, by section 12(4) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 61(2)﻿(b): amended, on 10 May 2011, by section 27(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 61(2)﻿(c): added, on 10 May 2011, by section 27(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 61(2A): inserted, on 1 November 2009, by section 11 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 61(2A): amended, on 10 May 2011, by section 27(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 61(3): amended, on 10 May 2011, by section 27(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 61(3)(b): substituted, on 16 January 2006, by section 34(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 61(3)﻿(b): substituted, on 16 January 2006, by section 34(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(3AA): inserted, on 10 May 2011, by section 27(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 61(3A): inserted, on 16 January 2006, by section 34(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(3A): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).

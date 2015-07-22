@@ -31,4 +31,4 @@
 ## History
 
 - Section 114(2A): inserted, on 22 June 2005, by section 64 of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 114(3)(b)(i): amended, on 1 December 2009, by section 30 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 114(3)﻿(b)﻿(i): amended, on 1 December 2009, by section 30 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

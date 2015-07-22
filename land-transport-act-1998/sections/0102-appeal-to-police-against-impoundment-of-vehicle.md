@@ -34,7 +34,7 @@
 
 - **(4)** The authorised officer must consider and determine the appeal as soon as reasonably practicable, and,—
 
-  - **(a)** in the case of an appeal lodged on the ground set out in subsection (1)(a), determine the appeal not later than 2 working days after the day of lodgement:
+  - **(a)** in the case of an appeal lodged on the ground set out in subsection (1)﻿(a), determine the appeal not later than 2 working days after the day of lodgement:
 
   - **(b)** in any other case, determine the appeal not later than 5 working days after the day of lodgement.
 
@@ -43,11 +43,11 @@
 ## History
 
 - Section 102(1): amended, on 1 October 2007, by section 56(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 102(1)(b): amended, on 1 October 2007, by section 56(2)(a) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 102(1)(b): amended, on 1 October 2007, by section 56(2)(b) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 102(1)(e): amended, on 2 May 2003, by section 9(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Section 102(1)(f): substituted, on 1 December 2009, by section 27(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 102(1)(g): substituted, on 1 December 2009, by section 27(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 102(1)(h): added, on 1 October 2007, by section 56(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 102(1)﻿(b): amended, on 1 October 2007, by section 56(2)﻿(a) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 102(1)﻿(b): amended, on 1 October 2007, by section 56(2)﻿(b) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 102(1)﻿(e): amended, on 2 May 2003, by section 9(1) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 102(1)﻿(f): substituted, on 1 December 2009, by section 27(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 102(1)﻿(g): substituted, on 1 December 2009, by section 27(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 102(1)﻿(h): added, on 1 October 2007, by section 56(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 102(2): amended, on 1 December 2009, by section 27(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 102(3): substituted, on 2 May 2003, by section 9(2) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).

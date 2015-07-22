@@ -8,7 +8,7 @@
 
 - **(1A)** An enforcement officer may arrest a person without warrant if the person does not complete a compulsory impairment test in a manner satisfactory to an enforcement officer, who is trained to give the test, when required to do so by an enforcement officer under section 71A.
 
-- **(2)** A person assisting an enforcement officer may arrest without warrant a person referred to in subsection (1)(b).
+- **(2)** A person assisting an enforcement officer may arrest without warrant a person referred to in subsection (1)﻿(b).
 
 - **(3)** A person other than a constable who exercises any power of arrest conferred by this section must, as soon as practicable, deliver the arrested person into the custody of a constable.
 
@@ -19,4 +19,4 @@
 ## History
 
 - Section 120(1A): inserted, on 1 November 2009, by section 22 of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 120(3): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
+- Section 120(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).

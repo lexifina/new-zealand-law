@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 161(2)(a): substituted, on 10 May 2011, by section 83(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 161(2)﻿(a): substituted, on 10 May 2011, by section 83(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 161(3): amended, on 10 May 2011, by section 83(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 161(4): repealed, on 10 May 2011, by section 83(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

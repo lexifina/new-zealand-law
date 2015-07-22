@@ -1,6 +1,6 @@
 # Section 238: Registrar may confirm or deny match of information
 
-- **(1)** If an application is made under section 236(1)(b) for confirmation of personal information, the Registrar may confirm or deny that the person specified by the applicant is registered in respect of the motor vehicle specified by the applicant.
+- **(1)** If an application is made under section 236(1)﻿(b) for confirmation of personal information, the Registrar may confirm or deny that the person specified by the applicant is registered in respect of the motor vehicle specified by the applicant.
 
 - **(2)** To avoid doubt, the Registrar—
 

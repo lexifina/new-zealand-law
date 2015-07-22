@@ -28,7 +28,7 @@
 
   - **(c)** in determining the appropriate sentence to be imposed on the offender in respect of the offence, the court must take into account the gravity of the offence and the fact that the offender would otherwise have been liable to disqualification from holding or obtaining a driver licence.
 
-- **(3A)** For the purposes of subsection (3)(a), the court may impose a sentence of supervision or intensive supervision as a community-based sentence if—
+- **(3A)** For the purposes of subsection (3)﻿(a), the court may impose a sentence of supervision or intensive supervision as a community-based sentence if—
 
   - **(a)** that sentence is appropriate; and
 
@@ -40,12 +40,12 @@
 
   - **(a)** section 63 or section 65 applies; or
 
-  - **(b)** the offender is prohibited from applying for a limited licence under section 103(2)(a), (b), or (d).
+  - **(b)** the offender is prohibited from applying for a limited licence under section 103(2)﻿(a), (b), or (d).
 
 ## History
 
-- Section 94(1)(c): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 94(3)(b): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 94(1)﻿(c): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 94(3)﻿(b): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 94(3A): inserted, on 16 January 2006, by section 48(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 94(3A): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 94(4): substituted, on 16 January 2006, by section 48(2) of the Land Transport Amendment Act 2005 (2005 No 77).

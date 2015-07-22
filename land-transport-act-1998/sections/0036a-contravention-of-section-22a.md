@@ -12,21 +12,21 @@
 
   - **(c)** without reasonable excuse, operates a motor vehicle on a road in a manner that causes the vehicle to undergo sustained loss of traction in contravention of section 22A(3).
 
-- **(2)** A person who commits an offence against subsection (1)(a) or (c) and by that act or omission causes an injury to another person—
+- **(2)** A person who commits an offence against subsection (1)﻿(a) or (c) and by that act or omission causes an injury to another person—
 
   - **(a)** is liable on conviction to imprisonment for a term not exceeding 5 years or a fine not exceeding $20,000; and
 
   - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
-- **(3)** A person who commits an offence against subsection (1)(a) or (c) and by the act or omission causes the death of another person—
+- **(3)** A person who commits an offence against subsection (1)﻿(a) or (c) and by the act or omission causes the death of another person—
 
   - **(a)** is liable on conviction to imprisonment for a term not exceeding 10 years or a fine not exceeding $20,000; and
 
   - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
-- **(4)** A person who commits an offence against subsection (1)(a) or (c) but does not, by that act or omission, cause injury to, or the death of, another person is liable on conviction to the penalties set out in section 35(2), and section 35(2) and (3) apply as if the offence were an offence against section 35(1)(a) (operating a motor vehicle recklessly on a road).
+- **(4)** A person who commits an offence against subsection (1)﻿(a) or (c) but does not, by that act or omission, cause injury to, or the death of, another person is liable on conviction to the penalties set out in section 35(2), and section 35(2) and (3) apply as if the offence were an offence against section 35(1)﻿(a) (operating a motor vehicle recklessly on a road).
 
-- **(5)** A person who commits an offence against subsection (1)(b) is liable on conviction to a fine not exceeding $3,000.
+- **(5)** A person who commits an offence against subsection (1)﻿(b) is liable on conviction to a fine not exceeding $3,000.
 
 - **(6)** The imposition of a mandatory disqualification under this section is subject to section 81.
 

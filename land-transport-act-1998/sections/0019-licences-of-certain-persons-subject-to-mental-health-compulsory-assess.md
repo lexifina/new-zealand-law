@@ -24,16 +24,16 @@
 
   - **(b)** a responsible clinician certifies in writing that, in the clinician's opinion, that person is fit to hold a driver licence,—
 
-  subsection (1)(b) does not apply to that person while that person is absent on leave from the hospital, and, if that person's driver licence is held by the Director of Area Mental Health Services, the licence must be returned to the holder.
+  subsection (1)﻿(b) does not apply to that person while that person is absent on leave from the hospital, and, if that person's driver licence is held by the Director of Area Mental Health Services, the licence must be returned to the holder.
 
-- **(7)** In any case to which subsection (3)(a) applies, once the holder ceases to be subject to this section, the Agency must, as soon as practicable after the Agency is satisfied the holder is eligible to hold the licence, return the licence to the holder or to the person previously in possession referred to in subsection (2).
+- **(7)** In any case to which subsection (3)﻿(a) applies, once the holder ceases to be subject to this section, the Agency must, as soon as practicable after the Agency is satisfied the holder is eligible to hold the licence, return the licence to the holder or to the person previously in possession referred to in subsection (2).
 
 ## History
 
-- Section 19(1)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 19(1)(a): amended, on 1 December 2004, by section 10 of the Land Transport Amendment Act 2004 (2004 No 96).
-- Section 19(3)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 19(3)(a): amended, on 1 December 2004, by section 10 of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 19(1)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 19(1)﻿(a): amended, on 1 December 2004, by section 10 of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 19(3)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 19(3)﻿(a): amended, on 1 December 2004, by section 10 of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 19(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 19(4): amended, on 1 December 2004, by section 10 of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 19(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

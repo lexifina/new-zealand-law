@@ -8,7 +8,7 @@
 
     - **(i)** it appears to the officer that the test is positive; and
 
-    - **(ii)** within 10 minutes of being advised by an enforcement officer of the matters specified in section 77(3)(a) (which sets out the conditions of the admissibility of the test), the person advises the officer that the person wishes to undergo a blood test; or
+    - **(ii)** within 10 minutes of being advised by an enforcement officer of the matters specified in section 77(3)﻿(a) (which sets out the conditions of the admissibility of the test), the person advises the officer that the person wishes to undergo a blood test; or
 
   - **(c)** an evidential breath testing device is not readily available at the place to which the person has accompanied an enforcement officer under section 69 (whether or not at the time the requirement was made it was likely that the person could undergo an evidential breath test at that place) or to which the person has been taken under arrest (as the case may be), or for any reason an evidential breath test cannot then be carried out at that place; or
 
@@ -20,17 +20,17 @@
 
   - **(e)** the person does not complete a compulsory impairment test in a manner satisfactory to an enforcement officer, who is trained to give the test, when required to do so by an enforcement officer under section 71A.
 
-- **(1AA)** Subsection (1)(b) does not apply in the case of a person (other than a person who is apparently younger than 20 or who holds an alcohol interlock licence or a zero alcohol licence) if the result of the evidential breath test under section 69(4) indicates that the proportion of alcohol in the person's breath exceeds 250 micrograms of alcohol per litre of breath but does not exceed 400 micrograms of alcohol per litre of breath.
+- **(1AA)** Subsection (1)﻿(b) does not apply in the case of a person (other than a person who is apparently younger than 20 or who holds an alcohol interlock licence or a zero alcohol licence) if the result of the evidential breath test under section 69(4) indicates that the proportion of alcohol in the person's breath exceeds 250 micrograms of alcohol per litre of breath but does not exceed 400 micrograms of alcohol per litre of breath.
 
-- **(1A)** Subsection (1)(e) only applies if an enforcement officer has good cause to suspect that the person has consumed a drug or drugs.
+- **(1A)** Subsection (1)﻿(e) only applies if an enforcement officer has good cause to suspect that the person has consumed a drug or drugs.
 
-- **(1B)** Subsection (1)(e) applies regardless of whether the person has failed any breath screening tests under section 68 or evidential breath tests under section 69 and regardless of the outcome of any such tests.
+- **(1B)** Subsection (1)﻿(e) applies regardless of whether the person has failed any breath screening tests under section 68 or evidential breath tests under section 69 and regardless of the outcome of any such tests.
 
 - **(1C)** An enforcement officer may exercise the powers in subsections (1) and (2) in addition to any breath screening tests under section 68 or evidential breath tests under section 69.
 
-- **(1D)** An enforcement officer who advises a person of the matters specified in section 77(3)(a) (which sets out the conditions of the admissibility of an evidential breath test) must also, without delay, advise the person that if the person elects to have a blood test the person may be liable to pay a blood test fee and associated medical costs, whether or not the result of that blood test establishes that the person has committed an offence against this Act.
+- **(1D)** An enforcement officer who advises a person of the matters specified in section 77(3)﻿(a) (which sets out the conditions of the admissibility of an evidential breath test) must also, without delay, advise the person that if the person elects to have a blood test the person may be liable to pay a blood test fee and associated medical costs, whether or not the result of that blood test establishes that the person has committed an offence against this Act.
 
-- **(1E)** An enforcement officer who requires a person to permit the taking of a blood specimen under subsection (1)(c), (d), or (e) must advise the person that the person may be liable to pay a blood test fee and associated medical costs, whether or not the result of the blood test establishes that the person has committed an offence against this Act.
+- **(1E)** An enforcement officer who requires a person to permit the taking of a blood specimen under subsection (1)﻿(c), (d), or (e) must advise the person that the person may be liable to pay a blood test fee and associated medical costs, whether or not the result of the blood test establishes that the person has committed an offence against this Act.
 
 - **(2)** A person who has been required by an enforcement officer under subsection (1) to permit the taking of a blood specimen must, without delay after being requested to do so by a medical practitioner or medical officer, permit that practitioner or medical officer to take a blood specimen from that person.
 
@@ -51,11 +51,11 @@
 ## History
 
 - Section 72(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 72(1)(b): amended, on 29 December 2001, by section 7 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-- Section 72(1)(d)(i): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 72(1)(d)(ii): amended, on 1 November 2009, by section 16(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 72(1)(d)(ii): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 72(1)(e): added, on 1 November 2009, by section 16(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 72(1)﻿(b): amended, on 29 December 2001, by section 7 of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 72(1)﻿(d)﻿(i): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 72(1)﻿(d)﻿(ii): amended, on 1 November 2009, by section 16(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 72(1)﻿(d)﻿(ii): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 72(1)﻿(e): added, on 1 November 2009, by section 16(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 72(1AA): inserted, on 1 December 2014, by section 11(1) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 72(1A): inserted, on 1 November 2009, by section 16(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 72(1B): inserted, on 1 November 2009, by section 16(2) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -65,6 +65,6 @@
 - Section 72(2): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 72(3): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 72(4): amended, on 5 November 2011, by section 33(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 72(4)(a): amended, on 5 November 2011, by section 33(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 72(4)(a): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 72(5)(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 72(4)﻿(a): amended, on 5 November 2011, by section 33(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 72(4)﻿(a): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 72(5)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

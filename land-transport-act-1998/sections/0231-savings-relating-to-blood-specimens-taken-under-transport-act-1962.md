@@ -20,6 +20,6 @@
 
   - **(b)** the approved analyst having such custody may give a certificate of the kind referred to in section 75(6), and no certificate so given is invalid on the ground that it was given by an approved analyst and not by a ministry analyst (within the meaning of the Transport Act 1962).
 
-- **(6)** Where a certificate of the kind referred to in section 58G(1)(d) of the Transport Act 1962 has been issued for any blood specimen to which this section applies, a certificate under section 75 may, from time to time, after the commencement of this section, be issued in respect of that blood specimen by any approved analyst who has available to him or her the information that is necessary to enable that analyst to fully complete that certificate.
+- **(6)** Where a certificate of the kind referred to in section 58G(1)﻿(d) of the Transport Act 1962 has been issued for any blood specimen to which this section applies, a certificate under section 75 may, from time to time, after the commencement of this section, be issued in respect of that blood specimen by any approved analyst who has available to him or her the information that is necessary to enable that analyst to fully complete that certificate.
 
 - **(7)** Section 58G(1) of the Transport Act 1962 applies in respect of any certificate issued under the authority of subsection (6) as if the certificate had been signed, before the commencement of this Act, by a ministry analyst (within the meaning of the Transport Act 1962).

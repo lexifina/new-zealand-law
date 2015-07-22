@@ -6,7 +6,7 @@
 
     - **(i)** elects or is required to undergo the blood test under section 70A(1) or 72(1); and
 
-    - **(ii)** before undergoing the blood test is advised in accordance with section 69(4A)(d), 72(1D), or 72(1E):
+    - **(ii)** before undergoing the blood test is advised in accordance with section 69(4A)﻿(d), 72(1D), or 72(1E):
 
   - **(b)** any person who undergoes a blood test under section 73.
 
@@ -14,7 +14,7 @@
 
 - **(1B)** The blood test fee and any associated medical expenses payable by a person under subsection (1),—
 
-  - **(a)** in the case of a person who is convicted of an offence against any of sections 56(2), 57(2), 57AA, 57A, 58, 61(1)(b), 61(2), and 62, are deemed to be a fine imposed on the conviction of the person for that offence; and
+  - **(a)** in the case of a person who is convicted of an offence against any of sections 56(2), 57(2), 57AA, 57A, 58, 61(1)﻿(b), 61(2), and 62, are deemed to be a fine imposed on the conviction of the person for that offence; and
 
   - **(b)** in all other cases, are recoverable from the person as a debt due to the Crown.
 
@@ -24,7 +24,7 @@
 
   - **(b)** the blood test—
 
-    - **(i)** was taken under section 72(1)(a) and the enforcement officer is satisfied, on the evidence of a medical practitioner, that the person's failure or refusal to undergo an evidential breath test was because of—
+    - **(i)** was taken under section 72(1)﻿(a) and the enforcement officer is satisfied, on the evidence of a medical practitioner, that the person's failure or refusal to undergo an evidential breath test was because of—
 
       - **(A)** a pre-existing medical condition or pre-existing disability that precluded undergoing the test; or
 

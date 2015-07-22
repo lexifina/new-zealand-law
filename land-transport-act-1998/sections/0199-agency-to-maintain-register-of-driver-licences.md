@@ -44,9 +44,9 @@
 
 - **(3)** The national register must also show information identifying whether a person is disqualified from holding or obtaining a driver licence.
 
-- **(4)** A person (being the licence holder or another person who obtains the consent of the licence holder) who applies to the Agency and pays the prescribed fee (if any), is entitled to information about the driver licence that is referred to in subsection (2)(b) or (p).
+- **(4)** A person (being the licence holder or another person who obtains the consent of the licence holder) who applies to the Agency and pays the prescribed fee (if any), is entitled to information about the driver licence that is referred to in subsection (2)﻿(b) or (p).
 
-- **(5)** A medical practitioner is entitled (without payment of a fee) to information about any driver licence holder referred to in subsection (2)(q).
+- **(5)** A medical practitioner is entitled (without payment of a fee) to information about any driver licence holder referred to in subsection (2)﻿(q).
 
 - **(6)** A person who applies to the Agency and pays the prescribed fee (if any) is entitled to the following information stored in the national register in respect of a person named in the application:
 
@@ -68,21 +68,21 @@
 
 - Section 199 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 199(2)(a): amended, on 10 May 2011, by section 90(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 199(2)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 199(2)(c): substituted, on 16 January 2006, by section 82(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 199(2)(ia): inserted, on 10 May 2011, by section 90(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 199(2)(k): amended, on 1 November 2013, by section 17(1) of the Land Transport Amendment Act 2011 (2011 No 31).
-- Section 199(2)(l): amended, on 1 October 2007, by section 82(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 199(2)(m): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Section 199(2)(na): inserted, on 1 November 2013, by section 17(2) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 199(2)﻿(a): amended, on 10 May 2011, by section 90(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 199(2)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199(2)﻿(c): substituted, on 16 January 2006, by section 82(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 199(2)﻿(ia): inserted, on 10 May 2011, by section 90(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 199(2)﻿(k): amended, on 1 November 2013, by section 17(1) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 199(2)﻿(l): amended, on 1 October 2007, by section 82(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 199(2)﻿(m): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 199(2)﻿(na): inserted, on 1 November 2013, by section 17(2) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 199(3): amended, on 1 December 2009, by section 35 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 199(4): substituted, on 10 May 2011, by section 90(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 199(5): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 199(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 199(6)(b): amended, on 1 November 2013, by section 17(3) of the Land Transport Amendment Act 2011 (2011 No 31).
-- Section 199(6)(b): amended, on 16 January 2006, by section 82(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 199(6)﻿(b): amended, on 1 November 2013, by section 17(3) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 199(6)﻿(b): amended, on 16 January 2006, by section 82(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 199(7): amended, on 16 January 2006, by section 82(4) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 199(7)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199(7)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199(8): amended, on 16 January 2006, by section 82(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 199(12): added, on 10 May 2011, by section 90(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

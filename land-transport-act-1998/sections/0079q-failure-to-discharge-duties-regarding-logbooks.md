@@ -20,5 +20,5 @@ Every person who fails or refuses to comply with any requirement of or demand ma
 
 - Section 79Q: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 79Q(a): amended, on 7 August 2011, by section 44(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 79Q(a)(i): amended, on 7 August 2011, by section 44(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 79Q(a)(ii): amended, on 7 August 2011, by section 44(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79Q(a)﻿(i): amended, on 7 August 2011, by section 44(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79Q(a)﻿(ii): amended, on 7 August 2011, by section 44(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

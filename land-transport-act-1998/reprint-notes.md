@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Land Transport (Speed Limits Validation and Other Matters) Act 2015 (2015 No 64): sections 11, 12
+
 Land Transport Amendment Act 2015
 
 Land Transport Amendment Act (No 2) 2014
@@ -47,7 +49,7 @@ Land Transport (Road Safety and Other Matters) Amendment Act 2011
 
 Research, Science, and Technology Act 2010 (2010 No 131): section 18
 
-Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)(b)
+Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)﻿(b)
 
 Land Transport (Enforcement Powers) Amendment Act 2009
 
@@ -55,7 +57,7 @@ Land Transport Amendment Act 2009
 
 Public Transport Management Act 2008 (2008 No 87): section 63(2)
 
-Policing Act 2008 (2008 No 72): sections 116(a)(ii), (vii), (b), (d), 124, 130(1)
+Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), (vii), (b), (d), 124, 130(1)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 

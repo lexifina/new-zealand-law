@@ -45,6 +45,6 @@
 ## History
 
 - Section 79R: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 79R(4)(a): amended, on 7 August 2011, by section 45(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 79R(4)(a)(i): amended, on 7 August 2011, by section 45(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 79R(4)(a)(ii): amended, on 7 August 2011, by section 45(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79R(4)﻿(a): amended, on 7 August 2011, by section 45(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79R(4)﻿(a)﻿(i): amended, on 7 August 2011, by section 45(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79R(4)﻿(a)﻿(ii): amended, on 7 August 2011, by section 45(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

@@ -10,7 +10,7 @@
 
   - **(b)** the tests and examinations must be carried out under the supervision of the Agency.
 
-- **(4)** The driver licence of a person who fails to pass the approved tests and examinations is suspended until the person passes the tests and examinations, and, if a person fails without reasonable excuse to attend on the date and at the time and place specified in a notice given under subsection (3)(a), the person's licence is to be treated as having been suspended until the person presents himself or herself for the purpose of undergoing the approved tests and examinations.
+- **(4)** The driver licence of a person who fails to pass the approved tests and examinations is suspended until the person passes the tests and examinations, and, if a person fails without reasonable excuse to attend on the date and at the time and place specified in a notice given under subsection (3)﻿(a), the person's licence is to be treated as having been suspended until the person presents himself or herself for the purpose of undergoing the approved tests and examinations.
 
 - **(5)** A person whose driver licence has been suspended under this section is disqualified from holding or obtaining a driver licence until such time as he or she passes the approved tests and examinations.
 
@@ -22,8 +22,8 @@
 
 - Section 93(1): amended, on 10 May 2011, by section 56(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 93(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 93(3)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 93(3)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 93(3)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 93(3)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 93(4): amended, on 10 May 2011, by section 56(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 93(5): amended, on 10 May 2011, by section 56(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 93(6): amended, on 10 May 2011, by section 56(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

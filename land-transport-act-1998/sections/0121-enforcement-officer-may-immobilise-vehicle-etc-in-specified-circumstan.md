@@ -26,13 +26,13 @@
 
   - **(d)** take such steps as may be necessary to render the vehicle immobile or to remove it to a place where it does not constitute a traffic hazard.
 
-- **(3)** The period for which an enforcement officer forbids a person to drive under subsection (2)(a) must, where the person has undergone an evidential breath test and it appears to the enforcement officer that the test is positive, be a period of 12 hours, unless the enforcement officer is satisfied that there is good reason for imposing a shorter prohibition.
+- **(3)** The period for which an enforcement officer forbids a person to drive under subsection (2)﻿(a) must, where the person has undergone an evidential breath test and it appears to the enforcement officer that the test is positive, be a period of 12 hours, unless the enforcement officer is satisfied that there is good reason for imposing a shorter prohibition.
 
 - **(4)** An enforcement officer may arrest without warrant a person who fails to comply with a direction given under this section or does or attempts to do any act that is for the time being forbidden under this section.
 
 ## History
 
 - Section 121 heading: amended, on 10 May 2011, by section 70 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 121(1)(a)(i): substituted, on 1 November 2009, by section 23 of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 121(1)(a)(ii): amended, on 1 October 2007, by section 68 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 121(1)﻿(a)﻿(i): substituted, on 1 November 2009, by section 23 of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 121(1)﻿(a)﻿(ii): amended, on 1 October 2007, by section 68 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 121(3): amended, on 1 December 2014, by section 14 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).

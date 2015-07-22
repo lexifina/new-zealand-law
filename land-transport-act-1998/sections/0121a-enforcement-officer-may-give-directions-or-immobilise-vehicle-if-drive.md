@@ -14,7 +14,7 @@
 
 - **(3)** An enforcement officer may arrest without warrant a person who fails to comply with a power exercised under subsection (2).
 
-- **(4)** The power to take possession under subsection (2)(c) or to immobilise or move under subsection (2)(d) continues until—
+- **(4)** The power to take possession under subsection (2)﻿(c) or to immobilise or move under subsection (2)﻿(d) continues until—
 
   - **(a)** the driver is able to drive the vehicle without breaching the conditions of that driver's licence; or
 

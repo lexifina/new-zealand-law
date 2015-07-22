@@ -2,7 +2,7 @@
 
 If any notice or copy of a notice is given to any person under section 30W,—
 
-- **(a)** it is the responsibility of the person to ensure that all information that the person wishes to have considered by the Agency in relation to the proposed adverse decision is received by the Agency within the period specified in the notice under section 30W(1)(c), or within any further period that the Agency may allow in any case:
+- **(a)** it is the responsibility of the person to ensure that all information that the person wishes to have considered by the Agency in relation to the proposed adverse decision is received by the Agency within the period specified in the notice under section 30W(1)﻿(c), or within any further period that the Agency may allow in any case:
 
 - **(b)** the Agency may, but is not obliged to, consider any information supplied by the person after the expiry of the period referred to in paragraph (a), other than information requested by the Agency and supplied by the person within such reasonable time as the Agency may specify:
 

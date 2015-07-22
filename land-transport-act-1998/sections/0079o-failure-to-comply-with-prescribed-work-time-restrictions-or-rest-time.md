@@ -34,13 +34,13 @@ Every person commits an offence who fails to comply with any work time restricti
 
 - Section 79O: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 79O(a): amended, on 1 October 2007, by section 7 of the Land Transport Amendment Act 2007 (2007 No 66).
-- Section 79O(a)(i): amended, on 7 August 2011, by section 41(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 79O(a)(i)(A): amended, on 7 August 2011, by section 41(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 79O(a)(i)(B): amended, on 7 August 2011, by section 41(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 79O(a)(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 79O(a)﻿(i): amended, on 7 August 2011, by section 41(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79O(a)﻿(i)﻿(A): amended, on 7 August 2011, by section 41(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79O(a)﻿(i)﻿(B): amended, on 7 August 2011, by section 41(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79O(a)﻿(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 79O(b): amended, on 7 August 2011, by section 41(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 79O(b)(i): amended, on 7 August 2011, by section 41(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 79O(b)(ii): amended, on 7 August 2011, by section 41(6) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79O(b)﻿(i): amended, on 7 August 2011, by section 41(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79O(b)﻿(ii): amended, on 7 August 2011, by section 41(6) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79O(c): amended, on 7 August 2011, by section 41(7) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 79O(c)(i): amended, on 7 August 2011, by section 41(8) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 79O(c)(ii): amended, on 7 August 2011, by section 41(9) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79O(c)﻿(i): amended, on 7 August 2011, by section 41(8) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79O(c)﻿(ii): amended, on 7 August 2011, by section 41(9) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

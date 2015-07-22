@@ -45,16 +45,16 @@
 ## History
 
 - Section 115(1): substituted, on 16 January 2006, by section 65 of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 115(1)(a): amended, on 7 August 2011, by section 68(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 115(1)(b): amended, on 7 August 2011, by section 68(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 115(1)﻿(a): amended, on 7 August 2011, by section 68(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 115(1)﻿(b): amended, on 7 August 2011, by section 68(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 115(2): substituted, on 16 January 2006, by section 65 of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 115(2)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 115(2)(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(2)﻿(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(2)﻿(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 115(2A): inserted, on 16 January 2006, by section 65 of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 115(3)(a): amended, on 7 August 2011, by section 68(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 115(3)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 115(3)(b)(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 115(3)(b)(iii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(3)﻿(a): amended, on 7 August 2011, by section 68(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 115(3)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(3)﻿(b)﻿(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(3)﻿(b)﻿(iii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 115(3A): inserted, on 1 December 2009, by section 31 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 115(3B): inserted, on 1 December 2009, by section 31 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 115(6): amended, on 7 August 2011, by section 68(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

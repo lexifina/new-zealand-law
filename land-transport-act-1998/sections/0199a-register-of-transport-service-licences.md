@@ -52,9 +52,9 @@
 
   - **(b)** is, without the consent of the holder of the transport service licence named in the application, entitled only to the information stored in the register in respect of the licence holder that is—
 
-    - **(i)** specified in subsection (2)(a) and (g) to (l); and
+    - **(i)** specified in subsection (2)﻿(a) and (g) to (l); and
 
-    - **(ii)** in the case of an approved taxi organisation, specified in subsection (3)(a) to (c) and (e) to (g).
+    - **(ii)** in the case of an approved taxi organisation, specified in subsection (3)﻿(a) to (c) and (e) to (g).
 
 - **(5)** An application under subsection (4)—
 
@@ -69,4 +69,4 @@
 - Section 199A: inserted, on 1 October 2007, by section 83 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 199A(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199A(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 199A(5)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199A(5)﻿(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

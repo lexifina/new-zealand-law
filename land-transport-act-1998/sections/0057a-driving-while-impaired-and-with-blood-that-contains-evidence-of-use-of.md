@@ -18,7 +18,7 @@
 
   - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
 
-- **(4)** Subsection (3)(b) does not apply if an order is made under section 65.
+- **(4)** Subsection (3)﻿(b) does not apply if an order is made under section 65.
 
 - **(5)** For the purposes of this section, a conviction for an offence against a provision of the Transport Act 1962 that corresponds to an offence specified in subsection (3) is to be treated as a conviction for an offence specified in that subsection.
 
@@ -28,5 +28,5 @@
 
 - Section 57A: inserted, on 1 November 2009, by section 7 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 57A heading: amended, on 1 November 2009, by section 13(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 57A(1)(b): substituted, on 1 November 2009, by section 13(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 57A(1)﻿(b): substituted, on 1 November 2009, by section 13(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 57A(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

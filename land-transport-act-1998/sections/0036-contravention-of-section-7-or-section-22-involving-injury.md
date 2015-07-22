@@ -21,5 +21,5 @@
 - Section 36 heading: amended, on 10 May 2011, by section 19(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 36(1): substituted, on 22 June 2005, by section 23 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 36(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 36(1)(a): amended, on 10 May 2011, by section 19(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 36(1)(b): amended, on 10 May 2011, by section 19(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 36(1)﻿(a): amended, on 10 May 2011, by section 19(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 36(1)﻿(b): amended, on 10 May 2011, by section 19(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

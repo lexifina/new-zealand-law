@@ -184,8 +184,8 @@
 
 *Offences relating to driver licensing*
 
-- [Section 31: Contravention of sections 5(1)(a), 5(1)(b), 5(4), 30(2), 30(3), or 30(4A)](sections/0031-contravention-of-sections-5-1-a-5-1-b-5-4-30-2-30-3-or-30-4a.md)
-- [Section 32: Contravention of section 5(1)(c)](sections/0032-contravention-of-section-5-1-c.md)
+- [Section 31: Contravention of sections 5(1)﻿(a), 5(1)﻿(b), 5(4), 30(2), 30(3), or 30(4A)](sections/0031-contravention-of-sections-5-1-a-5-1-b-5-4-30-2-30-3-or-30-4a.md)
+- [Section 32: Contravention of section 5(1)﻿(c)](sections/0032-contravention-of-section-5-1-c.md)
 - [Section 33: Contravention of section 5(2) or (3)](sections/0033-contravention-of-section-5-2-or-3.md)
 - [Section 33A: Offence to operate as driving instructor without authorisation](sections/0033a-offence-to-operate-as-driving-instructor-without-authorisation.md)
 
@@ -607,11 +607,11 @@
 
 > Part 14 heading: substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: repealed, on 1 December 2004, by section 11(1)(f) of the Land Transport Amendment Act 2004 (2004 No 96).
+> Heading: repealed, on 1 December 2004, by section 11(1)﻿(f) of the Land Transport Amendment Act 2004 (2004 No 96).
 
-> Heading: repealed, on 1 December 2004, by section 11(1)(h) of the Land Transport Amendment Act 2004 (2004 No 96).
+> Heading: repealed, on 1 December 2004, by section 11(1)﻿(h) of the Land Transport Amendment Act 2004 (2004 No 96).
 
-> Heading: repealed, on 1 December 2004, by section 11(1)(i) of the Land Transport Amendment Act 2004 (2004 No 96).
+> Heading: repealed, on 1 December 2004, by section 11(1)﻿(i) of the Land Transport Amendment Act 2004 (2004 No 96).
 
 - [Section 184: Land Transport Safety Authority of New Zealand continued](sections/0184-land-transport-safety-authority-of-new-zealand-continued.md) *(repealed)*
 - [Section 185: Authority to be Crown entity](sections/0185-authority-to-be-crown-entity.md) *(repealed)*

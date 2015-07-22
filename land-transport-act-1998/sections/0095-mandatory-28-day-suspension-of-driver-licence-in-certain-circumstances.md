@@ -26,9 +26,9 @@
 
 - **(1A)** If an enforcement officer believes on reasonable grounds that a person has undergone an evidential breath test and has been found to have a breath alcohol concentration exceeding 650 micrograms of alcohol per litre of breath,—
 
-  - **(a)** the enforcement officer must give the person a notice under subsection (1)(a) even though the person has the right under section 70A to elect to have a blood test; and
+  - **(a)** the enforcement officer must give the person a notice under subsection (1)﻿(a) even though the person has the right under section 70A to elect to have a blood test; and
 
-  - **(b)** a further notice is not required and must not be given under subsection (1)(a) if the person undergoes a blood test and is found to have a blood alcohol concentration exceeding 130 milligrams of alcohol per 100 millilitres of blood.
+  - **(b)** a further notice is not required and must not be given under subsection (1)﻿(a) if the person undergoes a blood test and is found to have a blood alcohol concentration exceeding 130 milligrams of alcohol per 100 millilitres of blood.
 
 - **(2)** A notice under this section must—
 
@@ -46,7 +46,7 @@
 
 - **(5)** Nothing in this section affects or limits any power of a court to impose a penalty.
 
-- **(6)** Subsection (1)(c) does not apply if the vehicle—
+- **(6)** Subsection (1)﻿(c) does not apply if the vehicle—
 
   - **(a)** was an ambulance fitted with a siren or bell, and at the time was being used on urgent ambulance service; or
 
@@ -70,14 +70,14 @@
 
 ## History
 
-- Section 95(1)(a): substituted, on 16 January 2006, by section 49(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 95(1)(a)(i): amended, on 10 May 2011, by section 57(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 95(1)(a)(ii)(B): amended, on 10 May 2011, by section 57(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 95(1)(c): substituted, on 16 January 2006, by section 49(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(1)﻿(a): substituted, on 16 January 2006, by section 49(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(1)﻿(a)﻿(i): amended, on 10 May 2011, by section 57(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 95(1)﻿(a)﻿(ii)﻿(B): amended, on 10 May 2011, by section 57(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 95(1)﻿(c): substituted, on 16 January 2006, by section 49(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(1A): inserted, on 29 December 2001, by section 10(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 95(1A): amended, on 16 January 2006, by section 49(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 95(1A)(b): amended, on 16 January 2006, by section 49(4) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 95(6)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 95(1A)﻿(b): amended, on 16 January 2006, by section 49(4) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(6)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 95(8): added, on 29 December 2001, by section 10(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
-- Section 95(8)(a): amended, on 16 January 2006, by section 49(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(8)﻿(a): amended, on 16 January 2006, by section 49(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(9): added, on 10 May 2011, by section 57(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

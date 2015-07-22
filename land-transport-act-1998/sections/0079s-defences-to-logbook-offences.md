@@ -2,7 +2,7 @@
 
 - **(1)** It is a defence to a charge under section 79R(1) or section 79R(2) or section 79R(3) if the defendant proves that the proceedings relate to a motor vehicle or service or individual that has been exempted from the requirement to maintain a logbook under this Act, the rules, or regulations.
 
-- **(2)** In the case of a defendant who was not the driver of the vehicle to which the charge relates, it is a defence to a charge under section 79R(1) or section 79R(3)(b) or section 79R(3)(c) if the defendant proves that—
+- **(2)** In the case of a defendant who was not the driver of the vehicle to which the charge relates, it is a defence to a charge under section 79R(1) or section 79R(3)﻿(b) or section 79R(3)﻿(c) if the defendant proves that—
 
   - **(a)** reasonable steps were taken by the defendant to prevent the false statement or material omission in the logbook; and
 

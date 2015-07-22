@@ -10,7 +10,7 @@
 
     - **(ii)** an application for a licence for the motor vehicle.
 
-- **(1A)** An application for registration of a motor vehicle must also be accompanied by the amount of the motor vehicle (synthetic greenhouse gas) levy for the motor vehicle if required under section 227(1)(a) of the Climate Change Response Act 2002.
+- **(1A)** An application for registration of a motor vehicle must also be accompanied by the amount of the motor vehicle (synthetic greenhouse gas) levy for the motor vehicle if required under section 227(1)﻿(a) of the Climate Change Response Act 2002.
 
 - **(2)** The only persons who may be registered in respect of motor vehicles are—
 

@@ -10,7 +10,7 @@
 
 ## History
 
-- Section 49(1)(a): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 49(1)(a): amended, on 1 October 2007, by section 29(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 49(1)(b): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 49(1)(b): amended, on 1 October 2007, by section 29(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 49(1)﻿(a): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 49(1)﻿(a): amended, on 1 October 2007, by section 29(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 49(1)﻿(b): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 49(1)﻿(b): amended, on 1 October 2007, by section 29(2) of the Land Transport Amendment Act 2005 (2005 No 77).

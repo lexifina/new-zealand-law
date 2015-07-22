@@ -26,7 +26,7 @@
 
     - **(ii)** to the Police at the request of the Commissioner of Police.
 
-- **(5)** In considering under subsection (4)(a) whether to approve a supply of information, the Registrar must—
+- **(5)** In considering under subsection (4)﻿(a) whether to approve a supply of information, the Registrar must—
 
   - **(a)** consult any agency that provided advice in support of the granting of confidential status in respect of the vehicle or vehicles to which the information relates; and
 

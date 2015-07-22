@@ -22,8 +22,8 @@
 
 ## History
 
-- Section 59(1)(b): amended, on 1 November 2009, by section 9(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 59(1)(c): amended, on 1 November 2009, by section 9(2) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 59(1)(c)(i): amended, on 1 November 2009, by section 9(3) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 59(1)(c)(ii): amended, on 1 November 2009, by section 9(4) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 59(1)(d): amended, on 1 November 2009, by section 9(5) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 59(1)﻿(b): amended, on 1 November 2009, by section 9(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 59(1)﻿(c): amended, on 1 November 2009, by section 9(2) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 59(1)﻿(c)﻿(i): amended, on 1 November 2009, by section 9(3) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 59(1)﻿(c)﻿(ii): amended, on 1 November 2009, by section 9(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 59(1)﻿(d): amended, on 1 November 2009, by section 9(5) of the Land Transport Amendment Act 2009 (2009 No 17).

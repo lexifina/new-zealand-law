@@ -24,9 +24,9 @@
 
 - **(2)** Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 
-  - **(a)** fails to comply with any direction given under subsection (1)(b); or
+  - **(a)** fails to comply with any direction given under subsection (1)﻿(b); or
 
-  - **(b)** gives, in response to a direction given under subsection (1)(b), any information that the person knows to be false.
+  - **(b)** gives, in response to a direction given under subsection (1)﻿(b), any information that the person knows to be false.
 
 - **(3)** Every person to whom any direction is given under the authority of subsection (1) must comply with the direction, and no person may do any act that is for the time being forbidden by any direction given under the authority of subsection (1).
 
@@ -34,13 +34,13 @@
 
 - **(5)** Every person commits an offence and is liable on conviction for a fine not exceeding $1,000 if the person—
 
-  - **(a)** has possession of a vehicle as a result of its being moved under subsection (1)(d); and
+  - **(a)** has possession of a vehicle as a result of its being moved under subsection (1)﻿(d); and
 
   - **(b)** fails to deliver possession of the vehicle, as soon as practicable, to a person who produces satisfactory evidence, at any reasonable time, to the effect that the person was lawfully entitled to possession of the vehicle immediately before it was moved.
 
 ## History
 
 - Section 128E: inserted, on 10 May 2011, by section 71 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 128E(1)(b): replaced, on 1 August 2012, by section 12 of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 128E(1)﻿(b): replaced, on 1 August 2012, by section 12 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 128E(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 128E(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

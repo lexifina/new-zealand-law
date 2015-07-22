@@ -64,14 +64,14 @@
 
 - **(8A)** The holder of a limited licence that is revoked under subsection (7A) must immediately, and whether demand is made on the holder or not, surrender his or her photographic driver licence to an employee or agent of the Ministry of Justice or at an office of that Ministry or at the court.
 
-- **(9)** Despite section 104(3)(b), the court may not make an order under this section unless the applicant satisfies the court that no more than 20 of the demerit points were accumulated while driving in a passenger service.
+- **(9)** Despite section 104(3)﻿(b), the court may not make an order under this section unless the applicant satisfies the court that no more than 20 of the demerit points were accumulated while driving in a passenger service.
 
 ## History
 
-- Section 105(2)(ab): inserted, on 10 May 2011, by section 66(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 105(2)﻿(ab): inserted, on 10 May 2011, by section 66(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 105(6): substituted, on 23 July 2011, by section 11(1) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(6A): inserted, on 10 May 2011, by section 66(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 105(7)(a): amended, on 23 July 2011, by section 11(2) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 105(7)﻿(a): amended, on 23 July 2011, by section 11(2) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(7A): inserted, on 1 November 2013, by section 11(3) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(8): amended, on 1 November 2013, by section 11(4) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(8): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

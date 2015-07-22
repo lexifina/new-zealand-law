@@ -93,12 +93,12 @@
 ## History
 
 - Section 96A: inserted, on 1 October 2007, by section 51 of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 96A(2)(a)(i): amended, on 1 December 2009, by section 23(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 96A(2)(a)(ii): amended, on 1 December 2009, by section 23(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 96A(2)(c): substituted, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 96A(2)﻿(a)﻿(i): amended, on 1 December 2009, by section 23(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96A(2)﻿(a)﻿(ii): amended, on 1 December 2009, by section 23(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 96A(2)﻿(c): substituted, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 96A(2A): inserted, on 1 December 2009, by section 23(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(4): substituted, on 1 December 2009, by section 23(4) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(4A): inserted, as section 96A(5), on 1 December 2009, by section 23(4) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(4A) subsection number: substituted, on 10 May 2011, by section 60 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 96A(6)(a): amended, on 1 August 2008, pursuant to clause 40(2) of Schedule 2 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 96A(6)(b): substituted, on 23 July 2011, by section 9 of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 96A(6)﻿(a): amended, on 1 August 2008, pursuant to clause 40(2) of Schedule 2 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 96A(6)﻿(b): substituted, on 23 July 2011, by section 9 of the Land Transport Amendment Act 2011 (2011 No 31).

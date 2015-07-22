@@ -8,7 +8,7 @@
 
   - **(c)** direct the driver or person in charge of the vehicle to drive the vehicle to a site and on to a weighing device specified by the enforcement officer for the purpose of enforcing the provisions of this Act or the Road User Charges Act 2012 or any other enactment, even though the driver may not otherwise be permitted to drive the vehicle to that site.
 
-- **(2)** The power conferred by subsection (1)(c) is also exercisable in respect of a vehicle an enforcement officer believes to be a heavy motor vehicle or transport service vehicle (other than a light rental service vehicle).
+- **(2)** The power conferred by subsection (1)﻿(c) is also exercisable in respect of a vehicle an enforcement officer believes to be a heavy motor vehicle or transport service vehicle (other than a light rental service vehicle).
 
 - **(3)** Except where the driver has failed to stop when directed under subsection (4), nothing in subsection (1) authorises an enforcement officer to direct the driver or person in charge, in order to drive the vehicle to a site or weighing device, to travel a distance that would increase the total length of the journey by—
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 125(1)(c): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
+- Section 125(1)﻿(c): amended, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).

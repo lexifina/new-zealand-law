@@ -20,7 +20,7 @@
 
   - **(a)** an enforcement officer for the purposes of—
 
-    - **(i)** any of Parts 4A, 4B, 6A, and 6B, including any rules or regulations made in relation to transport services, or sections 22B, 22C, 36B, 113(2)(f), 113A, 115, 118(6), 124, 128A, 128B, 135(1A), 138, and 139:
+    - **(i)** any of Parts 4A, 4B, 6A, and 6B, including any rules or regulations made in relation to transport services, or sections 22B, 22C, 36B, 113(2)﻿(f), 113A, 115, 118(6), 124, 128A, 128B, 135(1A), 138, and 139:
 
     - **(ii)** Part 5 of the Land Transport Management Act 2003:
 
@@ -38,15 +38,15 @@
 
 ## History
 
-- Section 208(1): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
-- Section 208(1)(a): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 208(1)(a)(iii): replaced, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 208(1)(a)(iv): inserted, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
-- Section 208(2): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
+- Section 208(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
+- Section 208(1)﻿(a): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 208(1)﻿(a)﻿(iii): replaced, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 208(1)﻿(a)﻿(iv): inserted, on 1 August 2012, by section 94 of the Road User Charges Act 2012 (2012 No 1).
+- Section 208(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(vii) of the Policing Act 2008 (2008 No 72).
 - Section 208(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 208(3)(a): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 208(3)(a)(ii): replaced, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 208(3)(a)(iii): inserted, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 208(3)﻿(a): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 208(3)﻿(a)﻿(ii): replaced, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 208(3)﻿(a)﻿(iii): inserted, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 208(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 208(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 208(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

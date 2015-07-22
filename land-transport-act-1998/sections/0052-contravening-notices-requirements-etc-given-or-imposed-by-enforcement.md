@@ -4,7 +4,7 @@
 
   - **(aa)** is the driver of a vehicle that is stopped and fails to remain stopped in accordance with section 114(2A); or
 
-  - **(a)** removes, obscures, or renders indistinguishable a notice affixed to a vehicle under section 115, unless new evidence of vehicle inspection has been obtained for the vehicle or (if the notice was given under section 96(1B)) the direction requiring the vehicle not to be driven on a road has been cancelled under section 102(3)(b) or section 110(3)(a)(ii) or, if section 115(2A) applies, the enforcement officer has been notified in writing that the vehicle complies with the regulations and the rules; or
+  - **(a)** removes, obscures, or renders indistinguishable a notice affixed to a vehicle under section 115, unless new evidence of vehicle inspection has been obtained for the vehicle or (if the notice was given under section 96(1B)) the direction requiring the vehicle not to be driven on a road has been cancelled under section 102(3)﻿(b) or section 110(3)﻿(a)﻿(ii) or, if section 115(2A) applies, the enforcement officer has been notified in writing that the vehicle complies with the regulations and the rules; or
 
   - **(b)** drives a vehicle to which a notice under section 115 applies (other than when driving in compliance with a condition imposed under subsection (4) or subsection (5) of that section or under section 96(1D)) before new evidence of vehicle inspection has been obtained for, and is displayed on, the vehicle; or
 
@@ -32,10 +32,10 @@
 
 ## History
 
-- Section 52(1)(aa): inserted, on 22 June 2005, by section 30(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 52(1)(a): amended, on 16 January 2006, by section 30(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 52(1)(a): amended, on 2 May 2003, by section 7(a) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-- Section 52(1)(b): amended, on 2 May 2003, by section 7(b) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 52(1)﻿(aa): inserted, on 22 June 2005, by section 30(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 52(1)﻿(a): amended, on 16 January 2006, by section 30(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 52(1)﻿(a): amended, on 2 May 2003, by section 7(a) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 52(1)﻿(b): amended, on 2 May 2003, by section 7(b) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 52(3): added, on 1 December 2009, by section 12 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 52(4): added, on 1 December 2009, by section 12 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 52(5): added, on 1 December 2009, by section 12 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

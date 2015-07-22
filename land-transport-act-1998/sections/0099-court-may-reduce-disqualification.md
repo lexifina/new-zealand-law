@@ -6,11 +6,11 @@
 
   - **(b)** has not been convicted in the previous 2 years of offences against any of the following sections of this Act:
 
-    - **(i)** section 35(1)(a) or (b):
+    - **(i)** section 35(1)﻿(a) or (b):
 
     - **(ii)** section 36(1):
 
-    - **(iii)** section 36A(1)(a) or (c):
+    - **(iii)** section 36A(1)﻿(a) or (c):
 
     - **(iv)** section 36A(2) or (3):
 
@@ -30,9 +30,9 @@
 
   - **(c)** has not been convicted in the previous 2 years or concurrently of an offence against section 171 of the Crimes Act 1961 (manslaughter) in which the manslaughter was the result of driving a motor vehicle; and
 
-  - **(d)** has not been convicted of offences against section 32(1)(a) or (b) or (c) in the last 6 months.
+  - **(d)** has not been convicted of offences against section 32(1)﻿(a) or (b) or (c) in the last 6 months.
 
-- **(1A)** For the purposes of subsection (1)(b), (c), and (d), the date on which a person has been convicted is the date on which a conviction has been entered against that person.
+- **(1A)** For the purposes of subsection (1)﻿(b), (c), and (d), the date on which a person has been convicted is the date on which a conviction has been entered against that person.
 
 - **(2)** On an application under subsection (1), the court may, having regard to the character of the applicant and the applicant's conduct since the order was made, the nature of the offence, and any other circumstances of the case, either—
 
@@ -66,13 +66,13 @@
 
 - Section 99 heading: amended, on 16 January 2006, by section 53(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(1): substituted, on 16 January 2006, by section 53(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 99(1)(b)(iv): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 99(1)(b)(via): inserted, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 99(1)(b)(x): amended, on 1 November 2009, by section 39(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 99(1)﻿(b)﻿(iv): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 99(1)﻿(b)﻿(via): inserted, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 99(1)﻿(b)﻿(x): amended, on 1 November 2009, by section 39(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 99(1A): inserted, on 16 January 2006, by section 53(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 99(2)(a): amended, on 16 January 2006, by section 53(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 99(3)(a): substituted, on 16 January 2006, by section 53(4) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 99(3)(b): amended, on 16 January 2006, by section 53(5) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 99(3)(c): amended, on 16 January 2006, by section 53(6) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 99(3)(d): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 99(2)﻿(a): amended, on 16 January 2006, by section 53(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(3)﻿(a): substituted, on 16 January 2006, by section 53(4) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(3)﻿(b): amended, on 16 January 2006, by section 53(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(3)﻿(c): amended, on 16 January 2006, by section 53(6) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(3)﻿(d): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 99(5): amended, on 16 January 2006, by section 53(7) of the Land Transport Amendment Act 2005 (2005 No 77).

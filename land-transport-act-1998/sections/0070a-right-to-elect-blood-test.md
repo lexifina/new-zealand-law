@@ -1,6 +1,6 @@
 # Section 70A: Right to elect blood test
 
-- **(1)** A person has the right, within 10 minutes of being advised by an enforcement officer of the matters specified in section 77(3)(a) (which sets out the conditions of the admissibility of the test), to elect to have a blood test to assess the proportion of alcohol in his or her blood, if the result of that person's evidential breath test appears to be positive, and—
+- **(1)** A person has the right, within 10 minutes of being advised by an enforcement officer of the matters specified in section 77(3)﻿(a) (which sets out the conditions of the admissibility of the test), to elect to have a blood test to assess the proportion of alcohol in his or her blood, if the result of that person's evidential breath test appears to be positive, and—
 
   - **(a)** the result of the person's evidential breath test indicates that the proportion of alcohol in the person's breath exceeds 400 micrograms of alcohol per litre of breath; or
 

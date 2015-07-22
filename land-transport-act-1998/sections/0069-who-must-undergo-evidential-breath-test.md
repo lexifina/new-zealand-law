@@ -32,7 +32,7 @@
 
 - **(4A)** An enforcement officer who requires a person to undergo an evidential breath test under subsection (4) must, without delay, advise the person—
 
-  - **(a)** that if the person fails or refuses to undergo the evidential breath test, the person will be required to permit the taking of a blood specimen under section 72(1)(a); and
+  - **(a)** that if the person fails or refuses to undergo the evidential breath test, the person will be required to permit the taking of a blood specimen under section 72(1)﻿(a); and
 
   - **(b)** that if the result of a blood test indicates the presence of alcohol in the person’s blood the person may be issued with an infringement offence notice or charged with an offence, depending on the proportion of alcohol; and
 
@@ -55,9 +55,9 @@
 ## History
 
 - Section 69(1): amended, on 7 August 2011, by section 32(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 69(1)(a): substituted, on 7 August 2011, by section 32(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 69(1)(aa): inserted, on 7 August 2011, by section 32(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 69(1)(ab): inserted, on 7 August 2011, by section 32(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 69(1)(ab): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
-- Section 69(1)(b): repealed, on 7 August 2011, by section 32(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 69(1)﻿(a): substituted, on 7 August 2011, by section 32(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 69(1)﻿(aa): inserted, on 7 August 2011, by section 32(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 69(1)﻿(ab): inserted, on 7 August 2011, by section 32(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 69(1)﻿(ab): amended, on 1 December 2014, by section 15 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 69(1)﻿(b): repealed, on 7 August 2011, by section 32(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 69(4A): inserted, on 1 December 2014, by section 9 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).

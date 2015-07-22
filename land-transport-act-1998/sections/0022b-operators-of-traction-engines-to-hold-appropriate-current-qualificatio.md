@@ -6,7 +6,7 @@
 
   - **(b)** if the person is not permitted under this Act to drive a motor vehicle.
 
-- **(2)** A person who uses a traction engine must produce without delay his or her qualification referred to in subsection (1)(a) for inspection whenever required to do so by an enforcement officer.
+- **(2)** A person who uses a traction engine must produce without delay his or her qualification referred to in subsection (1)﻿(a) for inspection whenever required to do so by an enforcement officer.
 
 - **(3)** In this section and sections 22C and 36B, **public place**—
 

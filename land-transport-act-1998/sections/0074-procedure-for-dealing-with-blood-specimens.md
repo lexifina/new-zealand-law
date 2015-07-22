@@ -28,7 +28,7 @@
 
 - **(6)** If an application under subsection (5) does not comply with subsection (7), the Commissioner or authorised person may refuse to forward a copy of the application to the approved laboratory.
 
-- **(7)** An application under subsection (5)(a) must—
+- **(7)** An application under subsection (5)﻿(a) must—
 
   - **(a)** be made in writing to the Commissioner not later than 28 days after—
 
@@ -52,14 +52,14 @@
 - Section 74(2): repealed, on 5 November 2011, by section 35(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(3): amended, on 5 November 2011, by section 35(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(4): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 74(4)(a): amended, on 5 November 2011, by section 35(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 74(4)(b): amended, on 5 November 2011, by section 35(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 74(4)(b)(i): substituted, on 5 November 2011, by section 35(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 74(5)(b)(i): amended, on 5 November 2011, by section 35(6) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 74(5)(b)(ii): substituted, on 5 November 2011, by section 35(7) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(4)﻿(a): amended, on 5 November 2011, by section 35(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(4)﻿(b): amended, on 5 November 2011, by section 35(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(4)﻿(b)﻿(i): substituted, on 5 November 2011, by section 35(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(5)﻿(b)﻿(i): amended, on 5 November 2011, by section 35(6) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(5)﻿(b)﻿(ii): substituted, on 5 November 2011, by section 35(7) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(6): amended, on 5 November 2011, by section 35(8) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 74(7)(a)(ii): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 74(7)(a)(iia): inserted, on 1 December 2014, by section 12 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
-- Section 74(7)(a)(iii): replaced, on 1 December 2014, by section 12 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
-- Section 74(7)(c): amended, on 26 March 2015, by section 4 of the Land Transport Amendment Act 2015 (2015 No 17).
+- Section 74(7)﻿(a)﻿(ii): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 74(7)﻿(a)﻿(iia): inserted, on 1 December 2014, by section 12 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 74(7)﻿(a)﻿(iii): replaced, on 1 December 2014, by section 12 of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 74(7)﻿(c): amended, on 26 March 2015, by section 4 of the Land Transport Amendment Act 2015 (2015 No 17).
 - Section 74(8): amended, on 5 November 2011, by section 35(9) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

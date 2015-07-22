@@ -6,7 +6,7 @@
 
   - **(b)** if the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken under section 73, contains evidence of the use of a controlled drug specified in Schedule 1 of the Misuse of Drugs Act 1975.
 
-- **(1A)** To avoid doubt, subsection (1)(b) does not limit subsection (1)(a).
+- **(1A)** To avoid doubt, subsection (1)﻿(b) does not limit subsection (1)﻿(a).
 
 - **(2)** If a person is convicted of a first or second offence against subsection (1),—
 
@@ -20,7 +20,7 @@
 
   - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
 
-- **(3A)** Subsection (3)(b) does not apply if an order is made under section 65.
+- **(3A)** Subsection (3)﻿(b) does not apply if an order is made under section 65.
 
 - **(4)** For the purposes of this section, a conviction for an offence against a provision of the Transport Act 1962 corresponding to an offence specified in subsection (3) is to be treated as a conviction for an offence specified in that subsection.
 
@@ -29,7 +29,7 @@
 ## History
 
 - Section 58(1): substituted, on 1 November 2009, by section 8 of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 58(1)(b): amended, on 9 August 2011, by section 12(3) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 58(1)﻿(b): amended, on 9 August 2011, by section 12(3) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 58(1A): inserted, on 1 November 2009, by section 8 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 58(3): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 58(3A): inserted, on 16 January 2006, by section 32(3) of the Land Transport Amendment Act 2005 (2005 No 77).

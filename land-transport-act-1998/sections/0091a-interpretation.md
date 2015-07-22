@@ -6,7 +6,7 @@ In this section and in sections 91C to 91H, unless the context otherwise require
 
 **resolved**, in relation to a defendant's obligation to pay a traffic fine, has the same meaning as in section 79 of the Summary Proceedings Act 1957
 
-**served personally**, in relation to a warning notice or a driver licence stop order, means served in the way described in section 91B(1)(a)
+**served personally**, in relation to a warning notice or a driver licence stop order, means served in the way described in section 91B(1)﻿(a)
 
 **traffic fine**—
 

@@ -22,9 +22,9 @@
 
   - **(a)** the name of any person to whom personal information about the individual has been disclosed under—
 
-    - **(i)** subsection (2)(c); or
+    - **(i)** subsection (2)﻿(c); or
 
-    - **(ii)** subsection (2)(d), but only if the enactment in question was the Official Information Act 1982 or the Privacy Act 1993; and
+    - **(ii)** subsection (2)﻿(d), but only if the enactment in question was the Official Information Act 1982 or the Privacy Act 1993; and
 
   - **(b)** the purpose of any such disclosure.
 

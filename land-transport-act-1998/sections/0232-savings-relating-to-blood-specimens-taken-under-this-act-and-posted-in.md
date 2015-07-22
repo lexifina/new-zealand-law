@@ -10,6 +10,6 @@
 
   - **(a)** that blood specimen had been delivered to an approved analyst (or a person employed by an approved laboratory and approved for the purpose by an approved analyst) in a package properly addressed to the approved analyst; and
 
-  - **(b)** that approved analyst is deemed to be the approved analyst notified under section 74(4)(b); and
+  - **(b)** that approved analyst is deemed to be the approved analyst notified under section 74(4)﻿(b); and
 
   - **(c)** any certificate of the kind referred to in section 75(4) that certifies that the blood specimen was sent or caused to be sent by registered post to a ministry analyst (within the meaning of the Transport Act 1962) is deemed to certify that the specimen was sent or caused to be sent to a specified approved analyst in accordance with section 74.

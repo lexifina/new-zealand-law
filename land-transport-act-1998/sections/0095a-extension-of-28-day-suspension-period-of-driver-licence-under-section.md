@@ -1,6 +1,6 @@
 # Section 95A: Extension of 28-day suspension period of driver licence under section 95
 
-- **(1)** A Police employee holding the office of constable and who is of or above the position of inspector may, after giving notice in writing to the person whose driver licence has been suspended, apply to a District Court Judge for an order extending the 28-day suspension period referred to in section 95(2)(b).
+- **(1)** A Police employee holding the office of constable and who is of or above the position of inspector may, after giving notice in writing to the person whose driver licence has been suspended, apply to a District Court Judge for an order extending the 28-day suspension period referred to in section 95(2)﻿(b).
 
 - **(2)** An application must specify the circumstances that make it necessary to extend the 28-day suspension period.
 

@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** a court convicts a person of an offence involving the use of alcohol against any of sections 56(1), 56(2), 57(1), 57(2), 58(1)(a), 60(1)(a) to (c), 61(1), 61(2), and 62(1)(a); and
+  - **(a)** a court convicts a person of an offence involving the use of alcohol against any of sections 56(1), 56(2), 57(1), 57(2), 58(1)﻿(a), 60(1)﻿(a) to (c), 61(1), 61(2), and 62(1)﻿(a); and
 
   - **(b)** either—
 

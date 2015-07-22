@@ -39,5 +39,5 @@
 ## History
 
 - Section 140: replaced, on 1 August 2012, by section 16 of the Land Transport Amendment Act 2011 (2011 No 31).
-- Section 140(2)(c): amended, on 26 March 2015, by section 7(1) of the Land Transport Amendment Act 2015 (2015 No 17).
-- Section 140(2)(d): inserted, on 26 March 2015, by section 7(2) of the Land Transport Amendment Act 2015 (2015 No 17).
+- Section 140(2)﻿(c): amended, on 26 March 2015, by section 7(1) of the Land Transport Amendment Act 2015 (2015 No 17).
+- Section 140(2)﻿(d): inserted, on 26 March 2015, by section 7(2) of the Land Transport Amendment Act 2015 (2015 No 17).

@@ -26,6 +26,6 @@
 
 - Section 136(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 136(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 136(3)(a): substituted, on 10 May 2011, by section 74(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 136(3)(b): substituted, on 1 October 2007, by section 72 of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 136(3)(b)(iia): inserted, on 10 May 2011, by section 74(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 136(3)﻿(a): substituted, on 10 May 2011, by section 74(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 136(3)﻿(b): substituted, on 1 October 2007, by section 72 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 136(3)﻿(b)﻿(iia): inserted, on 10 May 2011, by section 74(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

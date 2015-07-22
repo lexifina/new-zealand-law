@@ -10,7 +10,7 @@
 
   - **(b)** the licence holder is likely to drive a motor vehicle.
 
-- **(2)** If this section applies, the medical practitioner or optometrist must as soon as practicable give the Agency written notice of the opinion under subsection (1)(a) and the grounds on which it is based.
+- **(2)** If this section applies, the medical practitioner or optometrist must as soon as practicable give the Agency written notice of the opinion under subsection (1)﻿(a) and the grounds on which it is based.
 
 - **(3)** A medical practitioner or optometrist who gives a notice under subsection (2) in good faith is not liable to civil or professional liability because of any disclosure of personal medical information in that notice.
 

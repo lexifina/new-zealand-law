@@ -15,7 +15,7 @@
 ## History
 
 - Section 118 heading: amended, on 1 October 2007, by section 66(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 118(3): amended, on 1 October 2007, by section 66(2)(a) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 118(3): amended, on 1 October 2007, by section 66(2)(b) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 118(3): amended, on 1 October 2007, by section 66(2)﻿(a) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 118(3): amended, on 1 October 2007, by section 66(2)﻿(b) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 118(6): added, on 1 October 2007, by section 66(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 118 compare note: substituted, on 1 October 2007, by section 66(4) of the Land Transport Amendment Act 2005 (2005 No 77).

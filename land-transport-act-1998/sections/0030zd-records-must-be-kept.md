@@ -14,7 +14,7 @@
 
   - **(b)** make all relevant time records, fuel records and receipts, accommodation records and receipts, wage records, and other related employment records in the possession or control of that person available for immediate inspection on demand at any reasonable time by an enforcement officer.
 
-- **(3)** Every enforcement officer to whom records are made available for inspection under subsection (2)(b) is entitled to make copies of those records.
+- **(3)** Every enforcement officer to whom records are made available for inspection under subsection (2)﻿(b) is entitled to make copies of those records.
 
 ## History
 

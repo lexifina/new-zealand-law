@@ -30,7 +30,7 @@
 
 - **(4)** This section applies to licences issued or renewed on or after the date this section comes into force, subject to subsections (4A), (4B), and (4C).
 
-- **(4A)** Without limiting subsection (4), subsection (1)(g) applies to all new driver licences, including—
+- **(4A)** Without limiting subsection (4), subsection (1)﻿(g) applies to all new driver licences, including—
 
   - **(a)** renewal of a current driver licence; and
 
@@ -42,7 +42,7 @@
 
   - **(c)** a replacement driver licence.
 
-- **(4B)** Despite subsections (1)(g) and (4),—
+- **(4B)** Despite subsections (1)﻿(g) and (4),—
 
   - **(a)** in the case of a driver licence that has been revoked, the new driver licence must show the date of issue of the new licence; and
 
@@ -50,13 +50,13 @@
 
   - **(c)** in the case of a learner licence or restricted licence issued under Part 4 of the Land Transport (Driver Licensing) Rule 1999, the original date of issue of the learner licence or restricted licence must be shown on that licence.
 
-- **(4C)** Subsection (4B)(c) does not apply if the learner licence or the restricted licence adds a class to an existing licence.
+- **(4C)** Subsection (4B)﻿(c) does not apply if the learner licence or the restricted licence adds a class to an existing licence.
 
 - **(5)** The Agency must store the photographic image used for each licence until the licence expires.
 
 ## History
 
-- Section 28(1)(g): amended, on 16 January 2006, by section 14(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 28(1)﻿(g): amended, on 16 January 2006, by section 14(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 28(4): amended, on 16 January 2006, by section 14(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 28(4A): inserted, on 16 January 2006, by section 14(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 28(4B): inserted, on 16 January 2006, by section 14(3) of the Land Transport Amendment Act 2005 (2005 No 77).

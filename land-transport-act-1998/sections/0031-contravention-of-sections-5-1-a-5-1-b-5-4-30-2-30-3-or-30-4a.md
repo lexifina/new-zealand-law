@@ -1,4 +1,4 @@
-# Section 31: Contravention of sections 5(1)(a), 5(1)(b), 5(4), 30(2), 30(3), or 30(4A)
+# Section 31: Contravention of sections 5(1)﻿(a), 5(1)﻿(b), 5(4), 30(2), 30(3), or 30(4A)
 
 - **(1)** A person commits an offence if the person—
 
@@ -19,8 +19,8 @@
 ## History
 
 - Section 31 heading: amended, on 22 June 2005, by section 20(1) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 31(1)(a): substituted, on 22 June 2005, by section 20(2) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 31(1)(d): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 31(1)(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 31(1)(d): amended, on 22 June 2005, by section 20(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 31(1)(d): amended, on 22 June 2005, by section 20(4) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 31(1)﻿(a): substituted, on 22 June 2005, by section 20(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 31(1)﻿(d): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 31(1)﻿(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 31(1)﻿(d): amended, on 22 June 2005, by section 20(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 31(1)﻿(d): amended, on 22 June 2005, by section 20(4) of the Land Transport Amendment Act 2005 (2005 No 77).

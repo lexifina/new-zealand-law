@@ -14,9 +14,9 @@
 
 - **(3)** An infringement notice that—
 
-  - **(a)** is attached to a vehicle under subsection (2)(a) must be treated as having been served when it is attached to the vehicle:
+  - **(a)** is attached to a vehicle under subsection (2)﻿(a) must be treated as having been served when it is attached to the vehicle:
 
-  - **(b)** is sent to a person by post under subsection (2)(c) or (d) must be treated as having been served on the person when it would have been delivered in the ordinary course of post.
+  - **(b)** is sent to a person by post under subsection (2)﻿(c) or (d) must be treated as having been served on the person when it would have been delivered in the ordinary course of post.
 
 - **(4)**
 
@@ -28,7 +28,7 @@
 
   - **(b)** the parking warden may issue an infringement notice in respect of the alleged offence.
 
-- **(7)** For the purposes of any proceedings in respect of an infringement offence that is an offence against a bylaw made under section 9(1)(e) or (g) of the Airport Authorities Act 1966, **enforcement officer** includes officers appointed by an airport authority.
+- **(7)** For the purposes of any proceedings in respect of an infringement offence that is an offence against a bylaw made under section 9(1)﻿(e) or (g) of the Airport Authorities Act 1966, **enforcement officer** includes officers appointed by an airport authority.
 
 ## History
 
@@ -36,5 +36,5 @@
 - Section 139(4): repealed, on 1 August 2012, by section 15 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(5): repealed, on 1 August 2012, by section 15 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 139(6): added, on 10 May 2011, by section 75 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 139(6)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 139(6)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 139(7): added, on 10 May 2011, by section 75 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

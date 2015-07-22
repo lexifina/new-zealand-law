@@ -26,7 +26,7 @@
 
 - **(3)** An enforcement officer may seize and destroy any facsimile plates.
 
-- **(4)** For the purposes of subsections (1)(c) and (3), **facsimile plate** means any thing that is not a registration plate but is made to appear as if it is a registration plate.
+- **(4)** For the purposes of subsections (1)﻿(c) and (3), **facsimile plate** means any thing that is not a registration plate but is made to appear as if it is a registration plate.
 
 ## History
 

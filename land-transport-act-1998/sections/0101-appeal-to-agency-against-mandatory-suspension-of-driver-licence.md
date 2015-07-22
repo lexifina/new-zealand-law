@@ -14,7 +14,7 @@
 
   - **(b)** dismiss the appeal.
 
-- **(4)** If a suspension is removed under subsection (3)(a), the suspension ceases to have effect when that decision is made and the Agency must return the licence to the holder's last known place of residence or business or postal address, or to the holder at an office of the Agency.
+- **(4)** If a suspension is removed under subsection (3)﻿(a), the suspension ceases to have effect when that decision is made and the Agency must return the licence to the holder's last known place of residence or business or postal address, or to the holder at an office of the Agency.
 
 - **(5)** The Agency may refuse to consider an appeal under this section if satisfied that the appeal is frivolous or vexatious, or that the appellant has provided insufficient information.
 

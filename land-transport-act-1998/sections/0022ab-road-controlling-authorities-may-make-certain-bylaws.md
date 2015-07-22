@@ -14,7 +14,11 @@
 
   - **(c)** prohibiting or restricting, absolutely or conditionally, any specified class of traffic (whether heavy traffic or not), or any specified motor vehicles or class of motor vehicle that, by reason of its size or nature or the nature of the goods carried, is unsuitable for use on any road or roads:
 
-  - **(d)** in the case of Ministers of the Crown only, fixing, for the safety of the public or for the better preservation of the road, the maximum speed of vehicles or of specified classes of vehicles on any road:
+  - **(d)** for the safety of the public or for the better preservation of any road,—
+
+    - **(i)** fixing the maximum speed of vehicles or of specified classes of vehicles on any road:
+
+    - **(ii)** designating any area, where that designation will have the effect of determining the speed limit in that area:
 
   - **(e)** prohibiting or restricting engine braking in any area where the permanent speed limit does not exceed 70 kilometres per hour:
 
@@ -177,50 +181,50 @@
 ## History
 
 - Section 22AB: inserted, on 1 December 2009, by section 8 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 22AB(1)(c) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(c): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(d): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(e): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(f): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(g): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(h): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(i) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(i): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(j): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(k): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(l): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(m) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(m): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(n): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(o): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(p) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(p): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(q): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(r): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(s) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(s): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(t): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(u): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(v): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(w) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(w): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(x): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(y): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(z): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(za): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(zb): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(zc): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(zd): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(ze) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(ze): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(zf): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(zg): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(zh): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(zi) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(zi): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(zj): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(zk) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(zk): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(c) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(c): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(d): replaced, on 22 July 2015, by section 11 of the Land Transport (Speed Limits Validation and Other Matters) Act 2015 (2015 No 64).
+- Section 22AB(1)﻿(e): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(f): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(g): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(h): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(i) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(i): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(j): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(k): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(l): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(m) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(m): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(n): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(o): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(p) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(p): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(q): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(r): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(s) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(s): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(t): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(u): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(v): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(w) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(w): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(x): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(y): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(z): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(za): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(zb): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(zc): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(zd): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(ze) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(ze): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(zf): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(zg): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(zh): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(zi) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(zi): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(zj): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(zk) heading: added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)﻿(zk): added, on 10 May 2011, by section 10(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(3A): inserted, on 10 May 2011, by section 10(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(3B): inserted, on 10 May 2011, by section 10(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(6): substituted, on 10 May 2011, by section 10(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

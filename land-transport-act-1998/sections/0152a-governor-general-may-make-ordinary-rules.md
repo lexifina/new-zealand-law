@@ -4,7 +4,7 @@
 
 - **(2)** The Minister must have regard to the criteria specified in section 164(2) before making a recommendation under subsection (1).
 
-- **(3)** Section 161(1)(a) and (2) do not apply to an ordinary rule made by Order in Council under subsection (1).
+- **(3)** Section 161(1)﻿(a) and (2) do not apply to an ordinary rule made by Order in Council under subsection (1).
 
 - **(4)** An ordinary rule or an amendment to an ordinary rule made by Order in Council under subsection (1) must be published as if the Minister had made the rule or the amendment to the rule.
 

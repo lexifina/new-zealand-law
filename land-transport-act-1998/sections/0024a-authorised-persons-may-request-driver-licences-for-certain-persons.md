@@ -22,7 +22,7 @@
 
     - **(ii)** approved by the chief executive to undertake activities for the Ministry.
 
-- **(2)** The Agency may create and issue a driver licence for an assumed identity if the Agency receives a request under subsection (1)(a), (b), or (c).
+- **(2)** The Agency may create and issue a driver licence for an assumed identity if the Agency receives a request under subsection (1)﻿(a), (b), or (c).
 
 - **(3)** New identity information is created by the Agency by omitting, amending, or adding to—
 
@@ -32,11 +32,11 @@
 
 - **(4)** The Agency may omit, amend, or add information as necessary if the Agency receives notification that the driver licence is no longer required, or has been compromised, from—
 
-  - **(a)** the Commissioner, in relation to the driver licence created as a result of a request under subsection (1)(a); or
+  - **(a)** the Commissioner, in relation to the driver licence created as a result of a request under subsection (1)﻿(a); or
 
-  - **(b)** the Director of Security, in relation to new identity information created as a result of a request under subsection (1)(b); or
+  - **(b)** the Director of Security, in relation to new identity information created as a result of a request under subsection (1)﻿(b); or
 
-  - **(c)** the chief executive, in relation to the driver licence created as a result of a request under subsection (1)(c).
+  - **(c)** the chief executive, in relation to the driver licence created as a result of a request under subsection (1)﻿(c).
 
 - **(5)** In this section,—
 

@@ -4,7 +4,7 @@
 
 - **(2)** The Agency may at any time withdraw a suspension imposed under section 87D.
 
-- **(3)** If any suspension has been imposed in respect of a person to whom section 87D(2)(b) applies, the suspension ceases immediately if—
+- **(3)** If any suspension has been imposed in respect of a person to whom section 87D(2)﻿(b) applies, the suspension ceases immediately if—
 
   - **(a)** the charge is withdrawn in circumstances where it is not replaced with another charge based on the same circumstances; or
 

@@ -6,7 +6,7 @@
 
     - **(i)** has contravened a request or requirement or demand made under section 114 (other than subsection (1)); and
 
-    - **(ii)** has also committed or is committing an offence against section 35(1)(a) or section 35(1)(b) (which relate to reckless or dangerous driving offences), or is, or has recently been, driving under the influence of drink or a drug, or both; and
+    - **(ii)** has also committed or is committing an offence against section 35(1)﻿(a) or section 35(1)﻿(b) (which relate to reckless or dangerous driving offences), or is, or has recently been, driving under the influence of drink or a drug, or both; and
 
   - **(b)** is freshly pursuing that person.
 
@@ -28,7 +28,7 @@
 
     - **(iii)** an enforcement officer believes on reasonable grounds that the vehicle was about to be used in the commission of a crime; and
 
-  - **(b)** if, because of the time of the day or the locality, it was impracticable to obtain a warrant without creating an opportunity for the person to do anything referred to in paragraph (a)(ii) or (iii).
+  - **(b)** if, because of the time of the day or the locality, it was impracticable to obtain a warrant without creating an opportunity for the person to do anything referred to in paragraph (a)﻿(ii) or (iii).
 
 - **(4)** For the purposes of seizing and impounding a vehicle under section 96 or section 96A or section 123 in any case where subsection (3) does not apply, an enforcement officer may enter a building or place where a vehicle to which that section applies is being stored or kept only with the consent of the occupier or under a warrant issued under subsection (5).
 

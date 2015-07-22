@@ -128,19 +128,19 @@
 
     - **(ii)** ending on the close of the day immediately before the date when the application for an exemption is lodged:
 
-  - **(c)** authorise the Registrar to grant an exemption from any requirements or prescribed fees referred to in subsection (1)(b) if the Registrar is satisfied that for any reason the motor vehicle to which the application relates will not be operated on a road while the exemption has effect:
+  - **(c)** authorise the Registrar to grant an exemption from any requirements or prescribed fees referred to in subsection (1)﻿(b) if the Registrar is satisfied that for any reason the motor vehicle to which the application relates will not be operated on a road while the exemption has effect:
 
-  - **(d)** provide that exemptions referred to in subsection (1)(b) have effect, in each case, for the period that the Registrar thinks fit, unless any limitations are imposed by the regulations made under this Part:
+  - **(d)** provide that exemptions referred to in subsection (1)﻿(b) have effect, in each case, for the period that the Registrar thinks fit, unless any limitations are imposed by the regulations made under this Part:
 
   - **(e)** provide that exemptions from the requirements in section 242(1) or (2) have no effect while a motor vehicle is being operated on a road, even if the exemption is conferred by or under the regulations made under this Part:
 
-  - **(f)** provide for the renewal or revocation of exemptions referred to in subsection (1)(b) that are granted by the Registrar:
+  - **(f)** provide for the renewal or revocation of exemptions referred to in subsection (1)﻿(b) that are granted by the Registrar:
 
   - **(g)** prescribe specific types of numbers, letters, or distinguishing marks for specified classes of motor vehicles, or for motor vehicles operated by persons holding specified office or by persons, governments, or organisations with a specified status, immunity, or privilege:
 
   - **(h)** prescribe higher fees, if the costs warrant, for the production and issuing of any kind of licence or registration plate.
 
-- **(3)** Section 168 applies to regulations made under subsection (1)(p) or (q) of this section as it applies to regulations made under section 167(1)(j).
+- **(3)** Section 168 applies to regulations made under subsection (1)﻿(p) or (q) of this section as it applies to regulations made under section 167(1)﻿(j).
 
 - **(4)** Without limiting the generality of subsection (3), the following are exempt from any fee or charge payable under this Part for the supply of information from the register of motor vehicles:
 
@@ -153,4 +153,4 @@
 ## History
 
 - Section 269: added, on 29 June 2009, by section 32(16) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 269(1)(sa): inserted, on 1 December 2009, by section 36 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 269(1)﻿(sa): inserted, on 1 December 2009, by section 36 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
