@@ -6,8 +6,6 @@
 
   - **(a)** 4 persons to represent the unitary authority; and
 
-  .
-
 - **(3)** Repeal section 105(3)﻿(c) to (h).
 
 - **(4)** Repeal section 105(5) and (8).

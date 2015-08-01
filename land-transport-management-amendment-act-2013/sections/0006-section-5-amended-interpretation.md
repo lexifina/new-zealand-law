@@ -8,13 +8,9 @@
 
   - **(b)** includes any combination of activities
 
-  .
-
 - **(2)** In section 5(1), replace the definition of **Auckland Council** with:
 
   **Auckland Council** means the governing body of the Auckland Council
-
-  .
 
 - **(3)** In section 5(1), insert in their appropriate alphabetical order:
 
@@ -104,8 +100,6 @@
 
   **working day** has the same meaning as in section 5(1) of the Local Government Act 2002
 
-  .
-
 - **(4)** In section 5(1), definition of **national land transport programme**, replace section 19 with section 19A.
 
 - **(5)** In section 5(1), replace the definition of **public transport service** with:
@@ -132,8 +126,6 @@
 
     - **(ii)** a shuttle service
 
-  .
-
 - **(6)** In section 5(1), replace the definition of **regional council** with:
 
   **regional council**—
@@ -148,19 +140,13 @@
 
     - **(iii)** Part 5, includes Auckland Transport, a unitary authority except the Auckland Council, and any territorial authority to which the regional council has transferred the functions, powers, and duties of a regional council under that Part
 
-  .
-
 - **(7)** In section 5(1), replace the definition of **regional land transport programme** with:
 
   **regional land transport plan** means a regional land transport plan prepared under Part 2, as from time to time amended or varied
 
-  .
-
 - **(8)** In section 5(1), replace the definition of **regional public transport plan** with:
 
   **regional public transport plan** means a regional public transport plan adopted under section 119, as from time to time varied or renewed
-
-  .
 
 - **(9)** In section 5(1), replace the definition of **regional transport committee** with:
 
@@ -174,8 +160,6 @@
 
     - **(ii)** a joint regional transport committee that includes Auckland Transport as a member
 
-  .
-
 - **(10)** In section 5(1), replace the definition of **road** with:
 
   **road**—
@@ -186,8 +170,6 @@
 
   - **(c)** includes toll booths and other toll-related infrastructure on a road
 
-  .
-
 - **(11)** In section 5(1), repeal the definitions of **affected community**, **concession agreement**, **concession road**, **concessionaire**, **GPS**, *national land transport strategy*, **regional land transport strategy**, and **registered service**.
 
 - **(12)** In section 5(1), definition of **State highway**, paragraph (c), replace programmes with plans.
@@ -197,8 +179,6 @@
 - **(14)** In section 5(1), definition of **State highway**, after paragraph (c), insert:
 
   - **(d)** land that becomes a State highway under section 88(2) of the Government Roading Powers Act 1989
-
-  .
 
 - **(15)** After section 5(5), insert:
 

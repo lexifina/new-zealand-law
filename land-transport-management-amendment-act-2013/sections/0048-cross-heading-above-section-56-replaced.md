@@ -3,5 +3,3 @@
 Replace the cross-heading above section 56 with:
 
 ### Delegation
-
-.

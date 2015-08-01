@@ -10,19 +10,13 @@ Replace section 26(2)﻿(b) with:
 
 - **(b)** regional land transport plans under the Land Transport Management Act 2003:
 
-.
-
 Replace section 26(2)﻿(d) with:
 
 - **(d)** regional public transport plans adopted under section 119 of the Land Transport Management Act 2003 or section 9 of the Public Transport Management Act 2008:
 
-.
-
 Replace section 27(1)﻿(c) with:
 
 - **(c)** a regional land transport plan under the Land Transport Management Act 2003:
-
-.
 
 ### Criminal Procedure Act 2011 (2011 No 81)
 
@@ -42,8 +36,6 @@ Replace section 93(2)﻿(a) with:
 
 - **(a)** the refusal of the Agency to issue a notice under subsection (1); or
 
-.
-
 ### Land Transport Act 1998 (1998 No 110)
 
 In section 2(1), repeal the definition of **commercial public transport service**.
@@ -58,15 +50,11 @@ Replace section 208(1)﻿(a)﻿(iii) with:
 
 - **(iii)** Part 5 of the Land Transport Management Act 2003; or
 
-.
-
 Replace section 208(3)﻿(a)﻿(ii) with:
 
 - **(ii)** Part 5 of the Land Transport Management Act 2003:
 
 - **(iii)** any provision in the Land Transport Management Act 2003 relating to tolls; or
-
-.
 
 ### Land Transport Management Amendment Act 2008 (2008 No 47)
 
@@ -101,8 +89,6 @@ Replace section 54(1)﻿(a) with:
 - **(a)** the power to approve or adopt any policy or programme that it is required to consult on using the special consultative procedure; and
 
 - **(ab)** the power to approve or adopt a regional land transport plan or a regional public transport plan under the Land Transport Management Act 2003; and
-
-.
 
 ### Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37)
 

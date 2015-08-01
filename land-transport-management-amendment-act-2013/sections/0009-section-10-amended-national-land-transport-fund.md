@@ -10,6 +10,4 @@
 
     - **(ii)** the activities to be funded by that toll revenue inflow are specified, in accordance with section 46(3)﻿(g), in an Order in Council made under section 46(1)﻿(a):
 
-  .
-
 - **(3)** Repeal section 10(6).

@@ -8,13 +8,9 @@
 
     - **(ii)** efficient and effective; and
 
-  .
-
 - **(2)** Replace section 20(2)﻿(d) with:
 
   - **(d)** the activity or combination of activities contributes to the Agency’s objective; and
-
-  .
 
 - **(3)** Replace section 20(3) with:
 

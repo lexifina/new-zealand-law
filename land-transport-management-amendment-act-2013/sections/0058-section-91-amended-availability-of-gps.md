@@ -11,5 +11,3 @@
   - **(iv)** every approved organisation:
 
   - **(v)** the Auckland Council; and
-
-  .

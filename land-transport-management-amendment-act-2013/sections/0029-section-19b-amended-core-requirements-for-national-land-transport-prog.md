@@ -4,8 +4,6 @@
 
   - **(i)** contributes to the purpose of this Act; and
 
-  .
-
 - **(2)** Repeal section 19B(a)﻿(ii).
 
 - **(3)** In section 19B(a)﻿(iii), replace relevant GPS with GPS on land transport.

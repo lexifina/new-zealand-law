@@ -6,6 +6,4 @@
 
   - **(v)** in the case of Auckland, the Auckland Council; and
 
-  .
-
 - **(3)** In section 18F(1) and (2), replace programme with plan in each place.

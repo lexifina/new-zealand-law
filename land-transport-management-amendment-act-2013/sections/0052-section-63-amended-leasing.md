@@ -10,8 +10,6 @@
 
   - **(b)** an existing road or a new road or a portion of an existing road or a new road; and
 
-  .
-
 - **(4)** Repeal section 63(4)﻿(a).
 
 - **(5)** In section 63(4)﻿(b), replace concession with written.
