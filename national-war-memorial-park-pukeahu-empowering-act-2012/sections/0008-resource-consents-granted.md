@@ -44,7 +44,7 @@
 
       - **(B)** had an extension granted.
 
-- **(6)** In considering an application under subsection (5)(b)(iii), the consent authority must take into account—
+- **(6)** In considering an application under subsection (5)﻿(b)﻿(iii), the consent authority must take into account—
 
   - **(a)** whether substantial progress or effort has been, and continues to be, made towards giving effect to the consent; and
 

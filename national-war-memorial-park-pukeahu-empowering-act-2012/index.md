@@ -64,7 +64,7 @@
 
 #### Subpart 6: Orders in Council
 
-- [Section 25: Governor-General may make Orders in Council for purpose of Act](sections/0025-governor-general-may-make-orders-in-council-for-purpose-of-act.md)
+- [Section 25: Governor-General may make Orders in Council for purpose of Act](sections/0025-governor-general-may-make-orders-in-council-for-purpose-of-act.md) *(repealed)*
 - [Section 26: Expiry of section 25](sections/0026-expiry-of-section-25.md)
 
 *Review panel*
@@ -85,7 +85,7 @@
 
 #### Subpart 7: Community forum
 
-- [Section 37: Community forum](sections/0037-community-forum.md)
+- [Section 37: Community forum](sections/0037-community-forum.md) *(repealed)*
 
 #### Subpart 8: Amendments, etc, to statutory authorisations after 31 July 2015
 

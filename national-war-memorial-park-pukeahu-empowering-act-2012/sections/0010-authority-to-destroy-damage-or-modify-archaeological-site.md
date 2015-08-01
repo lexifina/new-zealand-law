@@ -8,7 +8,7 @@
 
   - **(a)** section 15 (which relates to conditions of authority):
 
-  - **(b)** section 16(1)(b) (which allows the Historic Places Trust to initiate a review of conditions of an authority):
+  - **(b)** section 16(1)﻿(b) (which allows the Historic Places Trust to initiate a review of conditions of an authority):
 
   - **(c)** section 20 (which provides for appeal rights).
 

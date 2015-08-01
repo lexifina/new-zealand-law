@@ -1,6 +1,6 @@
 # Section 22: Alternative certification process
 
-- **(1)** If the Agency is directed under section 21(2)(b), the Agency must—
+- **(1)** If the Agency is directed under section 21(2)﻿(b), the Agency must—
 
   - **(a)** make the modifications as directed; and
 
@@ -26,4 +26,4 @@
 
   - **(b)** any other matters that the Agency considers relevant.
 
-- **(4)** Plans and documents made available under subsection (1)(b) or (2)(b) or section 21(4) are deemed to be certified as meeting the requirements of section 19(2)(b).
+- **(4)** Plans and documents made available under subsection (1)﻿(b) or (2)﻿(b) or section 21(4) are deemed to be certified as meeting the requirements of section 19(2)﻿(b).

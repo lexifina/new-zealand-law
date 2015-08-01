@@ -16,7 +16,7 @@
 
   - **(a)** section 174 (which provides for appeal rights):
 
-  - **(b)** section 176(1)(b) (which prohibits certain actions from being carried out to or on land that is subject to a designation without the consent of the requiring authority), but only in respect of the construction, operation, and maintenance of the Park:
+  - **(b)** section 176(1)﻿(b) (which prohibits certain actions from being carried out to or on land that is subject to a designation without the consent of the requiring authority), but only in respect of the construction, operation, and maintenance of the Park:
 
   - **(c)** section 176A (which requires that an outline plan of work to be carried out on designated land be submitted to the territorial authority).
 

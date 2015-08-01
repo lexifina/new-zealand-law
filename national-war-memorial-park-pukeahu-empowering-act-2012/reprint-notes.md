@@ -19,4 +19,4 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
+National War Memorial Park (Pukeahu) Empowering Act 2012 (2012 No 76): sections 26, 37(5)
