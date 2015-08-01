@@ -2,7 +2,7 @@
 
 - **(1)** A person may appeal to a District Court against an adverse decision relating to that person if the person is an operator of an exempt service or a proposed exempt service that is the subject of the decision.
 
-- **(2)** For the purposes of subsection (1), *adverse decision* means a decision of a regional council to—
+- **(2)** For the purposes of subsection (1), **adverse decision** means a decision of a regional council to—
 
   - **(a)** decline to register an exempt service under section 134; or
 

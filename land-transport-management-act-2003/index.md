@@ -160,6 +160,8 @@
 - [Section 46: Authority to establish road tolling scheme](sections/0046-authority-to-establish-road-tolling-scheme.md)
 - [Section 47: When tolling power is exercisable](sections/0047-when-tolling-power-is-exercisable.md)
 - [Section 48: Procedure for recommending making of order under section 46](sections/0048-procedure-for-recommending-making-of-order-under-section-46.md)
+- [Section 48A: Authority to establish road tolling scheme for Route K](sections/0048a-authority-to-establish-road-tolling-scheme-for-route-k.md)
+- [Section 48B: When tolling power is exercisable for Route K](sections/0048b-when-tolling-power-is-exercisable-for-route-k.md)
 - [Section 49: Consultation requirements](sections/0049-consultation-requirements.md) *(repealed)*
 - [Section 50: Privacy](sections/0050-privacy.md)
 - [Section 51: Payment of tolls](sections/0051-payment-of-tolls.md)
