@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Harmful Digital Communications Act 2015 (2015 No 63): sections 40, 41
 
+Privacy (Information Sharing Agreement for Improving Public Services for Vulnerable Children) Order 2015 (LI 2015/162): clause 16
+
 Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Amendment Order 2015 (LI 2015/62): clause 12
 
 Education Amendment Act 2015 (2015 No 1): section 45
