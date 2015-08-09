@@ -18,11 +18,11 @@
 
   - **(b)** specifying—
 
-    - **(i)** where the defendant intends to rely on subsection (2)⁠(a), the reasonable steps that the defendant will claim to have taken; and
+    - **(i)** where the defendant intends to rely on subsection (2)﻿(a), the reasonable steps that the defendant will claim to have taken; and
 
-    - **(ii)** where the defendant intends to rely on subsection (2)⁠(b), the circumstances of stress or emergency, and the reasons why the act or omission was necessary for the preservation, protection, or maintenance of human life; or
+    - **(ii)** where the defendant intends to rely on subsection (2)﻿(b), the circumstances of stress or emergency, and the reasons why the act or omission was necessary for the preservation, protection, or maintenance of human life; or
 
-    - **(iii)** where the defendant intends to rely on subsection (2)⁠(c), the relevant code of welfare that was in existence at the time of the alleged offence, and the facts that show that the minimum standards established by that code of welfare were in all respects equalled or exceeded.
+    - **(iii)** where the defendant intends to rely on subsection (2)﻿(c), the relevant code of welfare that was in existence at the time of the alleged offence, and the facts that show that the minimum standards established by that code of welfare were in all respects equalled or exceeded.
 
 ## History
 

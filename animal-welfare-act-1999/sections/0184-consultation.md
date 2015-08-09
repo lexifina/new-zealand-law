@@ -18,7 +18,7 @@
 
   - **(b)** the making of regulations under—
 
-    - **(i)** section 183(1)⁠(b), (d), or (e); or
+    - **(i)** section 183(1)﻿(b), (d), or (e); or
 
     - **(ii)** section 183A; or
 
@@ -30,7 +30,7 @@
 
   - **(a)** the Minister considers it desirable in the public interest that the Order in Council or regulations be made urgently; or
 
-  - **(b)** in the case of regulations recommended by the National Animal Welfare Advisory Committee under section 74(2)⁠(d),—
+  - **(b)** in the case of regulations recommended by the National Animal Welfare Advisory Committee under section 74(2)﻿(d),—
 
     - **(i)** the Committee has consulted on the subject matter of the proposed regulations under section 71(1); and
 

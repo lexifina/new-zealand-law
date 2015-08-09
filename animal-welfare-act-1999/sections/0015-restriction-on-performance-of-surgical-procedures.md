@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 15(1)⁠(b): replaced, on 10 May 2015, by section 13(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 15(1)﻿(b): replaced, on 10 May 2015, by section 13(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 15(3): amended, on 10 May 2015, by section 13(3) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

@@ -12,7 +12,7 @@
 
 - **(3)** No inspector may, under subsection (1), enter in or on any dwelling or marae unless he or she is authorised to do so by a search warrant issued under section 131.
 
-- **(4)** In the case of a ship that is neither a ship registered under the Ship Registration Act 1992 nor a ship entitled under any provision of that Act (other than section 8(1)⁠(b)) to be registered as a New Zealand ship, the power that an inspector has, under subsection (1), may be exercised only if the ship—
+- **(4)** In the case of a ship that is neither a ship registered under the Ship Registration Act 1992 nor a ship entitled under any provision of that Act (other than section 8(1)﻿(b)) to be registered as a New Zealand ship, the power that an inspector has, under subsection (1), may be exercised only if the ship—
 
   - **(a)** is in a port, harbour, roadstead, or anchorage in New Zealand; or
 
@@ -48,9 +48,9 @@
 
 ## History
 
-- Section 127(2): amended, on 1 October 2008, pursuant to section 116(a)⁠(ii) of the Policing Act 2008 (2008 No 72).
+- Section 127(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 127(4A): inserted, on 10 May 2015, by section 48(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 127(4B): inserted, on 10 May 2015, by section 48(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
-- Section 127(5)⁠(aa): inserted, on 10 May 2015, by section 48(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
-- Section 127(5)⁠(b): amended, on 10 May 2015, by section 48(3) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
-- Section 127(5)⁠(c): inserted, on 10 May 2015, by section 48(4) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 127(5)﻿(aa): inserted, on 10 May 2015, by section 48(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 127(5)﻿(b): amended, on 10 May 2015, by section 48(3) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 127(5)﻿(c): inserted, on 10 May 2015, by section 48(4) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

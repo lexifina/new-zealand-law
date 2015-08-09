@@ -56,6 +56,6 @@
 
 ## History
 
-- Section 96(2)⁠(a): amended, on 10 May 2015, by section 40(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
-- Section 96(2)⁠(b)⁠(x): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
-- Section 96(2)⁠(c): amended, on 10 May 2015, by section 40(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 96(2)﻿(a): amended, on 10 May 2015, by section 40(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 96(2)﻿(b)﻿(x): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
+- Section 96(2)﻿(c): amended, on 10 May 2015, by section 40(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

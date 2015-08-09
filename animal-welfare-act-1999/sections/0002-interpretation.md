@@ -40,7 +40,7 @@
 
   **appointed member** means,—
 
-  - **(a)** in relation to the National Animal Welfare Advisory Committee, a member of the Committee who is appointed under section 58(2)⁠(a) or section 58(2)⁠(b); and
+  - **(a)** in relation to the National Animal Welfare Advisory Committee, a member of the Committee who is appointed under section 58(2)﻿(a) or section 58(2)﻿(b); and
 
   - **(b)** in relation to the National Animal Ethics Advisory Committee, any member of the Committee
 
@@ -130,7 +130,7 @@
 
     - **(ii)** Maori freehold land on which a Maori meeting house is erected; and
 
-  - **(b)** includes all buildings, such as the wharenui (meeting house), the wharekai (dining room), the ablution blocks, and other associated buildings, situated on, or adjacent to, land of the kind described in paragraph (a)⁠(i) or paragraph (a)⁠(ii) and used for the purposes for which the land is so set apart
+  - **(b)** includes all buildings, such as the wharenui (meeting house), the wharekai (dining room), the ablution blocks, and other associated buildings, situated on, or adjacent to, land of the kind described in paragraph (a)﻿(i) or paragraph (a)﻿(ii) and used for the purposes for which the land is so set apart
 
   **marine mammal** has the meaning given to it by section 2(1) of the Marine Mammals Protection Act 1978
 
@@ -192,9 +192,9 @@
 
   **physical, health, and behavioural needs**, in relation to an animal, has the meaning given to it by section 4
 
-  **prohibited device** means a device declared under section 32(1)⁠(a) to be a prohibited device for the purposes of this Act
+  **prohibited device** means a device declared under section 32(1)﻿(a) to be a prohibited device for the purposes of this Act
 
-  **prohibited trap** means a trap declared under section 32(1)⁠(a) to be a prohibited trap for the purposes of this Act
+  **prohibited trap** means a trap declared under section 32(1)﻿(a) to be a prohibited trap for the purposes of this Act
 
   **project** means—
 
@@ -278,7 +278,7 @@
 - Section 2(1) *device*: amended, on 10 May 2015, by section 5(3) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *device*: amended, on 19 December 2002, by section 3(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
 - Section 2(1) *infringement offence*: replaced, on 10 May 2015, by section 5(4) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
-- Section 2(1) *inspector*: amended, on 1 October 2008, pursuant to section 116(a)⁠(ii) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *inspector*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *substance*: inserted, on 10 May 2015, by section 5(7) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *trap*: substituted, on 19 December 2002, by section 3(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).

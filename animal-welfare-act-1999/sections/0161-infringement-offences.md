@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 161(1)⁠(a): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 161(1)﻿(a): replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 161(2): inserted, on 10 May 2015, by section 58 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

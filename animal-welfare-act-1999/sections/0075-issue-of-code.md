@@ -8,7 +8,7 @@
 
   - **(c)** to decline to issue the code of welfare.
 
-- **(2)** Where the Minister refers the code of welfare back to the National Animal Welfare Advisory Committee under subsection (1)⁠(b), the Committee must, after reconsidering the aspects referred to by the Minister in the Minister's request,—
+- **(2)** Where the Minister refers the code of welfare back to the National Animal Welfare Advisory Committee under subsection (1)﻿(b), the Committee must, after reconsidering the aspects referred to by the Minister in the Minister's request,—
 
   - **(a)** make a further report to the Minister setting out its recommendations with regard to those aspects of the code and its reasons for its recommendations; and
 
@@ -16,6 +16,6 @@
 
 - **(3)** Subsection (1) applies, with all necessary modifications, to the recommendations received by the Minister under subsection (2).
 
-- **(4)** Where the Minister decides, under subsection (1)⁠(c) to decline to issue the code of welfare, the Minister must give to the National Animal Welfare Advisory Committee and to the person who prepared the code of welfare, the Minister's reasons for declining to issue the code of welfare.
+- **(4)** Where the Minister decides, under subsection (1)﻿(c) to decline to issue the code of welfare, the Minister must give to the National Animal Welfare Advisory Committee and to the person who prepared the code of welfare, the Minister's reasons for declining to issue the code of welfare.
 
-- **(5)** A code of welfare comes into force on the day after the date of the publication under subsection (1)⁠(a) of a notice approving the issue of the code or on such later date as may be specified in that notice.
+- **(5)** A code of welfare comes into force on the day after the date of the publication under subsection (1)﻿(a) of a notice approving the issue of the code or on such later date as may be specified in that notice.

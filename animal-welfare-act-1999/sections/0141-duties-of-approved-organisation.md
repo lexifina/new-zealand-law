@@ -82,5 +82,5 @@
 
 - Section 141(1A): inserted, on 10 May 2015, by section 54(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 141(1B): inserted, on 10 May 2015, by section 54(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
-- Section 141(2)⁠(aa): inserted, on 10 May 2015, by section 54(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 141(2)﻿(aa): inserted, on 10 May 2015, by section 54(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 141(5): amended, on 10 May 2015, by section 54(3) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

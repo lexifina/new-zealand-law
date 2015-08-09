@@ -33,7 +33,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Animal Welfare Amendment Act 2010
 
-Policing Act 2008 (2008 No 72): section 116(a)⁠(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Veterinarians Act 2005 (2005 No 126): section 105
 

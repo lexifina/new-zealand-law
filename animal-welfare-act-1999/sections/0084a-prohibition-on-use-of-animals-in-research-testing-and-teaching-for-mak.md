@@ -6,7 +6,7 @@
 
   - **(b)** developing, making, or testing an ingredient that is intended exclusively for use in a cosmetic.
 
-- **(2)** Subsection (1)⁠(b) does not apply to research, testing, or teaching in relation to an ingredient that is carried out for a purpose unrelated to the intended use of the ingredient in a cosmetic.
+- **(2)** Subsection (1)﻿(b) does not apply to research, testing, or teaching in relation to an ingredient that is carried out for a purpose unrelated to the intended use of the ingredient in a cosmetic.
 
 - **(3)** A person commits an offence who contravenes subsection (1).
 

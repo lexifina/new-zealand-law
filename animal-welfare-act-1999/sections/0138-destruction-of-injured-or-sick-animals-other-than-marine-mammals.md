@@ -24,7 +24,7 @@
 
   - **(b)** the owner of that animal must, without delay, destroy that animal or cause it to be destroyed.
 
-- **(4)** If the owner obtains a second opinion under subsection (1)⁠(b), and the veterinarian giving that opinion agrees that the animal should be destroyed,—
+- **(4)** If the owner obtains a second opinion under subsection (1)﻿(b), and the veterinarian giving that opinion agrees that the animal should be destroyed,—
 
   - **(a)** the inspector, auxiliary officer, or veterinarian as the case may be, must, without delay, destroy that animal or cause it to be destroyed; or
 

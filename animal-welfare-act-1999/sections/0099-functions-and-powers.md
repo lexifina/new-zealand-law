@@ -4,7 +4,7 @@
 
   - **(a)** to consider and determine on behalf of the code holder applications for the approval of projects:
 
-  - **(b)** to consider and determine, under section 84(1)⁠(a), applications for the approval of projects:
+  - **(b)** to consider and determine, under section 84(1)﻿(a), applications for the approval of projects:
 
   - **(c)** to set, vary, and revoke conditions of project approvals:
 

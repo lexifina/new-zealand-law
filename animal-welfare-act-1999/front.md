@@ -18,6 +18,6 @@ An Act—
 
 - **(b)** to repeal the Animals Protection Act 1960
 
-> Title paragraph (a)⁠(i): replaced, on 10 May 2015, by section 4 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+> Title paragraph (a)﻿(i): replaced, on 10 May 2015, by section 4 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
-> Title paragraph (a)⁠(ia): inserted, on 10 May 2015, by section 4 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+> Title paragraph (a)﻿(ia): inserted, on 10 May 2015, by section 4 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

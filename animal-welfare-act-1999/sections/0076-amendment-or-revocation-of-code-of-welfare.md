@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 76(1)⁠(a): amended, on 10 May 2015, by section 33 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 76(1)﻿(a): amended, on 10 May 2015, by section 33 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

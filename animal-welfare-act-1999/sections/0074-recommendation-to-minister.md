@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 74(2)⁠(c): amended, on 10 May 2015, by section 32(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
-- Section 74(2)⁠(d): inserted, on 10 May 2015, by section 32(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 74(2)﻿(c): amended, on 10 May 2015, by section 32(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 74(2)﻿(d): inserted, on 10 May 2015, by section 32(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

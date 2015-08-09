@@ -56,7 +56,7 @@
 
   - **(b)** is providing the animal with direct and continuing care.
 
-- **(5)** In the other sections of this Act (except section 57(a)⁠(i)),—
+- **(5)** In the other sections of this Act (except section 57(a)﻿(i)),—
 
   - **(a)** the term **research** means any research work that comes within the term defined by subsection (1); and
 

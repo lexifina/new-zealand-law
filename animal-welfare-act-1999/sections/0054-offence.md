@@ -1,6 +1,6 @@
 # Section 54: Offence
 
-- **(1)** A person commits an offence who, without reasonable excuse, fails to comply with any requirement of an inspector or authorised person under section 53(1)⁠(c).
+- **(1)** A person commits an offence who, without reasonable excuse, fails to comply with any requirement of an inspector or authorised person under section 53(1)﻿(c).
 
 - **(2)** A person who commits an offence against subsection (1) is liable on conviction,—
 

@@ -44,7 +44,7 @@
 
   - **(d)** a list of the places where the draft code may be obtained or inspected; and
 
-  - **(e)** the closing date for the receipt by the National Animal Welfare Advisory Committee of submissions on the draft code, being a date no earlier than 30 working days after the date on which the notice is first published in a daily newspaper in accordance with subsection (3)⁠(a); and
+  - **(e)** the closing date for the receipt by the National Animal Welfare Advisory Committee of submissions on the draft code, being a date no earlier than 30 working days after the date on which the notice is first published in a daily newspaper in accordance with subsection (3)﻿(a); and
 
   - **(f)** the address of the place to which submissions on the draft code may be delivered or sent.
 

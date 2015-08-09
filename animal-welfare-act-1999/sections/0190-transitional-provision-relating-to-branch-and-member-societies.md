@@ -14,10 +14,10 @@
 
   - **(c)** any person appointed in accordance with a recommendation made under subsection (1) by that incorporated society continues to hold office as an inspector or auxiliary officer,—
 
-  to be an approved organisation for the purposes of sections 53(2)⁠(a), 101(6), 126(2), 127(6)⁠(a), 133(3)⁠(a), 141, 142, 171, and 172.
+  to be an approved organisation for the purposes of sections 53(2)﻿(a), 101(6), 126(2), 127(6)﻿(a), 133(3)﻿(a), 141, 142, 171, and 172.
 
 ## History
 
 - Section 190 heading: amended, on 27 September 2001, by section 6(2) of the Animal Welfare Amendment Act 2001 (2001 No 52).
 - Section 190(1): amended, on 27 September 2001, by section 6(1) of the Animal Welfare Amendment Act 2001 (2001 No 52).
-- Section 190(2)⁠(a): amended, on 27 September 2001, by section 6(1) of the Animal Welfare Amendment Act 2001 (2001 No 52).
+- Section 190(2)﻿(a): amended, on 27 September 2001, by section 6(1) of the Animal Welfare Amendment Act 2001 (2001 No 52).

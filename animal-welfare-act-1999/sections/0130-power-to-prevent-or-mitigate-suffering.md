@@ -8,7 +8,7 @@
 
 - **(1A)** If an inspector proposes to destroy, or require the destruction of, an animal under subsection (1), the inspector must ensure that the process in section 138 is followed before the animal is destroyed (as if that section applied).
 
-- **(1B)** Without limiting section 185, a notice under subsection (1)⁠(b) may be served on a person by—
+- **(1B)** Without limiting section 185, a notice under subsection (1)﻿(b) may be served on a person by—
 
   - **(a)** delivering it personally to the person:
 
@@ -26,7 +26,7 @@
 
   - **(c)** service by post is deemed to occur at the time at which the notice would have been delivered in the ordinary course of the post.
 
-- **(2)** A person commits an offence who, without reasonable excuse, fails to comply with any requirement of an inspector under subsection (1)⁠(b).
+- **(2)** A person commits an offence who, without reasonable excuse, fails to comply with any requirement of an inspector under subsection (1)﻿(b).
 
 - **(3)** A person who commits an offence against subsection (2) is liable on conviction,—
 
@@ -36,8 +36,8 @@
 
 ## History
 
-- Section 130(1)⁠(a): amended, on 1 October 2012, by section 195(1) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 130(1)⁠(b): amended, on 1 October 2012, by section 195(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 130(1)﻿(a): amended, on 1 October 2012, by section 195(1) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 130(1)﻿(b): amended, on 1 October 2012, by section 195(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 130(1A): inserted, on 10 May 2015, by section 49(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 130(1B): inserted, on 10 May 2015, by section 49(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 130(1C): inserted, on 10 May 2015, by section 49(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 157(3): amended, on 1 October 2008, pursuant to section 116(a)⁠(ii) of the Policing Act 2008 (2008 No 72).
+- Section 157(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 157(4): replaced, on 10 May 2015, by section 57 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 157(5): inserted, on 10 May 2015, by section 57 of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

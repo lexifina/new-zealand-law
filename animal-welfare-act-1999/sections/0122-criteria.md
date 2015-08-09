@@ -30,7 +30,7 @@
 
 ## History
 
-- Section 122(1)⁠(a): replaced, on 10 May 2015, by section 43(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 122(1)﻿(a): replaced, on 10 May 2015, by section 43(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 122(3): inserted, on 10 May 2015, by section 43(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 122(4): inserted, on 10 May 2015, by section 43(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 122(5): inserted, on 10 May 2015, by section 43(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
