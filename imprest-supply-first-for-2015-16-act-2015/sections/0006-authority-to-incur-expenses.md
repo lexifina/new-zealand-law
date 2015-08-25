@@ -1,5 +1,7 @@
 # Section 6: Authority to incur expenses
 
-- **(1)** Expenses may, during the 2015/16 year, be incurred in advance of appropriation in relation to any Vote.
+*[repealed]*
 
-- **(2)** Expenses incurred under subsection (1) must not exceed in the aggregate the sum of $14,800 million.
+## History
+
+- Section 6: repealed, on 25 August 2015, by section 3(1).
