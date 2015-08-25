@@ -1,6 +1,6 @@
 # Schedule 2: Validation of expenses incurred without appropriation but with authority of Imprest Supply Act during 2013/14 financial year
 
-*Made under s 7(2)⁠(a), (3)*
+*Made under s 7(2)﻿(a), (3)*
 
 | *Column 1* |  | *Column 2* |  | *Column 3* |  | *Column 4* |
 | --- | --- | --- | --- | --- | --- | --- |

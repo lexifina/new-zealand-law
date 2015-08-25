@@ -10,4 +10,4 @@
 
     - **(i)** was incurred for paid parental leave payments in respect of Vote Revenue without appropriation, or other authority, by or under an Act; and
 
-    - **(ii)** is in addition to the amount referred to in section 9(2)⁠(a)⁠(i) of the Appropriation (2012/13 Financial Review) Act 2014.
+    - **(ii)** is in addition to the amount referred to in section 9(2)﻿(a)﻿(i) of the Appropriation (2012/13 Financial Review) Act 2014.

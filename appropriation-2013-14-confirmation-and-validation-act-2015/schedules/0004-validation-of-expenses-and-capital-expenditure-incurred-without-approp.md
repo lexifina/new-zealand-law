@@ -1,6 +1,6 @@
 # Schedule 4: Validation of expenses and capital expenditure incurred without appropriation and without authority of Imprest Supply Act during 2013/14 financial year
 
-*Made under s 8(2)⁠(a)⁠(ii), (3)*
+*Made under s 8(2)﻿(a)﻿(ii), (3)*
 
 | *Column 1* |  | *Column 2* |  | *Column 3* |  | *Column 4* |
 | --- | --- | --- | --- | --- | --- | --- |
