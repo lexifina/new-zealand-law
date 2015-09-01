@@ -16,6 +16,6 @@
 
   - **(c)** stating (directly or by description) a place or places on the premises at which drinking water is to be freely available to customers, while alcohol is being supplied free as a sample on the premises.
 
-- **(3)** In deciding the conditions under subsection (2)(a) subject to which a licence is to be issued, the licensing authority or licensing committee concerned may have regard to the site of the premises in relation to neighbouring land use.
+- **(3)** In deciding the conditions under subsection (2)﻿(a) subject to which a licence is to be issued, the licensing authority or licensing committee concerned may have regard to the site of the premises in relation to neighbouring land use.
 
-- **(4)** Subsection (1)(b) is subject to the Human Rights Act 1993.
+- **(4)** Subsection (1)﻿(b) is subject to the Human Rights Act 1993.

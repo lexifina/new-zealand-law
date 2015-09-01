@@ -8,9 +8,9 @@
 
 - **(2)** If subsection (6) applies to a local alcohol policy (or an amendment of a local alcohol policy),—
 
-  - **(a)** the element or elements (or modification or modifications) by virtue of which that subsection applies must not be brought into effect under subsection (1)(b) on a day earlier than the day 3 months after the day on which public notice of its adoption was given; but
+  - **(a)** the element or elements (or modification or modifications) by virtue of which that subsection applies must not be brought into effect under subsection (1)﻿(b) on a day earlier than the day 3 months after the day on which public notice of its adoption was given; but
 
-  - **(b)** the rest of the policy or amendment may be brought into effect under subsection (1)(b) on any day stated by resolution.
+  - **(b)** the rest of the policy or amendment may be brought into effect under subsection (1)﻿(b) on any day stated by resolution.
 
 - **(3)** Subsection (2) overrides subsection (1).
 

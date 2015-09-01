@@ -1,6 +1,6 @@
 # Section 402: Content of fees regulations
 
-- **(1)** Regulations under section 397(1)(b) or (c)—
+- **(1)** Regulations under section 397(1)﻿(b) or (c)—
 
   - **(a)** may do anything reasonably necessary to ensure that, so far as is practicable, the total costs of the licensing authority are recovered out of the fees paid to it under this Act:
 
@@ -40,4 +40,4 @@
 
 - **(2)** Subparagraphs (i) to (vi) of paragraph (c) of subsection (1) do not limit or affect the generality of that paragraph.
 
-- **(3)** Subsection (1) does not limit or affect the generality of section 397(1)(b) or (c).
+- **(3)** Subsection (1) does not limit or affect the generality of section 397(1)﻿(b) or (c).

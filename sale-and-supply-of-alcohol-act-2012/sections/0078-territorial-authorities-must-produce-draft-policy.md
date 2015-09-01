@@ -20,4 +20,4 @@
 
 - **(3)** For the purposes of subsection (2), a district's residents include people who have holiday homes there.
 
-- **(4)** The authority must not produce a draft policy without having consulted the Police, inspectors, and Medical Officers of Health, each of whom must, if asked by the authority to do so, make reasonable efforts to give the authority any information they hold relating to any of the matters stated in subsection (2)(c) to (g).
+- **(4)** The authority must not produce a draft policy without having consulted the Police, inspectors, and Medical Officers of Health, each of whom must, if asked by the authority to do so, make reasonable efforts to give the authority any information they hold relating to any of the matters stated in subsection (2)﻿(c) to (g).

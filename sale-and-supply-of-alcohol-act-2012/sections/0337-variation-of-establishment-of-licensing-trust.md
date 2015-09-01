@@ -26,7 +26,7 @@
 
 - **(2)** The boundaries of any ward must coincide with the boundaries of the current statistical meshblock areas determined by Statistics New Zealand and used for parliamentary electoral purposes (**meshblocks**).
 
-- **(3)** In relation to a variation under subsection (1)(d)(ii) or (1)(e), the Minister must give the requisite advice only on the recommendation of the Local Government Commission (the **Commission**) made in accordance with subsection (4).
+- **(3)** In relation to a variation under subsection (1)﻿(d)﻿(ii) or (1)﻿(e), the Minister must give the requisite advice only on the recommendation of the Local Government Commission (the **Commission**) made in accordance with subsection (4).
 
 - **(4)** The Commission may from time to time review the boundaries of wards or proposed wards of a licensing trust and, after consulting with affected persons (including the members of each trust, any affected licensees, and the trust's electoral officer), may recommend,—
 

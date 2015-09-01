@@ -40,4 +40,4 @@
 
   - **(b)** **described** means described under section 113; and
 
-  - **(c)** **designated** means designated under section 113(3)(b).
+  - **(c)** **designated** means designated under section 113(3)﻿(b).

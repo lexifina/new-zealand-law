@@ -18,7 +18,7 @@
 
   - **(c)** any other objector who requests a copy; and
 
-  - **(d)** each person referred to in section 202(4)(c).
+  - **(d)** each person referred to in section 202(4)﻿(c).
 
 - **(4)** The licensing authority must take all reasonably practicable steps to ensure that copies of its decisions are publicly available.
 

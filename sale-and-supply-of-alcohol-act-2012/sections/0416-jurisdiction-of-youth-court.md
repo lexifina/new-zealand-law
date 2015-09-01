@@ -8,6 +8,6 @@
 
 - **(3)** Section 272(5) is amended by—
 
-  - **(a)** inserting or (d) after (3)(c); and
+  - **(a)** inserting or (d) after (3)﻿(c); and
 
-  - **(b)** inserting or an infringement offence referred to in subsection (3)(d) after imprisonment.
+  - **(b)** inserting or an infringement offence referred to in subsection (3)﻿(d) after imprisonment.

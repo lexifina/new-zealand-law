@@ -20,7 +20,7 @@
 
   - **(f)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** Regulations under subsection (1)(d)—
+- **(2)** Regulations under subsection (1)﻿(d)—
 
   - **(a)** may apply differently to different sales, depending on whether they are made by people in their capacity as manufacturer, wholesaler, holder of an off-licence, or holder of an on-licence or club licence:
 
@@ -32,7 +32,7 @@
 
     - **(ii)** prescribe penalties (being fines not exceeding $20,000) for committing the offences.
 
-- **(3)** Regulations made under subsection (1)(f) for the purposes of the definition in section 5(1) of public notice may prescribe different requirements for different matters, by reference to either or both of the following:
+- **(3)** Regulations made under subsection (1)﻿(f) for the purposes of the definition in section 5(1) of public notice may prescribe different requirements for different matters, by reference to either or both of the following:
 
   - **(a)** the kind of licence to which the notice relates:
 

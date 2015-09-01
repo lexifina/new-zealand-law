@@ -1,6 +1,6 @@
 # Section 282: Hearing for suspension or cancellation under section 281
 
-- **(1)** A certificate of the conviction included in the report of the Police under section 281(3)(a) is conclusive evidence that the licensee or manager or person committed the offence referred to in the certificate.
+- **(1)** A certificate of the conviction included in the report of the Police under section 281(3)﻿(a) is conclusive evidence that the licensee or manager or person committed the offence referred to in the certificate.
 
 - **(2)** At the conclusion of the hearing, the licensing authority may make an order under subsection (3) if—
 

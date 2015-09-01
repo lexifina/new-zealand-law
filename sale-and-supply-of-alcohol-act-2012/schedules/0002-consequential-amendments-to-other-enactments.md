@@ -8,17 +8,13 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 **liquor** means alcohol within the meaning of section 5(1) of the Sale and Supply of Alcohol Act 2012
 
-.
-
-Section 8(1)(g): omit Sale of Liquor Act 1989 and substitute Sale and Supply of Alcohol Act 2012.
+Section 8(1)﻿(g): omit Sale of Liquor Act 1989 and substitute Sale and Supply of Alcohol Act 2012.
 
 ### Alcoholism and Drug Addiction Act 1966 (1966 No 97)
 
 Section 2: insert in its appropriate alphabetical order:
 
 **alcohol** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012:
-
-.
 
 Definition of **alcoholic** in section 2: omit alcoholic liquor and substitute alcohol.
 
@@ -34,8 +30,6 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 **alcohol** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012
 
-.
-
 Heading above section 51: omit *alcoholic liquor* and substitute *alcohol*.
 
 Section 52(1) and the heading to that section: omit alcoholic liquor and substitute alcohol.
@@ -44,7 +38,7 @@ Section 52(2): omit liquor and substitute alcohol.
 
 ### Auckland Domain Act 1987 (1987 No 7)
 
-Section 11(1)(d): omit intoxicating liquor and substitute alcohol (within the meaning of section 5 of the Sale and Supply of Alcohol Act 2012).
+Section 11(1)﻿(d): omit intoxicating liquor and substitute alcohol (within the meaning of section 5 of the Sale and Supply of Alcohol Act 2012).
 
 ### Auctioneers Act 1928 (1928 No 29)
 
@@ -58,9 +52,7 @@ Section 2(1): insert in its appropriate alphabetical order:
 
 **alcohol** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012
 
-.
-
-Section 21(1)(e)(v): omit liquor and substitute alcohol.
+Section 21(1)﻿(e)﻿(v): omit liquor and substitute alcohol.
 
 ### Civil Aviation Act 1990 (1990 No 98)
 
@@ -80,13 +72,13 @@ Section 96: repeal and substitute:
 
 - **(3)** The Governor-General may, from time to time, by Order in Council, make regulations for either or both of the following purposes:
 
-  - **(a)** prescribing the circumstances and conditions relating to the control of the sale of alcohol at international airports to passengers on aircraft departing from or arriving in New Zealand who are of or over the age referred to in subsection (1)(a) or (b) (as the case requires):
+  - **(a)** prescribing the circumstances and conditions relating to the control of the sale of alcohol at international airports to passengers on aircraft departing from or arriving in New Zealand who are of or over the age referred to in subsection (1)﻿(a) or (b) (as the case requires):
 
   - **(b)** prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $1,000, that may, on conviction, be imposed in respect of any such offence.
 
 - **(4)** A person commits an offence who—
 
-  - **(a)** sells alcohol at any international airport to any passenger on an aircraft departing from or arriving in New Zealand who is under the age referred to in subsection (1)(a) or (b) (as the case requires); or
+  - **(a)** sells alcohol at any international airport to any passenger on an aircraft departing from or arriving in New Zealand who is under the age referred to in subsection (1)﻿(a) or (b) (as the case requires); or
 
   - **(b)** fails to comply with subsection (2).
 
@@ -96,15 +88,13 @@ Section 96: repeal and substitute:
 
 ### Corrections Act 2004 (2004 No 50)
 
-Section 45(1)(d): repeal and substitute:
+Section 45(1)﻿(d): repeal and substitute:
 
 - **(d)** alcohol; or
 
-.
-
 ### Customs and Excise Act 1996 (1996 No 27)
 
-Paragraph (c)(ii) of the definition of *manufacture* in section 2(1): omit Sale of Liquor Act 1989 and substitute Sale and Supply of Alcohol Act 2012.
+Paragraph (c)﻿(ii) of the definition of *manufacture* in section 2(1): omit Sale of Liquor Act 1989 and substitute Sale and Supply of Alcohol Act 2012.
 
 ### Defence Act 1990 (1990 No 28)
 
@@ -112,9 +102,9 @@ Heading to section 89: omit *liquor* and substitute *alcohol*.
 
 Section 89(1): omit alcoholic liquor in each place where it appears and substitute in each case alcohol.
 
-Section 89(1)(c): omit liquor and substitute alcohol.
+Section 89(1)﻿(c): omit liquor and substitute alcohol.
 
-Section 89(2)(c): omit liquor in each place where it appears and substitute in each case alcohol.
+Section 89(2)﻿(c): omit liquor in each place where it appears and substitute in each case alcohol.
 
 Section 89(5): omit liquor in each place where it appears and substitute in each case alcohol.
 
@@ -140,17 +130,13 @@ Section 4(1): insert in its appropriate alphabetical order:
 
 **approved evidence of age document** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012
 
-.
-
-Paragraph (b)(iva) of the definition of **key person** in section 4(1): repeal and substitute:
+Paragraph (b)﻿(iva) of the definition of **key person** in section 4(1): repeal and substitute:
 
 - **(iva)** any other person whom the Secretary reasonably believes to have a significant interest in the management, ownership, or operation of a venue operator, except for the following persons holding office, elected, or appointed under the Sale and Supply of Alcohol Act 2012:
 
   - **(A)** a member of a licensing trust elected in accordance with sections 308 to 314 of that Act or appointed under section 315 of that Act; or
 
   - **(B)** a trustee of a community trust holding office under section 369 of that Act or elected in accordance with sections 370 to 373 of that Act or appointed under section 374 of that Act:
-
-.
 
 Section 4(2): repeal.
 
@@ -170,11 +156,9 @@ Section 2: insert in its appropriate alphabetical order:
 
 **alcohol** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012:
 
-.
-
 Section 2: omit liquor in each place where it appears and substitute in each case alcohol.
 
-Section 3(2)(c): omit general.
+Section 3(2)﻿(c): omit general.
 
 Section 3(2): omit Sale of Liquor Act 1989 and substitute Sale and Supply of Alcohol Act 2012.
 
@@ -202,41 +186,35 @@ Section 2: insert in its appropriate alphabetical order:
 
 **liquor** means alcohol within the meaning of section 5(1) of the Sale and Supply of Alcohol Act 2012
 
-.
-
 ### Misuse of Drugs Amendment Act 2005 (2005 No 81)
 
 Section 31: insert in its appropriate alphabetical order:
 
 **alcohol** has the meaning given to it by section 5(1) of the Sale and Supply of Alcohol Act 2012
 
-.
-
-Paragraph (b)(vii) of the definition of *substance* in section 31: repeal and substitute:
+Paragraph (b)﻿(vii) of the definition of *substance* in section 31: repeal and substitute:
 
 - **(vii)** alcohol:
 
-.
-
-Section 37(2)(a): omit (within the meaning of section 2A of the Sale of Liquor Act 1989).
+Section 37(2)﻿(a): omit (within the meaning of section 2A of the Sale of Liquor Act 1989).
 
 Section 37: insert after subsection (4):
 
 - **(5)** In this section, **approved evidence of age document** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012.
 
-Section 40(2)(a): omit (within the meaning of section 2A of the Sale of Liquor Act 1989).
+Section 40(2)﻿(a): omit (within the meaning of section 2A of the Sale of Liquor Act 1989).
 
 Section 40: insert after subsection (4):
 
 - **(5)** In this section, **approved evidence of age document** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012.
 
-Section 62(1)(b)(ii): omit liquor and substitute alcohol.
+Section 62(1)﻿(b)﻿(ii): omit liquor and substitute alcohol.
 
-Section 62(1)(l)(i): omit liquor and substitute alcohol.
+Section 62(1)﻿(l)﻿(i): omit liquor and substitute alcohol.
 
 ### New Zealand Railways Corporation Act 1981 (1981 No 119)
 
-Section 115(1)(e): omit intoxicating liquor in each place where it appears and substitute in each case alcohol.
+Section 115(1)﻿(e): omit intoxicating liquor in each place where it appears and substitute in each case alcohol.
 
 Section 115: insert after subsection (2):
 
@@ -274,7 +252,7 @@ Section 72(3): omit Sale of Liquor Act 1989 and substitute Sale and Supply of Al
 
 ### Reserves Act 1977 (1977 No 66)
 
-Section 106(1)(f): omit intoxicating liquor and substitute alcohol (within the meaning of section 5(1) of the Sale and Supply of Alcohol Act 2012).
+Section 106(1)﻿(f): omit intoxicating liquor and substitute alcohol (within the meaning of section 5(1) of the Sale and Supply of Alcohol Act 2012).
 
 ### Residential Tenancies Act 1986 (1986 No 120)
 
@@ -293,21 +271,15 @@ Definition of *goods* in section 2: omit and substitute:
 
 **goods** includes all personal chattels other than alcohol (within the meaning of the Sale and Supply of Alcohol Act 2012), money, and things in action
 
-.
-
 ### Smoke-free Environments Act 1990 (1990 No 108)
 
 Definition of *licensed premises* in section 2(1): omit and substitute:
 
 **licensed premises** means any premises, or any part of any premises, on which alcohol is sold pursuant to a licence under the Sale and Supply of Alcohol Act 2012
 
-.
-
 Section 2(1): insert in its appropriate alphabetical order:
 
 **approved evidence of age document** has the meaning given by section 5(1) of the Sale and Supply of Alcohol Act 2012
-
-.
 
 Section 30(2A): omit (within the meaning of section 2A of the Sale of Liquor Act 1989).
 

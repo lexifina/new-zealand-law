@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Sale and Supply of Alcohol (Rugby World Cup 2015 Extended Trading Hours) Amendment Act 2015
+
 Sale and Supply of Alcohol Amendment Act 2015
 
 Auctioneers Act 2013 (2013 No 148): section 28(3)

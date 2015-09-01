@@ -38,6 +38,6 @@
 
   - **(b)** stating (directly or by description) a place or places on the premises at which drinking water is to be freely available to customers while the event (or any of the events) described in it is taking place.
 
-- **(4)** In deciding the conditions under subsection (3)(a) subject to which a licence is to be issued, the licensing committee concerned may have regard to the site of the premises in relation to neighbouring land use.
+- **(4)** In deciding the conditions under subsection (3)﻿(a) subject to which a licence is to be issued, the licensing committee concerned may have regard to the site of the premises in relation to neighbouring land use.
 
-- **(5)** Subsection (1)(b) is subject to the Human Rights Act 1993.
+- **(5)** Subsection (1)﻿(b) is subject to the Human Rights Act 1993.

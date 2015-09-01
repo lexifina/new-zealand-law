@@ -18,6 +18,6 @@
 
 - **(5)** A person commits an offence and is liable on conviction to a fine of not more than $2,000 who, being the licensee or a manager of any licensed premises, without reasonable excuse, refuses or fails—
 
-  - **(a)** to produce the licence or any document when required to do so under subsection (3)(a); or
+  - **(a)** to produce the licence or any document when required to do so under subsection (3)﻿(a); or
 
-  - **(b)** to provide any assistance or information when required to do so under subsection (3)(b).
+  - **(b)** to provide any assistance or information when required to do so under subsection (3)﻿(b).

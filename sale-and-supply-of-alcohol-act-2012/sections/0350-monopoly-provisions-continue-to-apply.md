@@ -28,11 +28,11 @@
 
   - **(d)** the licensing trust must not spend or distribute any of its net profits under section 307 outside the trust district.
 
-- **(2)** Every off-licence issued under subsection (1)(b)(ia) must be issued subject to a condition that alcohol must not be sold or delivered on or from the premises for which the licence is held unless it is alcohol of a kind that, immediately before the commencement of the Sale of Liquor Act 1989, could have been sold or delivered under a wine reseller's licence granted under the Sale of Liquor Act 1962.
+- **(2)** Every off-licence issued under subsection (1)﻿(b)﻿(ia) must be issued subject to a condition that alcohol must not be sold or delivered on or from the premises for which the licence is held unless it is alcohol of a kind that, immediately before the commencement of the Sale of Liquor Act 1989, could have been sold or delivered under a wine reseller's licence granted under the Sale of Liquor Act 1962.
 
 - **(3)** A licence must, if renewed, be renewed subject to a condition that alcohol must not be sold or delivered on or from the premises for which the licence is held unless it is alcohol of a kind that, immediately before the commencement of the Sale of Liquor Act 1989, could have been sold or delivered under a wine reseller's licence granted under the Sale of Liquor Act 1962, if it is—
 
-  - **(a)** an off-licence issued under subsection (1)(b)(ia) of this section or section 216(b)(iii) of the Sale of Liquor Act 1989; or
+  - **(a)** an off-licence issued under subsection (1)﻿(b)﻿(ia) of this section or section 216(b)﻿(iii) of the Sale of Liquor Act 1989; or
 
   - **(b)** a licence to which subsection (4) applies.
 
@@ -44,7 +44,7 @@
 
 ## History
 
-- Section 350(1)(b)(ia): inserted, on 5 December 2013, by section 5(1) of the Sale and Supply of Alcohol Amendment Act 2013 (2013 No 131).
+- Section 350(1)﻿(b)﻿(ia): inserted, on 5 December 2013, by section 5(1) of the Sale and Supply of Alcohol Amendment Act 2013 (2013 No 131).
 - Section 350(2): inserted, on 5 December 2013, by section 5(2) of the Sale and Supply of Alcohol Amendment Act 2013 (2013 No 131).
 - Section 350(3): inserted, on 5 December 2013, by section 5(2) of the Sale and Supply of Alcohol Amendment Act 2013 (2013 No 131).
 - Section 350(4): inserted, on 5 December 2013, by section 5(2) of the Sale and Supply of Alcohol Amendment Act 2013 (2013 No 131).

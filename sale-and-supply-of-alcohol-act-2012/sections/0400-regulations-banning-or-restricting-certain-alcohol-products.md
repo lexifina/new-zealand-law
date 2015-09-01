@@ -28,7 +28,7 @@
 
   - **(g)** the state in which it is sold or supplied.
 
-- **(4)** Subsection (3)(f) does not prevent the description of a kind of product not (or not necessarily) sold or supplied in containers.
+- **(4)** Subsection (3)﻿(f) does not prevent the description of a kind of product not (or not necessarily) sold or supplied in containers.
 
 - **(5)** Before recommending the making of regulations of a kind described in subsection (1), the Minister must, to the extent that is reasonably practicable having regard to the circumstances of the particular case, consult the persons the Minister has reason to believe are representative of interests likely to be substantially affected by the regulations.
 

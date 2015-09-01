@@ -18,6 +18,6 @@
 
   - **(f)** for premises that (in the opinion of the licensing authority or licensing committee concerned) are a grocery store.
 
-- **(2)** Premises for which (by virtue of section 350(b)(i)) an off-licence must not be issued except to a licensing trust can still be premises for which (by virtue of subsection (1)) an off-licence may be issued.
+- **(2)** Premises for which (by virtue of section 350(b)﻿(i)) an off-licence must not be issued except to a licensing trust can still be premises for which (by virtue of subsection (1)) an off-licence may be issued.
 
 - **(3)** Section 36 overrides subsection (1).

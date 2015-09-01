@@ -14,7 +14,7 @@
 
   - **(d)** believes on reasonable grounds that he or she has the express consent of the parent or guardian of the minor, and supplies the alcohol in a responsible manner.
 
-- **(4)** When considering for the purposes of subsection (3)(a), (c), or (d) whether alcohol was supplied to any person in a responsible manner, the court may, in relation to the occasion on which the alcohol was supplied, take into account the following:
+- **(4)** When considering for the purposes of subsection (3)﻿(a), (c), or (d) whether alcohol was supplied to any person in a responsible manner, the court may, in relation to the occasion on which the alcohol was supplied, take into account the following:
 
   - **(a)** the steps taken by the supplier to supervise the consumption of alcohol:
 

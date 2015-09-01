@@ -26,7 +26,7 @@
 
   - **(f)** promotes or advertises alcohol in a manner aimed at, or that has, or is likely to have, special appeal to, minors.
 
-- **(2)** Subsection (1)(e) does not apply to a loyalty programme that provides rewards or discounts, unless the rewards or discounts apply only or primarily to alcohol.
+- **(2)** Subsection (1)﻿(e) does not apply to a loyalty programme that provides rewards or discounts, unless the rewards or discounts apply only or primarily to alcohol.
 
 - **(3)** A person who commits an offence against this section is liable on conviction,—
 

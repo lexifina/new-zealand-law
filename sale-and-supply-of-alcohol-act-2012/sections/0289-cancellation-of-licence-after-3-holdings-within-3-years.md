@@ -10,7 +10,7 @@
 
 - **(2)** The licensing authority may cancel the licensee's licence if—
 
-  - **(a)** the licensing authority makes a negative holding that is the subject of the application referred to in subsection (1)(a) in relation to the licensee; and
+  - **(a)** the licensing authority makes a negative holding that is the subject of the application referred to in subsection (1)﻿(a) in relation to the licensee; and
 
   - **(b)** 2 other negative holdings have been made in relation to the licensee in respect of incidents occurring during the period of 3 years ending immediately before the day on which the incident giving rise to the negative holding referred to in paragraph (a) occurred; and
 

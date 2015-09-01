@@ -16,7 +16,7 @@
 
   - **(e)** all proceedings by or against the licensing trust may be carried on or prosecuted by or against the community trust.
 
-- **(4)** To avoid doubt, in the case of a licensing trust to which sections 349 and 350 apply, subsection (3)(d) does not apply to the exclusive right referred to in section 349(2).
+- **(4)** To avoid doubt, in the case of a licensing trust to which sections 349 and 350 apply, subsection (3)﻿(d) does not apply to the exclusive right referred to in section 349(2).
 
 - **(5)** Nothing authorised or effected under this section—
 

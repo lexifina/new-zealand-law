@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 39(1)(b): amended, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).
+- Section 39(1)﻿(b): amended, on 18 December 2013, by section 28(3) of the Auctioneers Act 2013 (2013 No 148).

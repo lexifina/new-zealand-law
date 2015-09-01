@@ -11,3 +11,9 @@
   - **(a)** the premises are situated in a district where there is in force a local alcohol policy containing an element that has the effect of stating maximum trading hours for the premises; but
 
   - **(b)** the licence has been issued subject to a condition or conditions to the effect that some more restrictive maximum trading hours must be observed.
+
+- **(3)** This section is overridden by sections 45A to 45G (Rugby World Cup 2015 extended trading hours).
+
+## History
+
+- Section 45(3): inserted, on 1 September 2015, by section 9 of the Sale and Supply of Alcohol (Rugby World Cup 2015 Extended Trading Hours) Amendment Act 2015 (2015 No 69).
