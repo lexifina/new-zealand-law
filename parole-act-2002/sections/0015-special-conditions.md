@@ -1,6 +1,6 @@
 # Section 15: Special conditions
 
-- **(1)** If the Board imposes standard release conditions on an offender, the Board may (subject to subsections (2) and (4)) impose any 1 or more special conditions on the offender.
+- **(1)** The Board may (subject to subsections (2) and (4)) impose any 1 or more special conditions on an offender.
 
 - **(2)** A special condition must not be imposed unless it is designed to—
 
@@ -46,7 +46,7 @@
 
 ## History
 
-- Section 15(1): amended, on 1 October 2007, by section 11(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 15(1): replaced, on 2 September 2015, by section 7 of the Parole Amendment Act 2015 (2015 No 4).
 - Section 15(2)﻿(c): replaced, on 12 December 2014, by section 5(1) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 15(2)﻿(d): inserted, on 12 December 2014, by section 5(1) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 15(3)﻿(ab): inserted, on 1 October 2007, by section 11(2) of the Parole Amendment Act 2007 (2007 No 28).

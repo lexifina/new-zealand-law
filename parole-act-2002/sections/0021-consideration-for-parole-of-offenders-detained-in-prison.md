@@ -2,7 +2,7 @@
 
 - **(1)** The Board must, as soon as practicable after the parole eligibility date of an offender who is detained in a prison, consider the offender for release on parole.
 
-- **(2)** The Board must consider for parole every offender who is detained in a prison at least once in every 12 months after the offender's last parole hearing unless, when the offender is due to be considered,—
+- **(2)** The Board must consider for parole every offender who is detained in a prison at least once in every 2 years after the offender's last parole hearing unless, when the offender is due to be considered,—
 
   - **(a)** the offender has a new parole eligibility date that is more than 12 months after his or her last parole hearing (in which case subsection (1) applies); or
 
@@ -16,4 +16,5 @@
 
 - Section 21 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 21(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 21(2): amended, on 2 September 2015, by section 10 of the Parole Amendment Act 2015 (2015 No 4).
 - Section 21(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

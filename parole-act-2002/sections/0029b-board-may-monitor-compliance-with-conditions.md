@@ -14,7 +14,7 @@
 
   - **(a)** is a special condition imposed on the offender; and
 
-  - **(b)** is conducted in accordance with any directions given by the Board, including, without limitation, that the offender attend otherwise than in person (for instance, by telephone or video link); and
+  - **(b)** is conducted in accordance with any directions given by the Board; and
 
   - **(c)** is not subject to sections 43 to 50B; but
 
@@ -45,4 +45,5 @@
 ## History
 
 - Section 29B: inserted, on 1 October 2007, by section 19 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 29B(4)﻿(b): replaced, on 2 September 2015, by section 16 of the Parole Amendment Act 2015 (2015 No 4).
 - Section 29B(6A): inserted, on 22 January 2014, by section 50 of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).

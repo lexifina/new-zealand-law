@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Parole Amendment Act 2015
+
 Parole (Extended Supervision Orders) Amendment Act 2014
 
 Parole Amendment Act 2014

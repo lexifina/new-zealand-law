@@ -8,12 +8,21 @@
 
 - **(4)** If an offender is released in accordance with subsection (1) or subsection (2),—
 
-  - **(a)** the offender is released on parole under section 28 and the Board must impose release conditions under section 29 accordingly; but
+  - **(a)** the offender is released on parole and the Board may—
+
+    - **(i)** specify a period for which the standard conditions are in force; and
+
+    - **(ii)** impose special conditions under section 29AA (if any); but
 
   - **(b)** the actual date of release is determined under sections 51(2) and 52 as if the offender were being released at his or her statutory release date.
 
-- **(5)** If for any reason an offender is released in accordance with subsection (1) or subsection (2) before the Board has imposed release conditions as required by subsection (4)﻿(a), then,—
+- **(5)** If for any reason an offender is released in accordance with subsection (1) or subsection (2) before the Board has made a determination required under subsection (4)﻿(a), then,—
 
   - **(a)** if the offender was, at the start date of the sentence (or earliest applicable sentence), subject to any release conditions, the Board is deemed to have reimposed those release conditions for the remainder of the period for which they were originally imposed; and
 
   - **(b)** if the offender was not, at the start date of the sentence (or earliest applicable sentence), subject to release conditions, the offender is not subject to release conditions when he or she is released under subsection (1) or subsection (2).
+
+## History
+
+- Section 19(4)﻿(a): replaced, on 2 September 2015, by section 9(1) of the Parole Amendment Act 2015 (2015 No 4).
+- Section 19(5): amended, on 2 September 2015, by section 9(2) of the Parole Amendment Act 2015 (2015 No 4).

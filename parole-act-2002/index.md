@@ -55,15 +55,18 @@
 
 - [Section 20: Parole eligibility date](sections/0020-parole-eligibility-date.md)
 - [Section 21: Consideration for parole of offenders detained in prison](sections/0021-consideration-for-parole-of-offenders-detained-in-prison.md)
+- [Section 21A: Board must specify date by which offender must be further considered for parole](sections/0021a-board-must-specify-date-by-which-offender-must-be-further-considered-f.md)
 - [Section 22: Date of hearings](sections/0022-date-of-hearings.md)
 - [Section 23: No consideration for parole of offenders on compassionate release](sections/0023-no-consideration-for-parole-of-offenders-on-compassionate-release.md)
 - [Section 24: Consideration of offenders unlawfully at large when due to be considered for parole](sections/0024-consideration-of-offenders-unlawfully-at-large-when-due-to-be-consider.md)
 - [Section 25: Early referral and consideration for parole](sections/0025-early-referral-and-consideration-for-parole.md)
 - [Section 26: Other times when Board may consider offenders for parole](sections/0026-other-times-when-board-may-consider-offenders-for-parole.md)
-- [Section 27: Postponement of consideration for parole](sections/0027-postponement-of-consideration-for-parole.md)
-- [Section 27A: Consideration of offenders for parole during epidemic](sections/0027a-consideration-of-offenders-for-parole-during-epidemic.md)
+- [Section 27: Board may make postponement order](sections/0027-board-may-make-postponement-order.md)
+- [Section 27A: Procedure for making postponement order](sections/0027a-procedure-for-making-postponement-order.md)
+- [Section 27B: Consideration of offenders for parole during epidemic](sections/0027b-consideration-of-offenders-for-parole-during-epidemic.md)
 - [Section 28: Direction for release on parole](sections/0028-direction-for-release-on-parole.md)
-- [Section 29: Release conditions applying to parole](sections/0029-release-conditions-applying-to-parole.md)
+- [Section 29: Standard release conditions](sections/0029-standard-release-conditions.md)
+- [Section 29AA: Special release conditions](sections/0029aa-special-release-conditions.md)
 - [Section 29A: Release conditions for person to whom extended supervision order applies](sections/0029a-release-conditions-for-person-to-whom-extended-supervision-order-appli.md)
 - [Section 29B: Board may monitor compliance with conditions](sections/0029b-board-may-monitor-compliance-with-conditions.md)
 - [Section 30: Release conditions applying to offenders detained in hospital or secure facility who are released on parole](sections/0030-release-conditions-applying-to-offenders-detained-in-hospital-or-secur.md)
@@ -89,14 +92,16 @@
 *Procedures for certain hearings*
 
 - [Section 42: Application of procedures set out in sections 43 to 50](sections/0042-application-of-procedures-set-out-in-sections-43-to-50.md)
-- [Section 43: Start of process](sections/0043-start-of-process.md)
+- [Section 43: Preparation for hearings](sections/0043-preparation-for-hearings.md)
 - [Section 43A: Consultation and disclosure necessary to provide reports](sections/0043a-consultation-and-disclosure-necessary-to-provide-reports.md)
 - [Section 44: Information for victims](sections/0044-information-for-victims.md)
-- [Section 45: Decision on type of hearing](sections/0045-decision-on-type-of-hearing.md)
-- [Section 46: Review of decision on type of hearing](sections/0046-review-of-decision-on-type-of-hearing.md)
-- [Section 47: Interviews before hearings](sections/0047-interviews-before-hearings.md)
-- [Section 48: Unattended hearings](sections/0048-unattended-hearings.md)
-- [Section 49: Attended hearing](sections/0049-attended-hearing.md)
+- [Section 45: Decision on type of hearing](sections/0045-decision-on-type-of-hearing.md) *(repealed)*
+- [Section 46: Review of decision on type of hearing](sections/0046-review-of-decision-on-type-of-hearing.md) *(repealed)*
+- [Section 47: Interviews before hearings](sections/0047-interviews-before-hearings.md) *(repealed)*
+- [Section 48: Unattended hearings](sections/0048-unattended-hearings.md) *(repealed)*
+- [Section 49: Hearings](sections/0049-hearings.md)
+- [Section 49A: Adjournment to obtain further information](sections/0049a-adjournment-to-obtain-further-information.md)
+- [Section 49B: Hearing to impose release conditions](sections/0049b-hearing-to-impose-release-conditions.md)
 - [Section 50: Decisions must be notified](sections/0050-decisions-must-be-notified.md)
 - [Section 50A: Submissions from, and interviews with, certain victims](sections/0050a-submissions-from-and-interviews-with-certain-victims.md)
 - [Section 50B: Decisions to be notified to certain victims](sections/0050b-decisions-to-be-notified-to-certain-victims.md)
@@ -300,6 +305,8 @@
 
 > Heading: inserted, on 1 October 2007, by section 71 of the Parole Amendment Act 2007 (2007 No 28).
 
+> Heading: inserted, on 2 September 2015, by section 27 of the Parole Amendment Act 2015 (2015 No 4).
+
 
 *Establishment of Board*
 
@@ -328,6 +335,10 @@
 - [Section 118B: Service of summons](sections/0118b-service-of-summons.md)
 - [Section 118C: Protection of witnesses](sections/0118c-protection-of-witnesses.md)
 - [Section 118D: Offences](sections/0118d-offences.md)
+
+*Attendance at hearings*
+
+- [Section 118E: Attendance at hearings](sections/0118e-attendance-at-hearings.md)
 
 *General provisions about Board and members*
 

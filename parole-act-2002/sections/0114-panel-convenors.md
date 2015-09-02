@@ -6,7 +6,7 @@
 
 - **(3)** The functions of a panel convenor are—
 
-  - **(a)** to make the decision on whether to hold an attended or an unattended hearing for any decision relating to release conditions or parole; and
+  - **(a)**
 
   - **(b)** at a hearing,—
 
@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 114(3)﻿(a): amended, on 1 October 2007, by section 68(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 114(3)﻿(a): repealed, on 2 September 2015, by section 26 of the Parole Amendment Act 2015 (2015 No 4).
 - Section 114(3)﻿(d): amended, on 1 October 2007, by section 68(2) of the Parole Amendment Act 2007 (2007 No 28).

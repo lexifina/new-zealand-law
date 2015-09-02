@@ -60,6 +60,8 @@
 
   **release date** means, in relation to a determinate sentence of imprisonment, the date on which the offender who is subject to the sentence ceases to be liable to be recalled to continue serving that sentence in a prison (*see* sections 86 and 87)
 
+  **relevant activity** is an activity or a programme for the rehabilitation or reintegration of offenders that is specified by the Board under section 21A
+
   **residential restrictions** means the special conditions described in section 33
 
   **secure facility** means a secure facility within the meaning of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
@@ -110,6 +112,7 @@
 - Section 4(1) *penal institution*: repealed, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) *prison*: inserted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) *release date*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 4(1) *relevant activity*: inserted, on 2 September 2015, by section 4 of the Parole Amendment Act 2015 (2015 No 4).
 - Section 4(1) *residential restrictions*: inserted, on 1 October 2007, by section 4(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 4(1) *secure facility*: inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 4(1) *special conditions*: amended, on 1 October 2007, by section 4(5) of the Parole Amendment Act 2007 (2007 No 28).

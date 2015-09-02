@@ -24,7 +24,10 @@
 
 - **(3)** In this section, **probation area** means an area designated by the chief executive for the administration of release conditions, community-based sentences, sentences of home detention (including post-detention conditions), or orders.
 
+- **(4)** For the purposes of any provision of this Act relating to the imposition of standard release conditions, those conditions must be treated as if they were imposed by the Board.
+
 ## History
 
 - Section 14(2): repealed, on 1 October 2007, by section 10(1) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 14(3): amended, on 1 October 2007, by section 10(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 14(4): inserted, on 2 September 2015, by section 6 of the Parole Amendment Act 2015 (2015 No 4).

@@ -1,4 +1,4 @@
-# Section 27A: Consideration of offenders for parole during epidemic
+# Section 27B: Consideration of offenders for parole during epidemic
 
 - **(1)** This subsection applies to a requirement in any of sections 21 to 27 for the Board to consider an offender for parole that (but for this section) would have the effect of requiring the Board to consider an offender for parole—
 
@@ -30,4 +30,5 @@
 
 ## History
 
-- Section 27A: inserted, on 19 December 2006, by section 6 of the Parole Amendment Act 2006 (2006 No 88).
+- Section 27B: inserted, as section 27A, on 19 December 2006, by section 6 of the Parole Amendment Act 2006 (2006 No 88).
+- Section 27B section number: replaced, on 2 September 2015, by section 14 of the Parole Amendment Act 2015 (2015 No 4).

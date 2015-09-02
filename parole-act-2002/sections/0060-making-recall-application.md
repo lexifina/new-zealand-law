@@ -28,7 +28,7 @@
 
   - **(a)** for the period (if any) between the lodgement of the application and the date of its determination during which the offender is under legal custody in accordance with the Corrections Act 2004:
 
-  - **(b)** if an interim recall order is made, for the period between the lodgement of the application and the making of the interim recall order:
+  - **(b)** if an interim recall order is made but the Board does not make a final recall order, for the period between the lodgement of the application and the making of the interim recall order:
 
   - **(c)** if no interim or final recall order is made, for the period between the lodgement of the application and the date of its determination.
 
@@ -38,3 +38,4 @@
 - Section 60(2A): inserted, on 1 October 2007, by section 38(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 60(4): replaced, on 22 January 2014, by section 54 of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 60(5): inserted, on 22 January 2014, by section 54 of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 60(5)﻿(b): amended, on 2 September 2015, by section 24 of the Parole Amendment Act 2015 (2015 No 4).

@@ -1,10 +1,10 @@
-# Section 49: Attended hearing
+# Section 49: Hearings
 
-- **(1)** An attended hearing must be run in the manner of an inquiry, and in an atmosphere that encourages persons appearing before the Board to speak for themselves, and as freely and frankly as possible.
+- **(1)** A hearing must be run in the manner of an inquiry, and in an atmosphere that encourages persons appearing before the Board to speak for themselves, and as freely and frankly as possible.
 
 - **(2)** Within that context, the Board may conduct the hearing as it thinks appropriate and, subject to this section, has the following powers:
 
-  - **(a)** to determine who may attend, and determine whether a person may attend other than in person (for instance, by telephone or video link):
+  - **(a)** to determine who may attend:
 
   - **(b)** to determine who may speak:
 
@@ -35,3 +35,9 @@
     - **(i)** speak in support of the victim; and
 
     - **(ii)** with the permission of the victim, speak on behalf of the victim.
+
+## History
+
+- Section 49 heading: replaced, on 2 September 2015, by section 19(1) of the Parole Amendment Act 2015 (2015 No 4).
+- Section 49(1): amended, on 2 September 2015, by section 19(2) of the Parole Amendment Act 2015 (2015 No 4).
+- Section 49(2)﻿(a): replaced, on 2 September 2015, by section 19(3) of the Parole Amendment Act 2015 (2015 No 4).

@@ -1,11 +1,7 @@
 # Section 48: Unattended hearings
 
-- **(1)** At an unattended hearing, the only people who may be present are—
+*[repealed]*
 
-  - **(a)** the Board members conducting the hearing; and
+## History
 
-  - **(b)** the staff servicing the Board; and
-
-  - **(c)** any other person whom the Board agrees in writing to allow to be present.
-
-- **(2)** An unattended hearing may be conducted with any or all of the people mentioned in subsection (1) being present by way of telephone or video link, rather than in person.
+- Section 48: repealed, on 2 September 2015, by section 18 of the Parole Amendment Act 2015 (2015 No 4).

@@ -10,11 +10,9 @@
 
   - **(a)** may, by writing to the Board, make submissions on, or give information relevant to, the substantive matter to be decided at a hearing referred to in section 42; and
 
-  - **(b)** if the hearing is an unattended hearing, may, with the leave of the Board, have an interview before the hearing with 1 member of the panel allocated to conduct the hearing, in accordance with section 47(1) to (3); and
+  - **(b)** may, with the leave of the Board, attend and make oral submissions to the Board, in accordance with section 49(4).
 
-  - **(c)** if the hearing is an attended hearing, may, with the leave of the Board, appear and make oral submissions to the Board, in accordance with section 49(4).
-
-- **(3)** If the person seeks information from the Board in order to take a step in subsection (2)﻿(a) or (b) or (c), the Board may—
+- **(3)** If the person seeks information from the Board in order to take a step in subsection (2)﻿(a) or (b), the Board may—
 
   - **(a)** advise the person of the relevant hearing date; and
 
@@ -25,3 +23,5 @@
 ## History
 
 - Section 50A: inserted, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
+- Section 50A(2): replaced, on 2 September 2015, by section 22(1) of the Parole Amendment Act 2015 (2015 No 4).
+- Section 50A(3): amended, on 2 September 2015, by section 22(2) of the Parole Amendment Act 2015 (2015 No 4).

@@ -4,15 +4,13 @@
 
 - **(2)** No review under this section may be sought of—
 
-  - **(aa)** a decision under section 13AB to make, or refuse to make, a confidentiality order; or
+  - **(a)** a decision under section 13AB to make, or to refuse to make, a confidentiality order; or
 
-  - **(aab)** a decision under section 13AE to vary or rescind, or to refuse to vary or rescind, a confidentiality order; or
+  - **(b)** a decision under section 13AE to vary or rescind, or to refuse to vary or rescind, a confidentiality order; or
 
-  - **(a)** a decision under section 45 about the type of hearing; or
+  - **(c)** a decision under section 21A(b) or 27(4) specifying relevant activities; or
 
-  - **(b)** a decision under section 46 on a review of a decision about the type of hearing; or
-
-  - **(c)** a review under section 107(6) of—
+  - **(d)** a review under section 107(6) of—
 
     - **(i)** an order made under that section; or
 
@@ -46,5 +44,4 @@
 
 ## History
 
-- Section 67(2)﻿(aa): inserted, on 1 October 2007, by section 43 of the Parole Amendment Act 2007 (2007 No 28).
-- Section 67(2)﻿(aab): inserted, on 1 October 2007, by section 43 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 67(2): replaced, on 2 September 2015, by section 25 of the Parole Amendment Act 2015 (2015 No 4).

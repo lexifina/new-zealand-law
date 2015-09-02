@@ -12,10 +12,12 @@
 
 - **(2)** Subsection (1) overrides every provision of this Act to the contrary.
 
-- **(3)** The taking of a decision in accordance with subsection (1) is not an unattended hearing; and the provisions of this Act relating to unattended hearings (or to decisions on whether a hearing will be unattended or attended) do not apply to it.
+- **(3)** If the notice applies to only stated parts of New Zealand, subsections (1) and (2) apply within those parts only.
 
-- **(4)** If the notice applies to only stated parts of New Zealand, subsections (1) to (3) apply within those parts only.
+- **(4)**
 
 ## History
 
 - Section 13A: inserted, on 19 December 2006, by section 5 of the Parole Amendment Act 2006 (2006 No 88).
+- Section 13A(3): replaced, on 2 September 2015, by section 5 of the Parole Amendment Act 2015 (2015 No 4).
+- Section 13A(4): repealed, on 2 September 2015, by section 5 of the Parole Amendment Act 2015 (2015 No 4).
