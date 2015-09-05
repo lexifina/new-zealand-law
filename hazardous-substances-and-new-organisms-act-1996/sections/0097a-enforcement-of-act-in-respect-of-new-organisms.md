@@ -14,7 +14,7 @@
 
   - **(b)** may be funded by a levy imposed under section 137 of that Act; and
 
-  - **(c)** may be prescribed, in regulations made under section 165(1)(s) of that Act, as costs that are recoverable.
+  - **(c)** may be prescribed, in regulations made under section 165(1)﻿(s) of that Act, as costs that are recoverable.
 
 - **(5)** In this section,—
 

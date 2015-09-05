@@ -8,13 +8,13 @@
 
   otherwise than in accordance with an approval issued under this Act or in accordance with Parts 11 to 16.
 
-- **(1A)** Subsection (1)(b) does not apply to—
+- **(1A)** Subsection (1)﻿(b) does not apply to—
 
   - **(a)** the importation of an incidentally imported new organism, if it is imported in or on goods lawfully imported under the Biosecurity Act 1993; or
 
   - **(b)** the movement or use of those goods, together with any new organisms incidentally imported while they remain in or on those goods, after their importation.
 
-- **(1B)** The department responsible for administering the Biosecurity Act 1993 or its agents, and any other departments recognised by the responsible Minister under section 101(2) of that Act or their agents may, despite subsection (1)(b), isolate, aggregate, multiply, or use an incidentally imported new organism for the purpose of identifying, managing, or eradicating that organism.
+- **(1B)** The department responsible for administering the Biosecurity Act 1993 or its agents, and any other departments recognised by the responsible Minister under section 101(2) of that Act or their agents may, despite subsection (1)﻿(b), isolate, aggregate, multiply, or use an incidentally imported new organism for the purpose of identifying, managing, or eradicating that organism.
 
 - **(2)** No approval shall be issued to import, develop, field test, or release any new organism specified in Schedule 2.
 
@@ -24,7 +24,7 @@
 
 - **(5)** The restriction on the importation of a new organism does not apply to biological material of the organism that cannot, without human intervention, be used to reproduce the organism.
 
-- **(6)** No person may do any of the things specified in subsection (1)(a) or (b) in relation to any hazardous substance or new organism that is the subject of an innovative agricultural compound application or an innovative medicine application unless the person has applied for and been granted an approval to do that thing.
+- **(6)** No person may do any of the things specified in subsection (1)﻿(a) or (b) in relation to any hazardous substance or new organism that is the subject of an innovative agricultural compound application or an innovative medicine application unless the person has applied for and been granted an approval to do that thing.
 
 - **(7)** Subsection (6) ceases to apply in respect of a hazardous substance or new organism on the date that section 55(3) to (4B) ceases to apply either to the Authority or to any information held by the Authority in relation to the hazardous substance or new organism concerned.
 

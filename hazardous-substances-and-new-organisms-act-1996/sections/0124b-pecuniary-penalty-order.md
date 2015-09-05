@@ -19,4 +19,4 @@
 ## History
 
 - Section 124B: inserted, on 30 October 2003, by section 52 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 124B(2)(b): amended, on 20 September 2007, by section 6 of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).
+- Section 124B(2)﻿(b): amended, on 20 September 2007, by section 6 of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).

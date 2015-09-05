@@ -4,6 +4,8 @@
 
   - **(a)** the fixing of charges under section 21; and
 
+  - **(ab)** the issuing of an EPA notice; and
+
   - **(b)** any power that may be delegated under subsection (2); and
 
   - **(c)** this power of delegation.
@@ -38,7 +40,7 @@
 
   - **(f)** the power to hear and decide an application made under section 83 for approval as a test certifier to any person, whether or not that person is a member of the Authority:
 
-  - **(g)** the power to appoint an enforcement officer under section 99(3)(a) to its chief executive:
+  - **(g)** the power to appoint an enforcement officer under section 99(3)﻿(a) to its chief executive:
 
   - **(h)** the power to decide any application for any permission or licence under Part 6, or the revocation of any permission or licence under that Part, to—
 
@@ -46,7 +48,7 @@
 
     - **(ii)** if there is no employee or enforcement officer with the relevant experience, any other person with the relevant experience, whether or not that person is a member of the Authority:
 
-  - **(ha)** the power to revoke a test certificate under section 82C to its chief executive:
+  - **(ha)** the power to revoke a certificate under section 82C to its chief executive:
 
   - **(i)** the power to decide any application for any licence under Part 6, or the revocation of any licence under that Part, to any test certifier approved under section 84.
 
@@ -62,6 +64,8 @@
 
   - **(b)** subject to the same restrictions, and with the same effect, as if the subdelegate were the delegate.
 
+- **(5B)** Despite subsection (5A), if any function or power under section 26 or 51 in relation to hazardous substances or under section 28A, 29, or 32 is delegated to the chief executive under this section, the delegate may delegate the function or power to any employee of the Authority with the prior written consent of the Authority.
+
 - **(6)** Every delegation under subsection (2) must be available for public inspection at the office of the Authority during ordinary office hours.
 
 - **(7)** Sections 73 to 76 of the Crown Entities Act 2004 do not apply to the Authority's functions, powers, or duties under this Act.
@@ -69,29 +73,32 @@
 ## History
 
 - Section 19(1): amended, on 20 April 2010, by section 7(1) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 19(1)(b): substituted, on 20 April 2010, by section 7(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 19(1)﻿(ab): inserted, on 5 September 2015, by section 8(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 19(1)﻿(b): substituted, on 20 April 2010, by section 7(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 19(2): amended, on 20 April 2010, by section 7(3) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 19(2)(a): amended, on 20 April 2010, by section 7(4) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 19(2)(a): amended, on 30 October 2003, by section 9(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 19(2)(b): amended, on 1 July 2011, by section 9(1) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
-- Section 19(2)(b): amended, on 22 December 2005, by section 6(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
-- Section 19(2)(ba): inserted, on 30 October 2003, by section 9(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 19(2)(bb): inserted, on 30 October 2003, by section 9(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 19(2)(bc): inserted, on 30 October 2003, by section 9(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 19(2)(bd): inserted, on 30 October 2003, by section 9(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 19(2)(c): repealed, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
-- Section 19(2)(ca): inserted, on 23 December 2004, by section 6 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
-- Section 19(2)(cb): inserted, on 20 April 2010, by section 7(5) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 19(2)(d): added, on 31 December 2000, by section 6(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 19(2)(e): added, on 31 December 2000, by section 6(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 19(2)(f): added, on 31 December 2000, by section 6(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 19(2)(g): added, on 31 December 2000, by section 6(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 19(2)(h): added, on 24 March 2004, by section 4 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
-- Section 19(2)(ha): inserted, on 22 December 2005, by section 6(2) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
-- Section 19(2)(ha): amended, on 20 April 2010, by section 7(6) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 19(2)(i): added, on 24 March 2004, by section 4 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 19(2)﻿(a): amended, on 20 April 2010, by section 7(4) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 19(2)﻿(a): amended, on 30 October 2003, by section 9(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 19(2)﻿(b): amended, on 1 July 2011, by section 9(1) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
+- Section 19(2)﻿(b): amended, on 22 December 2005, by section 6(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 19(2)﻿(ba): inserted, on 30 October 2003, by section 9(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 19(2)﻿(bb): inserted, on 30 October 2003, by section 9(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 19(2)﻿(bc): inserted, on 30 October 2003, by section 9(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 19(2)﻿(bd): inserted, on 30 October 2003, by section 9(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 19(2)﻿(c): repealed, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
+- Section 19(2)﻿(ca): inserted, on 23 December 2004, by section 6 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
+- Section 19(2)﻿(cb): inserted, on 20 April 2010, by section 7(5) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 19(2)﻿(d): added, on 31 December 2000, by section 6(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 19(2)﻿(e): added, on 31 December 2000, by section 6(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 19(2)﻿(f): added, on 31 December 2000, by section 6(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 19(2)﻿(g): added, on 31 December 2000, by section 6(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 19(2)﻿(h): added, on 24 March 2004, by section 4 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 19(2)﻿(ha): inserted, on 22 December 2005, by section 6(2) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 19(2)﻿(ha): amended, on 5 September 2015, by section 8(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 19(2)﻿(ha): amended, on 20 April 2010, by section 7(6) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 19(2)﻿(i): added, on 24 March 2004, by section 4 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
 - Section 19(3): amended, on 20 April 2010, by section 7(7) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 19(5A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 19(5B): inserted, on 5 September 2015, by section 8(3) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 19(6): added, on 31 December 2000, by section 6(2) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 19(7): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 19(7): amended, on 1 July 2011, by section 9(2) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).

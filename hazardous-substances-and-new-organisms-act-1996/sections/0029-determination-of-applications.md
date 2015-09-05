@@ -6,7 +6,7 @@
 
     - **(i)** any controls which may be imposed on the substance; and
 
-    - **(ii)** all effects of the substance during the lifecycle of that substance; and
+    - **(ii)** all effects of the substance during the life cycle of that substance; and
 
     - **(iii)** the likely effects of the substance being unavailable,—
 
@@ -16,7 +16,7 @@
 
     - **(i)** any controls which may be imposed on the substance; and
 
-    - **(ii)** all effects of the substance during the lifecycle of that substance; and
+    - **(ii)** all effects of the substance during the life cycle of that substance; and
 
     - **(iii)** the likely effects of the substance being unavailable,—
 

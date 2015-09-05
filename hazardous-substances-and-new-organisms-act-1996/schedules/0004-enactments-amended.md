@@ -102,7 +102,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Shipping and Seaman Act 1952 (1952 No 49) (RS Vol 4, p 275)
+### Shipping and Seamen Act 1952 (1952 No 49) (RS Vol 4, p 275)
 
 *Amendment(s) incorporated in the Act(s)*.
 

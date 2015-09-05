@@ -11,4 +11,4 @@
 ## History
 
 - Section 25B: inserted, on 23 December 2004, by section 7 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
-- Section 25B(2)(a): amended, on 22 December 2005, by section 9 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 25B(2)﻿(a): amended, on 22 December 2005, by section 9 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).

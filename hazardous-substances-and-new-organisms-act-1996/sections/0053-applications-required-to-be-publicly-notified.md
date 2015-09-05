@@ -14,7 +14,15 @@
 
   - **(e)** an application under section 47 to import, release, or use a hazardous substance or a new organism in an emergency:
 
-  - **(f)** an application under section 96B to issue, amend, or revoke a group standard.
+  - **(f)**
+
+- **(1A)** The Authority must publicly notify, in 1 or more public notices,—
+
+  - **(a)** an application under section 96B to issue, amend, or revoke a group standard; and
+
+  - **(b)** the proposal to issue or amend (as the case may be) a group standard; and
+
+  - **(c)** the Authority's assessment of the matters required under section 96C(1)﻿(a), (b), (c), (d), and (e) in relation to a group standard as proposed to be issued or amended.
 
 - **(2)** The Authority may, if it considers that there is likely to be significant public interest, publicly notify—
 
@@ -46,18 +54,23 @@
 
     - **(i)** the Department of Conservation; and
 
-    - **(ii)** any local authority (within the meaning of the Local Government Act 2002) if, in the opinion of the Authority, the local authority is likely to have an interest in the application.
+    - **(ii)** any local authority (within the meaning of the Local Government Act 2002) if, in the opinion of the Authority, the local authority is likely to have an interest in the application; and
+
+  - **(d)** if the application is an application for approval of a hazardous substance, WorkSafe.
 
 ## History
 
-- Section 53(1)(a): repealed, on 20 April 2010, by section 14(1) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 53(1)(ab): inserted, on 30 October 2003, by section 32(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 53(1)(ab): amended, on 20 April 2010, by section 14(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 53(1)(b): amended, on 30 October 2003, by section 32(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 53(1)(c): amended, on 30 October 2003, by section 32(3) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 53(1)(f): added, on 22 December 2005, by section 15 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 53(1)﻿(a): repealed, on 20 April 2010, by section 14(1) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 53(1)﻿(ab): inserted, on 30 October 2003, by section 32(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 53(1)﻿(ab): amended, on 20 April 2010, by section 14(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 53(1)﻿(b): amended, on 30 October 2003, by section 32(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 53(1)﻿(c): amended, on 30 October 2003, by section 32(3) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 53(1)﻿(f): repealed, on 5 September 2015, by section 12(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 53(1A): inserted, on 5 September 2015, by section 12(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 53(2): substituted, on 20 April 2010, by section 14(3) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 53(3)(b): amended, on 7 May 1999, by section 5 of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
-- Section 53(3)(c)(ii): amended, on 7 May 1999, by section 15(b) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
-- Section 53(4)(b): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 53(4)(c)(ii): substituted, on 30 October 2003, by section 32(5) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 53(3)﻿(b): amended, on 7 May 1999, by section 5 of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
+- Section 53(3)﻿(c)﻿(ii): amended, on 7 May 1999, by section 15(b) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
+- Section 53(4)﻿(b): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 53(4)﻿(c)﻿(ii): substituted, on 30 October 2003, by section 32(5) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 53(4)﻿(c)﻿(ii): amended, on 5 September 2015, by section 12(3) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 53(4)﻿(d): inserted, on 5 September 2015, by section 12(4) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

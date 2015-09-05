@@ -10,10 +10,12 @@
 
   - **(a)** the proposal to issue, amend, or revoke the group standard; and
 
-  - **(b)** its assessment of the matters referred to in section 96C(1)(h)(ii).
+  - **(b)** its assessment of the matters referred to in section 53(1A)﻿(c).
 
-- **(3)** If the Authority consults in accordance with subsection (2), then the public notice requirements of sections 96C(1)(h) and (2) and 96D do not apply.
+- **(3)** If the Authority consults in accordance with subsection (2), then the public notice requirements of sections 53(1A), 96C(2), and 96D do not apply.
 
 ## History
 
 - Section 63B: inserted, on 20 April 2010, by section 18 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 63B(2)﻿(b): amended, on 5 September 2015, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 63B(3): amended, on 5 September 2015, by section 54 of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

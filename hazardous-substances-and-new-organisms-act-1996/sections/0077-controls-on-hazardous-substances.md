@@ -8,7 +8,7 @@
 
   - **(b)** at the time the substance is approved, in accordance with subsections (3), (4) and (5).
 
-- **(2A)** If regulations referred to in subsection (2)(a) are made, then, unless the Authority otherwise determines, the regulations do not affect any variations made by the Authority under subsections (3) to (5) before the commencement of the regulations.
+- **(2A)** If regulations referred to in subsection (2)﻿(a) are made, then, unless the Authority otherwise determines, the regulations do not affect any variations made by the Authority under subsections (3) to (5) before the commencement of the regulations.
 
 - **(3)** The Authority may substitute or add any controls prescribed for any classification,—
 
@@ -26,9 +26,9 @@
 
 - **(5)** Where any substance is given 2 or more hazard classifications, the Authority shall combine the prescribed controls and impose such of those controls as will control all of the adverse effects identified for the substance.
 
-- **(6)** Where any controls are varied or deleted in accordance with subsection (3) or subsection (4), the Authority shall ensure that the controls remain consistent over the whole lifecycle of the substance concerned.
+- **(6)** Where any controls are varied or deleted in accordance with subsection (3) or subsection (4), the Authority shall ensure that the controls remain consistent over the whole life cycle of the substance concerned.
 
-- **(7)** Any restrictions and prohibitions on the sale of fireworks prescribed under section 140(1)(r) shall be in addition to any controls placed on fireworks under this section to control their explosive properties.
+- **(7)** Any restrictions and prohibitions on the sale of fireworks prescribed under section 140(1)﻿(r) shall be in addition to any controls placed on fireworks under this section to control their explosive properties.
 
 - **(8)** The powers under sections 77A and 77B are in addition to the powers conferred by this section.
 

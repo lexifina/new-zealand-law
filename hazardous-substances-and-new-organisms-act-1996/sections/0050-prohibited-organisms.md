@@ -12,7 +12,7 @@
 
 - **(2A)** Subsection (2) applies subject to section 141.
 
-- **(2B)** An organism in Schedule 2 that is prescribed as not a new organism in regulations made under section 140(1)(ba) is to be treated as if it had been removed from that schedule.
+- **(2B)** An organism in Schedule 2 that is prescribed as not a new organism in regulations made under section 140(1)﻿(ba) is to be treated as if it had been removed from that schedule.
 
 - **(3)** The Authority may, after declining any application made under this Act in relation to an organism, recommend to the Minister that an Order in Council be made to include the organism in Schedule 2, where the Authority is satisfied that—
 

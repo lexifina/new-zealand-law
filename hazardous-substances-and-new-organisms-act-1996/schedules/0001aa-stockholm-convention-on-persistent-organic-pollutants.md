@@ -232,7 +232,7 @@ Each Party shall at a minimum take the following measures to reduce the total re
 
   - **(b)** Determine what they consider to be the methods that constitute environmentally sound disposal referred to above; and
 
-  - **(c)** Work to establish, as appropriate, the concentration levels of the chemicals listed in Annexes A, B and C in order to define the low persistent organic pollutant content referred to in paragraph 1(d)(ii).
+  - **(c)** Work to establish, as appropriate, the concentration levels of the chemicals listed in Annexes A, B and C in order to define the low persistent organic pollutant content referred to in paragraph 1(d)﻿(ii).
 
 ### Article 7: Implementation plans
 
@@ -493,7 +493,7 @@ The Conference of the Parties shall, as soon as practicable, develop and approve
 
   - **(b)** Cooperate, where appropriate, with competent international organizations and intergovernmental and non-governmental bodies; and
 
-  - **(c)** Regularly review all information made available to the Parties pursuant to Article 15, including consideration of the effectiveness of paragraph 2(b)(iii) of Article 3;
+  - **(c)** Regularly review all information made available to the Parties pursuant to Article 15, including consideration of the effectiveness of paragraph 2(b)﻿(iii) of Article 3;
 
   - **(d)** Consider and undertake any additional action that may be required for the achievement of the objectives of the Convention.
 
@@ -818,18 +818,17 @@ Specific exemptions may be available for the use of endosulfan for the following
 
 ### Part I
 
-| *Chemical* |  | *Activity* |  | *Acceptable purpose or specific exemption* |  |
-| --- | --- | --- | --- | --- | --- |
-| DDT (1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)CAS NO: 50-29-3 |  | Production |  | *Acceptable purpose*:Disease vector control use in accordance with Part II of this Annex |  |
-|  |  |  |  | *Specific exemption*:Intermediate in production of dicofolIntermediate |  |
-|  |  | Use |  | *Acceptable purpose*:Disease vector control in accordance with Part II of this Annex |  |
-|  |  |  |  | *Specific exemption*:Production of dicofolIntermediate |  |
-| Perfluorooctane sulfonic acid (CAS No: 1763-23-1), its saltsa and perfluorooctane sulfonyl fluoride (CAS No: 307-35-7) |  | Production |  | *Acceptable purpose*:In accordance with Part III of this Annex, production of other chemicals to be used solely for the uses below. Production for uses listed below. |  |
-|  |  |  |  |  |  |
-| aFor example: potassium perfluorooctane sulfonate (CAS No: 2795-39-3); lithium perfluorooctane sulfonate (CAS No: 29457-72-5); ammonium perfluorooctane sulfonate (CAS No: 29081-56-9); diethanolammonium perfluorooctane sulfonate (CAS No: 70225-14-8); tetraethylammonium perfluorooctane sulfonate (CAS No: 56773-42-3); didecyldimethylammonium perfluorooctane sulfonate (CAS No: 251099-16-8) |  |  |  | *Specific exemption*:As allowed for Parties listed in the Register |  |
-|  | Use |  | *Acceptable purpose*:In accordance with Part III of this Annex for the following acceptable purposes, or as an intermediate in the production of chemicals with the following acceptable purposes:Photo-imagingPhoto-resist and anti-reflective coatings for semi-conductorsEtching agent for compound semi-conductors and ceramic filtersAviation hydraulic fluidsMetal plating (hard metal plating) only in closed-loop systemsCertain medical devices (such as ethylene tetrafluoroethylene copolymer (ETFE) layers and radio-opaque ETFE production, in-vitro diagnostic medical devices, and CCD colour filters)Fire-fighting foamInsect baits for control of leaf-cutting ants from *Atta spp.* and *Acromyrmex spp.* |  |  |
-|  |  |  |  | *Specific exemption*:For the following specific uses, or as an intermediate in the production of chemicals with the following specific uses:Photo masks in the semiconductor and liquid crystal display (LCD) industriesMetal plating (hard metal plating)Metal plating (decorative plating)Electric and electronic parts for some colour printers and colour copy machinesInsecticides for control of red imported fire ants and termitesChemically driven oil productionCarpetsLeather and apparelTextiles and upholsteryPaper and packagingCoatings and coating additivesRubber and plastics |  |
-|  |  |  |  |  |  |
+| *Chemical* |  | *Activity* |  | *Acceptable purpose or specific exemption* |
+| --- | --- | --- | --- | --- |
+| DDT (1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)CAS NO: 50-29-3 |  | Production |  | *Acceptable purpose*:Disease vector control use in accordance with Part II of this Annex |
+|  |  |  |  | *Specific exemption*:Intermediate in production of dicofolIntermediate |
+|  |  | Use |  | *Acceptable purpose*:Disease vector control in accordance with Part II of this Annex |
+|  |  |  |  | *Specific exemption*:Production of dicofolIntermediate |
+| Perfluorooctane sulfonic acid (CAS No: 1763-23-1), its saltsa and perfluorooctane sulfonyl fluoride (CAS No: 307-35-7) |  | Production |  | *Acceptable purpose*:In accordance with Part III of this Annex, production of other chemicals to be used solely for the uses below. Production for uses listed below. |
+|  |  |  |  |  |
+| aFor example: potassium perfluorooctane sulfonate (CAS No: 2795-39-3); lithium perfluorooctane sulfonate (CAS No: 29457-72-5); ammonium perfluorooctane sulfonate (CAS No: 29081-56-9); diethanolammonium perfluorooctane sulfonate (CAS No: 70225-14-8); tetraethylammonium perfluorooctane sulfonate (CAS No: 56773-42-3); didecyldimethylammonium perfluorooctane sulfonate (CAS No: 251099-16-8) |  |  |  | *Specific exemption*:As allowed for Parties listed in the Register |
+|  |  | Use | *Acceptable purpose*:In accordance with Part III of this Annex for the following acceptable purposes, or as an intermediate in the production of chemicals with the following acceptable purposes:Photo-imagingPhoto-resist and anti-reflective coatings for semiconductorsEtching agent for compound semiconductors and ceramic filtersAviation hydraulic fluidsMetal plating (hard metal plating) only in closed-loop systemsCertain medical devices (such as ethylene tetrafluoroethylene copolymer (ETFE) layers and radio-opaque ETFE production, in-vitro diagnostic medical devices, and CCD colour filters)Fire-fighting foamInsect baits for control of leaf-cutting ants from *Atta spp.* and *Acromyrmex spp.* |  |
+|  |  |  |  | *Specific exemption*:For the following specific uses, or as an intermediate in the production of chemicals with the following specific uses:Photo masks in the semiconductor and liquid crystal display (LCD) industriesMetal plating (hard metal plating)Metal plating (decorative plating)Electric and electronic parts for some colour printers and colour copy machinesInsecticides for control of red imported fire ants and termitesChemically driven oil productionCarpetsLeather and apparelTextiles and upholsteryPaper and packagingCoatings and coating additivesRubber and plastics |
 
 *Notes*:
 

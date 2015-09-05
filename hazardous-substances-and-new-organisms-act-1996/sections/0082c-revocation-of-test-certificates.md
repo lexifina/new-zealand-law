@@ -34,7 +34,7 @@
 
     - **(i)** the Authority must inform the individual that he or she may, under the Privacy Act 1993, complain to the Privacy Commissioner about that non-disclosure; and
 
-    - **(ii)** the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under section 27(1)(d) of that Act; and
+    - **(ii)** the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under section 27(1)﻿(d) of that Act; and
 
   - **(b)** in any other case,—
 
@@ -57,6 +57,6 @@
 - Section 82C: inserted, on 22 December 2005, by section 21 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 82C heading: amended, on 20 April 2010, by section 22(1) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 82C(1): amended, on 20 April 2010, by section 22(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82C(1)(c): amended, on 20 April 2010, by section 22(3) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82C(1)(d): added, on 20 April 2010, by section 22(3) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82C(1)﻿(c): amended, on 20 April 2010, by section 22(3) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82C(1)﻿(d): added, on 20 April 2010, by section 22(3) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 82C(9): repealed, on 20 April 2010, by section 22(4) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).

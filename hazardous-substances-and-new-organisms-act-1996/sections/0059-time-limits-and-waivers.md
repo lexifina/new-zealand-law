@@ -2,7 +2,7 @@
 
 - **(1)** The Authority shall,—
 
-  - **(a)** where public notification of an application is required by section 53, publicly notify that application within 10 working days of receipt unless paragraph (b) applies to that application:
+  - **(a)** where public notification of an application is required by section 53(1), (1A)﻿(a), and (2), publicly notify that application within 10 working days of receipt unless paragraph (b) applies to that application:
 
   - **(b)** if any of sections 28A, 35, 38BA, 38I, 42, 42A, 42B, and 42C apply to the application,—
 
@@ -22,7 +22,7 @@
 
 - **(3)** A person may apply to the Authority to—
 
-  - **(a)** waive a requirement of this Act or a regulation concerning—
+  - **(a)** waive a requirement of this Act or a regulation or an EPA notice concerning—
 
     - **(i)** the time within which any action shall be carried out; or
 
@@ -50,10 +50,12 @@
 
 ## History
 
-- Section 59(1)(a): amended, on 30 October 2003, by section 36(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 59(1)(b): substituted, on 30 October 2003, by section 36(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 59(1)(b): amended, on 20 April 2010, by section 15 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 59(1)(d): amended, on 31 December 2000, by section 22(2) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 59(1)﻿(a): amended, on 5 September 2015, by section 15(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 59(1)﻿(a): amended, on 30 October 2003, by section 36(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 59(1)﻿(b): substituted, on 30 October 2003, by section 36(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 59(1)﻿(b): amended, on 20 April 2010, by section 15 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 59(1)﻿(d): amended, on 31 December 2000, by section 22(2) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 59(2): amended, on 30 October 2003, by section 36(3) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 59(3)﻿(a): amended, on 5 September 2015, by section 15(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 59(4): amended, on 31 December 2000, by section 22(3) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 59(5): amended, on 31 December 2000, by section 22(4) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).

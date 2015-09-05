@@ -16,6 +16,8 @@
 
     - **(ii)** possesses or disposes of any hazardous substance or new organism imported, manufactured, developed, or released in contravention of this Act; or
 
+  - **(da)** fails to comply with any requirements in an EPA notice made under section 76A(d) or (f); or
+
   - **(e)** fails to comply with—
 
     - **(i)** any controls imposed by any approval granted under this Act; or
@@ -26,7 +28,7 @@
 
   - **(ea)** fails to comply with a condition on a licence or permission granted under section 95A or section 95B; or
 
-  - **(eb)** fails to comply with a condition imposed under section 96B(1)(b) on an identified group of hazardous substances; or
+  - **(eb)** fails to comply with a condition imposed under section 96B(1)﻿(b) on an identified group of hazardous substances; or
 
   - **(f)** fails to comply with any compliance order served under section 107; or
 
@@ -48,9 +50,10 @@
 
 ## History
 
-- Section 109(1)(aa): inserted, on 23 December 2004, by section 12 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
-- Section 109(1)(b): amended, on 7 May 1999, by section 9 of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
-- Section 109(1)(ea): inserted, on 24 March 2004, by section 7 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
-- Section 109(1)(eb): inserted, on 22 December 2005, by section 29 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
-- Section 109(1)(m): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 109(1)﻿(aa): inserted, on 23 December 2004, by section 12 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
+- Section 109(1)﻿(b): amended, on 7 May 1999, by section 9 of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
+- Section 109(1)﻿(da): inserted, on 5 September 2015, by section 43(2) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 109(1)﻿(ea): inserted, on 24 March 2004, by section 7 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 109(1)﻿(eb): inserted, on 22 December 2005, by section 29 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 109(1)﻿(m): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 109(2): repealed, on 20 April 2010, by section 27 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).

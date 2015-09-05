@@ -28,21 +28,21 @@
 
 - **(2)** The chief executive of a regional council may—
 
-  - **(a)** enforce the provisions of this Act in or on those premises specified in subsection (1)(a) to (g) if the regional council is in or on those premises for the purposes of enforcing the provisions of the Resource Management Act 1991:
+  - **(a)** enforce the provisions of this Act in or on those premises specified in subsection (1)﻿(a) to (g) if the regional council is in or on those premises for the purposes of enforcing the provisions of the Resource Management Act 1991:
 
-  - **(b)** enforce the provisions of this Act in or on those premises specified in subsection (1)(a) to (g) if the function, power, or duty is transferred to the regional council in accordance with section 98.
+  - **(b)** enforce the provisions of this Act in or on those premises specified in subsection (1)﻿(a) to (g) if the function, power, or duty is transferred to the regional council in accordance with section 98.
 
 ## History
 
 - Section 97(1): amended, on 30 October 2003, by section 44 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 97(1)(a): replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 97(1)(b): replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 97(1)(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 97(1)(c): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 97(1)(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 97(1)(d): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 97(1)(e): amended, on 20 April 2010, by section 24 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 97(1)(f): amended, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
-- Section 97(1)(h)(iii): amended, on 22 December 2005, by section 27(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
-- Section 97(1)(h)(iv): repealed, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
+- Section 97(1)﻿(a): replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 97(1)﻿(b): replaced, on 16 December 2013, by section 22 of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 97(1)﻿(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 97(1)﻿(c): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 97(1)﻿(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 97(1)﻿(d): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 97(1)﻿(e): amended, on 20 April 2010, by section 24 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 97(1)﻿(f): amended, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
+- Section 97(1)﻿(h)﻿(iii): amended, on 22 December 2005, by section 27(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 97(1)﻿(h)﻿(iv): repealed, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 97(2): added, on 22 December 2005, by section 27(2) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).

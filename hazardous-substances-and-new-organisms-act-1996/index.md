@@ -11,6 +11,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Meaning of term new organism](sections/0002a-meaning-of-term-new-organism.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
+- [Section 3A: Transitional and savings provisions relating to amendments to Act](sections/0003a-transitional-and-savings-provisions-relating-to-amendments-to-act.md)
 
 ### Part 2: Purpose of Act
 
@@ -176,7 +177,7 @@
 
 - [Section 52: Applicant may be required to provide further information](sections/0052-applicant-may-be-required-to-provide-further-information.md)
 - [Section 53: Applications required to be publicly notified](sections/0053-applications-required-to-be-publicly-notified.md)
-- [Section 53A: Method of public notification](sections/0053a-method-of-public-notification.md)
+- [Section 53A: Method of public notification](sections/0053a-method-of-public-notification.md) *(repealed)*
 - [Section 54: Submission on application](sections/0054-submission-on-application.md)
 - [Section 55: Information held on behalf of applicant](sections/0055-information-held-on-behalf-of-applicant.md)
 - [Section 56: Consideration of information withheld under Official Information Act 1982](sections/0056-consideration-of-information-withheld-under-official-information-act-1.md)
@@ -227,6 +228,10 @@
 - [Section 74: Establishment of hazard classification system](sections/0074-establishment-of-hazard-classification-system.md)
 - [Section 75: Regulations prescribing hazard classification control](sections/0075-regulations-prescribing-hazard-classification-control.md)
 - [Section 76: Requirements for containers, identification, disposal, emergencies, tracking, and fireworks](sections/0076-requirements-for-containers-identification-disposal-emergencies-tracki.md)
+- [Section 76A: Authority may prescribe other matters relating to hazardous substances](sections/0076a-authority-may-prescribe-other-matters-relating-to-hazardous-substances.md)
+- [Section 76B: Further provisions relating to EPA notices](sections/0076b-further-provisions-relating-to-epa-notices.md)
+- [Section 76C: Procedure for issuing EPA notices](sections/0076c-procedure-for-issuing-epa-notices.md)
+- [Section 76D: Application of Legislation Act 2012 to EPA notices](sections/0076d-application-of-legislation-act-2012-to-epa-notices.md)
 - [Section 77: Controls on hazardous substances](sections/0077-controls-on-hazardous-substances.md)
 - [Section 77A: Authority's power to impose controls and vary specified controls](sections/0077a-authority-s-power-to-impose-controls-and-vary-specified-controls.md)
 - [Section 77B: Exposure limits for substances with toxic or ecotoxic properties](sections/0077b-exposure-limits-for-substances-with-toxic-or-ecotoxic-properties.md)
@@ -387,6 +392,7 @@
 - [Section 141E: Notice must be provided to committee responsible for examining regulations](sections/0141e-notice-must-be-provided-to-committee-responsible-for-examining-regulat.md)
 - [Section 141F: Requirement to consult on proposal to amend or replace material incorporated by reference](sections/0141f-requirement-to-consult-on-proposal-to-amend-or-replace-material-incorp.md)
 - [Section 141G: Access to material incorporated by reference in regulations](sections/0141g-access-to-material-incorporated-by-reference-in-regulations.md)
+- [Section 141GA: Access to material incorporated by reference in EPA notices](sections/0141ga-access-to-material-incorporated-by-reference-in-epa-notices.md)
 - [Section 141H: Access to material incorporated by reference in group standard, notice of transfer, or code of practice](sections/0141h-access-to-material-incorporated-by-reference-in-group-standard-notice.md)
 - [Section 141I: Application of Legislation Act 2012](sections/0141i-application-of-legislation-act-2012.md)
 - [Section 142: Relationship to other Acts](sections/0142-relationship-to-other-acts.md)
@@ -402,7 +408,7 @@
 
 ### Part 11: Transitional provisions—General
 
-> Part 11: expired, on 2 July 2006, by section 152(1)(b).
+> Part 11: expired, on 2 July 2006, by section 152(1)﻿(b).
 
 - [Section 151: Interpretation](sections/0151-interpretation.md) *(repealed)*
 - [Section 152: Expiry of transitional provisions](sections/0152-expiry-of-transitional-provisions.md) *(repealed)*
@@ -422,7 +428,7 @@
 
 ### Part 12: Transitional provisions—Pesticides
 
-> Part 12: expired, on 2 July 2006, by section 152(1)(b).
+> Part 12: expired, on 2 July 2006, by section 152(1)﻿(b).
 
 - [Section 163: Interpretation](sections/0163-interpretation.md) *(repealed)*
 - [Section 164: Application of this Part](sections/0164-application-of-this-part.md) *(repealed)*
@@ -448,7 +454,7 @@
 
 ### Part 13: Transitional provisions—Toxic substances
 
-> Part 13: expired, on 2 July 2006, by section 152(1)(b).
+> Part 13: expired, on 2 July 2006, by section 152(1)﻿(b).
 
 - [Section 183: Interpretation](sections/0183-interpretation.md) *(repealed)*
 - [Section 184: Application of this Part](sections/0184-application-of-this-part.md) *(repealed)*
@@ -480,7 +486,7 @@
 
 ### Part 14: Transitional provisions—Dangerous goods
 
-> Part 14: expired, on 2 July 2006, by section 152(1)(b).
+> Part 14: expired, on 2 July 2006, by section 152(1)﻿(b).
 
 - [Section 209: Interpretation](sections/0209-interpretation.md) *(repealed)*
 - [Section 210: Application of this Part](sections/0210-application-of-this-part.md) *(repealed)*
@@ -498,7 +504,7 @@
 
 ### Part 15: Transitional provisions—Explosives
 
-> Part 15: expired, on 2 July 2006, by section 152(1)(b).
+> Part 15: expired, on 2 July 2006, by section 152(1)﻿(b).
 
 - [Section 222: Interpretation](sections/0222-interpretation.md) *(repealed)*
 - [Section 223: Classification of explosives](sections/0223-classification-of-explosives.md) *(repealed)*
@@ -535,11 +541,11 @@
 
 ### Part 16: Transitional provisions—New organisms
 
-> Part 16: expired, on 29 July 2001, by section 152(1)(a).
+> Part 16: expired, on 29 July 2001, by section 152(1)﻿(a).
 
-> Heading: expired, on 29 July 2001, by section 152(1)(a).
+> Heading: expired, on 29 July 2001, by section 152(1)﻿(a).
 
-> Heading: expired, on 29 July 2001, by section 152(1)(a).
+> Heading: expired, on 29 July 2001, by section 152(1)﻿(a).
 
 
 *Animals*
@@ -564,4 +570,4 @@
 - [Schedule 4: Enactments amended](schedules/0004-enactments-amended.md)
 - [Schedule 5: Enactments repealed](schedules/0005-enactments-repealed.md)
 - [Schedule 6: Regulations and orders revoked](schedules/0006-regulations-and-orders-revoked.md)
-- [Schedule 7: List of substances relevant to transitional provisions](schedules/0007-list-of-substances-relevant-to-transitional-provisions.md) *(repealed)*
+- [Schedule 7: Transitional and savings provisions relating to amendments to Act](schedules/0007-transitional-and-savings-provisions-relating-to-amendments-to-act/index.md)

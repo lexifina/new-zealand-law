@@ -2,7 +2,7 @@
 
 - **(1)** In any prosecution for an offence specified in paragraph (a) or paragraph (aa) or paragraph (b) or paragraph (e) or paragraph (eb) or paragraph (f) or paragraph (g) of section 109(1), it is not necessary to prove that the defendant intended to commit the offence.
 
-- **(2)** It is a defence to prosecution of the kind referred to in subsection (1), if the defendant proves—
+- **(2)** It is a defence to prosecution of the kind referred to in subsection (1) if the defendant proves—
 
   - **(a)** that—
 
@@ -24,7 +24,7 @@
 
     - **(ii)** the defendant took such steps as were reasonable in all the circumstances to mitigate or remedy the effects of the action or event after it occurred.
 
-- **(3)** It is a defence to prosecution for any offence specified in section 109(1)(e)(ii) or (iii) that the defendant—
+- **(3)** It is a defence to prosecution for any offence specified in section 109(1)﻿(e)﻿(ii) or (iii) that the defendant—
 
   - **(a)** complied with any code of practice approved under section 79 as a method of achieving the controls that it is alleged that the defendant failed to comply with; or
 
@@ -32,7 +32,7 @@
 
   unless the defendant had reason to believe that the code of practice or the structure or goods covered by the test certificate did not meet the relevant controls.
 
-- **(4)** It is a defence to prosecution for any offence specified in section 109(1)(e)(ii) or (iii) that, at the time of the alleged offence, the defendant was the holder of a conditional test certificate issued under section 82(4A) that—
+- **(4)** It is a defence to prosecution for any offence specified in section 109(1)﻿(e)﻿(ii) or (iii) that, at the time of the alleged offence, the defendant was the holder of a conditional test certificate issued under section 82(4A) that—
 
   - **(a)** specified, as requirements that had not been met, the controls that it is alleged that the defendant failed to comply with; and
 

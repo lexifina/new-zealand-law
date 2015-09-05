@@ -34,7 +34,7 @@
 
 ## History
 
-- Section 39(1)(a): amended, on 30 October 2003, by section 21(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 39(1)﻿(a): amended, on 30 October 2003, by section 21(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 39(2): substituted, on 30 October 2003, by section 21(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 39(3): added, on 30 October 2003, by section 21(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 39(4): added, on 30 October 2003, by section 21(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

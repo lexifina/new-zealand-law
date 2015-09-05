@@ -65,8 +65,8 @@
 ## History
 
 - Section 82A: inserted, on 22 December 2005, by section 21 of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
-- Section 82A(3)(f)(ii): amended, on 20 April 2010, by section 20(1) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82A(3)(g): added, on 20 April 2010, by section 20(1) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82A(4)(c)(iv): amended, on 20 April 2010, by section 20(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82A(4)(c)(v): added, on 20 April 2010, by section 20(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 82A(5)(ba): inserted, on 20 April 2010, by section 20(3) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82A(3)﻿(f)﻿(ii): amended, on 20 April 2010, by section 20(1) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82A(3)﻿(g): added, on 20 April 2010, by section 20(1) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82A(4)﻿(c)﻿(iv): amended, on 20 April 2010, by section 20(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82A(4)﻿(c)﻿(v): added, on 20 April 2010, by section 20(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 82A(5)﻿(ba): inserted, on 20 April 2010, by section 20(3) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).

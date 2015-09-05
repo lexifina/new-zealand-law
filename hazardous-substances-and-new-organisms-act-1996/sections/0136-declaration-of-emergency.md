@@ -56,9 +56,9 @@
 
 - **(5)** Where the conditions which caused the emergency to be declared under subsection (1) still exist 48 hours after the time of declaration of the emergency and the emergency has not been treated as an emergency under any of the provisions in paragraphs (b), (c), and (d) of subsection (4), 1 further declaration of emergency may be made under this Act and the provisions of subsection (4) shall apply accordingly.
 
-- **(6)** Any emergency declared under this section shall have effect over the area specified under subsection (2)(c).
+- **(6)** Any emergency declared under this section shall have effect over the area specified under subsection (2)﻿(c).
 
 ## History
 
-- Section 136(1)(b)(i): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
-- Section 136(4)(b): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 136(1)﻿(b)﻿(i): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 136(4)﻿(b): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).

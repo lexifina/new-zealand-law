@@ -6,7 +6,7 @@
 
   - **(b)** in the case of a hazardous substance that has been imported in breach of this Act and has been unloaded from a ship or aircraft, direct that the importer of the hazardous substance cause the hazardous substance to leave New Zealand at the importer's own cost and in accordance with the directions of the Customs officer.
 
-- **(2)** Subsection (1)(b) applies only to hazardous substances that are goods that are subject to the control of the Customs in accordance with section 20 of the Customs and Excise Act 1996.
+- **(2)** Subsection (1)﻿(b) applies only to hazardous substances that are goods that are subject to the control of the Customs in accordance with section 20 of the Customs and Excise Act 1996.
 
 - **(3)** In this section,—
 

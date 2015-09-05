@@ -62,14 +62,14 @@
 
   - **(b)** conditions imposed on an approval granted under this Act.
 
-- **(6)** Subject to subsection (7) the decision of the court on any appeal under this Act shall be final.
+- **(6)** Subject to subsection (7), the decision of the court on any appeal under this Act shall be final.
 
 - **(7)** Any party to an appeal under this section may further appeal to the High Court on a question of law.
 
 ## History
 
-- Section 125(1)(da): inserted, on 22 December 2005, by section 34(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
-- Section 125(1)(h): repealed, on 7 May 1999, by section 12(1) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
+- Section 125(1)﻿(da): inserted, on 22 December 2005, by section 34(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 125(1)﻿(h): repealed, on 7 May 1999, by section 12(1) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
 - Section 125(1A): inserted, on 24 March 2004, by section 9 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
 - Section 125(2A): inserted, on 7 May 1999, by section 12(2) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
 - Section 125(2B): inserted, on 22 December 2005, by section 34(2) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).

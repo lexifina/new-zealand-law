@@ -1,6 +1,6 @@
 # Section 82B: Delegation by approved person
 
-- **(1)** An approved person described in section 82A(5)(a), (b), or (ba) may, in writing, delegate to any person the approved person's power to search the register in accordance with section 82A(4).
+- **(1)** An approved person described in section 82A(5)﻿(a), (b), or (ba) may, in writing, delegate to any person the approved person's power to search the register in accordance with section 82A(4).
 
 - **(2)** The approved person may delegate the power to search the register on such terms and conditions as the approved person thinks fit.
 

@@ -22,7 +22,7 @@
 
   - **(c)** permit only the members of the Authority to question any person.
 
-- **(8)** At the hearing the applicant and any person who made submissions and stated that they wished to be heard may speak (either personally or through a representative) and call evidence.
+- **(8)** At the hearing, the applicant and any person who made submissions and stated that they wished to be heard may speak (either personally or through a representative) and call evidence.
 
 - **(9)** Where any person who has stated that he or she wished to be heard fails to appear at the hearing, the Authority may nevertheless proceed with the hearing if it considers it fair and reasonable to do so.
 

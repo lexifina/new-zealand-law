@@ -16,4 +16,4 @@
 
 - Section 26 heading: amended, on 2 July 2001, by section 7(2) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 26(1): amended, on 2 July 2001, by section 7(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 26(2)(b): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26(2)﻿(b): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

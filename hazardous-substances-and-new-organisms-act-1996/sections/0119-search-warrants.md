@@ -24,9 +24,9 @@
 
 ## History
 
-- Section 119(1): amended, on 1 October 2012, by section 255(2)(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 119(1): amended, on 1 October 2012, by section 255(2)(b) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 119(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 119(1): amended, on 1 October 2012, by section 255(2)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 119(1): amended, on 1 October 2012, by section 255(2)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 119(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 119(3): replaced, on 1 October 2012, by section 255(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 119(4): replaced, on 1 October 2012, by section 255(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 119(5): repealed, on 1 October 2012, by section 255(3) of the Search and Surveillance Act 2012 (2012 No 24).

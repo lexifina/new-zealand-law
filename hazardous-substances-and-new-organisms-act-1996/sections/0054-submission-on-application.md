@@ -4,7 +4,7 @@
 
 - **(2)** The submission—
 
-  - **(a)** shall state the reasons for making the submission;
+  - **(a)** shall state the reasons for making the submission; and
 
   - **(b)** may state any decision sought; and
 

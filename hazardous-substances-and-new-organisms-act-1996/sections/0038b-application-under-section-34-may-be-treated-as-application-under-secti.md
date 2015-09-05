@@ -1,6 +1,6 @@
 # Section 38B: Application under section 34 may be treated as application under section 38A
 
-The Authority may, with the agreement of the applicant, treat an application made under section 34 as if it were an application made under section 38A, and sections 38A, 38BA, 38C, and 53(1)(ab) apply accordingly.
+The Authority may, with the agreement of the applicant, treat an application made under section 34 as if it were an application made under section 38A, and sections 38A, 38BA, 38C, and 53(1)﻿(ab) apply accordingly.
 
 ## History
 

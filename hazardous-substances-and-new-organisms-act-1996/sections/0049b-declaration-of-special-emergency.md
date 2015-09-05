@@ -17,4 +17,4 @@
 ## History
 
 - Section 49B: inserted, on 30 October 2003, by section 29 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 49B(2)(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 49B(2)﻿(b): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

@@ -14,8 +14,8 @@
 
   - **(e)** any scheme monitoring requirements, including any reporting requirements imposed on holders of permits.
 
-- **(3)** Any method specified in accordance with subsection (2)(b) shall first allocate transferable permits to persons importing or manufacturing the substance immediately prior to the establishment of the transferable permit scheme.
+- **(3)** Any method specified in accordance with subsection (2)﻿(b) shall first allocate transferable permits to persons importing or manufacturing the substance immediately prior to the establishment of the transferable permit scheme.
 
-- **(4)** Any method specified in accordance with subsection (2)(a) may provide for the amount of a substance to be reduced or increased over a specified period of time.
+- **(4)** Any method specified in accordance with subsection (2)﻿(a) may provide for the amount of a substance to be reduced or increased over a specified period of time.
 
 - **(5)** Where any regulations made under this section specify a method for reducing the amount of substance available for importation or manufacture, no compensation shall be payable in respect of any such reduction.

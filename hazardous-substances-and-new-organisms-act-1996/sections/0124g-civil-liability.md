@@ -2,7 +2,7 @@
 
 - **(1)** A person is liable in damages for any loss or damage caused by any act or omission of the person while—
 
-  - **(a)** developing, field testing, importing, or releasing a new organism in breach of this Act:
+  - **(a)** developing, field testing, importing, or releasing a new organism in breach of this Act; or
 
   - **(b)** possessing or disposing of any new organism imported, developed, or released in breach of this Act; or
 
@@ -23,4 +23,4 @@
 ## History
 
 - Section 124G: inserted, on 30 October 2003, by section 52 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 124G(1)(b): amended, on 20 September 2007, by section 7 of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).
+- Section 124G(1)﻿(b): amended, on 20 September 2007, by section 7 of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).

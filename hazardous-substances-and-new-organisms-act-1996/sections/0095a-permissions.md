@@ -1,6 +1,6 @@
 # Section 95A: Permissions
 
-- **(1)** This section applies if the Authority approves a substance subject to an obligation referred to in section 77A(2)(a) (namely that, before using the substance, a person must obtain a prior permission under this section for the general or particular use of the substance).
+- **(1)** This section applies if the Authority approves a substance subject to an obligation referred to in section 77A(2)﻿(a) (namely that, before using the substance, a person must obtain a prior permission under this section for the general or particular use of the substance).
 
 - **(2)** An application for a permission under this section must be made in a form approved by the Authority, and must be accompanied by the appropriate charge (if any) fixed under section 21.
 

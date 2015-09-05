@@ -24,7 +24,10 @@
 
 - **(5)** Every person shall have the right to inspect the register during the ordinary office hours of the Authority.
 
+- **(6)** The Authority may withhold any information relating to transhipment applications that this section would otherwise require to be on the register if, in its opinion, the information could pose a risk to national safety and security.
+
 ## History
 
-- Section 20(2)(ca): inserted, on 30 October 2003, by section 10 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 20(2)(e): amended, on 24 March 2004, by section 13 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 20(2)﻿(ca): inserted, on 30 October 2003, by section 10 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 20(2)﻿(e): amended, on 24 March 2004, by section 13 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 20(6): inserted, on 5 September 2015, by section 9(4) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).

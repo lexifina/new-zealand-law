@@ -6,7 +6,7 @@
 
   - **(a)** the organism is not an unwanted organism as defined in the Biosecurity Act 1993; and
 
-  - **(b)** after the controls are imposed, the organism will comply with section 35(2)(b).
+  - **(b)** after the controls are imposed, the organism will comply with section 35(2)﻿(b).
 
 ## History
 

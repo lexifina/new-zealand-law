@@ -10,7 +10,7 @@
 
     - **(ii)** an extension of the exemption (being not later than the close of 2016).
 
-- **(2)** The Authority may grant an extension of an exemption for the purposes of subsection (1)(b)(ii).
+- **(2)** The Authority may grant an extension of an exemption for the purposes of subsection (1)﻿(b)﻿(ii).
 
 ## History
 

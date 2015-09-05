@@ -16,7 +16,7 @@
 
   - **(g)** the name and address of the agency whose enforcement officer served the order.
 
-- **(2)** The period referred to in paragraph (1)(d) must—
+- **(2)** The period referred to in subsection (1)﻿(d) must—
 
   - **(a)** commence at the time the notice is served; and
 
@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 106(1)(d): amended, on 30 October 2003, by section 50(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 106(1)(f): amended, on 30 October 2003, by section 50(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 106(1)﻿(d): amended, on 30 October 2003, by section 50(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 106(1)﻿(f): amended, on 30 October 2003, by section 50(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 106(2): added, on 30 October 2003, by section 50(3) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

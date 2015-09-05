@@ -52,20 +52,20 @@
 
 - **(6)**
 
-- **(7)** The Governor-General may, from time to time, by Order in Council, make regulations prescribing persons or organisations or classes of persons or organisations for the purposes of subsections (4)(b) and (4B)(b).
+- **(7)** The Governor-General may, from time to time, by Order in Council, make regulations prescribing persons or organisations or classes of persons or organisations for the purposes of subsections (4)﻿(b) and (4B)﻿(b).
 
 ## History
 
-- Section 55(3)(a): substituted, on 30 October 2003, by section 33(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(3)(b): amended, on 30 October 2003, by section 33(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(4): amended, on 30 October 2003, by section 33(3)(a) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(4)(c): amended, on 30 October 2003, by section 33(3)(b) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 55(3)﻿(a): substituted, on 30 October 2003, by section 33(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 55(3)﻿(b): amended, on 30 October 2003, by section 33(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 55(4): amended, on 30 October 2003, by section 33(3)﻿(a) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 55(4)﻿(c): amended, on 30 October 2003, by section 33(3)﻿(b) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 55(4A): inserted, on 2 July 2001, by section 85 of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
-- Section 55(4A)(a): substituted, on 30 October 2003, by section 33(4) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(4A)(b): amended, on 30 October 2003, by section 33(5) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 55(4A)﻿(a): substituted, on 30 October 2003, by section 33(4) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 55(4A)﻿(b): amended, on 30 October 2003, by section 33(5) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 55(4B): inserted, on 2 July 2001, by section 85 of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
-- Section 55(4B): amended, on 30 October 2003, by section 33(6)(a) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(4B)(c): amended, on 30 October 2003, by section 33(6)(b) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 55(4B): amended, on 30 October 2003, by section 33(6)﻿(a) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 55(4B)﻿(c): amended, on 30 October 2003, by section 33(6)﻿(b) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 55(5): repealed, on 2 July 2001, by section 85 of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
 - Section 55(6): repealed, on 2 July 2001, by section 85 of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
 - Section 55(7): amended, on 30 October 2003, by section 33(7) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

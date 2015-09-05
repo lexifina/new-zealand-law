@@ -21,8 +21,8 @@
 ## History
 
 - Section 63(1): amended, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
-- Section 63(2)(a): amended, on 2 July 2001, by section 25 of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 63(2)(c): amended, on 20 April 2010, by section 17 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 63(2)(ca): inserted, on 30 October 2003, by section 38(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 63(2)(cb): inserted, on 30 October 2003, by section 38(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 63(2)﻿(a): amended, on 2 July 2001, by section 25 of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 63(2)﻿(c): amended, on 20 April 2010, by section 17 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
+- Section 63(2)﻿(ca): inserted, on 30 October 2003, by section 38(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 63(2)﻿(cb): inserted, on 30 October 2003, by section 38(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 63(3): added, on 30 October 2003, by section 38(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

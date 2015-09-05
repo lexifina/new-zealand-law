@@ -1,6 +1,6 @@
 # Section 95B: Licences
 
-- **(1)** This section applies if the Authority approves a substance subject to an obligation referred to in section 77A(2)(b) (namely, that a person must obtain a licence under this section before possessing the substance).
+- **(1)** This section applies if the Authority approves a substance subject to an obligation referred to in section 77A(2)﻿(b) (namely, that a person must obtain a licence under this section before possessing the substance).
 
 - **(2)** An application for a licence under this section must—
 

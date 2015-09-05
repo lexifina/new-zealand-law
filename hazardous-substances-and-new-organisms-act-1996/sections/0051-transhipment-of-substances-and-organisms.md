@@ -10,7 +10,7 @@
 
   - **(a)** shall decline approval to tranship any organism specified in Schedule 2:
 
-  - **(b)** may, within 10 working days after receipt of the application—
+  - **(b)** may, within 10 working days after receipt of the application,—
 
     - **(i)** decline approval to tranship any hazardous substance or new organism if the Authority considers that the substance or organism cannot be adequately contained so as to prevent the environment from being exposed to the substance or organism or any adverse effects of the substance or organism; or
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 51(2)(a): amended, on 30 October 2003, by section 31 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 51(2)﻿(a): amended, on 30 October 2003, by section 31 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

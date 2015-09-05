@@ -18,7 +18,7 @@
 
   - **(fa)** prescribing controls for any conditionally released new organism or any qualifying organism released with controls, to avoid or mitigate any adverse effects on the physical or chemical nature of the environment:
 
-  - **(fb)** prescribing controls for any conditionally released new organism or any qualifying organism released with controls, to avoid or mitigate illness or injury to people or animals (other than the persons or animals referred to in section 38I(4)(a) and (b)) or damage to the environment or chattels:
+  - **(fb)** prescribing controls for any conditionally released new organism or any qualifying organism released with controls, to avoid or mitigate illness or injury to people or animals (other than the persons or animals referred to in section 38I(4)﻿(a) and (b)) or damage to the environment or chattels:
 
   - **(g)** prescribing requirements to be met by a laboratory, and during the storage, importation, or transportation of any hazardous substance, for the purposes of section 33:
 
@@ -54,9 +54,9 @@
 
   - **(s)** providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
-- **(2)** Regulations may only be made under subsection (1)(p) where the Authority has notified the Minister that the Authority has reviewed the controls on any by-product with hazardous properties under this Act or any other Act and has satisfied itself that those controls are not sufficient to achieve the purposes of this Act.
+- **(2)** Regulations may only be made under subsection (1)﻿(p) where the Authority has notified the Minister that the Authority has reviewed the controls on any by-product with hazardous properties under this Act or any other Act and has satisfied itself that those controls are not sufficient to achieve the purposes of this Act.
 
-- **(2A)** Regulations may be made under subsection (1)(ba) only if the Minister has considered—
+- **(2A)** Regulations may be made under subsection (1)﻿(ba) only if the Minister has considered—
 
   - **(a)** whether the organism has formed a self-sustaining population in New Zealand; and
 
@@ -66,17 +66,17 @@
 
 - **(4)** Any regulations made under subsection (1) may require any person to obtain a test certificate at any specified time certifying that a specified requirement has been met.
 
-- **(5)** Regulations made under subsection (1)(c) may prescribe or provide for controls on any compressed gases, whether or not the properties of any gas that is compressed are intrinsically hazardous, and those compressed gases must all be treated as hazardous substances for the purposes of Part 7 regardless of their properties.
+- **(5)** Regulations made under subsection (1)﻿(c) may prescribe or provide for controls on any compressed gases, whether or not the properties of any gas that is compressed are intrinsically hazardous, and those compressed gases must all be treated as hazardous substances for the purposes of Part 7 regardless of their properties.
 
 ## History
 
-- Section 140(1)(ba): inserted, on 30 October 2003, by section 53(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 140(1)(c): amended, on 24 March 2004, by section 13 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
-- Section 140(1)(fa): inserted, on 30 October 2003, by section 53(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 140(1)(fb): inserted, on 30 October 2003, by section 53(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 140(1)(g): substituted, on 2 July 2001, by section 34(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 140(1)(k): amended, on 20 September 2007, by section 8 of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).
-- Section 140(1)(k): amended, on 7 May 1999, by section 15(f) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
+- Section 140(1)﻿(ba): inserted, on 30 October 2003, by section 53(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 140(1)﻿(c): amended, on 24 March 2004, by section 13 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 140(1)﻿(fa): inserted, on 30 October 2003, by section 53(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 140(1)﻿(fb): inserted, on 30 October 2003, by section 53(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 140(1)﻿(g): substituted, on 2 July 2001, by section 34(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 140(1)﻿(k): amended, on 20 September 2007, by section 8 of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).
+- Section 140(1)﻿(k): amended, on 7 May 1999, by section 15(f) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
 - Section 140(2A): inserted, on 30 October 2003, by section 53(3) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 140(4): added, on 2 July 2001, by section 34(2) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 140(5): added, on 24 March 2004, by section 13 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).

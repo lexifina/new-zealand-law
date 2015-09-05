@@ -14,4 +14,4 @@ In this Part, unless the context otherwise requires,—
 
 ## History
 
-- Section 135 *enforcement officer*: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 135 *enforcement officer*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

@@ -25,6 +25,6 @@
 ## History
 
 - Section 33: substituted, on 2 July 2001, by section 14 of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 33(1)(ba): inserted, on 23 December 2004, by section 10 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
-- Section 33(1)(d): amended, on 22 December 2005, by section 13(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 33(1)﻿(ba): inserted, on 23 December 2004, by section 10 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
+- Section 33(1)﻿(d): amended, on 22 December 2005, by section 13(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 33(2): added, on 22 December 2005, by section 13(2) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).

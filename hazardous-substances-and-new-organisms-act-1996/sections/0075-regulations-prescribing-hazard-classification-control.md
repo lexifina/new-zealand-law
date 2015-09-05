@@ -42,7 +42,7 @@
 
 - **(2)** Any regulations made under this section may require any specified person to obtain a test certificate at any specified time certifying that any prescribed requirement has been met.
 
-- **(3)** Any regulations made under subsection (1)(e) or (f) may—
+- **(3)** Any regulations made under subsection (1)﻿(e) or (f) may—
 
   - **(a)** set, or provide for the setting of, exposure limits within a range of values, or according to a methodology:
 

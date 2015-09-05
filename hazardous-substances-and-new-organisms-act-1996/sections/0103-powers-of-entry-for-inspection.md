@@ -34,7 +34,7 @@
 
   - **(g)** take copies of the documents or information or extracts from those documents or information.
 
-- **(3)** Where any enforcement officer has taken any thing in accordance with subsection (2)(d), the enforcement officer shall give the occupier of the premises written notice of the things that have been taken, the reason for taking the things and where the things will be kept.
+- **(3)** Where any enforcement officer has taken any thing in accordance with subsection (2)﻿(d), the enforcement officer shall give the occupier of the premises written notice of the things that have been taken, the reason for taking the things, and where the things will be kept.
 
 - **(4)** Within 5 working days of removing the thing the enforcement officer shall give the person in charge of the premises written notice stating—
 
@@ -58,9 +58,9 @@
 
 ## History
 
-- Section 103(1)(a): amended, on 31 December 2000, by section 33(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 103(1)(c): amended, on 30 October 2003, by section 49 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 103(2)(c): substituted, on 31 December 2000, by section 33(2) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 103(2)(ea): inserted, on 31 December 2000, by section 33(3) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 103(2)(eb): inserted, on 31 December 2000, by section 33(3) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 103(1)﻿(a): amended, on 31 December 2000, by section 33(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 103(1)﻿(c): amended, on 30 October 2003, by section 49 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 103(2)﻿(c): substituted, on 31 December 2000, by section 33(2) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 103(2)﻿(ea): inserted, on 31 December 2000, by section 33(3) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 103(2)﻿(eb): inserted, on 31 December 2000, by section 33(3) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 103(6): substituted, on 31 December 2000, by section 33(4) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).

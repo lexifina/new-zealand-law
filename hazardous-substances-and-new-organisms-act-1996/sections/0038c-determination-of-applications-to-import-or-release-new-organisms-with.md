@@ -8,7 +8,7 @@
 
   - **(c)** after taking into account the matters in subsection (2), the positive effects of the organism outweigh the adverse effects of the organism and any inseparable organism.
 
-- **(2)** The matters to be taken into account under subsection (1)(c) are—
+- **(2)** The matters to be taken into account under subsection (1)﻿(c) are—
 
   - **(a)** all the effects of the organism and any inseparable organism; and
 
@@ -18,7 +18,7 @@
 
   - **(d)** all the controls that will be imposed on the organism.
 
-- **(3)** The matters to be taken into account in subsection (1)(a) are—
+- **(3)** The matters to be taken into account in subsection (1)﻿(a) are—
 
   - **(a)** the controls that will be imposed on the approval; and
 

@@ -10,7 +10,7 @@
 
   - **(c)** the Authority has considered any comments made to it concerning those effects.
 
-- **(3)** The Authority may approve a code of practice for hazardous substances or any amendment or revocation of that code without complying with the requirements of subsection (2)(a) or (b), if it is satisfied that sufficient consultation has already taken place in respect of the matters in the code, or amendment, or revocation.
+- **(3)** The Authority may approve a code of practice for hazardous substances or any amendment or revocation of that code without complying with the requirements of subsection (2)﻿(a) or (b), if it is satisfied that sufficient consultation has already taken place in respect of the matters in the code, or amendment, or revocation.
 
 - **(4)**
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 79(2)(b): amended, on 2 July 2001, by section 29(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 79(2)﻿(b): amended, on 2 July 2001, by section 29(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 79(4): repealed, on 2 July 2001, by section 29(2) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).

@@ -20,7 +20,7 @@
 
 - **(3)** The Authority shall give its decision in writing, including reasons for the decision, give written notice of the decision to the applicant and every person who made a submission, and publicly notify the decision.
 
-- **(4)** In taking into account the adverse effects of the organism under subsection (1)(a)(ii), the Authority must take into account—
+- **(4)** In taking into account the adverse effects of the organism under subsection (1)﻿(a)﻿(ii), the Authority must take into account—
 
   - **(a)** the adverse effects (if any) of having the organism and any inseparable organism in containment; and
 
@@ -31,6 +31,6 @@
 ## History
 
 - Section 45(1): amended, on 20 April 2010, by section 13 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 45(1)(a)(ii): substituted, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
+- Section 45(1)﻿(a)﻿(ii): substituted, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 45(2): substituted, on 31 December 2000, by section 17 of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 45(4): added, on 30 October 2003, by section 26(3) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

@@ -8,7 +8,7 @@
 
   **amenity values** means those natural or physical qualities and characteristics of an area that contribute to people's appreciation of its pleasantness, aesthetic coherence, and cultural and recreational attributes
 
-  **approved form** means a form approved by the Authority under section 11(1)(fa)
+  **approved form** means a form approved by the Authority under section 11(1)﻿(fa)
 
   **Authority** or **EPA** means the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011
 
@@ -36,7 +36,7 @@
 
     - **(ii)** any stationary container; and
 
-    - **(iii)** any package;
+    - **(iii)** any package; and
 
   - **(b)** does not include any landfill
 
@@ -84,7 +84,7 @@
 
     - **(i)** means—
 
-      - **(A)** the activities referred to in paragraph (a)(i); and
+      - **(A)** the activities referred to in paragraph (a)﻿(i); and
 
       - **(B)** the deliberate isolation, aggregation, multiplication, or other use of the organism; but
 
@@ -149,6 +149,8 @@
   **environmental user charge** means an amount of money payable per unit mass of a hazardous substance
 
   **environmentally sound disposal**, in relation to a substance that is a persistent organic pollutant, means disposal in accordance with directions given by the Authority by notice in the *Gazette*, being directions that are not inconsistent with Article 6 of the Stockholm Convention
+
+  **EPA notice** means a notice issued in the *Gazette* by the Authority under Part 6 or under any other provision of this Act that applies section 76C
 
   **explosive** means capable of sudden expansion owing to a release of internal energy; and includes the capability to generate—
 
@@ -248,7 +250,7 @@
 
   **landfill** means any premises used for the lawful deposit or disposal of waste materials into or onto land
 
-  **lifecycle**, in relation to a substance, means the time for which the substance is in existence from (and including) its manufacture or importation to its disposal
+  **life cycle**, in relation to a substance, means the time for which the substance is in existence from (and including) its manufacture or importation to its disposal
 
   **light rail vehicle** has the same meaning as in section 4(1) of the Railways Act 2005
 
@@ -284,7 +286,9 @@
 
   - **(a)** means a substance listed in Schedule 2A; and
 
-  - **(b)** includes a substance containing 1 or more of those substances; but
+  - **(b)** includes a substance containing 1 or more of those substances; and
+
+  - **(ba)** includes a manufactured article containing 1 or more of those substances; but
 
   - **(c)** does not include a substance occurring in quantities as unintentional trace contaminants in products and articles
 
@@ -296,15 +300,15 @@
 
   **premises** includes a dwelling, building, aircraft, ship, carriage, vehicle, box, receptacle, and place
 
-  **prescribed** means prescribed by regulations made under this Act
+  **prescribed** means prescribed by regulations made or an EPA notice issued under this Act
 
   **public health** has the same meaning as in section 6(1) of the New Zealand Public Health and Disability Act 2000
 
   **public notice** means—
 
-  - **(a)** a method determined by the Authority under section 53A; or
+  - **(a)** a notice published on an Internet site maintained by or on behalf of the Authority; or
 
-  - **(b)** if section 53A does not apply or no method has been determined under that section, a notice published in 1 or more daily newspapers circulating in the main metropolitan areas together with such other public notice (if any) as the Authority or Minister thinks fit
+  - **(b)** a notice published in 1 or more daily newspapers circulating in the main metropolitan areas, together with any other public notice (if any) that the Authority or Minister (as applicable) thinks fit
 
   **qualifying medicine** means a medicine or new medicine (as defined in section 3 of the Medicines Act 1981) that—
 
@@ -412,6 +416,7 @@
 - Section 2(1) *develop*: substituted, on 9 April 2008, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 - Section 2(1) *environmental medium*: inserted, on 22 December 2005, by section 3(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) *environmentally sound disposal*: inserted, on 23 December 2004, by section 4 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
+- Section 2(1) *EPA notice*: inserted, on 5 September 2015, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *exportation*: amended, on 1 October 1996, pursuant to section 290(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *exposure limit*: inserted, on 22 December 2005, by section 3(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) *field test*: amended, on 30 October 2003, by section 4(4) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
@@ -430,12 +435,15 @@
 - Section 2(1) *organism* paragraph (ab): inserted, on 30 October 2003, by section 4(5) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) *organism* paragraph (c): amended, on 30 October 2003, by section 4(6) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) *persistent organic pollutant*: inserted, on 23 December 2004, by section 4 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
+- Section 2(1) *persistent organic pollutant* paragraph (b): amended, on 5 September 2015, by section 4(7) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 2(1) *persistent organic pollutant* paragraph (ba): inserted, on 5 September 2015, by section 4(8) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *place of work*: amended, on 24 March 2004, by section 13 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
 - Section 2(1) *place of work*: amended, on 5 May 2003, by section 34 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) *premises*: substituted, on 31 December 2000, by section 3(2) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 2(1) *prescribed*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 2(1) *prescribed*: amended, on 5 September 2015, by section 4(10) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *public health*: substituted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 2(1) *public notice*: substituted, on 31 December 2000, by section 3(3) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 2(1) *public notice*: replaced, on 5 September 2015, by section 4(11) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) *qualifying medicine*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) *qualifying organism*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) *qualifying veterinary medicine*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

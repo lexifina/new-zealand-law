@@ -26,7 +26,7 @@
 
   - **(b)** may comply with the relevant requirements in paragraph (a) by following the relevant code of practice approved under section 79.
 
-- **(6)** The Secretary of Defence shall audit the controls on hazardous substances under the control of the Minister of Defence in accordance with section 24(2)(e) of the Defence Act 1990, and report the results to the Minister and the Minister of Defence.
+- **(6)** The Secretary of Defence shall audit the controls on hazardous substances under the control of the Minister of Defence in accordance with section 24(2)﻿(e) of the Defence Act 1990, and report the results to the Minister and the Minister of Defence.
 
 - **(7)** Any person may report to the Authority a breach of the requirements required to be met by any regulations in relation to hazardous substances under the control of the Minister of Defence.
 

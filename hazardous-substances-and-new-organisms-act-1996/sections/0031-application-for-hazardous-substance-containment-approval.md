@@ -20,7 +20,7 @@
 
   - **(e)** such other information as may be prescribed:
 
-  - **(f)** all information known to the applicant relating to the effects of the substance throughout the lifecycle of the substance:
+  - **(f)** all information known to the applicant relating to the effects of the substance throughout the life cycle of the substance:
 
   - **(g)** information on the proposed containment system.
 

@@ -28,7 +28,7 @@
 
   - **(b)** must, if paragraph (a) applies, give notice in the *Gazette* stating that the incorporated material is available in other ways and specifying details of where or how it can be accessed or obtained.
 
-- **(4)** The chief executive may comply with subsection (2)(c) by providing a hypertext link from an Internet site maintained by or on behalf of the Ministry to a copy of the incorporated material that is available, free of charge, on an Internet site that is maintained by or on behalf of someone else.
+- **(4)** The chief executive may comply with subsection (2)﻿(c) by providing a hypertext link from an Internet site maintained by or on behalf of the Ministry to a copy of the incorporated material that is available, free of charge, on an Internet site that is maintained by or on behalf of someone else.
 
 - **(5)** The material is—
 

@@ -14,7 +14,7 @@
 
   - **(b)** where required by the Authority, evidence that a scheme of insurance, approved by the Authority, will apply in respect of any insurable civil liability of the applicant that might arise out of the issuing by the applicant of a test certificate under this Act or any regulations.
 
-- **(4)** In the case of an applicant who is or has been a test certifier and who is applying for continuation or renewal of approval in respect of the same requirements, the application need not be accompanied by the documentation required by subsection (3)(a), but instead shall be accompanied by—
+- **(4)** In the case of an applicant who is or has been a test certifier and who is applying for continuation or renewal of approval in respect of the same requirements, the application need not be accompanied by the documentation required by subsection (3)﻿(a), but instead shall be accompanied by—
 
   - **(a)** a list of any additional qualifications that the applicant has acquired since that person's previous application; and
 

@@ -1,6 +1,6 @@
 # Section 57: Authority to withhold information
 
-- **(1)** Where, in the Authority's opinion, any information which has been supplied to the Authority in respect of any application may be able to be withheld under section 9(2)(b) of the Official Information Act 1982, that information shall not be released to any person when any application is publicly notified.
+- **(1)** Where, in the Authority's opinion, any information which has been supplied to the Authority in respect of any application may be able to be withheld under section 9(2)﻿(b) of the Official Information Act 1982, that information shall not be released to any person when any application is publicly notified.
 
 - **(2)** Where—
 
@@ -8,13 +8,13 @@
 
   - **(b)** the information to which the request relates,—
 
-    - **(i)** in the Authority's opinion, may be able to be withheld under section 9(2)(b) of that Act; or
+    - **(i)** in the Authority's opinion, may be able to be withheld under section 9(2)﻿(b) of that Act; or
 
     - **(ii)** has been classified as commercially sensitive by the person who gave the information to the Authority,—
 
     the Authority shall make all reasonable efforts to contact and notify immediately the person who gave the information to the Authority that a request to release the information has been received.
 
-- **(3)** Where a person receives notice from the Authority under subsection (2), that person shall, within 10 working days of receipt of the notice, respond to the Authority stating whether that person believes that the information should be withheld under section 9(2)(b) of the Official Information Act 1982 and give reasons for that person's belief.
+- **(3)** Where a person receives notice from the Authority under subsection (2), that person shall, within 10 working days of receipt of the notice, respond to the Authority stating whether that person believes that the information should be withheld under section 9(2)﻿(b) of the Official Information Act 1982 and give reasons for that person's belief.
 
 - **(4)** The Authority may release the information or withhold the information in accordance with the Official Information Act 1982 if—
 

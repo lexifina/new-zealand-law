@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Hazardous Substances and New Organisms Amendment Act 2015
+
 Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): section 16
 
 WorkSafe New Zealand Act 2013 (2013 No 94): section 22
@@ -41,7 +43,7 @@ Hazardous Substances and New Organisms Amendment Act 2011
 
 Hazardous Substances and New Organisms Amendment Act 2010
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 

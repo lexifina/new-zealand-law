@@ -6,4 +6,4 @@ Following any decision to—
 
 - **(b)** decline approval to import, field test, or develop any new organism,—
 
-the Authority may direct, the owner of any such organism already in New Zealand to dispose of the organism at the owner's expense in accordance with the terms of the approval under which the organism was imported, field tested, or developed.
+the Authority may direct the owner of any such organism already in New Zealand to dispose of the organism at the owner's expense in accordance with the terms of the approval under which the organism was imported, field tested, or developed.

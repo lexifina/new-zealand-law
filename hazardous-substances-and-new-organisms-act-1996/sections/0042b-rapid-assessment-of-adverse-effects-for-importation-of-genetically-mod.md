@@ -4,7 +4,7 @@
 
 - **(2)** If the Authority is satisfied that the importation meets the criteria for a low-risk genetic modification specified in regulations made under section 41, the Authority may approve the application and impose controls providing for each of the matters specified in Schedule 3 as the Authority thinks fit.
 
-- **(3)** Section 25(4) does not apply if an application is approved under this section by a person acting under delegated authority from the Authority under section 19(2)(a).
+- **(3)** Section 25(4) does not apply if an application is approved under this section by a person acting under delegated authority from the Authority under section 19(2)﻿(a).
 
 ## History
 

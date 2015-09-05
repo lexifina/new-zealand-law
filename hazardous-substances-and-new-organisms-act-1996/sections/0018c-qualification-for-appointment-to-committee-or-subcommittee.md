@@ -1,6 +1,6 @@
 # Section 18C: Qualification for appointment to committee or subcommittee
 
-A committee or subcommittee appointed for the purpose of section 19(2)(b) must consist of persons who collectively have particular knowledge of, and expertise in, the subject matter of the application before the committee.
+A committee or subcommittee appointed for the purpose of section 19(2)﻿(b) must consist of persons who collectively have particular knowledge of, and expertise in, the subject matter of the application before the committee.
 
 ## History
 

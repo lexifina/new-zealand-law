@@ -1,6 +1,6 @@
 # Section 138: Compensation for property requisitioned or destroyed
 
-- **(1)** Where any enforcement officer or any person acting at the request of an enforcement officer, made under section 137(1)(e)—
+- **(1)** Where any enforcement officer or any person acting at the request of an enforcement officer, made under section 137(1)﻿(e)—
 
   - **(a)** requisitions any property from any person for use in an emergency; or
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 138(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 138(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

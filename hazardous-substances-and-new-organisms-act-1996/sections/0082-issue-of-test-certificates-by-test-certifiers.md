@@ -12,7 +12,7 @@
 
 - **(2)** A test certifier may, if he or she is authorised to issue a test certificate for any prescribed requirement and is satisfied on reasonable grounds that the prescribed requirement has been met, issue a test certificate.
 
-- **(3)** A test certifier shall not issue any test certificate in respect of any matter if the test certifier is or has been responsible for, or has a financial interest in, the design, planning or construction of anything relating to the matter.
+- **(3)** A test certifier shall not issue any test certificate in respect of any matter if the test certifier is or has been responsible for, or has a financial interest in, the design, planning, or construction of anything relating to the matter.
 
 - **(4)** Where any test certifier considers, on reasonable grounds that any matter does not comply with the relevant requirement, he or she shall, unless a conditional test certificate is issued under subsection (4A),—
 
@@ -32,7 +32,7 @@
 
   - **(c)** state that the certificate expires on the close of the day specified under paragraph (b) if the requirements have not been met by then.
 
-- **(4C)** A conditional test certificate expires on the close of the day specified under subsection (4B)(b) if the requirements specified under subsection (4B)(a) have not been met by then.
+- **(4C)** A conditional test certificate expires on the close of the day specified under subsection (4B)﻿(b) if the requirements specified under subsection (4B)﻿(a) have not been met by then.
 
 - **(4D)** In all other respects, a conditional test certificate is a test certificate for the purposes of this Act.
 
@@ -42,7 +42,7 @@
 
 ## History
 
-- Section 82(1)(aa): inserted, on 24 March 2004, by section 13 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 82(1)﻿(aa): inserted, on 24 March 2004, by section 13 of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
 - Section 82(4): amended, on 20 April 2010, by section 19(1) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 82(4A): inserted, on 20 April 2010, by section 19(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 82(4B): inserted, on 20 April 2010, by section 19(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
