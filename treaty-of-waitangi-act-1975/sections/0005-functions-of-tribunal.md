@@ -18,9 +18,9 @@
 
 ## History
 
-- Section 5(1)(a): replaced (with effect on 9 December 1987), on 30 June 1988, by section 3 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
-- Section 5(1)(aa): replaced (with effect on 9 December 1987), on 30 June 1988, by section 3 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
-- Section 5(1)(aa): amended, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
-- Section 5(1)(ab): inserted, on 25 October 1989, by section 39 of the Crown Forest Assets Act 1989 (1989 No 99).
-- Section 5(1)(ac): inserted, on 25 October 1989, by section 39 of the Crown Forest Assets Act 1989 (1989 No 99).
-- Section 5(1)(ad): inserted, on 28 August 1990, by section 42 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Section 5(1)﻿(a): replaced (with effect on 9 December 1987), on 30 June 1988, by section 3 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+- Section 5(1)﻿(aa): replaced (with effect on 9 December 1987), on 30 June 1988, by section 3 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+- Section 5(1)﻿(aa): amended, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 5(1)﻿(ab): inserted, on 25 October 1989, by section 39 of the Crown Forest Assets Act 1989 (1989 No 99).
+- Section 5(1)﻿(ac): inserted, on 25 October 1989, by section 39 of the Crown Forest Assets Act 1989 (1989 No 99).
+- Section 5(1)﻿(ad): inserted, on 28 August 1990, by section 42 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).

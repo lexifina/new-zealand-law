@@ -6,9 +6,9 @@ In respect of every claim submitted to the Tribunal under section 6 that relates
 
 - **(b)** the reference in section 8A(6) to an interest in land was a reference to an interest in land that was vested in a Crown transferee company under section 6 of the New Zealand Railways Corporation Restructuring Act 1990 but where the land itself was not vested in that company:
 
-- **(c)** the references in sections 8A(2)(b) and (c), 8D(1), 8E(1) and (3)(b), and 8G(3)(f) to section 27B of the State-Owned Enterprises Act 1986 were references to section 39 of the New Zealand Railways Corporation Restructuring Act 1990:
+- **(c)** the references in sections 8A(2)﻿(b) and (c), 8D(1), 8E(1) and (3)﻿(b), and 8G(3)﻿(f) to section 27B of the State-Owned Enterprises Act 1986 were references to section 39 of the New Zealand Railways Corporation Restructuring Act 1990:
 
-- **(d)** the reference in section 8G(3)(c) to land or an interest in land transferred to or vested in a State enterprise was a reference to land or an interest in land vested in a Crown transferee company pursuant to the New Zealand Railways Corporation Restructuring Act 1990.
+- **(d)** the reference in section 8G(3)﻿(c) to land or an interest in land transferred to or vested in a State enterprise was a reference to land or an interest in land vested in a Crown transferee company pursuant to the New Zealand Railways Corporation Restructuring Act 1990.
 
 ## History
 

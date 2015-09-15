@@ -1,6 +1,6 @@
 # Schedule 3: Enactments to which jurisdiction of Tribunal is subject
 
-*Made under s 6(8)(a)*
+*Made under s 6(8)﻿(a)*
 
 Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008, section 13(3) and (4)
 
@@ -72,6 +72,8 @@ Tapuika Claims Settlement Act 2014, section 15(4) and (5)
 
 Te Arawa Lakes Settlement Act 2006, section 15(4) and (5)
 
+Te Kawerau ā Maki Claims Settlement Act 2015 section 14(4) and (5)
+
 Te Roroa Claims Settlement Act 2008, section 13(2) and (3)
 
 Te Uri o Hau Claims Settlement Act 2002, section 17(3) and (4)
@@ -83,6 +85,8 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 15 September 2015, by section 15(2) of the Te Kawerau ā Maki Claims Settlement Act 2015 (2015 No 75).
 
 > Schedule 3: amended, on 16 December 2014, by section 16(2) of the Ngāti Hauā Claims Settlement Act 2014 (2014 No 75).
 

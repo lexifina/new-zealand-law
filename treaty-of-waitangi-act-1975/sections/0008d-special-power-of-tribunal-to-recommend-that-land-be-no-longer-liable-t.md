@@ -10,7 +10,7 @@
 
     - **(ii)** all the parties to any claim submitted to the Tribunal under section 6 in relation to that land or interest in land have informed the Tribunal in writing that they consent to the making of the recommendation.
 
-- **(2)** The Tribunal may make a recommendation pursuant to subsection (1)(b)(ii) without being obliged to determine first whether or not the claim is well-founded.
+- **(2)** The Tribunal may make a recommendation pursuant to subsection (1)﻿(b)﻿(ii) without being obliged to determine first whether or not the claim is well-founded.
 
 - **(3)** The Tribunal may, where it considers it appropriate, consult with a Judge of the Maori Land Court about—
 

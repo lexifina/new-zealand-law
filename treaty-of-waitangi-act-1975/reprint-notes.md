@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Te Kawerau ā Maki Claims Settlement Act 2015 (2015 No 75): section 15
+
 Ngāti Hauā Claims Settlement Act 2014 (2014 No 75): section 16
 
 Ngāti Koroki Kahukura Claims Settlement Act 2014 (2014 No 74): section 16

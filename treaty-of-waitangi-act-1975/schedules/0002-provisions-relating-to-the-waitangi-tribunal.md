@@ -10,11 +10,11 @@ Any member of the Tribunal whose term of office has expired or who has resigned 
 
 ## 2: Vacation of office
 
-- **(1)** Any member of the Tribunal appointed under section 4(2)(b) may at any time resign his or her office by delivering a notice in writing to that effect to the Minister.
+- **(1)** Any member of the Tribunal appointed under section 4(2)﻿(b) may at any time resign his or her office by delivering a notice in writing to that effect to the Minister.
 
-- **(2)** A member of the Tribunal appointed under section 4(2)(b) shall be deemed to have vacated his or her office if he or she dies or is, under the Insolvency Act 2006, adjudged bankrupt.
+- **(2)** A member of the Tribunal appointed under section 4(2)﻿(b) shall be deemed to have vacated his or her office if he or she dies or is, under the Insolvency Act 2006, adjudged bankrupt.
 
-- **(3)** Any member of the Tribunal appointed under section 4(2)(b) may at any time be removed from office by the Governor-General for inefficiency, inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
+- **(3)** Any member of the Tribunal appointed under section 4(2)﻿(b) may at any time be removed from office by the Governor-General for inefficiency, inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
 
 - **(4)** The powers and functions of the Tribunal shall not be affected by any vacancy in its membership.
 
@@ -57,9 +57,9 @@ Any member of the Tribunal whose term of office has expired or who has resigned 
 
   - **(b)** such other members of the Tribunal (being not less than 2 and not more than 6) as are appointed by the Chairperson.
 
-- **(2)** Only a member of the Tribunal who is a barrister or solicitor of the High Court of at least 7 years' standing, shall be qualified for appointment as presiding officer under subclause (1)(a)(iii).
+- **(2)** Only a member of the Tribunal who is a barrister or solicitor of the High Court of at least 7 years' standing, shall be qualified for appointment as presiding officer under subclause (1)﻿(a)﻿(iii).
 
-- **(3)** Where a Judge of the Maori Land Court acts as presiding officer pursuant to subclause (1)(a)(ii), that Judge shall, while he or she holds office as presiding officer, be deemed to be a member of the Tribunal.
+- **(3)** Where a Judge of the Maori Land Court acts as presiding officer pursuant to subclause (1)﻿(a)﻿(ii), that Judge shall, while he or she holds office as presiding officer, be deemed to be a member of the Tribunal.
 
 - **(4)** Sittings of the Tribunal shall be held at such times and places as the Tribunal or the presiding officer from time to time appoints.
 
@@ -88,7 +88,7 @@ Any member of the Tribunal whose term of office has expired or who has resigned 
 
 ## 5AA: Chairperson may appoint replacement presiding officer
 
-- **(1)** For the purposes of an inquiry into a particular claim or other matter under section 5(1), the Chairperson may appoint another member of the Tribunal or a Judge of the Maori Land Court to replace a presiding officer or former presiding officer holding office under clause 5(1)(a).
+- **(1)** For the purposes of an inquiry into a particular claim or other matter under section 5(1), the Chairperson may appoint another member of the Tribunal or a Judge of the Maori Land Court to replace a presiding officer or former presiding officer holding office under clause 5(1)﻿(a).
 
 - **(2)** Clause 5(2) and (3) applies to a replacement appointment under subclause (1).
 
@@ -96,7 +96,7 @@ Any member of the Tribunal whose term of office has expired or who has resigned 
 
 ## 5AB: Chairperson may appoint replacement member
 
-For the purposes of an inquiry into a particular claim or other matter under section 5(1), the Chairperson may appoint another member of the Tribunal to replace a member or former member holding office under clause 5(1)(b).
+For the purposes of an inquiry into a particular claim or other matter under section 5(1), the Chairperson may appoint another member of the Tribunal to replace a member or former member holding office under clause 5(1)﻿(b).
 
 > Schedule 2 clause 5AB: inserted, on 10 April 2003, by section 4 of the Treaty of Waitangi Amendment Act 2003 (2003 No 13).
 
@@ -128,7 +128,7 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 ## 5AD: Chairperson may appoint acting presiding officer
 
-- **(1)** The Chairperson may appoint an acting presiding officer if the presiding officer appointed under clause 5(1)(a) for the purposes of the particular claim or other matter under section 5(1) is temporarily unable to be present for the whole or part of a sitting because of—
+- **(1)** The Chairperson may appoint an acting presiding officer if the presiding officer appointed under clause 5(1)﻿(a) for the purposes of the particular claim or other matter under section 5(1) is temporarily unable to be present for the whole or part of a sitting because of—
 
   - **(a)** his or her illness; or
 
@@ -174,7 +174,7 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 > Schedule 2 clause 5A: replaced (with effect on 9 December 1987), on 30 June 1988, by section 5 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 
-> Schedule 2 clause 5A(1)(a)(ii): amended, on 25 October 1989, by section 41 of the Crown Forest Assets Act 1989 (1989 No 99).
+> Schedule 2 clause 5A(1)﻿(a)﻿(ii): amended, on 25 October 1989, by section 41 of the Crown Forest Assets Act 1989 (1989 No 99).
 
 ## 6: Evidence in proceedings before Tribunal
 
@@ -196,7 +196,7 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 - **(2)** Any such leave may be given on such terms as the Tribunal thinks fit, and may at any time be withdrawn.
 
-> Schedule 2 clause 7(1)(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+> Schedule 2 clause 7(1)﻿(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 
 ## 7A: Appointment of counsel
 

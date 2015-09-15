@@ -10,9 +10,9 @@
 
 - **(3)** The Tribunal does not have jurisdiction (including, but not limited to, the jurisdiction to inquire or further inquire into, or to make any finding or recommendation) in respect of a historical Treaty claim that is—
 
-  - **(a)** submitted contrary to subsection (1)(a); or
+  - **(a)** submitted contrary to subsection (1)﻿(a); or
 
-  - **(b)** included in a claim contrary to subsection (1)(b).
+  - **(b)** included in a claim contrary to subsection (1)﻿(b).
 
 - **(4)** To avoid doubt, if a claim is submitted to the Tribunal contrary to subsection (1), it must be treated for all purposes (including, for example, for the purposes of sections 8A(2), 8C(1), 8HB(1), 8HD(1), and 8HJ) as not having been submitted.
 

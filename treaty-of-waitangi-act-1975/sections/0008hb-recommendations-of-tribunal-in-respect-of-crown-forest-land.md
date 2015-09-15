@@ -14,7 +14,7 @@
 
     - **(i)** that the claim is well-founded; but
 
-    - **(ii)** that a recommendation for return to Maori ownership is not required, in respect of that land or any part of that land by paragraph (a)(ii),—
+    - **(ii)** that a recommendation for return to Maori ownership is not required, in respect of that land or any part of that land by paragraph (a)﻿(ii),—
 
     recommend to the Minister within the meaning of section 4 of the Cadastral Survey Act 2002 that that land or that part of that land not be liable to return to Maori ownership; or
 
@@ -35,7 +35,7 @@
 ## History
 
 - Section 8HB: inserted, on 25 October 1989, by section 40 of the Crown Forest Assets Act 1989 (1989 No 99).
-- Section 8HB(1)(b): amended, on 1 June 2002, pursuant to section 68(2) of the Cadastral Survey Act 2002 (2002 No 12).
-- Section 8HB(1)(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 8HB(1)(c): amended, on 1 June 2002, pursuant to section 68(2) of the Cadastral Survey Act 2002 (2002 No 12).
-- Section 8HB(1)(c): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 8HB(1)﻿(b): amended, on 1 June 2002, pursuant to section 68(2) of the Cadastral Survey Act 2002 (2002 No 12).
+- Section 8HB(1)﻿(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 8HB(1)﻿(c): amended, on 1 June 2002, pursuant to section 68(2) of the Cadastral Survey Act 2002 (2002 No 12).
+- Section 8HB(1)﻿(c): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).

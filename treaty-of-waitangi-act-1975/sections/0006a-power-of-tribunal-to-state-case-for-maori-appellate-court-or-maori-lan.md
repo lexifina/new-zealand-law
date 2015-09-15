@@ -10,7 +10,7 @@
 
   arises in proceedings before the Tribunal, the Tribunal may refer that question to the Maori Appellate Court for decision.
 
-- **(2)** Where a question relating to the Maori or group of Maori to whom any land or any part of any land or any interest in land is to be returned pursuant to a recommendation under section 8A(2)(a) arises in proceedings before the Tribunal, the Tribunal may refer that question to the Maori Land Court for decision.
+- **(2)** Where a question relating to the Maori or group of Maori to whom any land or any part of any land or any interest in land is to be returned pursuant to a recommendation under section 8A(2)﻿(a) arises in proceedings before the Tribunal, the Tribunal may refer that question to the Maori Land Court for decision.
 
 - **(3)** Any question referred to the Maori Appellate Court under subsection (1) or to the Maori Land Court under subsection (2) shall be in the form of a special case to be drawn up by the parties (if any) to the proceedings and, if the parties do not agree, or if there are no parties, to be settled by the Tribunal.
 
@@ -22,7 +22,7 @@
 
 - **(5)** The Maori Land Court shall have jurisdiction to decide any question referred to it under subsection (2).
 
-- **(6)** The decision of the Maori Appellate Court on any question referred to it under subsection (1) and on any appeal determined by it pursuant to subsection (4)(b) shall be binding on the Tribunal.
+- **(6)** The decision of the Maori Appellate Court on any question referred to it under subsection (1) and on any appeal determined by it pursuant to subsection (4)﻿(b) shall be binding on the Tribunal.
 
 - **(7)** Subject to subsection (8), the decision of the Maori Land Court on any question referred to it under subsection (2) shall be binding on the Tribunal.
 

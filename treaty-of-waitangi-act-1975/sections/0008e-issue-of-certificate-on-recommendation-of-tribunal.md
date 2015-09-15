@@ -2,7 +2,7 @@
 
 - **(1)** The Minister within the meaning of section 4 of the Cadastral Survey Act 2002 shall, on receiving in respect of any land or interest in land a recommendation under—
 
-  - **(a)** section 8A(2)(a) or section 8A(2)(b) or section 8A(2)(c); or
+  - **(a)** section 8A(2)﻿(a) or section 8A(2)﻿(b) or section 8A(2)﻿(c); or
 
   - **(b)** section 8D(1),—
 
@@ -32,7 +32,7 @@
 - Section 8E(1): amended, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
 - Section 8E(2): amended, on 1 June 2002, pursuant to section 68(2) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 8E(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 8E(3)(b): amended, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 8E(3)﻿(b): amended, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
 - Section 8E(4): amended, on 1 June 2002, pursuant to section 68(2) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 8E(4): amended, on 1 June 2002, pursuant to section 69(1) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 8E(4): amended, 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
