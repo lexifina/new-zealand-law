@@ -20,4 +20,4 @@
 
 - **(6)** The joint management body established by section 58 is the administering body of the reserve and the Reserves Act 1977 applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under section 26 of that Act.
 
-- **(7)** Subsection (6) continues to apply despite any subsequent transfer under 59.
+- **(7)** Subsection (6) continues to apply despite any subsequent transfer under section 59.

@@ -28,6 +28,6 @@
 
 - **(6)** The undistributed charitable amounts referred to in subsection (5) are excluded from the corpus of the trustees for the purposes of the Income Tax Act 2007, to the extent to which they are otherwise included but for this subsection.
 
-- **(7)** If the trustees distribute an undistributed charitable amount to a person, that amount is treated as beneficiary income for the purposes of the Income Tax Act 2007, unless subsection (5) applies.
+- **(7)** If the trustees distribute an undistributed charitable amount to a person, that amount is treated as beneficiary income for the purposes of the Income Tax Act 2007, unless subsection (8) applies.
 
 - **(8)** If the trustees distribute an undistributed charitable amount for a charitable purpose, the distribution is exempt income of the recipient.
