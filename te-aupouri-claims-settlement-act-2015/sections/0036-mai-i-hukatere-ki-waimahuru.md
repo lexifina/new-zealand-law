@@ -1,0 +1,23 @@
+# Section 36: Mai i Hukatere ki Waimahuru
+
+- **(1)** Any part of Beach site B that is a conservation area under the Conservation Act 1987 ceases to be a conservation area under that Act.
+
+- **(2)** Any part of Beach site B that is Crown forest under the Crown Forest Assets Act 1989 ceases to be Crown forest land under that Act.
+
+- **(3)** The fee simple estate in Beach site B vests as equal undivided shares in the following as tenants in common:
+
+  - **(a)** a share vests in the trustees under this section; and
+
+  - **(b)** a share vests in the trustees of the Te Manawa O Ngāti Kuri Trust under section 36 of the Ngāti Kuri Claims Settlement Act 2015; and
+
+  - **(c)** a share vests in the trustees of Te Rūnanga o NgāiTakoto under section 27 of NgāiTakoto Claims Settlement Act 2015; and
+
+  - **(d)** a share vests in the trustees of Te Rūnanga o Te Rarawa under section 47 of the Te Rarawa Claims Settlement Act 2015.
+
+- **(4)** Beach site B is declared a reserve and classified as a scenic reserve for the purposes specified in section 19(1)﻿(a) of the Reserves Act 1977.
+
+- **(5)** The reserve is named Mai i Hukatere ki Waimahuru Scenic Reserve.
+
+- **(6)** The joint management body established by section 58 is the administering body of the reserve and the Reserves Act 1977 applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under section 26 of that Act.
+
+- **(7)** Subsection (6) continues to apply despite any subsequent transfer under section 59.
