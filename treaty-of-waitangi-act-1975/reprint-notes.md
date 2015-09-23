@@ -19,6 +19,14 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Te Rarawa Claims Settlement Act 2015 (2015 No 79): section 16
+
+NgāiTakoto Claims Settlement Act 2015 (2015 No 78): section 16
+
+Te Aupouri Claims Settlement Act 2015 (2015 No 77): section 16
+
+Ngāti Kuri Claims Settlement Act 2015 (2015 No 76): section 16
+
 Te Kawerau ā Maki Claims Settlement Act 2015 (2015 No 75): section 15
 
 Ngāti Hauā Claims Settlement Act 2014 (2014 No 75): section 16

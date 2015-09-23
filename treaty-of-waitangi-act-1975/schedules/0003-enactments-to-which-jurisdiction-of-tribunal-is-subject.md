@@ -12,6 +12,8 @@ Maungaharuru-Tangitū Hapū Claims Settlement Act 2014, section 14(4) and (5)
 
 Ngaa Rauru Kiitahi Claims Settlement Act 2005, section 15(3) and (4)
 
+NgāiTakoto Claims Settlement Act 2015, section 15(4) and (5)
+
 Ngāi Tahu Claims Settlement Act 1998, section 461(3) and (4)
 
 Ngai Tāmanuhiri Claims Settlement Act 2012, section 13(4) and (5)
@@ -27,6 +29,8 @@ Ngāti Hauā Claims Settlement Act 2014, section 15(4) and (5)
 Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014, section 25(4) and (5)
 
 Ngāti Koroki Kahukura Claims Settlement Act 2014, section 15(6) and (7)
+
+Ngāti Kuri Claims Settlement Act 2015, section 15(4) and (5)
 
 Ngāti Mākino Claims Settlement Act 2012, section 11(4) and (5)
 
@@ -72,7 +76,11 @@ Tapuika Claims Settlement Act 2014, section 15(4) and (5)
 
 Te Arawa Lakes Settlement Act 2006, section 15(4) and (5)
 
+Te Aupouri Claims Settlement Act 2015, section 15(4) and (5)
+
 Te Kawerau ā Maki Claims Settlement Act 2015 section 14(4) and (5)
+
+Te Rarawa Claims Settlement Act 2015, section 15(4) and (5)
 
 Te Roroa Claims Settlement Act 2008, section 13(2) and (3)
 
@@ -85,6 +93,14 @@ Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
 Waitaha Claims Settlement Act 2013, section 12(4) and (5)
+
+> Schedule 3: amended, on 23 September 2015, by section 16(2) of the Te Rarawa Claims Settlement Act 2015 (2015 No 79).
+
+> Schedule 3: amended, on 23 September 2015, by section 16(2) of the NgāiTakoto Claims Settlement Act 2015 (2015 No 78).
+
+> Schedule 3: amended, on 23 September 2015, by section 16(2) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
+
+> Schedule 3: amended, on 23 September 2015, by section 16(2) of the Ngāti Kuri Claims Settlement Act 2015 (2015 No 76).
 
 > Schedule 3: amended, on 15 September 2015, by section 15(2) of the Te Kawerau ā Maki Claims Settlement Act 2015 (2015 No 75).
 
