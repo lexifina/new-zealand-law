@@ -24,6 +24,13 @@ Be it therefore enacted as follows:
 
 - **(2)** The Corporation shall, as long as any parts of the land are still required for the purposes of an aerodrome, continue to hold those parts of the land for those purposes.
 
+- **(2A)** Despite subsection (2), the Dunedin City Corporation (now the Dunedin City Council) may transfer the 38.2691 hectares of land described in computer freehold register OT2C/1307 (being Lot 1 on Deposited Plan 11036) to the community trust known as the Taieri Airport Trust.
+  However, if the Taieri Airport Trust sells the land, it must pay half the net proceeds of the sale into a Crown Bank Account.
+
+- **(2B)** In subsection (2A), **net proceeds** means the amount remaining after any expenses incurred by the Taieri Airport Trust from the sale of the land (including any expenses in relation to any subdivision and development of the land) have been deducted.
+
+- **(2C)** The Dunedin City Council must obtain the written consent of the Minister of Transport before acting under subsection (2A).
+
 - **(3)** The Corporation may from time to time, with the prior consent in writing of the Minister of Civil Aviation and Meteorological Services, do any 1 or more of the following things in respect of any part of the land that is no longer required for the purposes of an aerodrome:
 
   - **(a)** subdivide or re-subdivide it into lots:
@@ -54,4 +61,7 @@ Be it therefore enacted as follows:
 
 ## History
 
+- Section 9(2A): inserted, on 23 September 2015, by section 32 of the Reserves and Other Lands Disposal Act 2015 (2015 No 84).
+- Section 9(2B): inserted, on 23 September 2015, by section 32 of the Reserves and Other Lands Disposal Act 2015 (2015 No 84).
+- Section 9(2C): inserted, on 23 September 2015, by section 32 of the Reserves and Other Lands Disposal Act 2015 (2015 No 84).
 - Section 9(10): amended, on 15 November 2000, by section 3 of the Reserves and Other Lands Disposal Amendment Act 2000 (2000 No 80).
