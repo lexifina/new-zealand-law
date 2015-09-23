@@ -11,7 +11,7 @@ Be it therefore enacted as follows:
 
 - **(1)** Notwithstanding the Public Reserves Act 1877, the Reserves and Domains Act 1953, or any other enactment or rule of law,—
 
-  - **(a)** the reservation for road purposes of the land to which this section relates is hereby revoked, and the second land to which this section relates (being the land described in subsection (2)(b)) is hereby declared to have been validly vested in the Council for an estate in fee simple, free of encumbrances from all trusts, reservations, and restrictions affecting the land; and
+  - **(a)** the reservation for road purposes of the land to which this section relates is hereby revoked, and the second land to which this section relates (being the land described in subsection (2)﻿(b)) is hereby declared to have been validly vested in the Council for an estate in fee simple, free of encumbrances from all trusts, reservations, and restrictions affecting the land; and
 
   - **(b)** certificate of title, Volume C3, folio 745 (Taranaki Registry), is hereby validated according to its tenor and declared to have been lawfully issued on the date on which it was issued.
 

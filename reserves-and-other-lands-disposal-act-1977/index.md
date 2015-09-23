@@ -20,5 +20,5 @@
 - [Section 14: Farewell Spit reserves](sections/0014-farewell-spit-reserves.md)
 - [Section 15: Tokaora road reserve](sections/0015-tokaora-road-reserve.md)
 - [Section 16: Otago University endowment lands](sections/0016-otago-university-endowment-lands.md)
-- [Section 17: Te Puna-Topu-O-Hokianga Trust](sections/0017-te-puna-topu-o-hokianga-trust.md)
+- [Section 17: Te Puna-Topu-O-Hokianga Trust](sections/0017-te-puna-topu-o-hokianga-trust.md) *(repealed)*
 - [Section 18: Entries in registers](sections/0018-entries-in-registers.md)

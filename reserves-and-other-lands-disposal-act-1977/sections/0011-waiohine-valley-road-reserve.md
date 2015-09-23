@@ -7,11 +7,11 @@ And whereas, in consequence of the realignment of the road, the second land to w
 And whereas it is desired to close the portions of the road in respect of which the certificates of title were issued, and to declare the second land to be road, with effect from 8 December 1921 (being the date of the deposit of the plan in respect of which the certificates of title were issued), and to validate the issue of the certificates of title:
 Be it therefore enacted as follows:
 
-- **(1)** The area of road comprising the first land to which this section relates (being the land described in subsection (4)(a)) is hereby declared to have been closed on 8 December 1921.
+- **(1)** The area of road comprising the first land to which this section relates (being the land described in subsection (4)﻿(a)) is hereby declared to have been closed on 8 December 1921.
 
 - **(2)** Certificate of title, Volume 12C, folio 837 (Wellington Registry), and certificate of title, Volume 336, folio 296 (Wellington Registry) are hereby validated according to their tenor and declared to have been lawfully issued on the respective dates on which they were issued.
 
-- **(3)** The second land to which this section relates (being the land described in subsection (4)(b)) is hereby declared to be road with effect from 8 December 1921.
+- **(3)** The second land to which this section relates (being the land described in subsection (4)﻿(b)) is hereby declared to be road with effect from 8 December 1921.
 
 - **(4)** This section relates to the following land:
 

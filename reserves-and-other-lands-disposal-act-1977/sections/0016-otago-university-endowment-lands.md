@@ -86,12 +86,12 @@ Be it therefore enacted as follows:
 
 ## History
 
-- Section 16(4)(c): substituted, on 7 January 1981, by section 14(1) of the Reserves and Other Lands Disposal Act 1980 (1980 No 62).
-- Section 16(4)(d): repealed, on 7 January 1981, by section 14(1) of the Reserves and Other Lands Disposal Act 1980 (1980 No 62).
+- Section 16(4)﻿(c): substituted, on 7 January 1981, by section 14(1) of the Reserves and Other Lands Disposal Act 1980 (1980 No 62).
+- Section 16(4)﻿(d): repealed, on 7 January 1981, by section 14(1) of the Reserves and Other Lands Disposal Act 1980 (1980 No 62).
 - Section 16(5): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 16(6): substituted, on 7 January 1981, by section 14(2) of the Reserves and Other Lands Disposal Act 1980 (1980 No 62).
 - Section 16(7): substituted, on 7 January 1981, by section 14(2) of the Reserves and Other Lands Disposal Act 1980 (1980 No 62).
 - Section 16(7A): inserted, on 7 January 1981, by section 14(2) of the Reserves and Other Lands Disposal Act 1980 (1980 No 62).
 - Section 16(7B): inserted, on 7 January 1981, by section 14(2) of the Reserves and Other Lands Disposal Act 1980 (1980 No 62).
-- Section 16(12)(o): added, on 19 November 1981, by section 9 of the Reserves and Other Lands Disposal Act 1981 (1981 No 57).
-- Section 16(12)(p): added, on 19 November 1981, by section 9 of the Reserves and Other Lands Disposal Act 1981 (1981 No 57).
+- Section 16(12)﻿(o): added, on 19 November 1981, by section 9 of the Reserves and Other Lands Disposal Act 1981 (1981 No 57).
+- Section 16(12)﻿(p): added, on 19 November 1981, by section 9 of the Reserves and Other Lands Disposal Act 1981 (1981 No 57).
