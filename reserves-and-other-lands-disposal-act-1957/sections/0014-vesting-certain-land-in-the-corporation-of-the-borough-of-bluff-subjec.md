@@ -1,6 +1,6 @@
 # Section 14: Vesting certain land in the Corporation of the Borough of Bluff subject to the Municipal Corporations Act 1954
 
-Whereas the land described in subsection (4) is vested in the Mayor, Councillors, and Citizens of the Borough of Bluff (in this section referred to as the *Corporation*) for an estate in fee simple as an endowment in aid of borough funds:
+Whereas the land described in subsection (4) is vested in the Mayor, Councillors, and Citizens of the Borough of Bluff (in this section referred to as the **Corporation**) for an estate in fee simple as an endowment in aid of borough funds:
 
 And whereas, as a result of the Bluff Harbour Extension Scheme, new development works are required within the borough:
 

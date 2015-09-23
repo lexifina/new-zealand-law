@@ -1,6 +1,6 @@
 # Section 7: Cancelling the vesting of certain endowment land in the Inglewood Borough Council and declaring that land to be a scenic reserve subject to the Reserves and Domains Act 1953
 
-Whereas the land described in subsection (3) is vested in the Mayor, Councillors, and Citizens of the Borough of Inglewood (in this section referred to as the *Corporation*) for an estate in fee simple, as an endowment, in trust for town improvements:
+Whereas the land described in subsection (3) is vested in the Mayor, Councillors, and Citizens of the Borough of Inglewood (in this section referred to as the **Corporation**) for an estate in fee simple, as an endowment, in trust for town improvements:
 
 And whereas the said land which is bush covered was originally purchased by the Corporation in order to preserve the bush:
 

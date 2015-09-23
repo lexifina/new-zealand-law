@@ -1,6 +1,6 @@
 # Section 16: Validating an agreement between the Lower Hutt City Council and the Hutt Park Committee
 
-Whereas section 28 of the Reserves and Other Lands Disposal Act 1952 validated a certain deed made between the Hutt Park Committee, a body corporate constituted by the Hutt Park Act 1907 (in this section referred to as the *Committee*), and the Mayor, Councillors, and Citizens of the City of Lower Hutt acting by and through the Lower Hutt City Council (in this section referred to as the *Council*), a copy of which is deposited in the Head Office of the Department of Lands and Survey, at Wellington, as Wellington Deed Number 1677:
+Whereas section 28 of the Reserves and Other Lands Disposal Act 1952 validated a certain deed made between the Hutt Park Committee, a body corporate constituted by the Hutt Park Act 1907 (in this section referred to as the **Committee**), and the Mayor, Councillors, and Citizens of the City of Lower Hutt acting by and through the Lower Hutt City Council (in this section referred to as the **Council**), a copy of which is deposited in the Head Office of the Department of Lands and Survey, at Wellington, as Wellington Deed Number 1677:
 
 And whereas the said deed is incapable of full performance as certain lands included therein are not owned by the Committee and also as certain parts of the lands referred to in the First Schedule to the said deed have subsequently become vested in the Council by Proclamation dated 6 December 1955, and published in the *Gazette* of the 8th day of that month at page 1876:
 

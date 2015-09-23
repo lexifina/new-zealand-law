@@ -1,6 +1,6 @@
 # Section 3: Vesting certain land in the Mayor, Councillors, and Citizens of the City of Auckland in trust for water supply purposes
 
-Whereas the land described in subsection (3) is vested in the Auckland Centennial Memorial Park Board (in this section referred to as the *Board*) upon trust for the purposes of a Scenic Park under the Auckland Centennial Memorial Park Act 1941:
+Whereas the land described in subsection (3) is vested in the Auckland Centennial Memorial Park Board (in this section referred to as the **Board**) upon trust for the purposes of a Scenic Park under the Auckland Centennial Memorial Park Act 1941:
 
 And whereas it was originally intended that the said land be added to the adjoining Auckland City water supply reserve but this was not done:
 

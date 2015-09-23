@@ -1,8 +1,8 @@
 # Section 13: Vesting certain land in Her Majesty as the W Douglas Lysnar Domain
 
-Whereas the land described in subsection (4) is vested in the Corporation of the City of Gisborne (in this section referred to as the *Corporation*) in trust for the purpose of a recreation reserve:
+Whereas the land described in subsection (4) is vested in the Corporation of the City of Gisborne (in this section referred to as the **Corporation**) in trust for the purpose of a recreation reserve:
 
-And whereas the said land was acquired by the Corporation by gift from the late William Douglas Lysnar pursuant to a deed of trust (in this section referred to as the *deed*) dated 5 December 1921:
+And whereas the said land was acquired by the Corporation by gift from the late William Douglas Lysnar pursuant to a deed of trust (in this section referred to as the **deed**) dated 5 December 1921:
 
 And whereas the deed imposes certain restrictions and confers certain powers as to the management of the said land by the Corporation:
 

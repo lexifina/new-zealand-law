@@ -1,8 +1,8 @@
 # Section 18: Special provisions relating to portions of the Pukeroa Domain, Rotorua
 
-Whereas the land known as the Pukeroa Domain (in this section referred to as the *Domain*) at Rotorua was given to the Crown many years ago by the Maoris and is a public domain set apart for the use and enjoyment of the inhabitants of Rotorua:
+Whereas the land known as the Pukeroa Domain (in this section referred to as the **Domain**) at Rotorua was given to the Crown many years ago by the Maoris and is a public domain set apart for the use and enjoyment of the inhabitants of Rotorua:
 
-And whereas section 23 of the Reserves and Other Lands Disposal Act 1940 authorised the leasing in perpetuity of portion of the Domain to the Waikato Hospital Board (in this section referred to as the *Board*):
+And whereas section 23 of the Reserves and Other Lands Disposal Act 1940 authorised the leasing in perpetuity of portion of the Domain to the Waikato Hospital Board (in this section referred to as the **Board**):
 
 And whereas in pursuance of this authority a lease was issued to the Board over an area of 28 acres 2 roods 30 perches of the Domain, now the site of the King George V Memorial Hospital, for a term of 999 years from 1 January 1941, at a peppercorn rental and subject to certain terms and conditions:
 

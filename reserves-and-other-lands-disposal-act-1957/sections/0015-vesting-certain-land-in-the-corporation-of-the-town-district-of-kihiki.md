@@ -1,6 +1,6 @@
 # Section 15: Vesting certain land in the Corporation of the Town District of Kihikihi subject to the Municipal Corporations Act 1954
 
-Whereas the land described in subsection (4) is vested in the Chairman, Councillors, and Citizens of the Town District of Kihikihi (in this section referred to as the *Corporation*) as an endowment in aid of the funds of the Corporation pursuant to the Plans of Towns Regulation Act 1875:
+Whereas the land described in subsection (4) is vested in the Chairman, Councillors, and Citizens of the Town District of Kihikihi (in this section referred to as the **Corporation**) as an endowment in aid of the funds of the Corporation pursuant to the Plans of Towns Regulation Act 1875:
 
 And whereas the Corporation has adequate endowment land in the township and the said land is not required for endowment purposes:
 

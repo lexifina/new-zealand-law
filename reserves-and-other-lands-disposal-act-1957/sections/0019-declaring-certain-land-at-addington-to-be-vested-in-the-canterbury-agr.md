@@ -1,6 +1,6 @@
 # Section 19: Declaring certain land at Addington to be vested in the Canterbury Agricultural and Pastoral Association
 
-Whereas pursuant to an agreement dated 9 June 1885, John Twigger, of Christchurch, gentleman, gave to the Canterbury Agricultural and Pastoral Association (in this section referred to as the *Association*) the land described in subsection (4) together with a 1 chain road running through the said land and for which an easement was subsequently created by transfer Number 75005:
+Whereas pursuant to an agreement dated 9 June 1885, John Twigger, of Christchurch, gentleman, gave to the Canterbury Agricultural and Pastoral Association (in this section referred to as the **Association**) the land described in subsection (4) together with a 1 chain road running through the said land and for which an easement was subsequently created by transfer Number 75005:
 
 And whereas the said land was given subject to the land being held in the name of the District Land Registrar for the Land Registration District of Canterbury and up to 5 persons appointed by the Association as trustees for the said Association and subject also to a condition that in the event of the land being alienated, the land would revert to the said John Twigger and his heirs:
 

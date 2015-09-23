@@ -1,10 +1,10 @@
 # Section 20: Authorising the disposal of certain lands fronting Fraser Street, Tauranga
 
-Whereas the lands firstly, secondly, and thirdly described in subsection (4), being portions of the foreshore of the Tauranga Harbour, are vested in the Tauranga Harbour Board (in this section referred to as the *Board*) pursuant to the Tauranga Foreshore Vesting and Endowment Act 1915:
+Whereas the lands firstly, secondly, and thirdly described in subsection (4), being portions of the foreshore of the Tauranga Harbour, are vested in the Tauranga Harbour Board (in this section referred to as the **Board**) pursuant to the Tauranga Foreshore Vesting and Endowment Act 1915:
 
 And whereas the said lands, which adjoin the property of Lionel Roberts Wilkinson, of Tauranga, settler, became severed from the sea as a result of certain new street formation:
 
-And whereas, to compensate the said Lionel Roberts Wilkinson for the deprivation of riparian rights resulting from this street formation, the Corporation of the Borough of Tauranga (in this section referred to as the *Corporation*) with the concurrence of the Board, agreed to facilitate the transfer to the said Lionel Roberts Wilkinson of the lands firstly and secondly described in the said subsection (4):
+And whereas, to compensate the said Lionel Roberts Wilkinson for the deprivation of riparian rights resulting from this street formation, the Corporation of the Borough of Tauranga (in this section referred to as the **Corporation**) with the concurrence of the Board, agreed to facilitate the transfer to the said Lionel Roberts Wilkinson of the lands firstly and secondly described in the said subsection (4):
 
 And whereas the balance of the lands severed from the sea by the aforesaid street formation, being the land thirdly described in the said subsection (4), is no longer required by the Board, which has agreed to its being disposed of to the Corporation:
 

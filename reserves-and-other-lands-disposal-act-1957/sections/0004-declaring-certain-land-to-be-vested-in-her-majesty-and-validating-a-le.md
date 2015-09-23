@@ -1,6 +1,6 @@
 # Section 4: Declaring certain land to be vested in Her Majesty and validating a lease thereover
 
-Whereas by conveyance numbered 86795 dated 18 April 1884 the land described in subsection (7) (in this section referred to as the *said land*) was conveyed to one James Thornton, storekeeper, of Newmarket, Auckland:
+Whereas by conveyance numbered 86795 dated 18 April 1884 the land described in subsection (7) (in this section referred to as the **said land**) was conveyed to one James Thornton, storekeeper, of Newmarket, Auckland:
 
 And whereas the said James Thornton died intestate in Charters Towers in the year 1903:
 

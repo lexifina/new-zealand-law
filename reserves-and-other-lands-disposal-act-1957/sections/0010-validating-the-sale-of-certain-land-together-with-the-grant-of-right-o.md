@@ -1,6 +1,6 @@
 # Section 10: Validating the sale of certain land, together with the grant of right of way appurtenant thereto, by the Hawera Borough Council
 
-Whereas the land firstly and secondly described in subsection (3) is vested in the Mayor, Councillors, and Citizens of the Borough of Hawera (in this section referred to as the *Corporation*) for an estate in fee simple as a town endowment under the Hawera Borough Endowment Act 1889:
+Whereas the land firstly and secondly described in subsection (3) is vested in the Mayor, Councillors, and Citizens of the Borough of Hawera (in this section referred to as the **Corporation**) for an estate in fee simple as a town endowment under the Hawera Borough Endowment Act 1889:
 
 And whereas the land thirdly and fourthly described in the said subsection form part of the land vested in the Corporation as a site for a public library subject to the provisions of the Reserves and Domains Act 1953, the vesting being made pursuant to the Land Act 1877:
 

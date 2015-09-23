@@ -1,6 +1,6 @@
 # Section 11: Renouncing a bequest of certain land and declaring certain land to be a wildlife refuge
 
-Whereas the will of Constance Louisa Hamilton Fenwick, of Maraeweka, spinster, deceased (in this section referred to as the *testatrix*), devised a wild duck lake sanctuary situated on the Maraeweka Estate property, together with 50 acres of land surrounding it and a right of way thereto, to the Government of New Zealand in trust as a game and nature fauna sanctuary and scenic reserve for the benefit of the people of New Zealand:
+Whereas the will of Constance Louisa Hamilton Fenwick, of Maraeweka, spinster, deceased (in this section referred to as the **testatrix**), devised a wild duck lake sanctuary situated on the Maraeweka Estate property, together with 50 acres of land surrounding it and a right of way thereto, to the Government of New Zealand in trust as a game and nature fauna sanctuary and scenic reserve for the benefit of the people of New Zealand:
 
 And whereas the testatrix in a codicil to the said will bequeathed the sum of 50 pounds a year for the upkeep of fences on the wild duck sanctuary and land adjoining and on the property:
 
