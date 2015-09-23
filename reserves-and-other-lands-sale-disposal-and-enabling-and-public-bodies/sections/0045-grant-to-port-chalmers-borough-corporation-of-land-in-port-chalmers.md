@@ -1,6 +1,7 @@
 # Section 45: Grant to Port Chalmers Borough Corporation of land in Port Chalmers
 
-Whereas the area of land described in Schedule 10 hereto is Crown land, situated in the Town of Port Chalmers, between a street and high-water mark, and it is desirable to place it under the control of the Corporation of the Borough of Port Chalmers in order that it may be improved and maintained as a domain:
-Be it therefore enacted as follows:—
+*[repealed]*
 
-The Governor may grant the land described in Schedule 10 hereto to the Corporation of the Borough of Port Chalmers in trust as a domain, and with a restriction that the same shall not be sold or leased.
+## History
+
+- Section 45: repealed, on 23 September 2015, by section 29 of the Reserves and Other Lands Disposal Act 2015 (2015 No 84).

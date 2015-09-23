@@ -48,7 +48,7 @@
 - [Section 42: School-site, Waiareka, revested in Governors of Waitaki Boys' and Girls' High Schools](sections/0042-school-site-waiareka-revested-in-governors-of-waitaki-boys-and-girls-h.md)
 - [Section 43: Hospital Reserve at Arrow transferred to Arrow Hospital Trustees in trust](sections/0043-hospital-reserve-at-arrow-transferred-to-arrow-hospital-trustees-in-tr.md)
 - [Section 44: Hospital Reserve at Cromwell to be granted to Cromwell District Hospital Trustees](sections/0044-hospital-reserve-at-cromwell-to-be-granted-to-cromwell-district-hospit.md)
-- [Section 45: Grant to Port Chalmers Borough Corporation of land in Port Chalmers](sections/0045-grant-to-port-chalmers-borough-corporation-of-land-in-port-chalmers.md)
+- [Section 45: Grant to Port Chalmers Borough Corporation of land in Port Chalmers](sections/0045-grant-to-port-chalmers-borough-corporation-of-land-in-port-chalmers.md) *(repealed)*
 - [Section 46: Endowment for Winton Athenaeum](sections/0046-endowment-for-winton-athenaeum.md)
 - [Section 47: Wallace County Council quarry reserve](sections/0047-wallace-county-council-quarry-reserve.md) *(repealed)*
 - [Section 48: Validation Court may inquire into and validate certain dealings](sections/0048-validation-court-may-inquire-into-and-validate-certain-dealings.md) *(repealed)*
