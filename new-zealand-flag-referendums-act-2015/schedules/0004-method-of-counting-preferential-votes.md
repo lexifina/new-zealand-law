@@ -101,6 +101,8 @@ In carrying out the operations in Part 1 of this schedule, do not recognise—
 
 ### *Example 1: not unique*
 
+> Heading: replaced, on 25 September 2015, by section 7(1) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
+
 ## 12
 
 A voting paper that expresses these preferences—
@@ -112,14 +114,20 @@ generates the following preferences for the purposes of counting votes:
 | Option B |  | 2 |  |  |
 | Option C |  | 3 |  |  |
 | Option D |  | 2 |  | Not unique |
+| Option E |  | 4 |  |  |
 
 | First preference |  | Option A |
 | --- | --- | --- |
 | Second preference |  | None |
 | Third preference |  | None |
-| Fourth preference |  | None. |
+| Fourth preference |  | None |
+| Fifth preference |  | None |
+
+> Schedule 4 clause 12: replaced, on 25 September 2015, by section 7(1) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
 
 ### *Example 2: not consecutive*
+
+> Heading: replaced, on 25 September 2015, by section 7(1) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
 
 ## 13
 
@@ -132,12 +140,16 @@ generates the following preferences for the purposes of counting votes:
 | Option B |  | 4 |  | Not consecutive |
 | Option C |  | 5 |  |  |
 | Option D |  | 2 |  |  |
+| Option E |  | 6 |  |  |
 
 | First preference |  | Option A |
 | --- | --- | --- |
 | Second preference |  | Option D |
 | Third preference |  | None |
-| Fourth preference |  | None. |
+| Fourth preference |  | None |
+| Fifth preference |  | None |
+
+> Schedule 4 clause 13: replaced, on 25 September 2015, by section 7(1) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
 
 ### Part 3: Methods relevant to tie breaking
 
@@ -158,7 +170,7 @@ Allocate a unique pseudo-random whole number (a **PRN**) for each option at each
 
 To generate PRNs, calculate x, y, and z using the following formulas:
 
-> x = 9
+> x = 10
 
 > y = 1
 
@@ -169,6 +181,8 @@ where—
 - **(v)** is the total number of valid voting papers
 
 - **(rem)** is the remainder operator such that a rem b gives the remainder of dividing whole number a by whole number b.
+
+> Schedule 4 clause 16 formula: amended, on 25 September 2015, by section 7(2) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
 
 ## 17
 

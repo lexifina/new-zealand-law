@@ -30,7 +30,7 @@ In this Act, unless the context otherwise requires,—
 
 **option** means,—
 
-- **(a)** in relation to the first flag referendum, any of the 4 alternative flag designs for which a vote may be cast:
+- **(a)** in relation to the first flag referendum, any of the 5 alternative flag designs for which a vote may be cast:
 
 - **(b)** in relation to the second flag referendum, either of the 2 options (the current New Zealand Flag and the alternative flag design referred to in section 14(1)﻿(a)) for which a vote may be cast
 
@@ -89,3 +89,7 @@ In this Act, unless the context otherwise requires,—
 - **(d)** if 1 January falls on a Saturday or a Sunday, the following Monday and Tuesday; and
 
 - **(e)** if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday.
+
+## History
+
+- Section 5 *option* paragraph (a): amended, on 25 September 2015, by section 4 of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
