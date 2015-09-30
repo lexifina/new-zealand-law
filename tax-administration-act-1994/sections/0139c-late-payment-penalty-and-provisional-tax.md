@@ -37,7 +37,7 @@
 
     - **(i)** the amount calculated as payable under sections RC 10 and RC 21 of that Act; and
 
-    - **(ii)** the amount calculated as payable under sections RC 10 and RC 21 of that Act if the taxpayer's residual income tax is substituted for item *residual income tax* in the formula in section RC 10(2) of that Act:
+    - **(ii)** the amount calculated as payable under sections RC 10 and RC 21 of that Act if the taxpayer's residual income tax is substituted for item **residual income tax** in the formula in section RC 10(2) of that Act:
 
   - **(ab)** for an instalment date and a taxpayer to whom section RC 11 of the Income Tax Act 2007 applies, means the lesser of—
 

@@ -1,7 +1,7 @@
 # Section 89AB: Response periods
 
-- **(1)** This section applies for the purposes of Parts 4A and 8A to set the period for a notice in response to another notice (the *initiating notice*).
-  The period is called the *response period*.
+- **(1)** This section applies for the purposes of Parts 4A and 8A to set the period for a notice in response to another notice (the **initiating notice**).
+  The period is called the **response period**.
 
 - **(2)** When the initiating notice is a notice of proposed adjustment, the response period is a 2-month period starting on the date of issue of the notice.
 

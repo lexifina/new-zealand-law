@@ -58,7 +58,7 @@
 
     - **(ii)** the agent is late in issuing a notice of proposed adjustment, notice of response or statement of position but the Commissioner considers that the lateness is minimal, or results from 1 or more statutory holidays falling in the response period.
 
-- **(4)** If the Commissioner decides to not issue a notice in favour of the disputant under subsection (1), the Commissioner must issue a notice of that decision (the *refusal notice*) within 1 month of the disputant sending the relevant notice or statement under subsection (1)﻿(b).
+- **(4)** If the Commissioner decides to not issue a notice in favour of the disputant under subsection (1), the Commissioner must issue a notice of that decision (the **refusal notice**) within 1 month of the disputant sending the relevant notice or statement under subsection (1)﻿(b).
 
 - **(5)** If the Commissioner fails to issue a refusal notice in accordance with subsection (4), then, for the purposes of subsection (6), the Commissioner is treated as issuing such a notice on the day that is 1 month after the disputant sends the relevant notice or statement under subsection (1)﻿(b).
 

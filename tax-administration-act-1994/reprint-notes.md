@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tax Administration Amendment Act 2015
+
 Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): sections 151–183
 
 Cheque Duty Repeal Act 2014 (2014 No 29): section 5(4)

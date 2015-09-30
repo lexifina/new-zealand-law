@@ -1,6 +1,6 @@
 # Section 183CB: Cancellation of interest charged on payments under PAYE rules or provisional tax rules arising from work in Canterbury earthquake recovery programme
 
-- **(1)** This section applies for a person (the *earner*) who derives income in the form of payment for work in the programme for the recovery of Canterbury from the Canterbury earthquakes, as defined in the Canterbury Earthquake Recovery Act 2011, when—
+- **(1)** This section applies for a person (the **earner**) who derives income in the form of payment for work in the programme for the recovery of Canterbury from the Canterbury earthquakes, as defined in the Canterbury Earthquake Recovery Act 2011, when—
 
   - **(a)** the earner is a non-resident, or is treated as a non-resident under a relevant double tax agreement, on 4 September 2010 and—
 

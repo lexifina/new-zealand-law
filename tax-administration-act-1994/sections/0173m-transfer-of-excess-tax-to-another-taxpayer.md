@@ -46,7 +46,7 @@
 
   **relative** means, in relation to a person, another person connected with the person by blood relationship, marriage, civil union or de facto relationship, or adoption.
 
-- **(6)** For the purpose of the *relative* definition—
+- **(6)** For the purpose of the **relative** definition—
 
   - **(a)** persons are connected by blood relationship if one is the child of the other:
 

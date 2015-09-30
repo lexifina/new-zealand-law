@@ -8,7 +8,7 @@
 
   - **(b)** calculate under section MF 3 of that Act the amount that, if the Commissioner gave a person a notice of entitlement for the whole selected period, would be the interim instalment of the tax credit that would be set out in the notice; and
 
-  - **(c)** for all or some of the selected period, give the person a notice (the *notice of entitlement*) setting out—
+  - **(c)** for all or some of the selected period, give the person a notice (the **notice of entitlement**) setting out—
 
     - **(i)** the amount of the instalment of the tax credit to which the person is entitled; and
 

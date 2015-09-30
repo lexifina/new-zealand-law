@@ -1,6 +1,6 @@
 # Section 141C: Gross carelessness
 
-- **(1)** A taxpayer is liable to pay a shortfall penalty if the taxpayer is grossly careless in taking a taxpayer's tax position (referred to as *gross carelessness*).
+- **(1)** A taxpayer is liable to pay a shortfall penalty if the taxpayer is grossly careless in taking a taxpayer's tax position (referred to as **gross carelessness**).
 
 - **(2)** The penalty payable for gross carelessness is 40% of the resulting tax shortfall.
 

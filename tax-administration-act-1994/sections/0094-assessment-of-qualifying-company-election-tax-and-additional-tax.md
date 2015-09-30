@@ -8,7 +8,7 @@
 
   - **(b)** the term **taxpayer**, in sections 111 and 113, included a company which is chargeable with qualifying company election tax; and
 
-  - **(c)** the term **amount assessed** for any year in section 108(1) included an amount assessed under this section, and the term *property* were substituted for the term *income* in section 108(2).
+  - **(c)** the term **amount assessed** for any year in section 108(1) included an amount assessed under this section, and the term **property** were substituted for the term **income** in section 108(2).
 
 - **(3)** An assessment made under subsection (1) is subject to challenge in the same manner as an assessment of income tax imposed under section BB 1 of the Income Tax Act 2007, and Part 8A of this Act applies accordingly.
 

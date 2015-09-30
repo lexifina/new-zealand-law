@@ -6,7 +6,7 @@
 
   - **(b)** be signed by the person and any other person who, at the time at which the application is made, expects to be, in the selected period, their spouse, civil union partner, or de facto partner; and
 
-  - **(c)** give, for each person who signed the application (the *signatory*), a complete statement of—
+  - **(c)** give, for each person who signed the application (the **signatory**), a complete statement of—
 
     - **(i)** the family scheme income that is expected to be attributable to the tax year; and
 

@@ -24,7 +24,7 @@
 
   - **(b)** describe a class or classes of persons to whom a remission under this section is available in relation to the emergency event.
 
-- **(5)** An Order in Council (the *order*) made under subsection (4) or this subsection—
+- **(5)** An Order in Council (the **order**) made under subsection (4) or this subsection—
 
   - **(a)** may relate to an event that occurred after the commencement of this Act and before the commencement of the order:
 

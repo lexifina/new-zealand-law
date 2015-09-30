@@ -14,9 +14,9 @@
 
 - **(6)** In the formula,—
 
-  - **(a)** *income year days* is the total days in the income year or years that correspond to the tax year:
+  - **(a)** **income year days** is the total days in the income year or years that correspond to the tax year:
 
-  - **(b)** *taxable income* is the person’s taxable income for the tax year.
+  - **(b)** **taxable income** is the person’s taxable income for the tax year.
 
 ## History
 

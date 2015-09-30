@@ -30,7 +30,7 @@
 
 - **(4)** Despite subsection (3), the disputant is entitled to challenge an assessment by commencing proceedings in a hearing authority if—
 
-  - **(a)** the assessment was the subject of an adjustment (the *adjustment*) notified to the Commissioner in writing specifying the adjustment and sufficient details to identify how the adjustment meets paragraph (c); and
+  - **(a)** the assessment was the subject of an adjustment (the **adjustment**) notified to the Commissioner in writing specifying the adjustment and sufficient details to identify how the adjustment meets paragraph (c); and
 
   - **(b)** the Commissioner has issued a challenge notice to the disputant; and
 

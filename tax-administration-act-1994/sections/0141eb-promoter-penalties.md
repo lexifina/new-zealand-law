@@ -8,7 +8,7 @@
 
 - **(2)** For the purpose of subsection (1)﻿(b), an arrangement is treated as being offered, sold, issued or promoted to 10 or more persons if 10 or more persons claim tax-related benefits as a result of the arrangement.
 
-- **(3)** An arrangement is treated as being offered, sold, issued or promoted to all owners of an effective look-through interest for a look-through company (the *LTC*) and partners of a partnership if the arrangement is offered, sold, issued or promoted to the LTC or partnership respectively.
+- **(3)** An arrangement is treated as being offered, sold, issued or promoted to all owners of an effective look-through interest for a look-through company (the **LTC**) and partners of a partnership if the arrangement is offered, sold, issued or promoted to the LTC or partnership respectively.
 
 - **(4)** The amount of the promoter penalty is the greater of nil and the sum of tax shortfalls resulting from taking an abusive tax position on the arrangement, for which the promoter would have been liable if the promoter had—
 

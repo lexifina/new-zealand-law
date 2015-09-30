@@ -1,6 +1,6 @@
 # Section 185H: Obligations related to foreign account information-sharing agreements: due diligence
 
-A person, as described in a foreign account information-sharing agreement (the *agreement*), is required to apply the relevant due diligence procedures described or contemplated in the agreement.
+A person, as described in a foreign account information-sharing agreement (the **agreement**), is required to apply the relevant due diligence procedures described or contemplated in the agreement.
 
 ## History
 

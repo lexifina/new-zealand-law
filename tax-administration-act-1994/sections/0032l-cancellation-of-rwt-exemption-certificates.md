@@ -33,7 +33,7 @@
 
     - **(ii)** a list of all certificates provided during the previous tax year to a person who had previously held a certificate, other than a certificate provided to a person who previously held a certificate that was cancelled; and
 
-  - **(b)** in April, July, October, and January (the *month of publication*)—
+  - **(b)** in April, July, October, and January (the **month of publication**)—
 
     - **(i)** a list of all certificates cancelled during the 3-month period immediately before the month of publication, other than a certificate held by a person before cancellation that was later reissued to the person in the 3-month period; and
 

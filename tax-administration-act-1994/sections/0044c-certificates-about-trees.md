@@ -16,7 +16,7 @@
 
   - **(b)** any other person suitably qualified to give a certificate.
 
-- **(3)** The question whether trees are planted mainly for the purposes of timber production arises under the definitions of *listed horticultural plant* and *non-listed horticultural plant* in section YA 1 of the Income Tax Act 2007 and under Schedule 20, Part A, item 9 of that Act.
+- **(3)** The question whether trees are planted mainly for the purposes of timber production arises under the definitions of **listed horticultural plant** and **non-listed horticultural plant** in section YA 1 of the Income Tax Act 2007 and under Schedule 20, Part A, item 9 of that Act.
 
 - **(4)** A certificate as to whether trees are planted mainly for the purposes of timber production provides conclusive evidence on the question if it is given by—
 

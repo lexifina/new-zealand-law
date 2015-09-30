@@ -88,6 +88,8 @@
 
 ### Part 3: Information, record-keeping, and returns
 
+> Heading: inserted, on 1 October 2015, by section 5 of the Tax Administration Amendment Act 2015 (2015 No 83).
+
 > Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
 > Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -137,6 +139,10 @@
 *Other obligations to keep and provide records*
 
 - [Section 24: Records to be kept by employer or PAYE intermediary](sections/0024-records-to-be-kept-by-employer-or-paye-intermediary.md)
+
+*Offshore persons’ bank accounts and tax file numbers*
+
+- [Section 24BA: Offshore persons’ bank accounts and tax file numbers](sections/0024ba-offshore-persons-bank-accounts-and-tax-file-numbers.md)
 
 *PAYE tax codes*
 

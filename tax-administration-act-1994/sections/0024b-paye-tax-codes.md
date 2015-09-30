@@ -13,27 +13,27 @@
 
 - **(3)** An employee must notify their employer that their tax code is 1 of the following:
 
-  - **(a)** *M* for primary employment earnings when the employee is not entitled to a tax credit under section LC 13 of the Income Tax Act 2007:
+  - **(a)** **M** for primary employment earnings when the employee is not entitled to a tax credit under section LC 13 of the Income Tax Act 2007:
 
-  - **(ab)** *ME* for primary employment earnings when the employee is entitled to a tax credit under section LC 13 of the Income Tax Act 2007:
+  - **(ab)** **ME** for primary employment earnings when the employee is entitled to a tax credit under section LC 13 of the Income Tax Act 2007:
 
   - **(b)**
 
-  - **(bb)** *SB* for secondary employment earnings for an employee whose annual income is not more than $14,000:
+  - **(bb)** **SB** for secondary employment earnings for an employee whose annual income is not more than $14,000:
 
-  - **(c)** *S* for secondary employment earnings for an employee whose annual income is not more than $48,000:
+  - **(c)** **S** for secondary employment earnings for an employee whose annual income is not more than $48,000:
 
-  - **(d)** *SH* for secondary employment earnings for an employee whose annual income is more than $48,000 but is not more than $70,000:
+  - **(d)** **SH** for secondary employment earnings for an employee whose annual income is more than $48,000 but is not more than $70,000:
 
-  - **(e)** *ST* for secondary employment earnings for an employee whose annual income is more than $70,000:
+  - **(e)** **ST** for secondary employment earnings for an employee whose annual income is more than $70,000:
 
-  - **(f)** *CAE* for salary or wages for employment as a casual agricultural employee:
+  - **(f)** **CAE** for salary or wages for employment as a casual agricultural employee:
 
-  - **(g)** *EDW* for salary or wages for employment as an election day worker:
+  - **(g)** **EDW** for salary or wages for employment as an election day worker:
 
-  - **(gb)** *NSW* for salary or wages for employment as a non-resident seasonal worker:
+  - **(gb)** **NSW** for salary or wages for employment as a non-resident seasonal worker:
 
-  - **(h)** *no notification* when the employee has not provided their employer with a tax code notification or a tax code certificate.
+  - **(h)** **no notification** when the employee has not provided their employer with a tax code notification or a tax code certificate.
 
 - **(4)** If another Act requires an employer to withhold the amount of tax for a PAYE income payment to an employee and pay the amount to the Commissioner, the tax code may be combined with another code applying under that Act.
 

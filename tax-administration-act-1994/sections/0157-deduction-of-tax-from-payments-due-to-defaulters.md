@@ -122,7 +122,7 @@
 
   - **(b)** in relation to income tax within the meaning of paragraph (e) of the definition of income tax in this subsection, includes an employer.
 
-- **(11)** For the purposes of the definition of *amount payable* in subsection (10), money that is on deposit or is deposited to the credit of a taxpayer includes money that—
+- **(11)** For the purposes of the definition of **amount payable** in subsection (10), money that is on deposit or is deposited to the credit of a taxpayer includes money that—
 
   - **(a)** is held in a joint bank account in the name of the taxpayer and 1 or more other persons; and
 

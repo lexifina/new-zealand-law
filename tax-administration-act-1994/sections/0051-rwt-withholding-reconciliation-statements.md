@@ -28,7 +28,7 @@
 
   - **(h)** further information that the Commissioner considers relevant.
 
-- **(2A)** If the person has paid interest, a dividend treated as interest, or a dividend to which section RE 9(2) of the Income Tax Act 2007 applies to another person (the *recipient*) and has not withheld RWT because the person holds an RWT exemption certificate, the Commissioner may require the following information:
+- **(2A)** If the person has paid interest, a dividend treated as interest, or a dividend to which section RE 9(2) of the Income Tax Act 2007 applies to another person (the **recipient**) and has not withheld RWT because the person holds an RWT exemption certificate, the Commissioner may require the following information:
 
   - **(a)** the full name and last known address of the recipient; and
 

@@ -64,6 +64,12 @@
 
   **bank** is defined in section 157(10) for the purposes of that section
 
+  **bank account** means, for a person, the identifying number of an account—
+
+  - **(a)** that the person holds with a registered bank, or with a licensed NBDT as defined in section 4 of the Non-bank Deposit Takers Act 2013; and
+
+  - **(b)** for which the relevant reporting entity, under the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), has obtained identity information and completed verification of identity in accordance with the Act, if customer due diligence is required under that Act for the person
+
   **base amount** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **basis of exemption**, in section 208(1)﻿(f), is the basis of exemption referred to in section 32E(2)
@@ -466,6 +472,18 @@
 
   **offshore payment** is defined in section 21(8) for the purposes of that section
 
+  **offshore person** means,—
+
+  - **(a)** for an individual,—
+
+    - **(i)** a New Zealand citizen who is outside New Zealand and has not been in New Zealand within the last 3 years:
+
+    - **(ii)** a person who holds a residence class visa granted under the Immigration Act 2009, and who is outside New Zealand and has not been in New Zealand within the last 12 months:
+
+    - **(iii)** a person who is not a New Zealand citizen and who does not hold a residence class visa granted under the Immigration Act 2009:
+
+  - **(b)** for a body corporate or an unincorporated body of persons, including a trust or a unit trust, a person who would be an overseas person under section 7(2)﻿(b) to (f) of the Overseas Investment Act 2005, treating references to an overseas person or persons in that section as including a person or persons described in paragraph (a) of this definition
+
   **on time**, for the purposes of performing a tax obligation, means—
 
   - **(a)** except if paragraph (b) applies, on or before the relevant due date:
@@ -474,7 +492,7 @@
 
   **outstanding tax**, in sections 139BA, 176, 177, 177A, 177B and 177C, means tax that is payable before or after a due date
 
-  **PAYE period** means *first payment period* or *second payment period*, as applicable
+  **PAYE period** means **first payment period** or **second payment period**, as applicable
 
   **payment**, in sections 67 and 120U, has a corresponding meaning to paragraph (a) of the definition of pay in section YA 1 of the Income Tax Act 2007
 
@@ -584,7 +602,7 @@
 
   - **(b)** the taxpayer and 1 other person jointly own 50% or more of the shares:
 
-  - **(c)** the taxpayer is a shareholder-employee, and the company satisfies paragraphs (a) and (c) of the definition of *close company* in section YA 1 of the Income Tax Act 2007
+  - **(c)** the taxpayer is a shareholder-employee, and the company satisfies paragraphs (a) and (c) of the definition of **close company** in section YA 1 of the Income Tax Act 2007
 
   **relinquishment**, in section 91, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -782,6 +800,8 @@
 
   **tax contextual information** is defined in section 20F(3)
 
+  **tax file number** means an identification number that the Commissioner allocates to a person
+
   **tax form** means a form or document a taxpayer is required by a tax law—
 
   - **(a)** to complete; and
@@ -918,6 +938,7 @@
 - Section 3(1) *assessment* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *assessment* paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *authorised savings institution*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *bank account*: inserted, on 1 October 2015, by section 4(2) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) *base amount*: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 210(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) *base amount*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *basis of exemption*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -1075,6 +1096,7 @@
 - Section 3(1) *notice of proposed adjustment*: amended, on 26 November 1998 (applying on and after 1 April 1999), by section 25(1) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 3(1) *notice of proposed adjustment* paragraph (b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 189(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) *officer*: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(37) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *offshore person*: inserted, on 1 October 2015, by section 4(3) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) *on time*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(38) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *original return date*: repealed (with effect on 1 April 2005), on 18 December 2006, by section 169(3)﻿(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) *other income*: repealed, on 20 August 1997 (applying to tax on taxable income for 1998–99 and subsequent income years), by section 12 of the Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59).
@@ -1197,6 +1219,7 @@
 - Section 3(1) *tax code notification*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax contextual information*: inserted, on 21 June 2005, by section 120(6) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) *tax deduction*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *tax file number*: inserted, on 1 October 2015, by section 4(3) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) *tax form*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *tax law*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *tax law* paragraph (d): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

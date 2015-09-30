@@ -8,7 +8,7 @@
 
   - **(b)** the composition of households persons live in:
 
-  - **(c)** the income of persons or households relative to a maximum set by taking into account the lower quartile of household income based on household economic survey data published by Statistics New Zealand (the *income maximum*) and adjusting the income maximum by any appropriate economic factor, geographic, household composition, or otherwise:
+  - **(c)** the income of persons or households relative to a maximum set by taking into account the lower quartile of household income based on household economic survey data published by Statistics New Zealand (the **income maximum**) and adjusting the income maximum by any appropriate economic factor, geographic, household composition, or otherwise:
 
   - **(d)** assets of persons relative to a maximum.
 

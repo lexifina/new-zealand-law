@@ -24,15 +24,15 @@
 
 - **(4)** In the formula in subsection (3),—
 
-  - **(a)** *tax credit* is the amount of the tax credit for the tax year calculated for the person under—
+  - **(a)** **tax credit** is the amount of the tax credit for the tax year calculated for the person under—
 
     - **(i)** section MD 1 of the Income Tax Act 2007, if the person is entitled to a WFF tax credit:
 
     - **(ii)** section ME 1 of that Act, if the person is entitled to the minimum family tax credit:
 
-  - **(b)** *final instalment* is the amount of the final instalment received by the person in the tax year:
+  - **(b)** **final instalment** is the amount of the final instalment received by the person in the tax year:
 
-  - **(c)** *parental tax credit* is the amount of any parental tax credit that is included in the final instalment received by the person in the tax year.
+  - **(c)** **parental tax credit** is the amount of any parental tax credit that is included in the final instalment received by the person in the tax year.
 
 - **(5)** Subsection (6) applies—
 
@@ -46,13 +46,13 @@
 
 - **(7)** In the formula in subsection (6),—
 
-  - **(a)** *tax credit* is the amount of the tax credit for the tax year calculated for the person under—
+  - **(a)** **tax credit** is the amount of the tax credit for the tax year calculated for the person under—
 
     - **(i)** section MD 1 of the Income Tax Act 2007, if the person is entitled to a WFF tax credit:
 
     - **(ii)** section ME 1 of that Act, if the person is entitled to the minimum family tax credit:
 
-  - **(b)** *parental tax credit* is the total amount of parental tax credit to which the person is entitled for the tax year calculated under section MD 12 of the Income Tax Act 2007.
+  - **(b)** **parental tax credit** is the total amount of parental tax credit to which the person is entitled for the tax year calculated under section MD 12 of the Income Tax Act 2007.
 
 ## History
 

@@ -1,8 +1,8 @@
 # Section 142A: New due date for payment of tax that is not a penalty
 
-- **(1)** This section applies if the Commissioner makes for a taxpayer, other than by an assessment (an *electronic default assessment*) made in the absence of a return and to which section 106(2) applies,—
+- **(1)** This section applies if the Commissioner makes for a taxpayer, other than by an assessment (an **electronic default assessment**) made in the absence of a return and to which section 106(2) applies,—
 
-  - **(a)** an assessment (the *new assessment*) of tax for the taxpayer, if the taxpayer has not been assessed earlier for the tax, except by an electronic default assessment:
+  - **(a)** an assessment (the **new assessment**) of tax for the taxpayer, if the taxpayer has not been assessed earlier for the tax, except by an electronic default assessment:
 
   - **(b)** an amended assessment (the **increased assessment**)—
 

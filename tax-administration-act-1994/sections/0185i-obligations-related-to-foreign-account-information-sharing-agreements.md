@@ -1,6 +1,6 @@
 # Section 185I: Obligations related to foreign account information-sharing agreements: information for NZ competent authority
 
-- **(1)** A person, as described in a foreign account information-sharing agreement (the *agreement*), must obtain and provide information to the New Zealand competent authority if that information and its providing and obtaining is described or contemplated in the agreement in relation to the person, and including obtaining and providing—
+- **(1)** A person, as described in a foreign account information-sharing agreement (the **agreement**), must obtain and provide information to the New Zealand competent authority if that information and its providing and obtaining is described or contemplated in the agreement in relation to the person, and including obtaining and providing—
 
   - **(a)** the information that the New Zealand competent authority is obliged to obtain and exchange with a foreign competent authority:
 

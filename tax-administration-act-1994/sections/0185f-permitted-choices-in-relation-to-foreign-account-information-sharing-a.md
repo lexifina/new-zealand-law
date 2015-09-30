@@ -1,8 +1,8 @@
 # Section 185F: Permitted choices in relation to foreign account information-sharing agreements
 
-- **(1)** This section applies for a person, as described in a foreign account information-sharing agreement (the *agreement*), if—
+- **(1)** This section applies for a person, as described in a foreign account information-sharing agreement (the **agreement**), if—
 
-  - **(a)** the agreement describes or contemplates a choice or a course of action or inaction (a *permitted choice*) in relation to them:
+  - **(a)** the agreement describes or contemplates a choice or a course of action or inaction (a **permitted choice**) in relation to them:
 
   - **(b)** a choice made by the New Zealand government under the agreement allows, as described or contemplated in the agreement, the person a permitted choice.
 
@@ -14,7 +14,7 @@
 
 - **(5)** A person's permitted choice and a choice made by the New Zealand government under the agreement are treated as part of the agreement for the purposes of this Part and section BH 1 of the Income Tax Act 2007.
 
-- **(6)** Subsections (2) to (5) do not apply to a choice or course of action or inaction listed in subsection (7) (an *excluded choice*).
+- **(6)** Subsections (2) to (5) do not apply to a choice or course of action or inaction listed in subsection (7) (an **excluded choice**).
 
 - **(7)** For the purposes of subsection (6), the following are excluded choices:
 
