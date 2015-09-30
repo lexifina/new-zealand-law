@@ -19,7 +19,7 @@
 ## History
 
 - Section 24 heading: amended, on 1 August 2008, by section 347(1) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 24(1): amended, on 1 August 2008, by section 347(2)(a) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 24(2)(a): amended, on 1 August 2008, by section 347(2)(a) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 24(3): amended, on 1 August 2008, by section 347(2)(a) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 24(3)(a): amended, on 1 August 2008, by section 347(2)(b) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 24(1): amended, on 1 August 2008, by section 347(2)﻿(a) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 24(2)﻿(a): amended, on 1 August 2008, by section 347(2)﻿(a) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 24(3): amended, on 1 August 2008, by section 347(2)﻿(a) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 24(3)﻿(a): amended, on 1 August 2008, by section 347(2)﻿(b) of the Lawyers and Conveyancers Act 2006 (2006 No 1).

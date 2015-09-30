@@ -12,7 +12,7 @@ In this Act, unless the context otherwise requires,—
 
 **computer unit title register** means a computer unit title register created by the Registrar under section 11
 
-**electronic instrument** means an instrument of a class specified in regulations made under section 236(1)(d) of the principal Act that has been prepared in an electronic workspace facility
+**electronic instrument** means an instrument of a class specified in regulations made under section 236(1)﻿(d) of the principal Act that has been prepared in an electronic workspace facility
 
 **electronic transactions land** has the meaning set out in section 25
 

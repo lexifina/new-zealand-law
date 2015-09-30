@@ -8,13 +8,9 @@ Insert, after the definition of *bankruptcy*:
 
 **computer register** has the same meaning as in the section 4 of Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
 
-.
-
 Insert, before the definition of *endorsement*:
 
 **electronic instrument** has the same meaning as in section 4 of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
-
-.
 
 Repeal the definition of *instrument* and substitute:
 
@@ -23,8 +19,6 @@ Repeal the definition of *instrument* and substitute:
 - **(a)** means any printed or written document, map, or plan relating to the transfer of or other dealing with land, or evidencing title to land; and
 
 - **(b)** includes a memorandum within the meaning of section 155A(1) and an electronic instrument
-
-.
 
 Insert, after the definition of *land*:
 
@@ -36,19 +30,13 @@ Insert, after the definition of *land*:
 
 - **(c)** any other means of recording or storing information
 
-.
-
 Insert, after the definition of *mortgagor*:
 
 **paper instrument** means an instrument that is not an electronic instrument
 
-.
-
 Insert, after the definition of *proprietor*:
 
 **register** includes a computer register
-
-.
 
 Omit from the definition of *the Land Transfer Acts* the words and the Land Transfer (Automation) Amendment Act 1998 and substitute the words and the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002.
 
@@ -116,7 +104,7 @@ Add:
 
 Repeal subsection (3) and substitute:
 
-- **(3)** If any instrument is returned as provided in subsection (1)(a), the Registrar may determine that either—
+- **(3)** If any instrument is returned as provided in subsection (1)﻿(a), the Registrar may determine that either—
 
   - **(a)** any fees paid to the Registrar in respect of the instrument are forfeited; or
 
@@ -233,11 +221,9 @@ Insert, after the words his records, the words or any computer register.
 
 ### Section 225(1)
 
-Repeal paragraph (ab)(i) and substitute:
+Repeal paragraph (ab)﻿(i) and substitute:
 
 - **(i)** the recording, lodgement, presentation, or registration of any information, instrument, matter or thing under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002; or
-
-.
 
 Add the expression ; or and add:
 
@@ -249,7 +235,7 @@ Omit from paragraphs (a), (c), and (f) the words any former Land Transfer Act an
 
 Omit from paragraphs (fa) and (fb) the words any information under the Land Transfer (Automation) Amendment Act 1998 and substitute in each case the words any instrument or other document or information under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002.
 
-Omit from paragraph (fc)(i) the words Land Transfer (Automation) Amendment Act 1998 and substitute the words Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002.
+Omit from paragraph (fc)﻿(i) the words Land Transfer (Automation) Amendment Act 1998 and substitute the words Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002.
 
 Add the expression ; or and add:
 

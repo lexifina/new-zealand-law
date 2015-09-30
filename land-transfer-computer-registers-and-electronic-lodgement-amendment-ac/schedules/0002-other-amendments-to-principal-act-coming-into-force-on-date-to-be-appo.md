@@ -70,7 +70,7 @@ Omit the words by registered letter and the words through the post.
 
 ### Section 204
 
-Omit from subsection (1)(a) the words in Form Q in the Second Schedule to this Act and substitute the words under section 205.
+Omit from subsection (1)﻿(a) the words in Form Q in the Second Schedule to this Act and substitute the words under section 205.
 
 ### Section 208
 

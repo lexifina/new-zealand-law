@@ -18,13 +18,13 @@ Omit from section 17(5) the words 6 calendar months from the date of such notice
 
 ### Property Law Act 1952 (1952 No 51)
 
-Insert, in section 126A(1)(a) after the words burden of the covenant, the words and the land with the benefit of the covenant.
+Insert, in section 126A(1)﻿(a) after the words burden of the covenant, the words and the land with the benefit of the covenant.
 
 ### Property (Relationships) Act 1976 (1976 No 166)
 
 Omit from section 42(3) the words in Form N in the Second Schedule to the Land Transfer Act 1952.
 
-Insert in section 42(3)(a), after the expression section 145, the words or section 145A.
+Insert in section 42(3)﻿(a), after the expression section 145, the words or section 145A.
 
 ### Resource Management Act 1991 (1991 No 69)
 

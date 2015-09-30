@@ -1,6 +1,6 @@
 # Section 50: Effect of caveat against dealings
 
-- **(1)** Section 141(3)(d) of the principal Act is repealed.
+- **(1)** Section 141(3)﻿(d) of the principal Act is repealed.
 
 - **(2)** Section 141 of the principal Act is amended by adding the following subsection:
 
