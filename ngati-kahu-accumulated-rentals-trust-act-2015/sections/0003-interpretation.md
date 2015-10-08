@@ -20,7 +20,7 @@ In this Act, unless the context otherwise requires,—
 
 **responsible Ministers** means the Minister for Treaty of Waitangi Negotiations, the Minister of Māori Affairs, and the Minister of Finance
 
-**settlement date** means the date that is 60 days after all of the following have come into force:
+**settlement date** means the date that is 60 working days after all of the following have come into force:
 
 - **(a)** Ngāti Kuri Claims Settlement Act 2015; and
 
