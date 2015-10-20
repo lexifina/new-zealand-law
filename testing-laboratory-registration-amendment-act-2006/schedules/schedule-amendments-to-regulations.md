@@ -18,11 +18,11 @@ Regulation 24(1): omit a certifying authority and substitute an inspection body.
 
 Regulation 24(2): omit a certifying authority and substitute an inspection body.
 
-Regulation 24(2)(a) and (b): omit certifying authority wherever it appears and substitute in each case inspection body.
+Regulation 24(2)﻿(a) and (b): omit certifying authority wherever it appears and substitute in each case inspection body.
 
 Regulation 24(3): omit a certifying authority and substitute an inspection body.
 
-Regulation 24(3)(b): omit The certifying authority and substitute The inspection body.
+Regulation 24(3)﻿(b): omit The certifying authority and substitute The inspection body.
 
 Regulation 24(4): omit a certifying authority and substitute an inspection body.
 
@@ -56,11 +56,11 @@ Regulation 9(1): omit a certifying authority and substitute an inspection body.
 
 Regulation 9(2): omit a certifying authority and substitute an inspection body.
 
-Regulation 9(2)(a) and (b): omit certifying authority wherever it appears and substitute in each case inspection body.
+Regulation 9(2)﻿(a) and (b): omit certifying authority wherever it appears and substitute in each case inspection body.
 
 Regulation 9(3): omit a certifying authority and substitute an inspection body.
 
-Regulation 9(3)(b): omit the certifying authority and substitute the inspection body.
+Regulation 9(3)﻿(b): omit the certifying authority and substitute the inspection body.
 
 Regulation 9(4): omit a certifying authority and substitute an inspection body.
 

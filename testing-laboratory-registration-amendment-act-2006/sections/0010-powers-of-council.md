@@ -16,9 +16,9 @@
 
   .
 
-- **(2)** Section 13(2)(h) is amended by omitting testing procedures and substituting conformity assessment practices.
+- **(2)** Section 13(2)﻿(h) is amended by omitting testing procedures and substituting conformity assessment practices.
 
-- **(3)** Section 13(2)(l) to (n) is repealed and the following paragraphs are substituted:
+- **(3)** Section 13(2)﻿(l) to (n) is repealed and the following paragraphs are substituted:
 
   - **(l)** collect and disseminate information relating to conformity assessment, including the publication of reports, pamphlets, books, journals, and other publications:
 
@@ -28,6 +28,6 @@
 
   .
 
-- **(4)** Section 13(2)(q) to (t) is repealed.
+- **(4)** Section 13(2)﻿(q) to (t) is repealed.
 
-- **(5)** Section 13(2)(u) is amended by omitting design centres,.
+- **(5)** Section 13(2)﻿(u) is amended by omitting design centres,.
