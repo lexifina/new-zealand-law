@@ -26,13 +26,17 @@
 
     - **(iii)** previous gaming Acts, and regulations made under previous gaming Acts; and
 
-    - **(iv)** a licence or a site approval issued under a previous gaming Act.
+    - **(iv)** a licence or a site approval issued under a previous gaming Act; and
+
+  - **(d)** any other matter that the Secretary considers relevant.
 
 - **(2)** The Secretary may take into account matters of a similar nature to those listed in subsection (1) that occurred outside New Zealand.
 
 ## History
 
 - Section 68(1)﻿(a): amended, on 3 March 2015, by section 39(a) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 68(1)﻿(iv): inserted, on 3 March 2015, by section 39(b) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 68(1)﻿(v): inserted, on 3 March 2015, by section 39(b) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 68(1)﻿(vi): inserted, on 3 March 2015, by section 39(b) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 68(1)﻿(a)﻿(iv): inserted, on 3 March 2015, by section 39(b) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 68(1)﻿(a)﻿(v): inserted, on 3 March 2015, by section 39(b) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 68(1)﻿(a)﻿(vi): inserted, on 3 March 2015, by section 39(b) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 68(1)﻿(c)﻿(iv): amended, on 21 October 2015, by section 15(1) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 68(1)﻿(d): inserted, on 21 October 2015, by section 15(2) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).

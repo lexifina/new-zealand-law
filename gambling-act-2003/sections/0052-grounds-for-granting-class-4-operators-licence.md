@@ -52,7 +52,9 @@
 
     - **(iii)** previous gaming Acts, and regulations made under previous gaming Acts; and
 
-    - **(iv)** a licence or a site approval issued under a previous gaming Act.
+    - **(iv)** a licence or a site approval issued under a previous gaming Act; and
+
+    - **(d)** any other matter that the Secretary considers relevant.
 
 - **(5)** The Secretary may take into account matters of a similar nature to those listed in subsection (4) that occurred outside New Zealand.
 
@@ -74,3 +76,5 @@
 - Section 52(4)﻿(a)﻿(v): inserted, on 3 March 2015, by section 28(4) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 52(4)﻿(a)﻿(vi): inserted, on 3 March 2015, by section 28(4) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 52(4)﻿(b): replaced, on 3 March 2015, by section 28(5) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(4)﻿(c)﻿(iv): amended, on 21 October 2015, by section 11(1) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 52(4)﻿(d): inserted, on 21 October 2015, by section 11(2) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).

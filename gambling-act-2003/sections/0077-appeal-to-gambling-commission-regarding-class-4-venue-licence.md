@@ -12,6 +12,8 @@
 
   - **(e)** suspend or cancel a class 4 venue licence held by the corporate society.
 
+- **(1A)** To avoid doubt, the specification of an expiry date under section 70(1A) is not a decision that may be appealed to the Gambling Commission.
+
 - **(2)** An appeal must be in writing and must be made within—
 
   - **(a)** 15 working days after the date of the notice of the Secretary’s decision; or
@@ -34,4 +36,13 @@
 
   - **(b)** refer the matter back to the Secretary with directions to reconsider the decision.
 
-- **(5)** The Gambling Commission must give notice of its decision, with reasons, to the corporate society, or the parties to the venue agreement, and the venue manager and the Secretary.
+- **(5)** The Gambling Commission must give notice of—
+
+  - **(a)** its decision, with reasons, to the corporate society, or the parties to the venue agreement, and the venue manager and the Secretary; and
+
+  - **(b)** the date on which its decision takes effect (which may be a date that is later than the date on which it makes the decision).
+
+## History
+
+- Section 77(1A): inserted, on 21 October 2015, by section 18(1) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 77(5): replaced, on 21 October 2015, by section 18(2) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).

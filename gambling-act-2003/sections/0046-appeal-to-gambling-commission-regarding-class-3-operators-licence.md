@@ -34,4 +34,12 @@
 
   - **(b)** refer the matter back to the Secretary with directions to reconsider the decision.
 
-- **(5)** The Gambling Commission must give notice of its decision, with reasons, to both the society and the Secretary.
+- **(5)** The Gambling Commission must give notice of—
+
+  - **(a)** its decision, with reasons, to both the society and the Secretary; and
+
+  - **(b)** the date on which its decision takes effect (which may be a date that is later than the date on which it makes the decision).
+
+## History
+
+- Section 46(5): replaced, on 21 October 2015, by section 9 of the Gambling Amendment Act (No 2) 2015 (2015 No 90).

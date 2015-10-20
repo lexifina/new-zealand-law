@@ -4,11 +4,13 @@
 
   - **(a)** the name of the corporate society that holds the licence; and
 
-  - **(b)** the commencement date and expiry date (which must be not later than 18 months after the commencement date) of the licence; and
+  - **(b)** the commencement date and expiry date of the licence; and
 
   - **(c)** a specific description of the authorised purposes to or for which net proceeds from the class 4 gambling are intended to be applied or distributed; and
 
   - **(d)** any other information or conditions added by the Secretary.
+
+- **(1A)** The Secretary may specify any expiry date for a class 4 operator’s licence that is not more than 3 years after the commencement date of that licence.
 
 - **(2)** The conditions that the Secretary may add to a class 4 operator’s licence include—
 
@@ -41,4 +43,6 @@
 ## History
 
 - Section 53(1): amended, on 3 March 2015, by section 30(1) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 53(1)﻿(b): amended, on 21 October 2015, by section 12(1) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 53(1A): inserted, on 21 October 2015, by section 12(2) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 53(2)﻿(a): amended, on 3 March 2015, by section 30(2) of the Gambling Amendment Act 2015 (2015 No 3).

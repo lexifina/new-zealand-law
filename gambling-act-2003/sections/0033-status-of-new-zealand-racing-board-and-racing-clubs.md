@@ -18,7 +18,14 @@
 
   - **(b)** a racecourse.
 
+- **(3)** However, a class 4 venue licence may not be issued to the New Zealand Racing Board or a racing club if another corporate society (other than the New Zealand Racing Board or that racing club)—
+
+  - **(a)** holds a class 4 venue licence for the venue; or
+
+  - **(b)** held a class 4 venue licence for the venue at any time during the 5-year period immediately before the date on which the application for the licence is made.
+
 ## History
 
 - Section 33(1): replaced, on 3 March 2015, by section 17 of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 33(1A): inserted, on 3 March 2015, by section 17 of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 33(3): inserted, on 21 October 2015, by section 8 of the Gambling Amendment Act (No 2) 2015 (2015 No 90).

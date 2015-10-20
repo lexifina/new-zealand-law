@@ -284,7 +284,13 @@
 
     - **(ii)** is the chief executive (or performs that function) of a corporate society that is an applicant for, or holder of, a class 4 operator’s licence:
 
-    - **(iii)** exercises significant influence in the management of a corporate society that is an applicant for, or holder of, a class 4 operator’s licence; and
+    - **(iii)** exercises significant influence in the management of a corporate society that is an applicant for, or a holder of, a class 4 operator’s licence:
+
+    - **(iv)** is a management services provider for a corporate society that is an applicant for, or a holder of, a class 4 operator’s licence:
+
+    - **(v)** is the chief executive (or performs that function) of a management services provider for a corporate society that is an applicant for, or a holder of, a class 4 operator’s licence:
+
+    - **(vi)** exercises significant influence in the management of a management services provider for a corporate society that is an applicant for, or a holder of, a class 4 operator’s licence; and
 
   - **(b)** in relation to a class 4 venue licence,—
 
@@ -296,11 +302,17 @@
 
     - **(iv)** a person who is a director, chief executive, or senior manager of a venue operator:
 
-    - **(iva)** any other person whom the Secretary reasonably believes to have a significant interest in the management, ownership, or operation of a venue operator, except for the following persons holding office, elected, or appointed under the Sale and Supply of Alcohol Act 2012:
+    - **(iva)** a person who has a significant interest in the management, ownership, or operation of a venue operator, except for the following persons holding office, elected, or appointed under the Sale and Supply of Alcohol Act 2012:
 
       - **(A)** a member of a licensing trust elected in accordance with sections 308 to 314 of that Act or appointed under section 315 of that Act; or
 
       - **(B)** a trustee of a community trust holding office under section 369 of that Act or elected in accordance with sections 370 to 373 of that Act or appointed under section 374 of that Act:
+
+    - **(ivb)** a person who has the ability, directly or indirectly, to exert a significant degree of influence over the management or operations of a venue operator, except for the following persons holding office, elected, or appointed under the Sale and Supply of Alcohol Act 2012:
+
+      - **(A)** a member of a licensing trust elected in accordance with sections 308 to 314 of that Act or appointed under section 315 of that Act; or
+
+      - **(B)** a trustee of a community trust holding office under section 369 of that Act or elected in accordance with sections 370 to 373 of that Act or appointed under section 374 of that Act; and
 
     - **(v)** a person who services gambling equipment at a class 4 venue; and
 
@@ -334,6 +346,14 @@
 
   **lottery prize fund account** means the account referred to in section 252
 
+  **management services provider**, in relation to a corporate society that is an applicant for, or a holder of, a class 4 operator’s licence, means a person who, under a contract or arrangement, provides to the corporate society ongoing services that—
+
+  - **(a)** directly relate to the conduct of class 4 gambling; and
+
+  - **(b)** are not solely confined to servicing gambling equipment at a class 4 venue; and
+
+  - **(c)** would, in the absence of that contract or arrangement, be performed by the corporate society itself
+
   **minimum standards** means minimum standards for the design, manufacture, and performance of gambling equipment prescribed by the Secretary under section 327
 
   **Minister** means the Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or the relevant Part or provision of this Act
@@ -346,21 +366,7 @@
 
   - **(c)** deferral or cancellation of some or all of an obligation to pay money
 
-  **net proceeds**, in relation to gambling, means the turnover of the gambling (less prizes) plus interest or other investment return on that turnover plus any gain above the book value from the sale of gambling assets less—
-
-  - **(a)** the actual, reasonable, and necessary costs, levies, and taxes incurred in conducting the gambling; and
-
-  - **(b)** the actual, reasonable, and necessary costs incurred in complying with whichever of the following apply to the gambling:
-
-    - **(i)** this Act or any other relevant Act:
-
-    - **(ii)** an operator’s licence:
-
-    - **(iii)** a venue licence; and
-
-  - **(c)** the amount by which any gambling asset is depreciated in each year in accordance with generally accepted accounting practice (as defined in section 108) and, where applicable, the depreciation rates set under section 116; and
-
-  - **(d)** any loss from selling or disposing of a gambling asset at a price or value below the gambling asset's book value at the time of the sale or disposal
+  **net proceeds** has the meaning given by section 5A
 
   **New Zealand lottery**—
 
@@ -610,10 +616,16 @@
 - Section 4(1) *illegal gambling*: replaced, on 3 March 2015, by section 5(6) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *infringement offence* paragraph (b): replaced, on 3 March 2015, by section 5(7) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *instant game*: replaced, on 3 March 2015, by section 5(8) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *key person* paragraph (a)﻿(iii): replaced, on 21 October 2015, by section 4(1) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 4(1) *key person* paragraph (a)﻿(iv): inserted, on 21 October 2015, by section 4(1) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 4(1) *key person* paragraph (a)﻿(v): inserted, on 21 October 2015, by section 4(1) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 4(1) *key person* paragraph (a)﻿(vi): inserted, on 21 October 2015, by section 4(1) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) *key person* paragraph (b)﻿(iv): substituted, on 21 April 2005, by section 3 of the Gambling Amendment Act 2005 (2005 No 35).
-- Section 4(1) *key person* paragraph (b)﻿(iva): replaced, on 18 December 2013, by section 417(1) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 4(1) *key person* paragraph (b)﻿(iva): replaced, on 21 October 2015, by section 4(2) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 4(1) *key person* paragraph (b)﻿(ivb): inserted, on 21 October 2015, by section 4(2) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) *key person* paragraph (b)﻿(v): amended, on 3 March 2015, by section 5(9) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 4(1) *net proceeds*: replaced, on 3 March 2015, by section 5(10) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) *management services provider*: inserted, on 21 October 2015, by section 4(3) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 4(1) *net proceeds*: replaced, on 21 October 2015, by section 4(4) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) *New Zealand lottery* paragraph (a): amended, on 3 March 2015, by section 5(11) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *relevant offence* paragraph (b): replaced, on 3 March 2015, by section 5(12) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) *remote interactive gambling* paragraph (a): replaced, on 3 March 2015, by section 5(13) of the Gambling Amendment Act 2015 (2015 No 3).

@@ -14,6 +14,18 @@
 
   - **(db)** specifying the time frame within which, and the accounts from which, funds must be applied to or distributed for authorised purposes:
 
+  - **(dc)** prescribing requirements relating to the presentation of financial reports by holders of class 4 operator’s licences, and specifying matters that must be included in those reports, including, without limitation, key indicators of operational efficiency:
+
+  - **(dd)** prescribing the payments that corporate societies may make to venue operators and, for that purpose, providing for 1 or more of the following:
+
+    - **(i)** the matters for which venue operators may or may not be paid, including (but not limited to) costs:
+
+    - **(ii)** any limit on the payment for a matter of a particular kind:
+
+    - **(iii)** that, subject to any conditions that may be prescribed, the payment for 1 or more matters may be up to an amount that does not exceed a specified percentage of the turnover (exclusive of prizes and goods and services tax) of the class 4 gambling, for a stated period, at the venue:
+
+  - **(de)** prescribing the manner in which payments prescribed under paragraph (dd) are to be set out in class 4 venue agreements:
+
   - **(e)** prescribing systems or processes to ensure compliance with this Act:
 
   - **(f)** prescribing classes of persons who are casino employees who require a certificate of approval:
@@ -39,4 +51,7 @@
 - Section 371(1)﻿(d): amended, on 3 March 2015, by section 123(1) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 371(1)﻿(da): inserted, on 3 March 2015, by section 123(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 371(1)﻿(db): inserted, on 3 March 2015, by section 123(2) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 371(1)﻿(dc): inserted, on 21 October 2015, by section 30 of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 371(1)﻿(dd): inserted, on 21 October 2015, by section 30 of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 371(1)﻿(de): inserted, on 21 October 2015, by section 30 of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 371(2)﻿(d): amended, on 3 March 2015, by section 123(3) of the Gambling Amendment Act 2015 (2015 No 3).

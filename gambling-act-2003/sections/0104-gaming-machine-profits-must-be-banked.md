@@ -1,6 +1,6 @@
 # Section 104: Gaming machine profits must be banked
 
-- **(1)** A venue manager must bank all gaming machine profits from class 4 gambling directly into a dedicated account for gaming machine profits specified by, and in the name of, the holder of the class 4 operator’s licence at a registered bank in New Zealand.
+- **(1)** A venue manager must bank all gaming machine profits from class 4 gambling into a dedicated account for gaming machine profits specified by, and in the name of, the holder of the class 4 operator’s licence at a registered bank in New Zealand.
 
 - **(2)** The venue manager must bank the gaming machine profits within the time frame specified in regulations made under section 371 or, if no time frame is specified, as soon as reasonably practicable.
 
@@ -23,6 +23,7 @@
 ## History
 
 - Section 104(1): replaced, on 3 March 2015, by section 60(1) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 104(1): amended, on 21 October 2015, by section 20 of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 104(2): amended, on 3 March 2015, by section 60(2) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 104(2): time frame specified as within 5 working days beginning on the day that the profits are, or ought to be, calculated, on 6 April 2006, by regulation 4 of the Gambling (Class 4 Banking) Regulations 2006 (SR 2006/40).
 - Section 104(3): replaced, on 3 March 2015, by section 60(3) of the Gambling Amendment Act 2015 (2015 No 3).

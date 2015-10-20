@@ -12,9 +12,11 @@
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Extended meaning of conduct](sections/0005-extended-meaning-of-conduct.md)
+- [Section 5A: Meaning of net proceeds](sections/0005a-meaning-of-net-proceeds.md)
 - [Section 6: Multi-terminal and multi-player gaming machines](sections/0006-multi-terminal-and-multi-player-gaming-machines.md)
 - [Section 7: Meaning of significant influence in casino](sections/0007-meaning-of-significant-influence-in-casino.md)
 - [Section 8: Secretary may seek information to assess influence](sections/0008-secretary-may-seek-information-to-assess-influence.md)
+- [Section 8AA: Transitional, savings, and related provisions](sections/0008aa-transitional-savings-and-related-provisions.md)
 - [Section 8A: Act binds the Crown](sections/0008a-act-binds-the-crown.md)
 
 ### Part 2: Gambling
@@ -222,8 +224,8 @@
 - [Section 115: Payment of commission prohibited](sections/0115-payment-of-commission-prohibited.md)
 - [Section 115A: Duty on grant recipients](sections/0115a-duty-on-grant-recipients.md)
 - [Section 116: Secretary may limit or exclude costs of corporate society](sections/0116-secretary-may-limit-or-exclude-costs-of-corporate-society.md)
-- [Section 117: Secretary may investigate and audit licensees, grant recipients, and businesses at class 4 venues](sections/0117-secretary-may-investigate-and-audit-licensees-grant-recipients-and-bus.md)
-- [Section 118: Certain persons must not seek, receive, or offer benefits with conditions attached](sections/0118-certain-persons-must-not-seek-receive-or-offer-benefits-with-condition.md)
+- [Section 117: Secretary may investigate and audit licensees, grant recipients, management services providers, and businesses at class 4 venues](sections/0117-secretary-may-investigate-and-audit-licensees-grant-recipients-managem.md)
+- [Section 118: Certain persons must not seek, receive, or offer benefits with improper conditions attached](sections/0118-certain-persons-must-not-seek-receive-or-offer-benefits-with-improper.md)
 
 #### Subpart 5: Licensing of casino gambling
 
@@ -406,6 +408,7 @@
 - [Section 233: Other enactments applying to Gambling Commission](sections/0233-other-enactments-applying-to-gambling-commission.md)
 - [Section 234: Schedule 3 applies to Gambling Commission](sections/0234-schedule-3-applies-to-gambling-commission.md)
 - [Section 235: Appeals](sections/0235-appeals.md)
+- [Section 235A: No review of Secretary's decisions concerning class 3 or class 4 gambling until right of appeal exercised](sections/0235a-no-review-of-secretary-s-decisions-concerning-class-3-or-class-4-gambl.md)
 
 #### Subpart 2: New Zealand Lotteries Commission
 
@@ -648,6 +651,7 @@
 
 ### Schedules
 
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
 - [Schedule 1: Conditions that may attach to casino licence](schedules/0001-conditions-that-may-attach-to-casino-licence.md)
 - [Schedule 2: Minimum operating standards](schedules/0002-minimum-operating-standards.md)
 - [Schedule 3: Gambling Commission](schedules/0003-gambling-commission/index.md)
