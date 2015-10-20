@@ -10,7 +10,7 @@
 
   - **(a)** is—
 
-    - **(i)** registered under the Testing Laboratory Registration Act 1972; or
+    - **(i)** accredited under subpart 3 of Part 1 of the Standards and Accreditation Act 2015; or
 
     - **(ii)** accredited by International Accreditation New Zealand (**IANZ**) or any other prescribed body, for the purposes of this section; or
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section 69ZY: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZY(2)﻿(a)﻿(i): amended, on 21 October 2015, by section 45(2) of the Standards and Accreditation Act 2015 (2015 No 91).
