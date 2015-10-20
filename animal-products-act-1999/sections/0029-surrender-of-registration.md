@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 29(2)⁠(c): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 29(2)﻿(c): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).

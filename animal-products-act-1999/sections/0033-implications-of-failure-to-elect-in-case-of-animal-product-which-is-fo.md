@@ -6,7 +6,7 @@
 
   - **(b)** if it does not, it cannot be the subject of an official assurance under this Act.
 
-- **(2)** For the purposes of subsection (1)⁠(a), the secondary processor must operate under either a registered risk management programme or a food safety programme that is registered as a risk management programme in accordance with section 34, and meet such additional requirements as may be notified or made available under section 60.
+- **(2)** For the purposes of subsection (1)﻿(a), the secondary processor must operate under either a registered risk management programme or a food safety programme that is registered as a risk management programme in accordance with section 34, and meet such additional requirements as may be notified or made available under section 60.
 
 ## History
 

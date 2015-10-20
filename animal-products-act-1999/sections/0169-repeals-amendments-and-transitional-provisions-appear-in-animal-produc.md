@@ -16,8 +16,8 @@
 
 ## History
 
-- Section 169(1)⁠(a): amended, on 26 September 2002, by section 49 of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 169(1)⁠(d): amended, on 26 September 2002, by section 49 of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 169(1)⁠(e): added, on 1 June 2005, by section 27(1) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 169(1)﻿(a): amended, on 26 September 2002, by section 49 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 169(1)﻿(d): amended, on 26 September 2002, by section 49 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 169(1)﻿(e): added, on 1 June 2005, by section 27(1) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 169(2): amended, on 1 June 2005, by section 27(2) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 169(2): amended, on 1 November 1999, pursuant to section 38 of the Interpretation Act 1999 (1999 No 85).

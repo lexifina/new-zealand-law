@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 158(1)⁠(d): amended, on 26 September 2002, by section 44 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 158(1)﻿(d): amended, on 26 September 2002, by section 44 of the Animal Products Amendment Act 2002 (2002 No 29).

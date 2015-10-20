@@ -40,7 +40,7 @@
 
   - **(c)** the specified functions and activities that the suspension relates to.
 
-- **(3)** If a person is recognised as both a recognised agency and a recognised person, the information referred to in subsection (1)⁠(a)⁠(i) and (c) to (e) must either—
+- **(3)** If a person is recognised as both a recognised agency and a recognised person, the information referred to in subsection (1)﻿(a)﻿(i) and (c) to (e) must either—
 
   - **(a)** be recorded twice, once in the recognised person part of the register, and again in the recognised agency part of the register; or
 

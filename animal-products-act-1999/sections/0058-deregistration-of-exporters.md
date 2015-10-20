@@ -4,7 +4,7 @@
 
   - **(a)** there has been a serious or repeated failure by the applicant to comply with the duties specified in section 51; or
 
-  - **(b)** the person is disqualified from being registered as an exporter by virtue of section 54(3), or is not a fit and proper person to be registered as an exporter having regard to any conviction of a kind referred to in section 54(2)⁠(a) that—
+  - **(b)** the person is disqualified from being registered as an exporter by virtue of section 54(3), or is not a fit and proper person to be registered as an exporter having regard to any conviction of a kind referred to in section 54(2)﻿(a) that—
 
     - **(i)** arose after the person's registration as an exporter; or
 
@@ -26,7 +26,7 @@
 
   - **(c)** the exporter must comply with the direction.
 
-- **(4)** After considering the material (if any) supplied by a person under subsection (2)⁠(b), the Director-General must—
+- **(4)** After considering the material (if any) supplied by a person under subsection (2)﻿(b), the Director-General must—
 
   - **(a)** make a final decision as to whether or not to remove the person from the register; and
 

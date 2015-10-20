@@ -10,7 +10,7 @@
 
 - **(2)** Except as provided in section 70, a person listed as a homekill or recreational catch service provider under this Part is exempt from the requirement to operate under a risk management programme in respect of the processing of animal material or products that are homekill or recreational catch; and nothing in Parts 2 to 4 applies in respect of such operations.
 
-- **(3)** Nothing in section 131(2)⁠(c) prevents a person referred to in paragraphs (a) to (c) of subsection (1) from trading or otherwise disposing of animal material derived from the processing of homekill or recreational catch if the animal material—
+- **(3)** Nothing in section 131(2)﻿(c) prevents a person referred to in paragraphs (a) to (c) of subsection (1) from trading or otherwise disposing of animal material derived from the processing of homekill or recreational catch if the animal material—
 
   - **(a)** is skins, hides, horns, antlers, or other material that is not for human or animal consumption; or
 

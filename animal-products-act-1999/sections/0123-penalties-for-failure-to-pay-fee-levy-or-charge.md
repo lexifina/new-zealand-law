@@ -8,7 +8,7 @@
 
   - **(c)** section 16 of that Act applies to allow the Director-General to withdraw, or refuse to provide the person in default with, any service of the kind to which the debt relates.
 
-- **(2)** For the purposes of subsection (1)⁠(c) of this section and section 16 of the Ministries of Agriculture and Forestry (Restructuring) Act 1997, and without limiting the generality of that section 16, the references in those provisions to the withdrawal or refusal to provide any service are to be treated as also authorising the Director-General, in an appropriate case, to—
+- **(2)** For the purposes of subsection (1)﻿(c) of this section and section 16 of the Ministries of Agriculture and Forestry (Restructuring) Act 1997, and without limiting the generality of that section 16, the references in those provisions to the withdrawal or refusal to provide any service are to be treated as also authorising the Director-General, in an appropriate case, to—
 
   - **(a)** withhold or suspend any approval under this Act, or refuse to perform any function under this Act in relation to the person in default:
 

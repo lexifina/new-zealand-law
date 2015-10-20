@@ -15,4 +15,4 @@
 
 - Section 95(1): replaced, on 1 October 2012, by section 193(4) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 95(1A): inserted, on 1 October 2012, by section 193(4) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 95(2): amended, on 1 October 2008, pursuant to section 116(a)⁠(ii) of the Policing Act 2008 (2008 No 72).
+- Section 95(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

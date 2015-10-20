@@ -24,5 +24,5 @@ It is the duty of every exporter of animal material or products to which this Pa
 
 ## History
 
-- Section 51(b)⁠(ii): substituted, on 1 June 2005, by section 15(1) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 51(c)⁠(iii): substituted, on 1 June 2005, by section 15(2) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 51(b)﻿(ii): substituted, on 1 June 2005, by section 15(1) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 51(c)﻿(iii): substituted, on 1 June 2005, by section 15(2) of the Animal Products Amendment Act 2005 (2005 No 26).

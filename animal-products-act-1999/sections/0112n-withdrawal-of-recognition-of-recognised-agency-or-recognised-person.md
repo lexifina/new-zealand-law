@@ -10,7 +10,7 @@
 
   - **(d)** the agency or person has ceased to operate as a recognised agency or a recognised person; or
 
-  - **(e)** the agency or person has continued to fail to pay an ongoing recognition fee, charge, or levy after the agency's or person's recognition has been suspended on the ground set out in section 112J(1)⁠(d); or
+  - **(e)** the agency or person has continued to fail to pay an ongoing recognition fee, charge, or levy after the agency's or person's recognition has been suspended on the ground set out in section 112J(1)﻿(d); or
 
   - **(f)** the agency or person has failed to comply with or maintain any criteria or competencies that led to the recognition of the agency or person; or
 
@@ -18,7 +18,7 @@
 
 - **(2)** However, before withdrawing recognition, the Director-General must consult the agency or person in accordance with section 112X about the proposed withdrawal of recognition, unless the agency is, or is within, the Ministry or the person is within the Ministry.
 
-- **(3)** The notification given to the agency or person in accordance with section 112X(a)⁠(i) must—
+- **(3)** The notification given to the agency or person in accordance with section 112X(a)﻿(i) must—
 
   - **(a)** specify the grounds for the proposed withdrawal; and
 

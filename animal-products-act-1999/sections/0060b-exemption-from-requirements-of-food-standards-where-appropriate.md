@@ -6,7 +6,7 @@
 
   - **(b)** exempt from the requirements of any such food standards that apply only in New Zealand any 1 or more classes or descriptions of animal material or animal product that is intended for export to Australia.
 
-- **(2)** Regulations made under section 166 may also provide for exemptions of a kind referred to in subsection (1)⁠(a) or (b).
+- **(2)** Regulations made under section 166 may also provide for exemptions of a kind referred to in subsection (1)﻿(a) or (b).
 
 ## History
 

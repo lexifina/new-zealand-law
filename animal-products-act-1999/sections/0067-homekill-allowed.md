@@ -33,4 +33,4 @@
 ## History
 
 - Section 67(1): substituted, on 26 September 2002, by section 30(1) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 67(2)⁠(b): substituted, on 26 September 2002, by section 30(2) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 67(2)﻿(b): substituted, on 26 September 2002, by section 30(2) of the Animal Products Amendment Act 2002 (2002 No 29).

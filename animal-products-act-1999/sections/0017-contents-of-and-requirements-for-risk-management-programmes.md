@@ -56,9 +56,9 @@
 
 ## History
 
-- Section 17(1)⁠(b): substituted, on 26 September 2002, by section 12(1) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 17(1)⁠(c)⁠(ii): amended, on 26 September 2002, by section 12(2) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 17(1)⁠(c)⁠(iii): added, on 26 September 2002, by section 12(2) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 17(1)﻿(b): substituted, on 26 September 2002, by section 12(1) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 17(1)﻿(c)﻿(ii): amended, on 26 September 2002, by section 12(2) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 17(1)﻿(c)﻿(iii): added, on 26 September 2002, by section 12(2) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 17(4): amended, on 7 July 2010, by section 5 of the Animal Products Amendment Act 2010 (2010 No 47).
 - Section 17(4): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 17(4): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).

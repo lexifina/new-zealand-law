@@ -10,11 +10,11 @@
 
 - **(2)** An animal product officer may seize and detain, and if necessary dispose of or arrange for the disposal of or otherwise rectify,—
 
-  - **(a)** any product, material, input, substance, or thing of a kind referred to in subsection (1)⁠(a) to (c):
+  - **(a)** any product, material, input, substance, or thing of a kind referred to in subsection (1)﻿(a) to (c):
 
   - **(b)** any animal material or animal product which appears to the officer, after making such enquiries as are reasonable in the circumstances, to have been abandoned or to have no apparent or readily identifiable owner.
 
-- **(2A)** An animal product officer may require the reclassification of any animal product of a kind referred to in subsection (1)⁠(a), if satisfied that the product meets the requirements of the reclassification, and may require the owner or person in control of the product to either—
+- **(2A)** An animal product officer may require the reclassification of any animal product of a kind referred to in subsection (1)﻿(a), if satisfied that the product meets the requirements of the reclassification, and may require the owner or person in control of the product to either—
 
   - **(a)** take all appropriate steps to give effect to the reclassification; or
 

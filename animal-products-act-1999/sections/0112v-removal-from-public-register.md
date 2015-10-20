@@ -1,6 +1,6 @@
 # Section 112V: Removal from public register
 
-- **(1)** The Director-General must, as soon as practicable, remove the name of a recognised agency, recognised person, or recognised class from the public register if the period for which the recognition is granted expires and is not extended under section 112C(3)⁠(b) or renewed.
+- **(1)** The Director-General must, as soon as practicable, remove the name of a recognised agency, recognised person, or recognised class from the public register if the period for which the recognition is granted expires and is not extended under section 112C(3)﻿(b) or renewed.
 
 - **(2)** Subsection (3) applies if the recognition of a recognised agency, a person who is recognised under section 103, or a recognised class is—
 

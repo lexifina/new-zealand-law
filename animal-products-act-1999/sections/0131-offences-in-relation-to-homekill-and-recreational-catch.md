@@ -30,7 +30,7 @@
 
   - **(bc)** being a dual operator butcher, kills an animal that is homekill or recreational catch at any premises or place where regulated animal product is processed or traded; or
 
-  - **(c)** sells or attempts to sell any animal material or product for human or animal consumption that was processed as homekill or recreational catch product and not in accordance with the requirements of Parts 2 to 4 (except as permitted by sections 67(2)⁠(b)⁠(ii), 68(2)⁠(b)⁠(ii), and 69); or
+  - **(c)** sells or attempts to sell any animal material or product for human or animal consumption that was processed as homekill or recreational catch product and not in accordance with the requirements of Parts 2 to 4 (except as permitted by sections 67(2)﻿(b)﻿(ii), 68(2)﻿(b)﻿(ii), and 69); or
 
   - **(d)** presents an animal to a homekill or recreational service provider for killing or processing as homekill when the person is not an owner of the animal who has been actively involved in the day-to-day maintenance of the animal, or of other animals of the same kind, for a period of at least 28 days immediately preceding the presentation of the animal.
 
@@ -52,12 +52,12 @@
 
 ## History
 
-- Section 131(2)⁠(ab): inserted, on 26 September 2002, by section 43(1) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 131(2)⁠(ba): inserted, on 26 September 2002, by section 43(2) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 131(2)⁠(bb): inserted, on 26 September 2002, by section 43(2) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 131(2)⁠(bc): inserted, on 26 September 2002, by section 43(2) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 131(2)⁠(c): amended, on 26 September 2002, by section 43(3) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 131(2)⁠(d): amended, on 26 September 2002, by section 43(4) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 131(2)﻿(ab): inserted, on 26 September 2002, by section 43(1) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 131(2)﻿(ba): inserted, on 26 September 2002, by section 43(2) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 131(2)﻿(bb): inserted, on 26 September 2002, by section 43(2) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 131(2)﻿(bc): inserted, on 26 September 2002, by section 43(2) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 131(2)﻿(c): amended, on 26 September 2002, by section 43(3) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 131(2)﻿(d): amended, on 26 September 2002, by section 43(4) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 131(3): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 131(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 131(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

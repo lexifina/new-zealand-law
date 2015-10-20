@@ -8,7 +8,7 @@
 
   - **(c)** any failure to pay the listing fee (if any) by the due date has persisted for more than 30 days.
 
-- **(2)** Before delisting a game estate on any of the grounds referred to in subsection (1)⁠(b) and (c), the Director-General must—
+- **(2)** Before delisting a game estate on any of the grounds referred to in subsection (1)﻿(b) and (c), the Director-General must—
 
   - **(a)** notify the game estate operator in writing of his or her intention; and
 

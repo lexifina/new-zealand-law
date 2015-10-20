@@ -8,4 +8,4 @@
 
   - **(c)** are necessary or desirable to amplify the manner in which the requirements of any such scheme or requirements may or are to be met.
 
-- **(2)** The Director-General may set specifications and other requirements under subsection (1)⁠(a) or (c) only after having regard to the matters specified in section 39(4) and (except where section 163(5) applies) after appropriate consultation carried out in accordance with section 163.
+- **(2)** The Director-General may set specifications and other requirements under subsection (1)﻿(a) or (c) only after having regard to the matters specified in section 39(4) and (except where section 163(5) applies) after appropriate consultation carried out in accordance with section 163.

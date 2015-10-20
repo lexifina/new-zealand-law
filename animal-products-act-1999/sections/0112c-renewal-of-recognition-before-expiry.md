@@ -6,7 +6,7 @@
 
   - **(b)** the Director-General may renew the recognition without application if the agency, person, or class was initially recognised by the Director-General without application.
 
-- **(2)** In determining whether to renew the recognition of an agency, a person, or a class of persons, the Director-General must consider the matters set out in (as applicable) section 101(2) and (3), 103(2) and (3), or 105(3)⁠(b) and (4) unless the Director-General is satisfied that—
+- **(2)** In determining whether to renew the recognition of an agency, a person, or a class of persons, the Director-General must consider the matters set out in (as applicable) section 101(2) and (3), 103(2) and (3), or 105(3)﻿(b) and (4) unless the Director-General is satisfied that—
 
   - **(a)** either—
 

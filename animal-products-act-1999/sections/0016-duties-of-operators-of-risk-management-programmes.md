@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 16(1)⁠(e): amended, on 31 August 2012, by section 5 of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 16(1)⁠(e): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 16(1)﻿(e): amended, on 31 August 2012, by section 5 of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 16(1)﻿(e): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 16(2): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
