@@ -26,10 +26,9 @@
 | Returned Services Associations Badge Order 1950 (*Gazette* 1950, p 1870) |  | Badge of the Returned Services Associations |
 | Scout Association of New Zealand Amendment Act 1967: section 5 |  | Scout Association |
 | Sport and Recreation New Zealand Act 2002: section 12 |  | Sport and Recreation New Zealand |
-| Testing Laboratory Registration Act 1972: section 29 |  | Testing Laboratory Registration |
 | Tourist Hotel Corporation Act 1974: section 3 |  | Tourist Hotel Corporation of New Zealand |
 
-> Schedule 3 Building Performance Guarantee Corporation Act 1977: section 37: repealed, on 1 January 1988, by section 2(1)(c) of the Finance Act 1987 (1987 No 200).
+> Schedule 3 Building Performance Guarantee Corporation Act 1977: section 37: repealed, on 1 January 1988, by section 2(1)﻿(c) of the Finance Act 1987 (1987 No 200).
 
 > Schedule 3 Children’s Health Camps Act 1972: section 39: repealed, on 1 April 2000, by section 8 of the Children’s Health Camps Board Dissolution Act 1999 (1999 No 141).
 
@@ -85,4 +84,4 @@
 
 > Schedule 3 Standards Act 1965: section 29: repealed, on 1 July 1988, by section 28 of the Standards Act 1988 (1988 No 5).
 
-> Schedule 3 Testing Laboratory Registration Act 1972: section 29: inserted, on 17 December 1985, by section 2 of the Flags, Emblems, and Names Protection Amendment Act 1985 (1985 No 176).
+> Schedule 3 Testing Laboratory Registration Act 1972: section 29: repealed, on 21 October 2015, by section 45(2) of the Standards and Accreditation Act 2015 (2015 No 91).

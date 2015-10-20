@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Standards and Accreditation Act 2015 (2015 No 91): section 45(2)
+
 Flags, Emblems, and Names Protection Amendment Act 2013
 
 New Zealand International Convention Centre Act 2013 (2013 No 92): section 19
@@ -80,7 +82,7 @@ Development Finance Corporation of New Zealand Amendment Act 1988 (1988 No 141)
 
 Standards Act 1988 (1988 No 5): section 28
 
-Finance Act 1987 (1987 No 200): section 2(1)(c)
+Finance Act 1987 (1987 No 200): section 2(1)﻿(c)
 
 Post Office Act Repeal Act 1987 (1987 No 115): section 2(2)
 

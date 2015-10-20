@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 5(3)(b): amended, on 29 October 1992, by section 88(2) of the Ship Registration Act 1992 (1992 No 89).
+- Section 5(3)﻿(b): amended, on 29 October 1992, by section 88(2) of the Ship Registration Act 1992 (1992 No 89).

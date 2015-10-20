@@ -42,7 +42,7 @@
 
     - **(iv)** the Speaker of the House of Representatives, in any case to which subparagraph (iii) of that paragraph applies; or
 
-    - **(v)** the Minister if subsection (3)(b) or (c)(iv) applies; or
+    - **(v)** the Minister if subsection (3)﻿(b) or (c)﻿(iv) applies; or
 
     - **(vi)** the appropriate Minister of the Crown, in any case to which subparagraph (v) or subparagraph (vi) of paragraph (c) of subsection (3) applies; or
 
@@ -52,4 +52,4 @@
 
 ## History
 
-- Section 14(4)(a)(v): replaced, on 22 October 2003, by section 7 of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).
+- Section 14(4)﻿(a)﻿(v): replaced, on 22 October 2003, by section 7 of the Flags, Emblems, and Names Protection Amendment Act 2003 (2003 No 73).

@@ -1,6 +1,6 @@
 # Section 18A: Unauthorised use of words and emblems relating to 28th Māori Battalion
 
-- **(1)** Subject to subsection (3), every person commits an offence against this Act who, in any business, trade, or occupation and in order to obtain money (or other property) or credit, displays, exhibits, or otherwise uses any of the following in such a manner as to be likely to cause anyone to believe that the display, exhibition, or use is under the authority, sanction, approval, appointment, or patronage of an association described in subsection (3)(b)(i) or (iii):
+- **(1)** Subject to subsection (3), every person commits an offence against this Act who, in any business, trade, or occupation and in order to obtain money (or other property) or credit, displays, exhibits, or otherwise uses any of the following in such a manner as to be likely to cause anyone to believe that the display, exhibition, or use is under the authority, sanction, approval, appointment, or patronage of an association described in subsection (3)﻿(b)﻿(i) or (iii):
 
   - **(a)** an emblem in Schedule 2A; or
 
@@ -28,9 +28,9 @@
 
 - **(2)** Subject to subsection (3),—
 
-  - **(a)** every person commits an offence against this Act who causes an incorporated or unincorporated body to be formed under any name, title, style, or designation that includes any of the combinations of words referred to in subsection (1)(c) or (d); and
+  - **(a)** every person commits an offence against this Act who causes an incorporated or unincorporated body to be formed under any name, title, style, or designation that includes any of the combinations of words referred to in subsection (1)﻿(c) or (d); and
 
-  - **(b)** every association (whether incorporated or unincorporated) commits an offence against this Act that carries on its activities under any name, title, style, or designation that includes any of the combinations of words referred to in subsection (1)(c) or (d).
+  - **(b)** every association (whether incorporated or unincorporated) commits an offence against this Act that carries on its activities under any name, title, style, or designation that includes any of the combinations of words referred to in subsection (1)﻿(c) or (d).
 
 - **(3)** Subsections (1) and (2) do not apply to the use of any emblem, words, name, title, style, or designation—
 

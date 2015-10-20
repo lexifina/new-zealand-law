@@ -8,9 +8,9 @@
 
 - **(2)** The Governor-General may authorise the use of a flag under subsection (1) only on the joint recommendation of the Minister and—
 
-  - **(a)** the Minister of Defence if subsection (1)(a) applies; or
+  - **(a)** the Minister of Defence if subsection (1)﻿(a) applies; or
 
-  - **(b)** the Minister of Transport if subsection (1)(b) applies.
+  - **(b)** the Minister of Transport if subsection (1)﻿(b) applies.
 
 - **(3)** Nothing in this Part or in any other Act shall limit or affect the customary use of the New Zealand Red Ensign (with or without the placement thereon of any letter, emblem, or representation) on places or occasions of Maori significance.
 

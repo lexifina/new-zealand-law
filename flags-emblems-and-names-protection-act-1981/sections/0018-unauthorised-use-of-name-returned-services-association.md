@@ -26,9 +26,9 @@
 
 ## History
 
-- Section 18(3)(a): amended, on 15 December 2005, by section 3(a) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
-- Section 18(3)(b)(i): amended, on 15 December 2005, by section 3(b) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
-- Section 18(3)(b)(ii): amended, on 15 December 2005, by section 3(c) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
-- Section 18(3)(b)(iv): amended, on 15 December 2005, by section 3(d) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
-- Section 18(3)(b)(iv): amended, on 15 December 2005, by section 3(e) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
-- Section 18(3)(b)(iv): amended, on 15 December 2005, by section 3(f) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
+- Section 18(3)﻿(a): amended, on 15 December 2005, by section 3(a) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
+- Section 18(3)﻿(b)﻿(i): amended, on 15 December 2005, by section 3(b) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
+- Section 18(3)﻿(b)﻿(ii): amended, on 15 December 2005, by section 3(c) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
+- Section 18(3)﻿(b)﻿(iv): amended, on 15 December 2005, by section 3(d) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
+- Section 18(3)﻿(b)﻿(iv): amended, on 15 December 2005, by section 3(e) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
+- Section 18(3)﻿(b)﻿(iv): amended, on 15 December 2005, by section 3(f) of the Flags, Emblems, and Names Protection Amendment Act 2005 (2005 No 102).
