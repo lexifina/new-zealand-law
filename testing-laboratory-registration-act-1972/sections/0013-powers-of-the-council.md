@@ -59,19 +59,19 @@
 - Section 13: replaced, on 10 December 1988, by section 6(1) of the Testing Laboratory Registration Amendment Act 1988 (1988 No 167).
 - Section 13(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 13(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 13(2)(a): replaced, on 26 September 2006, by section 10(1) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Section 13(2)(b): replaced, on 26 September 2006, by section 10(1) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Section 13(2)(c): replaced, on 26 September 2006, by section 10(1) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Section 13(2)(d): replaced, on 26 September 2006, by section 10(1) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Section 13(2)(e): repealed, on 26 September 2006, by section 10(1) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Section 13(2)(f): repealed, on 26 September 2006, by section 10(1) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Section 13(2)(g): repealed, on 26 September 2006, by section 10(1) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Section 13(2)(h): amended, on 26 September 2006, by section 10(2) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Section 13(2)(l): replaced, on 26 September 2006, by section 10(3) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Section 13(2)(m): replaced, on 26 September 2006, by section 10(3) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Section 13(2)(n): replaced, on 26 September 2006, by section 10(3) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Section 13(2)(q): repealed, on 26 September 2006, by section 10(4) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Section 13(2)(r): repealed, on 26 September 2006, by section 10(4) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Section 13(2)(s): repealed, on 26 September 2006, by section 10(4) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Section 13(2)(t): repealed, on 26 September 2006, by section 10(4) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
-- Section 13(2)(u): amended, on 26 September 2006, by section 10(5) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)﻿(a): replaced, on 26 September 2006, by section 10(1) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)﻿(b): replaced, on 26 September 2006, by section 10(1) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)﻿(c): replaced, on 26 September 2006, by section 10(1) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)﻿(d): replaced, on 26 September 2006, by section 10(1) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)﻿(e): repealed, on 26 September 2006, by section 10(1) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)﻿(f): repealed, on 26 September 2006, by section 10(1) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)﻿(g): repealed, on 26 September 2006, by section 10(1) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)﻿(h): amended, on 26 September 2006, by section 10(2) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)﻿(l): replaced, on 26 September 2006, by section 10(3) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)﻿(m): replaced, on 26 September 2006, by section 10(3) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)﻿(n): replaced, on 26 September 2006, by section 10(3) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)﻿(q): repealed, on 26 September 2006, by section 10(4) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)﻿(r): repealed, on 26 September 2006, by section 10(4) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)﻿(s): repealed, on 26 September 2006, by section 10(4) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)﻿(t): repealed, on 26 September 2006, by section 10(4) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Section 13(2)﻿(u): amended, on 26 September 2006, by section 10(5) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
