@@ -86,6 +86,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | *Name* |  | *Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules* |  | *Exemption from section 165 (net surplus payable to Crown)* |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
+| Accreditation Council |  |  |  |  |  |  |  |
 | Arts Council of New Zealand Toi Aotearoa |  |  |  |  |  |  | ✓ |
 | Broadcasting Commission |  |  |  |  |  |  |  |
 | Families Commission |  |  |  |  |  |  |  |
@@ -102,9 +103,10 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Standards Council |  |  |  |  |  |  |  |
 | Te Reo Whakapuaki Irirangi (Māori Broadcasting Funding Agency) |  |  |  |  |  |  |  |
 | Te Taura Whiri I Te Reo Māori (Māori Language Commission) |  |  |  |  |  |  |  |
-| Testing Laboratory Registration Council |  |  |  |  |  |  |  |
 
 > Schedule 1 Part 2 table heading: amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+> Schedule 1 Part 2 Accreditation Council: inserted, on 21 October 2015, by section 45(2) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 > Schedule 1 Part 2 Alcohol Advisory Council of New Zealand: repealed, on 1 July 2012, by section 26 of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 
@@ -121,6 +123,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 2 New Zealand Historic Places Trust (Pouhere Taonga): repealed, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 > Schedule 1 Part 2 New Zealand Teachers Council: repealed, on 1 July 2015, by section 42(2) of the Education Amendment Act 2015 (2015 No 1).
+
+> Schedule 1 Part 2 Testing Laboratory Registration Council: repealed, on 21 October 2015, by section 45(2) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 ### Part 3: Independent Crown entities
 

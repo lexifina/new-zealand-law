@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Standards and Accreditation Act 2015 (2015 No 91): section 45(2)
+
 Education Amendment Act 2015 (2015 No 1): section 42
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): section 107
@@ -65,7 +67,7 @@ New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118): sect
 
 Electricity Industry Act 2010 (2010 No 116): section 166
 
-Crown Entities Amendment Act 2010
+Crown Entities Amendment Act 2010
 
 Crown Entities (New Zealand Fast Forward Fund Limited) Order 2009
 
