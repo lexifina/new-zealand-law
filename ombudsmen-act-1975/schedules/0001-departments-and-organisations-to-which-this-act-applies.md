@@ -250,6 +250,8 @@ Treasury
 
 Accident Compensation Corporation
 
+Accreditation Council
+
 Agricultural Pests Destruction Council
 
 Airways Corporation of New Zealand Limited
@@ -516,8 +518,6 @@ Television New Zealand Limited
 
 Tertiary Education Commission
 
-Testing Laboratory Registration Council
-
 Timberlands West Coast Limited
 
 Transitional New Zealand Fish and Game Council
@@ -539,6 +539,8 @@ WorkSafe New Zealand
 > Schedule 1 Part 2 Accident Rehabilitation and Compensation Insurance Corporation: repealed, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 
 > Schedule 1 Part 2 Accounting Standards Review Board: repealed, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+
+> Schedule 1 Part 2 Accreditation Council: inserted, on 21 October 2015, by section 45(2) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 > Schedule 1 Part 2 Agricultural Chemicals Board: repealed, on 1 April 1987, by section 24(3)﻿(a) of the Official Information Amendment Act 1987 (1987 No 8).
 
@@ -1080,7 +1082,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Tertiary Research Board: repealed, on 1 January 2003, by clause 4(1) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
-> Schedule 1 Part 2 Testing Laboratory Registration Council: inserted, on 1 July 2005, by section 131(1) of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 Part 2 Testing Laboratory Registration Council: repealed, on 21 October 2015, by section 45(2) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 > Schedule 1 Part 2 Timberlands West Coast Limited: inserted, on 13 December 1991, by section 22 of the Finance Act 1991 (1991 No 93).
 
