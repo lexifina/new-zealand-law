@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Standards and Accreditation Act 2015 (2015 No 91): section 45(2)
+
 Veterans’ Support Act 2014 (2014 No 56): section 278
 
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): section 27
@@ -29,7 +31,7 @@ Research, Science, and Technology Act 2010 (2010 No 131): section 18
 
 Carter Observatory Act Repeal Act 2010 (2010 No 34): section 12
 
-Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)(b)
+Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)﻿(b)
 
 Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): section 185
 
@@ -49,7 +51,7 @@ Fishing Industry Board Repeal Act 2001 (2001 No 34): section 5(3)
 
 Children's Health Camps Board Dissolution Act 1999 (1999 No 141): section 7
 
-University of Hawke's Bay Trust Board Dissolution and Vesting Act 1998 (1998 No 2 (P)): section 6(1)(b)
+University of Hawke's Bay Trust Board Dissolution and Vesting Act 1998 (1998 No 2 (P)): section 6(1)﻿(b)
 
 Broadcasting Amendment Act 1996 (1996 No 53): section 21
 
@@ -93,13 +95,13 @@ Consumer Council Act Repeal Act 1988 (1988 No 144): section 9
 
 Development Finance Corporation of New Zealand Amendment Act 1988 (1988 No 141): section 12
 
-Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48): section 42(2)(a)
+Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48): section 42(2)﻿(a)
 
 Standards Act 1988 (1988 No 5): section 30
 
 New Zealand Horticulture Export Authority Act 1987 (1987 No 93): section 64(2)
 
-Sport, Fitness, and Leisure Act 1987 (1987 No 13): section 40(1)(b)
+Sport, Fitness, and Leisure Act 1987 (1987 No 13): section 40(1)﻿(b)
 
 Wheat Board Amendment Act 1986 (1986 No 25): section 14(3)
 
@@ -147,8 +149,6 @@ Local Government Act 1974 (1974 No 66): section 725
 
 Water and Soil Conservation Amendment Act 1973 (1973 No 24): section 15(1)
 
-Testing Laboratory Registration Act 1972 (1972 No 36): section 28(1)
-
 New Zealand Council for Educational Research Act 1972 (1972 No 35): section 34(1)
 
 Children’s Health Camps Act 1972 (1972 No 21): section 13(4)
@@ -183,7 +183,7 @@ Milk Act 1967 (1967 No 53): sections 15, 71(1)
 
 Natural Gas Corporation Act 1967 (1967 No 41): section 27(2)
 
-Hutt Valley Drainage Act 1967 (1967 No 3 (L)): section 88(1)(a)
+Hutt Valley Drainage Act 1967 (1967 No 3 (L)): section 88(1)﻿(a)
 
 Trades Certification Act 1966 (1966 No 6): section 12(1)
 

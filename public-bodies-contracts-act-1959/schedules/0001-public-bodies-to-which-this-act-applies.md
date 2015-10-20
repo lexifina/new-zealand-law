@@ -44,7 +44,7 @@
 
 > Schedule 1 Part 1 City councils: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
-> Schedule 1 Part 1 Combined school controlling authorities: repealed, on 8 November 1974, by section 2(2)(a) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
+> Schedule 1 Part 1 Combined school controlling authorities: repealed, on 8 November 1974, by section 2(2)﻿(a) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
 
 > Schedule 1 Part 1 Committees of management of secondary schools: inserted, on 8 November 1974, by section 2(1) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
 
@@ -52,7 +52,7 @@
 
 > Schedule 1 Part 1 District milk boards: repealed, on 1 September 1968, by section 71(1) of the Milk Act 1967 (1967 No 53).
 
-> Schedule 1 Part 1 District noxious plants authorities: inserted, on 1 April 1979, by section 120(2)(a) of the Noxious Plants Act 1978 (1978 No 15).
+> Schedule 1 Part 1 District noxious plants authorities: inserted, on 1 April 1979, by section 120(2)﻿(a) of the Noxious Plants Act 1978 (1978 No 15).
 
 > Schedule 1 Part 1 Drainage boards: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
@@ -68,7 +68,7 @@
 
 > Schedule 1 Part 1 Metropolitan milk boards: repealed, on 1 September 1968, by section 71(1) of the Milk Act 1967 (1967 No 53).
 
-> Schedule 1 Part 1 Nassella tussock boards: amended, on 1 April 1979, by section 120(2)(b) of the Noxious Plants Act 1978 (1978 No 15).
+> Schedule 1 Part 1 Nassella tussock boards: amended, on 1 April 1979, by section 120(2)﻿(b) of the Noxious Plants Act 1978 (1978 No 15).
 
 > Schedule 1 Part 1 Pest destruction boards: inserted, on 1 April 1968, by section 126(3) of the Agricultural Pests Destruction Act 1967 (1967 No 147).
 
@@ -82,7 +82,7 @@
 
 > Schedule 1 Part 1 Secondary schools councils: inserted, on 8 November 1974, by section 2(1) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
 
-> Schedule 1 Part 1 Technical schools governing bodies or boards of managers: repealed, on 8 November 1974, by section 2(2)(b) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
+> Schedule 1 Part 1 Technical schools governing bodies or boards of managers: repealed, on 8 November 1974, by section 2(2)﻿(b) of the Public Bodies Contracts Amendment Act 1974 (1974 No 112).
 
 > Schedule 1 Part 1 Tertiary institutions: inserted, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
 
@@ -95,6 +95,7 @@
 | *Name of public body* |  | *Enactment by which constituted* |
 | --- | --- | --- |
 | Accident Compensation Corporation |  | Accident Compensation Act 2001 (2001 No 49) |
+| Accreditation Council |  | Standards and Accreditation Act 2015 |
 | Aotea Centre Board of Management |  | Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L)) |
 | Arts Council of New Zealand Toi Aotearoa |  | Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1) |
 | Broadcasting Commission |  | Broadcasting Act 1989 (1989 No 25) |
@@ -126,7 +127,6 @@
 | South Canterbury Wallaby Board |  | Agricultural Pests Destruction Amendment Act 1971 (1971 No 74) |
 | Sport and Recreation New Zealand |  | Sport and Recreation New Zealand Act 2002 (2002 No 38) |
 | Standards Council |  | Standards Act 1988 (1988 No 5) |
-| Testing Laboratory Registration Council |  | Testing Laboratory Registration Act 1972 (1972 No 36) |
 | University Grants Committee |  | Universities Act 1961 (1961 No 54) |
 | Veterinary Council of New Zealand |  | Veterinarians Act 2005 (2005 No 126) |
 | Wairarapa Cadet Training Farm Trust Board |  | Taratahi Agricultural Training Centre (Wairarapa) Act 1969 (1969 No 138) |
@@ -136,7 +136,9 @@
 
 > Schedule 1 Part 2 Accident Compensation Corporation: replaced, on 1 April 2002, by section 337(1) of the Accident Compensation Act 2001 (2001 No 49).
 
-> Schedule 1 Part 2 Accident Compensation Corporation: amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+> Schedule 1 Part 2 Accident Compensation Corporation: amended, on 3 March 2010, pursuant to section 5(1)﻿(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+
+> Schedule 1 Part 2 Accreditation Council: inserted, on 21 October 2015, by section 45(2) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 > Schedule 1 Part 2 Aotea Centre Board of Management: inserted, on 17 December 1985, by section 19(1) of the Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L)).
 
@@ -194,7 +196,7 @@
 
 > Schedule 1 Part 2 Human Rights Commission: inserted, on 1 September 1978, by section 86 of the Human Rights Commission Act 1977 (1977 No 49).
 
-> Schedule 1 Part 2 Hutt Valley Drainage Board: amended, on 4 July 1967, pursuant to section 88(1)(a) of the Hutt Valley Drainage Act 1967 (1967 No 3 (L)).
+> Schedule 1 Part 2 Hutt Valley Drainage Board: amended, on 4 July 1967, pursuant to section 88(1)﻿(a) of the Hutt Valley Drainage Act 1967 (1967 No 3 (L)).
 
 > Schedule 1 Part 2 Joint Council for Local Authorities Services: inserted, on 23 December 1977, by section 27 of the Joint Council for Local Authorities Services Act 1977 (1977 No 127).
 
@@ -226,7 +228,7 @@
 
 > Schedule 1 Part 2 New Zealand Council for Postgraduate Medical Education: repealed, on 19 March 1990, by section 4(c) of the New Zealand Council for Postgraduate Medical Education Act Repeal Act 1990 (1990 No 10).
 
-> Schedule 1 Part 2 New Zealand Council for Recreation and Sport: repealed, on 1 April 1987, by section 40(1)(b) of the Sport, Fitness, and Leisure Act 1987 (1987 No 13).
+> Schedule 1 Part 2 New Zealand Council for Recreation and Sport: repealed, on 1 April 1987, by section 40(1)﻿(b) of the Sport, Fitness, and Leisure Act 1987 (1987 No 13).
 
 > Schedule 1 Part 2 New Zealand Film Commission: inserted, on 13 November 1978, by section 35 of the New Zealand Film Commission Act 1978 (1978 No 61).
 
@@ -242,9 +244,9 @@
 
 > Schedule 1 Part 2 New Zealand Planning Council: repealed, on 1 December 1991, by section 7 of the New Zealand Planning Council Dissolution Act 1991 (1991 No 97).
 
-> Schedule 1 Part 2 New Zealand Pork Industry Board: inserted, on 1 January 1983, by section 43(3)(b) of the Pork Industry Board Act 1982 (1982 No 138).
+> Schedule 1 Part 2 New Zealand Pork Industry Board: inserted, on 1 January 1983, by section 43(3)﻿(b) of the Pork Industry Board Act 1982 (1982 No 138).
 
-> Schedule 1 Part 2 New Zealand Pork Industry Council: repealed, on 1 January 1983, by section 43(3)(a) of the Pork Industry Board Act 1982 (1982 No 138).
+> Schedule 1 Part 2 New Zealand Pork Industry Council: repealed, on 1 January 1983, by section 43(3)﻿(a) of the Pork Industry Board Act 1982 (1982 No 138).
 
 > Schedule 1 Part 2 New Zealand Potato Board: inserted, on 9 February 1978, by section 15 of the Potato Industry Act 1977 (1977 No 77).
 
@@ -268,7 +270,7 @@
 
 > Schedule 1 Part 2 Pollution Advisory Council: repealed, on 27 November 1970, by section 3(3) of the Water Pollution Amendment Act 1970 (1970 No 111).
 
-> Schedule 1 Part 2 Pork Industry Council: repealed, on 1 January 1983, by section 43(3)(a) of the Pork Industry Board Act 1982 (1982 No 138).
+> Schedule 1 Part 2 Pork Industry Council: repealed, on 1 January 1983, by section 43(3)﻿(a) of the Pork Industry Board Act 1982 (1982 No 138).
 
 > Schedule 1 Part 2 Queen Elizabeth the Second Arts Council of New Zealand: repealed, on 1 July 1994, by section 34(2) of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
 
@@ -286,7 +288,7 @@
 
 > Schedule 1 Part 2 Standards Council: replaced, on 1 July 1988, by section 30 of the Standards Act 1988 (1988 No 5).
 
-> Schedule 1 Part 2 Testing Laboratory Registration Council: inserted, on 1 January 1973, by section 28(1) of the Testing Laboratory Registration Act 1972 (1972 No 36).
+> Schedule 1 Part 2 Testing Laboratory Registration Council: repealed, on 21 October 2015, by section 45(2) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 > Schedule 1 Part 2 Trade Union Education Authority: repealed, on 4 December 1992, by section 10 of the Union Representatives Education Leave Act Repeal Act 1992 (1992 No 102).
 
@@ -294,7 +296,7 @@
 
 > Schedule 1 Part 2 University Grants Committee: replaced, on 1 January 1962, by section 14(1) of the Universities Act 1961 (1961 No 54).
 
-> Schedule 1 Part 2 University of Hawke's Bay Trust Board: repealed, on 25 August 1998, by section 6(1)(b) of the University of Hawke's Bay Trust Board Dissolution and Vesting Act 1998 (1998 No 2 (P)).
+> Schedule 1 Part 2 University of Hawke's Bay Trust Board: repealed, on 25 August 1998, by section 6(1)﻿(b) of the University of Hawke's Bay Trust Board Dissolution and Vesting Act 1998 (1998 No 2 (P)).
 
 > Schedule 1 Part 2 Veterinary Council of New Zealand: inserted, on 1 January 1995, by section 75(4) of the Veterinarians Act 1994 (1994 No 107).
 
@@ -302,7 +304,7 @@
 
 > Schedule 1 Part 2 Waikato Electricity Authority: repealed, on 26 October 1993, by section 79(2) of the Energy Companies Act 1992 (1992 No 56).
 
-> Schedule 1 Part 2 Waikato Valley Authority: repealed, on 1 April 1988, by section 42(2)(a) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+> Schedule 1 Part 2 Waikato Valley Authority: repealed, on 1 April 1988, by section 42(2)﻿(a) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 
 > Schedule 1 Part 2 Wairarapa Cadet Training Farm Trust Board: inserted, on 1 January 1970, by section 12(2) of the Taratahi Agricultural Training Centre (Wairarapa) Act 1969 (1969 No 138).
 
