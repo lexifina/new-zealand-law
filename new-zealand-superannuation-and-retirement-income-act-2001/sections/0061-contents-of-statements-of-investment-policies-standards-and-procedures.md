@@ -14,6 +14,8 @@ A statement of investment policies, standards, and procedures must cover (but is
 
 - **(f)** the fund management structure; and
 
+- **(fa)** the governance framework for the implementation and operation of Fund investment vehicles referred to in section 59A; and
+
 - **(g)** the use of options, futures, and other derivative financial instruments; and
 
 - **(h)** the management of credit, liquidity, operational, currency, market, and other financial risks; and
@@ -23,3 +25,7 @@ A statement of investment policies, standards, and procedures must cover (but is
 - **(j)** the method of, and basis for, valuation of investments that are not regularly traded at a public exchange; and
 
 - **(k)** prohibited or restricted investments or any investment constraints or limits.
+
+## History
+
+- Section 61(fa): inserted, on 23 October 2015, by section 8 of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).

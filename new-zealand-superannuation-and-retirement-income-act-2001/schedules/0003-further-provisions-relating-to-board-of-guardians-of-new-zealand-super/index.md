@@ -82,7 +82,7 @@
 *Delegations*
 
 - [Clause 39: Additional persons to whom delegations can be made](0039-additional-persons-to-whom-delegations-can-be-made.md)
-- [Clause 40: Certain powers must not be delegated](0040-certain-powers-must-not-be-delegated.md)
+- [Clause 40: Certain powers must not be delegated](0040-certain-powers-must-not-be-delegated.md) *(repealed)*
 - [Clause 41: Effect of delegation](0041-effect-of-delegation.md) *(repealed)*
 - [Clause 42: Presumption of acting in accordance with delegation](0042-presumption-of-acting-in-accordance-with-delegation.md) *(repealed)*
 - [Clause 43: Other matters relating to delegation](0043-other-matters-relating-to-delegation.md) *(repealed)*

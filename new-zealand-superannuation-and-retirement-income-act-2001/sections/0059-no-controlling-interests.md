@@ -14,9 +14,16 @@
 
 - **(4)** This section does not prevent the board establishing a Crown entity subsidiary of the Guardians (within the meaning of the second column of section 7(1)﻿(c) of the Crown Entities Act 2004).
 
+- **(5)** This section—
+
+  - **(a)** does not apply to a Fund investment vehicle referred to in section 59A; but
+
+  - **(b)** does apply to an entity in which a Fund investment vehicle has an interest, as if the investments of the Fund that are held, facilitated, or managed by the Fund investment vehicle were held directly by the Guardians as manager and administrator of the Fund.
+
 ## History
 
 - Section 59(3)﻿(b): amended, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 59(3)﻿(b): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 59(4): amended, on 18 July 2013, by section 42 of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 59(4): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 59(5): inserted, on 23 October 2015, by section 6 of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).

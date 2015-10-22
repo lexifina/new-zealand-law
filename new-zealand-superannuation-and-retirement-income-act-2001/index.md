@@ -95,6 +95,7 @@
 
 - [Section 48: Establishment of Guardians of New Zealand Superannuation](sections/0048-establishment-of-guardians-of-new-zealand-superannuation.md)
 - [Section 49: Body corporate status and powers](sections/0049-body-corporate-status-and-powers.md)
+- [Section 49A: Saving of certain transactions](sections/0049a-saving-of-certain-transactions.md)
 - [Section 50: Borrowing](sections/0050-borrowing.md)
 - [Section 51: Functions](sections/0051-functions.md)
 - [Section 52: Expenses of Guardians](sections/0052-expenses-of-guardians.md)
@@ -114,6 +115,7 @@
 
 - [Section 58: Investment of Fund](sections/0058-investment-of-fund.md)
 - [Section 59: No controlling interests](sections/0059-no-controlling-interests.md)
+- [Section 59A: Fund investment vehicles](sections/0059a-fund-investment-vehicles.md)
 - [Section 60: Establishment of investment policies, standards, and procedures](sections/0060-establishment-of-investment-policies-standards-and-procedures.md)
 - [Section 61: Contents of statements of investment policies, standards, and procedures](sections/0061-contents-of-statements-of-investment-policies-standards-and-procedures.md)
 - [Section 62: Investment management](sections/0062-investment-management.md)
