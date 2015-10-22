@@ -24,7 +24,11 @@
 
   - **(b)** State enterprises:
 
-  - **(c)** Crown Research Institutes.
+  - **(c)** Crown Research Institutes:
+
+  - **(d)** a Fund investment vehicle as referred to in section 59A of the New Zealand Superannuation and Retirement Income Act 2001:
+
+  - **(e)** a company that is treated as being wholly owned by the Crown under section HR 4B (Activities relating to New Zealand Superannuation Fund).
 
 ### Exclusion: mixed-ownership enterprises
 
@@ -39,6 +43,8 @@
 ## History
 
 - Section CW 38(3): amended, on 30 June 2014, by section 28 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 38(5)﻿(d): inserted, on 23 October 2015, by section 4 of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CW 38(5)﻿(e): inserted, on 23 October 2015, by section 4 of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CW 38(5B) heading: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section CW 38(5B): inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section CW 38 list of defined terms *mixed-ownership enterprise*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).

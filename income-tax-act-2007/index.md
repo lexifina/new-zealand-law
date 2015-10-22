@@ -3661,7 +3661,7 @@
 - [Section HR 2: Group investment funds](sections/hr-0002-group-investment-funds.md)
 - [Section HR 3: Definitions for section HR 2: group investment funds](sections/hr-0003-definitions-for-section-hr-2-group-investment-funds.md)
 - [Section HR 4: Government Superannuation Fund](sections/hr-0004-government-superannuation-fund.md)
-- [Section HR 4B: Crown activities through New Zealand Superannuation Fund](sections/hr-0004b-crown-activities-through-new-zealand-superannuation-fund.md)
+- [Section HR 4B: Activities relating to New Zealand Superannuation Fund](sections/hr-0004b-activities-relating-to-new-zealand-superannuation-fund.md)
 
 *Airport operators*
 

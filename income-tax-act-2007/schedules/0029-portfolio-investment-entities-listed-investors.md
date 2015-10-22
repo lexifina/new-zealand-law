@@ -10,7 +10,11 @@
 
 - **(3)** A life insurer.
 
-- **(4)** The New Zealand Superannuation Fund.
+- **(4)** The Crown as owner of the New Zealand Superannuation Fund.
+
+- **(4B)** A Fund investment vehicle, as referred to in section 59A of the New Zealand Superannuation and Retirement Income Act 2001, that is treated as being wholly owned by the Crown under section HR 4B.
+
+- **(4C)** A company that is treated as being wholly owned by the Crown under section HR 4B.
 
 - **(5)** The Accident Compensation Corporation, or a Crown entity subsidiary of the Corporation.
 
@@ -23,6 +27,12 @@
 - **(9)** A community trust.
 
 - **(10)** Quayside Holdings Limited.
+
+> Schedule 29 part A item 4: replaced, on 23 October 2015, by section 7 of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+
+> Schedule 29 part A item 4B: inserted, on 23 October 2015, by section 7 of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+
+> Schedule 29 part A item 4C: inserted, on 23 October 2015, by section 7 of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 
 > Schedule 29 part A item 7: amended (with effect on 1 November 2010), on 21 December 2010, by section 138 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 

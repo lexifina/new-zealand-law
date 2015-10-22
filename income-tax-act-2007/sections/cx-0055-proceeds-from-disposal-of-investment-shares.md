@@ -6,7 +6,11 @@
 
   - **(a)** a portfolio investment entity other than a life fund PIE:
 
-  - **(b)** the New Zealand Superannuation Fund:
+  - **(b)** the Crown as owner of the New Zealand Superannuation Fund:
+
+  - **(bb)** a Fund investment vehicle, as referred to in section 59A of the New Zealand Superannuation and Retirement Income Act 2001, that is treated as being wholly owned by the Crown under section HR 4B (Activities relating to New Zealand Superannuation Fund):
+
+  - **(bc)** a company that is treated as being wholly owned by the Crown under section HR 4B:
 
   - **(c)** a life insurer.
 
@@ -14,7 +18,7 @@
 
 - **(2)** An amount that the entity derives from the disposal in the income year of a share issued by a company referred to in subsection (3) is—
 
-  - **(a)** excluded income of the entity for the income year, if the entity is described in subsection (1)﻿(a) or (b); or
+  - **(a)** excluded income of the entity for the income year, if the entity is described in subsection (1)﻿(a), (b), (bb), or (bc); or
 
   - **(b)** excluded income of the entity for the income year to the extent to which the amount is actuarially determined to be policyholder base income, if the entity is a life insurer.
 
@@ -45,6 +49,10 @@
 ## History
 
 - Section CX 55: substituted, on 1 April 2010, by section 63(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 55(1)﻿(b): replaced, on 23 October 2015, by section 5(1) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CX 55(1)﻿(bb): inserted, on 23 October 2015, by section 5(1) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CX 55(1)﻿(bc): inserted, on 23 October 2015, by section 5(1) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CX 55(2)﻿(a): amended, on 23 October 2015, by section 5(2) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CX 55(4): replaced, on 2 November 2012, by section 17(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms *available subscribed capital*: inserted, on 2 November 2012, by section 17(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms *fixed-rate share*: inserted, on 2 November 2012, by section 17(2)﻿(b) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
