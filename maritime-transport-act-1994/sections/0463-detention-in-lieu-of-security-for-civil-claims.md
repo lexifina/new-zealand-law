@@ -2,15 +2,25 @@
 
 - **(1)** For the purposes of this section, where the owner of a ship is a corporation, it shall be deemed to reside in New Zealand if it has an office in New Zealand at which service can be effected.
 
-- **(2)** Subject to subsection (3), where a person has been convicted of an offence under this Act in respect of the discharge of a harmful substance from a ship or convicted of an offence of contravening or permitting a contravention of section 15B of the Resource Management Act 1991 in respect of the discharge of a harmful marine substance and,—
+- **(2)** A District Court Judge may order a Customs officer or another officer named by the Judge to detain a ship if—
 
-  - **(a)** property has been or is likely to be damaged by that discharge; and
+  - **(a)** a person has been convicted of an offence described in subsection (2B) in relation to the ship; and
 
-  - **(b)** none of the owners of that ship reside in New Zealand,—
+  - **(b)** property has been, or is likely to be, damaged by the discharge; and
 
-  a District Court Judge may, on being satisfied as to the matters in paragraphs (a) and (b), order any Customs officer or other officer named by the District Court Judge to detain that ship until such time as security for costs, damages, or other money that may be payable as a result of any civil proceedings has been given.
+  - **(c)** none of the owners of the ship reside in New Zealand.
 
-- **(3)** A certificate issued under section 363 or a certificate complying with the terms of Article VII of the Civil Liability Convention shall be sufficient security for the purposes of this section.
+- **(2A)** The ship may be detained until security has been provided for costs, damages, or other money that may be payable as a result of civil proceedings.
+
+- **(2B)** The offences relate to—
+
+  - **(a)** the discharge of a harmful substance from a ship in breach of this Act:
+
+  - **(b)** contravening or permitting a contravention of section 15B of the Resource Management Act 1991:
+
+  - **(c)** a breach of section 20C of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
+
+- **(3)** Despite subsection (2), a certificate issued under section 363 or a certificate complying with the terms of Article VII of the Civil Liability Convention shall be sufficient security for the purposes of this section.
 
 - **(4)** On any order being made under subsection (2), the officer to whom the order is directed shall detain the ship.
 
@@ -20,4 +30,7 @@
 
 ## History
 
-- Section 463(2): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 463(2): replaced, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 463(2A): inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 463(2B): inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 463(3): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

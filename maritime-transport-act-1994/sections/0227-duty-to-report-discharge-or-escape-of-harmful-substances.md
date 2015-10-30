@@ -1,17 +1,37 @@
 # Section 227: Duty to report discharge or escape of harmful substances
 
-- **(1)** Notice of any discharge or escape of a harmful substance into the sea, or onto or into the seabed, in breach of section 226 of this Act or of section 15B of the Resource Management Act 1991 shall, forthwith after such discharge or escape, be given in accordance with the requirements of the marine protection rules (and whether or not any defence may be available under this Act or the Resource Management Act 1991) to the Director or, where a discharge or escape has occurred within the internal waters or the territorial sea of New Zealand, the Director or the regional council within whose region the discharge or escape has occurred.
+- **(1)** This section applies to the discharge or escape of a harmful substance into the sea, or onto or into the seabed, in breach of—
 
-- **(2)** Each of the following persons shall be under a duty to give notice of a discharge or escape of a harmful substance in accordance with subsection (1), namely,—
+  - **(a)** section 226 or 226A; or
+
+  - **(b)** section 15B of the Resource Management Act 1991; or
+
+  - **(c)** section 20B or 20C of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
+
+- **(2)** Notice of the discharge or escape must be given,—
+
+  - **(a)** if the discharge or escape occurred beyond New Zealand continental waters, to the Director; or
+
+  - **(b)** if the discharge or escape occurred within the internal waters or the territorial sea, to the Director and the regional council within whose region the discharge or escape occurred; or
+
+  - **(c)** if the discharge or escape occurred in the exclusive economic zone or in relation to the continental shelf, to the Director and the Environmental Protection Authority.
+
+- **(3)** Each of the following persons is under a duty to give notice of the discharge or escape of a harmful substance:
 
   - **(a)** if the discharge or escape was from a ship, the owner and the master of the ship:
 
-  - **(b)** if the discharge or escape was from an offshore installation, the owner of the offshore installation:
+  - **(b)** if the discharge or escape was from an offshore installation, the owner of the installation:
 
   - **(c)** if the discharge or escape was from a pipeline, the owner of the pipeline:
 
-  - **(d)** if the discharge or escape was a result of any marine operations, the person in charge of and the person carrying on such operations.
+  - **(d)** if the discharge or escape was a result of a marine operation, the person in charge of and the person carrying on the operation.
 
-- **(3)** The giving of notice of a discharge or escape in accordance with subsection (2) by one person shall be sufficient to relieve every other person from a duty to give such notice in respect of that discharge or escape.
+- **(4)** If one person gives notice of the discharge or escape of a harmful substance in accordance with subsection (3), no other person is required to give notice of the discharge or escape.
 
-- **(4)** Where any discharge or escape of a harmful substance in breach of section 226(c) occurs, the master of the ship shall, as soon as is practicable, report the discharge or escape to the appropriate authority of the nearest State.
+- **(5)** If the discharge or escape of a harmful substance breaches section 226A, the master of the ship must, as soon as practicable, report the discharge or escape to the appropriate authority of the nearest State.
+
+- **(6)** This section applies whether or not a defence may be available under this Act, the Resource Management Act 1991, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
+
+## History
+
+- Section 227: replaced, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

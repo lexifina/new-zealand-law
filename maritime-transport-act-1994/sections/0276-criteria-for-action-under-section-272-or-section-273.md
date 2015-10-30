@@ -4,7 +4,7 @@
 
 - **(2)** Where this section applies, the Director may have regard to, and give such weight as the Director considers appropriate to, the following matters:
 
-  - **(a)** the person’s compliance history with any regulatory requirements relating to protection of the sea from harmful substances and the person’s compliance history with the Resource Management Act 1991 in respect of the discharge of harmful substances:
+  - **(a)** the person’s compliance history with any regulatory requirements relating to protection of the sea from harmful substances and the person’s compliance history with the Resource Management Act 1991 or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 in respect of the discharge of harmful substances:
 
   - **(b)** any conviction for any offence related to the discharge of harmful substances into the sea, whether or not—
 
@@ -12,7 +12,7 @@
 
     - **(ii)** the offence was committed before the commencement of this Act:
 
-  - **(c)** any conviction for any offence under the Resource Management Act 1991 in respect of the discharge of harmful substances.
+  - **(c)** any conviction for any offence under the Resource Management Act 1991 or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 in respect of the discharge of harmful substances.
 
 - **(3)** The Director shall not be confined to consideration of the matters specified in subsection (2) and may take into account such other matters and evidence as may be relevant.
 
@@ -50,4 +50,6 @@
 
 ## History
 
+- Section 276(2)﻿(a): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 276(2)﻿(c): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 276(7): substituted, on 15 December 2005, by section 10 of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).

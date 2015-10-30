@@ -1,27 +1,21 @@
 # Section 226: Harmful substances not to be discharged into sea or seabed of exclusive economic zone or continental shelf
 
-Harmful substances shall not be discharged or escape, otherwise than in accordance with the marine protection rules,—
+- **(1)** This section applies to the discharge of harmful substances (other than a mining discharge).
 
-- **(a)** from any ship, offshore installation, or pipeline—
+- **(2)** Harmful substances must not be discharged from a ship—
 
-  - **(i)** into the sea within the exclusive economic zone of New Zealand; or
+  - **(a)** into the sea within the exclusive economic zone; or
 
-  - **(ii)** onto or into the seabed below that sea; or
+  - **(b)** into or onto the seabed below that sea.
 
-- **(b)** from any ship or offshore installation involved with the exploration or exploitation of the sea or the seabed, or any pipeline,—
+- **(3)** Harmful substances must not be discharged from a New Zealand ship or from a foreign ship that is involved in mining activity—
 
-  - **(i)** into the sea beyond the outer limits of the exclusive economic zone of New Zealand but over the continental shelf of New Zealand; or
+  - **(a)** into the sea beyond the outer limits of the exclusive economic zone but over the continental shelf; or
 
-  - **(ii)** onto or into the seabed below that sea; or
+  - **(b)** into or onto the seabed below that sea.
 
-- **(c)** from any New Zealand ship—
+- **(4)** However, a harmful substance may be discharged if the substance is discharged in accordance with the marine protection rules.
 
-  - **(i)** into the sea beyond the outer limits of the exclusive economic zone of New Zealand; or
+## History
 
-  - **(ii)** onto or into the seabed below that sea; or
-
-- **(d)** as a result of any marine operations,—
-
-  - **(i)** into the sea within the exclusive economic zone of New Zealand or beyond the outer limits of that exclusive economic zone but over the continental shelf of New Zealand; or
-
-  - **(ii)** onto or into the seabed below that sea.
+- Section 226: replaced, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

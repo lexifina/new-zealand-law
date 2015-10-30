@@ -22,6 +22,10 @@
 
     - **(iv)** any regulations made under any of paragraphs (ha) to (he) of section 360(1) of the Resource Management Act 1991; or
 
+    - **(v)** section 20B or 20C of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
+
+    - **(vi)** any regulations made under section 29A or 29B of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
+
   - **(f)** considers that the privileges or duties for which the marine protection document has been granted, or the relevant document has been recognised as a marine protection document, are being or have been carried out by the holder in a careless or incompetent manner.
 
 - **(2)** The suspension of any marine protection document, or the suspension of recognition of any document as a marine protection document, or the imposition of conditions in respect of any such document, by the Director, shall remain in force until the Director has determined, after due investigation, the action to be taken in respect of the causes requiring the suspension or imposition of conditions, but the duration of any such suspension or conditions shall not exceed 14 days unless the Director directs that a further specified period is necessary for the purposes of the investigation.
@@ -33,3 +37,8 @@
 - **(5)** The whole or any part of a marine protection document, or the recognition of the whole or any part of a document recognised as a marine protection document, may be suspended under this section.
 
 - **(6)** Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under section 424.
+
+## History
+
+- Section 272(1)﻿(e)﻿(v): inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 272(1)﻿(e)﻿(vi): inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

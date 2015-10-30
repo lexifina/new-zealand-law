@@ -22,6 +22,8 @@
 
   **dumping** has the meaning given to it by section 257
 
+  **emergency dumping permit** has the meaning given in section 257
+
   **exclusive economic zone of New Zealand** has the meaning given to it by section 9 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977; and **exclusive economic zone** has the same meaning
 
   **Fund Convention** has the meaning given to it by section 370
@@ -40,7 +42,7 @@
 
   **marine protection document** means—
 
-  - **(a)** any permit issued by the Director under section 262:
+  - **(a)** any permit issued by the Director under section 262 or 262A:
 
   - **(b)** any certificate of insurance issued, recognised, or accepted by the Director under section 363, 363A, or 385H:
 
@@ -53,6 +55,10 @@
   **MARPOL** has the meaning given to it by section 225
 
   **mineral** has the same meaning as in section 2(1) of the Crown Minerals Act 1991
+
+  **mining activity** has the meaning given in section 225
+
+  **mining discharge** has the meaning given in section 225
 
   **National On-Scene Commander** has the meaning given to it by section 281
 
@@ -71,6 +77,8 @@
   - **(b)** the waters of the exclusive economic zone of New Zealand
 
   **New Zealand Oil Pollution Fund** has the meaning given to it by section 281
+
+  **New Zealand structure** has the meaning given in section 257
 
   **noxious liquid substance** has the meaning given to it by section 225
 
@@ -112,6 +120,8 @@
 
   **site marine oil spill contingency plan** has the meaning given to it by section 281
 
+  **structure** has the meaning given in section 257
+
   **toxic or hazardous waste** has the meaning given to it by section 257
 
   **transfer**, in relation to oil or any other harmful substance, means transfer to or from a cargo or fuel tank
@@ -152,9 +162,15 @@
 
 ## History
 
+- Section 222(1) *emergency dumping permit*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) *exclusive economic zone of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 222(1) *harbourmaster*: repealed, on 23 October 2013, by section 41(1) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 222(1) *marine protection document* paragraph (a): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) *marine protection document* paragraph (b): amended, on 1 October 2014, by section 91 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 222(1) *mining activity*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 222(1) *mining discharge*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 222(1) *New Zealand structure*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) *oil*: amended, on 23 October 2013, by section 41(3) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 222(1) *region*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 222(1) *regional council* or *council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 222(1) *structure*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

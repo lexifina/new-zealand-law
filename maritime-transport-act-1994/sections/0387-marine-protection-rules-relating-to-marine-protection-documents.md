@@ -8,7 +8,7 @@
 
   - **(c)** offshore installations:
 
-  - **(d)** pipelines:
+  - **(d)**
 
   - **(e)** marine incineration facilities:
 
@@ -42,4 +42,5 @@
 
 ## History
 
+- Section 387(1)﻿(d): repealed, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 387(4): amended, on 1 October 2014, by section 98 of the Maritime Transport Amendment Act 2013 (2013 No 84).

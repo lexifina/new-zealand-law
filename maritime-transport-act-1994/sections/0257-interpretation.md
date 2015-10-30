@@ -32,6 +32,8 @@ In this Part, unless the context otherwise requires,—
 
 - **(c)** does not include the disposal or storage of wastes or other matter directly arising from, or related to, the exploration, exploitation, and associated offshore processing of seabed mineral resources
 
+**emergency dumping permit** means a permit granted under section 262A
+
 **incinerated at sea**—
 
 - **(a)** means the deliberate disposal of waste or other matter by thermal destruction on board a ship, platform, or other artificial structure at sea; but
@@ -50,7 +52,17 @@ In this Part, unless the context otherwise requires,—
 
 - **(c)** a company registered under the Companies Act 1993
 
+**New Zealand structure** means a structure that is owned by—
+
+- **(a)** a New Zealand citizen; or
+
+- **(b)** a person who is ordinarily resident in New Zealand; or
+
+- **(c)** a company registered under the Companies Act 1993
+
 **radioactive waste or other radioactive matter** means any waste or other matter containing any radioactive material within the meaning of the Radiation Protection Act 1965
+
+**structure** includes an offshore installation, artificial island, or floating platform, but does not include a submarine pipeline
 
 **toxic or hazardous waste** means any waste or other matter specified as toxic or hazardous waste for the purposes of this definition by the marine protection rules
 
@@ -59,6 +71,9 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 257 *dumping*: substituted, on 9 June 1999, by section 27 of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 257 *emergency dumping permit*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 257 *incinerated at sea*: inserted, on 9 June 1999, by section 27 of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 257 *incineration*: repealed, on 9 June 1999, by section 27 of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 257 *New Zealand marine incineration facility* paragraph (c): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section 257 *New Zealand structure*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 257 *structure*: inserted, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

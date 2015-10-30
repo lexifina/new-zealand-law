@@ -20,7 +20,7 @@ The Minister may from time to time make marine protection rules for all or any o
 
 - **(h)** prescribing standards and requirements in respect of marine protection products and reception facilities:
 
-- **(i)** regulating or prohibiting, in relation to ships and offshore installations, all or any of the following:
+- **(i)** regulating or prohibiting, in relation to ships, all or any of the following:
 
   - **(i)** the discharge of harmful substances or any specified harmful substance, whether generally or in any specified area:
 
@@ -44,10 +44,12 @@ The Minister may from time to time make marine protection rules for all or any o
 
 - **(k)** prescribing shipping exclusion zones and navigation and shipping lanes within the territorial sea of New Zealand:
 
-- **(l)** prescribing the requirements and procedures for the discharge or escape of water produced from geologic formations by marine operations in New Zealand continental waters:
+- **(l)** prescribing the requirements and procedures for the discharge or escape of water produced from geologic formations by marine operations in the high seas:
 
 - **(m)** prescribing the requirements and procedures for the transfer of oil or noxious liquid substances to or from transfer facilities or ships.
 
 ## History
 
 - Section 388(ca): inserted, on 23 October 2013, by section 64 of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 388(i): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 388(l): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

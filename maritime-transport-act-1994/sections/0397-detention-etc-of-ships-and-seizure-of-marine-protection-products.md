@@ -14,11 +14,11 @@
 
 - **(2)** The powers under subsection (1) may be exercised where the Director believes on clear grounds that—
 
-  - **(a)** there is an existing discharge from the ship of a harmful substance in breach of this Act or of the Resource Management Act 1991; or
+  - **(a)** there is an existing discharge from the ship of a harmful substance in breach of this Act, the Resource Management Act 1991, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
 
-  - **(b)** there is likely to be a discharge from the ship of a harmful substance in breach of this Act or of the Resource Management Act 1991; or
+  - **(b)** there is likely to be a discharge from the ship of a harmful substance in breach of this Act, the Resource Management Act 1991, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
 
-  - **(c)** ships of a particular class are likely to give rise to a discharge of a harmful substance in breach of this Act or of the Resource Management Act 1991; or
+  - **(c)** ships of a particular class are likely to give rise to a discharge of a harmful substance in breach of this Act, the Resource Management Act 1991, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
 
   - **(d)** there has not been issued in respect of the ship or the marine protection product, as the case may be, a marine protection document as required by this Act or any regulations or marine protection rules made under this Act; or
 
@@ -38,7 +38,7 @@
 
 - **(6)** Subject to subsections (7) and (8), any detention or seizure under subsection (1) shall be maintained for only such time as the grounds under subsection (2) which gave rise to the detention or seizure continue.
 
-- **(7)** If ships, marine protection products, or parts thereof are required for the purpose of evidence in any prosecution under a provision in this Act or the Resource Management Act 1991, those ships, products, or parts thereof may be retained by the Director for such period as the Director considers necessary for that purpose.
+- **(7)** If ships, marine protection products, or parts thereof are required for the purpose of evidence in any prosecution under a provision in this Act, the Resource Management Act 1991, or the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012, those ships, products, or parts thereof may be retained by the Director for such period as the Director considers necessary for that purpose.
 
 - **(8)** Any detention under subsection (4) shall be maintained until the Director is satisfied that either—
 
@@ -51,3 +51,10 @@
 - **(10)** For the purpose of subsection (1), the Director shall notify any prohibitions or conditions to such persons as he or she considers necessary by such means of communication, whether or not of a permanent nature, as the Director considers appropriate in the circumstances.
 
 - **(11)** Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under section 424.
+
+## History
+
+- Section 397(2)﻿(a): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 397(2)﻿(b): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 397(2)﻿(c): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 397(7): amended, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

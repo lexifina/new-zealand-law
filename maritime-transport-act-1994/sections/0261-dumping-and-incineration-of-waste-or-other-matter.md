@@ -1,38 +1,43 @@
 # Section 261: Dumping and incineration of waste or other matter
 
-- **(1)** Unless authorised by and done in accordance with a permit issued by the Director under section 262, waste or other matter may not be dumped from a ship, aircraft, or controlled offshore installation—
+- **(1)** No person may dump waste or other matter from a New Zealand ship or a New Zealand aircraft or a New Zealand structure into the sea, or into or onto the seabed, beyond New Zealand continental waters, unless the dumping is authorised by—
 
-  - **(a)** into the sea, or onto or into the seabed, within the exclusive economic zone of New Zealand; or
+  - **(a)** a permit issued under section 262; or
 
-  - **(b)** onto or into the continental shelf of New Zealand beyond the outer limits of that exclusive economic zone, or into the sea above that part of the continental shelf.
+  - **(b)** a permit issued by a Convention State; or
 
-- **(2)** Waste or other matter may not be taken on board a ship or aircraft in New Zealand, or within the internal waters of New Zealand or New Zealand continental waters, for the purpose of dumping that waste or other matter into the sea within any of those waters unless that dumping is authorised by a permit issued by the Director under section 262 or a resource consent under the Resource Management Act 1991.
+  - **(c)** an emergency dumping permit issued under section 262A.
 
-- **(3)** Unless authorised by and done in accordance with a permit issued by the Director under section 262 or a permit issued under the corresponding law of a Convention State, waste or other matter may not be dumped from a New Zealand ship or New Zealand aircraft into the sea, or onto or into the seabed, beyond New Zealand continental waters.
+- **(2)** No person may dump a New Zealand ship or a New Zealand aircraft or a New Zealand structure into the sea or onto or into the seabed beyond New Zealand continental waters, unless the dumping is authorised by—
 
-- **(4)** No ship or aircraft shall be dumped into the sea or onto or into the seabed within the exclusive economic zone of New Zealand otherwise than in accordance with a permit issued by the Director under section 262.
+  - **(a)** a permit issued under section 262; or
 
-- **(5)** No offshore installation shall be dumped into the sea or onto or into the seabed within the exclusive economic zone of New Zealand, or onto or into the continental shelf of New Zealand beyond the outer limits of that exclusive economic zone or the sea above that continental shelf, otherwise than in accordance with a permit issued by the Director under section 262.
+  - **(b)** a permit issued by a Convention State; or
 
-- **(6)** No New Zealand ship or New Zealand aircraft shall be dumped into the sea or onto or into the seabed beyond the exclusive economic zone of New Zealand otherwise than in accordance with a permit issued under section 262 or a permit issued under the corresponding law of a Convention State.
+  - **(c)** an emergency dumping permit issued under section 262A.
 
-- **(6A)** Waste or other matter may not be—
+- **(3)** No person may incinerate waste or other matter at sea—
 
-  - **(a)** incinerated at sea in the internal waters of New Zealand or New Zealand continental waters, or on a New Zealand ship or New Zealand aircraft beyond New Zealand continental waters; or
+  - **(a)** in the internal waters of New Zealand; or
 
-  - **(b)** exported to another country for dumping at sea or incineration at sea.
+  - **(b)** beyond New Zealand continental waters on a New Zealand ship, a New Zealand structure, or a New Zealand aircraft.
 
-- **(7)** Nothing in this section limits section 258.
+- **(4)** No person may export waste or other matter to another country for dumping at sea or incineration at sea.
 
-- **(8)** Nothing in this section shall be read as—
+- **(5)** No person may take waste or other matter on board a ship or an aircraft in New Zealand, or within the internal waters of New Zealand or New Zealand continental waters, for the purpose of dumping that waste or other matter within any of those waters unless the dumping is authorised by—
 
-  - **(a)** obliging the Director to obtain a permit under section 262 before exercising any power conferred by section 248 or section 249; or
+  - **(a)** a resource consent granted under the Resource Management Act 1991; or
 
-  - **(b)** making the exercise of any such power subject to section 262.
+  - **(b)** a marine consent granted under section 87F of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
+
+  - **(c)** a permit granted under section 262.
+
+- **(6)** This section does not—
+
+  - **(a)** require the Director to obtain a permit under section 262 or 262A before he or she exercises a power conferred by section 248 or 249; or
+
+  - **(b)** apply to the exercise of any of those powers by the Director.
 
 ## History
 
-- Section 261(1): substituted, on 9 June 1999, by section 28(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 261(2): substituted, on 9 June 1999, by section 28(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 261(3): substituted, on 9 June 1999, by section 28(1) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 261(6A): inserted, on 9 June 1999, by section 28(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 261: replaced, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

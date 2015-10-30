@@ -23,6 +23,8 @@ Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015
 
 Companies Amendment Act 2013 (2013 No 111): section 14
 
+Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85): section 47(1)
+
 Maritime Transport Amendment Act 2013
 
 Crown Entities Amendment Act 2013 (2013 No 51): section 72

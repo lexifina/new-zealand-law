@@ -603,16 +603,18 @@
 
 ### Part 19: Protection of marine environment from harmful substances
 
+- [Section 224A: Regulation under this Part and Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 of discharges](sections/0224a-regulation-under-this-part-and-exclusive-economic-zone-and-continental.md)
 - [Section 225: Interpretation](sections/0225-interpretation.md)
 
 *Obligations to protect marine environment from harmful substances*
 
 - [Section 226: Harmful substances not to be discharged into sea or seabed of exclusive economic zone or continental shelf](sections/0226-harmful-substances-not-to-be-discharged-into-sea-or-seabed-of-exclusiv.md)
+- [Section 226A: Harmful substances not to be discharged into sea or seabed beyond New Zealand continental waters from New Zealand ships](sections/0226a-harmful-substances-not-to-be-discharged-into-sea-or-seabed-beyond-new.md)
 - [Section 227: Duty to report discharge or escape of harmful substances](sections/0227-duty-to-report-discharge-or-escape-of-harmful-substances.md)
 - [Section 228: Notice of pollution incidents](sections/0228-notice-of-pollution-incidents.md)
 - [Section 229: Notice of prospective arrival of ship carrying oil or noxious liquid substance](sections/0229-notice-of-prospective-arrival-of-ship-carrying-oil-or-noxious-liquid-s.md)
 - [Section 230: Notice of transfer of oil or noxious liquid substances to or from ships](sections/0230-notice-of-transfer-of-oil-or-noxious-liquid-substances-to-or-from-ship.md)
-- [Section 231: Obligations of Director and regional councils to share information concerning notices](sections/0231-obligations-of-director-and-regional-councils-to-share-information-con.md)
+- [Section 231: Obligations of Director, Environmental Protection Authority, and regional councils to share information concerning notices](sections/0231-obligations-of-director-environmental-protection-authority-and-regiona.md)
 
 *Powers of Director in relation to protection of marine environment from harmful substances*
 
@@ -626,7 +628,7 @@
 
 *Offences in respect of discharge or escape of harmful substances into sea or seabed*
 
-- [Section 237: Discharge or escape of harmful substances into sea or seabed](sections/0237-discharge-or-escape-of-harmful-substances-into-sea-or-seabed.md)
+- [Section 237: Discharge or escape of harmful substances from ship into sea or seabed](sections/0237-discharge-or-escape-of-harmful-substances-from-ship-into-sea-or-seabed.md)
 - [Section 238: Failure to report discharge of harmful substance into sea or seabed](sections/0238-failure-to-report-discharge-of-harmful-substance-into-sea-or-seabed.md)
 - [Section 239: Failure to notify pollution incidents](sections/0239-failure-to-notify-pollution-incidents.md)
 - [Section 240: Failure to notify arrival of ship carrying oil or noxious liquid substance](sections/0240-failure-to-notify-arrival-of-ship-carrying-oil-or-noxious-liquid-subst.md)
@@ -657,21 +659,26 @@
 - [Section 255: Minister’s power of direction](sections/0255-ministers-power-of-direction.md)
 - [Section 256: Protection of Director and other persons](sections/0256-protection-of-director-and-other-persons.md)
 
-### Part 21: Protection of marine environment from dumping, incineration, and storing of wastes
+### Part 21: Protection of marine environment beyond New Zealand continental waters from dumping, incineration, and storing of wastes
+
+> Part 21 heading: replaced, on 31 October 2015, by section 47(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 - [Section 257: Interpretation](sections/0257-interpretation.md)
+- [Section 257A: Regulation under this Part and Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 of dumping](sections/0257a-regulation-under-this-part-and-exclusive-economic-zone-and-continental.md)
 
 *Obligations in respect of dumping, storing, and incineration of wastes*
 
 - [Section 258: Dumping of radioactive waste or other radioactive matter](sections/0258-dumping-of-radioactive-waste-or-other-radioactive-matter.md)
-- [Section 259: Storing of radioactive waste or other radioactive matter](sections/0259-storing-of-radioactive-waste-or-other-radioactive-matter.md)
-- [Section 260: Storing of toxic or hazardous waste](sections/0260-storing-of-toxic-or-hazardous-waste.md)
+- [Section 259: Storing of radioactive waste or other radioactive matter](sections/0259-storing-of-radioactive-waste-or-other-radioactive-matter.md) *(repealed)*
+- [Section 260: Storing of toxic or hazardous waste](sections/0260-storing-of-toxic-or-hazardous-waste.md) *(repealed)*
 - [Section 261: Dumping and incineration of waste or other matter](sections/0261-dumping-and-incineration-of-waste-or-other-matter.md)
-- [Section 262: Power of Director to issue permits for dumping of waste or other matter](sections/0262-power-of-director-to-issue-permits-for-dumping-of-waste-or-other-matte.md)
+- [Section 262: Permits for dumping waste or other matter](sections/0262-permits-for-dumping-waste-or-other-matter.md)
+- [Section 262A: Emergency dumping permit](sections/0262a-emergency-dumping-permit.md)
+- [Section 262B: Conditions of emergency dumping permit](sections/0262b-conditions-of-emergency-dumping-permit.md)
 
 *Offences*
 
-- [Section 263: Offences in respect of radioactive waste, other radioactive matter, toxic waste, and hazardous waste](sections/0263-offences-in-respect-of-radioactive-waste-other-radioactive-matter-toxi.md)
+- [Section 263: Offences in respect of radioactive waste and other radioactive matter](sections/0263-offences-in-respect-of-radioactive-waste-and-other-radioactive-matter.md)
 - [Section 264: Offences in respect of dumping and incineration of waste and other matter](sections/0264-offences-in-respect-of-dumping-and-incineration-of-waste-and-other-mat.md)
 - [Section 265: Special defences](sections/0265-special-defences.md)
 
@@ -1054,10 +1061,11 @@
 - [Section 461: Consular officer to be notified of detention of foreign ship](sections/0461-consular-officer-to-be-notified-of-detention-of-foreign-ship.md)
 - [Section 462: Cost of detention and inspection to be paid by owner](sections/0462-cost-of-detention-and-inspection-to-be-paid-by-owner.md)
 - [Section 463: Detention in lieu of security for civil claims](sections/0463-detention-in-lieu-of-security-for-civil-claims.md)
-- [Section 464: Agents’ contracts of indemnity](sections/0464-agents-contracts-of-indemnity.md)
+- [Section 464: Agents' contracts of indemnity](sections/0464-agents-contracts-of-indemnity.md)
 - [Section 465: Designation of parties to conventions](sections/0465-designation-of-parties-to-conventions.md)
 - [Section 466: Other enactments not affected](sections/0466-other-enactments-not-affected.md)
 - [Section 467: Provisions of Resource Management Act 1991 not to apply](sections/0467-provisions-of-resource-management-act-1991-not-to-apply.md)
+- [Section 467A: Provisions of Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 not to apply](sections/0467a-provisions-of-exclusive-economic-zone-and-continental-shelf-environmen.md)
 
 ### Part 31: Consequential amendments, transitional provisions, and repeals
 
