@@ -2,9 +2,9 @@
 
 - **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that prescribe requirements, methods, or technical standards for—
 
-  - **(a)** activities that are carried out in the exclusive economic zone or in or on the continental shelf:
+  - **(a)** activities described in section 20 that are carried out in the exclusive economic zone or in or on the continental shelf:
 
-  - **(b)** the effects of activities carried out in the exclusive economic zone or in or on the continental shelf, including effects that occur in the territorial sea or in the waters above and beyond the continental shelf:
+  - **(b)** the effects of the activities referred to in paragraph (a), including effects that occur in the territorial sea or in the sea above and beyond the continental shelf:
 
   - **(c)** assessing the state of the environment of the exclusive economic zone and the continental shelf.
 
@@ -29,3 +29,6 @@
 ## History
 
 - Section 27(1): amended, on 28 February 2014, by section 13(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 27(1)﻿(a): amended, on 31 October 2015, by section 13(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 27(1)﻿(b): replaced, on 31 October 2015, by section 13(3) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 27(2)﻿(d)﻿(i): amended, on 31 October 2015, by section 13(4) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

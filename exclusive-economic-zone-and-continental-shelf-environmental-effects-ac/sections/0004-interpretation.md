@@ -4,11 +4,15 @@
 
   **abatement notice** means a notice served under section 125
 
-  **activity** means an activity restricted by section 20
+  **activity**,—
+
+  - **(a)** in relation to the exclusive economic zone and continental shelf, means an activity described in section 20 or subpart 2 of Part 2; and
+
+  - **(b)** in relation to the sea above the continental shelf beyond the outer limits of the exclusive economic zone, means an activity described in subpart 2 of Part 2
 
   **adaptive management approach** has the meaning given in section 64(2)
 
-  **applicant** means a person who makes an application for a marine consent under section 38
+  **applicant** means a person who makes an application for a marine consent under section 38 or 87B
 
   **chief executive** means the chief executive of the department
 
@@ -96,7 +100,11 @@
 
   **Māori Advisory Committee** means the committee established under section 18 of the Environmental Protection Authority Act 2011
 
-  **marine consent** or **consent** means a consent granted under section 62
+  **marine consent** or **consent** means—
+
+  - **(a)** a marine consent granted under section 62; or
+
+  - **(b)** an emergency dumping consent, a marine discharge consent, or a marine dumping consent
 
   **marine discharge consent** means a marine consent granted under section 87F to discharge harmful substances
 
@@ -200,11 +208,7 @@
 
   - **(a)** means any building, equipment, or device; and
 
-  - **(b)** includes—
-
-    - **(i)** an offshore installation, artificial island, or floating platform; and
-
-    - **(ii)** a ship used in connection with any offshore installation, artificial island, or floating platform; but
+  - **(b)** includes an offshore installation, an artificial island, or a floating platform; but
 
   - **(c)** does not include a submarine pipeline
 
@@ -228,7 +232,7 @@
 
   **warship** has the same meaning as in section 2(1) of the Maritime Transport Act 1994
 
-  **waste or other matter** has the same meaning as in section 257 of the Maritime Transport Act 1994.
+  **waste or other matter** means material and substances of any kind, form, or description
 
   **working day** means a day of the week other than—
 
@@ -250,12 +254,15 @@
 
 ## History
 
+- Section 4(1) *activity*: replaced, on 31 October 2015, by section 5(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *applicant*: amended, on 31 October 2015, by section 5(3) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *customary marine title group*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *discharge*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *dumping*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *emergency dumping consent*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *harmful substance*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *incinerate at sea*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *marine consent* or *consent*: replaced, on 31 October 2015, by section 5(4) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *marine discharge consent*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *marine dumping consent*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *mineral*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
@@ -269,6 +276,8 @@
 - Section 4(1) *publicly notifiable activity*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *radioactive waste or other radioactive matter*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *ship*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) *structure* paragraph (b): replaced, on 31 October 2015, by section 5(5) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *toxic or hazardous waste*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *wāhi tapu*: amended, on 20 May 2014, by section 107 of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 4(1) *waste or other matter*: replaced, on 31 October 2015, by section 5(6) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) *working day*: inserted, on 28 February 2014, by section 5(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

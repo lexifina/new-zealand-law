@@ -16,4 +16,18 @@
 
   - **(g)** defence areas as defined in section 2 of the Defence Act 1990.
 
+- **(1A)** However, the following provisions of this Act do apply to warships and other ships of the New Zealand Defence Force:
+
+  - **(a)** subparts 2 (as if those ships were New Zealand ships), 3, and 4 of Part 2:
+
+  - **(b)** regulations made under sections 29A and 29C:
+
+  - **(c)** subpart 2A of Part 3:
+
+  - **(d)** sections 134 to 134M.
+
 - **(2)** In this section, a ship that is being used for commercial purposes, or both commercial and governmental purposes, is not being used for wholly governmental purposes.
+
+## History
+
+- Section 9(1A): inserted, on 31 October 2015, by section 6 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

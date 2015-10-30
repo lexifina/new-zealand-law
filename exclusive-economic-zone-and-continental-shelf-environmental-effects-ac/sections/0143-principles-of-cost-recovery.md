@@ -39,3 +39,7 @@
   - **(a)** is determined by calculations that involve an averaging of costs or potential costs:
 
   - **(b)** takes into account costs or potential costs of functions or services that do not directly benefit the person who pays the charge, but which are an indirect or potential cost arising from the performance of the function or service in question to a class of persons.
+
+## History
+
+- Section 143(2)﻿(c): amended, on 31 October 2015, by section 42 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

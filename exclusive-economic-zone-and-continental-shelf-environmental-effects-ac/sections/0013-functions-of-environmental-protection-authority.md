@@ -10,7 +10,7 @@
 
   - **(d)** to approve forms for the purposes of—
 
-    - **(i)** subparts 2 and 3 of Part 3, which deal with marine consents:
+    - **(i)** subparts 2, 2A, and 3 of Part 3, which deal with marine consents:
 
     - **(ii)** sections 101 to 103, which deal with objections:
 
@@ -21,3 +21,7 @@
   - **(f)** to perform any other function specified in this Act.
 
 - **(2)** However, the EPA may not approve a form for a purpose if a form has been prescribed by regulations for the same purpose.
+
+## History
+
+- Section 13(1)﻿(d)﻿(i): amended, on 31 October 2015, by section 9 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

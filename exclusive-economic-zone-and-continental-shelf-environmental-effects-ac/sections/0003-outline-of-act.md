@@ -28,19 +28,24 @@
 
 ### Part 2
 
-- **(5)** Part 2 sets out the duties and restrictions imposed by this Act, including,—
+- **(5)** Subpart 1 sets out restrictions imposed by this Act on activities other than discharges and dumping.
 
-  - **(a)** in section 20, restrictions on activities; and
+- **(5A)** Subpart 2 sets out restrictions and prohibitions on the discharge of harmful substances and the dumping of waste and other matter.
 
-  - **(b)** in sections 21 and 23, ongoing transitional provision for activities that are being carried out when the regulations that apply to them are amended or replaced and a marine consent is required as a result.
-    The activities may continue in specified circumstances; and
+- **(5B)** Subpart 3—
 
-  - **(c)** in section 22, provision for petroleum activities that, although authorised, had not commenced when new regulations come into force that change the rules for those activities and a marine consent is required as a result.
+  - **(a)** sets out, in sections 21 and 23, ongoing transitional provisions for activities that are being carried out when the regulations that apply to them are amended or replaced and require a marine consent as a result; and
+
+  - **(b)** provides, in section 22, for petroleum activities that, although authorised, have not commenced when new regulations come into force that change the rules for those activities and require a marine consent as a result.
     An activity may commence if the person planning to undertake the activity first provides an impact assessment to the EPA; and
 
-  - **(d)** in section 25, a duty on every person to avoid, remedy, or mitigate the adverse effects of their activities on the environment and a duty to provide sufficient training, supervision, and resources to their employees to ensure compliance with the Act; and
+  - **(c)** requires, in section 24, a person undertaking an activity to stop undertaking it once it is no longer authorised.
 
-  - **(e)** clarification in section 26 that compliance with the Act does not mean a person need not comply with other legal requirements and vice versa.
+- **(5C)** Subpart 4—
+
+  - **(a)** imposes, in section 25, a duty on every person to avoid, remedy, or mitigate the adverse effects of their activities on the environment and a duty to provide sufficient training, supervision, and resources to their employees (if any) to ensure compliance with the Act; and
+
+  - **(b)** clarifies, in section 26, that compliance with the Act does not mean a person need not comply with other legal requirements and vice versa.
 
 ### Part 3
 
@@ -64,6 +69,8 @@
 
 - **(8)** Subpart 2 sets out the standard process for applying for a marine consent for a non-notified activity, the standard process for applying for a marine consent for a publicly notifiable activity, and matters that the EPA must consider in deciding whether to grant or refuse to grant a consent, and provides for the review of the conditions and duration of consents.
 
+- **(8A)** Subpart 3 adapts the standard process for obtaining a marine consent for marine discharge consents and marine dumping consents.
+
 - **(9)** Subpart 3 sets out the process for applying for consent for an activity that straddles the boundary between the territorial sea and the exclusive economic zone, including a cross-boundary activity that includes a matter of national significance.
 
 ### Part 4
@@ -76,7 +83,7 @@
 
   - **(b)** enforcement officers to serve abatement notices under section 125; and
 
-  - **(c)** offences and penalties under sections 132 and 133; and
+  - **(c)** offences and penalties; and
 
   - **(d)** the appointment of enforcement officers under section 138 and their powers.
 
@@ -98,8 +105,15 @@
 
 - **(13)** Subpart 2 sets out transitional arrangements.
 
-- **(14)** Subpart 3 makes a number of amendments to other Acts.
+- **(14)** Subpart 3 makes a number of amendments to other Acts, regulations, and marine protection rules.
 
 ## History
 
+- Section 3(5): replaced, on 31 October 2015, by section 4(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 3(5A): inserted, on 31 October 2015, by section 4(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 3(5B): inserted, on 31 October 2015, by section 4(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 3(5C): inserted, on 31 October 2015, by section 4(1) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 3(8): amended, on 28 February 2014, by section 4(2) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 3(8A): inserted, on 31 October 2015, by section 4(3) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 3(11)﻿(c): amended, on 31 October 2015, by section 4(4) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 3(14): amended, on 31 October 2015, by section 4(5) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).

@@ -45,21 +45,64 @@
 
 - [Section 19: Power of Minister of Conservation to declare threatened species](sections/0019-power-of-minister-of-conservation-to-declare-threatened-species.md)
 
-### Part 2: Duties and restrictions
+### Part 2: Duties, restrictions, and prohibitions
 
-- [Section 20: Restrictions on activities in exclusive economic zone and in or on continental shelf](sections/0020-restrictions-on-activities-in-exclusive-economic-zone-and-in-or-on-con.md)
+> Part 2: replaced, on 31 October 2015, by section 11 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
-*Existing activities and planned petroleum activities*
+
+#### Subpart 1: Restrictions on activities other than discharges and dumping
+
+> Subpart 1 heading: inserted, on 31 October 2015, by section 11 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+- [Section 20: Restriction on activities other than discharges and dumping](sections/0020-restriction-on-activities-other-than-discharges-and-dumping.md)
+
+#### Subpart 2: Restrictions and prohibitions on discharges and dumping
+
+> Subpart 2 heading: inserted, on 31 October 2015, by section 11 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+> Heading: inserted, on 31 October 2015, by section 11 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+> Heading: inserted, on 31 October 2015, by section 11 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+> Heading: inserted, on 31 October 2015, by section 11 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+
+*Discharge of harmful substances*
+
+- [Section 20A: Regulation under this subpart and Maritime Transport Act 1994 of discharges](sections/0020a-regulation-under-this-subpart-and-maritime-transport-act-1994-of-disch.md)
+- [Section 20B: Restriction on discharges of harmful substances from structures and submarine pipelines](sections/0020b-restriction-on-discharges-of-harmful-substances-from-structures-and-su.md)
+- [Section 20C: Restriction on mining discharges from ships](sections/0020c-restriction-on-mining-discharges-from-ships.md)
+
+*Dumping of waste or other matter*
+
+- [Section 20D: Regulation under this subpart and Maritime Transport Act 1994 of dumping](sections/0020d-regulation-under-this-subpart-and-maritime-transport-act-1994-of-dumpi.md)
+- [Section 20E: Prohibition on dumping radioactive waste or other radioactive matter](sections/0020e-prohibition-on-dumping-radioactive-waste-or-other-radioactive-matter.md)
+- [Section 20F: Prohibition on dumping toxic or hazardous waste](sections/0020f-prohibition-on-dumping-toxic-or-hazardous-waste.md)
+- [Section 20G: Restriction on dumping waste or other matter](sections/0020g-restriction-on-dumping-waste-or-other-matter.md)
+- [Section 20H: Emergency dumping](sections/0020h-emergency-dumping.md)
+- [Section 20I: Prohibition on incinerating waste or other matter at sea](sections/0020i-prohibition-on-incinerating-waste-or-other-matter-at-sea.md)
+
+*Burial at sea*
+
+- [Section 20J: Burial at sea](sections/0020j-burial-at-sea.md)
+
+#### Subpart 3: Existing activities and planned petroleum activities
+
+> Subpart 3 heading: inserted, on 31 October 2015, by section 11 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+> Heading: replaced, on 31 October 2015, by section 11 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 - [Section 21: Certain existing activities may continue](sections/0021-certain-existing-activities-may-continue.md)
-- [Section 22: Planned petroleum activities may commence and continue](sections/0022-planned-petroleum-activities-may-commence-and-continue.md)
+- [Section 22: Planned petroleum activities may commence](sections/0022-planned-petroleum-activities-may-commence.md)
 - [Section 23: Certain existing activities that become prohibited may continue](sections/0023-certain-existing-activities-that-become-prohibited-may-continue.md)
 
 *Unauthorised activities*
 
 - [Section 24: Unauthorised activities must stop](sections/0024-unauthorised-activities-must-stop.md)
 
-*General matters*
+#### Subpart 4: General matters
+
+> Subpart 4 heading: inserted, on 31 October 2015, by section 11 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 - [Section 25: Duty of persons operating in exclusive economic zone or on continental shelf](sections/0025-duty-of-persons-operating-in-exclusive-economic-zone-or-on-continental.md)
 - [Section 26: Relationship with other legal requirements](sections/0026-relationship-with-other-legal-requirements.md)
@@ -69,12 +112,14 @@
 
 #### Subpart 1: Regulations
 
-> Heading: inserted, on 28 February 2014, by section 15 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+> Heading: amended, on 31 October 2015, by section 12 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 > Heading: inserted, on 28 February 2014, by section 15 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
+> Heading: inserted, on 28 February 2014, by section 15 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
-*Regulation of activities and environment of exclusive economic zone and continental shelf*
+
+*Regulation of certain activities and areas*
 
 - [Section 27: Regulations prescribing standards, methods, or requirements](sections/0027-regulations-prescribing-standards-methods-or-requirements.md)
 - [Section 28: Regulations classifying areas of exclusive economic zone or continental shelf](sections/0028-regulations-classifying-areas-of-exclusive-economic-zone-or-continenta.md)
@@ -100,6 +145,7 @@
 - [Section 32: Process for developing or amending regulations](sections/0032-process-for-developing-or-amending-regulations.md)
 - [Section 33: Matters to be considered for regulations under section 27](sections/0033-matters-to-be-considered-for-regulations-under-section-27.md)
 - [Section 34: Information principles](sections/0034-information-principles.md)
+- [Section 34A: Matters to be considered for regulations relating to discharges and dumping](sections/0034a-matters-to-be-considered-for-regulations-relating-to-discharges-and-du.md)
 
 *Types of activity*
 
@@ -113,6 +159,7 @@
 
 > Heading: inserted, on 28 February 2014, by section 27 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
+- [Section 37A: Application of this subpart](sections/0037a-application-of-this-subpart.md)
 
 *Application for marine consent*
 
@@ -202,6 +249,21 @@
 - [Section 86: Cancellation of consent if not exercised](sections/0086-cancellation-of-consent-if-not-exercised.md)
 - [Section 87: Change or cancellation of consent conditions on application by consent holder](sections/0087-change-or-cancellation-of-consent-conditions-on-application-by-consent.md)
 
+#### Subpart 2A: Marine discharge consents and marine dumping consents
+
+> Subpart 2A: inserted, on 31 October 2015, by section 33 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+- [Section 87A: Application](sections/0087a-application.md)
+- [Section 87B: Application for marine discharge consent or marine dumping consent](sections/0087b-application-for-marine-discharge-consent-or-marine-dumping-consent.md)
+- [Section 87C: Process before Environmental Protection Authority makes decision](sections/0087c-process-before-environmental-protection-authority-makes-decision.md)
+- [Section 87D: Environmental Protection Authority's consideration of application](sections/0087d-environmental-protection-authority-s-consideration-of-application.md)
+- [Section 87E: Information principles relating to discharges and dumping](sections/0087e-information-principles-relating-to-discharges-and-dumping.md)
+- [Section 87F: Decision on application for marine discharge consent or marine dumping consent](sections/0087f-decision-on-application-for-marine-discharge-consent-or-marine-dumping.md)
+- [Section 87G: Conditions and decision-making process](sections/0087g-conditions-and-decision-making-process.md)
+- [Section 87H: Duration of marine discharge consents and marine dumping consents](sections/0087h-duration-of-marine-discharge-consents-and-marine-dumping-consents.md)
+- [Section 87I: Exercise of consents, transfer, review, and minor changes](sections/0087i-exercise-of-consents-transfer-review-and-minor-changes.md)
+- [Section 87J: Change or cancellation of marine dumping consent or marine discharge consent on application by consent holder](sections/0087j-change-or-cancellation-of-marine-dumping-consent-or-marine-discharge-c.md)
+
 #### Subpart 3: Marine consents for cross-boundary activities
 
 - [Section 88: Interpretation](sections/0088-interpretation.md)
@@ -257,6 +319,16 @@
 
 #### Subpart 2: Enforcement
 
+> Heading: replaced, on 31 October 2015, by section 39 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+> Heading: inserted, on 31 October 2015, by section 39 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+> Heading: inserted, on 31 October 2015, by section 39 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+> Heading: inserted, on 31 October 2015, by section 39 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+> Heading: inserted, on 31 October 2015, by section 39 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
 - [Section 114: Proceedings to be heard by Environment Judge](sections/0114-proceedings-to-be-heard-by-environment-judge.md)
 
 *Enforcement order*
@@ -282,13 +354,39 @@
 - [Section 130: Restrictions on certain abatement notices](sections/0130-restrictions-on-certain-abatement-notices.md)
 - [Section 131: Proceedings in Environment Court](sections/0131-proceedings-in-environment-court.md)
 
-*Offences and penalties*
+*Offences and defences in relation to activities regulated under section 20*
 
-- [Section 132: Offences](sections/0132-offences.md)
-- [Section 133: Penalties](sections/0133-penalties.md)
-- [Section 134: Strict liability and defences](sections/0134-strict-liability-and-defences.md)
+- [Section 132: Offences in relation to activities regulated under section 20](sections/0132-offences-in-relation-to-activities-regulated-under-section-20.md)
+- [Section 133: Strict liability and defences](sections/0133-strict-liability-and-defences.md)
+
+*Offences and defences in relation to discharge or escape of harmful substances*
+
+- [Section 134: Offences in relation to discharge of harmful substances](sections/0134-offences-in-relation-to-discharge-of-harmful-substances.md)
+- [Section 134A: Defence](sections/0134a-defence.md)
+
+*Offences and defences in relation to dumping*
+
+- [Section 134B: Offences in relation to dumping of radioactive waste or other radioactive matter](sections/0134b-offences-in-relation-to-dumping-of-radioactive-waste-or-other-radioact.md)
+- [Section 134C: Offences in relation to dumping of toxic or hazardous waste](sections/0134c-offences-in-relation-to-dumping-of-toxic-or-hazardous-waste.md)
+- [Section 134D: Offences in relation to dumping and incineration of waste and other matter](sections/0134d-offences-in-relation-to-dumping-and-incineration-of-waste-and-other-ma.md)
+- [Section 134E: Defence in relation to dumping of waste or other matter](sections/0134e-defence-in-relation-to-dumping-of-waste-or-other-matter.md)
+
+*Other offences*
+
+- [Section 134F: Offence in relation to enforcement order, abatement notice, section 24, or section 167](sections/0134f-offence-in-relation-to-enforcement-order-abatement-notice-section-24-o.md)
+- [Section 134G: Other offences](sections/0134g-other-offences.md)
+
+*Penalties*
+
+- [Section 134H: Penalties](sections/0134h-penalties.md)
+- [Section 134I: Additional penalties for discharge and dumping offences](sections/0134i-additional-penalties-for-discharge-and-dumping-offences.md)
+- [Section 134J: Penalties for section 134G offences](sections/0134j-penalties-for-section-134g-offences.md)
+- [Section 134K: Court orders](sections/0134k-court-orders.md)
+- [Section 134L: Additional penalty for offence involving commercial gain](sections/0134l-additional-penalty-for-offence-involving-commercial-gain.md)
+- [Section 134M: Application of fines for discharge and dumping offences](sections/0134m-application-of-fines-for-discharge-and-dumping-offences.md)
 - [Section 135: Liability of principal for acts of agents](sections/0135-liability-of-principal-for-acts-of-agents.md)
 - [Section 136: Commencement of offence proceedings](sections/0136-commencement-of-offence-proceedings.md)
+- [Section 136A: Commencement of proceedings against natural person](sections/0136a-commencement-of-proceedings-against-natural-person.md)
 - [Section 137: Limitation period](sections/0137-limitation-period.md)
 
 *Appointment and powers of enforcement officers*
@@ -345,6 +443,8 @@
 
 #### Subpart 2: Transitional provisions
 
+> Heading: inserted, on 31 October 2015, by section 44 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
 > Heading: inserted, on 28 February 2014, by section 45 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 
@@ -354,6 +454,12 @@
 - [Section 162: Existing petroleum mining activities involving structures or pipelines](sections/0162-existing-petroleum-mining-activities-involving-structures-or-pipelines.md)
 - [Section 163: Other existing activities that become discretionary](sections/0163-other-existing-activities-that-become-discretionary.md)
 - [Section 164: Existing activities that become prohibited](sections/0164-existing-activities-that-become-prohibited.md)
+
+*Transitional provisions relating to discharges and dumping*
+
+- [Section 164A: Dumping permits issued under Maritime Transport Act 1994](sections/0164a-dumping-permits-issued-under-maritime-transport-act-1994.md)
+- [Section 164B: Provisions of discharge management plans approved under Maritime Transport Act 1994 become marine discharge consents](sections/0164b-provisions-of-discharge-management-plans-approved-under-maritime-trans.md)
+- [Section 164C: Completion of certain matters pending at commencement of sections 164A and 164B](sections/0164c-completion-of-certain-matters-pending-at-commencement-of-sections-164a.md)
 
 *Mineral prospecting and exploration under Continental Shelf Act 1964*
 

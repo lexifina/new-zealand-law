@@ -1,4 +1,4 @@
-# Section 134: Strict liability and defences
+# Section 133: Strict liability and defences
 
 - **(1)** In a prosecution for an offence of breaching, or permitting a breach of, section 20, it is not necessary to prove that the defendant intended to commit the offence.
 
@@ -25,3 +25,7 @@
   - **(b)** specifying the facts that support his or her reliance on subsection (2).
 
 - **(4)** However, the court may grant leave to the defendant to rely on subsection (2) even if the defendant does not comply with subsection (3).
+
+## History
+
+- Section 133: replaced, on 31 October 2015, by section 39 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
