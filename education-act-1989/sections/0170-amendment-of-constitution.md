@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 170: inserted, on 23 July 1990, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 170: inserted, on 23 July 1990, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 - Section 170(2): inserted, on 1 March 2010, by section 8 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).

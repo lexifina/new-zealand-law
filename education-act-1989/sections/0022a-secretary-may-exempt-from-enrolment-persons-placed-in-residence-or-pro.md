@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 22A: replaced, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 22A: replaced, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).

@@ -52,6 +52,6 @@
 
 ## History
 
-- Section 216: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 216: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 - Section 216(1) *assets* paragraph (d): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 216(1) *liabilities* paragraph (b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

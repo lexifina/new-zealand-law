@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 144D: inserted, on 25 October 2001, by section 39 of the Education Standards Act 2001 (2001 No 88).
+- Section 144D: inserted, on 25 October 2001, by section 39 of the Education Standards Act 2001 (2001 No 88).
 - Section 144D(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

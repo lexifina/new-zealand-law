@@ -14,4 +14,4 @@ and in that case the Minister may refuse to consider whether or not to take the 
 
 ## History
 
-- Section 157A: inserted, on 20 June 1991, by section 11(1) of the Education Amendment Act 1991 (1991 No 43).
+- Section 157A: inserted, on 20 June 1991, by section 11(1) of the Education Amendment Act 1991 (1991 No 43).

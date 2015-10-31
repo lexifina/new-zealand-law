@@ -18,4 +18,4 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 ## History
 
-- Section 78F: inserted, on 25 October 2001, by section 19 of the Education Standards Act 2001 (2001 No 88).
+- Section 78F: inserted, on 25 October 2001, by section 19 of the Education Standards Act 2001 (2001 No 88).

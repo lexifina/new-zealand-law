@@ -120,4 +120,4 @@ Subject to any other enactment, the Committee may invest any of its money in any
 
 ## History
 
-- Schedule 14: inserted, on 23 July 1990, by section 47 of the Education Amendment Act 1990 (1990 No 60).
+- Schedule 14: inserted, on 23 July 1990, by section 47 of the Education Amendment Act 1990 (1990 No 60).

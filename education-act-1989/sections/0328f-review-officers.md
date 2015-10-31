@@ -4,4 +4,4 @@ Review officers designated under section 326 are also review officers for the pu
 
 ## History
 
-- Section 328F: inserted, on 25 October 2001, by section 63 of the Education Standards Act 2001 (2001 No 88).
+- Section 328F: inserted, on 25 October 2001, by section 63 of the Education Standards Act 2001 (2001 No 88).

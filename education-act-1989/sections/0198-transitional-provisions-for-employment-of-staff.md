@@ -8,6 +8,6 @@
 
 ## History
 
-- Section 198: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
-- Section 198(2): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 198(3): amended, on 2 October 2000, pursuant to section 241 of the Employment Relations Act 2000 (2000 No 24).
+- Section 198: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 198(2): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 198(3): amended, on 2 October 2000, pursuant to section 241 of the Employment Relations Act 2000 (2000 No 24).

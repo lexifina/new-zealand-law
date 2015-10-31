@@ -38,7 +38,7 @@
 
 ## History
 
-- Section 78A: replaced, on 23 July 1990, by section 19(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 78A: replaced, on 23 July 1990, by section 19(1) of the Education Amendment Act 1990 (1990 No 60).
 - Section 78A(1): replaced, on 19 December 1998, by section 24(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 78A(1A): inserted, on 19 December 1998, by section 24(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 78A(2): replaced, on 19 December 1998, by section 24(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).

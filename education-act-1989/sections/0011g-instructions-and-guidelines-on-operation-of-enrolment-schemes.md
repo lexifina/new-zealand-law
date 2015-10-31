@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 11G: replaced, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).
-- Section 11G(3): replaced, on 25 October 2001, by section 6 of the Education Standards Act 2001 (2001 No 88).
+- Section 11G: replaced, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).
+- Section 11G(3): replaced, on 25 October 2001, by section 6 of the Education Standards Act 2001 (2001 No 88).

@@ -19,15 +19,17 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education (Extension of Application Period) Order 2015 (LI 2015/191): clause 3
+
 Education (Specified Institutions) Order 2015
 
 Education Amendment Act 2015
 
-Financial Reporting Amendment Act 2014 (2014 No 64): section 17
+Financial Reporting Amendment Act 2014 (2014 No 64): section 17
 
 Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): sections 23, 25, 26
 
-Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
+Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
 
@@ -42,8 +44,6 @@ Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No�
 Legislation Act 2012 (2012 No 119): section 77(3)
 
 Education (Student Allowances Indexation—Budget Measures) Amendment Act 2012
-
-Education (Extension of Application Period) Order 2012 (SR 2012/204): clause 3
 
 Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50): section 28(2)
 
@@ -75,7 +75,7 @@ Disability (United Nations Convention on the Rights of Persons with Disabilities
 
 Education (Tertiary Reforms) Amendment Act 2007
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Education Amendment Act 2007
 
@@ -83,13 +83,13 @@ Crimes (Substituted Section 59) Amendment Act 2007 (2007 No 18): section 6(2)
 
 Student Loan Scheme Amendment Act 2007 (2007 No 13): section 42
 
-Securities Amendment Act 2006 (2006 No 46): section 25
+Securities Amendment Act 2006 (2006 No 46): section 25
 
 Education Amendment Act 2006
 
-Public Records Act 2005 (2005 No 40): section 67(1)
+Public Records Act 2005 (2005 No 40): section 67(1)
 
-Relationships (Statutory References) Act 2005 (2005 No 3): section 7
+Relationships (Statutory References) Act 2005 (2005 No 3): section 7
 
 State-Owned Enterprises Amendment Act 2004 (2004 No 116): section 5
 
@@ -99,19 +99,19 @@ Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 
 Education (Export Education Levy) Amendment Act 2004
 
-Building Act 2004 (2004 No 72): section 414
+Building Act 2004 (2004 No 72): section 414
 
-Income Tax Act 2004 (2004 No 35): section YA 2
+Income Tax Act 2004 (2004 No 35): section YA 2
 
 State Sector Amendment Act 2004 (2004 No 15): section 6
 
 Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004
 
-Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
 
 State Sector Amendment Act 2003 (2003 No 41): section 14
 
-Local Government Act 2002 (2002 No 84): section 262
+Local Government Act 2002 (2002 No 84): section 262
 
 Education (Tertiary Reform) Amendment Act 2002
 
@@ -119,11 +119,11 @@ Public Trust Act 2001 (2001 No 100): section 170(1)
 
 Education Standards Act Commencement Order 2001
 
-Health and Disability Services (Safety) Act 2001 (2001 No 93): section 58(1)
+Health and Disability Services (Safety) Act 2001 (2001 No 93): section 58(1)
 
-Education Standards Act 2001 (2001 No 88)
+Education Standards Act 2001 (2001 No 88)
 
-Employment Relations Act 2000 (2000 No 24): sections 240, 241
+Employment Relations Act 2000 (2000 No 24): sections 240, 241
 
 Education Amendment Act 2000
 
@@ -131,15 +131,15 @@ Education (Specified Institutions) Order 2000
 
 Education Amendment Act 1999
 
-Department of Child, Youth and Family Services Act 1999 (1999 No 82): section 13
+Department of Child, Youth and Family Services Act 1999 (1999 No 82): section 13
 
 Education (Te Aho Matua) Amendment Act 1999
 
-Stamp Duty Abolition Act 1999 (1999 No 61): section 7
+Stamp Duty Abolition Act 1999 (1999 No 61): section 7
 
 Education Amendment Act (No 2) 1998
 
-Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): section 11
+Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): section 11
 
 Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90)
 
@@ -147,17 +147,17 @@ Education Amendment Act 1998
 
 Education Amendment Act 1996
 
-Survey Amendment Act 1996 (1996 No 55): section 5
+Survey Amendment Act 1996 (1996 No 55): section 5
 
 Income Tax Act 1994 (1994 No 164): section YB 1
 
 Education Amendment Act 1994 (1994 No 148)
 
-Education Amendment Act (No 2) 1993 (1993 No 77)
+Education Amendment Act (No 2) 1993 (1993 No 77)
 
 Education Amendment Act 1993
 
-Foreign Affairs Amendment Act 1993 (1993 No 48): section 9(2)
+Foreign Affairs Amendment Act 1993 (1993 No 48): section 9(2)
 
 Public Finance Amendment Act 1992 (1992 No 142): section 42
 
@@ -169,7 +169,7 @@ Education Amendment Act (No 4) 1991
 
 Education Amendment Act (No 2) 1991
 
-Judicature Amendment Act 1991 (1991 No 60): section 3(4)
+Judicature Amendment Act 1991 (1991 No 60): section 3(4)
 
 Education Amendment Act 1991
 
@@ -177,6 +177,6 @@ Education Amendment Act 1990
 
 Education Amendment Act 1989
 
-Education Act 1989 (1989 No 80): section 9(8)
+Education Act 1989 (1989 No 80): section 9(8)
 
-Public Finance Act 1989 (1989 No 44): section 65R(3)
+Public Finance Act 1989 (1989 No 44): section 65R(3)

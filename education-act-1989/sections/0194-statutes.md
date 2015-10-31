@@ -28,7 +28,7 @@
 
 ## History
 
-- Section 194: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 194: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 - Section 194(1)﻿(c): repealed, on 13 February 2015, by section 13(1) of the Education Amendment Act 2015 (2015 No 1).
 - Section 194(1)﻿(d): repealed, on 13 February 2015, by section 13(1) of the Education Amendment Act 2015 (2015 No 1).
 - Section 194(1)﻿(ia): inserted, on 13 February 2015, by section 13(2) of the Education Amendment Act 2015 (2015 No 1).

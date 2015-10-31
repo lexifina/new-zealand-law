@@ -4,4 +4,4 @@ The purpose of this Part is to provide for a range of interventions that may be 
 
 ## History
 
-- Section 78H: inserted, on 25 October 2001, by section 20 of the Education Standards Act 2001 (2001 No 88).
+- Section 78H: inserted, on 25 October 2001, by section 20 of the Education Standards Act 2001 (2001 No 88).

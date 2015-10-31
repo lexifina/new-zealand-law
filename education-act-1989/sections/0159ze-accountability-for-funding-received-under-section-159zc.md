@@ -37,4 +37,4 @@
 ## History
 
 - Section 159ZE: replaced, on 1 January 2008, by section 21 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 159ZE(3): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 159ZE(3): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).

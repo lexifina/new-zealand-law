@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 78E: inserted, on 25 October 2001, by section 19 of the Education Standards Act 2001 (2001 No 88).
-- Section 78E(5): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 78E: inserted, on 25 October 2001, by section 19 of the Education Standards Act 2001 (2001 No 88).
+- Section 78E(5): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).

@@ -16,6 +16,6 @@ the **shareholding Ministers** means—
 
 ## History
 
-- Section 329: inserted, on 25 June 1993, by section 27 of the Education Amendment Act 1993 (1993 No 51).
+- Section 329: inserted, on 25 June 1993, by section 27 of the Education Amendment Act 1993 (1993 No 51).
 - Section 329 *company*: replaced, on 25 January 2005, by section 5 of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
 - Section 329 the *Minister*: repealed, on 25 January 2005, by section 5 of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).

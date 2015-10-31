@@ -22,11 +22,11 @@
 
 ## History
 
-- Section 296: inserted, on 23 July 1990, by section 46 of the Education Amendment Act 1990 (1990 No 60).
+- Section 296: inserted, on 23 July 1990, by section 46 of the Education Amendment Act 1990 (1990 No 60).
 - Section 296(1): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 296(2)﻿(a): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 296(2)﻿(a): amended, on 1 April 2005 (effective for 2005–06 income year and later income years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 296(2)﻿(b): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 296(2)﻿(b): amended, on 1 April 2005 (effective for 2005–06 income year and later income years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 296(2)﻿(b): amended, on 1 April 2005 (effective for 2005–06 income year and later income years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 296(2)﻿(c): replaced, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 296(2)﻿(c): amended, on 1 April 2005 (effective for 2005–06 income year and later income years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 296(2)﻿(c): amended, on 1 April 2005 (effective for 2005–06 income year and later income years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

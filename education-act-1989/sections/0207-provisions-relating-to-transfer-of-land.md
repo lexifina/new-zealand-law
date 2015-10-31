@@ -36,6 +36,6 @@
 
 ## History
 
-- Section 207: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 207: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 - Section 207(5)﻿(f): inserted, on 20 May 2010, by section 47 of the Education Amendment Act 2010 (2010 No 25).
 - Section 207(5)﻿(g): inserted, on 20 May 2010, by section 47 of the Education Amendment Act 2010 (2010 No 25).

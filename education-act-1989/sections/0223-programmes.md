@@ -10,7 +10,7 @@
 
 ## History
 
-- Section 223: inserted, on 1 January 1991, by section 38 of the Education Amendment Act 1990 (1990 No 60).
+- Section 223: inserted, on 1 January 1991, by section 38 of the Education Amendment Act 1990 (1990 No 60).
 - Section 223 heading: replaced, on 30 August 2011, by section 23(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 223(1): amended, on 30 August 2011, by section 23(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 223(2): amended, on 30 August 2011, by section 23(3) of the Education Amendment Act 2011 (2011 No 66).

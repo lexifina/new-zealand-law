@@ -28,7 +28,7 @@
 
 ## History
 
-- Section 139A: inserted, on 23 July 1990, by section 28(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 139A: inserted, on 23 July 1990, by section 28(1) of the Education Amendment Act 1990 (1990 No 60).
 - Section 139A heading: amended, on 1 December 2008, by section 26(1) of the Education Amendment Act 2006 (2006 No 19).
 - Section 139A(1): amended, on 1 December 2008, by section 26(3) of the Education Amendment Act 2006 (2006 No 19).
 - Section 139A(1): amended, on 21 June 2007, by section 6(2) of the Crimes (Substituted Section 59) Amendment Act 2007 (2007 No 18).

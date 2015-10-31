@@ -2,11 +2,11 @@
 
 *Made under s 142(2)*
 
-### Civil Defence Act 1983 (1983 No 46)
+### Civil Defence Act 1983 (1983 No 46)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Education Lands Act 1949 (1949 No 24)
+### Education Lands Act 1949 (1949 No 24)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -18,11 +18,11 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Ombudsmen Act 1975 (1975 No 9)
+### Ombudsmen Act 1975 (1975 No 9)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### State Sector Act 1988 (1988 No 20)
+### State Sector Act 1988 (1988 No 20)
 
 *Amendment(s) incorporated in the Act(s)*.
 

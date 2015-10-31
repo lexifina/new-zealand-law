@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 65C: inserted, on 23 July 1990, by section 17(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 65C: inserted, on 23 July 1990, by section 17(1) of the Education Amendment Act 1990 (1990 No 60).
 - Section 65C(1): replaced, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).

@@ -34,9 +34,9 @@
 
 ## History
 
-- Section 164: inserted, on 23 July 1990, by section 36 of the Education Amendment Act 1990 (1990 No 60).
-- Section 164(2): amended, on 25 October 2001, by section 43 of the Education Standards Act 2001 (2001 No 88).
-- Section 164(3)﻿(ab): inserted, on 1 January 2003, by section 11 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 164(4): replaced, on 23 May 1998, by section 3(1) of the Education Amendment Act 1998 (1998 No 21).
-- Section 164(5): amended, on 23 May 1998, by section 3(2) of the Education Amendment Act 1998 (1998 No 21).
-- Section 164(6): amended, on 23 May 1998, by section 3(3) of the Education Amendment Act 1998 (1998 No 21).
+- Section 164: inserted, on 23 July 1990, by section 36 of the Education Amendment Act 1990 (1990 No 60).
+- Section 164(2): amended, on 25 October 2001, by section 43 of the Education Standards Act 2001 (2001 No 88).
+- Section 164(3)﻿(ab): inserted, on 1 January 2003, by section 11 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 164(4): replaced, on 23 May 1998, by section 3(1) of the Education Amendment Act 1998 (1998 No 21).
+- Section 164(5): amended, on 23 May 1998, by section 3(2) of the Education Amendment Act 1998 (1998 No 21).
+- Section 164(6): amended, on 23 May 1998, by section 3(3) of the Education Amendment Act 1998 (1998 No 21).

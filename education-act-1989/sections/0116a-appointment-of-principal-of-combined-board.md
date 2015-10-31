@@ -4,4 +4,4 @@ The powers conferred on a combined board by section 65 include the power to appo
 
 ## History
 
-- Section 116A: inserted, on 8 July 2000, by section 22 of the Education Amendment Act 2000 (2000 No 21).
+- Section 116A: inserted, on 8 July 2000, by section 22 of the Education Amendment Act 2000 (2000 No 21).

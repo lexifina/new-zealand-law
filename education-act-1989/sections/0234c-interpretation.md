@@ -22,4 +22,4 @@
 
 - Section 234C: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
 - Section 234C(1) *refund period*: replaced, on 13 February 2015, by section 19 of the Education Amendment Act 2015 (2015 No 1).
-- Section 234C(1) *trustee*: amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 234C(1) *trustee*: amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).

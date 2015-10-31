@@ -17,4 +17,4 @@
 - Section 11Q: replaced, on 19 December 1998, by section 5 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 11Q(1): amended, on 20 May 2010, by section 10 of the Education Amendment Act 2010 (2010 No 25).
 - Section 11Q(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 11Q(2): amended, on 8 July 2000, by section 26(3) of the Education Amendment Act 2000 (2000 No 21).
+- Section 11Q(2): amended, on 8 July 2000, by section 26(3) of the Education Amendment Act 2000 (2000 No 21).

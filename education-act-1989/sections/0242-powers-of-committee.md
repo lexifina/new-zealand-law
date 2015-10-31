@@ -8,4 +8,4 @@ The Committee has—
 
 ## History
 
-- Section 242: inserted, on 23 July 1990, by section 41 of the Education Amendment Act 1990 (1990 No 60).
+- Section 242: inserted, on 23 July 1990, by section 41 of the Education Amendment Act 1990 (1990 No 60).

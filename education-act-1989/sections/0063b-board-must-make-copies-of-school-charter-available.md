@@ -4,4 +4,4 @@ Once a school charter or updated school charter takes effect, the board must mak
 
 ## History
 
-- Section 63B: inserted, on 25 October 2001, by section 14 of the Education Standards Act 2001 (2001 No 88).
+- Section 63B: inserted, on 25 October 2001, by section 14 of the Education Standards Act 2001 (2001 No 88).

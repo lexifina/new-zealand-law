@@ -22,8 +22,8 @@
 
 ## History
 
-- Section 65B: inserted, on 23 July 1990, by section 17(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 65B: inserted, on 23 July 1990, by section 17(1) of the Education Amendment Act 1990 (1990 No 60).
 - Section 65B(1): amended, on 20 May 2010, by section 18 of the Education Amendment Act 2010 (2010 No 25).
-- Section 65B(3)﻿(a)﻿(i): amended, on 25 June 1993, by section 8(1) of the Education Amendment Act 1993 (1993 No 51).
-- Section 65B(3)﻿(a)﻿(ii): amended, on 25 June 1993, by section 8(1) of the Education Amendment Act 1993 (1993 No 51).
-- Section 65B(3)﻿(b): amended, on 25 June 1993, by section 8(1) of the Education Amendment Act 1993 (1993 No 51).
+- Section 65B(3)﻿(a)﻿(i): amended, on 25 June 1993, by section 8(1) of the Education Amendment Act 1993 (1993 No 51).
+- Section 65B(3)﻿(a)﻿(ii): amended, on 25 June 1993, by section 8(1) of the Education Amendment Act 1993 (1993 No 51).
+- Section 65B(3)﻿(b): amended, on 25 June 1993, by section 8(1) of the Education Amendment Act 1993 (1993 No 51).

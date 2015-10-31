@@ -22,5 +22,5 @@ It is the duty of the council of an institution, in the performance of its funct
 
 ## History
 
-- Section 181: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
-- Section 181(e): replaced, on 25 October 2001, by section 46 of the Education Standards Act 2001 (2001 No 88).
+- Section 181: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 181(e): replaced, on 25 October 2001, by section 46 of the Education Standards Act 2001 (2001 No 88).

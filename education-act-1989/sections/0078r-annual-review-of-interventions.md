@@ -4,4 +4,4 @@ Within 1 year of the date of a notice under any of sections 78J(1), 78K(1), 78L(
 
 ## History
 
-- Section 78R: inserted, on 25 October 2001, by section 20 of the Education Standards Act 2001 (2001 No 88).
+- Section 78R: inserted, on 25 October 2001, by section 20 of the Education Standards Act 2001 (2001 No 88).

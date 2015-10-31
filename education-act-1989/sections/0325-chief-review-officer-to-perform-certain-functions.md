@@ -16,4 +16,4 @@ The Chief Review Officer shall—
 
 ## History
 
-- Section 325: inserted, on 25 June 1993, by section 25 of the Education Amendment Act 1993 (1993 No 51).
+- Section 325: inserted, on 25 June 1993, by section 25 of the Education Amendment Act 1993 (1993 No 51).

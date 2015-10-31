@@ -10,4 +10,4 @@ No later than 5 years from the date on which sections 195A to 195F come into for
 
 ## History
 
-- Section 195G: inserted, on 25 October 2001, by section 47 of the Education Standards Act 2001 (2001 No 88).
+- Section 195G: inserted, on 25 October 2001, by section 47 of the Education Standards Act 2001 (2001 No 88).

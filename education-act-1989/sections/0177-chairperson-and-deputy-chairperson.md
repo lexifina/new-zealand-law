@@ -40,7 +40,7 @@
 
 ## History
 
-- Section 177: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 177: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 - Section 177(2A): inserted, on 13 February 2015, by section 11(1) of the Education Amendment Act 2015 (2015 No 1).
 - Section 177(3): replaced, on 13 February 2015, by section 11(1) of the Education Amendment Act 2015 (2015 No 1).
 - Section 177(4): replaced, on 13 February 2015, by section 11(1) of the Education Amendment Act 2015 (2015 No 1).

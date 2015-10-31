@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 11C: replaced, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).
+- Section 11C: replaced, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).

@@ -34,7 +34,7 @@
 
 - Section 105 heading: amended, on 17 May 2006, by section 15(1) of the Education Amendment Act 2006 (2006 No 19).
 - Section 105(1): amended, on 17 May 2006, by section 15(2) of the Education Amendment Act 2006 (2006 No 19).
-- Section 105(2): amended, on 25 October 2001, by section 82(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 105(2): amended, on 25 October 2001, by section 82(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 105(3): amended, on 15 December 1994, by section 3(3) of the Education Amendment Act 1994 (1994 No 148).
 - Section 105(4): replaced, on 17 May 2006, by section 15(3) of the Education Amendment Act 2006 (2006 No 19).
 - Section 105(4A): repealed, on 17 May 2006, by section 15(3) of the Education Amendment Act 2006 (2006 No 19).

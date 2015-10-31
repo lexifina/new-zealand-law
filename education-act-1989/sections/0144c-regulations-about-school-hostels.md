@@ -40,7 +40,7 @@
 
 ## History
 
-- Section 144C: inserted, on 25 October 2001, by section 39 of the Education Standards Act 2001 (2001 No 88).
+- Section 144C: inserted, on 25 October 2001, by section 39 of the Education Standards Act 2001 (2001 No 88).
 - Section 144C(1)﻿(a): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 144C(1)﻿(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 144C(1)﻿(c): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

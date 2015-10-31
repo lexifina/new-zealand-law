@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 143(3): repealed, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
-- Section 143(5): inserted, on 23 July 1990, by section 29 of the Education Amendment Act 1990 (1990 No 60).
+- Section 143(3): repealed, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
+- Section 143(5): inserted, on 23 July 1990, by section 29 of the Education Amendment Act 1990 (1990 No 60).

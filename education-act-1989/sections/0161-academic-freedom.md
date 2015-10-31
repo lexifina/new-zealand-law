@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 161: inserted, on 23 July 1990, by section 36 of the Education Amendment Act 1990 (1990 No 60).
+- Section 161: inserted, on 23 July 1990, by section 36 of the Education Amendment Act 1990 (1990 No 60).

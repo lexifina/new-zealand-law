@@ -16,7 +16,7 @@
 
 ## History
 
-- Section 159J: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159J: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159J(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 159J(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 159J(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

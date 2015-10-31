@@ -11,4 +11,4 @@ and the board may appoint and employ teachers at the school accordingly.
 ## History
 
 - Section 91I: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
-- Section 91I: amended, on 8 July 2000, by section 10 of the Education Amendment Act 2000 (2000 No 21).
+- Section 91I: amended, on 8 July 2000, by section 10 of the Education Amendment Act 2000 (2000 No 21).

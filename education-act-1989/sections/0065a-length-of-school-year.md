@@ -10,6 +10,6 @@
 
 ## History
 
-- Section 65A: inserted, on 23 July 1990, by section 17(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 65A: inserted, on 23 July 1990, by section 17(1) of the Education Amendment Act 1990 (1990 No 60).
 - Section 65A(2): amended, on 20 May 2010, by section 17 of the Education Amendment Act 2010 (2010 No 25).
 - Section 65A(2A): inserted, on 6 April 2004, by section 6 of the State Sector Amendment Act 2004 (2004 No 15).

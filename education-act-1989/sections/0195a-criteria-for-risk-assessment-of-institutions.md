@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 195A: inserted, on 25 October 2001, by section 47 of the Education Standards Act 2001 (2001 No 88).
+- Section 195A: inserted, on 25 October 2001, by section 47 of the Education Standards Act 2001 (2001 No 88).
 - Section 195A(1): replaced, on 18 December 2009, by section 14 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 195A(1A): inserted, on 18 December 2009, by section 14 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 195A(1B): inserted, on 18 December 2009, by section 14 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).

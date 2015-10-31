@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 11MA: inserted, on 25 October 2001, by section 7 of the Education Standards Act 2001 (2001 No 88).
+- Section 11MA: inserted, on 25 October 2001, by section 7 of the Education Standards Act 2001 (2001 No 88).

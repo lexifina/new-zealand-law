@@ -20,7 +20,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Education Amendment Act 1972 (1972 No 34) (Reprinted 1975, Vol 3, p 1886)
+### Education Amendment Act 1972 (1972 No 34) (Reprinted 1975, Vol 3, p 1886)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -30,23 +30,23 @@
 
 *Amendment(s) incorporated in the Act(s)*
 
-### Education Amendment Act 1975 (1975 No 26)
+### Education Amendment Act 1975 (1975 No 26)
 
 *(Reprinted 1975, Vol 3, p 1895)*
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Education Amendment Act 1976 (1976 No 42)
+### Education Amendment Act 1976 (1976 No 42)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Education Amendment Act (No 2) 1976 (1976 No 70)
+### Education Amendment Act (No 2) 1976 (1976 No 70)
 
-### Education Amendment Act 1977 (1977 No 91)
+### Education Amendment Act 1977 (1977 No 91)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Education Amendment Act 1978 (1978 No 79)
+### Education Amendment Act 1978 (1978 No 79)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -58,7 +58,7 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Education Amendment Act 1983 (1983 No 57)
+### Education Amendment Act 1983 (1983 No 57)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -66,14 +66,14 @@
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### Local Government Amendment Act 1979 (1979 No 59)
+### Local Government Amendment Act 1979 (1979 No 59)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-### School Trustees Act 1989 (1989 No 3)
+### School Trustees Act 1989 (1989 No 3)
 
 *Amendment(s) incorporated in the Act(s)*.
 
 ## History
 
-- Schedule 11 heading: amended, on 23 July 1990, by section 34 of the Education Amendment Act 1990 (1990 No 60).
+- Schedule 11 heading: amended, on 23 July 1990, by section 34 of the Education Amendment Act 1990 (1990 No 60).

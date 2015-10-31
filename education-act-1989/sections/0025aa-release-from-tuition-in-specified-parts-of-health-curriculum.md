@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 25AA: inserted, on 25 October 2001, by section 11(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 25AA: inserted, on 25 October 2001, by section 11(1) of the Education Standards Act 2001 (2001 No 88).

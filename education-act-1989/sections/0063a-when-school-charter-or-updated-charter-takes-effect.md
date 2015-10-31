@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 63A: inserted, on 25 October 2001, by section 14 of the Education Standards Act 2001 (2001 No 88).
+- Section 63A: inserted, on 25 October 2001, by section 14 of the Education Standards Act 2001 (2001 No 88).

@@ -20,8 +20,8 @@
 
 ## History
 
-- Section 180: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
-- Section 180(1)﻿(a): amended, on 25 October 2001, by section 45 of the Education Standards Act 2001 (2001 No 88).
+- Section 180: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 180(1)﻿(a): amended, on 25 October 2001, by section 45 of the Education Standards Act 2001 (2001 No 88).
 - Section 180(1)﻿(b): replaced, on 1 January 2008, by section 22(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 180(1)﻿(c): replaced, on 1 January 2008, by section 22(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 180(1)﻿(d): replaced, on 1 January 2008, by section 22(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

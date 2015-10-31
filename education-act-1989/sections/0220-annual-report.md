@@ -36,10 +36,10 @@
 
 ## History
 
-- Section 220: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 220: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 - Section 220(2): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 220(2AA): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 220(2A): inserted, on 25 June 1993, by section 26(2) of the Education Amendment Act 1993 (1993 No 51).
+- Section 220(2A): inserted, on 25 June 1993, by section 26(2) of the Education Amendment Act 1993 (1993 No 51).
 - Section 220(2A)﻿(e)﻿(ii): amended, on 20 May 2010, by section 48 of the Education Amendment Act 2010 (2010 No 25).
 - Section 220(2A)﻿(f): replaced, on 1 January 2008, by section 30 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 220(2B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

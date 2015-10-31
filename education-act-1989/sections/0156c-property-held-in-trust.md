@@ -46,7 +46,7 @@
 
 ## History
 
-- Section 156C: inserted, on 25 June 1993, by section 12 of the Education Amendment Act 1993 (1993 No 51).
+- Section 156C: inserted, on 25 June 1993, by section 12 of the Education Amendment Act 1993 (1993 No 51).
 - Section 156C(2): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 156C(3): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 156C(4): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

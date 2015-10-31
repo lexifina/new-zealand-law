@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 178: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 178: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 - Section 178(3): amended, on 13 February 2015, by section 12 of the Education Amendment Act 2015 (2015 No 1).

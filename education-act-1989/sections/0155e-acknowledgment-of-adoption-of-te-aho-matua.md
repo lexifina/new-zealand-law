@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 155E: inserted, on 17 July 1999, by section 3 of the Education (Te Aho Matua) Amendment Act 1999 (1999 No 79).
+- Section 155E: inserted, on 17 July 1999, by section 3 of the Education (Te Aho Matua) Amendment Act 1999 (1999 No 79).

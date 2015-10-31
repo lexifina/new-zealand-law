@@ -8,7 +8,7 @@
 
 ## History
 
-- Section 62: replaced, on 25 October 2001, by section 14 of the Education Standards Act 2001 (2001 No 88).
+- Section 62: replaced, on 25 October 2001, by section 14 of the Education Standards Act 2001 (2001 No 88).
 - Section 62(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 62(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 62(3): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

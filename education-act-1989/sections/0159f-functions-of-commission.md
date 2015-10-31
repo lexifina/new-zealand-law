@@ -42,7 +42,7 @@
 
 ## History
 
-- Section 159F: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159F: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159F(1)﻿(a): replaced, on 1 January 2008, by section 14(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)﻿(b): replaced, on 21 December 2010, by section 30(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 159F(1)﻿(ba): inserted, on 1 January 2008, by section 14(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

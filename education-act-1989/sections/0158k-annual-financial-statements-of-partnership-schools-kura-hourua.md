@@ -9,4 +9,4 @@
 ## History
 
 - Section 158K: inserted, on 13 June 2013, by section 31 of the Education Amendment Act 2013 (2013 No 34).
-- Section 158K(3): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 158K(3): amended, on 1 July 2015, by section 17 of the Financial Reporting Amendment Act 2014 (2014 No 64).

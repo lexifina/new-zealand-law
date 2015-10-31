@@ -4,4 +4,4 @@ Every review officer who enters any place under the authority of section 327 sha
 
 ## History
 
-- Section 328: inserted, on 25 June 1993, by section 25 of the Education Amendment Act 1993 (1993 No 51).
+- Section 328: inserted, on 25 June 1993, by section 25 of the Education Amendment Act 1993 (1993 No 51).

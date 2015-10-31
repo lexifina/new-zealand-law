@@ -20,7 +20,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 302: inserted, on 23 July 1990, by section 48 of the Education Amendment Act 1990 (1990 No 60).
+- Section 302: inserted, on 23 July 1990, by section 48 of the Education Amendment Act 1990 (1990 No 60).
 - Section 302 *Minister*: inserted, on 1 January 1992, by section 2(6) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 302 *Ministry*: inserted, on 1 January 1992, by section 2(6) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 302 *Secretary*: inserted, on 1 January 1992, by section 2(6) of the Education Amendment Act (No 4) 1991 (1991 No 136).

@@ -64,14 +64,14 @@
 
 ## History
 
-- Section 87(1): amended, on 25 October 2001, by section 23(1)﻿(a) of the Education Standards Act 2001 (2001 No 88).
-- Section 87(2): inserted, on 8 July 2000, by section 6 of the Education Amendment Act 2000 (2000 No 21).
-- Section 87(2)﻿(b): amended, on 25 October 2001, by section 23(1)﻿(b) of the Education Standards Act 2001 (2001 No 88).
+- Section 87(1): amended, on 25 October 2001, by section 23(1)﻿(a) of the Education Standards Act 2001 (2001 No 88).
+- Section 87(2): inserted, on 8 July 2000, by section 6 of the Education Amendment Act 2000 (2000 No 21).
+- Section 87(2)﻿(b): amended, on 25 October 2001, by section 23(1)﻿(b) of the Education Standards Act 2001 (2001 No 88).
 - Section 87(2)﻿(c): replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 87(2)﻿(ca): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 87(2)﻿(d): inserted, on 25 October 2001, by section 23(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 87(2)﻿(e): inserted, on 25 October 2001, by section 23(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 87(3): inserted, on 25 October 2001, by section 23(3) of the Education Standards Act 2001 (2001 No 88).
+- Section 87(2)﻿(d): inserted, on 25 October 2001, by section 23(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 87(2)﻿(e): inserted, on 25 October 2001, by section 23(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 87(3): inserted, on 25 October 2001, by section 23(3) of the Education Standards Act 2001 (2001 No 88).
 - Section 87(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 87(3AA): inserted, on 13 February 2015, by section 4 of the Education Amendment Act 2015 (2015 No 1).
 - Section 87(3A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

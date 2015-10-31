@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 97(2): amended, on 8 July 2000, by section 13 of the Education Amendment Act 2000 (2000 No 21).
+- Section 97(2): amended, on 8 July 2000, by section 13 of the Education Amendment Act 2000 (2000 No 21).

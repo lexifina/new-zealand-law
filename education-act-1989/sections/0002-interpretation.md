@@ -153,15 +153,15 @@
 - Section 2(1) *correspondence school*: replaced, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) *crime involving dishonesty*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *criteria for registration*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 2(1) *doctor*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *doctor*: replaced, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *domestic student*: replaced, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 2(1) *domestic student* paragraph (c): amended, on 30 August 2011, by section 4(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(1) *enrolment scheme*: replaced, on 19 December 1998, by section 2 of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 2(1) *enrolment scheme*: amended, on 8 July 2000, by section 26(1) of the Education Amendment Act 2000 (2000 No 21).
+- Section 2(1) *enrolment scheme*: amended, on 8 July 2000, by section 26(1) of the Education Amendment Act 2000 (2000 No 21).
 - Section 2(1) *exempt student*: repealed, on 30 August 2011, by section 4(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(1) *foreign student*: repealed, on 30 August 2011, by section 4(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 2(1) *government training establishment*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 2(1) *hostel*: inserted, on 25 October 2001, by section 3 of the Education Standards Act 2001 (2001 No 88).
+- Section 2(1) *hostel*: inserted, on 25 October 2001, by section 3 of the Education Standards Act 2001 (2001 No 88).
 - Section 2(1) *industry training organisation*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *industry training organisation*: amended, on 23 April 2014, by section 23 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
 - Section 2(1) *institution*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
@@ -171,7 +171,7 @@
 - Section 2(1) *managers of a private school*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *Minister*: replaced, on 1 January 1992, by section 2(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 2(1) *Ministry*: replaced, on 1 January 1992, by section 2(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 2(1) *overcrowding*: inserted, on 20 June 1991, by section 6(1) of the Education Amendment Act 1991 (1991 No 43).
+- Section 2(1) *overcrowding*: inserted, on 20 June 1991, by section 6(1) of the Education Amendment Act 1991 (1991 No 43).
 - Section 2(1) *participating student*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(1) *partnership school contract*: inserted, on 13 June 2013, by section 4(1) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) *partnership school kura hourua*: inserted, on 13 June 2013, by section 4(1) of the Education Amendment Act 2013 (2013 No 34).
@@ -192,7 +192,7 @@
 - Section 2(1) *tertiary component*: amended, on 23 April 2014, by section 23 of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
 - Section 2(2): replaced, on 20 May 2010, by section 4(2) of the Education Amendment Act 2010 (2010 No 25).
 - Section 2(3): repealed, on 30 August 2011, by section 4(4) of the Education Amendment Act 2011 (2011 No 66).
-- Section 2(4): inserted, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 2(4): inserted, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 2(4): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 2(5): inserted, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 2(6): inserted, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 2(5): inserted, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 2(6): inserted, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

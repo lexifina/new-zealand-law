@@ -171,7 +171,7 @@
 
 ### Part 4: Specialist Education Services Board
 
-> Part 4: repealed, on 28 February 2002, by section 86(2) of the Education Standards Act 2001 (2001 No 88).
+> Part 4: repealed, on 28 February 2002, by section 86(2) of the Education Standards Act 2001 (2001 No 88).
 
 - [Section 36: Interpretation](sections/0036-interpretation.md) *(repealed)*
 - [Section 37: Board continued for purposes of this Part](sections/0037-board-continued-for-purposes-of-this-part.md) *(repealed)*
@@ -193,7 +193,7 @@
 
 ### Part 6: Parent Advocacy Council
 
-> Part 6: repealed, on 1 October 1991, by section 2(3)﻿(a) of the Education Amendment Act (No 2) 1991 (1991 No 90).
+> Part 6: repealed, on 1 October 1991, by section 2(3)﻿(a) of the Education Amendment Act (No 2) 1991 (1991 No 90).
 
 - [Section 48: Interpretation](sections/0048-interpretation.md) *(repealed)*
 - [Section 49: Parent Advocacy Council](sections/0049-parent-advocacy-council.md) *(repealed)*
@@ -265,7 +265,7 @@
 
 ### Part 7A: Interventions in schools
 
-> Part 7A: inserted, on 25 October 2001, by section 20 of the Education Standards Act 2001 (2001 No 88).
+> Part 7A: inserted, on 25 October 2001, by section 20 of the Education Standards Act 2001 (2001 No 88).
 
 - [Section 78H: Purpose of Part](sections/0078h-purpose-of-part.md)
 - [Section 78I: Application of interventions](sections/0078i-application-of-interventions.md)
@@ -392,7 +392,7 @@
 
 > Heading: repealed, on 1 July 2015, by section 6 of the Education Amendment Act 2015 (2015 No 1).
 
-> Heading: repealed, on 1 February 2002, by section 33 of the Education Standards Act 2001 (2001 No 88).
+> Heading: repealed, on 1 February 2002, by section 33 of the Education Standards Act 2001 (2001 No 88).
 
 - [Section 120: Interpretation](sections/0120-interpretation.md) *(repealed)*
 
@@ -639,9 +639,9 @@
 
 ### Part 13: General provisions relating to tertiary education
 
-> Part 13: inserted, on 23 July 1990, by section 35 of the Education Amendment Act 1990 (1990 No 60).
+> Part 13: inserted, on 23 July 1990, by section 35 of the Education Amendment Act 1990 (1990 No 60).
 
-> Part 13 heading: replaced, on 1 January 2003, by section 5 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Part 13 heading: replaced, on 1 January 2003, by section 5 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 - [Section 159AAA: Object of provisions relating to tertiary education](sections/0159aaa-object-of-provisions-relating-to-tertiary-education.md)
 - [Section 159: Interpretation](sections/0159-interpretation.md)
@@ -654,13 +654,13 @@
 
 ### Part 13A: Tertiary Education Commission
 
-> Part 13A: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Part 13A: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
-> Heading: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Heading: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
-> Heading: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Heading: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
-> Heading: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Heading: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 > Heading: replaced, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
@@ -788,7 +788,7 @@
 
 ### Part 14: Establishment and disestablishment of tertiary institutions
 
-> Part 14: inserted, on 23 July 1990, by section 36 of the Education Amendment Act 1990 (1990 No 60).
+> Part 14: inserted, on 23 July 1990, by section 36 of the Education Amendment Act 1990 (1990 No 60).
 
 - [Section 160: Object](sections/0160-object.md)
 - [Section 161: Academic freedom](sections/0161-academic-freedom.md)
@@ -798,29 +798,29 @@
 
 ### Part 15: Administration of tertiary institutions
 
-> Part 15: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Part 15: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
-> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
-> Heading: inserted, on 23 July 1990, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: inserted, on 23 July 1990, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
-> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
-> Heading: repealed, on 1 January 2004, by section 15 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Heading: repealed, on 1 January 2004, by section 15 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 > Heading: repealed, on 1 January 2008, by section 23 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
-> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
-> Heading: inserted, on 25 October 2001, by section 47 of the Education Standards Act 2001 (2001 No 88).
+> Heading: inserted, on 25 October 2001, by section 47 of the Education Standards Act 2001 (2001 No 88).
 
-> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
-> Heading: repealed, on 1 January 2004, by section 17(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Heading: repealed, on 1 January 2004, by section 17(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
-> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
-> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+> Heading: inserted, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
 
 
 *Councils*
@@ -989,7 +989,7 @@
 
 ### Part 16: Programmes and students
 
-> Part 16: inserted, on 1 January 1991, by section 38 of the Education Amendment Act 1990 (1990 No 60).
+> Part 16: inserted, on 1 January 1991, by section 38 of the Education Amendment Act 1990 (1990 No 60).
 
 > Part 16 heading: amended, on 30 August 2011, by section 22 of the Education Amendment Act 2011 (2011 No 66).
 
@@ -1017,7 +1017,7 @@
 
 ### Part 17: Education Review Office
 
-> Part 17: repealed, on 25 June 1993, by section 26(4)﻿(b) of the Education Amendment Act 1993 (1993 No 51).
+> Part 17: repealed, on 25 June 1993, by section 26(4)﻿(b) of the Education Amendment Act 1993 (1993 No 51).
 
 - [Section 230: Review of institutions](sections/0230-review-of-institutions.md) *(repealed)*
 - [Section 231: Powers of Chief Review Officer](sections/0231-powers-of-chief-review-officer.md) *(repealed)*
@@ -1120,9 +1120,9 @@
 
 ### Part 18A: International students
 
-> Part 18A: inserted, on 25 October 2001, by section 48 of the Education Standards Act 2001 (2001 No 88).
+> Part 18A: inserted, on 25 October 2001, by section 48 of the Education Standards Act 2001 (2001 No 88).
 
-> Part 18A heading: amended, on 12 December 2002, by section 27 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Part 18A heading: amended, on 12 December 2002, by section 27 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 - [Section 238D: Interpretation](sections/0238d-interpretation.md)
 - [Section 238E: Signatories to code may enrol persons as international students](sections/0238e-signatories-to-code-may-enrol-persons-as-international-students.md)
@@ -1313,7 +1313,7 @@
 
 ### Part 22: Careers New Zealand
 
-> Part 22: inserted, on 23 July 1990, by section 44 of the Education Amendment Act 1990 (1990 No 60).
+> Part 22: inserted, on 23 July 1990, by section 44 of the Education Amendment Act 1990 (1990 No 60).
 
 > Part 22 heading: replaced, on 30 August 2011, by section 40 of the Education Amendment Act 2011 (2011 No 66).
 
@@ -1345,7 +1345,7 @@
 
 ### Part 23: Tertiary Research Board
 
-> Part 23: repealed, on 1 January 2003, by section 45(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> Part 23: repealed, on 1 January 2003, by section 45(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 - [Section 287: Definitions](sections/0287-definitions.md) *(repealed)*
 - [Section 288: Establishment of Board](sections/0288-establishment-of-board.md) *(repealed)*
@@ -1381,7 +1381,7 @@
 
 ### Part 25: Student allowances and administration of student loans
 
-> Part 25: inserted, on 23 July 1990, by section 48 of the Education Amendment Act 1990 (1990 No 60).
+> Part 25: inserted, on 23 July 1990, by section 48 of the Education Amendment Act 1990 (1990 No 60).
 
 > Part 25 heading: amended, on 1 November 1999, by section 4 of the Education Amendment Act 1999 (1999 No 107).
 
@@ -1504,11 +1504,11 @@
 
 ### Part 28: Review of educational services
 
-> Part 28: inserted, on 25 June 1993, by section 25 of the Education Amendment Act 1993 (1993 No 51).
+> Part 28: inserted, on 25 June 1993, by section 25 of the Education Amendment Act 1993 (1993 No 51).
 
 > Heading: inserted, on 19 December 1998, by section 58 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
-> Heading: inserted, on 25 October 2001, by section 63 of the Education Standards Act 2001 (2001 No 88).
+> Heading: inserted, on 25 October 2001, by section 63 of the Education Standards Act 2001 (2001 No 88).
 
 - [Section 323: Interpretation](sections/0323-interpretation.md)
 - [Section 324: Educational services to which this Part applies](sections/0324-educational-services-to-which-this-part-applies.md)
@@ -1533,7 +1533,7 @@
 
 ### Part 29: Learning Media Limited
 
-> Part 29: inserted, on 25 June 1993, by section 27 of the Education Amendment Act 1993 (1993 No 51).
+> Part 29: inserted, on 25 June 1993, by section 27 of the Education Amendment Act 1993 (1993 No 51).
 
 - [Section 329: Interpretation](sections/0329-interpretation.md)
 - [Section 330: Incorporation of company](sections/0330-incorporation-of-company.md) *(repealed)*

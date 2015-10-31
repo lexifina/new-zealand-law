@@ -34,7 +34,7 @@
 
 - Section 227: replaced, on 1 January 1992, by section 24 of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 227(1): amended, on 30 August 2011, by section 28(1) of the Education Amendment Act 2011 (2011 No 66).
-- Section 227(1A): inserted, on 1 January 2003, by section 20 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 227(1A): inserted, on 1 January 2003, by section 20 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 227(1A): amended, on 1 January 2008, by section 31(a) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 227(1A): amended, on 1 January 2008, by section 31(b) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 227(1B): inserted, on 30 August 2011, by section 28(2) of the Education Amendment Act 2011 (2011 No 66).

@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 340: inserted, on 25 June 1993, by section 27 of the Education Amendment Act 1993 (1993 No 51).
+- Section 340: inserted, on 25 June 1993, by section 27 of the Education Amendment Act 1993 (1993 No 51).

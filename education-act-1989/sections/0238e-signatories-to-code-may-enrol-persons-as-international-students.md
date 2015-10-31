@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 238E: inserted, on 25 October 2001, by section 48 of the Education Standards Act 2001 (2001 No 88).
-- Section 238E(4): inserted, on 12 December 2002, by section 29 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 238E: inserted, on 25 October 2001, by section 48 of the Education Standards Act 2001 (2001 No 88).
+- Section 238E(4): inserted, on 12 December 2002, by section 29 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

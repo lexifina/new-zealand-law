@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 195E: inserted, on 25 October 2001, by section 47 of the Education Standards Act 2001 (2001 No 88).
+- Section 195E: inserted, on 25 October 2001, by section 47 of the Education Standards Act 2001 (2001 No 88).
 - Section 195E(1): amended, on 1 January 2008, by section 27 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
