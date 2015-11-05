@@ -400,7 +400,9 @@ In this Act, unless the context otherwise requires,—
 
 **transit instructions** means immigration instructions that relate to the grant of transit visas
 
-**transit period** means the period prescribed for the purposes of section 88(1)
+**transit passenger** means a person who arrives in New Zealand from another country while in transit to another overseas destination, not intending to enter or remain in New Zealand
+
+**transit period** means the period prescribed in accordance with section 401(d) for the purpose of section 86A
 
 **travelling to New Zealand** includes, but is not limited to, travelling to New Zealand from another country in transit to another destination outside New Zealand
 
@@ -454,4 +456,6 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *mass arrival group*: inserted, on 19 June 2013, by section 4(1) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 4 *New Zealand* paragraph (c): amended, on 7 May 2015, by section 4(4) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *New Zealand address*: repealed, on 7 May 2015, by section 4(7) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 *transit passenger*: inserted, on 6 November 2015, by section 4(5) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 *transit period*: replaced, on 6 November 2015, by section 4(6) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 *warrant of commitment*: replaced, on 19 June 2013, by section 4(2) of the Immigration Amendment Act 2013 (2013 No 39).

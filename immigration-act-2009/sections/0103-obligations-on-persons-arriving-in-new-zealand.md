@@ -16,7 +16,7 @@
 
     - **(iii)** the person is a New Zealand citizen and holds and produces a foreign passport containing a returning resident's visa (within the meaning of section 2(1) of the former Act); or
 
-    - **(iv)** the person is a transit passenger (within the meaning of section 86(7)):
+    - **(iv)** the person is a transit passenger who holds a transit visa or is a person to whom a transit visa waiver applies:
 
   - **(da)** to produce, on demand by an immigration officer, the person's passport or certificate of identity and any travel tickets held by the person:
 
@@ -40,4 +40,5 @@
 
 ## History
 
+- Section 103(1)﻿(d)﻿(iv): replaced, on 6 November 2015, by section 29(1) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 103(1)﻿(da): inserted, on 7 May 2015, by section 29(2) of the Immigration Amendment Act 2015 (2015 No 48).

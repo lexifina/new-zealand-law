@@ -12,6 +12,10 @@ Without limiting section 400, regulations made under that section may—
 
 - **(c)** classify persons to whom a transit visa waiver applies for the purposes of section 86:
 
-- **(d)** prescribe the period for which a person may be in New Zealand as the holder of a transit visa for the purposes of section 88(1):
+- **(d)** prescribe 1 or more transit periods, and different periods may be prescribed for the holders of transit visas and persons to whom a transit visa waiver applies:
 
 - **(e)** prescribe the manner in which an expression of interest must be made for the purposes of section 92(1).
+
+## History
+
+- Section 401(d): replaced, on 6 November 2015, by section 104 of the Immigration Amendment Act 2015 (2015 No 48).

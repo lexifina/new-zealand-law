@@ -158,8 +158,9 @@
 *Transit visas*
 
 - [Section 86: Who must obtain transit visa](sections/0086-who-must-obtain-transit-visa.md)
+- [Section 86A: Obligation of transit passenger](sections/0086a-obligation-of-transit-passenger.md)
 - [Section 87: Transit visa may be granted as exception to immigration instructions](sections/0087-transit-visa-may-be-granted-as-exception-to-immigration-instructions.md)
-- [Section 88: Currency and nature of transit visa](sections/0088-currency-and-nature-of-transit-visa.md)
+- [Section 88: Currency of transit visa](sections/0088-currency-of-transit-visa.md)
 - [Section 89: Limitations on holders of transit visa](sections/0089-limitations-on-holders-of-transit-visa.md)
 - [Section 90: Cancellation of transit visa](sections/0090-cancellation-of-transit-visa.md)
 - [Section 91: Expiry of transit period](sections/0091-expiry-of-transit-period.md)

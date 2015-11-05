@@ -38,19 +38,10 @@
 
 - **(6)** A special direction made under subsection (4) may not be effectively continued in force by the making of a further special direction to the same or similar effect.
 
-- **(7)** In this section, **transit passenger** means a person who—
-
-  - **(a)** arrives in New Zealand from another country while in transit to another overseas destination; and
-
-  - **(b)** throughout the entire period during which he or she is in New Zealand, remains—
-
-    - **(i)** on board the craft concerned; or
-
-    - **(ii)** in an immigration control area; or
-
-    - **(iii)** in the custody of the Police.
+- **(7)**
 
 ## History
 
 - Section 86(5)﻿(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 86(5)﻿(c): inserted, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 86(7): repealed, on 6 November 2015, by section 22 of the Immigration Amendment Act 2015 (2015 No 48).

@@ -16,7 +16,7 @@
 
   - **(e)** after arriving in New Zealand, is a person whose transit visa is cancelled by an immigration officer under section 90; or
 
-  - **(f)** is the holder of a transit visa and the transit period concerned has expired.
+  - **(f)** is a transit passenger who holds a transit visa or is a person to whom a transit visa waiver applies, and the transit period concerned has expired.
 
 - **(2)** The person—
 
@@ -27,3 +27,7 @@
   - **(c)** is liable to be arrested and detained under Part 9; and
 
   - **(d)** is liable for turnaround.
+
+## History
+
+- Section 115(1)﻿(f): replaced, on 6 November 2015, by section 35 of the Immigration Amendment Act 2015 (2015 No 48).
