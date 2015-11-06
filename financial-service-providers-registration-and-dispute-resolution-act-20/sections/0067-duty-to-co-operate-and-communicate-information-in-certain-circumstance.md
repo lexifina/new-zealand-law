@@ -6,9 +6,9 @@
 
   - **(b)** co-operate with the Registrar, including by communicating information to the Registrar in accordance with sections 17 and 34; and
 
-  - **(c)** if there is a series of material complaints about a particular licensed provider or class of licensed provider, communicate that fact to the relevant licensing authority:
+  - **(c)** if there is a series of material complaints about a particular licensed provider or class of licensed provider, communicate that fact to the relevant licensing authority; and
 
-  - **(ca)** if there is a series of material complaints about a particular creditor under a consumer credit contract or class of such creditors, communicate that fact to the Commerce Commission:
+  - **(ca)** if there is a series of material complaints about a particular creditor under a consumer credit contract or class of such creditors, communicate that fact to the Commerce Commission; and
 
   - **(d)** if there is a series of material complaints about a particular broker or class of broker, communicate that fact to the FMA.
 

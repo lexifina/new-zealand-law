@@ -24,7 +24,7 @@
 
   - **(d)** a person who has been convicted of an offence against section 11, 12, or 41 within the past 5 years:
 
-  - **(e)** a person who has been convicted of an offence under sections 217 to 266 of the Crimes Act 1961 within the past 5 years:
+  - **(e)** a person who has been convicted of a crime involving dishonesty as defined in section 2(1) of the Crimes Act 1961 within the past 5 years:
 
   - **(ea)** a person who has been convicted within the past 5 years, in a country other than New Zealand, of an offence that is substantially similar to an offence specified in paragraph (e):
 
@@ -39,5 +39,6 @@
 - Section 14(2)﻿(b): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 14(2)﻿(c): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 14(2)﻿(ca): inserted, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 14(2)﻿(e): amended, on 7 November 2015, by section 4 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2015 (2015 No 102).
 - Section 14(2)﻿(ea): inserted, on 1 July 2014, by section 13(1) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 14(2)﻿(f): amended, on 1 July 2014, by section 13(2) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
