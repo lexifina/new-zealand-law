@@ -1,7 +1,7 @@
 # Section 13: Penalty on conviction
 
-Any person convicted of an offence against this Act is liable, if a corporation, to a fine not exceeding $2,000; and if any other person, to imprisonment for any period not exceeding 2 years or to a fine not exceeding $1,000.
+A person who commits an offence against this Act is liable to imprisonment for a term not exceeding 7 years.
 
 ## History
 
-- Section 13: replaced, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 13: replaced, on 7 November 2015, by section 5 of the Secret Commissions Amendment Act 2015 (2015 No 109).
