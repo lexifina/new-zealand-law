@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 62(1)(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 62(1)﻿(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 62(4): amended, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
 - Section 62(5): amended, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).

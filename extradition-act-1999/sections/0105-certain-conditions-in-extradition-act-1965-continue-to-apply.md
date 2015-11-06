@@ -6,8 +6,8 @@
 
   - **(a)** this Act applies in relation to the extradition country to which the Order in Council relates subject to the conditions to which the extradition country was subject—
 
-    - **(i)** under subsections (1) to (6) of section 5, section 5A, and section 9(1)(f) of the Extradition Act 1965; or
+    - **(i)** under subsections (1) to (6) of section 5, section 5A, and section 9(1)﻿(f) of the Extradition Act 1965; or
 
     - **(ii)** by virtue of the operation of section 5(7) of that Act; and
 
-  - **(b)** sections 7, 8, and 30(3)(d) (including where section 30(3)(d) is applied under section 49) of this Act do not apply in relation to the extradition country to the extent that they are inconsistent with any provision of the relevant extradition treaty.
+  - **(b)** sections 7, 8, and 30(3)﻿(d) (including where section 30(3)﻿(d) is applied under section 49) of this Act do not apply in relation to the extradition country to the extent that they are inconsistent with any provision of the relevant extradition treaty.

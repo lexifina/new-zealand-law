@@ -6,7 +6,10 @@
 
 - **(3)** Nothing in this section limits or affects any power under section 11 of the Search and Surveillance Act 2012.
 
+- **(4)** If a person is arrested on a warrant issued or endorsed under this Act, a constable may take the identifying particulars of that person in accordance with section 32 of the Policing Act 2008 as if that person is detained in lawful custody for committing an offence against New Zealand law.
+
 ## History
 
-- Section 82(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 82(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 82(3): replaced, on 1 October 2012, by section 240(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 82(4): inserted, on 7 November 2015, by section 4 of the Extradition Amendment Act 2015 (2015 No 101).

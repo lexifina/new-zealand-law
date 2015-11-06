@@ -9,7 +9,8 @@ This is a reprint of the Extradition Act 1999 that incorporates all the amendmen
 ### 2: Legal status
 
 Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under section 17(1) of that Act.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3: Editorial and format changes
 
@@ -17,6 +18,8 @@ Editorial and format changes to reprints are made using the powers under section
 See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
+
+Extradition Amendment Act 2015
 
 Extradition Amendment Act 2013
 
@@ -30,7 +33,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Immigration Act 2009 (2009 No 51): section 406(1)
 
-Policing Act 2008 (2008 No 72): sections 116(a)(ii), (iv), 130(1)
+Policing Act 2008 (2008 No 72): sections 116(a)﻿(ii), (iv), 130(1)
 
 Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): section 18
 

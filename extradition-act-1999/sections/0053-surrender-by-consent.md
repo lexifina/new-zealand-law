@@ -24,9 +24,9 @@
 
 - **(4)** Nothing in subsections (1) to (3) prevents a person whose case is referred to the Minister under section 48(1) from giving notice to the Minister after the court orders the detention of the person under section 46 that the person consents to surrender.
 
-- **(5)** If the court issues a warrant for the detention of a person under subsection (2)(b)(i), then subsections (2) and (3) of section 46 apply as if the person had been found eligible for surrender.
+- **(5)** If the court issues a warrant for the detention of a person under subsection (2)﻿(b)﻿(i), then subsections (2) and (3) of section 46 apply as if the person had been found eligible for surrender.
 
 ## History
 
-- Section 53(2)(b)(i): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 53(2)(b)(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 53(2)﻿(b)﻿(i): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 53(2)﻿(b)﻿(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

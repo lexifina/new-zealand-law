@@ -16,11 +16,11 @@
 
   the court must refer the case to the Minister in accordance with subsection (5).
 
-- **(1A)** For the purposes of subsection (1)(d), **request** includes a warrant produced for endorsement under this Part.
+- **(1A)** For the purposes of subsection (1)﻿(d), **request** includes a warrant produced for endorsement under this Part.
 
-- **(2)** Subsection (1)(a) applies even if the person is a citizen of both New Zealand and the extradition country.
+- **(2)** Subsection (1)﻿(a) applies even if the person is a citizen of both New Zealand and the extradition country.
 
-- **(3)** The court is not required to refer the case to the Minister under subsection (1)(a) if—
+- **(3)** The court is not required to refer the case to the Minister under subsection (1)﻿(a) if—
 
   - **(a)** Australia is the extradition country; or
 
@@ -42,7 +42,7 @@
 
 ## History
 
-- Section 48(1)(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 48(1)(c): amended, on 19 December 2002, by section 14(1) of the Extradition Amendment Act (No 2) 2002 (2002 No 64).
-- Section 48(1)(d): inserted, on 19 December 2002, by section 14(2) of the Extradition Amendment Act (No 2) 2002 (2002 No 64).
+- Section 48(1)﻿(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 48(1)﻿(c): amended, on 19 December 2002, by section 14(1) of the Extradition Amendment Act (No 2) 2002 (2002 No 64).
+- Section 48(1)﻿(d): inserted, on 19 December 2002, by section 14(2) of the Extradition Amendment Act (No 2) 2002 (2002 No 64).
 - Section 48(1A): inserted, on 19 December 2002, by section 14(3) of the Extradition Amendment Act (No 2) 2002 (2002 No 64).

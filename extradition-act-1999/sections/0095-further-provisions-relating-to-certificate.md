@@ -10,9 +10,9 @@
 
   - **(b)** order the release of the person subject to such conditions (if any) that the Judge thinks fit.
 
-- **(4)** A warrant for the detention of the person issued under subsection (3)(a) may authorise the detention of the person in a prison or any other place in which the person could be detained under section 26(1)(a) if the person were subject to proceedings under Part 3.
+- **(4)** A warrant for the detention of the person issued under subsection (3)﻿(a) may authorise the detention of the person in a prison or any other place in which the person could be detained under section 26(1)﻿(a) if the person were subject to proceedings under Part 3.
 
 ## History
 
-- Section 95(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 95(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 95(4): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

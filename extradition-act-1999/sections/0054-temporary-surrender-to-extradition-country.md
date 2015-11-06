@@ -42,16 +42,16 @@
 
   - **(c)** in a case to which subsection (2) applies, the Minister determines in accordance with the grounds set out in subsections (2) to (4) of section 30 that the person is to be surrendered.
 
-- **(5)** For the purposes of making a determination under subsection (4)(c), the Minister may seek any undertakings from the extradition country that the Minister thinks fit.
+- **(5)** For the purposes of making a determination under subsection (4)﻿(c), the Minister may seek any undertakings from the extradition country that the Minister thinks fit.
 
 - **(6)** If a person who is subject to a sentence of imprisonment is released from a New Zealand prison under a temporary surrender order made under this section, so long as the person is in custody in connection with the request (including custody outside New Zealand), the person is deemed to be continuing to serve that sentence.
 
-- **(7)** If, while a person is in the extradition country under the temporary surrender order, the person ceases to be liable to be detained in New Zealand, the Minister must inform the extradition country that the undertakings referred to in subsection (4)(b) are no longer required to be complied with.
+- **(7)** If, while a person is in the extradition country under the temporary surrender order, the person ceases to be liable to be detained in New Zealand, the Minister must inform the extradition country that the undertakings referred to in subsection (4)﻿(b) are no longer required to be complied with.
 
 ## History
 
 - Section 54(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 54(2)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 54(2)(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 54(2)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 54(2)﻿(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 54(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 54(6): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 98(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 98(1)(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 98(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 98(1)﻿(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 98(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 98(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

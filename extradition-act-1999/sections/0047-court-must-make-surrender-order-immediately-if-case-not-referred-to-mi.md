@@ -1,6 +1,6 @@
 # Section 47: Court must make surrender order immediately if case not referred to Minister
 
-- **(1)** If the court does not refer the person's case to the Minister under section 48(1) or section 48(4), the court must, immediately after issuing the warrant for the detention of the person under section 46(1)(a), make a surrender order in respect of the person.
+- **(1)** If the court does not refer the person's case to the Minister under section 48(1) or section 48(4), the court must, immediately after issuing the warrant for the detention of the person under section 46(1)﻿(a), make a surrender order in respect of the person.
 
 - **(2)** A surrender order made under subsection (1) does not take effect—
 
@@ -12,7 +12,7 @@
 
 - **(3)** Nothing in subsection (2) applies to—
 
-  - **(a)** a person in respect of whom the court makes an order under section 53(2)(a); or
+  - **(a)** a person in respect of whom the court makes an order under section 53(2)﻿(a); or
 
   - **(b)** a person who in accordance with section 71 has waived—
 

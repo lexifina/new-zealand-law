@@ -6,9 +6,9 @@
 
   - **(a)** section 7; or
 
-  - **(b)** section 24(2)(d) or section 45(5); or
+  - **(b)** section 24(2)﻿(d) or section 45(5); or
 
-  - **(c)** subsection (2)(b) or subsection (3)(a) of section 30 (including where those provisions are applied under section 49); or
+  - **(c)** subsection (2)﻿(b) or subsection (3)﻿(a) of section 30 (including where those provisions are applied under section 49); or
 
   - **(d)** any provision conferring a particular function or power on the Minister or a court.
 

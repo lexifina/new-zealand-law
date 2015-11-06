@@ -16,7 +16,7 @@ A surrender order or a temporary surrender order must be in the prescribed form 
 
 ## History
 
-- Section 67(b)(i): amended, on 1 October 2008, pursuant to section 116(a)(iv) of the Policing Act 2008 (2008 No 72).
-- Section 67(b)(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 67(b)(ii): amended, on 1 October 2008, pursuant to section 116(a)(iv) of the Policing Act 2008 (2008 No 72).
-- Section 67(c): amended, on 1 October 2008, pursuant to section 116(a)(iv) of the Policing Act 2008 (2008 No 72).
+- Section 67(b)﻿(i): amended, on 1 October 2008, pursuant to section 116(a)﻿(iv) of the Policing Act 2008 (2008 No 72).
+- Section 67(b)﻿(i): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 67(b)﻿(ii): amended, on 1 October 2008, pursuant to section 116(a)﻿(iv) of the Policing Act 2008 (2008 No 72).
+- Section 67(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(iv) of the Policing Act 2008 (2008 No 72).

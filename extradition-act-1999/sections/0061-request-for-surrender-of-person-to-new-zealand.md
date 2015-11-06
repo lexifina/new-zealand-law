@@ -20,4 +20,4 @@
 
   - **(b)** a request being made in a manner permitted by the law of the other country if no different or supplementary procedure described in paragraph (a) applies.
 
-- **(4)** If subsection (3)(a) applies, the different or supplementary procedure must be used.
+- **(4)** If subsection (3)﻿(a) applies, the different or supplementary procedure must be used.

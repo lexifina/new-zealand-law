@@ -41,4 +41,4 @@
 ## History
 
 - Section 18(1): amended, on 19 December 2002, by section 4(1) of the Extradition Amendment Act (No 2) 2002 (2002 No 64).
-- Section 18(4)(a)(i): substituted, on 19 December 2002, by section 4(2) of the Extradition Amendment Act (No 2) 2002 (2002 No 64).
+- Section 18(4)﻿(a)﻿(i): substituted, on 19 December 2002, by section 4(2) of the Extradition Amendment Act (No 2) 2002 (2002 No 64).

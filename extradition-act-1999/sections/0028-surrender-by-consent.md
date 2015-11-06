@@ -24,7 +24,7 @@
 
 - **(6)** If the court grants bail to the person, the court may impose any conditions of bail that the court thinks fit in addition to any conditions that the court may impose under subsections (1) to (3) of section 31 of the Bail Act 2000 (as applied by section 52 of that Act).
 
-- **(7)** Enactments other than this Act and its provisions that are specified in subsection (2)(a) must be read as they read immediately before the commencement date as defined in section 394 of the Criminal Procedure Act 2011.
+- **(7)** Enactments other than this Act and its provisions that are specified in subsection (2)﻿(a) must be read as they read immediately before the commencement date as defined in section 394 of the Criminal Procedure Act 2011.
 
 - **(8)** In subsection (6),—
 
@@ -34,8 +34,8 @@
 
 ## History
 
-- Section 28(2)(a): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 28(2)(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 28(2)﻿(a): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 28(2)﻿(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 28(6): substituted, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
 - Section 28(7): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 28(8): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

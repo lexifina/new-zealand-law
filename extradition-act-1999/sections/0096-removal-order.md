@@ -16,7 +16,7 @@
 
 - **(3)** If the removal order authorises the detention of the person in custody, the person may be detained—
 
-  - **(a)** in a prison or any other place in which the person could be detained under section 26(1)(a) if the person were subject to proceedings under Part 3; or
+  - **(a)** in a prison or any other place in which the person could be detained under section 26(1)﻿(a) if the person were subject to proceedings under Part 3; or
 
   - **(b)** at a seaport or airport.
 
@@ -28,7 +28,7 @@
 
   - **(b)** order the release of the person subject to such conditions (if any) that the Judge thinks fit.
 
-- **(6)** A warrant for the detention of the person issued under subsection (5)(a) may authorise the detention of the person in a prison or any other place in which the person could be detained under section 26(1)(a) if the person were subject to proceedings under Part 3.
+- **(6)** A warrant for the detention of the person issued under subsection (5)﻿(a) may authorise the detention of the person in a prison or any other place in which the person could be detained under section 26(1)﻿(a) if the person were subject to proceedings under Part 3.
 
 - **(7)** A removal order made under this section continues in force until it is executed or is cancelled.
 
@@ -36,9 +36,9 @@
 
 ## History
 
-- Section 96(1)(a)(i): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 96(1)(a)(ii): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 96(1)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 96(3)(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 96(1)﻿(a)﻿(i): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 96(1)﻿(a)﻿(ii): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 96(1)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 96(3)﻿(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 96(6): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 96(8): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

@@ -39,4 +39,4 @@
 - Section 101B: inserted, by section 6 of the Extradition Amendment Act 2002 (2002 No 21).
 - Section 101B: brought into force, so far as it implements the TOC convention, on 29 September 2003, by clause 2 of the Extradition Amendment Act Commencement Order 2003 (SR 2003/238).
 - Section 101B: brought into force, so far as it implements the migrants protocol and trafficking protocol, on 1 January 2004, by clause 3 of the Extradition Amendment Act Commencement Order 2003 (SR 2003/238).
-- Section 101B(1)(a): amended, on 5 December 2013, by section 4 of the Extradition Amendment Act 2013 (2013 No 116).
+- Section 101B(1)﻿(a): amended, on 5 December 2013, by section 4 of the Extradition Amendment Act 2013 (2013 No 116).

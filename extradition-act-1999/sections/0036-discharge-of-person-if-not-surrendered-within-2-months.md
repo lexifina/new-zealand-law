@@ -6,7 +6,7 @@
 
   - **(b)** if an appeal, or an application for review or habeas corpus, in respect of a determination under this Act, or any appeal from such an appeal or application, is pending, after the date that the proceedings are finally determined; or
 
-  - **(c)** if a surrender order is made under section 32(2)(a) or section 32(4), after the date that the order takes effect.
+  - **(c)** if a surrender order is made under section 32(2)﻿(a) or section 32(4), after the date that the order takes effect.
 
 - **(2)** If this section applies, the person may apply to a Judge of the High Court to be discharged.
 
@@ -20,9 +20,9 @@
 
   - **(a)** it appears to the court that another request has been made under this Act for the surrender of the person, that request having been received—
 
-    - **(i)** on or before the date on which the warrant referred to in subsection (1)(a) was issued; or
+    - **(i)** on or before the date on which the warrant referred to in subsection (1)﻿(a) was issued; or
 
-    - **(ii)** if an appeal or application referred to in subsection (1)(b) was made, on or before the date that the proceedings were finally determined; and
+    - **(ii)** if an appeal or application referred to in subsection (1)﻿(b) was made, on or before the date that the proceedings were finally determined; and
 
   - **(b)** a final decision on the surrender of the person in relation to that request has not been made.
 

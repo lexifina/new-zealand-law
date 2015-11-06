@@ -24,7 +24,7 @@
 
     the court must discharge the person:
 
-  - **(d)** the court may from time to time, in its discretion, extend any time fixed by it under paragraph (c)(ii).
+  - **(d)** the court may from time to time, in its discretion, extend any time fixed by it under paragraph (c)﻿(ii).
 
 - **(5)** In subsection (3),—
 

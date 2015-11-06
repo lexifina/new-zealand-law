@@ -24,7 +24,7 @@
 
   - **(a)** the person to whom the proceedings relate is not entitled to adduce, and the court is not entitled to receive, evidence to contradict an allegation that the person has engaged in conduct that constitutes the offence for which surrender is sought; and
 
-  - **(b)** nothing in this section requires evidence to be produced or given at the hearing to establish the matters described in subparagraphs (i) and (ii) of section 24(2)(d).
+  - **(b)** nothing in this section requires evidence to be produced or given at the hearing to establish the matters described in subparagraphs (i) and (ii) of section 24(2)﻿(d).
 
 - **(6)** Without limiting the circumstances in which the court may adjourn a hearing, if—
 

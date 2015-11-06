@@ -1,6 +1,6 @@
 # Section 30: Minister must determine whether person to be surrendered
 
-- **(1)** If the court issues a warrant for the detention of a person under section 26(1)(a) or section 28(2)(a), the Minister must determine in accordance with this section whether the person is to be surrendered.
+- **(1)** If the court issues a warrant for the detention of a person under section 26(1)﻿(a) or section 28(2)﻿(a), the Minister must determine in accordance with this section whether the person is to be surrendered.
 
 - **(2)** The Minister must not determine that the person is to be surrendered—
 
@@ -44,7 +44,7 @@
 
   - **(e)** for any other reason the Minister considers that the person should not be surrendered.
 
-- **(4)** Subsection (3)(c) applies even if the person is a citizen of both New Zealand and the extradition country.
+- **(4)** Subsection (3)﻿(c) applies even if the person is a citizen of both New Zealand and the extradition country.
 
 - **(5)** The Minister must not determine that the person is to be surrendered unless by virtue of—
 
@@ -72,4 +72,4 @@
 
 ## History
 
-- Section 30(2)(ab): inserted, on 19 December 2002, by section 9 of the Extradition Amendment Act (No 2) 2002 (2002 No 64).
+- Section 30(2)﻿(ab): inserted, on 19 December 2002, by section 9 of the Extradition Amendment Act (No 2) 2002 (2002 No 64).

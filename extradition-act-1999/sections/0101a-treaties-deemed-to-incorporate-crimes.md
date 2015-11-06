@@ -29,11 +29,11 @@
 ## History
 
 - Section 101A: inserted, on 3 May 2001, by section 12 of the Crimes (Bribery of Foreign Public Officials) Amendment Act 2001 (2001 No 28).
-- Section 101A(2)(b): amended, on 22 June 2005, by section 23 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 101A(2)(g): added, by section 5 of the Extradition Amendment Act 2002 (2002 No 21).
-- Section 101A(2)(g): brought into force, so far as it implements the TOC convention, on 29 September 2003, by clause 2 of the Extradition Amendment Act Commencement Order 2003 (SR 2003/238).
-- Section 101A(2)(g): brought into force, so far as it implements the migrants protocol and trafficking protocol, on 1 January 2004, by clause 3 of the Extradition Amendment Act Commencement Order 2003 (SR 2003/238).
-- Section 101A(2)(ga): added, on 5 December 2002, by section 76 of the Terrorism Suppression Act 2002 (2002 No 34).
-- Section 101A(2)(h): added, on 22 October 2004, by section 22 of the Mercenary Activities (Prohibition) Act 2004 (2004 No 69).
-- Section 101A(2)(i): added, on 22 February 2005, by section 34(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 101A(2)(j): inserted, on 1 July 2013, by section 45 of the Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118).
+- Section 101A(2)﻿(b): amended, on 22 June 2005, by section 23 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 101A(2)﻿(g): added, by section 5 of the Extradition Amendment Act 2002 (2002 No 21).
+- Section 101A(2)﻿(g): brought into force, so far as it implements the TOC convention, on 29 September 2003, by clause 2 of the Extradition Amendment Act Commencement Order 2003 (SR 2003/238).
+- Section 101A(2)﻿(g): brought into force, so far as it implements the migrants protocol and trafficking protocol, on 1 January 2004, by clause 3 of the Extradition Amendment Act Commencement Order 2003 (SR 2003/238).
+- Section 101A(2)﻿(ga): added, on 5 December 2002, by section 76 of the Terrorism Suppression Act 2002 (2002 No 34).
+- Section 101A(2)﻿(h): added, on 22 October 2004, by section 22 of the Mercenary Activities (Prohibition) Act 2004 (2004 No 69).
+- Section 101A(2)﻿(i): added, on 22 February 2005, by section 34(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 101A(2)﻿(j): inserted, on 1 July 2013, by section 45 of the Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118).

@@ -30,7 +30,7 @@
 
 - **(4)** Subsection (3) does not limit the Minister's discretion to consider any other matters that the Minister thinks fit in relation to recommending or not recommending the making of an Order in Council under subsection (1) or subsection (2).
 
-- **(5)** An Order in Council made under subsection (1) or subsection (2) may provide that if a person whose surrender is sought is a New Zealand citizen a court must not refer the proceedings to the Minister under section 48(1)(a).
+- **(5)** An Order in Council made under subsection (1) or subsection (2) may provide that if a person whose surrender is sought is a New Zealand citizen a court must not refer the proceedings to the Minister under section 48(1)﻿(a).
 
 - **(6)** If an extradition treaty is in force between New Zealand and the country,—
 

@@ -4,7 +4,7 @@
 
   - **(a)** a person is surrendered to an extradition country under a temporary surrender order; and
 
-  - **(b)** the person is returned to New Zealand in accordance with the undertakings referred to in section 54(4)(b)(ii); and
+  - **(b)** the person is returned to New Zealand in accordance with the undertakings referred to in section 54(4)﻿(b)﻿(ii); and
 
   - **(c)** the extradition country makes a request at any time before the person has ceased to be liable to be detained in a prison in New Zealand, that, when he or she ceases to be so liable, the person be surrendered to serve any sentence that was imposed as a result of the person having been temporarily surrendered to that country,—
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 55(1)(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 55(1)﻿(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 55(4): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

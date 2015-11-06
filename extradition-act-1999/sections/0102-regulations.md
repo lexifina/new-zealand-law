@@ -24,4 +24,4 @@
 
   - **(g)** providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
-- **(2)** Regulations made under subsection (1)(e) may provide for different practice and procedure in relation to proceedings under Part 3 than in relation to proceedings under Part 4.
+- **(2)** Regulations made under subsection (1)﻿(e) may provide for different practice and procedure in relation to proceedings under Part 3 than in relation to proceedings under Part 4.

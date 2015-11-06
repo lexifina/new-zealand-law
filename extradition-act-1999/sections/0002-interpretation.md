@@ -91,8 +91,8 @@
 - Section 2(1) *penal institution*: repealed, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) *prison*: inserted, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 2(4): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 2(4)(b): substituted, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
-- Section 2(4)(ba): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Section 2(4)(c): repealed, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
-- Section 2(4)(d): amended, on 1 June 2005, pursuant to section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 2(4)(e): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 2(4)﻿(b): substituted, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- Section 2(4)﻿(ba): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 2(4)﻿(c): repealed, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- Section 2(4)﻿(d): amended, on 1 June 2005, pursuant to section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 2(4)﻿(e): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

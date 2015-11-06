@@ -12,7 +12,7 @@
 
   the court must ask the person whether he or she consents to being surrendered to the country in respect of the offence or any of the offences that are not extradition offences.
 
-- **(2)** If the person gives his or her consent under this section to being surrendered for an offence or offences referred to in subsection (1)(b), the court must notify the Minister in writing of the offence or offences in respect of which the person has consented.
+- **(2)** If the person gives his or her consent under this section to being surrendered for an offence or offences referred to in subsection (1)﻿(b), the court must notify the Minister in writing of the offence or offences in respect of which the person has consented.
 
 - **(3)** The court must not notify the Minister under subsection (2) unless—
 

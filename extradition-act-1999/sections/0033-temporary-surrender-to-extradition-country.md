@@ -24,7 +24,7 @@
 
 - **(3)** If a person who is subject to a sentence of imprisonment is released from a New Zealand prison under a temporary surrender order made under this section, so long as the person is in custody in connection with the request (including custody outside New Zealand), the person is deemed to be continuing to serve that sentence.
 
-- **(4)** If, while a person is in the extradition country under the temporary surrender order, the person ceases to be liable to be detained in New Zealand, the Minister must inform the extradition country that the undertakings referred to in subsection (2)(b) are no longer required to be complied with.
+- **(4)** If, while a person is in the extradition country under the temporary surrender order, the person ceases to be liable to be detained in New Zealand, the Minister must inform the extradition country that the undertakings referred to in subsection (2)﻿(b) are no longer required to be complied with.
 
 ## History
 

@@ -20,9 +20,9 @@
 
 ## History
 
-- Section 22(1)(a): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Section 22(1)(b): substituted, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
-- Section 22(1)(b)(iii): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 22(1)﻿(a): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 22(1)﻿(b): substituted, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 22(1)﻿(b)﻿(iii): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 22(3): substituted, on 19 December 2002, by section 6 of the Extradition Amendment Act (No 2) 2002 (2002 No 64).
 - Section 22(3): amended, on 29 June 2009, by section 18 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 22(4): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

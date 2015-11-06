@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 20(1)(a): substituted, on 19 December 2002, by section 5 of the Extradition Amendment Act (No 2) 2002 (2002 No 64).
+- Section 20(1)﻿(a): substituted, on 19 December 2002, by section 5 of the Extradition Amendment Act (No 2) 2002 (2002 No 64).

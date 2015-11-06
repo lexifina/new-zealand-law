@@ -26,7 +26,7 @@
 
   - **(a)** that a mandatory restriction on the surrender of the person applies under section 7; or
 
-  - **(b)** except in relation to a matter referred to in section 30(2)(ab), that the person's surrender would not be in accordance with the provisions of the treaty (if any) between New Zealand and the extradition country.
+  - **(b)** except in relation to a matter referred to in section 30(2)﻿(ab), that the person's surrender would not be in accordance with the provisions of the treaty (if any) between New Zealand and the extradition country.
 
 - **(4)** The court may determine that the person is not eligible for surrender if the person satisfies the court that a discretionary restriction on the surrender of the person applies under section 8.
 
@@ -42,4 +42,4 @@
 
 ## History
 
-- Section 24(3)(b): amended, on 19 December 2002, by section 7 of the Extradition Amendment Act (No 2) 2002 (2002 No 64).
+- Section 24(3)﻿(b): amended, on 19 December 2002, by section 7 of the Extradition Amendment Act (No 2) 2002 (2002 No 64).

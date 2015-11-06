@@ -1,6 +1,6 @@
 # Section 31: Surrender order
 
-- **(1)** If the Minister determines under section 30 that the person is to be surrendered, the Minister must, subject to section 32(2)(b) and unless the Minister makes a temporary surrender order, make a surrender order in respect of the person.
+- **(1)** If the Minister determines under section 30 that the person is to be surrendered, the Minister must, subject to section 32(2)﻿(b) and unless the Minister makes a temporary surrender order, make a surrender order in respect of the person.
 
 - **(2)** The Minister must not make a surrender order in respect of a person—
 

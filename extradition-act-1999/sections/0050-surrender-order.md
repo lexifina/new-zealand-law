@@ -1,10 +1,10 @@
 # Section 50: Surrender order
 
-- **(1)** If the Minister determines under section 49 that the person is to be surrendered to an extradition country in relation to an extradition offence or extradition offences, the Minister must, subject to section 51(2)(b) and unless the Minister makes a temporary surrender order, make a surrender order in respect of the person.
+- **(1)** If the Minister determines under section 49 that the person is to be surrendered to an extradition country in relation to an extradition offence or extradition offences, the Minister must, subject to section 51(2)﻿(b) and unless the Minister makes a temporary surrender order, make a surrender order in respect of the person.
 
 - **(2)** The Minister must not make a surrender order in respect of a person whose case has been referred to the Minister under section 48—
 
-  - **(a)** until the expiration of 15 days after the date of the issue of the warrant of detention of that person under section 46(1)(a); or
+  - **(a)** until the expiration of 15 days after the date of the issue of the warrant of detention of that person under section 46(1)﻿(a); or
 
   - **(b)** if an appeal, or an application for review or habeas corpus, in respect of a determination under this Act, or any appeal from such an appeal or application, is pending, until after the date that the proceedings are finally determined and the result is that the person is eligible to be surrendered,—
 
@@ -12,7 +12,7 @@
 
 - **(3)** Nothing in subsection (2) applies to—
 
-  - **(a)** a person in respect of whom the court makes an order under section 53(2)(b); or
+  - **(a)** a person in respect of whom the court makes an order under section 53(2)﻿(b); or
 
   - **(b)** a person who has given notice to the Minister after the court ordered the detention of the person under section 46 that the person consents to surrender; or
 
