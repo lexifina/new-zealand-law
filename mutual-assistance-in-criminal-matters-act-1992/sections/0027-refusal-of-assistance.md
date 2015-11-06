@@ -74,25 +74,25 @@
 
   - **(h)** the request does not comply with the requirements of section 26.
 
-- **(3)** No request shall be refused solely on the grounds contained in subsection (2)(g) unless—
+- **(3)** No request shall be refused solely on the grounds contained in subsection (2)﻿(g) unless—
 
   - **(a)** the Attorney-General has first consulted with the Central Authority of the requesting country about the terms and conditions on which the request may be complied with; and
 
   - **(b)** the Attorney-General has been unable to reach agreement with the Authority in that regard.
 
-- **(4)** No request shall be refused solely on the grounds contained in subsection (2)(h) unless the Attorney-General has first requested further information from the requesting country and that country has failed or refused to provide that information.
+- **(4)** No request shall be refused solely on the grounds contained in subsection (2)﻿(h) unless the Attorney-General has first requested further information from the requesting country and that country has failed or refused to provide that information.
 
 - **(5)** Subject to subsection (1), the Attorney-General may grant a request even though the request does not comply with the requirements of section 26.
 
 ## History
 
-- Section 27(1)(ab): inserted, on 1 December 2009, by section 9(1) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
-- Section 27(1)(ba): inserted, on 1 December 2009, by section 9(2) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
-- Section 27(1)(ca): inserted, on 1 December 2009, by section 9(3) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
-- Section 27(1)(i): repealed, on 1 March 1999, by section 9 of the Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15).
-- Section 27(2)(ab): inserted, on 1 December 2009, by section 9(4) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
-- Section 27(2)(ba): inserted, on 1 December 2009, by section 9(5) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
-- Section 27(2)(bb): inserted, on 1 December 2009, by section 9(5) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
-- Section 27(2)(ca): inserted, on 2 September 1996, by section 2 of the Mutual Assistance in Criminal Matters Amendment Act 1996 (1996 No 135).
-- Section 27(2)(e): substituted, on 1 December 2009, by section 9(6) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
-- Section 27(2)(g): substituted, on 1 December 2009, by section 9(7) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 27(1)﻿(ab): inserted, on 1 December 2009, by section 9(1) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 27(1)﻿(ba): inserted, on 1 December 2009, by section 9(2) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 27(1)﻿(ca): inserted, on 1 December 2009, by section 9(3) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 27(1)﻿(i): repealed, on 1 March 1999, by section 9 of the Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15).
+- Section 27(2)﻿(ab): inserted, on 1 December 2009, by section 9(4) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 27(2)﻿(ba): inserted, on 1 December 2009, by section 9(5) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 27(2)﻿(bb): inserted, on 1 December 2009, by section 9(5) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 27(2)﻿(ca): inserted, on 2 September 1996, by section 2 of the Mutual Assistance in Criminal Matters Amendment Act 1996 (1996 No 135).
+- Section 27(2)﻿(e): substituted, on 1 December 2009, by section 9(6) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 27(2)﻿(g): substituted, on 1 December 2009, by section 9(7) of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).

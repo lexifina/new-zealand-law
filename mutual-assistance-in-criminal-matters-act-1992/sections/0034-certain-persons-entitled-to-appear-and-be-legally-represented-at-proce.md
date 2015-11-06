@@ -8,4 +8,4 @@
 
   - **(c)** the relevant authority of the foreign country.
 
-- **(2)** The certificate by the Judge under section 31(3)(a) shall state whether or not any of the persons listed in subsection (1) of this section were present at the hearing and, if so, whether or not they were legally represented.
+- **(2)** The certificate by the Judge under section 31(3)﻿(a) shall state whether or not any of the persons listed in subsection (1) of this section were present at the hearing and, if so, whether or not they were legally represented.

@@ -28,4 +28,4 @@ Where, pursuant to section 37 or section 38, a foreign country requests the assi
 
 ## History
 
-- Section 39(a)(i): amended, on 18 June 2002, by section 9 of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
+- Section 39(a)﻿(i): amended, on 18 June 2002, by section 9 of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).

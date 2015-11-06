@@ -26,4 +26,4 @@
 
     - **(iii)** the purpose of giving assistance in relation to an investigation in New Zealand certified by the Attorney-General, in writing, to be an investigation in relation to which it is desirable that the person give assistance.
 
-- **(4)** A certificate given by the Attorney-General for the purposes of subparagraph (ii) or subparagraph (iii) of subsection (3)(b) has effect from the day specified in the certificate (which may be a day before the day on which the certificate is given).
+- **(4)** A certificate given by the Attorney-General for the purposes of subparagraph (ii) or subparagraph (iii) of subsection (3)﻿(b) has effect from the day specified in the certificate (which may be a day before the day on which the certificate is given).

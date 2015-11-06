@@ -16,7 +16,7 @@
 
   - **(g)** providing for such other matters as are contemplated by or are necessary for giving full effect to this Act and for its due administration.
 
-- **(2)** Regulations made pursuant to subsection (1)(a) may state that the application of Part 3 to a prescribed foreign country may—
+- **(2)** Regulations made pursuant to subsection (1)﻿(a) may state that the application of Part 3 to a prescribed foreign country may—
 
   - **(a)** be subject to such conditions, exceptions, or qualifications as are specified in the regulations:
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 65(1)(a): substituted, on 1 March 1999, by section 7 of the Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15).
+- Section 65(1)﻿(a): substituted, on 1 March 1999, by section 7 of the Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15).

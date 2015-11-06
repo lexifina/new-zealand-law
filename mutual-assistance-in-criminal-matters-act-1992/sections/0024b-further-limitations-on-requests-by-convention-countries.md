@@ -17,6 +17,6 @@
 ## History
 
 - Section 24B: inserted, on 8 May 1999, by section 4 of the Mutual Assistance in Criminal Matters Amendment Act 1999 (1999 No 41).
-- Section 24B(1)(a): amended, on 18 June 2002, by section 5(1) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
-- Section 24B(2)(b): amended, on 18 June 2002, by section 5(2) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
+- Section 24B(1)﻿(a): amended, on 18 June 2002, by section 5(1) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
+- Section 24B(2)﻿(b): amended, on 18 June 2002, by section 5(2) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
 - Section 24B(3): amended, on 18 June 2002, by section 5(3) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).

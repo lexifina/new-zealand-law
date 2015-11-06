@@ -25,4 +25,4 @@
 ## History
 
 - Section 58: substituted, on 1 December 2009, by section 10 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
-- Section 58(2)(d): repealed, on 25 February 2012, by section 4 of the Mutual Assistance in Criminal Matters Amendment Act 2012 (2012 No 14).
+- Section 58(2)﻿(d): repealed, on 25 February 2012, by section 4 of the Mutual Assistance in Criminal Matters Amendment Act 2012 (2012 No 14).

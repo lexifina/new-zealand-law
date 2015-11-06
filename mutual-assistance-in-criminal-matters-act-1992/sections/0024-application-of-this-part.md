@@ -21,4 +21,4 @@
 ## History
 
 - Section 24: substituted, on 1 March 1999, by section 3 of the Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15).
-- Section 24(1)(b): amended, on 8 May 1999, by section 2 of the Mutual Assistance in Criminal Matters Amendment Act 1999 (1999 No 41).
+- Section 24(1)﻿(b): amended, on 8 May 1999, by section 2 of the Mutual Assistance in Criminal Matters Amendment Act 1999 (1999 No 41).

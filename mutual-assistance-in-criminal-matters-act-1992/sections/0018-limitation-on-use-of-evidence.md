@@ -8,6 +8,6 @@ Where—
 
   - **(i)** the criminal proceedings to which the request relates or any criminal proceedings consequent on the investigation to which the request relates; or
 
-  - **(ii)** criminal proceedings certified by the Attorney-General pursuant to section 17(3)(b)(ii) in relation to that person,—
+  - **(ii)** criminal proceedings certified by the Attorney-General pursuant to section 17(3)﻿(b)﻿(ii) in relation to that person,—
 
 that evidence shall not be admitted or otherwise used in any prosecution of the person for any offence against the law of New Zealand, except on the trial of the person for perjury within the meaning of the Crimes Act 1961 in respect of the giving of that evidence.
