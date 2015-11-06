@@ -22,7 +22,7 @@
 
   - **(f)** unions whose members are employees referred to in paragraph (e) (**other unions**).
 
-- **(2)** However, to avoid doubt, subclause (1)(d) and (e) applies in relation to the provision of services only if the services are provided to the Police in its role as a provider of Police emergency response services.
+- **(2)** However, to avoid doubt, subclause (1)﻿(d) and (e) applies in relation to the provision of services only if the services are provided to the Police in its role as a provider of Police emergency response services.
 
 - **(3)** Before the Police enters into an agreement or arrangement with another employer for the provision of services to the Police, it must notify the employer that this code will apply to the employer in relation to the provision of those services.
 
@@ -102,7 +102,7 @@ In this schedule, unless the context otherwise requires,—
 
 ## 5: Agreement on suitable person
 
-As part of the arrangement required under section 32(1)(a), the parties must make every endeavour to agree on a suitable person for the purposes of clause 11(1).
+As part of the arrangement required under section 32(1)﻿(a), the parties must make every endeavour to agree on a suitable person for the purposes of clause 11(1).
 
 ## 6: Collective bargaining and collective agreements
 

@@ -1,6 +1,6 @@
 # Section 34A: Outcomes authorising continued storage of certain particulars
 
-The outcomes mentioned in section 34(2)(b) are as follows:
+The outcomes mentioned in section 34(2)﻿(b) are as follows:
 
 - **(a)** the person admits to, and completes a programme of diversion (being a programme conducted by the Police) for, the offence for which the particulars were taken:
 

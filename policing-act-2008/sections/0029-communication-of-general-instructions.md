@@ -8,7 +8,7 @@
 
   - **(b)** brought to the personal notice of a Police employee.
 
-- **(3)** Any communication referred to in subsection (2)(a) or (b) may be made in 1 or more of the following ways:
+- **(3)** Any communication referred to in subsection (2)﻿(a) or (b) may be made in 1 or more of the following ways:
 
   - **(a)** electronic communication (for example, by electronic mail):
 

@@ -8,15 +8,13 @@ Section 37A: repeal.
 
 ### Anti-Personnel Mines Prohibition Act 1998 (1998 No 111)
 
-Section 4(1)(a): omit member of the police and substitute Police employee.
+Section 4(1)﻿(a): omit member of the police and substitute Police employee.
 
 ### Arms Act 1983 (1983 No 44)
 
 Definition of **member of the Police** in section 2: repeal and substitute:
 
 **member of the Police** means a Police employee within the meaning of section 4 of the Policing Act 2008
-
-.
 
 Section 72(1): omit rank and substitute level of position.
 
@@ -38,11 +36,11 @@ Section 23: omit member of the police in each place it appears and substitute in
 
 Section 7(1): omit member of the Police and substitute Police employee.
 
-Section 40(2)(b)(i): omit member of the Police and substitute Police employee.
+Section 40(2)﻿(b)﻿(i): omit member of the Police and substitute Police employee.
 
-Section 50(1)(b): omit unit of the Police of New Zealand forming part of a United Nations force and substitute United Nations activity within the meaning of sections 91 to 95 of the Policing Act 2008.
+Section 50(1)﻿(b): omit unit of the Police of New Zealand forming part of a United Nations force and substitute United Nations activity within the meaning of sections 91 to 95 of the Policing Act 2008.
 
-Section 50(2)(b): insert or level of position after rank.
+Section 50(2)﻿(b): insert or level of position after rank.
 
 ### Care of Children Act 2004 (2004 No 90)
 
@@ -50,13 +48,13 @@ Section 76(6): omit section 39 of the Police Act 1958 (which relates to protecti
 
 ### Child Support Act 1991 (1991 No 142)
 
-Section 240(2)(dc): omit member of the New Zealand Police and substitute Police employee.
+Section 240(2)﻿(dc): omit member of the New Zealand Police and substitute Police employee.
 
 ### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
 
-Section 211(2)(b): omit rank and substitute level of position.
+Section 211(2)﻿(b): omit rank and substitute level of position.
 
-Section 211(2)(b): omit highest ranking and substitute most senior.
+Section 211(2)﻿(b): omit highest ranking and substitute most senior.
 
 Section 384D(2): omit member of the police and substitute Police employee.
 
@@ -64,11 +62,11 @@ Section 445B(6): omit section 39 of the Police Act 1958 (which relates to the pr
 
 ### Civil Defence Emergency Management Act 2002 (2002 No 33)
 
-Section 20(1)(b): omit member of the police and substitute Police employee.
+Section 20(1)﻿(b): omit member of the police and substitute Police employee.
 
 ### Conservation Act 1987 (1987 No 65)
 
-Section 26ZZK(1)(a): omit member of the Police and substitute Police employee.
+Section 26ZZK(1)﻿(a): omit member of the Police and substitute Police employee.
 
 ### Coroners Act 2006 (2006 No 38)
 
@@ -78,23 +76,23 @@ Section 43(2): omit rank and substitute level of position.
 
 ### Corrections Act 2004 (2004 No 50)
 
-Section 38(2)(b): omit member of the police or an officer of a police jail and substitute Police employee.
+Section 38(2)﻿(b): omit member of the police or an officer of a police jail and substitute Police employee.
 
 Section 38(4): omit an officer of a police jail or a member of the police and substitute a Police employee.
 
-Section 38(4)(b): omit officer of a police jail or member of the police and substitute Police employee.
+Section 38(4)﻿(b): omit officer of a police jail or member of the police and substitute Police employee.
 
 Section 38(8): omit member of the police and substitute Police employee.
 
 ### Criminal Justice Act 1985 (1985 No 120)
 
-Section 138(2)(c): omit member of the Police and substitute Police employee.
+Section 138(2)﻿(c): omit member of the Police and substitute Police employee.
 
 Section 141: omit member of the Police in each place it appears and substitute in each case Police employee.
 
 ### Criminal Records (Clean Slate) Act 2004 (2004 No 36)
 
-Section 19(3)(c): omit member of the police and substitute Police employee.
+Section 19(3)﻿(c): omit member of the police and substitute Police employee.
 
 ### Crimes Act 1961 (1961 No 64)
 
@@ -102,15 +100,11 @@ Definition of **constable** in section 2: repeal and substitute:
 
 **constable** has the meaning given in section 4 of the Policing Act 2008
 
-.
-
 Section 312Q: omit section 65 of the Police Act 1958 and substitute section 101 of the Policing Act 2008.
 
 Section 312Q: insert after paragraph (g):
 
-- **(ga)** the number of occasions on which the police used an interception device in reliance on section 216B(3)(b):
-
-.
+- **(ga)** the number of occasions on which the police used an interception device in reliance on section 216B(3)﻿(b):
 
 Section 312Q: insert after paragraph (k):
 
@@ -121,8 +115,6 @@ Section 312Q: insert after paragraph (k):
   - **(ii)** the reason for each authorisation; and
 
   - **(iii)** the number of persons (if any) arrested as a result of that authorisation; and
-
-.
 
 Section 317B(1): omit rank and substitute level of position.
 
@@ -144,7 +136,7 @@ Section 23(6): omit member of the Police and substitute Police employee.
 
 ### Electoral Act 1993 (1993 No 87)
 
-Section 52(1)(b): omit members and substitute employees.
+Section 52(1)﻿(b): omit members and substitute employees.
 
 ### Equal Pay Act 1972 (1972 No 118)
 
@@ -176,7 +168,7 @@ Section 15(4): repeal and substitute the following subsection:
 
 Section 16: omit member of the Police and substitute Police employee.
 
-Section 20(1)(a): omit member of the Police and substitute Police employee.
+Section 20(1)﻿(a): omit member of the Police and substitute Police employee.
 
 Section 21(2): omit member of the Police and substitute Police employee.
 
@@ -223,7 +215,7 @@ Section 17(3): omit in accordance with any conciliation procedure established by
 
 Section 27(2): omit member of the Police and substitute Police employee.
 
-Section 28(2)(b): omit member of the Police and substitute Police employee.
+Section 28(2)﻿(b): omit member of the Police and substitute Police employee.
 
 ### Inspector-General of Intelligence and Security Act 1996 (1996 No 47)
 
@@ -231,7 +223,7 @@ Section 15(2): omit member of the Police in each place it appears and substitute
 
 ### International Crimes and International Criminal Court Act 2000 (2000 No 26)
 
-Section 29(3)(c): omit member of the police and substitute Police employee.
+Section 29(3)﻿(c): omit member of the police and substitute Police employee.
 
 Section 53(b): omit member of the police in each place it appears and substitute in each case Police employee.
 
@@ -239,11 +231,11 @@ Section 53(c): omit police officer and substitute Police employee.
 
 Section 77(3): omit section 57A of the Police Act 1958 and substitute section 37 of the Policing Act 2008.
 
-Section 97(2)(b)(i): omit member of the police and substitute Police employee.
+Section 97(2)﻿(b)﻿(i): omit member of the police and substitute Police employee.
 
-Section 141(1)(a): omit member of the police and substitute Police employee.
+Section 141(1)﻿(a): omit member of the police and substitute Police employee.
 
-Section 144(4)(a): omit member of the police and substitute Police employee.
+Section 144(4)﻿(a): omit member of the police and substitute Police employee.
 
 Section 146(a): omit member of the police and substitute Police employee.
 
@@ -263,7 +255,7 @@ Section 8(g): omit members and substitute employees.
 
 ### Land Transport Act 1998 (1998 No 110)
 
-Section 5(5)(c): omit member of the Police and substitute Police employee.
+Section 5(5)﻿(c): omit member of the Police and substitute Police employee.
 
 Section 15(2): omit section 51 of the Police Act 1958 and substitute section 48 of the Policing Act 2008.
 
@@ -275,7 +267,7 @@ Section 211(4): omit sworn or non-sworn member of the Police and substitute Poli
 
 Section 150(g): omit member of the New Zealand Police or and substitute Police employee or member of.
 
-Section 188(2)(e): omit member of the New Zealand Police or and substitute Police employee or member of.
+Section 188(2)﻿(e): omit member of the New Zealand Police or and substitute Police employee or member of.
 
 ### Local Government Act 1974 (1974 No 66)
 
@@ -283,25 +275,25 @@ Section 342A: repeal.
 
 ### Maritime Crimes Act 1999 (1999 No 56)
 
-Section 12(4)(b): omit member of the police and substitute Police employee.
+Section 12(4)﻿(b): omit member of the police and substitute Police employee.
 
 ### Medicines Act 1981 (1981 No 118)
 
-Section 49A(3)(h): omit Members of the Police and substitute Police employees.
+Section 49A(3)﻿(h): omit Members of the Police and substitute Police employees.
 
 ### Misuse of Drugs Act 1975 (1975 No 116)
 
-Section 5AA(3)(c): omit member of the police and substitute Police employee.
+Section 5AA(3)﻿(c): omit member of the police and substitute Police employee.
 
 Section 18A(1): omit section 57A of the Police Act 1958 and substitute section 37 of the Policing Act 2008.
 
-Section 20(3)(g): omit members of the Police and substitute Police employees.
+Section 20(3)﻿(g): omit members of the Police and substitute Police employees.
 
 ### Misuse of Drugs Amendment Act 1978 (1978 No 65)
 
 Section 15A(1): omit member of the Police and substitute Police employee.
 
-Section 16(1)(c): omit member of the Police and substitute Police employee.
+Section 16(1)﻿(c): omit member of the Police and substitute Police employee.
 
 Section 13M: omit section 65 of the Police Act 1958 and substitute section 101 of the Policing Act 2008.
 
@@ -311,7 +303,7 @@ Section 29: omit section 65 of the Police Act 1958 and substitute section 101 of
 
 ### National Parks Act 1980 (1980 No 66)
 
-Section 56E(1)(a): omit member of the Police and substitute Police employee.
+Section 56E(1)﻿(a): omit member of the Police and substitute Police employee.
 
 ### New Zealand Security Intelligence Service Act 1969 (1969 No 24)
 
@@ -343,8 +335,6 @@ Definition of **constable** in section 2: repeal and substitute:
 
 **constable** has the meaning given in section 4 of the Policing Act 2008
 
-.
-
 ### Sports Anti-Doping Act 2006 (2006 No 58)
 
 Section 28: omit member of the Police and substitute Police employee.
@@ -359,8 +349,6 @@ Definition of **constable** in section 2: repeal and substitute:
 
 **constable** has the meaning given in section 4 of the Policing Act 2008
 
-.
-
 Section 192: repeal.
 
 ### Tax Administration Act 1994 (1994 No 166)
@@ -369,11 +357,11 @@ Section 85K(5): omit member of the New Zealand Police and substitute Police empl
 
 ### Telecommunications (Residual Provisions) Act 1987 (1987 No 116)
 
-Section 10N(2)(a): omit member of the Police and substitute Police employee.
+Section 10N(2)﻿(a): omit member of the Police and substitute Police employee.
 
 Section 10O(2): omit member of the Police and substitute Police employee.
 
-Section 10O(3)(b): omit member of the Police and substitute Police employee.
+Section 10O(3)﻿(b): omit member of the Police and substitute Police employee.
 
 Section 10R(1): omit section 65 of the Police Act 1958 and substitute section 101 of the Policing Act 2008.
 
@@ -385,7 +373,7 @@ Section 44(3): omit rank and substitute level of position.
 
 Section 7: omit member of the police and substitute Police employee.
 
-Section 24(3)(a): omit member of the police and substitute Police employee.
+Section 24(3)﻿(a): omit member of the police and substitute Police employee.
 
 ### Volunteers Employment Protection Act 1973 (1973 No 25)
 

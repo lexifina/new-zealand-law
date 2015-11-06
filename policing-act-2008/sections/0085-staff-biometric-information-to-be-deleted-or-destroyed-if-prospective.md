@@ -10,4 +10,4 @@
 
     - **(ii)** in any event, no later than 12 months after the person ceases to be a Police employee or Police associate.
 
-- **(2)** The Commissioner must ensure that, promptly after the deletion or destruction of information under subsection (1) or section 82(6)(b), the person to whom the information relates (or his or her personal representative) is given written notice of its deletion or destruction.
+- **(2)** The Commissioner must ensure that, promptly after the deletion or destruction of information under subsection (1) or section 82(6)﻿(b), the person to whom the information relates (or his or her personal representative) is given written notice of its deletion or destruction.

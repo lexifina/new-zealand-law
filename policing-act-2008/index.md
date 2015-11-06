@@ -171,6 +171,8 @@
 
 #### Subpart 2: International policing
 
+> Heading: inserted, on 7 November 2015, by section 4 of the Policing Amendment Act 2015 (2015 No 108).
+
 
 *International policing: overseas operations*
 
@@ -187,6 +189,15 @@
 - [Section 93: Arrest and detention of offender](sections/0093-arrest-and-detention-of-offender.md)
 - [Section 94: Breach of code of conduct](sections/0094-breach-of-code-of-conduct.md)
 - [Section 95: Saving of jurisdiction](sections/0095-saving-of-jurisdiction.md)
+
+*International policing: information sharing to assist corresponding overseas agency*
+
+- [Section 95A: Interpretation](sections/0095a-interpretation.md)
+- [Section 95B: Disclosure of personal information](sections/0095b-disclosure-of-personal-information.md)
+- [Section 95C: Commissioner may issue directions to certain Police employees](sections/0095c-commissioner-may-issue-directions-to-certain-police-employees.md)
+- [Section 95D: Agency-to-agency agreements subject to consultation with Privacy Commissioner](sections/0095d-agency-to-agency-agreements-subject-to-consultation-with-privacy-commi.md)
+- [Section 95E: Publication of certain agency-to-agency agreements and directions](sections/0095e-publication-of-certain-agency-to-agency-agreements-and-directions.md)
+- [Section 95F: Saving for existing international disclosure instruments](sections/0095f-saving-for-existing-international-disclosure-instruments.md)
 
 #### Subpart 3: Miscellaneous provisions
 

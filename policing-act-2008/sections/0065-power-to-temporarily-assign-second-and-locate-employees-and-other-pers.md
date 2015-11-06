@@ -26,7 +26,7 @@
 
 - **(2)** Subsection (3) applies if—
 
-  - **(a)** the Commissioner assigns a person to a temporary position under subsection (1)(a) or assigns a person to a position under subsection (1)(b) without complying with sections 59(1) and 60(1); and
+  - **(a)** the Commissioner assigns a person to a temporary position under subsection (1)﻿(a) or assigns a person to a position under subsection (1)﻿(b) without complying with sections 59(1) and 60(1); and
 
   - **(b)** the person has occupied that position or been on that secondment for a period of at least 14 months.
 

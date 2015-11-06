@@ -18,4 +18,4 @@
 
     - **(ii)** a person designated by the chief executive of the Department of Labour.
 
-- **(3)** If the service organisation or the Commissioner fails to make nominations for the purposes of subclause (2)(a) or act in such a way that the committee cannot be established in accordance with subclause (2), the chief executive of the Department of Labour must appoint as members of the committee the people that the chief executive thinks fit.
+- **(3)** If the service organisation or the Commissioner fails to make nominations for the purposes of subclause (2)﻿(a) or act in such a way that the committee cannot be established in accordance with subclause (2), the chief executive of the Department of Labour must appoint as members of the committee the people that the chief executive thinks fit.

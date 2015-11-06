@@ -14,7 +14,7 @@ Regulation 27(v): omit section 57 of the Police Act 1958 in connection with the 
 
 ### Cremation Regulations 1973 (SR 1973/154)
 
-Regulation 7(1)(c): omit rank and substitute level of position.
+Regulation 7(1)﻿(c): omit rank and substitute level of position.
 
 Form D in Schedule 1: omit Rank and substitute Level of position.
 
@@ -31,13 +31,11 @@ Insert the following subclause:
 
 ### New Zealand Operational Service Medal Regulations 2002 (SR 2002/234)
 
-Regulation 4(d)(iii): omit : and substitute ; or.
+Regulation 4(d)﻿(iii): omit : and substitute ; or.
 
 Regulation 4(d): add the following subparagraph:
 
 - **(iv)** the New Zealand Police (within the meaning of the Policing Act 2008):
-
-.
 
 ### Sale of Liquor Regulations 1990 (SR 1990/61)
 

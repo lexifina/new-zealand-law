@@ -21,5 +21,5 @@
 ## History
 
 - Section 34: substituted, on 30 August 2011 (applying at all times from 1 October 2008), by section 6 of the Policing (Storage of Youth Identifying Particulars) Amendment Act 2011 (2011 No 65).
-- Section 34(3)(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 34(3)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 34(3)﻿(a): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 34(3)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

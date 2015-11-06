@@ -8,7 +8,7 @@
 
 - **(3)** Section 17 is amended by adding the following subsection:
 
-  - **(3)** The oath referred to in subsection (1)(a) is as follows:
+  - **(3)** The oath referred to in subsection (1)﻿(a) is as follows:
 
     *English form*
 
