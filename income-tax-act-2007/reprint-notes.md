@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Income Tax Amendment Act 2015
+
 Taxation (New Zealand Superannuation and Retirement Income) Act 2015
 
 Income Tax (Maximum Pooling Value) Order 2015

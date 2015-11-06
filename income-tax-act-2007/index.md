@@ -998,7 +998,7 @@
 - [Section DB 42: Property misappropriated by employees or service providers](sections/db-0042-property-misappropriated-by-employees-or-service-providers.md)
 - [Section DB 43: Making good loss from misappropriation by partners](sections/db-0043-making-good-loss-from-misappropriation-by-partners.md)
 - [Section DB 44: Restitution of stolen property](sections/db-0044-restitution-of-stolen-property.md)
-- [Section DB 45: Bribes paid to public officials](sections/db-0045-bribes-paid-to-public-officials.md)
+- [Section DB 45: Bribes](sections/db-0045-bribes.md)
 
 *Pollution control*
 
