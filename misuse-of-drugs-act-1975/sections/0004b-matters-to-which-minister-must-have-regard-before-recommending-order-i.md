@@ -6,7 +6,7 @@
 
   - **(b)** have regard to the matters set out in subsection (2).
 
-- **(2)** The matters that the Minister must have regard to under subsection (1)(b), and on which the Expert Advisory Committee on Drugs must give advice, are—
+- **(2)** The matters that the Minister must have regard to under subsection (1)﻿(b), and on which the Expert Advisory Committee on Drugs must give advice, are—
 
   - **(a)** the likelihood or evidence of drug abuse, including such matters as the prevalence of the drug, levels of consumption, drug seizure trends, and the potential appeal to vulnerable populations; and
 
@@ -30,7 +30,7 @@
 
   - **(b)** have regard to the matters in subsection (4).
 
-- **(4)** The matters that the Minister must have regard to under subsection (3)(b), and on which the Expert Advisory Committee on Drugs may give advice, are—
+- **(4)** The matters that the Minister must have regard to under subsection (3)﻿(b), and on which the Expert Advisory Committee on Drugs may give advice, are—
 
   - **(a)** the amount of the drug that could reasonably be possessed for personal use, including, without limitation, levels of consumption, the ability of the drug to create physical or psychological dependence, and the specific effects of the drug; and
 

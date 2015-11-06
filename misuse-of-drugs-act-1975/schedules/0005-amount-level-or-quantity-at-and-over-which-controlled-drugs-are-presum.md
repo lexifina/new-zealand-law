@@ -1,6 +1,6 @@
 # Schedule 5: Amount, level, or quantity at and over which controlled drugs are presumed to be for supply
 
-*Made under ss 2(1A), 6(1)(f)*
+*Made under ss 2(1A), 6(1)﻿(f)*
 
 ## **1**
 

@@ -32,7 +32,7 @@
 
   **Medical Officer of Health** means a Medical Officer of Health within the meaning of the Health Act 1956; and includes the officers referred to in section 22 of that Act
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
   **midwife** means a health practitioner who is, or is deemed to be, registered with the Midwifery Council established by section 114(3) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of midwifery
 
@@ -44,7 +44,7 @@
 
   - **(b)** for whom the Nursing Council has authorised a scope of practice that includes prescribing medicines
 
-  **Nursing Council** means the Nursing Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003
+  **Nursing Council** means the Nursing Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003
 
   **optometrist** means a person—
 
@@ -52,7 +52,7 @@
 
   - **(b)** for whom the Optometrists and Dispensing Opticians Board has authorised a scope of practice that includes prescribing medicines
 
-  **Optometrists and Dispensing Opticians Board** means the Optometrists and Dispensing Opticians Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003
+  **Optometrists and Dispensing Opticians Board** means the Optometrists and Dispensing Opticians Board continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003
 
   **pharmacist** means a health practitioner who is, or is deemed to be, registered with the Pharmacy Council established by section 114(5) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of pharmacy
 

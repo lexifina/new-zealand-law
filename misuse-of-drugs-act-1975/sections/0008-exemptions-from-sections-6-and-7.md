@@ -70,24 +70,24 @@
 - Section 8(1): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
 - Section 8(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 8(1): amended, on 22 October 2003, by section 3(1) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
-- Section 8(1): amended, on 28 August 1990, by section 14(1)(a) of the Nurses Amendment Act 1990 (1990 No 107).
-- Section 8(1): amended, on 28 August 1990, by section 14(1)(b) of the Nurses Amendment Act 1990 (1990 No 107).
-- Section 8(2)(a): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
-- Section 8(2)(aa): repealed, on 1 July 2014, by section 42(2) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2)(b): replaced, on 22 October 2003, by section 3(2) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
-- Section 8(2)(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 8(2)(b)(iii): amended, on 1 July 2014, by section 42(3) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2)(ba): repealed, on 1 July 2014, by section 42(4) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2)(da): repealed, on 1 July 2014, by section 42(5) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2)(e): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
-- Section 8(2)(f): replaced, on 1 July 1983, by section 32 of the Health Reforms (Transfers) Act 1993 (1993 No 23).
-- Section 8(2)(f): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 8(2)(g): replaced, on 1 July 1993, by section 32 of the Health Reforms (Transfers) Act 1993 (1993 No 23).
-- Section 8(2)(l): inserted, on 15 November 2000, by section 8 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
-- Section 8(2)(l)(i): amended, on 1 July 2014, by section 42(6) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2)(l)(ii): amended, on 1 July 2014, by section 42(6) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 8(1): amended, on 28 August 1990, by section 14(1)﻿(a) of the Nurses Amendment Act 1990 (1990 No 107).
+- Section 8(1): amended, on 28 August 1990, by section 14(1)﻿(b) of the Nurses Amendment Act 1990 (1990 No 107).
+- Section 8(2)﻿(a): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
+- Section 8(2)﻿(aa): repealed, on 1 July 2014, by section 42(2) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 8(2)﻿(b): replaced, on 22 October 2003, by section 3(2) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
+- Section 8(2)﻿(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 8(2)﻿(b)﻿(iii): amended, on 1 July 2014, by section 42(3) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 8(2)﻿(ba): repealed, on 1 July 2014, by section 42(4) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 8(2)﻿(da): repealed, on 1 July 2014, by section 42(5) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 8(2)﻿(e): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
+- Section 8(2)﻿(f): replaced, on 1 July 1983, by section 32 of the Health Reforms (Transfers) Act 1993 (1993 No 23).
+- Section 8(2)﻿(f): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 8(2)﻿(g): replaced, on 1 July 1993, by section 32 of the Health Reforms (Transfers) Act 1993 (1993 No 23).
+- Section 8(2)﻿(l): inserted, on 15 November 2000, by section 8 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
+- Section 8(2)﻿(l)﻿(i): amended, on 1 July 2014, by section 42(6) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 8(2)﻿(l)﻿(ii): amended, on 1 July 2014, by section 42(6) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 8(2A): inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 8(2A)(a): amended, on 1 July 2014, by section 42(7) of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 8(2A)(a): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 8(2A)﻿(a): amended, on 1 July 2014, by section 42(7) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 8(2A)﻿(a): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 8(2B): inserted, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 8(3)(a): amended, on 2 September 1996, by section 4 of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+- Section 8(3)﻿(a): amended, on 2 September 1996, by section 4 of the Misuse of Drugs Amendment Act 1996 (1996 No 133).

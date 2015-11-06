@@ -34,8 +34,8 @@
 
 ## History
 
-- Section 13(1)(a): replaced, on 13 January 1988, by section 3 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
-- Section 13(1)(aa): replaced, on 22 June 2005, by section 13(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 13(1)﻿(a): replaced, on 13 January 1988, by section 3 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 13(1)﻿(aa): replaced, on 22 June 2005, by section 13(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 13(2A): inserted, on 22 June 2005, by section 13(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 13(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 13(4): inserted, on 22 June 2005, by section 13(3) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).

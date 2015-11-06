@@ -42,8 +42,8 @@
 
 - Section 22 heading: amended, on 21 August 1997, by section 2 of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
 - Section 22(1A): inserted, on 13 January 1988, by section 4(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
-- Section 22(1A): amended, on 9 August 2011, by section 6(1)(a) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
-- Section 22(1A): amended, on 9 August 2011, by section 6(1)(b) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 22(1A): amended, on 9 August 2011, by section 6(1)﻿(a) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 22(1A): amended, on 9 August 2011, by section 6(1)﻿(b) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 22(2): replaced, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
 - Section 22(3): replaced, on 9 August 2011, by section 6(2) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 22(4): inserted, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).

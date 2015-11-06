@@ -22,8 +22,8 @@
 
 ## History
 
-- Section 10(1)(a): amended, on 22 June 2005, by section 9 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 10(1)(b): amended, on 22 June 2005, by section 9 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 10(1)﻿(a): amended, on 22 June 2005, by section 9 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 10(1)﻿(b): amended, on 22 June 2005, by section 9 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 10(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 10(3): repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 10(4): amended, on 12 May 1998, by section 4 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).

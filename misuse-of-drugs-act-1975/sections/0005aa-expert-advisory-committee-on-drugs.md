@@ -51,7 +51,7 @@
 ## History
 
 - Section 5AA: inserted, on 15 November 2000, by section 5 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
-- Section 5AA(2)(b)(ii): replaced, on 22 June 2005, by section 7(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 5AA(2)(b)(iii): inserted, on 22 June 2005, by section 7(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 5AA(3)(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
-- Section 5AA(3)(ca): inserted, on 22 June 2005, by section 7(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 5AA(2)﻿(b)﻿(ii): replaced, on 22 June 2005, by section 7(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 5AA(2)﻿(b)﻿(iii): inserted, on 22 June 2005, by section 7(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 5AA(3)﻿(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 5AA(3)﻿(ca): inserted, on 22 June 2005, by section 7(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).

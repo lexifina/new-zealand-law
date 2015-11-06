@@ -28,8 +28,8 @@
 - [Section 12A: Equipment, material, and substances used in production or cultivation of controlled drugs](sections/0012a-equipment-material-and-substances-used-in-production-or-cultivation-of.md)
 - [Section 12AB: Offence to knowingly import or export precursor substances for unlawful use](sections/0012ab-offence-to-knowingly-import-or-export-precursor-substances-for-unlawfu.md)
 - [Section 12AC: Offence to import or export precursor substance without reasonable excuse](sections/0012ac-offence-to-import-or-export-precursor-substance-without-reasonable-exc.md)
-- [Section 12B: Laundering proceeds of drug offences](sections/0012b-laundering-proceeds-of-drug-offences.md)
-- [Section 12BA: Charges for money laundering](sections/0012ba-charges-for-money-laundering.md)
+- [Section 12B: Laundering proceeds of drug offences](sections/0012b-laundering-proceeds-of-drug-offences.md) *(repealed)*
+- [Section 12BA: Charges for money laundering](sections/0012ba-charges-for-money-laundering.md) *(repealed)*
 - [Section 12C: Commission of offences outside New Zealand](sections/0012c-commission-of-offences-outside-new-zealand.md)
 - [Section 13: Miscellaneous offences](sections/0013-miscellaneous-offences.md)
 - [Section 14: Licences](sections/0014-licences.md)

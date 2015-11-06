@@ -26,9 +26,9 @@
 
   - **(b)** adding any substance, preparation, mixture, or article that is to be classified as a controlled drug to clause 1 of Schedule 5 and the amount, level, or quantity at and over which it is presumed to be for supply.
 
-- **(1C)** An Order in Council may not be made under subsection (1B)(a) in relation to a controlled drug unless the name or description of the controlled drug is, at the same time, being moved from Schedule 1, 2, or 3, or from a Part or clause of Schedule 1, 2, or 3 to another of those schedules, Parts, or clauses.
+- **(1C)** An Order in Council may not be made under subsection (1B)﻿(a) in relation to a controlled drug unless the name or description of the controlled drug is, at the same time, being moved from Schedule 1, 2, or 3, or from a Part or clause of Schedule 1, 2, or 3 to another of those schedules, Parts, or clauses.
 
-- **(1D)** An Order in Council may not be made under subsection (1B)(b) in relation to a substance, preparation, mixture, or article unless its name or description is, at the same time, being added to Schedule 1, 2, or 3.
+- **(1D)** An Order in Council may not be made under subsection (1B)﻿(b) in relation to a substance, preparation, mixture, or article unless its name or description is, at the same time, being added to Schedule 1, 2, or 3.
 
 - **(2)** An Order in Council made under subsection (1) or subsection (1B) may not come into force except in accordance with a commencement order made under section 4A.
 
@@ -54,5 +54,5 @@
 - Section 4(1D): inserted, on 22 June 2005, by section 4(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4(2): amended, on 22 June 2005, by section 4(3) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 4(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 4(4)(a): amended, on 22 June 2005, by section 4(5) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 4(4)(b): amended, on 22 June 2005, by section 4(5) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4(4)﻿(a): amended, on 22 June 2005, by section 4(5) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4(4)﻿(b): amended, on 22 June 2005, by section 4(5) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).

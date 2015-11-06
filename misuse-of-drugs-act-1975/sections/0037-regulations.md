@@ -62,11 +62,11 @@
 
 ## History
 
-- Section 37(1)(fa): inserted, on 22 October 2003, by section 6 of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
-- Section 37(1)(g): amended, on 1 July 2014, by section 47 of the Medicines Amendment Act 2013 (2013 No 141).
-- Section 37(1)(g): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
-- Section 37(1)(g): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 37(1)(g): amended, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
-- Section 37(1)(g): amended, on 28 August 1990, by section 18 of the Nurses Amendment Act 1990 (1990 No 107).
-- Section 37(1)(ga): inserted, on 13 January 1988, by section 7 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
-- Section 37(1)(gb): inserted, on 13 January 1988, by section 7 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 37(1)﻿(fa): inserted, on 22 October 2003, by section 6 of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
+- Section 37(1)﻿(g): amended, on 1 July 2014, by section 47 of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 37(1)﻿(g): amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).
+- Section 37(1)﻿(g): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 37(1)﻿(g): amended, on 15 October 1999, by section 16 of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 37(1)﻿(g): amended, on 28 August 1990, by section 18 of the Nurses Amendment Act 1990 (1990 No 107).
+- Section 37(1)﻿(ga): inserted, on 13 January 1988, by section 7 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 37(1)﻿(gb): inserted, on 13 January 1988, by section 7 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).

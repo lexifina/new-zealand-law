@@ -8,9 +8,9 @@
 
   - **(c)** section 12A; or
 
-  - **(ca)** section 12AB; or
+  - **(ca)** section 12AB.
 
-  - **(d)** section 12B.
+  - **(d)**
 
 - **(2)** No proceedings for an offence against subsection (1) may be brought unless—
 
@@ -29,5 +29,7 @@
 ## History
 
 - Section 12C: inserted, on 12 May 1998, by section 5 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
-- Section 12C(1)(ca): inserted, on 22 June 2005, by section 12 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 12C(1)﻿(ca): inserted, on 22 June 2005, by section 12 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 12C(1)﻿(ca): amended, on 7 November 2015, by section 6(1) of the Misuse of Drugs Amendment Act 2015 (2015 No 106).
+- Section 12C(1)﻿(d): repealed, on 7 November 2015, by section 6(2) of the Misuse of Drugs Amendment Act 2015 (2015 No 106).
 - Section 12C(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

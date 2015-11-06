@@ -9,7 +9,7 @@
 ## History
 
 - Section 34A: inserted, on 16 October 1978, by section 9 of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
-- Section 34A heading: amended, on 1 October 2008, pursuant to section 116(a)(iv) of the Policing Act 2008 (2008 No 72).
-- Section 34A(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 34A(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 34A(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 34A heading: amended, on 1 October 2008, pursuant to section 116(a)﻿(iv) of the Policing Act 2008 (2008 No 72).
+- Section 34A(1): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 34A(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 34A(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

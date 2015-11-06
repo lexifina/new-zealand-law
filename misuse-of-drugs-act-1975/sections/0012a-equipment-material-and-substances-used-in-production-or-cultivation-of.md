@@ -2,7 +2,7 @@
 
 - **(1)** Every person commits an offence against this Act who supplies, produces, or manufactures—
 
-  - **(a)** any equipment or material that is capable of being used in, or for, the commission of an offence against section 6(1)(b) or section 9; or
+  - **(a)** any equipment or material that is capable of being used in, or for, the commission of an offence against section 6(1)﻿(b) or section 9; or
 
   - **(b)** any precursor substance—
 
@@ -10,7 +10,7 @@
 
 - **(2)** Every person commits an offence against this Act who has in his or her possession—
 
-  - **(a)** any equipment or material that is capable of being used in, or for, the commission of an offence against section 6(1)(b) or section 9; or
+  - **(a)** any equipment or material that is capable of being used in, or for, the commission of an offence against section 6(1)﻿(b) or section 9; or
 
   - **(b)** any precursor substance—
 

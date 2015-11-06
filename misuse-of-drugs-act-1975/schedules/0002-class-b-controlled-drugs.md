@@ -36,19 +36,19 @@
 
 The isomers of the substances mentioned in clause 1 whenever the existence of such isomers is possible within the specific chemical designation.
 
-> Schedule 2 Part 1 clause 2: amended, on 31 May 2002, by clause 3(2)(a) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
+> Schedule 2 Part 1 clause 2: amended, on 31 May 2002, by clause 3(2)﻿(a) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
 
 ## *3*
 
 The esters and ethers of the substances mentioned in clause 1 and the esters and ethers of the isomers mentioned in clause 2 whenever the existence of such esters or ethers is possible.
 
-> Schedule 2 Part 1 clause 3: amended, on 31 May 2002, by clause 3(2)(b) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
+> Schedule 2 Part 1 clause 3: amended, on 31 May 2002, by clause 3(2)﻿(b) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
 
 ## *4*
 
 The salts of the substances mentioned in clause 1 and the salts of the isomers, esters, and ethers mentioned in clause 2 or clause 3.
 
-> Schedule 2 Part 1 clause 4: amended, on 31 May 2002, by clause 3(2)(c) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
+> Schedule 2 Part 1 clause 4: amended, on 31 May 2002, by clause 3(2)﻿(c) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
 
 ## *5*
 

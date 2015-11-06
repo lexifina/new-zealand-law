@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Misuse of Drugs Amendment Act 2015
+
 Medicines Amendment Act 2013 (2013 No 141): sections 41–47
 
 Psychoactive Substances Act 2013 (2013 No 53): section 110(1)
@@ -43,11 +45,7 @@ Misuse of Drugs (Classification of Ketamine) Order 2009
 
 Misuse of Drugs Amendment Act 2010
 
-Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): section 161(2)
-
-Criminal Proceeds (Recovery) Act 2009 (2009 No 8): section 212
-
-Policing Act 2008 (2008 No 72): sections 116(a)(i), (ii), (iv), (b), 130(1)
+Policing Act 2008 (2008 No 72): sections 116(a)﻿(i), (ii), (iv), (b), 130(1)
 
 Misuse of Drugs Amendment Act 2008
 

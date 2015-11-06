@@ -44,13 +44,13 @@
 
 - **(5)** For the purposes of paragraph (e) of subsection (1), if it is proved that a person has supplied a controlled drug to another person he shall until the contrary is proved be deemed to have sold that controlled drug to that other person.
 
-- **(6)** For the purposes of subsection (1)(f), a person is presumed until the contrary is proved to be in possession of a controlled drug for any of the purposes in subsection (1)(c), (d), or (e) if he or she is in possession of the controlled drug in an amount, level, or quantity at or over which the controlled drug is presumed to be for supply (*see* section 2(1A)).
+- **(6)** For the purposes of subsection (1)﻿(f), a person is presumed until the contrary is proved to be in possession of a controlled drug for any of the purposes in subsection (1)﻿(c), (d), or (e) if he or she is in possession of the controlled drug in an amount, level, or quantity at or over which the controlled drug is presumed to be for supply (*see* section 2(1A)).
 
 - **(7)**
 
 ## History
 
-- Section 6(1)(a): replaced, on 6 November 1986, by section 2 of the Misuse of Drugs Amendment Act 1986 (1986 No 102).
+- Section 6(1)﻿(a): replaced, on 6 November 1986, by section 2 of the Misuse of Drugs Amendment Act 1986 (1986 No 102).
 - Section 6(2): replaced, on 16 October 1978, by section 3(1) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
 - Section 6(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(2A): inserted, on 16 October 1978, by section 4(1) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
