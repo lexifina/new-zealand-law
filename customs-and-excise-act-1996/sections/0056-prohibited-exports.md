@@ -4,6 +4,14 @@
 
   - **(a)** all publications as defined in section 2 of the Films, Videos, and Publications Classification Act 1993 that are objectionable within the meaning of that Act in the hands of all persons and for all purposes; and
 
+  - **(ab)** goods designed, manufactured, or adapted with intent to facilitate the commission of a crime involving dishonesty; and
+
+  - **(ac)** goods that, having regard to all relevant circumstances, can reasonably be considered—
+
+    - **(i)** part of, or involved in, an attempt to commit a crime involving dishonesty to which section 72 of the Crimes Act 1961 applies; or
+
+    - **(ii)** related to a conspiracy to commit a crime involving dishonesty to which section 310 of the Crimes Act 1961 applies; and
+
   - **(b)** goods or electronic publications the exportation of which is prohibited by an order under subsection (2)﻿(a) or (b); and
 
   - **(c)** goods or electronic publications the exportation of which the Secretary has determined is prohibited under an order under subsection (2)﻿(c).
@@ -33,6 +41,8 @@
     - **(iii)** any information capable of being derived from them may be put.
 
 - **(2A)** For the purposes of this section,—
+
+  **crime involving dishonesty** has the same meaning as in section 2(1) of the Crimes Act 1961
 
   **military** includes any armed force, paramilitary force, Police force, or militia
 
@@ -103,12 +113,15 @@
 ## History
 
 - Section 56(1): substituted, on 22 February 2005, by section 41 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 56(1)﻿(ab): inserted, on 7 November 2015, by section 5(1) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
+- Section 56(1)﻿(ac): inserted, on 7 November 2015, by section 5(1) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
 - Section 56(1)﻿(b): substituted, on 6 March 2007, by section 8(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(1)﻿(c): added, on 6 March 2007, by section 8(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(1A): inserted, on 22 February 2005, by section 41 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 56(1A): amended, on 6 March 2007, by section 8(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(2): substituted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(2A): inserted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2A) *crime involving dishonesty*: inserted, on 7 November 2015, by section 5(2) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
 - Section 56(2B): inserted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(2C): inserted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(2D): inserted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).

@@ -6,9 +6,19 @@
 
   - **(b)** exports, or transports with intent to export, goods from New Zealand the exportation of which is prohibited by or under section 56; or
 
-  - **(c)** is knowingly concerned in any importation, exportation, transportation, shipment, unshipment, or landing of goods (other than objectionable publications) to which paragraph (a) or (b) applies; or
+  - **(c)** except for the conduct described in paragraph (cab), is knowingly concerned in any importation, exportation, transportation, shipment, unshipment, or landing of goods (other than objectionable publications) to which paragraph (a) or (b) applies; or
 
   - **(ca)** fails, in breach of section 56(2F), to inform the Secretary of Foreign Affairs and Trade that any goods or electronic publications he or she wishes to export are intended for or may have any of the uses described in an order made under section 56(2)﻿(c); or
+
+  - **(cab)** is knowingly concerned in any importation or exportation of—
+
+    - **(i)** goods that are designed, manufactured, or adapted with intent to facilitate the commission of a crime involving dishonesty; or
+
+    - **(ii)** goods that, having regard to all relevant circumstances, can reasonably be considered—
+
+      - **(A)** part of, or involved in, an attempt to commit a crime involving dishonesty to which section 72 of the Crimes Act 1961 applies; or
+
+      - **(B)** related to a conspiracy to commit a crime involving dishonesty to which section 310 of the Crimes Act 1961 applies; or
 
   - **(d)** without lawful justification or excuse, removes from a Customs controlled area imported goods the importation of which is prohibited by or under section 54; or
 
@@ -38,6 +48,8 @@
 
   - **(c)** in either case, to a fine of an amount not exceeding 3 times the value of the goods to which the offence relates.
 
+- **(2A)** Every person who commits an offence against subsection (1)﻿(cab) is liable on conviction to imprisonment for a term not exceeding 3 years.
+
 - **(3)** Every person who commits an offence against paragraph (a), (b), (ca), (d), or (f) of subsection (1) is liable on conviction,—
 
   - **(a)** in the case of an individual to a fine not exceeding $5,000; or
@@ -66,20 +78,26 @@
 
   - **(c)** is a **relevant offence** as defined in section 145A(1) of that Act (which relates to extraterritorial jurisdiction).
 
+- **(7)** In this section, **crime involving dishonesty** has the same meaning as in section 2(1) of the Crimes Act 1961.
+
 ## History
 
 - Section 209(1)﻿(a): amended, on 22 February 2005, by section 42(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(1)﻿(b): amended, on 22 February 2005, by section 42(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(1)﻿(c): amended, on 7 November 2015, by section 6(1) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
 - Section 209(1)﻿(c): amended, on 22 February 2005, by section 42(4) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(1)﻿(ca): inserted, on 6 March 2007, by section 20(1) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 209(1)﻿(cab): inserted, on 7 November 2015, by section 6(2) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
 - Section 209(1)﻿(d): amended, on 22 February 2005, by section 42(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(1)﻿(e): amended, on 22 February 2005, by section 42(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(1)﻿(e): amended, on 22 February 2005, by section 42(4) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(1A): substituted, on 17 September 2008, by section 12 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Section 209(1B): inserted, on 22 February 2005, by section 42(3) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(2A): inserted, on 7 November 2015, by section 6(3) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
 - Section 209(3): amended, on 6 March 2007, by section 20(2) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 209(4A): inserted, on 6 March 2007, by section 20(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 209(5): added, on 22 February 2005, by section 42(5) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 209(5)﻿(a): amended, on 7 May 2015, by section 4(1) of the Customs and Excise (Objectionable Publications) Amendment Act 2015 (2015 No 43).
 - Section 209(6): replaced, on 7 May 2015, by section 4(2) of the Customs and Excise (Objectionable Publications) Amendment Act 2015 (2015 No 43).
+- Section 209(7): inserted, on 7 November 2015, by section 6(4) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
