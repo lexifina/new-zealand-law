@@ -56,7 +56,7 @@
 
     - **(iv)** any offence under section 143B of the Tax Administration Act 1994; or
 
-    - **(v)** any serious offence (within the meaning of section 243(1) of the Crimes Act 1961):
+    - **(v)** any offence that is punishable by imprisonment for a term of 5 years or more and includes any act, wherever committed, that if committed in New Zealand would constitute an offence punishable by imprisonment for a term of 5 years or more:
 
   - **(c)** the enforcement of the Proceeds of Crime Act 1991 or the Criminal Proceeds (Recovery) Act 2009:
 
@@ -92,6 +92,7 @@
 - Section 79(1): amended, on 1 September 2014, by section 26(1)﻿(b) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 79(1A): inserted, on 1 September 2014, by section 26(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 79(1B): inserted, on 1 September 2014, by section 26(2) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 79(1B) *law enforcement purposes* paragraph (b)﻿(v): replaced, on 7 November 2015, by section 4 of the Limited Partnerships Amendment Act 2015 (2015 No 105).
 - Section 79(2): amended, on 1 September 2014, by section 26(3) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 79(2): amended, on 25 February 2012, by section 5 of the Limited Partnerships Amendment Act 2012 (2012 No 12).
 - Section 79(3): amended, on 1 September 2014, by section 26(3) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
