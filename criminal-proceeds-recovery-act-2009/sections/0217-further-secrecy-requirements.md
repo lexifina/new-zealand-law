@@ -4,6 +4,4 @@
 
   - **(dc)** where it is given to any authorised person (as defined in section 98(1) of the Criminal Proceeds (Recovery) Act 2009), be kept by the Commissioner as a permanent record:
 
-  .
-
-- **(2)** Section 87(5)(a)(i) is amended by inserting (gc), after (gb),.
+- **(2)** Section 87(5)﻿(a)﻿(i) is amended by inserting (gc), after (gb),.

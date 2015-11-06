@@ -6,6 +6,8 @@
 
   - **(b)** section 21 (application for restraining order on notice):
 
+  - **(ba)** section 22 (application for restraining order without notice):
+
   - **(c)** section 27 (registration of restraining orders on registers):
 
   - **(d)** section 28(1), (3), and (4) (conditions on restraining order):
@@ -42,7 +44,7 @@
 
   - **(c)** in any other case, obtains the leave of the court to appear at the hearing of the application.
 
-- **(5)** The court may grant special leave under subsection (3)(c) or (4)(c) if—
+- **(5)** The court may grant special leave under subsection (3)﻿(c) or (4)﻿(c) if—
 
   - **(a)** the applicant for relief or the person who is the subject of the foreign restraining order had good reasons—
 
@@ -55,3 +57,7 @@
     - **(i)** was required to make submissions to the person or body that made the foreign restraining order in a foreign country; or
 
     - **(ii)** at the time of the hearing at which the foreign restraining order was made by the court in a foreign country.
+
+## History
+
+- Section 134(1)﻿(ba): inserted, on 7 November 2015, by section 4 of the Criminal Proceeds (Recovery) Amendment Act 2015 (2015 No 99).

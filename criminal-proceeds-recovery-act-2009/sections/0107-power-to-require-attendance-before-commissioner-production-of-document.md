@@ -40,5 +40,5 @@
 
 ## History
 
-- Section 107(3)(c): amended, on 25 February 2012, by section 13(1) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
-- Section 107(3)(d): amended, on 25 February 2012, by section 13(2) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+- Section 107(3)﻿(c): amended, on 25 February 2012, by section 13(1) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+- Section 107(3)﻿(d): amended, on 25 February 2012, by section 13(2) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).

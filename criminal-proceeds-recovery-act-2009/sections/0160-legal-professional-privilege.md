@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 160(4)(a): amended, on 25 February 2012, by section 17(1) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+- Section 160(4)﻿(a): amended, on 25 February 2012, by section 17(1) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
 - Section 160(7): amended, on 25 February 2012, by section 17(2) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).

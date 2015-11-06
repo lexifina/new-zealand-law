@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 105(1)(a): amended, on 25 February 2012, by section 10 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
-- Section 105(1)(b): amended, on 25 February 2012, by section 10 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+- Section 105(1)﻿(a): amended, on 25 February 2012, by section 10 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+- Section 105(1)﻿(b): amended, on 25 February 2012, by section 10 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).

@@ -14,4 +14,4 @@
 
   - **(c)** the person’s conviction for an offence in connection with the activity has been quashed or set aside.
 
-- **(3)** Any expenses or outgoings used in connection with an activity of the kind described in subsection (1) must be disregarded for the purposes of calculating the value of any property, proceeds, or benefits under subsection (1)(b).
+- **(3)** Any expenses or outgoings used in connection with an activity of the kind described in subsection (1) must be disregarded for the purposes of calculating the value of any property, proceeds, or benefits under subsection (1)﻿(b).

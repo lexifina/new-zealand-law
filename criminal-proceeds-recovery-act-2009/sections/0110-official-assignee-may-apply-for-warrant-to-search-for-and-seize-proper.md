@@ -4,7 +4,7 @@
 
   - **(a)** that there are reasonable grounds for believing that property of the kind referred to in subsection (2) is in or on the place or thing, or will come into or onto the place or thing, while the warrant is in force; and
 
-  - **(b)** in the case of property referred to in subsection (2)(a), that the Official Assignee has complied with subsection (4).
+  - **(b)** in the case of property referred to in subsection (2)﻿(a), that the Official Assignee has complied with subsection (4).
 
 - **(2)** The property in respect of which a search warrant may be issued under subsection (1) is—
 
@@ -20,7 +20,7 @@
 
   - **(b)** before, on, or after the making of a restraining order or a forfeiture order.
 
-- **(4)** The Official Assignee may not make an application under subsection (1) in respect of any property referred to in subsection (2)(a) unless—
+- **(4)** The Official Assignee may not make an application under subsection (1) in respect of any property referred to in subsection (2)﻿(a) unless—
 
   - **(a)** the Official Assignee wishes to assess the nature and condition of any property that is the subject of an application for a restraining order to ensure that it is not at risk of damage, alteration, removal, or being treated in any other way to diminish its value; or
 

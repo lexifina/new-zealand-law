@@ -22,7 +22,7 @@
 
   - **(c)** in any other case, obtains the leave of the court to appear at the hearing of the application.
 
-- **(4)** The court may grant special leave under subsection (2)(c) or (3)(c) if—
+- **(4)** The court may grant special leave under subsection (2)﻿(c) or (3)﻿(c) if—
 
   - **(a)** the applicant for relief or the person who is the subject of the foreign forfeiture order had good reasons—
 

@@ -34,11 +34,11 @@
 
   - **(b)** must, if he or she does so, hold the proceeds of realising those assets until the expiry of the specified period.
 
-- **(4)** Subsection (1)(d)(ii) does not prevent the Official Assignee from recovering, by any lawful means, the balance of the maximum recoverable amount that remains due to the Crown, after the Crown is paid a sum less than the maximum recoverable amount under the provision.
+- **(4)** Subsection (1)﻿(d)﻿(ii) does not prevent the Official Assignee from recovering, by any lawful means, the balance of the maximum recoverable amount that remains due to the Crown, after the Crown is paid a sum less than the maximum recoverable amount under the provision.
 
 - **(5)** This section is subject to section 84 and any regulations made under section 173(d).
 
 ## History
 
-- Section 83(1)(b): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
-- Section 83(1)(c): replaced, on 1 August 2012, by section 5 of the Criminal Proceeds (Recovery) Amendment Act 2011 (2011 No 35).
+- Section 83(1)﻿(b): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 83(1)﻿(c): replaced, on 1 August 2012, by section 5 of the Criminal Proceeds (Recovery) Amendment Act 2011 (2011 No 35).

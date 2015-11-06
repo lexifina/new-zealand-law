@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 82(1)(b): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
-- Section 82(1)(c): replaced, on 1 August 2012, by section 4 of the Criminal Proceeds (Recovery) Amendment Act 2011 (2011 No 35).
+- Section 82(1)﻿(b): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 82(1)﻿(c): replaced, on 1 August 2012, by section 4 of the Criminal Proceeds (Recovery) Amendment Act 2011 (2011 No 35).

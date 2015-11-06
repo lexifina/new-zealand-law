@@ -4,7 +4,7 @@
 
   - **(a)** if the property was subject to a restraining order when the relevant search warrant was issued, after the expiry of the restraining order to which the property relates:
 
-  - **(b)** if the property is property referred to in section 101(2)(b) or 102(2)(a) that was not the subject of a restraining order when the relevant search warrant was issued, after—
+  - **(b)** if the property is property referred to in section 101(2)﻿(b) or 102(2)﻿(a) that was not the subject of a restraining order when the relevant search warrant was issued, after—
 
     - **(i)** the expiry of 28 days from the date on which the property comes into the control or custody of the Official Assignee; or
 

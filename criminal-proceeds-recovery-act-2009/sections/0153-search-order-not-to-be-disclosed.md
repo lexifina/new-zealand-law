@@ -8,19 +8,19 @@
 
   - **(c)** a lawyer, for the purpose of obtaining legal advice or representation in relation to the order.
 
-- **(2)** A person referred to in subsection (1)(a) must not disclose the existence or operation of the order except—
+- **(2)** A person referred to in subsection (1)﻿(a) must not disclose the existence or operation of the order except—
 
   - **(a)** to another person referred to in subsection (1); and
 
   - **(b)** for the purpose of the performance of his or her duties.
 
-- **(3)** A person referred to in subsection (1)(b) must not disclose the existence or operation of the order except—
+- **(3)** A person referred to in subsection (1)﻿(b) must not disclose the existence or operation of the order except—
 
   - **(a)** to another person referred to in subsection (1); and
 
   - **(b)** for the purpose of ensuring that the order is complied with or obtaining legal advice or representation in relation to the order.
 
-- **(4)** A person referred to in subsection (1)(c) must not disclose the existence or operation of the order except—
+- **(4)** A person referred to in subsection (1)﻿(c) must not disclose the existence or operation of the order except—
 
   - **(a)** to another person referred to in subsection (1); and
 

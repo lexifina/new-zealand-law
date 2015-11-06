@@ -12,4 +12,4 @@
 
 - **(3)** If a notice or other document is to be given to a partnership for the purposes of this Act, service on any one of the partners in accordance with subsections (1) and (2) is deemed to be service on the partnership.
 
-- **(4)** If a notice or other document is sent by post to a person in accordance with subsection (1)(c), it is deemed, in the absence of proof to the contrary, to have been given on the third day after the day on which it was posted.
+- **(4)** If a notice or other document is sent by post to a person in accordance with subsection (1)﻿(c), it is deemed, in the absence of proof to the contrary, to have been given on the third day after the day on which it was posted.

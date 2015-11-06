@@ -10,7 +10,7 @@
 
   - **(d)** any other expenses allowed by the court.
 
-- **(2)** Despite subsection (1)(d), a court may not allow any legal expenses to be met out of a respondent’s restrained property.
+- **(2)** Despite subsection (1)﻿(d), a court may not allow any legal expenses to be met out of a respondent’s restrained property.
 
 - **(3)** In determining whether or not to make a restraining order subject to a condition, the court must have regard to the ability of a respondent to meet the reasonable living costs, expenses, or debt concerned out of property that is not restrained property.
 

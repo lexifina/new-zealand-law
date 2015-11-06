@@ -1,6 +1,6 @@
 # Section 191: Protection of identity of persons making suspicious transaction reports
 
-- **(1)** Section 21(2)(b) is amended by omitting Proceeds of Crime Act 1991 and substituting Criminal Proceeds (Recovery) Act 2009.
+- **(1)** Section 21(2)﻿(b) is amended by omitting Proceeds of Crime Act 1991 and substituting Criminal Proceeds (Recovery) Act 2009.
 
 - **(2)** Section 21(2) is amended by repealing paragraphs (c) and (d) and substituting the following paragraphs:
 

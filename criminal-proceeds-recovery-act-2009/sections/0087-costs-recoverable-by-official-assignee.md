@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 87(1)(a): amended, on 25 February 2012, by section 6 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+- Section 87(1)﻿(a): amended, on 25 February 2012, by section 6 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).

@@ -14,7 +14,7 @@
 
   - **(b)** an authorised person referred to in paragraph (a) of the definition of **authorised person** in subsection (1) from disclosing any information held by the Department of Inland Revenue about a person whose name is supplied under paragraph (a) of this subsection to an authorised person referred to in paragraph (b) of that definition who requires the information for the purpose of establishing whether a prima facie case exists for taking civil recovery action under this Act.
 
-- **(3)** Information obtained under subsection (2)(b) must not be disclosed, except—
+- **(3)** Information obtained under subsection (2)﻿(b) must not be disclosed, except—
 
   - **(a)** to an authorised person; or
 

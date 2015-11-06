@@ -18,7 +18,7 @@
 
     - **(i)** any document or information required to be produced or supplied under section 105 or 107; or
 
-    - **(ii)** if paragraph (a)(iv) applies, any document or information that could have been sought under section 105 or 107.
+    - **(ii)** if paragraph (a)﻿(iv) applies, any document or information that could have been sought under section 105 or 107.
 
 ## History
 

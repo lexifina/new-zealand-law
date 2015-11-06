@@ -8,6 +8,6 @@
 
   - **(c)** profit forfeiture orders.
 
-- **(2)** Subsection (1) is subject to section 54(1)(b).
+- **(2)** Subsection (1) is subject to section 54(1)﻿(b).
 
 - **(3)** Nothing in this Act restricts a court from registering 1 or more foreign forfeiture orders in New Zealand in relation to the same instance of significant foreign criminal activity.
