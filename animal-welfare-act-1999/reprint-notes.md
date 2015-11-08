@@ -19,7 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Animal Welfare Amendment Act (No 2) 2015
+Animal Welfare Amendment Act (No 2) 2015
 
 Animal Welfare Amendment Act 2015
 
@@ -37,7 +37,7 @@ Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Veterinarians Act 2005 (2005 No 126): section 105
 
-Animal Welfare Amendment Act 2005 (2005 No 90)
+Animal Welfare Amendment Act 2005
 
 Supreme Court Act 2003 (2003 No 53): section 48(2)
 

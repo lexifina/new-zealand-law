@@ -14,6 +14,12 @@ In considering any application for the approval of a project and in setting, var
 
 - **(f)** the factors that have been taken into account in the choice of animal species; and
 
+- **(fa)** the extent to which there has been—
+
+  - **(i)** assessment of the suitability of using non-sentient or non-living alternatives in the project; and
+
+  - **(ii)** replacement of animals as subjects with suitable non-sentient or non-living alternatives; and
+
 - **(g)** whether the number of animals to be used is the minimum necessary to ensure a meaningful interpretation of the findings and the statistical validity of the findings; and
 
 - **(h)** whether adequate measures will be taken to ensure the general health and welfare of animals before, during, and after manipulation; and
@@ -31,3 +37,7 @@ In considering any application for the approval of a project and in setting, var
 - **(l)** whether there is a commitment to ensuring that findings of any experiment will be adequately used, promoted, or published; and
 
 - **(m)** any other matters that the committee considers relevant.
+
+## History
+
+- Section 100(fa): inserted, on 9 November 2015, by section 41(3) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).

@@ -60,7 +60,7 @@
 
 ## History
 
-- Section 124(1): replaced, on 9 August 2015, by section 46(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 124(1): replaced, on 9 August 2015, by section 46(1) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 124(3)﻿(a): replaced, on 10 May 2015, by section 46(2) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 124(5): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 124(6)﻿(aa): inserted, on 10 May 2015, by section 46(3) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
