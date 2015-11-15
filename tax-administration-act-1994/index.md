@@ -244,6 +244,7 @@
 - [Section 42B: Returns by look-through companies and owners of interests](sections/0042b-returns-by-look-through-companies-and-owners-of-interests.md)
 - [Section 43: Income tax returns and assessments by executors or administrators](sections/0043-income-tax-returns-and-assessments-by-executors-or-administrators.md)
 - [Section 43A: Non-active companies may be excused from filing returns](sections/0043a-non-active-companies-may-be-excused-from-filing-returns.md)
+- [Section 43B: Non-active trusts may be excused from filing returns](sections/0043b-non-active-trusts-may-be-excused-from-filing-returns.md)
 - [Section 44: Commissioner may in certain cases demand special returns, and make special assessments](sections/0044-commissioner-may-in-certain-cases-demand-special-returns-and-make-spec.md)
 - [Section 44A: Special returns by taxpayers affected by reduced deductions under Income Tax Act 2007](sections/0044a-special-returns-by-taxpayers-affected-by-reduced-deductions-under-inco.md)
 - [Section 44B: Special returns for financial arrangements](sections/0044b-special-returns-for-financial-arrangements.md)

@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111):
+Part 2
+
 Tax Administration Amendment Act 2015
 
 Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): sections 151–183

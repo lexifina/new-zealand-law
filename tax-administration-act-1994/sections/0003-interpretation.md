@@ -536,6 +536,8 @@
 
   **proceedings** means proceedings commenced before a hearing authority under Part 8 or Part 8A; and includes a document that a tax law requires to be filed with a hearing authority, or to be served on a person, in connection with the proceedings
 
+  **professional trustee**, in section 43B, means a person whose profession, employment, or business is or includes acting as a trustee or investing money on behalf of others
+
   **promoter** is defined in section 141EC
 
   **property**, in section 90, has the same meaning as in paragraph (b) of the definition of that term in section YA 1 of the Income Tax Act 2007
@@ -1124,6 +1126,7 @@
 - Section 3(1) *prescribed*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *primary employment earnings*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *proceedings*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(46) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *professional trustee*: inserted, on 16 November 2015, by section 20 of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section 3(1) *promoter*: inserted, on 7 September 2010, by section 126(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) *property*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *property*: amended, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(e) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
