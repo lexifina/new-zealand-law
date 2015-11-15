@@ -1,0 +1,31 @@
+# Section CB 16A: Main home exclusion for disposal within 2 years
+
+### Main home exclusion
+
+- **(1)** Section CB 6A does not apply to a person who disposes of residential land, if the land has been used predominantly, for most of the time the person owns the land, for a dwelling that was the main home for––
+
+  - **(a)** the person; or
+
+  - **(b)** a beneficiary of a trust, if the person is a trustee of the trust and––
+
+    - **(i)** a principal settlor of the trust does not have a main home; or
+
+    - **(ii)** if a principal settlor of the trust does have a main home, it is that main home which the person is disposing of.
+
+### When this section does not apply
+
+- **(2)** The exclusion in subsection (1) does not apply to a person who disposes of residential land if—
+
+  - **(a)** the exclusion has been used by the person 2 or more times within the 2 years immediately preceding the bright-line date for the residential land:
+
+  - **(b)** the person has engaged in a regular pattern of acquiring and disposing of residential land.
+
+### A definition
+
+- **(3)** In this section, **principal settlor** means, for a trust, a settlor whose settlements for the trust are the greatest or greatest equal, by market value.
+
+*Defined in this Act: beneficiary, bright-line date, dispose, dwelling, land, main home, person, principal settlor, residential land, settlement, settlor, trustee, year*
+
+## History
+
+- Section CB 16A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 8(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).

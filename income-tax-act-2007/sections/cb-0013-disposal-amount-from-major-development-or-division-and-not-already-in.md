@@ -4,7 +4,7 @@
 
 - **(1)** An amount that a person derives from disposing of land is income of the person if—
 
-  - **(a)** the amount is not income under any of sections CB 6 to CB 12 and CB 14; and
+  - **(a)** the amount is not income under any of sections CB 6A to CB 12 and CB 14; and
 
   - **(b)** the amount is derived in the following circumstances:
 
@@ -28,5 +28,6 @@
 
 ## History
 
+- Section CB 13(1)﻿(a): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 5(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section CB 13(2) heading: substituted, on 1 April 2008, by section 309 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CB 13(2): substituted, on 1 April 2008, by section 309 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

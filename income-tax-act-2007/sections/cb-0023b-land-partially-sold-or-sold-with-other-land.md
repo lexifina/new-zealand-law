@@ -1,6 +1,6 @@
 # Section CB 23B: Land partially sold or sold with other land
 
-Sections CB 6 to CB 23 apply to an amount derived from the disposal of land if the land is—
+Sections CB 6A to CB 23 apply to an amount derived from the disposal of land if the land is—
 
 - **(a)** part of the land to which the relevant section applies:
 
@@ -13,3 +13,4 @@ Sections CB 6 to CB 23 apply to an amount derived from the disposal of land if t
 ## History
 
 - Section CB 23B: inserted, on 1 April 2008, by section 313 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CB 23B: amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 9(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).

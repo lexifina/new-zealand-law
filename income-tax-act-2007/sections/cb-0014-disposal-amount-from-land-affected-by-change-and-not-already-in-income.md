@@ -4,7 +4,7 @@
 
 - **(1)** An amount that a person derives from disposing of land is income of the person if—
 
-  - **(a)** the amount is not income under any of sections CB 6 to CB 12; and
+  - **(a)** the amount is not income under any of sections CB 6A to CB 12; and
 
   - **(b)** the person disposed of the land within 10 years of acquiring it; and
 
@@ -51,3 +51,7 @@
 - **(3)** Subsection (1) is overridden by the exclusions for residential property in section CB 18 and for farm land in section CB 22.
 
 *Defined in this Act: amount, dispose, income, land, year*
+
+## History
+
+- Section CB 14(1)﻿(a): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 6(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).

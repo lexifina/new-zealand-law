@@ -38,10 +38,14 @@
 ### Revenue account property
 
 - **(6)** If the property is revenue account property of the amalgamating company but not revenue account property of the amalgamated company, the consideration for the disposal and acquisition is taken as the market value of the property at the time of the amalgamation.
-  But this subsection does not apply to land that is revenue account property merely because of the 10-year rule in sections CB 9 to CB 11and CB 14 (which relate to the disposal of land), in which case section FO 17(3) may apply.
+  But this subsection does not apply to land that is revenue account property merely because of the 2-year bright-line test or the 10-year rule in any of sections CB 6A, CB 9 to CB 11, and CB 14 (which relate to the disposal of land), in which case section FO 17(3) may apply.
 
 ### Depreciation loss
 
 - **(7)** An amalgamating company is allowed a deduction under section DV 15(3) (Amalgamated companies: property passing on resident’s restricted amalgamation) for an amount of depreciation loss for property transferred to the amalgamated company for the period beginning on the first day of the income year of amalgamation and ending on the day before the date of the amalgamation.
 
 *Defined in this Act: amalgamated company, amalgamating company, amortising property, amount, deduction, financial arrangement, income year, land, market value, resident’s restricted amalgamation, revenue account property, trading stock*
+
+## History
+
+- Section FO 10(6): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 16(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).

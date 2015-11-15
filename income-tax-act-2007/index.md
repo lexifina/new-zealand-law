@@ -94,6 +94,7 @@
 
 *Land*
 
+- [Section CB 6A: Disposal within 2 years: bright-line test for residential land](sections/cb-0006a-disposal-within-2-years-bright-line-test-for-residential-land.md)
 - [Section CB 6: Disposal: land acquired for purpose or with intention of disposal](sections/cb-0006-disposal-land-acquired-for-purpose-or-with-intention-of-disposal.md)
 - [Section CB 7: Disposal: land acquired for purposes of business relating to land](sections/cb-0007-disposal-land-acquired-for-purposes-of-business-relating-to-land.md)
 - [Section CB 8: Disposal: land used for landfill, if notice of election](sections/cb-0008-disposal-land-used-for-landfill-if-notice-of-election.md)
@@ -108,6 +109,7 @@
 
 *Exclusions for residential land*
 
+- [Section CB 16A: Main home exclusion for disposal within 2 years](sections/cb-0016a-main-home-exclusion-for-disposal-within-2-years.md)
 - [Section CB 16: Residential exclusion from sections CB 6 to CB 11](sections/cb-0016-residential-exclusion-from-sections-cb-6-to-cb-11.md)
 - [Section CB 17: Residential exclusion from sections CB 12 and CB 13](sections/cb-0017-residential-exclusion-from-sections-cb-12-and-cb-13.md)
 - [Section CB 18: Residential exclusion from section CB 14](sections/cb-0018-residential-exclusion-from-section-cb-14.md)
@@ -949,6 +951,8 @@
 
 *Premises or land costs*
 
+- [Section DB 18A: Ring-fenced allocations: disposal of residential land within 2 years](sections/db-0018a-ring-fenced-allocations-disposal-of-residential-land-within-2-years.md)
+- [Section DB 18AB: Deduction cap: disposal of residential land within 2 years to associated persons](sections/db-0018ab-deduction-cap-disposal-of-residential-land-within-2-years-to-associate.md)
 - [Section DB 18: Transaction costs: leases](sections/db-0018-transaction-costs-leases.md)
 - [Section DB 19: Expenses in application for resource consent](sections/db-0019-expenses-in-application-for-resource-consent.md)
 - [Section DB 20: Destruction of temporary building](sections/db-0020-destruction-of-temporary-building.md)
@@ -2587,6 +2591,7 @@
 
 - [Section FB 1: What this subpart does](sections/fb-0001-what-this-subpart-does.md)
 - [Section FB 2: Personal property](sections/fb-0002-personal-property.md)
+- [Section FB 3A: Residential land](sections/fb-0003a-residential-land.md)
 - [Section FB 3: Land acquired for certain purposes or under certain conditions](sections/fb-0003-land-acquired-for-certain-purposes-or-under-certain-conditions.md)
 - [Section FB 4: Land under scheme for major development or division](sections/fb-0004-land-under-scheme-for-major-development-or-division.md)
 - [Section FB 5: Disposal of land](sections/fb-0005-disposal-of-land.md)
@@ -2624,6 +2629,7 @@
 - [Section FC 6: Forestry assets transferred to close relatives](sections/fc-0006-forestry-assets-transferred-to-close-relatives.md)
 - [Section FC 7: Transfer of prepaid property](sections/fc-0007-transfer-of-prepaid-property.md)
 - [Section FC 8: Transfer of certain financial arrangements](sections/fc-0008-transfer-of-certain-financial-arrangements.md)
+- [Section FC 9: Residential land transferred to executor, administrator, or beneficiary on death of person](sections/fc-0009-residential-land-transferred-to-executor-administrator-or-beneficiary.md)
 
 #### Subpart FE: Interest apportionment on thin capitalisation
 
@@ -2918,6 +2924,8 @@
 
 > Heading: inserted, on 1 April 2015, by section 120 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
+> Heading: inserted (with effect on 1 October 2015), on 16 November 2015, by section 18 of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+
 
 *Arrangements involving dividend stripping*
 
@@ -3047,6 +3055,11 @@
 *Arrangements involving interest apportionment rules*
 
 - [Section GB 51: Proportionality between amount of debt and ownership interests](sections/gb-0051-proportionality-between-amount-of-debt-and-ownership-interests.md)
+
+**Arrangements involving residential land**
+
+- [Section GB 52: Arrangements involving residential land: companies’ shares](sections/gb-0052-arrangements-involving-residential-land-companies-shares.md)
+- [Section GB 53: Arrangements involving residential land: trusts](sections/gb-0053-arrangements-involving-residential-land-trusts.md)
 
 #### Subpart GC: Market value substituted
 

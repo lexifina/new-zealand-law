@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111):
+Part 1
+
 Income Tax Amendment Act 2015
 
 Taxation (New Zealand Superannuation and Retirement Income) Act 2015

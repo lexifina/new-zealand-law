@@ -13,4 +13,14 @@
 
 - **(2)** The transfer of property to the surviving spouse, civil union partner, or de facto partner of the deceased person, including any intervening transfer to an executor or administrator, is treated as a transfer of property under a settlement of relationship property under subpart FB (Transfers of relationship property).
 
-*Defined in this Act: close relative, de facto partner, settlement of relationship property, tax-base property*
+### Relationship with subject matter
+
+- **(3)** Section FC 9 overrides this section for certain transfers of residential land.
+
+*Defined in this Act: close relative, de facto partner, residential land, settlement of relationship property, tax-base property*
+
+## History
+
+- Section FC 3(3) heading: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 13(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FC 3(3): inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 13(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FC 3 list of defined terms *residential land*: inserted (with effect on 1 October 2015), on 16 November 2015, by section 13(2) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
