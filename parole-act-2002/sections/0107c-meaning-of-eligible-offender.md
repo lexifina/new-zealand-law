@@ -16,10 +16,17 @@
 
     - **(ii)** has, since that arrival, been in New Zealand for less than 6 months; and
 
-    - **(iii)** resides or intends to reside in New Zealand.
+    - **(iii)** resides or intends to reside in New Zealand; or
+
+  - **(c)** has been convicted of a relevant offence and in respect of that offence has been determined to be a returning prisoner under the Returning Offenders (Management and Information) Act 2015:
+
+  - **(d)** is a person to whom subpart 3 of Part 2 of the Returning Offenders (Management and Information) Act 2015 applies.
 
 - **(2)** To avoid doubt, and to confirm the retrospective application of this provision, despite any enactment or rule of law, an offender may be an eligible offender even if he or she committed a relevant offence, was most recently convicted, or became subject to release conditions or an extended supervision order before this Part and any amendments to it came into force.
 
 ## History
 
 - Section 107C: replaced, on 12 December 2014, by section 8 of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107C(1)﻿(b)﻿(iii): amended, on 18 November 2015, by section 35(2) of the Returning Offenders (Management and Information) Act 2015 (2015 No 112).
+- Section 107C(1)﻿(c): inserted, on 18 November 2015, by section 35(3) of the Returning Offenders (Management and Information) Act 2015 (2015 No 112).
+- Section 107C(1)﻿(d): inserted, on 18 November 2015, by section 35(3) of the Returning Offenders (Management and Information) Act 2015 (2015 No 112).
