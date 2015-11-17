@@ -14,11 +14,11 @@
 
 - **(3)** An officer who uses physical force for any of the purposes referred to in subsection (2) may not use any more physical force than is reasonably necessary in the circumstances.
 
-- **(4)** A resident who is taken to a prison under subsection (2)(b) may be detained in the prison, but if the resident's detention exceeds a period of 24 hours, the chief executive must, within the next working day after the day on which that period of 24 hours expires, apply to the court, in respect of the resident, for a prison detention order and an order under subsection (5).
+- **(4)** A resident who is taken to a prison under subsection (2)﻿(b) may be detained in the prison, but if the resident's detention exceeds a period of 24 hours, the chief executive must, within the next working day after the day on which that period of 24 hours expires, apply to the court, in respect of the resident, for a prison detention order and an order under subsection (5).
 
 - **(5)** If it appears to the court on the papers that the application for a prison detention order against the resident is properly made, the court may make an order (an **interim prison detention order**) ordering that, while that application is pending, the resident continue to be detained in the prison.
 
-- **(6)** Section 86 applies to a person who is taken to a prison under subsection (2)(b) or who is subject to an interim prison detention order as if the person were subject to a prison detention order.
+- **(6)** Section 86 applies to a person who is taken to a prison under subsection (2)﻿(b) or who is subject to an interim prison detention order as if the person were subject to a prison detention order.
 
 - **(7)** The interim prison detention order ceases to have effect when the application for the prison detention order is finally determined or is discontinued.
 

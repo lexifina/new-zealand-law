@@ -46,7 +46,7 @@ In this Act, unless the context otherwise requires,—
 
 **health assessor** means a health practitioner who—
 
-- **(a)** is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine, and who is a practising psychiatrist; or
+- **(a)** is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine, and who is a practising psychiatrist; or
 
 - **(b)** is a registered psychologist
 
@@ -110,7 +110,7 @@ In this Act, unless the context otherwise requires,—
 
 **public protection order** means an order made under section 13
 
-**registered psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
+**registered psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
 
 **residence** means a residence established under section 114
 
@@ -140,7 +140,7 @@ In this Act, unless the context otherwise requires,—
 
 **serious sexual or violent offending** means the commission of 1 or more serious sexual or violent offences
 
-**staff member**, in relation to a residence, means a person appointed under section 115(1)(c) or (2)(c)
+**staff member**, in relation to a residence, means a person appointed under section 115(1)﻿(c) or (2)﻿(c)
 
 **strip search** has the same meaning as in section 90 of the Corrections Act 2004
 

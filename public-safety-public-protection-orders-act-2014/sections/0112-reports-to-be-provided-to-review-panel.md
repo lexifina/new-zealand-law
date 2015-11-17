@@ -14,4 +14,4 @@
 
   - **(f)** any further or supplementary reports requested by the review panel, to be provided by any person, including the chief executive, the manager of the prison or the residence in which the person is detained, and any health assessor.
 
-- **(2)** The responsible clinician (or other health professional) referred to in subsection (1)(e) must, on request by the chief executive, supply a report on the person to the chief executive.
+- **(2)** The responsible clinician (or other health professional) referred to in subsection (1)﻿(e) must, on request by the chief executive, supply a report on the person to the chief executive.

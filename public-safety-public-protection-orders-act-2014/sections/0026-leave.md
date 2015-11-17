@@ -12,7 +12,7 @@
 
   - **(e)** for humanitarian reasons.
 
-- **(2)** In deciding whether to grant leave under subsection (1)(d) and (e), the chief executive must have regard to—
+- **(2)** In deciding whether to grant leave under subsection (1)﻿(d) and (e), the chief executive must have regard to—
 
   - **(a)** whether the risk of serious sexual or violent offending during the duration of the leave is reasonably manageable; and
 

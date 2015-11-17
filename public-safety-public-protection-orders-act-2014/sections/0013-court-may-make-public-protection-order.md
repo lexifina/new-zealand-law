@@ -10,7 +10,7 @@
 
     - **(ii)** in any other case, the respondent is left unsupervised.
 
-- **(2)** The court may not make a finding of the kind described in subsection (1)(b) unless satisfied that the respondent exhibits a severe disturbance in behavioural functioning established by evidence to a high level of each of the following characteristics:
+- **(2)** The court may not make a finding of the kind described in subsection (1)﻿(b) unless satisfied that the respondent exhibits a severe disturbance in behavioural functioning established by evidence to a high level of each of the following characteristics:
 
   - **(a)** an intense drive or urge to commit a particular form of offending:
 

@@ -12,6 +12,6 @@
 
 - **(2)** If, following a review under subsection (1), the manager proposes to make a change to the management plan, the manager must consult the resident about the proposed change.
 
-- **(3)** Where the review has been requested under subsection (1)(c) on behalf of the resident by another person, the consultation under subsection (2) must also include that other person.
+- **(3)** Where the review has been requested under subsection (1)﻿(c) on behalf of the resident by another person, the consultation under subsection (2) must also include that other person.
 
 - **(4)** After taking into account any views expressed in the course of the consultation under subsection (2), the manager may change any matter in the management plan that was the subject of that consultation.

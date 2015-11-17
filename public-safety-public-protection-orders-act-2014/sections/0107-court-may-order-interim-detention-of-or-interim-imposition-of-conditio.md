@@ -4,13 +4,13 @@
 
   - **(a)** a respondent is released from detention:
 
-  - **(b)** a respondent who is subject to an extended supervision order ceases to be subject to conditions of the kind referred to in section 7(1)(b) or (c):
+  - **(b)** a respondent who is subject to an extended supervision order ceases to be subject to conditions of the kind referred to in section 7(1)﻿(b) or (c):
 
   - **(c)** the respondent is brought before the court under section 106:
 
   - **(d)** the court gives a direction under section 12(2):
 
-  - **(e)** a respondent to whom section 7(1)(d) applies arrives in New Zealand.
+  - **(e)** a respondent to whom section 7(1)﻿(d) applies arrives in New Zealand.
 
 - **(2)** The court may, on an application by the chief executive, order that, until the application for a public protection order is finally determined, the respondent is to be detained by a person, and in a place, specified in the order.
 

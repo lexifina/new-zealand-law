@@ -10,4 +10,4 @@
 
   - **(b)** report the matter, together with any recommendations, to the manager.
 
-- **(4)** The inspector must send a copy of any report prepared under subsection (3)(b) to the chief executive.
+- **(4)** The inspector must send a copy of any report prepared under subsection (3)﻿(b) to the chief executive.

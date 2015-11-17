@@ -8,6 +8,4 @@
 
   - **(e)** a public protection order, a prison detention order, or a protective supervision order under the Public Safety (Public Protection Orders) Act 2014
 
-  .
-
 - **(4)** In Schedule 5, under the heading *Police records*, items relating to protection orders and restraining orders, replace offender's sentence and any post-sentence conditions with offender's sentence, any post-sentence conditions, or any order under the Public Safety (Public Protection Orders) Act 2014.

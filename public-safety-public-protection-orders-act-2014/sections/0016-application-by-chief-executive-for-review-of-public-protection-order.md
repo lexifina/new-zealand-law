@@ -10,7 +10,7 @@
 
   - **(d)** whenever the review panel directs the chief executive to apply.
 
-- **(2)** Despite subsection (1)(c), the court may direct that the chief executive apply for any subsequent reviews at intervals of not more than 10 years.
+- **(2)** Despite subsection (1)﻿(c), the court may direct that the chief executive apply for any subsequent reviews at intervals of not more than 10 years.
 
 - **(3)** For the purpose of calculating any period specified in subsection (1) or (2), if the court grants leave for an application under section 17, the period is suspended until the application is determined or withdrawn.
 

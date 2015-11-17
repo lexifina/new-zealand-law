@@ -1,6 +1,6 @@
 # Section 82: Resident to be informed of outcome of investigation
 
-- **(1)** On receiving a report on an investigation under section 81(3)(b), the manager must report in writing the outcome of the investigation to—
+- **(1)** On receiving a report on an investigation under section 81(3)﻿(b), the manager must report in writing the outcome of the investigation to—
 
   - **(a)** the resident whose rights were in issue in the investigation; and
 
