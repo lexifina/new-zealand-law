@@ -1,0 +1,47 @@
+# Section 4: Interpretation
+
+- **(1)** In this Act, unless the context otherwise requires,—
+
+  **1995 Act** means the Criminal Investigations (Bodily Samples) Act 1995
+
+  **chief executive** means the chief executive of the Department of Corrections
+
+  **Commissioner** means the Commissioner of Police
+
+  **constable** has the meaning given to it in section 4 of the Policing Act 2008
+
+  **court** means the District Court
+
+  **Customs place** has the meaning given to it in section 9(1) of the Customs and Excise Act 1996
+
+  **detain**, in relation to a person, includes to move the person to a Customs place, Police station, or any other place being used for Police purposes
+
+  **determination notice** means a notice served under section 19
+
+  **identifying particulars** has the same meaning as in section 32(5) of the Policing Act 2008
+
+  **overseas jurisdiction**—
+
+  - **(a)** excludes the islands and territories within the Realm of New Zealand; but
+
+  - **(b)** includes the self-governing state of the Cook Islands, the self-governing state of Niue, Tokelau, and the Ross Dependency
+
+  **Parole Act** means the Parole Act 2002
+
+  **Police** means the New Zealand Police
+
+  **release condition** means a standard release condition or a special condition
+
+  **relevant sentence** means the sentence referred to in section 17(1)﻿(b)
+
+  **returning offender** has the meaning given to it in section 7
+
+  **returning prisoner** has the meaning given to it in section 16
+
+  **sentence of life imprisonment** has the meaning given to it in section 24(3)
+
+  **special condition** means a condition imposed by a court under section 26(1) or 27(1)
+
+  **standard release condition** means a condition that is set out or referred to in section 25.
+
+- **(2)** In this Act, unless the context otherwise requires, a term that is used but not defined, but that is defined in the Parole Act, has the same meaning as in that Act.
