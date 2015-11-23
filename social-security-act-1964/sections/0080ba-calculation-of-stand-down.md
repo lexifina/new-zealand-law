@@ -16,11 +16,11 @@
 
   - **(a)** benefits except those described in paragraph (b) commence on the later of—
 
-    - **(i)** the day on which the stand down period ends; or
+    - **(i)** the day after the stand down period ends; or
 
     - **(ii)** the day on which the application for the benefit is received:
 
-  - **(b)** a benefit commences on the day on which the stand down period ends if the application for the benefit is received within 28 days after the date on which the person becomes entitled to the benefit, and the benefit is—
+  - **(b)** a benefit commences on the day after the stand down period ends if the application for the benefit is received within 28 days after the date on which the person becomes entitled to the benefit, and the benefit is—
 
     - **(i)** sole parent support; or
 
@@ -44,6 +44,8 @@
 - Section 80BA(1A): inserted, on 1 May 2005, by section 10(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 80BA(3)﻿(b): amended, on 3 June 1998, by section 9(1) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80BA(4): replaced (with effect on 1 April 1997), on 17 September 1997, by section 20(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 80BA(4)﻿(a)﻿(i): amended (with effect on 3 June 1998 (except as set out in section 5(2))), on 24 November 2015, by section 4(1) of the Social Security (Commencement of Benefits) Amendment Act 2015 (2015 No 113).
 - Section 80BA(4)﻿(a)﻿(i): amended, on 3 June 1998, by section 9(2)﻿(a) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80BA(4)﻿(a)﻿(ii): amended, on 3 June 1998, by section 9(2)﻿(a) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80BA(4)﻿(b): replaced, on 15 July 2013, by section 37 of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80BA(4)﻿(b): amended (with effect on 3 June 1998 (except as set out in section 5(2))), on 24 November 2015, by section 4(2) of the Social Security (Commencement of Benefits) Amendment Act 2015 (2015 No 113).
