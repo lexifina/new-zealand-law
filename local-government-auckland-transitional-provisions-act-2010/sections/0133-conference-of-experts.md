@@ -14,7 +14,7 @@
 
   - **(b)** the persons who attended the conference.
 
-- **(4)** A facilitator must act under subsection (3)(a) or (b) only if the Hearings Panel requires him or her to do so.
+- **(4)** A facilitator must act under subsection (3)﻿(a) or (b) only if the Hearings Panel requires him or her to do so.
 
 - **(5)** A report prepared under subsection (3) must not, without a person's consent, include any material that the person communicated or made available at the conference on a without-prejudice basis.
 

@@ -2,7 +2,7 @@
 
 - **(1)** The Hearings Panel must require the Auckland Council to make available for inspection, on its Internet site and at its offices,—
 
-  - **(a)** any written or electronic evidence, including further information provided under section 140(1)(d), received by the Panel during the Hearing; and
+  - **(a)** any written or electronic evidence, including further information provided under section 140(1)﻿(d), received by the Panel during the Hearing; and
 
   - **(b)** any written or electronic report provided to the Panel under section 131, 133, or 134.
 

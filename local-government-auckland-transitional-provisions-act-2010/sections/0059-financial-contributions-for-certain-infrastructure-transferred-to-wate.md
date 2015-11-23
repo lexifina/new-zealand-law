@@ -17,4 +17,4 @@
 ## History
 
 - Section 59(1): amended, on 12 December 2012, by section 4(1) of the Local Government (Auckland Transitional Provisions) Amendment Act 2012 (2012 No 109).
-- Section 59(1)(a): amended, on 12 December 2012, by section 4(2) of the Local Government (Auckland Transitional Provisions) Amendment Act 2012 (2012 No 109).
+- Section 59(1)﻿(a): amended, on 12 December 2012, by section 4(2) of the Local Government (Auckland Transitional Provisions) Amendment Act 2012 (2012 No 109).

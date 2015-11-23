@@ -18,7 +18,7 @@
 
     - **(ii)** any other provision of the RMA, or another enactment, that applies to the Council's preparation of the plan.
 
-- **(2)** To avoid doubt, when complying with subsection (1)(f) in respect of section 66 of the RMA, the Hearings Panel must ensure that regard has been had to the spatial plan for Auckland prepared and adopted under section 79 of the Local Government (Auckland Council) Act 2009.
+- **(2)** To avoid doubt, when complying with subsection (1)﻿(f) in respect of section 66 of the RMA, the Hearings Panel must ensure that regard has been had to the spatial plan for Auckland prepared and adopted under section 79 of the Local Government (Auckland Council) Act 2009.
 
 ## History
 

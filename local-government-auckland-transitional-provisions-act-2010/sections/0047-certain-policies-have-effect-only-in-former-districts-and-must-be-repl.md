@@ -6,7 +6,7 @@
 
   - **(b)** any policies of the existing local authorities included in the planning document prepared by the Transition Agency under section 19A of the Reorganisation Act in accordance with clause 4(4) of Schedule 2 of that Act; and
 
-  - **(c)** any policies or adjusted policies of the existing local authorities included in the planning document prepared by the Transition Agency under section 19A of the Reorganisation Act in accordance with clause 4(5)(b) or (c) of Schedule 2 of that Act.
+  - **(c)** any policies or adjusted policies of the existing local authorities included in the planning document prepared by the Transition Agency under section 19A of the Reorganisation Act in accordance with clause 4(5)﻿(b) or (c) of Schedule 2 of that Act.
 
 - **(2)** The policies have effect only within the former district of each of the existing local authorities.
 

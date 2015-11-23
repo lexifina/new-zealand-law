@@ -18,7 +18,7 @@
 
   - **(c)** the Auckland Council revokes it.
 
-- **(4)** The Auckland Council must use the special consultative procedure before confirming, amending, or revoking a bylaw under subsection (3)(a), (b), or (c).
+- **(4)** The Auckland Council must use the special consultative procedure before confirming, amending, or revoking a bylaw under subsection (3)﻿(a), (b), or (c).
 
 - **(5)** If section 159 of the Local Government Act 2002 applies to a bylaw confirmed or amended under this section, for the purposes of that section the date of the confirmation or amendment of the bylaw must be treated as if it were the date of the initial last review of the bylaw.
 

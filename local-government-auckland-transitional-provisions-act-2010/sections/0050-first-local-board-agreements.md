@@ -8,4 +8,4 @@
 
   - **(b)** subsection (3) of that section were omitted; and
 
-  - **(c)** the reference to the local board's estimated funding allocation in subsection (5)(c) of that section were a reference to the funding level in the budget estimated under section 19A(2)(b) of the Reorganisation Act.
+  - **(c)** the reference to the local board's estimated funding allocation in subsection (5)﻿(c) of that section were a reference to the funding level in the budget estimated under section 19A(2)﻿(b) of the Reorganisation Act.

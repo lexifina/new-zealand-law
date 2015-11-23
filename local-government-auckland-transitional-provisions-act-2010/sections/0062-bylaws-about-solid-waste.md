@@ -22,9 +22,9 @@
 
   - **(c)** the Auckland Council revokes it.
 
-- **(4)** The Auckland Council must use the special consultative procedure before confirming, amending, or revoking a bylaw under subsection (3)(a), (b), or (c).
+- **(4)** The Auckland Council must use the special consultative procedure before confirming, amending, or revoking a bylaw under subsection (3)﻿(a), (b), or (c).
 
-- **(5)** Section 58 of the Waste Minimisation Act 2008 applies to any bylaw described in subsection (1)(a)(i) confirmed or amended under this section as if the date of the confirmation or amendment of the bylaw were the date of the last review of the bylaw.
+- **(5)** Section 58 of the Waste Minimisation Act 2008 applies to any bylaw described in subsection (1)﻿(a)﻿(i) confirmed or amended under this section as if the date of the confirmation or amendment of the bylaw were the date of the last review of the bylaw.
 
 - **(6)** In this section, **bylaw** includes—
 

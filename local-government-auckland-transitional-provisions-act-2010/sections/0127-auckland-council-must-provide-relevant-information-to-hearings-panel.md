@@ -22,7 +22,7 @@
 
   - **(j)** the planning documents that are recognised by an iwi authority and lodged with the Council:
 
-  - **(k)** any amendments the Council makes to the proposed plan under section 124(2)(a):
+  - **(k)** any amendments the Council makes to the proposed plan under section 124(2)﻿(a):
 
   - **(l)** any other relevant information held by the Council that is requested by the Hearings Panel.
 

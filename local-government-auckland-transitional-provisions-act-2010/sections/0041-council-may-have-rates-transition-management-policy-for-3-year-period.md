@@ -8,7 +8,7 @@
 
   - **(a)** uniform (so that the same change limit applies to increases and decreases in rating liability); or
 
-  - **(b)** differential (so that the change limit that applies to increases in rating liability is different from the change limit that applies to decreases in rating liability), but only if the difference is calculated so that the expected net impact referred to in subsection (5)(c) is zero.
+  - **(b)** differential (so that the change limit that applies to increases in rating liability is different from the change limit that applies to decreases in rating liability), but only if the difference is calculated so that the expected net impact referred to in subsection (5)﻿(c) is zero.
 
 - **(4)** The change limit may be an actual amount or a proportion of the previous rates, or both, and, if a differential change limit, the positive and negative components may differ in amount or proportion, or both.
 

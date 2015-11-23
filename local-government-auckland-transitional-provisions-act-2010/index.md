@@ -286,6 +286,8 @@
 
 > Heading: inserted, on 4 September 2013, by section 6 of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
 
+> Heading: inserted, on 24 November 2015, by section 9 of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
+
 - [Section 115: Overview of this Part](sections/0115-overview-of-this-part.md)
 - [Section 116: Interpretation](sections/0116-interpretation.md)
 - [Section 117: Application of this Part](sections/0117-application-of-this-part.md)
@@ -374,6 +376,11 @@
 - [Section 167: Liability of members](sections/0167-liability-of-members.md)
 - [Section 168: Funding of Hearings Panel and related activities](sections/0168-funding-of-hearings-panel-and-related-activities.md)
 - [Section 169: Application of Local Government Official Information and Meetings Act 1987](sections/0169-application-of-local-government-official-information-and-meetings-act.md)
+
+*Validations*
+
+- [Section 170: Closing date for submissions to Council on proposed plan](sections/0170-closing-date-for-submissions-to-council-on-proposed-plan.md)
+- [Section 171: Concurrent hearing sessions held before 2015 amendments](sections/0171-concurrent-hearing-sessions-held-before-2015-amendments.md)
 
 ### Schedules
 

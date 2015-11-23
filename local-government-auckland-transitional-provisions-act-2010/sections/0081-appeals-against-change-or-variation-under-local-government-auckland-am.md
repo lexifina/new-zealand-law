@@ -6,4 +6,4 @@
 
   - **(a)** sections 38 to 43 of the Local Government (Auckland) Amendment Act 2004 had not been repealed by this Act; and
 
-  - **(b)** the Auckland Council had not adopted a spatial plan under Part 6 of the Local Government (Auckland Council) Act 2009 (so that section 80(2)(a) to (d) of this Act applies).
+  - **(b)** the Auckland Council had not adopted a spatial plan under Part 6 of the Local Government (Auckland Council) Act 2009 (so that section 80(2)﻿(a) to (d) of this Act applies).

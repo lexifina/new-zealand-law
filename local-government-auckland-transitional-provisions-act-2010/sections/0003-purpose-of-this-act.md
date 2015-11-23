@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 3(2)(c): amended, on 4 September 2013, by section 4(1) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
-- Section 3(2)(d): inserted, on 4 September 2013, by section 4(2) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 3(2)﻿(c): amended, on 4 September 2013, by section 4(1) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 3(2)﻿(d): inserted, on 4 September 2013, by section 4(2) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).

@@ -20,9 +20,11 @@
 
   - **(i)** the Council must attend the hearing sessions and otherwise assist the Hearings Panel with the task of the Hearing:
 
-  - **(j)** on the completion of the hearing of submissions, but no later than 50 working days before the expiry of 3 years from the date the Council notifies the proposed plan, the Hearings Panel must make recommendations to the Council on the proposed plan (unless that period is extended by the Minister for the Environment by up to 1 year):
+  - **(j)** no later than 50 working days before the expiry of 3 years from the date the Council notifies the proposed plan, the Hearings Panel must make recommendations to the Council on the proposed plan (unless that period is extended by the Minister for the Environment by up to 1 year):
 
-  - **(k)** the Council must make decisions on the recommendations of the Hearings Panel no later than 20 working days after receiving the recommendations (unless that period is extended by the Minister for the Environment by up to a further 20 working days) and publicly notify the recommendations of the Hearings Panel and the Council's decisions on the recommendations:
+  - **(ja)** the Hearings Panel may make recommendations to the Council in respect of a particular topic once it has finished hearing submissions on that topic:
+
+  - **(k)** after it has received all of the Hearings Panel’s recommendations, the Council must make decisions on the recommendations within 20 working days (unless that period is extended by the Minister for the Environment by up to a further 20 working days) and publicly notify the recommendations of the Hearings Panel and the Council's decisions on the recommendations:
 
   - **(l)** the proposed plan is amended in accordance with the Council's decisions on the recommendations and is deemed, subject to the appeal rights of submitters, to be approved or adopted, as the case may be:
 
@@ -38,3 +40,6 @@
 ## History
 
 - Section 115: inserted, on 4 September 2013, by section 6 of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 115(1)﻿(j): amended, on 24 November 2015, by section 10 of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
+- Section 115(1)﻿(ja): inserted, on 24 November 2015, by section 10 of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
+- Section 115(1)﻿(k): amended, on 24 November 2015, by section 10 of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).

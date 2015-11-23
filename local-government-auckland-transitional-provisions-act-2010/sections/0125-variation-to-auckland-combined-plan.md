@@ -6,11 +6,11 @@
 
 - **(3)** The Auckland Council must deal with the variation in accordance with clauses 1 to 8A and 16A(2), as modified by this section.
 
-- **(4)** Section 126 does not apply to the evaluation report prepared under section 32 of the RMA (referred to in clause 5(1)(a)), or any report prepared under section 165H(1A) of the RMA, in relation to the variation.
+- **(4)** Section 126 does not apply to the evaluation report prepared under section 32 of the RMA (referred to in clause 5(1)﻿(a)), or any report prepared under section 165H(1A) of the RMA, in relation to the variation.
 
 - **(5)** Clause 5(1A) and (1C) do not apply (meaning that copies of the public notice about the proposed variation need not be sent to ratepayers or other persons).
 
-- **(6)** Clause 5(2)(e) is modified so that the public notice must state—
+- **(6)** Clause 5(2)﻿(e) is modified so that the public notice must state—
 
   - **(a)** an address for service for written submissions; and
 

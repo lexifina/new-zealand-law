@@ -1,6 +1,6 @@
 # Section 102: Employees who neither accept nor decline offer of position that is not same or substantially similar or position at different location
 
-- **(1)** This section applies to employees who have been notified in accordance with section 100(4) and have neither accepted nor declined (by the date specified under section 100(4)(c)(iv)) an offer of a position—
+- **(1)** This section applies to employees who have been notified in accordance with section 100(4) and have neither accepted nor declined (by the date specified under section 100(4)﻿(c)﻿(iv)) an offer of a position—
 
   - **(a)** that is not the same or substantially similar with a new employer:
 

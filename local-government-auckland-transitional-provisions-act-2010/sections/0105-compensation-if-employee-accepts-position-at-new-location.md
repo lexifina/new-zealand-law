@@ -1,6 +1,6 @@
 # Section 105: Compensation if employee accepts position at new location
 
-- **(1)** If an employee referred to in section 101(1)(a) or (b) takes up a position at a new location (whether or not the new location is a different location as defined in section 98), the employee is entitled to—
+- **(1)** If an employee referred to in section 101(1)﻿(a) or (b) takes up a position at a new location (whether or not the new location is a different location as defined in section 98), the employee is entitled to—
 
   - **(a)** any compensation otherwise payable under the terms and conditions of employment applicable immediately before the close of 31 October 2010 as if the employee had continued to be employed by his or her existing employer; but
 
@@ -14,7 +14,7 @@
 | 12 kms or more, but less than 20 kms | $1,350 |
 | 20 kms or more | $2,000 |
 
-- **(2)** In the table in subsection (1)(b),—
+- **(2)** In the table in subsection (1)﻿(b),—
 
   **distance** means the shortest distance by road
 

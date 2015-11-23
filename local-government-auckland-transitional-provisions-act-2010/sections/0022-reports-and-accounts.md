@@ -30,4 +30,4 @@
 
   - **(e)** any other statements that may be necessary to fairly reflect the financial position of Watercare Services Limited and any subsidiaries of Watercare Services Limited, the resources available to them, and the financial results of their operations.
 
-- **(6)** Every report under subsection (4)(a) must contain the information necessary to enable an informed assessment of the operations of Watercare Services Limited and any subsidiaries of Watercare Services Limited, including a comparison of the performance of Watercare Services Limited and any subsidiaries with any relevant statement of corporate intent.
+- **(6)** Every report under subsection (4)﻿(a) must contain the information necessary to enable an informed assessment of the operations of Watercare Services Limited and any subsidiaries of Watercare Services Limited, including a comparison of the performance of Watercare Services Limited and any subsidiaries with any relevant statement of corporate intent.

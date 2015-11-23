@@ -6,7 +6,7 @@
 
   - **(a)** a chairperson; and
 
-  - **(b)** 3 to 7 other members.
+  - **(b)** 3 to 10 other members.
 
 - **(3)** The chairperson and other members must be appointed jointly by the Ministers after consulting the Auckland Council and the Independent Māori Statutory Board.
 
@@ -26,9 +26,11 @@
 
 - **(6)** A member must be appointed in accordance with section 162.
 
-- **(7)** To avoid doubt, the Ministers may appoint additional members after the initial appointment of members so long as the total number is no more than 7 members and a chairperson.
+- **(7)** To avoid doubt, the Ministers may appoint additional members after the initial appointment of members so long as the total number is no more than 10 members and a chairperson.
 
 - **(8)** The Ministers may appoint a member to replace a member who ceases to hold office.
+
+- **(8A)** The Ministers may appoint an additional member or a replacement member only after consulting the Auckland Council, the Independent Māori Statutory Board, and the chairperson of the Hearings Panel (or the existing members of the Hearings Panel if there is no chairperson).
 
 - **(9)** Subsections (4) to (6) apply to the appointment of an additional member or a replacement member.
 
@@ -41,3 +43,6 @@
 ## History
 
 - Section 161: inserted, on 4 September 2013, by section 6 of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 161(2)﻿(b): amended, on 24 November 2015, by section 7(1) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
+- Section 161(7): amended, on 24 November 2015, by section 7(1) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
+- Section 161(8A): inserted, on 24 November 2015, by section 7(2) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).

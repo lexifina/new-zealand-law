@@ -16,7 +16,7 @@ Until the end of 30 June 2012, Watercare Services Limited—
 
   - **(ii)** the financial position of its activities in relation to sewerage and the collection, treatment, and disposal of sewage and trade wastes:
 
-- **(d)** must ensure that the activities described in paragraph (c)(i) and (ii) are costed and priced separately:
+- **(d)** must ensure that the activities described in paragraph (c)﻿(i) and (ii) are costed and priced separately:
 
 - **(e)** must, at least 4 months before the end of each financial year, prepare and supply to the Auckland Council an indicative asset management plan for the next financial year that must describe the projected condition of its significant assets at the commencement of that year and outline the rationale for and nature, extent, and estimated costs of its proposed activities in respect of—
 
@@ -44,7 +44,7 @@ Until the end of 30 June 2012, Watercare Services Limited—
 
   - **(ii)** include in the draft statement of corporate intent a summary of its proposals for the matters dealt with in the plans referred to in subparagraph (i):
 
-- **(h)** must include in the statement of corporate intent completed under section 21 of this Act its decisions in respect of the matters dealt with in the plans referred to in paragraph (g)(i):
+- **(h)** must include in the statement of corporate intent completed under section 21 of this Act its decisions in respect of the matters dealt with in the plans referred to in paragraph (g)﻿(i):
 
 - **(i)** must give written notice to the Auckland Council of any proposed modifications of its then current statement of corporate intent and consider comments on the proposed modifications made by the Council:
 

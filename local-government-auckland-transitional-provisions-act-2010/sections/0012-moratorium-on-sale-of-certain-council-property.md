@@ -36,7 +36,7 @@
 
 - **(4)** In this section,—
 
-  **Auckland Council** or **Council** (except in subsection (2)(a)) includes—
+  **Auckland Council** or **Council** (except in subsection (2)﻿(a)) includes—
 
   - **(a)** a council-controlled organisation of the Auckland Council; and
 
@@ -46,4 +46,4 @@
 
 ## History
 
-- Section 12(2)(b): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 12(2)﻿(b): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).

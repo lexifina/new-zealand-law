@@ -1,6 +1,6 @@
 # Section 151: Designations and heritage orders of requiring authorities other than Auckland Council
 
-- **(1)** A decision of the Auckland Council that is notified to a requiring authority under section 148(4)(b) must be treated as if it were a recommendation notified under clause 9(1) of Schedule 1 of the RMA.
+- **(1)** A decision of the Auckland Council that is notified to a requiring authority under section 148(4)﻿(b) must be treated as if it were a recommendation notified under clause 9(1) of Schedule 1 of the RMA.
 
 - **(2)** The requiring authority must notify the Auckland Council as to whether it accepts or rejects the recommendation in whole or in part within 30 working days after the day on which it receives the recommendation.
 

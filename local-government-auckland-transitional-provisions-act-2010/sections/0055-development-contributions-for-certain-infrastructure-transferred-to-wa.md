@@ -18,6 +18,6 @@
 
   - **(b)** the capital expenditure of Watercare Services Limited were the capital expenditure of the Auckland Council.
 
-- **(4)** If the development contribution is not used for the purpose for which it was required by the close of 30 June 2019, the Auckland Council must refund or return it under section 209(1)(d) of the Local Government Act 2002.
+- **(4)** If the development contribution is not used for the purpose for which it was required by the close of 30 June 2019, the Auckland Council must refund or return it under section 209(1)﻿(d) of the Local Government Act 2002.
 
 - **(5)** Watercare Services Limited must reimburse the Auckland Council for any development contribution refunded or returned under section 209 of the Local Government Act 2002.

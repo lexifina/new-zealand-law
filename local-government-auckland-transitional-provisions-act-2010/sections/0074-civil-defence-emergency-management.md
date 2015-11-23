@@ -4,7 +4,7 @@
 
 - **(2)** The Civil Defence Emergency Management Co-ordinating Executive Group established by the CDEMG under section 20 of the Civil Defence Emergency Management Act 2002 continues to perform its functions as if—
 
-  - **(a)** section 20(1)(a) said the chief executive of the Auckland Council or a person acting on the chief executive's behalf; and
+  - **(a)** section 20(1)﻿(a) said the chief executive of the Auckland Council or a person acting on the chief executive's behalf; and
 
   - **(b)** the CDEMG had not been dissolved on 1 November 2010.
 

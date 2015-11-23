@@ -1,6 +1,6 @@
 # Section 100: Review of employment positions
 
-- **(1)** The chief executive must, in accordance with the change management plan developed in accordance with section 13(2)(b) of the Reorganisation Act,—
+- **(1)** The chief executive must, in accordance with the change management plan developed in accordance with section 13(2)﻿(b) of the Reorganisation Act,—
 
   - **(a)** review the position of persons employed by existing employers; and
 
@@ -26,7 +26,7 @@
 
   - **(a)** complete the review and make the necessary decisions under subsections (1) and (2); and
 
-  - **(b)** notify in writing each employee and the employee's existing employer of the decision made in relation to the employee in the terms of subsection (1)(b); and
+  - **(b)** notify in writing each employee and the employee's existing employer of the decision made in relation to the employee in the terms of subsection (1)﻿(b); and
 
   - **(c)** in the case of employees who are being offered positions with a new employer, notify each employee concerned—
 

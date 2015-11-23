@@ -10,11 +10,9 @@ Repeal.
 
 ### Goods and Services Tax Act 1985 (1985 No 141)
 
-Paragraph (b)(vii) of the definition of **local authority** in section 2(1): repeal and substitute:
+Paragraph (b)﻿(vii) of the definition of **local authority** in section 2(1): repeal and substitute:
 
 - **(vii)** Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009):
-
-.
 
 ### Government Roading Powers Act 1989 (1989 No 75)
 
@@ -28,13 +26,11 @@ Section 16(2): insert after paragraph (c):
 
 - **(ca)** 7 representatives appointed by the Auckland Council:
 
-.
-
-Section 16(2)(d)(i), (ii), (iii), (v), (vii), (viii), and (xii), and (f): repeal.
+Section 16(2)﻿(d)﻿(i), (ii), (iii), (v), (vii), (viii), and (xii), and (f): repeal.
 
 New section 16(2A): insert after subsection (2):
 
-- **(2A)** The representatives appointed in accordance with subsection (2)(ca) must—
+- **(2A)** The representatives appointed in accordance with subsection (2)﻿(ca) must—
 
   - **(a)** be members of—
 
@@ -58,11 +54,9 @@ The Auckland Council must store the Forum's records and make them available when
 
 Paragraph (b) of the definition of **council-controlled organisation** in section YA 1: omit the Auckland Regional Transport Authority (as established by section 7 of the Local Government (Auckland) Amendment Act 2004) and substitute Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009).
 
-Paragraph (b)(vii) of the definition of **local authority** in section YA 1: repeal and substitute:
+Paragraph (b)﻿(vii) of the definition of **local authority** in section YA 1: repeal and substitute:
 
 - **(vii)** Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009):
-
-.
 
 ### Land Transport Management Act 2003 (2003 No 118)
 
@@ -76,8 +70,6 @@ Section 5(1): insert in their appropriate alphabetical order:
 
 **Auckland Transport** means the entity established under section 38 of the Local Government (Auckland Council) Act 2009
 
-.
-
 Definition of **public road controlling authority** in section 5(1): repeal and substitute:
 
 **public road controlling authority**, in relation to a concession road or a toll road, means the following persons, regardless of whether any other person is also a controlling authority for the road:
@@ -87,8 +79,6 @@ Definition of **public road controlling authority** in section 5(1): repeal and 
 - **(b)** a territorial authority; or
 
 - **(c)** Auckland Transport
-
-.
 
 Definition of **regional council** in section 5(1): repeal and substitute:
 
@@ -102,8 +92,6 @@ Definition of **regional council** in section 5(1): repeal and substitute:
 
   - **(ii)** subpart 3 of Part 2 and Part 3, includes a unitary authority
 
-.
-
 Definition of **regional transport committee** in section 5(1): omit or clause 11 of Schedule 7.
 
 Definition of **road controlling authority** in section 5(1): repeal and substitute:
@@ -113,8 +101,6 @@ Definition of **road controlling authority** in section 5(1): repeal and substit
 - **(a)** in relation to a road, means the Minister, department of State, Crown entity, State enterprise, or territorial authority that controls the road; but
 
 - **(b)** in relation to a road within Auckland that is controlled by Auckland Transport, means Auckland Transport
-
-.
 
 Section 10(4) and (5): repeal.
 
@@ -134,7 +120,7 @@ Heading to section 15: omit *ARTA* and substitute *Auckland Transport*.
 
 Section 15: omit ARTA and substitute Auckland Transport.
 
-Section 15(a)(iii): insert and the Auckland regional land transport strategy after GPS.
+Section 15(a)﻿(iii): insert and the Auckland regional land transport strategy after GPS.
 
 Section 15(b): repeal.
 
@@ -212,17 +198,15 @@ Section 17: repeal and substitute:
 
 - **(4)** To include activities or combinations of activities in a national land transport programme, the programme must be in the form and contain the detail that the Agency prescribes in writing to Auckland Transport.
 
-- **(5)** The assessment under subsection (1)(d) must be in a form and contain the detail required by Auckland Transport, taking account of any prescription made by the Agency under subsection (4).
+- **(5)** The assessment under subsection (1)﻿(d) must be in a form and contain the detail required by Auckland Transport, taking account of any prescription made by the Agency under subsection (4).
 
-- **(6)** The assessment under subsection (1)(e) must be in a form and contain the detail required by Auckland Transport.
+- **(6)** The assessment under subsection (1)﻿(e) must be in a form and contain the detail required by Auckland Transport.
 
 Section 18: omit ARTA and substitute Auckland Transport.
 
 Section 18: insert after paragraph (a):
 
 - **(ab)** the Auckland Council, if affected; and
-
-.
 
 Section 18: add as subsection (2):
 
@@ -248,7 +232,7 @@ Section 18C: omit ARTA and substitute Auckland Transport.
 
 Section 18D: omit ARTA in each place where it appears and substitute in each case Auckland Transport.
 
-Section 18D(3)(b): omit ARTA's and substitute Auckland Transport's.
+Section 18D(3)﻿(b): omit ARTA's and substitute Auckland Transport's.
 
 Section 18E(7): omit the Auckland Region and substitute Auckland.
 
@@ -269,8 +253,6 @@ Section 23(4): omit and ARTA and substitute and Auckland Transport.
 Section 26(da): repeal and substitute:
 
 - **(da)** made from Auckland Transport's land transport disbursement account if the payment is made to the Auckland Council's land transport disbursement account; or
-
-.
 
 Section 35: omit ARTA, and substitute Auckland Transport,.
 
@@ -294,19 +276,15 @@ Section 65C: insert in its appropriate alphabetical order:
 
 **regional transport committee**, in relation to Auckland, means the Auckland Council
 
-.
-
-Section 65D(3)(b): repeal and substitute:
+Section 65D(3)﻿(b): repeal and substitute:
 
 - **(b)** in relation to Auckland, means Auckland (as defined in section 4(1) of the Local Government (Auckland Council) Act 2009
-
-.
 
 Section 65D(4): repeal.
 
 Section 65E(3) to (5): repeal.
 
-Section 65G(1)(d)(i): omit the Auckland Region in each place where it appears and substitute in each case Auckland.
+Section 65G(1)﻿(d)﻿(i): omit the Auckland Region in each place where it appears and substitute in each case Auckland.
 
 Section 65H(a): omit the Auckland Region includes ARTA and substitute Auckland, includes Auckland Transport.
 
@@ -382,7 +360,7 @@ Definition of **public authority** in section 2(1): omit the Auckland Regional A
 
 ### Local Electoral Act 2001 (2001 No 35)
 
-Section 111(1)(j): repeal and substitute:
+Section 111(1)﻿(j): repeal and substitute:
 
 - **(j)** exceed $70,000 if any local government area over which the election is held has a population smaller than 1 000 000 and larger than 249 999:
 
@@ -392,15 +370,13 @@ Section 111: insert after subsection (1):
 
 - **(1A)** The sum is—
 
-  - **(a)** $100,000 plus the amount prescribed under section 139(1)(ha) for each elector; or
+  - **(a)** $100,000 plus the amount prescribed under section 139(1)﻿(ha) for each elector; or
 
-  - **(b)** $100,000 plus 50 cents for each elector, if no amount is prescribed under section 139(1)(ha).
+  - **(b)** $100,000 plus 50 cents for each elector, if no amount is prescribed under section 139(1)﻿(ha).
 
 Section 139(1): insert after paragraph (h):
 
-- **(ha)** prescribing the amount for each elector for the purposes of section 111(1A)(a):
-
-.
+- **(ha)** prescribing the amount for each elector for the purposes of section 111(1A)﻿(a):
 
 ### Local Government Act 1974 (1974 No 66)
 
@@ -452,17 +428,15 @@ Definition of **waterworks** in section 5(1): repeal and substitute:
 
   - **(ii)** buildings, machinery, and appliances
 
-.
-
 Section 23(5): repeal and substitute:
 
 - **(5)** Despite subsection (1), the Auckland Council and the Chatham Islands Council are territorial authorities.
 
 Heading to section 225: omit *and network assets of Watercare Services Limited*.
 
-Section 225(1)(d): omit ; or.
+Section 225(1)﻿(d): omit ; or.
 
-Section 225(1)(e): repeal.
+Section 225(1)﻿(e): repeal.
 
 Section 226: omit or Watercare Services Limited.
 
@@ -486,8 +460,6 @@ Part 2 of Schedule 1: insert in their appropriate alphabetical order:
 The board established under Part 7 of the Local Government (Auckland Council) Act 2009
 
 The selection body established under Schedule 2 of the Local Government (Auckland Council) Act 2009
-
-.
 
 ### Local Legislation Act 1961 (1961 No 127)
 
@@ -519,7 +491,7 @@ Section 25(2): omit City.
 
 Section 27(2): omit City.
 
-Section 28(4)(b): omit City.
+Section 28(4)﻿(b): omit City.
 
 Section 30(1): omit City in each place where it appears.
 
@@ -545,19 +517,13 @@ Section 4: insert in their appropriate alphabetical order:
 
 **Auckland Transport** has the same meaning as in section 4(1) of the Local Government (Auckland Council) Act 2009
 
-.
-
-Paragraph (a)(i) of the definition of **regional council** in section 4: repeal and substitute:
+Paragraph (a)﻿(i) of the definition of **regional council** in section 4: repeal and substitute:
 
 - **(i)** Auckland Transport, in relation to Auckland; and
-
-.
 
 Paragraph (b) of the definition of **regional council** in section 4: repeal and substitute:
 
 - **(b)** does not include the Auckland Council
-
-.
 
 Heading to section 6: omit *ARTA* and substitute *Auckland Transport*.
 
@@ -567,19 +533,17 @@ Section 8(b): omit the Auckland region, the Auckland Regional and substitute Auc
 
 Section 9(6): omit (other than a territorial authority in the Auckland region).
 
-Section 11(1)(c)(i)(F): omit ARTA, the Auckland Regional Council and substitute Auckland Transport, the Auckland Council.
+Section 11(1)﻿(c)﻿(i)﻿(F): omit ARTA, the Auckland Regional Council and substitute Auckland Transport, the Auckland Council.
 
 Section 11(2) and (3): omit ARTA and substitute in each case Auckland Transport.
 
-Section 14(3)(d): omit the Auckland region, to the Auckland Regional and substitute Auckland, to the Auckland.
+Section 14(3)﻿(d): omit the Auckland region, to the Auckland Regional and substitute Auckland, to the Auckland.
 
-Section 20(1)(a): omit (and, in the case of ARTA, the Auckland Regional Council) and substitute (or, in the case of Auckland Transport, the Auckland Council).
+Section 20(1)﻿(a): omit (and, in the case of ARTA, the Auckland Regional Council) and substitute (or, in the case of Auckland Transport, the Auckland Council).
 
-Section 20(3)(d): repeal and substitute:
+Section 20(3)﻿(d): repeal and substitute:
 
 - **(d)** in the case of Auckland, to the Auckland Council, in accordance with section 22; or
-
-.
 
 Section 20(6): omit ARTA and substitute Auckland Transport.
 
@@ -587,9 +551,9 @@ Section 20(7): omit the Auckland region and substitute Auckland.
 
 Section 20(8): omit the Auckland region, ARTA and substitute Auckland, Auckland Transport.
 
-Section 20(8)(a): omit ARTA's and substitute Auckland Transport's.
+Section 20(8)﻿(a): omit ARTA's and substitute Auckland Transport's.
 
-Section 20(8)(b): omit Regional.
+Section 20(8)﻿(b): omit Regional.
 
 Section 22: omit Auckland Regional Council in each place where it appears and substitute in each case Auckland Council.
 
@@ -597,7 +561,7 @@ Section 22: omit ARTA in each place where it appears and substitute in each case
 
 Section 22(3): omit ARTA's and substitute Auckland Transport's.
 
-Section 22(3)(b): omit Local Government (Auckland) Amendment Act 2004 and substitute Local Government (Auckland Council) Act 2009.
+Section 22(3)﻿(b): omit Local Government (Auckland) Amendment Act 2004 and substitute Local Government (Auckland Council) Act 2009.
 
 Section 22(7): omit Auckland Regional Council's in each place where it appears and substitute in each case Auckland Council's.
 
@@ -613,7 +577,7 @@ Section 68: repeal.
 
 ### Rating Valuations Act 1998 (1998 No 69)
 
-Sections 60(2)(b) and 61(2): repeal.
+Sections 60(2)﻿(b) and 61(2): repeal.
 
 ### Reserves and Other Lands Disposal Act 1952 (1952 No 69)
 
@@ -675,7 +639,7 @@ Heading to section 8: omit *Corporation* and substitute *Auckland Council*.
 
 Section 8: omit Corporation in each place where it appears and substitute in each case Auckland Council.
 
-Section 8(2)(e): insert Auckland after terms and conditions as the.
+Section 8(2)﻿(e): insert Auckland after terms and conditions as the.
 
 Section 9: repeal.
 
@@ -741,9 +705,9 @@ Section 2: repeal.
 
 Section 3(1): insert Auckland after be lawful for the.
 
-Section 3(1)(a): omit Corporation of the City of Auckland and substitute Auckland Council.
+Section 3(1)﻿(a): omit Corporation of the City of Auckland and substitute Auckland Council.
 
-Section 3(1)(c): repeal.
+Section 3(1)﻿(c): repeal.
 
 Heading to section 4: omit *City of Auckland* and substitute *Auckland Council*.
 
@@ -819,8 +783,6 @@ Section 2: insert in its appropriate alphabetical order:
 
 **Auckland Council** means the local authority established by section 6(1) of the Local Government (Auckland Council) Act 2009
 
-.
-
 Section 4(2): omit Regional Authority and substitute Council.
 
 Section 5A: omit Regional Authority in each place where it appears and substitute in each case Council.
@@ -849,8 +811,6 @@ Section 4: insert in its appropriate alphabetical order:
 
 **Auckland Council** means the local authority established by section 6(1) of the Local Government (Auckland Council) Act 2009
 
-.
-
 Definition of *Auckland region* in section 4: omit region of the Auckland Regional Council and substitute district of the Auckland Council.
 
 Paragraph (d) of the definition of *revenue from rates* in section 4: repeal.
@@ -859,27 +819,27 @@ Section 7(2): omit Electoral College and substitute Auckland Council.
 
 Section 7(4): omit Electoral College in each place where it appears and substitute in each case Auckland Council.
 
-Section 7(6)(a): omit a contributing authority and substitute the Auckland Council.
+Section 7(6)﻿(a): omit a contributing authority and substitute the Auckland Council.
 
-Section 7(6)(b): omit a contributing authority and substitute the Auckland Council.
+Section 7(6)﻿(b): omit a contributing authority and substitute the Auckland Council.
 
-Section 7(6)(c): omit a contributing authority and substitute the Auckland Council.
+Section 7(6)﻿(c): omit a contributing authority and substitute the Auckland Council.
 
 Section 14(1): omit Electoral College and substitute Auckland Council.
 
-Section 14(1)(h): omit Electoral College and substitute Auckland Council.
+Section 14(1)﻿(h): omit Electoral College and substitute Auckland Council.
 
-Section 14(1)(i): omit Electoral College and substitute Auckland Council.
+Section 14(1)﻿(i): omit Electoral College and substitute Auckland Council.
 
 Section 15: omit Electoral College and substitute Auckland Council.
 
 Section 16(1): omit Electoral College and substitute Auckland Council.
 
-Section 16(3)(b): omit Electoral College and substitute Auckland Council.
+Section 16(3)﻿(b): omit Electoral College and substitute Auckland Council.
 
-Section 16(4)(a): omit Electoral College and substitute Auckland Council.
+Section 16(4)﻿(a): omit Electoral College and substitute Auckland Council.
 
-Section 16(4)(b): omit Electoral College and substitute Auckland Council.
+Section 16(4)﻿(b): omit Electoral College and substitute Auckland Council.
 
 Section 17(1): omit Electoral College and substitute Auckland Council.
 
@@ -897,9 +857,9 @@ Section 19(5): omit Electoral College and substitute Auckland Council.
 
 Section 19(6): omit Electoral College and substitute Auckland Council.
 
-Section 19(6)(a): omit Electoral College and substitute Auckland Council.
+Section 19(6)﻿(a): omit Electoral College and substitute Auckland Council.
 
-Section 19(6)(d): omit Electoral College and substitute Auckland Council.
+Section 19(6)﻿(d): omit Electoral College and substitute Auckland Council.
 
 Section 19(7): omit Electoral College and substitute Auckland Council.
 
@@ -907,23 +867,23 @@ Section 20(1): omit Electoral College and substitute Auckland Council.
 
 Section 20(2): omit Electoral College and substitute Auckland Council.
 
-Section 20(2)(b): omit each of the contributing authorities and.
+Section 20(2)﻿(b): omit each of the contributing authorities and.
 
 Section 21(1): omit Electoral College and substitute Auckland Council.
 
-Section 21(1)(d): omit Electoral College and substitute Auckland Council.
+Section 21(1)﻿(d): omit Electoral College and substitute Auckland Council.
 
-Section 21(1)(g): omit maximum total levy and substitute maximum levy.
+Section 21(1)﻿(g): omit maximum total levy and substitute maximum levy.
 
-Section 21(1)(h): omit Electoral College and substitute Auckland Council.
+Section 21(1)﻿(h): omit Electoral College and substitute Auckland Council.
 
 Section 21(2): omit Electoral College and substitute Auckland Council.
 
 Section 21(3): omit Electoral College and substitute Auckland Council.
 
-Section 25(2)(h): omit total in each place where it appears.
+Section 25(2)﻿(h): omit total in each place where it appears.
 
-Section 25(2)(i): omit total.
+Section 25(2)﻿(i): omit total.
 
 Section 25(4): omit total.
 
@@ -933,21 +893,21 @@ Heading to section 26: omit *Electoral College* and substitute *Auckland Council
 
 Section 26(1): omit the Electoral College and substitute a person appointed by the Auckland Council for the purpose.
 
-Section 26(1)(a): omit Electoral College and substitute Auckland Council.
+Section 26(1)﻿(a): omit Electoral College and substitute Auckland Council.
 
 Section 26(2): omit Electoral College and substitute Auckland Council.
 
-Section 27(1)(b): omit Electoral College, the specified amenities, and the contributing authorities and substitute Auckland Council and the specified amenities.
+Section 27(1)﻿(b): omit Electoral College, the specified amenities, and the contributing authorities and substitute Auckland Council and the specified amenities.
 
 Section 27(2): omit Electoral College and substitute Auckland Council.
 
 Section 27(3): repeal.
 
-Section 27(6)(c): omit Electoral College and substitute Auckland Council.
+Section 27(6)﻿(c): omit Electoral College and substitute Auckland Council.
 
-Section 27(6)(d): omit Electoral College's and substitute Auckland Council's.
+Section 27(6)﻿(d): omit Electoral College's and substitute Auckland Council's.
 
-Section 27(6)(d): omit total.
+Section 27(6)﻿(d): omit total.
 
 Heading to section 28: omit *Electoral College* and substitute *Auckland Council*.
 
@@ -963,11 +923,11 @@ Section 29(1): omit Electoral College and substitute Auckland Council.
 
 Section 29(1): omit total.
 
-Section 29(3)(a): omit Electoral College and substitute Auckland Council.
+Section 29(3)﻿(a): omit Electoral College and substitute Auckland Council.
 
-Section 29(4)(a): omit Electoral College and substitute Auckland Council.
+Section 29(4)﻿(a): omit Electoral College and substitute Auckland Council.
 
-Section 29(4)(c): omit total in each place where it appears.
+Section 29(4)﻿(c): omit total in each place where it appears.
 
 Section 29(5): omit total in each place where it appears.
 
@@ -975,7 +935,7 @@ Section 29(5): omit for the purpose of fixing the individual levies under sectio
 
 Section 29(6): omit total.
 
-Section 30(3)(c): omit each contributing authority and substitute the Auckland Council.
+Section 30(3)﻿(c): omit each contributing authority and substitute the Auckland Council.
 
 Heading above section 31: repeal.
 
@@ -1007,11 +967,11 @@ Heading to section 35: omit *individual levies* and substitute *levy*.
 
 Section 35(1): omit first and substitute second.
 
-Section 35(1)(a)(i): omit Electoral College's and substitute Auckland Council's.
+Section 35(1)﻿(a)﻿(i): omit Electoral College's and substitute Auckland Council's.
 
-Section 35(1)(a)(i): omit total.
+Section 35(1)﻿(a)﻿(i): omit total.
 
-Section 35(1)(a)(ii): omit total.
+Section 35(1)﻿(a)﻿(ii): omit total.
 
 Section 35(2): repeal and substitute:
 
@@ -1033,7 +993,7 @@ Section 36: repeal and substitute:
 
 Section 37: repeal.
 
-Section 40(3)(c): omit each contributing authority and substitute the Auckland Council.
+Section 40(3)﻿(c): omit each contributing authority and substitute the Auckland Council.
 
 Heading to section 41: omit *Contributing authority's* and substitute *Auckland Council's*.
 
@@ -1043,25 +1003,25 @@ Section 42(3): omit a contributing authority and substitute the Auckland Council
 
 Section 43(1): omit City.
 
-Section 43(2)(a)(ii): omit City.
+Section 43(2)﻿(a)﻿(ii): omit City.
 
 Subpart 6 of Part 2: repeal.
 
 Schedules 2 and 3: repeal.
 
-Clause 2(1)(a) in Schedule 4: omit body that appointed them and substitute Amenities Board.
+Clause 2(1)﻿(a) in Schedule 4: omit body that appointed them and substitute Amenities Board.
 
-Clause 2(1)(b) in Schedule 4: omit contributing authorities and substitute Auckland Council.
+Clause 2(1)﻿(b) in Schedule 4: omit contributing authorities and substitute Auckland Council.
 
 Clause 4(2) in Schedule 4: omit section 44 or.
 
-Clause 6(1)(d) in Schedule 4: omit a contributing authority and substitute the Auckland Council.
+Clause 6(1)﻿(d) in Schedule 4: omit a contributing authority and substitute the Auckland Council.
 
-Clause 6(1)(e) in Schedule 4: omit a contributing authority and substitute the Auckland Council.
+Clause 6(1)﻿(e) in Schedule 4: omit a contributing authority and substitute the Auckland Council.
 
-Clause 6(1)(f) in Schedule 4: omit a contributing authority and substitute the Auckland Council.
+Clause 6(1)﻿(f) in Schedule 4: omit a contributing authority and substitute the Auckland Council.
 
-Clause 7(1)(a) in Schedule 4: omit Electoral College and substitute Auckland Council.
+Clause 7(1)﻿(a) in Schedule 4: omit Electoral College and substitute Auckland Council.
 
 Clause 10(1) in Schedule 4: omit Electoral College and substitute Auckland Council.
 
@@ -1099,11 +1059,9 @@ Section 2: insert in its appropriate alphabetical order:
 
 **Auckland Council** means the local authority established by section 6(1) of the Local Government (Auckland Council) Act 2009
 
-.
-
 Definitions of *Auckland Museum Electoral College*, *contributing authorities*, and *Electoral College* in section 2: repeal.
 
-Section 4(1)(a): omit contributing authorities in accordance with section 13 of this Act and substitute Auckland Council.
+Section 4(1)﻿(a): omit contributing authorities in accordance with section 13 of this Act and substitute Auckland Council.
 
 Section 4(3): omit a contributing authority, the principal administrative officer of a contributing authority, an employee of a contributing authority who reports directly to the principal administrative officer and substitute the Auckland Council, the chief executive of the Auckland Council, an employee of the Auckland Council who reports directly to the chief executive.
 
@@ -1113,11 +1071,11 @@ Section 5(1): omit subsection (4) of this section and.
 
 Section 5(4) and (5): repeal.
 
-Section 7(8)(a): omit Electoral College pursuant to section 13 of this Act and substitute Auckland Council.
+Section 7(8)﻿(a): omit Electoral College pursuant to section 13 of this Act and substitute Auckland Council.
 
-Section 7(8)(b): omit Electoral College and substitute Auckland Council.
+Section 7(8)﻿(b): omit Electoral College and substitute Auckland Council.
 
-Section 12(2)(f): omit contributing authorities and substitute Auckland Council.
+Section 12(2)﻿(f): omit contributing authorities and substitute Auckland Council.
 
 Section 13: repeal.
 
@@ -1141,15 +1099,15 @@ Section 22(12): omit Electoral College and substitute Auckland Council,.
 
 Section 22(13): omit Electoral College in each place where it appears and substitute in each case Auckland Council.
 
-Section 22(15)(b): omit each contributing authority and substitute the Auckland Council.
+Section 22(15)﻿(b): omit each contributing authority and substitute the Auckland Council.
 
 Heading to section 23: omit *local authorities* and substitute *Auckland Council*.
 
 Section 23(1): omit contributing authorities and substitute Auckland Council.
 
-Section 23(2)(a): omit each contributing authority and substitute the Auckland Council.
+Section 23(2)﻿(a): omit each contributing authority and substitute the Auckland Council.
 
-Section 23(2)(b): omit each contributing authority and substitute the Auckland Council.
+Section 23(2)﻿(b): omit each contributing authority and substitute the Auckland Council.
 
 Section 23(3): repeal.
 
@@ -1169,7 +1127,7 @@ Section 27(1): omit Electoral College and substitute Auckland Council.
 
 Section 27(2): add and as if that section were not repealed by the Local Government Act 2002.
 
-Section 28(5)(b): omit each contributing authority and substitute the Auckland Council.
+Section 28(5)﻿(b): omit each contributing authority and substitute the Auckland Council.
 
 Heading to section 29: omit *Contributing authorities* and substitute *Auckland Council*.
 
@@ -1200,8 +1158,6 @@ Definition of **Authority** in section 2: repeal.
 Section 2: insert in its appropriate alphabetical order:
 
 **Council** means local authority established by section 6(1) of the Local Government (Auckland Council) Act 2009
-
-.
 
 Heading to section 3: omit *Authority* and substitute *Council*.
 
@@ -1249,11 +1205,9 @@ Section 3: insert in its appropriate alphabetical order:
 
 **Auckland Council** means the local authority established by section 6(1) of the Local Government (Auckland Council) Act 2009
 
-.
-
 Definitions of *contributing authorities* and *Electoral College* in section 3: repeal.
 
-Section 5(1)(a): omit contributing authorities under section 13 of the Auckland War Memorial Museum Act 1996 as if they were members of the Auckland Museum Trust Board appointed under section 4(1)(a) of that Act and substitute Auckland Council.
+Section 5(1)﻿(a): omit contributing authorities under section 13 of the Auckland War Memorial Museum Act 1996 as if they were members of the Auckland Museum Trust Board appointed under section 4(1)﻿(a) of that Act and substitute Auckland Council.
 
 Section 5(3): omit a contributing authority, the principal administrative officer of a contributing authority, an employee of a contributing authority who reports directly to the principal administrative officer and substitute the Auckland Council, the chief executive of the Auckland Council, an employee of the Auckland Council who reports directly to the chief executive.
 
@@ -1265,7 +1219,7 @@ Section 6(4) and (5): repeal.
 
 Section 7(4): omit except as provided in section 5(5) and (6).
 
-Section 13(2)(f): omit contributing authorities and substitute Auckland Council.
+Section 13(2)﻿(f): omit contributing authorities and substitute Auckland Council.
 
 Section 16(g): omit , and giving administrative support to, the Electoral College and substitute the Auckland Council.
 
@@ -1289,7 +1243,7 @@ Section 20(11): omit Electoral College and substitute Auckland Council.
 
 Section 20(12): omit Electoral College in each place where it appears and substitute in each case Auckland Council.
 
-Section 20(14)(c): omit each contributing authority and substitute the Auckland Council.
+Section 20(14)﻿(c): omit each contributing authority and substitute the Auckland Council.
 
 Heading to section 21: omit *Contributions by local authorities* and substitute *Contribution by Auckland Council*.
 
@@ -1299,9 +1253,9 @@ Section 21(2): omit against each contributing authority must not exceed in any y
 
 Section 21(3): repeal.
 
-Section 21(4)(a): omit each contributing authority and substitute the Auckland Council.
+Section 21(4)﻿(a): omit each contributing authority and substitute the Auckland Council.
 
-Section 21(4)(b): omit each contributing authority and substitute the Auckland Council.
+Section 21(4)﻿(b): omit each contributing authority and substitute the Auckland Council.
 
 Section 21(5): omit each of the contributing authorities in each place where it appears and substitute in each case the Auckland Council.
 
@@ -1311,7 +1265,7 @@ Section 21(5): omit the contributing authority and substitute the Auckland Counc
 
 Section 21(6): repeal.
 
-Section 25(5)(c): omit each contributing authority and substitute the Auckland Council.
+Section 25(5)﻿(c): omit each contributing authority and substitute the Auckland Council.
 
 Heading to section 26: omit *Contributing authorities* and substitute *Auckland Council*.
 
@@ -1335,8 +1289,6 @@ Definition of **Council** in section 2: repeal and substitute:
 
 **Council** means the Auckland Council established by section 6(1) of the Local Government (Auckland Council) Act 2009
 
-.
-
 Section 9(1): omit on behalf of the Corporation.
 
 ### Rodney County Council (Mahurangi Harbour) Vesting and Empowering Act 1977 (1977 No 16 (L))
@@ -1344,8 +1296,6 @@ Section 9(1): omit on behalf of the Corporation.
 Definition of **Council** in section 2: repeal and substitute:
 
 **Council** means the Auckland Council established by section 6(1) of the Local Government (Auckland Council) Act 2009
-
-.
 
 Section 4(3): omit by the Council.
 
@@ -1361,7 +1311,7 @@ Section 6: repeal.
 
 ### Waitakere Ranges Heritage Area Act 2008 (2008 No 1 (L))
 
-Section 3(2)(e): omit Auckland Regional Council, Rodney District Council, Waitakere City Council, and substitute the Auckland Council.
+Section 3(2)﻿(e): omit Auckland Regional Council, Rodney District Council, Waitakere City Council, and substitute the Auckland Council.
 
 Definitions of **ARC**, **local authority**, and **territorial authority** in section 4(1): repeal.
 
@@ -1369,11 +1319,9 @@ Section 4(1): insert in its appropriate alphabetical order:
 
 **Council** means the Auckland Council established by section 6(1) of the Local Government (Auckland Council) Act 2009
 
-.
-
 Definition of **Waitakere Ranges Regional Park** in section 4(1): omit ARC and substitute the Council.
 
-Section 6(1)(c): omit ARC and the territorial authority are and substitute the Council is.
+Section 6(1)﻿(c): omit ARC and the territorial authority are and substitute the Council is.
 
 Section 6(3): omit ARC and the territorial authority and substitute the Council.
 
@@ -1383,7 +1331,7 @@ Section 11(1) and (3): omit a territorial authority and substitute in each case 
 
 Section 12(1): omit A local authority and substitute The Council.
 
-Section 12(2) and (3)(b): omit local authority and substitute in each case Council.
+Section 12(2) and (3)﻿(b): omit local authority and substitute in each case Council.
 
 Section 13(3): omit local authority and substitute Council.
 
@@ -1431,9 +1379,9 @@ Section 28(1): omit A territorial authority and substitute The Council.
 
 Section 29(2): omit a local authority and substitute the Council.
 
-Section 29(4)(a)(ii): omit local authority and substitute Council.
+Section 29(4)﻿(a)﻿(ii): omit local authority and substitute Council.
 
-Section 29(5)(d): omit local authority concerned and substitute Council.
+Section 29(5)﻿(d): omit local authority concerned and substitute Council.
 
 Section 30(1): omit local authority concerned and substitute Council.
 
@@ -1467,15 +1415,11 @@ Definition of **Council** in section 2: repeal and substitute:
 
 **Council** means the Auckland Council
 
-.
-
 Definition of **district** in section 2: repeal and substitute:
 
 **district** means Auckland
 
-.
-
-Section 6(1)(a): omit the City of Waitemata and substitute Auckland.
+Section 6(1)﻿(a): omit the City of Waitemata and substitute Auckland.
 
 Section 16: omit the district of the Council in each place where it appears and substitute in each case Auckland.
 
@@ -1489,13 +1433,9 @@ Definition of **Corporation** in section 2: repeal and substitute:
 
 **Corporation** means the Auckland Council established by section 6(1) of the Local Government (Auckland Council) Act 2009
 
-.
-
 Definition of **Council** in section 2: repeal and substitute:
 
 **Council** means the Auckland Council established by section 6(1) of the Local Government (Auckland Council) Act 2009
-
-.
 
 Heading to section 5: omit *Waitemata County* and substitute *Auckland*.
 
@@ -1519,7 +1459,7 @@ Clause 57(2) of the Schedule: omit from the Manukau City Council and substitute 
 
 ### Citizenship Regulations 2002 (SR 2002/73)
 
-Clause 7(1)(a): revoke and substitute:
+Clause 7(1)﻿(a): revoke and substitute:
 
 - **(a)** in New Zealand, before—
 
@@ -1538,8 +1478,6 @@ Clause 7(1)(a): revoke and substitute:
   - **(vii)** the chairperson of a local board of the Auckland Council; or
 
   - **(viii)** the Secretary:
-
-.
 
 ### Local Government (Auckland) Amendment Act Order 2007 (SR 2007/293)
 

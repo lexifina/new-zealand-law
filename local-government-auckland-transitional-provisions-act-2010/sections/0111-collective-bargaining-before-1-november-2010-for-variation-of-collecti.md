@@ -28,9 +28,9 @@
 
   - **(b)** the following work comes within the coverage clause in the collective agreement—
 
-    - **(i)** work to be done by the person for his or her new employer (if paragraph (a)(i) applies):
+    - **(i)** work to be done by the person for his or her new employer (if paragraph (a)﻿(i) applies):
 
-    - **(ii)** work done by the person for his or her existing employer (if paragraph (a)(ii) or (iii) applies).
+    - **(ii)** work done by the person for his or her existing employer (if paragraph (a)﻿(ii) or (iii) applies).
 
 - **(4)** A person whose employment is subject to review under section 100 ceases to be an employee for the purposes of this section if the person has been notified under section 100 and—
 

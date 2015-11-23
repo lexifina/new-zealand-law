@@ -34,4 +34,4 @@
 
   - **(b)** the Pacific Peoples Advisory Panel and the Ethnic Peoples Advisory Panel are disestablished.
 
-- **(5)** Nothing in this section limits or affects the mayor's powers under section 9(3)(a) of the Local Government (Auckland Council) Act 2009 (which include re-establishing, after 1 November 2013, a Pacific peoples advisory panel or an ethnic peoples advisory panel, or both, in the same or a modified form).
+- **(5)** Nothing in this section limits or affects the mayor's powers under section 9(3)﻿(a) of the Local Government (Auckland Council) Act 2009 (which include re-establishing, after 1 November 2013, a Pacific peoples advisory panel or an ethnic peoples advisory panel, or both, in the same or a modified form).

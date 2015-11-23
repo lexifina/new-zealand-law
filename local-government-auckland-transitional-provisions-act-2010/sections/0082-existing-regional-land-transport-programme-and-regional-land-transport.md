@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 82(3)(b): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 82(3)﻿(b): amended, on 13 June 2013, by section 72 of the Land Transport Management Amendment Act 2013 (2013 No 35).

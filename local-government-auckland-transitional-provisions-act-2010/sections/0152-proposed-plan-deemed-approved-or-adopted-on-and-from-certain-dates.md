@@ -1,6 +1,6 @@
 # Section 152: Proposed plan deemed approved or adopted on and from certain dates
 
-- **(1)** This section applies to the proposed plan once the Auckland Council publicly notifies its decisions on the recommendations of the Hearings Panel under section 148(4)(a).
+- **(1)** This section applies to the proposed plan once the Auckland Council publicly notifies its decisions on the recommendations of the Hearings Panel under section 148(4)﻿(a).
 
 - **(2)** Each part of the proposed plan, other than the parts relating to the coastal marine area, designations, and heritage orders,—
 
@@ -28,7 +28,7 @@
 
     - **(i)** notified by the requiring authority under section 151(2), for a designation or heritage order of a requiring authority other than the Auckland Council; or
 
-    - **(ii)** notified by the Council under section 148(4)(a), for a designation or heritage order of the Council; and
+    - **(ii)** notified by the Council under section 148(4)﻿(a), for a designation or heritage order of the Council; and
 
   - **(b)** is deemed to have been approved by the Council under clause 17(1) of Schedule 1 of the RMA on and from—
 
@@ -36,7 +36,7 @@
 
     - **(ii)** the date on which all appeals, including further appeals, relating to the designation or heritage order are determined, if appeals are made under that section.
 
-- **(5)** However, the parts of the proposed plan relating to any existing designations or heritage orders that were included in the proposed plan without modification, and on which no submissions were received, are deemed to have been approved by the Council under clause 17(1) of Schedule 1 of the RMA on and from the date on which the Auckland Council publicly notifies its decisions under section 148(4)(a).
+- **(5)** However, the parts of the proposed plan relating to any existing designations or heritage orders that were included in the proposed plan without modification, and on which no submissions were received, are deemed to have been approved by the Council under clause 17(1) of Schedule 1 of the RMA on and from the date on which the Auckland Council publicly notifies its decisions under section 148(4)﻿(a).
 
 ## History
 

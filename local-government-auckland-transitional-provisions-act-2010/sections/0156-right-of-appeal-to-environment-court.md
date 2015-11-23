@@ -26,7 +26,7 @@
 
 - **(4)** The Environment Court must treat an appeal under this section as if it were a hearing under clause 15 of Schedule 1 of the RMA and, except as otherwise provided in this section, clauses 14(5) and 15 of Schedule 1 of the RMA and Parts 11 and 11A of the RMA apply to the appeal (including, to avoid doubt, sections 299 to 308).
 
-- **(5)** Notice of the appeal must be in the prescribed form and lodged with the Environment Court, and served on the Auckland Council, no later than 20 working days after the Council notifies the matters under section 148(4)(a).
+- **(5)** Notice of the appeal must be in the prescribed form and lodged with the Environment Court, and served on the Auckland Council, no later than 20 working days after the Council notifies the matters under section 148(4)﻿(a).
 
 - **(6)** If the subject matter of the notice of appeal relates to the coastal marine area, the person must also serve a copy of the notice on the Minister of Conservation no later than 5 working days after the notice is lodged with the Environment Court.
 

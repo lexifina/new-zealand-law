@@ -10,7 +10,7 @@
 
   - **(a)** clauses 1 to 4 of Schedule 1 of the RMA, as applied by section 123 (which relate to some initial preparation of the proposed plan):
 
-  - **(b)** section 126(3)(a) and (b) (which relate to criteria for an audit of the evaluation report and a related report on the proposed plan).
+  - **(b)** section 126(3)﻿(a) and (b) (which relate to criteria for an audit of the evaluation report and a related report on the proposed plan).
 
 - **(3)** The actions must be treated as actions performed under this Part.
 

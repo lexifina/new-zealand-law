@@ -1,6 +1,6 @@
 # Section 136: Hearing procedure
 
-- **(1)** At each hearing session, no fewer than 3 members of the Hearings Panel must be present.
+- **(1)** At each hearing session, no fewer than 2 members of the Hearings Panel must be present.
 
 - **(2)** If the chairperson is not present, he or she must appoint another member as chairperson for the purposes of the hearing session.
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 136: inserted, on 4 September 2013, by section 6 of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 136(1): amended, on 24 November 2015, by section 4 of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
