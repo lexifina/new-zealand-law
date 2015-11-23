@@ -32,5 +32,5 @@
 
 ## History
 
-- Section 7(1)(e): repealed, on 13 December 1979, by section 2(2) of the Waitangi National Trust Board Amendment Act 1979 (1979 No 117).
+- Section 7(1)﻿(e): repealed, on 13 December 1979, by section 2(2) of the Waitangi National Trust Board Amendment Act 1979 (1979 No 117).
 - Section 7(1A): inserted, on 13 December 1979, by section 3(2) of the Waitangi National Trust Board Amendment Act 1979 (1979 No 117).

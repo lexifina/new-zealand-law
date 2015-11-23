@@ -4,41 +4,35 @@ PreambleTo all to whom these presents shall come The Right Honourable Charles Ba
 
 ### Part I: Incorporation and membership
 
-## 1.: Power to obtain incorporation
+## 1: Power to obtain incorporation
 
 The Trustees shall have power to seek and obtain either under some general statute or by a special Act of Parliament incorporation as a corporate body or board of trustees (hereinafter referred to as the Board).
 
-## 2.: First members
+## 2: First members
 
 The first members of the Board shall be the Trustees or the survivors of them at the time of incorporation.
 
-## 3.: Life members
+## 3: Life members
 
-The following shall be life members of the Board:—
+> Schedule 1 clause 3: repealed, on 24 November 2015, by section 9 of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
 
-- **(i)** The said Charles, Baron Bledisloe;
+## 4: Nominated members
 
-- **(ii)** The said Alina Kate Elaine, Lady Bledisloe.
+The nominated members of the Board shall consist of 2 members of the House of Representatives appointed under section 4B of the Waitangi National Trust Board Act 1932.
 
-## 4.: *Ex officio* members
+> Schedule 1 clause 4: replaced, on 24 November 2015, by section 9 of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
 
-The following shall be *ex officio* members of the Board during and by virtue of their tenure of the offices by which they are hereunder described:—
+## 5: Honorary patron
 
-- **(i)** The said George William Forbes, Prime Minister of New Zealand:
+The Governor-General shall, at his or her pleasure, be an honorary patron of the trust.
 
-- **(ii)** The said Ethelbert Alfred Ransom, the Minister charged for the time being with the administration of the Scenery Preservation Act 1908:
+> Schedule 1 clause 5: replaced, on 24 November 2015, by section 9 of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
 
-- **(iii)** The said Sir Apirana Turupa Ngata, the Native Minister (that is to say, the Member of the Executive Council charged with the administration of Native Affairs).
+## 6: Succession of *ex officio* members
 
-## *5.*
+> Schedule 1 clause 6: repealed, on 24 November 2015, by section 9 of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
 
-At all times after the expiration of the term of office as Governor-General of the said Charles, Baron Bledisloe, the Governor-General of New Zealand for the time being shall, on his signifying in writing his willingness to act, be *ex officio* a member of the Board during and by virtue of his tenure of that office.
-
-## 6.: Succession of *ex officio* members
-
-Upon ceasing to hold the office by which he is described every *ex officio* member of the Board shall cease to be a member of the Board, and his successor in office for the time being shall be *ex officio* a member of the Board during and by virtue of his tenure of office.
-
-## 7.: Representative members
+## 7: Representative members
 
 The following shall be deemed representative members of the Board in the capacities in which they are hereunder described:—
 
@@ -58,53 +52,97 @@ The following shall be deemed representative members of the Board in the capacit
 
 - **(viii)** The said Joseph Gordon Coates, as a person prominent in the life of the country as a statesman.
 
-## 8.: Vacancy in position of representative member
+## 8: Terms of office of representative member
 
-Whenever either before or after the incorporation of the Board any Trustee declared to be a representative member of the Board or any person hereafter becoming a representative member of the Board shall—
+- **(1)** A representative member holds office for a term of 3 years unless the member's position becomes vacant at an earlier date under subclause (2).
 
-- **(a)** Become bankrupt within the meaning of the laws relating to bankruptcy;
+- **(2)** A representative member's term in office ends, and the position of that member becomes vacant, if he or she—
 
-- **(b)** Be convicted of any crime punishable by imprisonment for a term of one year or upwards; or
+  - **(a)** becomes bankrupt:
 
-- **(c)** Become mentally defective and be received or detained in any mental hospital or other place as a mentally defective person under any Act in force relating to mental defectives; or
+  - **(b)** becomes a person prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under any of the following:
 
-- **(d)** Resign by writing under his hand addressed and delivered to the Chairman; or
+    - **(i)** Companies Act 1993:
 
-- **(e)** Be absent from the Dominion longer than two years without the consent of the majority of his co-trustees or co-members; or
+    - **(ii)** Securities Act 1978:
 
-- **(f)** Die,—
+    - **(iii)** Securities Markets Act 1988:
 
-the position on the Board of such trustee or other member shall become vacant.
+    - **(iv)** Takeovers Act 1993:
 
-## 9.: Succession to representative members
+  - **(c)** becomes subject to a property order under section 31 of the Protection of Personal and Property Rights Act 1988:
+
+  - **(d)** is convicted of an offence punishable by imprisonment for a term of 1 year or more:
+
+  - **(e)** is sentenced to imprisonment for any offence:
+
+  - **(f)** resigns in writing to the Chairman:
+
+  - **(g)** is absent without leave of the Board from 3 consecutive Board meetings:
+
+  - **(h)** dies.
+
+- **(3)** Except where a representative member's position becomes vacant under subclause (2), the representative member continues in office after the expiry of his or her term in office until a successor is appointed (or the member is reappointed) under clause 9.
+
+> Schedule 1 clause 8: replaced, on 24 November 2015, by section 9 of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+
+## 9: Succession to representative members
 
 Whenever the position on the Board of a representative member so becomes vacant the Board shall, as soon as circumstances conveniently permit, by resolution duly passed at a meeting specially called for the purpose and confirmed at a subsequent meeting, appoint another person who in the opinion of the Board is qualified for the particular representative position to be filled to be a representative member of the Board in the place of the member whose position has become vacant as aforesaid.
 
-## *10.*
+## 9A: Eligibility to be representative member
+
+A person is ineligible to be a representative member if he or she—
+
+- **(a)** is an undischarged bankrupt:
+
+- **(b)** is a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under any of the following:
+
+  - **(i)** Companies Act 1993:
+
+  - **(ii)** Securities Act 1978:
+
+  - **(iii)** Securities Markets Act 1988:
+
+  - **(iv)** Takeovers Act 1993:
+
+- **(c)** is subject to a property order under section 31 of the Protection of Personal and Property Rights Act 1988:
+
+- **(d)** has been convicted of an offence punishable by imprisonment for a term of 1 year or more, or has been sentenced to imprisonment for any other offence, unless that person has obtained a pardon, served the sentence, or otherwise suffered the penalty that was imposed:
+
+- **(e)** has served as a representative member for 9 or more years.
+
+> Schedule 1 clause 9A: inserted, on 24 November 2015, by section 9 of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+
+## 10: Succession to Joseph Gordon Coates
 
 Upon a vacancy in the position first held by the said Joseph Gordon Coates such position shall be filled by the appointment of a person who in the opinion of the Board is a person prominent in the life of the country as a statesman, historian, archaeologist, natural historian, or otherwise.
 
-## 11.: Validation of proceedings during vacancy or irregular membership
+> Schedule 1 clause 10 heading: inserted, on 24 November 2015, by section 9 of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+
+## 11: Validation of proceedings during vacancy or irregular membership
 
 Subject to the next succeeding clause hereof, no act or proceeding of the Board or of any person acting as a member of the Board shall be invalidated in consequence of there being a vacancy in the membership of the Board at the time of such act or proceeding, or by reason of the fact that there was some defect in the appointment of any person so acting, or that any person purporting to act as a member of the Board was not qualified so to act.
 
-## 12.: Vacancies to be filled
+## 12: Vacancies to be filled
 
-If the number of members of the Board other than life members and *ex officio* members should at any time fall below four, then the Board shall not exercise any of the powers hereby conferred upon it, save the power of making appointments to membership of the Board and any ancillary powers:
+If the number of representative members should at any time fall below four, then the Board shall not exercise any of the powers hereby conferred upon it, save the power of making appointments to membership of the Board and any ancillary powers:
 
 Provided always that no person dealing or contracting with the Board or taking any assurance from the Board shall be affected by the provisions of this clause or be affected by any notice or information as to the number of members of the Board.
 
+> Schedule 1 clause 12: amended, on 24 November 2015, by section 9 of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+
 ### Part II: Powers and objects
 
-## 13.: Trust of lands
+## 13: Trust of lands
 
 The said lands, when assured or vested as hereinafter provided, shall be held by the Board under the name of The Waitangi National Trust upon trust as a place of historic interest, recreation, enjoyment, and benefit for the people of the Dominion of New Zealand.
 
-## 14.: Vesting of lands
+## 14: Vesting of lands
 
 The Board shall have power to accept an assurance of the said lands or otherwise to procure the said lands to be vested in the Board.
 
-## 15.: General powers
+## 15: General powers
 
 The Board in furtherance of the purposes and objects of the trust may—
 
@@ -144,59 +182,61 @@ The Board in furtherance of the purposes and objects of the trust may—
 
 - **(xvii)** From time to time appoint expert advisory committees for the purpose of furnishing the Board with expert or technical advice in relation to Maori life and customs and to archaeological, artistic, agricultural, pastoral, forestal, geological, botanical, recreational, or other matters incidental to the use, development, improvement, or equipment of the trust property, and to determine such appointment or appointments as to the Board may seem meet:
 
-- **(xviii)** Pay the actual locomotion-expenses incurred and disbursed by any member of the Board in travelling from or to his usual place of residence to or from a meeting of the Board.
+- **(xviii)** pay the actual and reasonable costs of travel, accommodation, and meals incurred by any member of the Board in travelling from or to his or her usual place of residence to or from a meeting of the Board.
 
-## 16.: Trusts of revenue
+> Schedule 1 clause 15(xviii): replaced, on 24 November 2015, by section 9 of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+
+## 16: Trusts of revenue
 
 All moneys received by the Board by way of revenue shall be applied in managing, administering, and improving the trust property and generally in carrying into execution the purposes and objects of these presents in such manner as the Board in its absolute discretion may think fit, and, pending disbursement thereof, may be accumulated by the Board (so far as legally may be) by investment in such securities as are permitted to trustees by the law for the time being in force.
 
-## 17.: Exclusion of public
+## 17: Exclusion of public
 
 For the better government, regulation, management, and control by the Board of the trust property the Board may wholly or partially close the said lands and buildings or any part thereof when and as the Board from time to time may think fit; and, notwithstanding anything contained in these presents, no person shall be entitled to be admitted to or to use the said lands, buildings, and premises without the permission of the Board, or against the will of the Board, or contrary to the desire, instructions, directions, or regulations of the Board; and, without limiting the general powers hereby conferred, the Board may refuse to allow any person whom the Board may consider objectionable or undesirable to enter or come, or be or remain in or upon, or to use any of the aforesaid lands, buildings, and premises, or any part of the trust property; and the Board may, if and when in its absolute and uncontrolled discretion it thinks proper, expel and exclude, or cause to be expelled and excluded, any person or persons therefrom.
 
 ### Part III: Meetings and procedure
 
-## 18.: Meetings
+## 18: Meetings
 
 The Board shall hold meetings at such times and places as the Board may from time to time decide, or it may at any time delegate to one or more of its members the power to call meetings and fix the place and time thereof.
 
-## 19.: Annual meeting
+## 19: Annual meeting
 
 The Board shall hold an annual meeting as soon as conveniently may be after the annual date on which the books of account are to be closed, and shall thereat consider the audited accounts of the trust and conduct a periodic survey of the affairs of the trust.
 
-## 20.: Chairman
+## 20: Chairman
 
 The Board shall, as soon as conveniently may be, elect from among its members a Chairman and Deputy Chairman, who shall hold office till the close of the annual meeting held next after the meeting at which they are elected, and shall at every annual meeting proceed to the election of a Chairman and Deputy Chairman.
 
-## *21.*
+## *21*
 
 At every meeting of the Board the Chairman or in his absence the Deputy Chairman shall preside, and in the absence of both of them the members present shall choose one of their number to preside, and in the case of an equality of votes the person presiding shall, in addition to a deliberative vote, have a second or casting vote.
 
-## 22.: Proxies
+## 22: Proxies
 
 Any member of the Board absent from a meeting may in writing given either generally or for a particular meeting or for a particular matter appoint any other member of the Board to cast a vote on his behalf at a meeting of the Board.
 
-## 23.: Minutes
+## 23: Minutes
 
 The Board shall cause minutes to be kept of all its meetings and proceedings in relation to the trust premises, and the production of any minute so recorded purporting to be signed in confirmation thereof by the Chairman, Deputy Chairman, or other member presiding at a meeting at which such minute was confirmed shall be *prima facie* evidence, whether in favour of the Board or of any other person, of the correctness of the record contained therein, and that the matter referred to therein was authorized, done, or passed by the Board.
 
-## 24.: Standing orders
+## 24: Standing orders
 
 Subject to the foregoing provisions, the Board may from time to time, by resolution, make provision for the conduct of its meetings, the fixing of a quorum for business or any class of business, the regulation of its proceedings, and generally for all matters affecting its administration of the trust property.
 
-## 25.: Accounts
+## 25: Accounts
 
 The Board shall cause proper books of account to be kept for all matters relating to the trust property.
 
-## 26.: Annual balance
+## 26: Annual balance
 
 The Board shall from time to time appoint an annual date for the closing of the books of account, and prepare a statement of the revenue and expenditure of the trust for the year then closed and a balance-sheet of the assets and liabilities of the trust at the end of such year.
 
-## 27.: Audit
+## 27: Audit
 
 The Board shall procure its books of account and the aforesaid annual statement of revenue and expenditure and balance-sheet of assets and liabilities to be audited by a qualified Auditor, whose report shall be laid before the annual meeting of the Board, together with the said accounts.
 
-## 28.: Headings and marginal notes excluded
+## 28: Headings and marginal notes excluded
 
 The headings prefixed and marginal notes affixed to the clauses hereof, being intended solely for convenience of reference, shall not be deemed part hereof or in any way control or affect the interpretation hereof.
 
