@@ -9,3 +9,7 @@
   - **(b)** 2 years after the date on which this Act receives the Royal assent.
 
 - **(3)** One or more Orders in Council may be made under subsection (2) appointing different dates for different provisions.
+
+## History
+
+- Section 2(2): sections 3, 4, 5, and 6 brought into force, on 27 November 2015, by the Harmful Digital Communications Act Commencement Order 2015 (LI 2015/248).
