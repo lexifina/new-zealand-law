@@ -10,6 +10,6 @@
 
     - **(ii)** that the certificate of identity is in the possession of a person who is not the holder, as a security, pledge, or deposit or other encumbrance entered into in contravention of section 33(3).
 
-- **(2)** Where the Minister has recalled a certificate of identity under subsection (1)(a), the Minister shall return that certificate to the holder as soon as practicable after the warrant is executed or withdrawn.
+- **(2)** Where the Minister has recalled a certificate of identity under subsection (1)﻿(a), the Minister shall return that certificate to the holder as soon as practicable after the warrant is executed or withdrawn.
 
-- **(3)** Where the Minister has recalled a certificate of identity under subsection (1)(b), the Minister shall, unless the holder has been issued with a new certificate, forthwith return that certificate to the holder.
+- **(3)** Where the Minister has recalled a certificate of identity under subsection (1)﻿(b), the Minister shall, unless the holder has been issued with a new certificate, forthwith return that certificate to the holder.

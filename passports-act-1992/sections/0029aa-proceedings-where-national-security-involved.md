@@ -8,7 +8,7 @@
 
   - **(c)** any appeal under section 28 or section 29 relating to a decision of the Minister to refuse to issue a certificate of identity under section 16 or an emergency travel document under section 23, where the Minister certifies that the refusal was based on a belief on reasonable grounds that—
 
-    - **(i)** the person was a danger to the security of New Zealand because the person intended to engage in or facilitate an action or matter of a kind described in section 4A(1)(a); and
+    - **(i)** the person was a danger to the security of New Zealand because the person intended to engage in or facilitate an action or matter of a kind described in section 4A(1)﻿(a); and
 
     - **(ii)** the danger to the security of New Zealand could not be effectively averted by other means; and
 
@@ -20,7 +20,7 @@
 
   - **(b)** the information reasonably supports a finding that—
 
-    - **(i)** the person concerned is a danger to the security of New Zealand because the person intends to engage in, or facilitate, an action or matter of a kind referred to in sections 4A(1)(a), 8A(1)(a), 20A(1)(a), 25A(1)(a), 27B(1)(a), and 27E(1)(a); and
+    - **(i)** the person concerned is a danger to the security of New Zealand because the person intends to engage in, or facilitate, an action or matter of a kind referred to in sections 4A(1)﻿(a), 8A(1)﻿(a), 20A(1)﻿(a), 25A(1)﻿(a), 27B(1)﻿(a), and 27E(1)﻿(a); and
 
     - **(ii)** the refusal to issue the New Zealand travel document concerned, or to cancel or retain the New Zealand travel document, will prevent or effectively impede the ability of the person to carry out or facilitate the action or matter concerned; and
 
@@ -34,7 +34,7 @@
 
   - **(a)** relevant to whether there are or may be grounds for believing that—
 
-    - **(i)** the person concerned is a danger to the security of New Zealand because the person intends to engage in or facilitate, an action or matter of a kind referred to in sections 4A(1)(a), 8A(1)(a), 20A(1)(a), 25A(1)(a), 27B(1)(a), and 27E(1)(a); or
+    - **(i)** the person concerned is a danger to the security of New Zealand because the person intends to engage in or facilitate, an action or matter of a kind referred to in sections 4A(1)﻿(a), 8A(1)﻿(a), 20A(1)﻿(a), 25A(1)﻿(a), 27B(1)﻿(a), and 27E(1)﻿(a); or
 
     - **(ii)** a refusal to issue the New Zealand travel document concerned, or to cancel or retain the New Zealand travel document concerned, will prevent or effectively impede the ability of the person to carry out or facilitate the action or matter concerned; or
 
@@ -48,7 +48,7 @@
 
     - **(ii)** disclosure of the information would be disclosure of a kind specified in subsection (7).
 
-- **(6)** Information falls within subsection (5)(c)(i) if it—
+- **(6)** Information falls within subsection (5)﻿(c)﻿(i) if it—
 
   - **(a)** might lead to the identification of, or provide details of, the source of the information, the nature, content, or scope of the information, or the nature or type of the assistance or operational methods available to the agency or the Police; or
 
@@ -56,7 +56,7 @@
 
   - **(c)** has been provided to the agency or the Police by the Government of another country or by an agency of a Government of another country or by an international organisation, and is information that cannot be disclosed by the agency or the Police because the Government or agency or organisation by which the information has been provided will not consent to the disclosure.
 
-- **(7)** Disclosure of information falls within subsection (5)(c)(ii) if the disclosure would be likely—
+- **(7)** Disclosure of information falls within subsection (5)﻿(c)﻿(ii) if the disclosure would be likely—
 
   - **(a)** to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
 

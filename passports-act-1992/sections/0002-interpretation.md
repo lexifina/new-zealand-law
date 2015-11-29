@@ -10,7 +10,7 @@ In this Act, unless the context otherwise requires,—
 
 **holder**, in relation to a New Zealand travel document, means the person in whose name the document has been issued
 
-**Minister** means the Minister of Internal Affairs
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **New Zealand passport** means a passport issued by or on behalf of the Government of New Zealand to a New Zealand citizen
 
@@ -18,9 +18,11 @@ In this Act, unless the context otherwise requires,—
 
 **New Zealand travel document** means a document that is a New Zealand passport, a New Zealand certificate of identity, an emergency travel document, or a New Zealand refugee travel document
 
-**officer** means an officer of the Department of Internal Affairs; and includes an overseas representative, an officer of Customs, and a constable; and also includes a person or a member of a class of persons authorised by the Minister to exercise the powers conferred on officers by this Act
+**New Zealand travel document database** means a file, register, or device in or on which information is or is to be recorded, whether electronically or otherwise, for the purposes of this Act
 
-**passport** means a document that is issued by or on behalf of the Government of any country, and that purports to establish the identity and nationality of the holder; but does not include such a document that has expired and is incapable of being renewed, or that has been cancelled
+**officer** means an officer of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act; and includes an overseas representative, an officer of Customs, and a constable; and also includes a person or a member of a class of persons authorised by the Minister to exercise the powers conferred on officers by this Act
+
+**passport** means a document that is issued by or on behalf of the Government of any country, and that purports to establish the identity and nationality of the holder; but does not include such a document that has expired or that has been cancelled
 
 **refugee** means a person who—
 
@@ -47,12 +49,16 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 2 *applicant*: substituted, on 21 April 2005, by section 4(1) of the Passports Amendment Act 2005 (2005 No 44).
-- Section 2 *certificate of identity*: amended, on 21 April 2005, by section 4(2)(a) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 2 *certificate of identity*: amended, on 21 April 2005, by section 4(2)﻿(a) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 2 *conviction on indictment*: repealed, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 2 *emergency travel document*: amended, on 21 April 2005, by section 4(2)(b) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 2 *emergency travel document*: amended, on 21 April 2005, by section 4(2)﻿(b) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 2 *holder*: substituted, on 21 April 2005, by section 4(3) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 2 *Minister*: replaced, on 30 November 2015, by section 4(1) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 2 *New Zealand refugee travel document*: inserted, on 21 April 2005, by section 4(4) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 2 *New Zealand travel document*: inserted, on 18 June 2002, by section 3 of the Passports Amendment Act 2002 (2002 No 24).
 - Section 2 *New Zealand travel document*: amended, on 21 April 2005, by section 4(5) of the Passports Amendment Act 2005 (2005 No 44).
-- Section 2 *officer*: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 2 *New Zealand travel document database*: inserted, on 30 November 2015, by section 4(2) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 2 *officer*: amended, on 30 November 2015, by section 4(3) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 2 *officer*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 2 *passport*: amended, on 30 November 2015, by section 4(4) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 2 *refugee*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

@@ -1,20 +1,33 @@
 # Section 40: Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+- **(1)** The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-- **(a)** requiring the payment of fees, and prescribing the amount of such fees, in respect of—
+  - **(a)** requiring the payment of fees, and prescribing the amount of such fees, in respect of applications for and the issue of passports, certificates of identity, emergency travel documents, and refugee travel documents:
 
-  - **(i)** applications for and the issue of passports, certificates of identity, emergency travel documents, and refugee travel documents; and
+  - **(b)** requiring the payment of fees, and prescribing the amount of such fees, in respect of the provision of any administrative service specified in the regulations, such as the certification of a New Zealand travel document:
 
-  - **(ii)** applications for the renewal of any such document; and
+  - **(c)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-  - **(iii)** applications for a set of additional pages for any such document,—
+- **(2)** Any fees set under subsection (1) may differ depending on—
 
-  which fees may differ depending on the time and place at which an application is lodged and depending on whether or not a special service is provided:
+  - **(a)** the time at which the application is lodged:
 
-- **(b)** providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+  - **(b)** the type of travel document:
+
+  - **(c)** whether the application is lodged in New Zealand or overseas:
+
+  - **(d)** whether the application is for—
+
+    - **(i)** a new travel document; or
+
+    - **(ii)** a replacement for a lost or stolen travel document:
+
+  - **(e)** in the case of an application lodged overseas, the overseas place where the application is lodged:
+
+  - **(f)** the manner in which the application is lodged, for example, whether the application is lodged in paper form or electronically via an Internet site maintained by or on behalf of the Secretary:
+
+  - **(g)** whether the applicant is, or is not, under the age of 16 years.
 
 ## History
 
-- Section 40(a)(i): amended, on 21 April 2005, by section 32(a) of the Passports Amendment Act 2005 (2005 No 44).
-- Section 40(a)(ii): amended, on 21 April 2005, by section 32(b) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 40: replaced, on 30 November 2015, by section 34 of the Passports Amendment Act 2015 (2015 No 89).

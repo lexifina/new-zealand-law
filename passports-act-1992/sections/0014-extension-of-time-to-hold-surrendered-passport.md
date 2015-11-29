@@ -2,7 +2,7 @@
 
 - **(1)** Where the Minister has required the surrender of a New Zealand passport under section 12, the Minister may, at any time before the expiry of 12 months from the date on which the passport was surrendered, apply to the High Court for an order extending the time during which the Minister may retain the surrendered passport.
 
-- **(2)** Any such extension granted by the High Court shall be for a period of 6 months.
+- **(2)** Any such extension granted by the High Court shall be for a period of 6 months.
 
 - **(3)** The Minister may reapply for another extension at any time before the current extension expires.
 

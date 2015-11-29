@@ -6,23 +6,34 @@
 
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Transitional, savings, and related provisions](sections/0002a-transitional-savings-and-related-provisions.md)
 
-### Part 1: Issue, renewal, and cancellation of New Zealand travel documents
+### Part 1: Issue and cancellation of New Zealand travel documents
+
+> Part 1 heading: amended, on 30 November 2015, by section 6 of the Passports Amendment Act 2015 (2015 No 89).
 
 > Part 1 heading: amended, on 21 April 2005, by section 5 of the Passports Amendment Act 2005 (2005 No 44).
 
-> Heading: inserted, on 21 April 2005, by section 21 of the Passports Amendment Act 2005 (2005 No 44).
+> Heading: amended, on 30 November 2015, by section 7 of the Passports Amendment Act 2015 (2015 No 89).
+
+> Heading: inserted, on 30 November 2015, by section 14 of the Passports Amendment Act 2015 (2015 No 89).
+
+> Heading: amended, on 30 November 2015, by section 16 of the Passports Amendment Act 2015 (2015 No 89).
+
+> Heading: inserted, on 21 April 2005, by section 21 of the Passports Amendment Act 2005 (2005 No 44).
 
 > Heading: inserted, on 5 December 2013, by section 4 of the Passports Amendment Act 2013 (2013 No 127).
 
+> Heading: inserted, on 30 November 2015, by section 27 of the Passports Amendment Act 2015 (2015 No 89).
 
-*Issue, renewal, and endorsement of passports*
+
+*Issue of passports*
 
 - [Section 3: Citizen's right to passport](sections/0003-citizen-s-right-to-passport.md)
 - [Section 4: Issue of passport](sections/0004-issue-of-passport.md)
 - [Section 4A: Refusal to issue passport on grounds of national security](sections/0004a-refusal-to-issue-passport-on-grounds-of-national-security.md)
 - [Section 5: Life of passport](sections/0005-life-of-passport.md)
-- [Section 6: Renewal of passport](sections/0006-renewal-of-passport.md)
+- [Section 6: Renewal of passport](sections/0006-renewal-of-passport.md) *(repealed)*
 - [Section 7: Endorsement of passport](sections/0007-endorsement-of-passport.md) *(repealed)*
 
 *Recall of passports*
@@ -34,6 +45,10 @@
 - [Section 10: Retention of passport by Minister on other grounds](sections/0010-retention-of-passport-by-minister-on-other-grounds.md)
 - [Section 11: Delivery of recalled passport](sections/0011-delivery-of-recalled-passport.md)
 
+*Warnings on New Zealand travel document database*
+
+- [Section 11A: Warnings on New Zealand travel document database](sections/0011a-warnings-on-new-zealand-travel-document-database.md)
+
 *Surrender of passports where proceedings for deprivation of citizenship commenced*
 
 - [Section 12: Surrender of passport where proceedings for deprivation of citizenship commenced](sections/0012-surrender-of-passport-where-proceedings-for-deprivation-of-citizenship.md)
@@ -41,11 +56,11 @@
 - [Section 14: Extension of time to hold surrendered passport](sections/0014-extension-of-time-to-hold-surrendered-passport.md)
 - [Section 15: Return of surrendered passport if person not deprived of citizenship](sections/0015-return-of-surrendered-passport-if-person-not-deprived-of-citizenship.md)
 
-*Issue, renewal, and endorsement of certificates of identity*
+*Issue of certificates of identity*
 
 - [Section 16: Issue of certificate of identity](sections/0016-issue-of-certificate-of-identity.md)
 - [Section 17: Life of certificate of identity](sections/0017-life-of-certificate-of-identity.md)
-- [Section 18: Renewal of certificate of identity](sections/0018-renewal-of-certificate-of-identity.md)
+- [Section 18: Renewal of certificate of identity](sections/0018-renewal-of-certificate-of-identity.md) *(repealed)*
 - [Section 19: Endorsement of certificate of identity](sections/0019-endorsement-of-certificate-of-identity.md) *(repealed)*
 
 *Recall of certificates of identity*
@@ -78,9 +93,21 @@
 
 - [Section 27H: Death of holder of New Zealand travel document](sections/0027h-death-of-holder-of-new-zealand-travel-document.md)
 
+*Electronic cancellation of New Zealand travel documents*
+
+- [Section 27I: Electronic cancellation of New Zealand travel documents](sections/0027i-electronic-cancellation-of-new-zealand-travel-documents.md)
+
 ### Part 2: Miscellaneous provisions
 
-> Heading: inserted, on 21 April 2005, by section 24 of the Passports Amendment Act 2005 (2005 No 44).
+> Heading: inserted, on 21 April 2005, by section 24 of the Passports Amendment Act 2005 (2005 No 44).
+
+> Heading: repealed, on 30 November 2015, by section 35 of the Passports Amendment Act 2015 (2015 No 89).
+
+> Heading: repealed, on 30 November 2015, by section 35 of the Passports Amendment Act 2015 (2015 No 89).
+
+> Heading: repealed, on 30 November 2015, by section 35 of the Passports Amendment Act 2015 (2015 No 89).
+
+> Heading: repealed, on 30 November 2015, by section 35 of the Passports Amendment Act 2015 (2015 No 89).
 
 > Heading: inserted, on 12 December 2014, by section 4 of the Passports Amendment Act 2014 (2014 No 71).
 
@@ -99,11 +126,12 @@
 *Offences*
 
 - [Section 29A: Forged and false New Zealand travel documents](sections/0029a-forged-and-false-new-zealand-travel-documents.md)
-- [Section 30: Offences relating to passport information and material](sections/0030-offences-relating-to-passport-information-and-material.md)
+- [Section 30: Offences relating to New Zealand travel document information and material](sections/0030-offences-relating-to-new-zealand-travel-document-information-and-mater.md)
 - [Section 30A: Improper issue of New Zealand travel document](sections/0030a-improper-issue-of-new-zealand-travel-document.md)
 - [Section 31: Other offences](sections/0031-other-offences.md)
-- [Section 31A: Jurisdiction in respect of actions taken outside New Zealand](sections/0031a-jurisdiction-in-respect-of-actions-taken-outside-new-zealand.md)
+- [Section 31A: Jurisdiction in respect of actions taken outside New Zealand](sections/0031a-jurisdiction-in-respect-of-actions-taken-outside-new-zealand.md) *(repealed)*
 - [Section 32: False representations](sections/0032-false-representations.md)
+- [Section 32AA: Jurisdiction in respect of actions taken outside New Zealand](sections/0032aa-jurisdiction-in-respect-of-actions-taken-outside-new-zealand.md)
 - [Section 32A: Court may forbid issue of passport](sections/0032a-court-may-forbid-issue-of-passport.md)
 
 *Miscellaneous provisions*
@@ -123,25 +151,26 @@
 
 *Repeals*
 
-- [Section 41: Repeals](sections/0041-repeals.md)
+- [Section 41: Repeals](sections/0041-repeals.md) *(repealed)*
 
 *Transitional provisions*
 
-- [Section 42: Provisions relating to endorsement of name of child on passport of parent or guardian](sections/0042-provisions-relating-to-endorsement-of-name-of-child-on-passport-of-par.md)
+- [Section 42: Provisions relating to endorsement of name of child on passport of parent or guardian](sections/0042-provisions-relating-to-endorsement-of-name-of-child-on-passport-of-par.md) *(repealed)*
 
 *Saving*
 
-- [Section 43: Existing passports, etc, to continue in force](sections/0043-existing-passports-etc-to-continue-in-force.md)
+- [Section 43: Existing passports, etc, to continue in force](sections/0043-existing-passports-etc-to-continue-in-force.md) *(repealed)*
 
 *Validation*
 
-- [Section 44: Validation of certain prescribed fees](sections/0044-validation-of-certain-prescribed-fees.md)
+- [Section 44: Validation of certain prescribed fees](sections/0044-validation-of-certain-prescribed-fees.md) *(repealed)*
 
 *Application*
 
-- [Section 45: Application of temporary provisions in Schedule](sections/0045-application-of-temporary-provisions-in-schedule.md)
+- [Section 45: Application of temporary provisions in Schedule 2](sections/0045-application-of-temporary-provisions-in-schedule-2.md)
 - [Section 46: Transitional provision](sections/0046-transitional-provision.md)
 
 ### Schedules
 
-- [Schedule : Temporary provisions](schedules/9999-temporary-provisions/index.md)
+- [Schedule 1: Transitional, savings, and related provisions](schedules/0001-transitional-savings-and-related-provisions/index.md)
+- [Schedule 2: Temporary provisions](schedules/0002-temporary-provisions/index.md)

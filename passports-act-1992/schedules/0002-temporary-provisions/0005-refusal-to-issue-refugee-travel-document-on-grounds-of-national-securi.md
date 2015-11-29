@@ -1,6 +1,6 @@
-# Clause 2: Cancellation of passport on grounds of national security
+# Clause 5: Refusal to issue refugee travel document on grounds of national security
 
-- **(1)** The Minister may, by notice in writing, recall any New Zealand passport, and cancel it or retain possession of it, if the Minister believes on reasonable grounds that—
+- **(1)** The Minister may refuse to issue a New Zealand refugee travel document to a person if the Minister believes on reasonable grounds that—
 
   - **(a)** the person is a danger to the security of New Zealand because the person intends to engage in, or facilitate,—
 
@@ -12,9 +12,9 @@
 
   - **(b)** the danger to the security of New Zealand cannot be effectively averted by other means; and
 
-  - **(c)** the cancellation of the passport, or its retention by the Minister, will prevent or effectively impede the ability of the person to carry out the intended action.
+  - **(c)** the refusal to issue a refugee travel document will prevent or effectively impede the ability of the person to carry out the intended action.
 
-- **(2)** The Minister may also, by notice in writing, recall any New Zealand passport, and cancel it or retain possession of it, if the Minister believes on reasonable grounds that—
+- **(2)** The Minister may also refuse to issue a New Zealand refugee travel document to a person if the Minister believes on reasonable grounds that—
 
   - **(a)** the person is a danger to the security of a country other than New Zealand because the person intends to engage in, or facilitate,—
 
@@ -24,23 +24,23 @@
 
   - **(b)** the danger to the security of that country cannot be effectively averted by other means; and
 
-  - **(c)** the cancellation of the passport, or its retention by the Minister, will prevent or effectively impede the ability of the person to carry out the intended action.
+  - **(c)** the refusal to issue a refugee travel document will prevent or effectively impede the ability of the person to carry out the intended action.
 
-- **(3)** To avoid doubt, the Minister may recall, cancel, or retain possession of a New Zealand passport for a person who is outside New Zealand.
+- **(3)** To avoid doubt, the Minister may refuse to issue a New Zealand refugee travel document to a person who is outside New Zealand.
 
-- **(4)** If the Minister cancels or retains possession of a passport under this clause,—
+- **(4)** If the Minister refuses to issue a New Zealand refugee travel document under this clause,—
 
-  - **(a)** the Minister must notify the person in writing of the cancellation or retention, and the reasons for it; and
+  - **(a)** the Minister must notify the person in writing of the refusal, and the reasons for it; and
 
-  - **(b)** the person is not entitled to obtain that passport or another New Zealand passport during the 12-month period starting with the date of the decision, unless the Minister's decision under this clause is revoked by the Minister or by a court.
+  - **(b)** the person is not entitled to obtain a New Zealand refugee travel document during the 12-month period starting with the date of the decision, unless the Minister's decision under this clause is revoked by the Minister or by a court.
 
-- **(5)** Despite subclause (4)(a),—
+- **(5)** Despite subclause (4)﻿(a),—
 
   - **(a)** the Minister may defer notifying the person for a period not exceeding 30 days if the Minister is satisfied that giving notice sooner would prejudice an ongoing investigation or put the security or safety of any person at risk:
 
   - **(b)** notice is to be treated as given if the Minister has taken all practicable steps to provide it.
 
-- **(6)** Despite subclause (4)(b), the Minister may specify a longer period in the notice, not exceeding 36 months, if the Minister is satisfied that the person would continue to pose a danger to New Zealand or any other country.
+- **(6)** Despite subclause (4)﻿(b), the Minister may specify a longer period in the notice, not exceeding 36 months, if the Minister is satisfied that the person would continue to pose a danger to New Zealand or any other country.
 
 - **(7)** If the period exceeds 12 months,—
 
@@ -52,7 +52,7 @@
 
     - **(ii)** determining whether the decision should be revoked, having regard to the person’s submission (if any).
 
-- **(8)** The Minister may, at any time before the expiry of the period referred to in subclause (4)(b) or (6), apply to a Judge of the High Court for an order to extend for a further period not exceeding 12 months the period during which the person is not entitled to obtain the passport or another New Zealand passport.
+- **(8)** The Minister may, at any time before the expiry of the period referred to in subclause (4)﻿(b) or (6), apply to a Judge of the High Court for an order to extend for a further period not exceeding 12 months the period during which the person is not entitled to obtain a New Zealand refugee travel document.
 
 - **(9)** The Judge must make the order applied for if satisfied that—
 

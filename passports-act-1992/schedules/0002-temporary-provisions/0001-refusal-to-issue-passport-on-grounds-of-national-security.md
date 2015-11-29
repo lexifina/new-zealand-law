@@ -34,13 +34,13 @@
 
   - **(b)** the person is not entitled to obtain a New Zealand passport during the 12-month period starting with the date of the decision, unless the Minister's decision under this clause is revoked by the Minister or by a court.
 
-- **(5)** Despite subclause (4)(a),—
+- **(5)** Despite subclause (4)﻿(a),—
 
   - **(a)** the Minister may defer notifying the person for a period not exceeding 30 days if the Minister is satisfied that giving notice sooner would prejudice an ongoing investigation or put the security or safety of any person at risk:
 
   - **(b)** notice is to be treated as given if the Minister has taken all practicable steps to provide it.
 
-- **(6)** Despite subclause (4)(b), the Minister may specify a longer period in the notice, not exceeding 36 months, if the Minister is satisfied that the person would continue to pose a danger to New Zealand or any other country.
+- **(6)** Despite subclause (4)﻿(b), the Minister may specify a longer period in the notice, not exceeding 36 months, if the Minister is satisfied that the person would continue to pose a danger to New Zealand or any other country.
 
 - **(7)** If the period exceeds 12 months,—
 
@@ -52,7 +52,7 @@
 
     - **(ii)** determining whether the decision should be revoked, having regard to the person’s submission (if any).
 
-- **(8)** The Minister may, at any time before the expiry of the period referred to in subclause (4)(b) or (6), apply to a Judge of the High Court for an order to extend for a further period not exceeding 12 months the period during which the person is not entitled to obtain a New Zealand passport.
+- **(8)** The Minister may, at any time before the expiry of the period referred to in subclause (4)﻿(b) or (6), apply to a Judge of the High Court for an order to extend for a further period not exceeding 12 months the period during which the person is not entitled to obtain a New Zealand passport.
 
 - **(9)** The Judge must make the order applied for if satisfied that—
 

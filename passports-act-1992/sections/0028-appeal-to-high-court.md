@@ -2,7 +2,7 @@
 
 - **(1)** Every person who, being—
 
-  - **(a)** the applicant for the issue or renewal of a New Zealand travel document; or
+  - **(a)** the applicant for the issue of a New Zealand travel document; or
 
   - **(b)** the holder of a New Zealand travel document,—
 
@@ -23,5 +23,6 @@
 ## History
 
 - Section 28(1): substituted, on 21 April 2005, by section 22(1) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 28(1)﻿(a): amended, on 30 November 2015, by section 28 of the Passports Amendment Act 2015 (2015 No 89).
 - Section 28(5): amended, on 21 April 2005, by section 22(2) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 28(5A): inserted, on 21 April 2005, by section 22(3) of the Passports Amendment Act 2005 (2005 No 44).

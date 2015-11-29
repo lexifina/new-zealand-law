@@ -1,4 +1,4 @@
-# Schedule : Temporary provisions
+# Schedule 2: Temporary provisions
 
 *Made under s 45*
 
@@ -16,4 +16,5 @@
 
 ## History
 
-- Schedule: inserted, on 12 December 2014, by section 5 of the Passports Amendment Act 2014 (2014 No 71).
+- Schedule 2: inserted as the Schedule, on 12 December 2014, by section 5 of the Passports Amendment Act 2014 (2014 No 71).
+- Schedule 2 schedule number: inserted, on 30 November 2015, by section 39(2) of the Passports Amendment Act 2015 (2015 No 89).

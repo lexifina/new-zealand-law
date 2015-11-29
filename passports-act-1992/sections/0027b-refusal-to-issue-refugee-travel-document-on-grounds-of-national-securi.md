@@ -20,7 +20,7 @@
 
   - **(b)** the person is not entitled to obtain a New Zealand refugee travel document during the 12-month period starting with the date of the notice, unless the Minister's decision under this section is revoked by the Minister or by a court.
 
-- **(3)** The Minister may, at any time before the expiry of the 12-month period referred to in subsection (2)(b), apply to a Judge of the High Court for an order to extend for a further period not exceeding 12 months the period during which the person is not entitled to obtain a New Zealand refugee travel document.
+- **(3)** The Minister may, at any time before the expiry of the 12-month period referred to in subsection (2)﻿(b), apply to a Judge of the High Court for an order to extend for a further period not exceeding 12 months the period during which the person is not entitled to obtain a New Zealand refugee travel document.
 
 - **(4)** The Judge must make the order applied for if satisfied that—
 

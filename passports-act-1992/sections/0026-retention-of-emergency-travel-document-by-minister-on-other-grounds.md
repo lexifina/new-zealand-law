@@ -10,6 +10,6 @@
 
     - **(ii)** that it is in the possession of a person not the holder, and is used as a security, pledge, or deposit or other encumbrance in contravention of section 33(3).
 
-- **(2)** Where the Minister has recalled an emergency travel document under subsection (1)(a), the Minister shall return that document to the holder as soon as practicable after the warrant is executed or withdrawn.
+- **(2)** Where the Minister has recalled an emergency travel document under subsection (1)﻿(a), the Minister shall return that document to the holder as soon as practicable after the warrant is executed or withdrawn.
 
-- **(3)** Where the Minister has recalled an emergency travel document under subsection (1)(b), the Minister shall, unless the holder has been issued with a new document, forthwith return that document to the holder.
+- **(3)** Where the Minister has recalled an emergency travel document under subsection (1)﻿(b), the Minister shall, unless the holder has been issued with a new document, forthwith return that document to the holder.

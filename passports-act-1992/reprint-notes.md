@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Passports Amendment Act 2015
+
 Passports Amendment Act 2014
 
 Passports Amendment Act 2013
@@ -29,7 +31,7 @@ Criminal Procedure Act 2011 (2011 No 81): section 413
 
 Immigration Act 2009 (2009 No 51): section 406(1)
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Sentencing Amendment Act 2007 (2007 No 27): section 58
 

@@ -1,7 +1,7 @@
 # Section 18: Renewal of certificate of identity
 
-- **(1)** No certificate of identity that was issued for a term of 4 years may be renewed.
+*[repealed]*
 
-- **(2)** On the application of the holder of a certificate of identity that was issued for a term of less than 4 years, the Minister may from time to time renew that certificate, but so that the original period for which the certificate was issued plus the renewed period does not exceed 4 years.
+## History
 
-- **(3)** Subject to section 16, in any case where the Minister refuses to renew a certificate under subsection (2), the Minister may, on the application of the holder of that certificate, issue another certificate of identity to replace that certificate.
+- Section 18: repealed, on 30 November 2015, by section 18 of the Passports Amendment Act 2015 (2015 No 89).
