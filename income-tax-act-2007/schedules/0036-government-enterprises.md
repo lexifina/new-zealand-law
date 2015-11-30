@@ -12,8 +12,6 @@ Airways Corporation of New Zealand Limited
 
 Asure New Zealand Limited
 
-Crown Forestry Management Limited
-
 Electricity Corporation of New Zealand Limited
 
 Government Property Services Limited
@@ -42,11 +40,13 @@ Television New Zealand Limited
 
 Terralink NZ Limited
 
-Timberlands West Coast Limited
-
 Transpower New Zealand Limited
 
 Works and Development Services Corporation (NZ)
+
+> Schedule 36 Part A: amended, on 1 December 2015, by section 26 of the Finance Act 1991 (1991 No 93).
+
+> Schedule 36 Part A: amended, on 1 December 2015, by section 23 of the Finance Act (No 2) 1988 (1988 No 128).
 
 > Schedule 36 Part A: amended, on 7 March 2014, by section 10(1) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 

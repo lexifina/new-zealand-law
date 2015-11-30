@@ -152,3 +152,7 @@ Part 1
 Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 123–137
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): sections 307–562
+
+Finance Act 1991 (1991 No 93): section 26
+
+Finance Act (No 2) 1988 (1988 No 128): section 23
