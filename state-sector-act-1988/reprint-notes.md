@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+State Sector (Ministry for Women) Order 2015
+
+State Sector (Ministry for Pacific Peoples) Order 2015
+
 Education Amendment Act 2015 (2015 No 1): section 46(2)
 
 State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014
@@ -128,8 +132,6 @@ State Sector Amendment Act 1991 (1991 No 31)
 State Sector Amendment Act 1990
 
 State Insurance Act 1990 (1990 No 36): section 23(1)
-
-State Sector Order 1990
 
 Defence Act 1990 (1990 No 28): section 103
 

@@ -22,7 +22,11 @@ Land Information New Zealand
 
 Ministry for Culture and Heritage
 
+Ministry for Pacific Peoples
+
 Ministry for Primary Industries
+
+Ministry for Women
 
 Ministry for the Environment
 
@@ -40,13 +44,9 @@ Ministry of Justice
 
 Ministry of Maori Development
 
-Ministry of Pacific Island Affairs
-
 Ministry of Social Development
 
 Ministry of Transport
-
-Ministry of Women's Affairs
 
 New Zealand Customs Service
 
@@ -106,7 +106,11 @@ The Treasury
 
 > Schedule 1 Ministry for Culture and Heritage: inserted, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 
+> Schedule 1 Ministry for Pacific Peoples: inserted, on 1 December 2015, by clause 3(2) of the State Sector (Ministry for Pacific Peoples) Order 2015 (LI 2015/244).
+
 > Schedule 1 Ministry for Primary Industries: inserted, on 30 April 2012, by clause 3(2) of the State Sector (Ministry for Primary Industries) Order 2012 (SR 2012/54).
+
+> Schedule 1 Ministry for Women: inserted, on 1 December 2015, by clause 3(2) of the State Sector (Ministry for Women) Order 2015 (LI 2015/245).
 
 > Schedule 1 Ministry of Agriculture: repealed, on 1 March 1998, by section 4 of the Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 
@@ -144,13 +148,15 @@ The Treasury
 
 > Schedule 1 Ministry of Maori Development: inserted, on 1 January 1992, by clause 2 of the State Sector Order 1991 (SR 1991/95).
 
-> Schedule 1 Ministry of Pacific Island Affairs: inserted, on 1 July 1990, by clause 2 of the State Sector Order 1990 (SR 1990/97).
+> Schedule 1 Ministry of Pacific Island Affairs: repealed, on 1 December 2015, by clause 3(1) of the State Sector (Ministry for Pacific Peoples) Order 2015 (LI 2015/244).
 
 > Schedule 1 Ministry of Research, Science, and Technology: repealed, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 
 > Schedule 1 Ministry of Science and Innovation: repealed, on 1 July 2012, by clause 4(1) of the State Sector (Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/91).
 
 > Schedule 1 Ministry of Social Development: inserted (with effect on 1 October 2001), on 2 August 2003, by section 7(1)﻿(b) of the State Sector Amendment Act 2003 (2003 No 41).
+
+> Schedule 1 Ministry of Women’s Affairs: repealed, on 1 December 2015, by clause 3(1) of the State Sector (Ministry for Women) Order 2015 (LI 2015/245).
 
 > Schedule 1 Ministry of Youth Affairs: repealed, on 1 October 2003, by clause 3 of the State Sector (Ministry of Youth Affairs) Order 2003 (SR 2003/240).
 
