@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Finance Act (No 2) 1988 Commencement Order 2015
+
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): section 11
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
