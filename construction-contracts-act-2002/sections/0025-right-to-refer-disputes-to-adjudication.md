@@ -6,7 +6,11 @@
 
   - **(b)** may exercise that right even though the dispute is the subject of proceedings between the same parties in a court or tribunal.
 
-- **(2)** An example of a dispute is a disagreement between the parties to a construction contract about whether or not an amount is payable under the contract (for example, a progress payment) or the reasons given for non-payment of that amount.
+- **(2)** An example of a dispute is a disagreement between the parties to a construction contract about—
+
+  - **(a)** whether an amount is payable under the contract (for example, a progress payment) or the reasons given for non-payment of that amount; or
+
+  - **(b)** whether there has been a breach of a term of the contract (including a term implied into the contract under the Building Act 2004 or any other enactment).
 
 - **(3)** A dispute may not be referred to adjudication without the consent of the parties to the dispute if—
 
@@ -21,3 +25,7 @@
     - **(iii)** covered by the provisions of the Convention on the Settlement of Investment Disputes between States and Nationals of Other States and is an arbitration to which the Arbitration (International Investment Disputes) Act 1979 applies.
 
 - **(4)** Subsection (3) prevails over subsection (1).
+
+## History
+
+- Section 25(2): replaced, on 1 December 2015, by section 26 of the Construction Contracts Amendment Act 2015 (2015 No 92).

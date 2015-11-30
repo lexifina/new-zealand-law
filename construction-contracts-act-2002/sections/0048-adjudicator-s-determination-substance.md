@@ -8,7 +8,7 @@
 
 - **(2)** If no amount of money under the relevant construction contract is claimed in an adjudication, the adjudicator must determine any questions in dispute about the rights and obligations of the parties under that contract.
 
-- **(3)** If an adjudicator determines under subsection (1)(a) that a party to the adjudication is liable, or will be liable if certain conditions are met, to make a payment, the adjudicator—
+- **(3)** If an adjudicator determines under subsection (1)﻿(a) that a party to the adjudication is liable, or will be liable if certain conditions are met, to make a payment, the adjudicator—
 
   - **(a)** must also determine—
 

@@ -28,8 +28,9 @@
 
 - [Section 8: Act binds the Crown](sections/0008-act-binds-the-crown.md)
 - [Section 9: When Act applies: general](sections/0009-when-act-applies-general.md)
-- [Section 10: When Act applies: residential construction contracts](sections/0010-when-act-applies-residential-construction-contracts.md)
+- [Section 10: When Act applies: residential construction contracts](sections/0010-when-act-applies-residential-construction-contracts.md) *(repealed)*
 - [Section 11: When Act does not apply](sections/0011-when-act-does-not-apply.md)
+- [Section 11A: Application of this Act: savings provisions relating to Construction Contracts Amendment Act 2015](sections/0011a-application-of-this-act-savings-provisions-relating-to-construction-co.md)
 
 *No contracting out*
 
@@ -42,14 +43,20 @@
 
 - [Section 13: Conditional payment provisions ineffective](sections/0013-conditional-payment-provisions-ineffective.md)
 
-#### Subpart 2: Progress payments
+#### Subpart 2: Payment provisions
+
+> Subpart 2 heading: replaced, on 1 December 2015, by section 13 of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+> Heading: amended, on 1 December 2015, by section 14 of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+> Heading: amended, on 1 December 2015, by section 16 of the Construction Contracts Amendment Act 2015 (2015 No 92).
 
 
-*Parties may agree on express terms for progress payments*
+*Parties may agree on express terms for payments*
 
-- [Section 14: Parties free to agree on progress payment provisions in construction contract](sections/0014-parties-free-to-agree-on-progress-payment-provisions-in-construction-c.md)
+- [Section 14: Parties free to agree on payment provisions in construction contract](sections/0014-parties-free-to-agree-on-payment-provisions-in-construction-contract.md)
 
-*Default provisions for progress payments in absence of express terms*
+*Default provisions for payments in absence of express terms*
 
 - [Section 15: Application of sections 16 to 18](sections/0015-application-of-sections-16-to-18.md)
 - [Section 16: Right to progress payments](sections/0016-right-to-progress-payments.md)
@@ -64,6 +71,12 @@
 - [Section 22: Liability for paying claimed amount](sections/0022-liability-for-paying-claimed-amount.md)
 - [Section 23: Consequences of not paying claimed amount where no payment schedule provided](sections/0023-consequences-of-not-paying-claimed-amount-where-no-payment-schedule-pr.md)
 - [Section 24: Consequences of not paying scheduled amount in manner indicated by payment schedule](sections/0024-consequences-of-not-paying-scheduled-amount-in-manner-indicated-by-pay.md)
+
+#### Subpart 4: Suspension of work
+
+> Subpart 4: inserted, on 1 December 2015, by section 25 of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+- [Section 24A: Suspension of construction work](sections/0024a-suspension-of-construction-work.md)
 
 ### Part 3: Adjudication of disputes
 
@@ -80,16 +93,21 @@
 - [Section 29: Claimant may seek approval for issue of charging order in respect of construction site owned by respondent](sections/0029-claimant-may-seek-approval-for-issue-of-charging-order-in-respect-of-c.md)
 - [Section 30: Claimant may seek determination of liability of owner who is not respondent](sections/0030-claimant-may-seek-determination-of-liability-of-owner-who-is-not-respo.md)
 - [Section 31: When claimant may not seek approval for issue of charging order](sections/0031-when-claimant-may-not-seek-approval-for-issue-of-charging-order.md)
+- [Section 31A: Compliance with requirements of Act relating to supply of certain information](sections/0031a-compliance-with-requirements-of-act-relating-to-supply-of-certain-info.md)
 - [Section 32: Owner who is not respondent is party to adjudication proceedings](sections/0032-owner-who-is-not-respondent-is-party-to-adjudication-proceedings.md)
 - [Section 33: Selection of adjudicator](sections/0033-selection-of-adjudicator.md)
 - [Section 34: Eligibility criteria for adjudicators](sections/0034-eligibility-criteria-for-adjudicators.md)
 - [Section 35: Appointment of adjudicator](sections/0035-appointment-of-adjudicator.md)
+- [Section 35A: Notice of acceptance](sections/0035a-notice-of-acceptance.md)
 - [Section 36: Referral of dispute to adjudicator](sections/0036-referral-of-dispute-to-adjudicator.md)
 - [Section 37: Response to adjudication claim](sections/0037-response-to-adjudication-claim.md)
+- [Section 37A: Reply to response to adjudication claim](sections/0037a-reply-to-response-to-adjudication-claim.md)
 
 #### Subpart 3: Conduct of adjudication proceedings
 
 - [Section 38: Jurisdiction of adjudicators](sections/0038-jurisdiction-of-adjudicators.md)
+- [Section 38A: Special provisions for adjudication if approval for charging order sought by claimant](sections/0038a-special-provisions-for-adjudication-if-approval-for-charging-order-sou.md)
+- [Section 38B: Parties may be represented at adjudication proceedings](sections/0038b-parties-may-be-represented-at-adjudication-proceedings.md)
 - [Section 39: Withdrawal of adjudication proceedings](sections/0039-withdrawal-of-adjudication-proceedings.md)
 - [Section 40: Consolidation of adjudication proceedings](sections/0040-consolidation-of-adjudication-proceedings.md)
 - [Section 41: Duties of adjudicator](sections/0041-duties-of-adjudicator.md)
@@ -98,6 +116,8 @@
 - [Section 44: Adjudicator may draw inferences and determine dispute based on available information](sections/0044-adjudicator-may-draw-inferences-and-determine-dispute-based-on-availab.md)
 
 #### Subpart 4: Adjudicator's determination
+
+> Heading: repealed, on 1 December 2015, pursuant to section 40 of the Construction Contracts Amendment Act 2015 (2015 No 92).
 
 - [Section 45: Adjudicator's determination: matters to be considered](sections/0045-adjudicator-s-determination-matters-to-be-considered.md)
 - [Section 46: Adjudicator's determination: timing](sections/0046-adjudicator-s-determination-timing.md)
@@ -109,10 +129,10 @@
 
 *Review of adjudicator's determination in respect of owner who is not respondent*
 
-- [Section 52: Owner who is not respondent may apply to District Court for review of adjudicator's determination](sections/0052-owner-who-is-not-respondent-may-apply-to-district-court-for-review-of.md)
-- [Section 53: Procedure for seeking review](sections/0053-procedure-for-seeking-review.md)
-- [Section 54: Powers of District Court on review](sections/0054-powers-of-district-court-on-review.md)
-- [Section 55: Effect of review on adjudicator's determination](sections/0055-effect-of-review-on-adjudicator-s-determination.md)
+- [Section 52: Owner who is not respondent may apply to District Court for review of adjudicator's determination](sections/0052-owner-who-is-not-respondent-may-apply-to-district-court-for-review-of.md) *(repealed)*
+- [Section 53: Procedure for seeking review](sections/0053-procedure-for-seeking-review.md) *(repealed)*
+- [Section 54: Powers of District Court on review](sections/0054-powers-of-district-court-on-review.md) *(repealed)*
+- [Section 55: Effect of review on adjudicator's determination](sections/0055-effect-of-review-on-adjudicator-s-determination.md) *(repealed)*
 
 *Costs of adjudication proceedings*
 
@@ -125,29 +145,48 @@
 #### Subpart 5: Effect of adjudicator's determination
 
 - [Section 58: Enforceability of adjudicator's determination](sections/0058-enforceability-of-adjudicator-s-determination.md)
-- [Section 59: Consequences of not complying with adjudicator's determination under section 48(1)(a)](sections/0059-consequences-of-not-complying-with-adjudicator-s-determination-under-s.md)
-- [Section 60: Effect of review or other proceeding on adjudicator's determination under section 48(1)(a)](sections/0060-effect-of-review-or-other-proceeding-on-adjudicator-s-determination-un.md)
-- [Section 61: Consequence of not complying with adjudicator's determination under section 48(1)(b) or (2)](sections/0061-consequence-of-not-complying-with-adjudicator-s-determination-under-se.md)
+- [Section 59: Consequences of not complying with adjudicator's determination under section 48(1)﻿(a)](sections/0059-consequences-of-not-complying-with-adjudicator-s-determination-under-s.md)
+- [Section 59A: Consequence of not complying with adjudicator's determination under section 48(1)﻿(b) or (2)](sections/0059a-consequence-of-not-complying-with-adjudicator-s-determination-under-se.md)
+- [Section 60: Effect of review or other proceeding on adjudicator's determination](sections/0060-effect-of-review-or-other-proceeding-on-adjudicator-s-determination.md)
+- [Section 61: Consequence of not complying with adjudicator's determination under section 48(1)﻿(b) or (2)](sections/0061-consequence-of-not-complying-with-adjudicator-s-determination-under-se.md) *(repealed)*
 
 #### Subpart 6: Miscellaneous matters relating to adjudication
 
-- [Section 62: Special provisions for residential construction contracts](sections/0062-special-provisions-for-residential-construction-contracts.md)
-- [Section 63: Special provisions for adjudication if approval for charging order is sought by claimant](sections/0063-special-provisions-for-adjudication-if-approval-for-charging-order-is.md)
-- [Section 64: Compliance with requirements of Act relating to supply of certain information](sections/0064-compliance-with-requirements-of-act-relating-to-supply-of-certain-info.md)
+- [Section 62: Special provisions for residential construction contracts](sections/0062-special-provisions-for-residential-construction-contracts.md) *(repealed)*
+- [Section 63: Special provisions for adjudication if approval for charging order is sought by claimant](sections/0063-special-provisions-for-adjudication-if-approval-for-charging-order-is.md) *(repealed)*
+- [Section 64: Compliance with requirements of Act relating to supply of certain information](sections/0064-compliance-with-requirements-of-act-relating-to-supply-of-certain-info.md) *(repealed)*
 - [Section 65: Nominating authorities](sections/0065-nominating-authorities.md)
 - [Section 66: Claimant may seek fresh adjudication if no adjudicator's notice of acceptance received or dispute not determined](sections/0066-claimant-may-seek-fresh-adjudication-if-no-adjudicator-s-notice-of-acc.md)
-- [Section 67: Parties may be represented at adjudication proceedings](sections/0067-parties-may-be-represented-at-adjudication-proceedings.md)
+- [Section 67: Parties may be represented at adjudication proceedings](sections/0067-parties-may-be-represented-at-adjudication-proceedings.md) *(repealed)*
 - [Section 68: Confidentiality of adjudication proceedings](sections/0068-confidentiality-of-adjudication-proceedings.md)
 - [Section 69: Adjudicators not compellable witnesses](sections/0069-adjudicators-not-compellable-witnesses.md)
 - [Section 70: Exclusion of liability](sections/0070-exclusion-of-liability.md)
 - [Section 71: Application of other enactments to adjudications](sections/0071-application-of-other-enactments-to-adjudications.md)
 
-### Part 4: Other measures for securing payment under this Act
+### Part 4: Review and enforcement of adjudicator's determination
 
+> Part 4 heading: replaced, on 1 December 2015, by section 47 of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+
+#### Subpart 1AA: Review of adjudicator's determination
+
+> Subpart 1AA: inserted, on 1 December 2015, by section 48 of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+> Heading: inserted, on 1 December 2015, by section 48 of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+
+*Review of adjudicator's determination in respect of owner who is not respondent*
+
+- [Section 71A: Owner who is not respondent may apply to District Court for review of adjudicator's determination](sections/0071a-owner-who-is-not-respondent-may-apply-to-district-court-for-review-of.md)
+- [Section 71B: Procedure for seeking review](sections/0071b-procedure-for-seeking-review.md)
+- [Section 71C: Powers of District Court on review](sections/0071c-powers-of-district-court-on-review.md)
+- [Section 71D: Effect of review on adjudicator's determination](sections/0071d-effect-of-review-on-adjudicator-s-determination.md)
 
 #### Subpart 1: Suspension of work
 
-- [Section 72: Suspension of construction work](sections/0072-suspension-of-construction-work.md)
+> Subpart 1: repealed, on 1 December 2015, by section 49 of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+- [Section 72: Suspension of construction work](sections/0072-suspension-of-construction-work.md) *(repealed)*
 
 #### Subpart 2: Enforcement of adjudicator's determination
 
@@ -173,3 +212,4 @@
 - [Section 80: Service of notices](sections/0080-service-of-notices.md)
 - [Section 81: Rules of court](sections/0081-rules-of-court.md)
 - [Section 82: Regulations](sections/0082-regulations.md)
+- [Section 83: Chief executive may require adjudication information](sections/0083-chief-executive-may-require-adjudication-information.md)

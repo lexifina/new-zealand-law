@@ -1,4 +1,4 @@
-# Section 59: Consequences of not complying with adjudicator's determination under section 48(1)(a)
+# Section 59: Consequences of not complying with adjudicator's determination under section 48(1)﻿(a)
 
 - **(1)** The consequences specified in subsection (2) apply if a party to the adjudication fails, before the close of the relevant date, to pay the whole or part of the amount determined by an adjudicator.
 
@@ -14,7 +14,7 @@
 
   - **(c)** apply for the adjudicator's determination to be enforced by entry as a judgment in accordance with subpart 2 of Part 4.
 
-- **(3)** A notice referred to in subsection (2)(b) must state—
+- **(3)** A notice referred to in subsection (2)﻿(b) must state—
 
   - **(a)** the ground or grounds on which the proposed suspension is based; and
 
@@ -26,4 +26,4 @@
 
   - **(a)** the date that occurs 2 working days after the date on which a copy of the relevant determination is given to the parties to the adjudication under section 46(3); or
 
-  - **(b)** if the adjudicator determines a later date under section 48(3)(a)(ii), that later date.
+  - **(b)** if the adjudicator determines a later date under section 48(3)﻿(a)﻿(ii), that later date.

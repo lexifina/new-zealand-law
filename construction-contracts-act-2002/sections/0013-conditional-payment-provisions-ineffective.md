@@ -4,7 +4,7 @@
 
   - **(a)** is not enforceable in any civil proceedings; and
 
-  - **(b)** may not be used as a basis for withholding progress payments that are due and payable under the contract.
+  - **(b)** may not be used as a basis for withholding payments that are due and payable under the contract.
 
 - **(2)** In this section,—
 
@@ -18,4 +18,11 @@
 
   - **(c)** that is commonly referred to in the construction industry as a pay when paid or pay if paid clause of a construction contract; or
 
+  - **(ca)** that is of a kind described in section 18I(1)﻿(a); or
+
   - **(d)** that is of a prescribed kind (if any).
+
+## History
+
+- Section 13(1)﻿(b): amended, on 1 December 2015, by section 12(1) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 13(2) *conditional payment provision of a construction contract* paragraph (ca): inserted, on 1 December 2015, by section 12(2) of the Construction Contracts Amendment Act 2015 (2015 No 92).

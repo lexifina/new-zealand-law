@@ -14,7 +14,7 @@
 
   - **(b)** the proportions that the adjudicator may determine.
 
-- **(4)** An adjudicator may make a determination under subsection (3)(b) if, in the adjudicator's view,—
+- **(4)** An adjudicator may make a determination under subsection (3)﻿(b) if, in the adjudicator's view,—
 
   - **(a)** the claimant's adjudication claim, or the respondent's response, was without substantial merit; or
 

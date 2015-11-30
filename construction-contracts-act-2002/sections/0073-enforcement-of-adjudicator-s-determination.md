@@ -1,12 +1,8 @@
 # Section 73: Enforcement of adjudicator's determination
 
-- **(1)** This section applies if an adjudicator determines that a party to the adjudication is liable, or will be liable if certain conditions are met, to pay another party either or both of the following:
+- **(1)**
 
-  - **(a)** an amount of money under the construction contract:
-
-  - **(b)** any costs and expenses incurred in the adjudication (including any amount of contribution to the adjudicator's fees and expenses that the adjudicator has determined is payable by one party but that has been paid by another party).
-
-- **(2)** If this section applies, a plaintiff may apply for the adjudicator's determination in respect of the matters referred to in subsection (1) to be enforced by entry as a judgment in accordance with this subpart.
+- **(2)** A plaintiff may apply for an adjudicator's determination to be enforced by entry as a judgment in accordance with this subpart.
 
 - **(3)** The application—
 
@@ -20,4 +16,14 @@
 
   - **(b)** a statement setting out the consequences for the defendant if the defendant takes no steps in relation to the application.
 
-- **(5)** Despite subsection (2), a plaintiff (to whom an amount of money will be payable under an adjudicator's determination if certain conditions are met) may only apply for that determination to be enforced by entry as a judgment after those conditions have been met.
+- **(5)** Despite subsection (2), a plaintiff in whose favour a determination has been made may only apply for that determination to be enforced by entry as a judgment—
+
+  - **(a)** if any conditions imposed by the adjudicator have been met; and
+
+  - **(b)** after the date (if any) specified in the adjudicator's determination for compliance.
+
+## History
+
+- Section 73(1): repealed, on 1 December 2015, by section 50(1) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 73(2): replaced, on 1 December 2015, by section 50(2) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 73(5): replaced, on 1 December 2015, by section 50(3) of the Construction Contracts Amendment Act 2015 (2015 No 92).

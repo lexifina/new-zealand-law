@@ -8,6 +8,10 @@
 
   - **(b)** otherwise affect the adjudication.
 
-- **(3)** However, an adjudicator must terminate the adjudication proceedings on a dispute if, before the adjudicator determines the dispute, that dispute is determined under another dispute resolution procedure.
+- **(3)** An adjudicator must terminate the adjudication proceedings on a dispute if, before the adjudicator determines the dispute, that dispute is determined under another dispute resolution procedure.
 
 - **(4)** Nothing in any other enactment or rule of law or any contract affects the application of this Part.
+
+## History
+
+- Section 26(3): amended, on 1 December 2015, by section 27 of the Construction Contracts Amendment Act 2015 (2015 No 92).

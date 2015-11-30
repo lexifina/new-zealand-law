@@ -1,6 +1,6 @@
 # Section 51: Owner who is not respondent may discharge liability and recover amount from respondent
 
-- **(1)** An owner who is not a respondent may discharge that owner's liability under section 50(2)(a) by paying the amount determined by the adjudicator to the claimant.
+- **(1)** An owner who is not a respondent may discharge that owner's liability under section 50(2)﻿(a) by paying the amount determined by the adjudicator to the claimant.
 
 - **(2)** Any payment made by an owner under subsection (1)—
 

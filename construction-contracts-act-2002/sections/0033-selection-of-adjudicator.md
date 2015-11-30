@@ -12,9 +12,11 @@
 
 - **(2)** The time required is,—
 
-  - **(a)** for the purposes of subsection (1)(a) and (b), as soon as practicable after the notice of adjudication has been served; and
+  - **(a)** for the purposes of subsection (1)﻿(a) and (b), as soon as practicable after the notice of adjudication has been served; and
 
-  - **(b)** for the purposes of subsection (1)(c) and (d), 5 working days after the notice of adjudication has been served or any further period that the parties may agree.
+  - **(b)** for the purposes of subsection (1)﻿(c), 5 working days after the notice of adjudication has been served or any further period that the parties may agree; and
+
+  - **(c)** for the purposes of subsection (1)﻿(d), 2 to 5 working days after the notice of adjudication has been served or any further period that the parties may agree.
 
 - **(3)** An agreement about the choice of an adjudicator or a nominating body or an authorised nominating authority is not binding on the parties to the adjudication if that agreement was made (whether under the relevant construction contract or otherwise) before the dispute between them arose.
 
@@ -27,3 +29,8 @@
   - **(b)** be accompanied by a copy of the notice of adjudication; and
 
   - **(c)** state that it is made under this Act.
+
+## History
+
+- Section 33(2)﻿(b): replaced, on 1 December 2015, by section 32 of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 33(2)﻿(c): inserted, on 1 December 2015, by section 32 of the Construction Contracts Amendment Act 2015 (2015 No 92).

@@ -29,3 +29,13 @@
     - **(i)** the names and addresses of the parties to the contract; and
 
     - **(ii)** if available, the addresses that the parties have specified for the service of notices.
+
+- **(3)** A notice of adjudication must also set out prominently, in the prescribed form (if any),—
+
+  - **(a)** a statement of the respondent's rights and obligations in the adjudication; and
+
+  - **(b)** a brief explanation of the adjudication process.
+
+## History
+
+- Section 28(3): inserted, on 1 December 2015, by section 29 of the Construction Contracts Amendment Act 2015 (2015 No 92).

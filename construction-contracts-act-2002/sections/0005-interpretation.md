@@ -12,6 +12,8 @@ In this Act, unless the context otherwise requires,—
 
 **authorised nominating authority** means a person authorised by the Minister under section 65 to nominate an adjudicator
 
+**chief executive** means the chief executive of the department responsible for the administration of this Act
+
 **civil proceedings** includes—
 
 - **(a)** arbitral proceedings; and
@@ -26,13 +28,17 @@ In this Act, unless the context otherwise requires,—
 
 **construction contract**—
 
-- **(a)** means a commercial construction contract or a residential construction contract; and
+- **(a)** means a contract for carrying out construction work; and
 
 - **(b)** includes any variation to the construction contract; but
 
 - **(c)** does not include a lease or licence under which a party undertakes to fit out, alter, repair, or reinstate the leased or licensed premises unless the principal purpose of the lease or licence is the carrying out of construction work
 
-**construction site** means the land on which the claimant has been carrying out construction work under the relevant construction contract
+**construction site** means—
+
+- **(a)** the land on which the claimant has been carrying out construction work under the relevant construction contract:
+
+- **(b)** in relation to related services, the land or premises that are the subject of the contract
 
 **construction work** or **work** has the meaning set out in section 6
 
@@ -54,9 +60,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** against whom an adjudication determination is made; and
 
-- **(b)** who is liable, or will be liable if certain conditions are met, to pay an amount of money under the determination; and
-
-- **(c)** against whom enforcement of the determination is sought
+- **(b)** against whom enforcement of the determination is sought
 
 **dispute** means a dispute or difference that arises under a construction contract
 
@@ -88,17 +92,19 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** in whose favour an adjudication determination is made; and
 
-- **(b)** to whom an amount of money is payable, or will be payable if certain conditions are met, under the determination; and
+- **(b)** who seeks enforcement of the determination
 
-- **(c)** who seeks enforcement of the determination
+**premises**, in relation to related services, includes intended premises
 
 **progress payment**—
 
-- **(a)** means a payment for construction work carried out under a construction contract that is in the nature of an instalment (whether or not of equal value) of the contract price for the contract (other than an amount that is, or is in the nature of, a deposit under the contract); and
+- **(a)** means a payment for construction work carried out under a construction contract that is in the nature of an instalment (whether or not of equal value) of the contract price for the contract; and
 
-- **(b)** includes any final payment under the contract
+- **(b)** includes any final payment under the contract; but
 
-**residential construction contract** means a contract for carrying out construction work in which one of the parties is the residential occupier of the premises that are the subject of the contract
+- **(c)** does not include an amount that is, or is in the nature of, a deposit under the contract
+
+**related services** means construction work of the kind referred to in section 6(1A)
 
 **residential occupier** means an individual who is occupying, or intends to occupy, the premises that are the subject of a construction contract wholly or mainly as a dwellinghouse
 
@@ -120,10 +126,21 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 
-- **(c)** for the purposes of sections 18, 22, 33, 35 to 37, 46, 59, 66, and 72, a day in the period commencing on 24 December in any year and ending with the close of 5 January in the following year; and
+- **(c)** for the purposes of sections 18, 22, 24A, 33, 35 to 37A, 46, 47, 59, and 66, a day in the period commencing on 24 December in any year and ending with the close of 5 January in the following year; and
 
-- **(d)** for the purposes of sections 53, 74, and 75, a day in the period commencing on 25 December in any year and ending with the close of 15 January in the following year.
+- **(d)** for the purposes of sections 71B, 74, and 75, a day in the period commencing on 25 December in any year and ending with the close of 15 January in the following year.
 
 ## History
 
+- Section 5 *chief executive*: inserted, on 1 December 2015, by section 5(8) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 *construction contract* paragraph (a): replaced, on 1 December 2015, by section 5(2) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 *construction site*: replaced, on 1 December 2015, by section 5(3) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 *defendant*: replaced, on 1 December 2015, by section 5(4) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 *plaintiff*: replaced, on 1 December 2015, by section 5(5) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 *premises*: inserted, on 1 December 2015, by section 5(8) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 *progress payment*: replaced, on 1 December 2015, by section 5(5) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 *related services*: inserted, on 1 December 2015, by section 5(8) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 *residential construction contract*: repealed, on 1 December 2015, by section 5(1) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 *working day* paragraph (ab): inserted, on 1 January 2014, by section 8 of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 5 *working day* paragraph (c): replaced, on 1 December 2015, by section 5(6) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 *working day* paragraph (d): amended, on 1 December 2015, by section 5(7) of the Construction Contracts Amendment Act 2015 (2015 No 92).

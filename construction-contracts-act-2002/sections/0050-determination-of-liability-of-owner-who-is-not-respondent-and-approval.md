@@ -26,10 +26,10 @@
 
   - **(d)** include in his or her determination sufficient particulars to identify the construction site to which the approval for the issue of a charging order relates.
 
-- **(3)** The liability of an owner under subsection (2)(a) must not exceed the reasonable value of all of the construction work carried out on the construction site by, or on behalf of, the respondent (including construction work carried out by another party for, or on behalf of, the respondent), less all amounts actually paid by the owner in respect of that work.
+- **(3)** The liability of an owner under subsection (2)﻿(a) must not exceed the reasonable value of all of the construction work carried out on the construction site by, or on behalf of, the respondent (including construction work carried out by another party for, or on behalf of, the respondent), less all amounts actually paid by the owner in respect of that work.
 
 - **(4)** To avoid doubt, the owner's liability—
 
-  - **(a)** is satisfied to the extent that the respondent has paid the amount determined by the adjudicator under subsection (1)(c); or
+  - **(a)** is satisfied to the extent that the respondent has paid the amount determined by the adjudicator under subsection (1)﻿(c); or
 
   - **(b)** is discharged if the respondent's liability is set aside or otherwise discharged.

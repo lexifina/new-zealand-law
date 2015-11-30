@@ -16,6 +16,10 @@
 
 - **(2)** Unless the context otherwise requires, the following references must be treated as including references to the owner of a construction site (whether or not the owner is also the respondent):
 
-  - **(a)** a reference to a respondent in sections 37, 39, 43, 45, 46, and 57; and
+  - **(a)** a reference to a respondent in sections 37, 37A, 39, 43, 45, 46, and 57; and
 
   - **(b)** a reference to a party, or the parties, to an, or the, adjudication in this Part or in section 73.
+
+## History
+
+- Section 32(2)﻿(a): amended, on 1 December 2015, by section 31 of the Construction Contracts Amendment Act 2015 (2015 No 92).
