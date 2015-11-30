@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Financial Markets Legislation (Phase 3) Commencement Order 2015
+
 Financial Reporting Amendment Act 2014 (2014 No 64): section 17
 
 Financial Markets Legislation (Phase 2) Commencement Order 2014 (LI 2014/325): clause 2
