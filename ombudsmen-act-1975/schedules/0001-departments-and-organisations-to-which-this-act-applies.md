@@ -26,7 +26,11 @@ Ministry for Culture and Heritage
 
 Ministry for the Environment
 
+Ministry for Pacific Peoples
+
 Ministry for Primary Industries
+
+Ministry for Women
 
 Ministry of Business, Innovation, and Employment
 
@@ -42,13 +46,9 @@ Ministry of Justice
 
 Ministry of Maori Development
 
-Ministry of Pacific Island Affairs
-
 Ministry of Social Development
 
 Ministry of Transport
-
-Ministry of Women's Affairs
 
 National Provident Fund Department
 
@@ -146,7 +146,11 @@ Treasury
 
 > Schedule 1 Part 1 Ministry for the Environment: inserted, on 17 December 1985, by section 7(3) of the State Services Amendment Act (No 2) 1985 (1985 No 197).
 
+> Schedule 1 Part 1 Ministry for Pacific Peoples: inserted, on 1 December 2015, by clause 3(2) of the Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015 (LI 2015/246).
+
 > Schedule 1 Part 1 Ministry for Primary Industries: inserted, on 30 April 2012, by clause 3(2) of the Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012 (SR 2012/56).
+
+> Schedule 1 Part 1 Ministry for Women: inserted, on 1 December 2015, by clause 3(2) of the Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015 (LI 2015/247).
 
 > Schedule 1 Part 1 Ministry of Agriculture: repealed, on 1 March 1998, by section 4 of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 
@@ -190,7 +194,7 @@ Treasury
 
 > Schedule 1 Part 1 Ministry of Maori Development: inserted, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
 
-> Schedule 1 Part 1 Ministry of Pacific Island Affairs: inserted, on 28 September 1990, by clause 3 of the Ombudsmen Act Schedule 1 Order 1990 (SR 1990/260).
+> Schedule 1 Part 1 Ministry of Pacific Island Affairs: repealed, on 1 December 2015, by clause 3(1) of the Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015 (LI 2015/246).
 
 > Schedule 1 Part 1 Ministry of Recreation and Sport: repealed, on 1 January 2003, by clause 3 of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 
@@ -200,7 +204,7 @@ Treasury
 
 > Schedule 1 Part 1 Ministry of Social Development: inserted (with effect on 1 October 2001), on 2 August 2003, by section 12(1) of the State Sector Amendment Act 2003 (2003 No 41).
 
-> Schedule 1 Part 1 Ministry of Women's Affairs: inserted, on 29 March 1985, by section 4 of the State Services Amendment Act 1985 (1985 No 64).
+> Schedule 1 Part 1 Ministry of Women’s Affairs: repealed, on 1 December 2015, by clause 3(1) of the Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015 (LI 2015/247).
 
 > Schedule 1 Part 1 Ministry of Works and Development: repealed, on 1 April 1988, by section 2(a) of the Ombudsmen Amendment Act 1988 (1988 No 77).
 
@@ -517,8 +521,6 @@ Te Waka Toi
 Television New Zealand Limited
 
 Tertiary Education Commission
-
-Timberlands West Coast Limited
 
 Transitional New Zealand Fish and Game Council
 
@@ -1084,7 +1086,7 @@ WorkSafe New Zealand
 
 > Schedule 1 Part 2 Testing Laboratory Registration Council: repealed, on 21 October 2015, by section 45(2) of the Standards and Accreditation Act 2015 (2015 No 91).
 
-> Schedule 1 Part 2 Timberlands West Coast Limited: inserted, on 13 December 1991, by section 22 of the Finance Act 1991 (1991 No 93).
+> Schedule 1 Part 2 Timberlands West Coast Limited: repealed, on 1 December 2015, by section 24 of the Finance Act 1991 (1991 No 93).
 
 > Schedule 1 Part 2 Trade Union Education Authority: repealed, on 4 December 1992, by section 12 of the Union Representatives Education Leave Act Repeal Act 1992 (1992 No 102).
 

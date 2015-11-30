@@ -19,6 +19,10 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015
+
+Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015
+
 Standards and Accreditation Act 2015 (2015 No 91): section 45(2)
 
 Ombudsmen Amendment Act 2015
@@ -383,13 +387,11 @@ Ombudsmen Amendment Act 1991 (1991 No 121)
 
 New Zealand Tourism Board Act 1991 (1991 No 110): section 18(2)
 
-Finance Act 1991 (1991 No 93): sections 5, 9(1), 11(1), 18, 22
+Finance Act 1991 (1991 No 93): sections 5, 11(1), 18, 24
 
 Local Government Amendment Act 1991 (1991 No 49): section 25(1), (2), (4)
 
 Maori Language Amendment Act 1991 (1991 No 40): section 2(6)
-
-Ombudsmen Act Schedule 1 Order 1990
 
 Transport Accident Investigation Commission Act 1990 (1990 No 99): section 16
 
@@ -482,8 +484,6 @@ Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L)): section 19(7)
 Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135): section 9(2)
 
 Parliamentary Service Act 1985 (1985 No 128): section 67(2)
-
-State Services Amendment Act 1985 (1985 No 64): section 4
 
 Auckland Harbour Bridge Authority Dissolution Act 1983 (1983 No 153): section 17(1)
 
