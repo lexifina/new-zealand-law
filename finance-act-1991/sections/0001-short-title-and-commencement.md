@@ -32,6 +32,7 @@
 - Section 1(3): section 4 brought into force, on 21 August 1996, by the Finance Act Commencement Order 1996 (SR 1996/225).
 - Section 1(3): sections 5, 6, and 7 brought into force, on 1 October 1996, by the Finance Act Commencement Order (No 2) 1996 (SR 1996/290).
 - Section 1(3): section 23 brought into force, on 1 May 2011, by the Finance Act 1991 Commencement Order 2011 (SR 2011/102).
+- Section 1(3): sections 24, 25, and 26 brought into force, on 1 December 2015, by the Finance Act 1991 Commencement Order 2015 (LI 2015/243).
 - Section 1(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 1(5): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 1(9): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
