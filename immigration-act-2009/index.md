@@ -696,7 +696,7 @@
 - [Section 396: Imposition of bonds](sections/0396-imposition-of-bonds.md)
 - [Section 397: Refund or forfeiture of bond](sections/0397-refund-or-forfeiture-of-bond.md)
 - [Section 398: Costs of deportation or repatriation](sections/0398-costs-of-deportation-or-repatriation.md)
-- [Section 399: Migrant levy](sections/0399-migrant-levy.md)
+- [Section 399: Immigration levy](sections/0399-immigration-levy.md)
 
 *Regulations*
 
