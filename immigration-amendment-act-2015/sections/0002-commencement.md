@@ -11,3 +11,7 @@
   - **(a)** the date or dates appointed by the Governor-General by Order in Council (and 1 or more Orders in Council may be made appointing different dates for different sections); or
 
   - **(b)** the date that is 1 year after the date on which this Act receives the Royal assent.
+
+## History
+
+- Section 2(4)﻿(a): section 102 brought into force, on 7 December 2015, by the Immigration Amendment Act 2015 Commencement Order 2015 (LI 2015/273).
