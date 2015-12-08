@@ -1,0 +1,66 @@
+# Schedule 2: New Schedule 2 inserted
+
+*Made under s 13*
+
+### 2: Confirmable instruments
+
+*Made under ss 4, 47A, 47B*
+
+| *Act* |  | *Empowering section(s) and**restriction (if any)* |
+| --- | --- | --- |
+| Agricultural Compounds and Veterinary Medicines Act 1997 |  | 81E |
+| Animal Products Act 1999 |  | 118 |
+| Antarctica (Environmental Protection) Act 1994 |  | 55(2) |
+| Arms Act 1983 |  | 74A(b) |
+| Arms Act 1983 |  | 74A(c) |
+| Arms Act 1983 |  | 74A(d) |
+| Biosecurity Act 1993 |  | 100L |
+| Biosecurity Act 1993 |  | 100ZB |
+| Biosecurity Act 1993 |  | 137 |
+| Biosecurity Act 1993 |  | 150 |
+| Civil Aviation Act 1990 |  | 42A |
+| Climate Change Response Act 2002 |  | 162(1) |
+| Climate Change Response Act 2002 |  | 202(1) |
+| Commodity Levies Act 1990 |  | 4 (apart from, or with, section 305 of the Fisheries Act 1996, or section 111 of the Wine Act 2003) |
+| Criminal Procedure Act 2011 |  | 387(1)﻿(i) |
+| Criminal Procedure Act 2011 |  | 387(1)﻿(j) |
+| Customs and Excise Act 1996 |  | 54(2) |
+| Customs and Excise Act 1996 |  | 56(2) |
+| Customs and Excise Act 1996 |  | 77(1) |
+| Customs and Excise Act 1996 |  | 79(1) |
+| Customs and Excise Act 1996 |  | 79A(1)—restriction: only if the order has the effect of increasing the rates of excise duty or excise-equivalent duty on motor spirits (as defined in section 79A(2)) |
+| Customs and Excise Act 1996 |  | 286A |
+| Education Act 1989 |  | 2(4) |
+| Education Act 1989 |  | 159(4) |
+| Electronic Transactions Act 2002 |  | 14(3)—restriction: only if the order makes an addition to the Schedule |
+| Energy (Fuels, Levies, and References) Act 1989 |  | 33(1) |
+| Energy Resources Levy Act 1976 |  | 5(1) |
+| Fisheries Act 1996 |  | 74(7) |
+| Food Act 2014 |  | 207 |
+| Forests Act 1949 |  | 67ZM |
+| Gambling Act 2003 |  | 319(1) |
+| Industry Training and Apprenticeships Act 1992 |  | 26(1) |
+| KiwiSaver Act 2006 |  | 65(1) |
+| Land Transport Act 1998 |  | 269 and 270—restriction: only if the regulations prescribe fees or charges that are identified or to be treated as land transport revenue for the purposes of the Land Transport Management Act 2003 |
+| Land Transport Act 1998 |  | 269A and 270—restriction: only if the regulations prescribe fees or charges that are identified or to be treated as land transport revenue for the purposes of the Land Transport Management Act 2003 |
+| Maritime Security Act 2004 |  | 78(4)﻿(b) |
+| National Animal Identification and Tracing Act 2012 |  | 62 |
+| National Animal Identification and Tracing Act 2012 |  | 67(2) |
+| New Zealand Superannuation and Retirement Income Act 2001 |  | 15(2) |
+| New Zealand Superannuation and Retirement Income Act 2001 |  | 30(2) |
+| Parental Leave and Employment Protection Act 1987 |  | 71O and 73(1)﻿(ad) |
+| Parental Leave and Employment Protection Act 1987 |  | 73(1)﻿(ae) |
+| Petroleum Demand Restraint Act 1981 |  | 4(1) |
+| Policing Act 2008 |  | 27(1) |
+| Primary Products Marketing Act 1953 |  | 3(1) |
+| Reserve Bank of New Zealand Act 1989 |  | 152 and 173—restriction: only if the regulations confer on the Bank, or a statutory manager of a registered bank, ancillary or additional powers necessary or desirable for the purposes of Part 5 |
+| Road User Charges Act 2012 |  | 85(1) |
+| Social Security Act 1964 |  | 61H(1) (apart from, or with, cl 3(6) of Schedule 32) |
+| Social Security Act 1964 |  | 61HA(2) (apart from, or with, cl 3(6) of Schedule 32) |
+| Social Security Act 1964 |  | 61I(1) |
+| Tariff Act 1988 |  | 9 |
+| Tax Administration Act 1994 |  | 225B(1)﻿(a) |
+| Tax Administration Act 1994 |  | 225B(1)﻿(b) |
+| Veterans' Support Act 2014 |  | 190(2) |
+| Waste Minimisation Act 2008 |  | 41(1)﻿(e) |
+| Wine Act 2003 |  | 89 |
