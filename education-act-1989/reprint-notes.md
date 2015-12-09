@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education Amendment Act (No 2) 2015
+
 Education (Extension of Application Period) Order 2015 (LI 2015/191): clause 3
 
 Education (Specified Institutions) Order 2015
