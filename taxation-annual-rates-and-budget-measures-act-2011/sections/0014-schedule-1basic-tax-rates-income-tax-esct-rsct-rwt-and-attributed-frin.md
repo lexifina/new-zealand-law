@@ -1,6 +1,6 @@
 # Section 14: Schedule 1––Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits
 
-In schedule 1, part D,––
+In schedule 1, part D,—
 
 - **(a)** in the heading to clause 1 *(a)* is omitted; and
 

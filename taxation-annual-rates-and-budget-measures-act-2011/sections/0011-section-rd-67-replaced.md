@@ -5,5 +5,3 @@ Section RD 67 is replaced by the following:
 ## RD 67: Calculating amounts of tax for employer's superannuation cash contributions
 
 The amount of tax for an employer's superannuation cash contribution is the amount determined under schedule 1, part D, clause 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
-
-.

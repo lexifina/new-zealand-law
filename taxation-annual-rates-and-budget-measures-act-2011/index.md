@@ -27,6 +27,7 @@
 - [Section 12: Section RD 69 repealed](sections/0012-section-rd-69-repealed.md)
 - [Section 13: Definitions](sections/0013-definitions.md)
 - [Section 14: Schedule 1––Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits](sections/0014-schedule-1basic-tax-rates-income-tax-esct-rsct-rwt-and-attributed-frin.md)
+- [Section 14B: Schedule 31 amended](sections/0014b-schedule-31-amended.md)
 
 *Amendment to KiwiSaver Act 2006*
 
