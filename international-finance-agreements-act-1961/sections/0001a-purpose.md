@@ -8,6 +8,9 @@
 
 - **(4)** A further purpose, implemented by the International Finance Agreements Amendment Act 2007, is to enable the Government of New Zealand to be a member of the Multilateral Investment Guarantee Agency.
 
+- **(5)** A further purpose, implemented by the International Finance Agreements Amendment Act 2015, is to enable the Government of New Zealand to be a member of the Asian Infrastructure Investment Bank.
+
 ## History
 
 - Section 1A: inserted, on 20 September 2007, by section 5 of the International Finance Agreements Amendment Act 2007 (2007 No 87).
+- Section 1A(5): inserted, on 11 December 2015, by section 4 of the International Finance Agreements Amendment Act 2015 (2015 No 110).

@@ -16,12 +16,16 @@
 
   - **(d)** Schedule 7 (which sets out the text of the Convention):
 
+  - **(da)** Schedule 8 (which sets out the text of the Infrastructure Bank Agreement):
+
   - **(e)** Schedule 1 of the International Finance Agreements Amendment Act 1966 (which sets out the text of the Agreement Establishing the Asian Development Bank):
 
   - **(f)** Schedule 2 of the International Finance Agreements Amendment Act 1966 (which sets out the text of the Articles of Agreement of the International Development Association).
 
-- **(3)** An order made under subsection (1) is a regulation for the purposes of the Acts and Regulations Publication Act 1989 and the Regulations (Disallowance) Act 1989.
+- **(3)**
 
 ## History
 
 - Section 10: inserted, on 27 February 2013, by section 4 of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+- Section 10(2)﻿(da): inserted, on 11 December 2015, by section 10(1) of the International Finance Agreements Amendment Act 2015 (2015 No 110).
+- Section 10(3): repealed, on 11 December 2015, by section 10(2) of the International Finance Agreements Amendment Act 2015 (2015 No 110).

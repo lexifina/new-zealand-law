@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+International Finance Agreements Amendment Act 2015
+
 International Finance Agreements Amendment Act 2013
 
 International Finance Agreements Amendment Act 2007
