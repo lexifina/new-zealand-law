@@ -21,7 +21,7 @@
 
   - **(c)** require the Board to exercise any power or do any act which it may lawfully exercise or do.
 
-- **(8)** If within 1 month after the receipt by the Board of a requisition in writing by the Minister under paragraph (b) or paragraph (c) of subsection (7), the Board fails or neglects to comply with the requisition, or, having commenced any action required, at any time thereafter fails or neglects to complete the action to the satisfaction of the Minister, the Minister may, by writing under his hand, authorize some officer of the Public Service to take action in the name of the Board to fulfil the requisition.
+- **(8)** If within 1 month after the receipt by the Board of a requisition in writing by the Minister under paragraph (b) or paragraph (c) of subsection (7), the Board fails or neglects to comply with the requisition, or, having commenced any action required, at any time thereafter fails or neglects to complete the action to the satisfaction of the Minister, the Minister may, by writing under his hand, authorise some officer of the Public Service to take action in the name of the Board to fulfil the requisition.
 
 - **(9)** Every act done pursuant to an authority given by the Minister under subsection (8) shall have the same force and effect as if it had been done by the Board concerned, and every instrument of alienation executed pursuant to any such authority shall have the same force and effect and may be registered in the same manner as if it had been lawfully executed by the Board.
 

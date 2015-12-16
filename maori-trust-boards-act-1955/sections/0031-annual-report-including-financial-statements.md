@@ -23,5 +23,5 @@
 ## History
 
 - Section 31: replaced, on 16 September 2011, by section 7 of the Maori Trust Boards Amendment Act 2011 (2011 No 75).
-- Section 31(3)(a): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 31(3)﻿(a): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 31(6): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).

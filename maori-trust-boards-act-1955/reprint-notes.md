@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Te Aupouri Claims Settlement Act 2015 (2015 No 77): section 206
+
 Tūhoe Claims Settlement Act 2014 (2014 No 50): section 107
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
@@ -26,8 +28,6 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): se
 Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91): section 101
 
 Maori Trust Boards Amendment Act 2011
-
-Māori Trustee Amendment Act 2009 (2009 No 12): section 30(2)(a)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): section 8(2)
 
@@ -45,9 +45,9 @@ Maori Trust Boards Amendment Act 1996 (1996 No 36)
 
 Te Runanga o Ngai Tahu Act 1996 (1996 No 1 (P)): section 34(1)
 
-Waikato Raupatu Claims Settlement Act 1995 (1995 No 58): section 28(4)(a)
+Waikato Raupatu Claims Settlement Act 1995 (1995 No 58): section 28(4)﻿(a)
 
-Ministry of Maori Development Act 1991 (1991 No 145): section 9(1), (3)(b)
+Ministry of Maori Development Act 1991 (1991 No 145): section 9(1), (3)﻿(b)
 
 Orakei Act 1991 (1991 No 122): section 39
 

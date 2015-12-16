@@ -9,4 +9,4 @@
 ## History
 
 - Section 9(2): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
-- Section 9(2): amended (with effect on 1 April 1977), on 21 December 1977, by section 8(1)(c) of the Maori Purposes Act 1977 (1977 No 103).
+- Section 9(2): amended (with effect on 1 April 1977), on 21 December 1977, by section 8(1)﻿(c) of the Maori Purposes Act 1977 (1977 No 103).

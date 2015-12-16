@@ -1,4 +1,4 @@
-# Section 29: Minister may authorize countersigning officer
+# Section 29: Minister may authorise countersigning officer
 
 *[repealed]*
 

@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 49 heading: amended, on 1 January 1992, pursuant to section 9(3)(b) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 49 heading: amended, on 1 January 1992, pursuant to section 9(3)﻿(b) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 49(1): amended, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 49(3): inserted, on 18 January 1989, by section 5 of the Maori Trust Boards Amendment Act 1988 (1988 No 226).
 - Section 49(3): amended, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).

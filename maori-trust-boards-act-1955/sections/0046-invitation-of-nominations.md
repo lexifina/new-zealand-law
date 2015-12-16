@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 46(2)(b): amended, on 18 January 1989, by section 4 of the Maori Trust Boards Amendment Act 1988 (1988 No 226).
+- Section 46(2)﻿(b): amended, on 18 January 1989, by section 4 of the Maori Trust Boards Amendment Act 1988 (1988 No 226).

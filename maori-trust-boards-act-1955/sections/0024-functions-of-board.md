@@ -8,15 +8,15 @@
 
     - **(i)** by installing or making grants or loans towards the cost of installing water supplies, sanitation works, and drainage in Maori settlements;
 
-    - **(ii)** by promoting, carrying out, or subsidizing housing schemes, or by making grants or loans for any such schemes; or
+    - **(ii)** by promoting, carrying out, or subsidising housing schemes, or by making grants or loans for any such schemes; or
 
-    - **(iii)** by providing, subsidizing, or making grants for medical, nursing, or dental services:
+    - **(iii)** by providing, subsidising, or making grants for medical, nursing, or dental services:
 
   - **(b)** the promotion of social and economic welfare:
 
     - **(i)** by making grants or loans for the relief of indigence or distress;
 
-    - **(ii)** by developing, subsidizing, or making grants or loans for farming or other industries;
+    - **(ii)** by developing, subsidising, or making grants or loans for farming or other industries;
 
     - **(iii)** by making grants or loans towards the cost of the construction, establishment, management, maintenance, repair, or improvement of Maori meeting houses, halls, churches and church halls, villages, maraes, or cemeteries;
 
@@ -24,7 +24,7 @@
 
     - **(v)** by making grants or loans towards the establishment of recreational centres for the common use of any Maori community and for such other uses as the Board thinks fit;
 
-    - **(vi)** by promoting, carrying out, or subsidizing roading schemes, power schemes, or such other schemes as the Board thinks fit, or by making grants or loans for any such schemes; or
+    - **(vi)** by promoting, carrying out, or subsidising roading schemes, power schemes, or such other schemes as the Board thinks fit, or by making grants or loans for any such schemes; or
 
     - **(vii)** by purchasing, acquiring, holding, selling, disposing of, or otherwise turning to account shares in any body corporate that has as one of its principal objects the economic or social advancement of Maoris, or the development of land:
 
@@ -46,5 +46,5 @@
 
 ## History
 
-- Section 24(2)(b)(vi): amended, on 23 October 1981, by section 7 of the Maori Purposes Act 1981 (1981 No 112).
-- Section 24(2)(b)(vii): inserted, on 23 October 1981, by section 7 of the Maori Purposes Act 1981 (1981 No 112).
+- Section 24(2)﻿(b)﻿(vi): amended, on 23 October 1981, by section 7 of the Maori Purposes Act 1981 (1981 No 112).
+- Section 24(2)﻿(b)﻿(vii): inserted, on 23 October 1981, by section 7 of the Maori Purposes Act 1981 (1981 No 112).

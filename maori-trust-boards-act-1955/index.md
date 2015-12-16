@@ -11,9 +11,11 @@
 
 > Heading: repealed, on 26 September 2006, pursuant to section 96(2) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
 
+> Heading: repealed, on 17 December 2015, pursuant to section 206(2) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
+
 > Heading: repealed, on 24 April 1996, pursuant to section 34(1) of the Te Runanga o Ngai Tahu Act 1996 (1996 No 1 (P)).
 
-> Heading: repealed, on 30 April 1999, pursuant to section 28(4)(a) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
+> Heading: repealed, on 30 April 1999, pursuant to section 28(4)﻿(a) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 
 > Heading: amended, on 17 December 1971, pursuant to section 6(2) of the Lake Waikaremoana Act 1971 (1971 No 152).
 
@@ -28,7 +30,7 @@
 
 *Aupouri Maori Trust Board*
 
-- [Section 5: Aupouri Maori Trust Board](sections/0005-aupouri-maori-trust-board.md)
+- [Section 5: Aupouri Maori Trust Board](sections/0005-aupouri-maori-trust-board.md) *(repealed)*
 
 *Ngaitahu Maori Trust Board*
 
@@ -111,7 +113,7 @@
 *Accounts*
 
 - [Section 28: Bank accounts](sections/0028-bank-accounts.md)
-- [Section 29: Minister may authorize countersigning officer](sections/0029-minister-may-authorize-countersigning-officer.md) *(repealed)*
+- [Section 29: Minister may authorise countersigning officer](sections/0029-minister-may-authorise-countersigning-officer.md) *(repealed)*
 - [Section 30: Books of account](sections/0030-books-of-account.md)
 - [Section 30A: Auditor-General to be auditor of Board](sections/0030a-auditor-general-to-be-auditor-of-board.md) *(repealed)*
 
