@@ -19,6 +19,6 @@
 ## History
 
 - Section 7: substituted, on 1 January 2010, by section 6 of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
-- Section 7(1)(c): added, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by section 5 of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 7(1)﻿(c): added, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by section 5 of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 7(3) *preferential abbreviation*: amended, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by section 9(4) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 7(3) *preferential country*: amended, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by section 9(4) of the Tariff Amendment Act 2009 (2009 No 62).

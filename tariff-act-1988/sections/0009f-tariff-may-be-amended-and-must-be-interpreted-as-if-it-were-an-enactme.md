@@ -15,4 +15,4 @@
 ## History
 
 - Section 9F: inserted, on 1 January 2010, by section 8 of the Tariff Amendment Act 2009 (2009 No 62).
-- Section 9F(4)(a): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 9F(4)﻿(a): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

@@ -8,7 +8,7 @@
 
   - **(c)** by revoking, suspending, or amending any statistical requirements of the Tariff.
 
-- **(2)** Notwithstanding anything in subsection (1)(c), the Minister may, by notice in the *Gazette*, revoke, suspend, or amend any statistical requirement of the Tariff.
+- **(2)** Notwithstanding anything in subsection (1)﻿(c), the Minister may, by notice in the *Gazette*, revoke, suspend, or amend any statistical requirement of the Tariff.
 
 - **(3)** The statistical requirements of the Tariff shall be those set out in the columns headed Statistical Key in the Tariff, including any amendment thereof that may hereafter be made.
 

@@ -22,9 +22,9 @@
 
   **importer** means any person by or for whom any goods are imported; and includes the consignee of any goods and any person who is or becomes the owner of or entitled to the possession of or beneficially interested in any goods on or at any time after their importation and before they have ceased to be subject to the control of the Customs
 
-  **least developed country** means any country for the time being declared by Order in Council, under section 7A(1)(c), to be a least developed country for the purposes of this Act
+  **least developed country** means any country for the time being declared by Order in Council, under section 7A(1)﻿(c), to be a least developed country for the purposes of this Act
 
-  **less developed country** means any country for the time being declared by an Order in Council, under section 7A(1)(d), to be a less developed country for the purposes of this Act
+  **less developed country** means any country for the time being declared by an Order in Council, under section 7A(1)﻿(d), to be a less developed country for the purposes of this Act
 
   **manufacturing area** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
 
@@ -48,9 +48,9 @@
 
   **South Pacific Regional Trade and Economic Co-operation Agreement** means the agreement of that name done at Tarawa on 14 July 1980; and includes any modification or amendment of it made after that day
 
-  **specified AANZFTA party** means a country that is for the time being declared by Order in Council under section 7A(1)(a) to be a specified AANZFTA party for the purposes of this Act
+  **specified AANZFTA party** means a country that is for the time being declared by Order in Council under section 7A(1)﻿(a) to be a specified AANZFTA party for the purposes of this Act
 
-  **specified TPA party** means a country that is for the time being declared by Order in Council under section 7A(1)(b) to be a specified TPA party for the purposes of this Act
+  **specified TPA party** means a country that is for the time being declared by Order in Council under section 7A(1)﻿(b) to be a specified TPA party for the purposes of this Act
 
   **Standard Tariff** means Standard Tariff comprised in Part 1 of the Tariff; and includes any modification or amendment thereof that may hereafter be made
 
@@ -89,17 +89,17 @@
 - Section 2(1) *less developed country*: amended, on 1 January 2010, by section 5(2) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) *manufacturing area*: substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) *Minister*: replaced, on 26 March 2015, by section 4(2) of the Tariff Amendment Act 2015 (2015 No 36).
-- Section 2(1) *Normal Tariff*: amended, on 1 June 2000, by section 3(2)(a) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
+- Section 2(1) *Normal Tariff*: amended, on 1 June 2000, by section 3(2)﻿(a) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
 - Section 2(1) *preferential abbreviation*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) *preferential country*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
-- Section 2(1) *Preferential Tariff*: amended, on 1 June 2000, by section 3(2)(a) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
+- Section 2(1) *Preferential Tariff*: amended, on 1 June 2000, by section 3(2)﻿(a) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
 - Section 2(1) *prescribed*: amended, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Section 2(1) *Secretary*: repealed, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Section 2(1) *South Pacific Regional Trade and Economic Co-operation Agreement*: inserted, on 23 February 1995, by section 2 of the Tariff Amendment Act 1994 (1994 No 163).
 - Section 2(1) *specified AANZFTA party*: inserted, on 1 January 2010, by section 5(4) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) *specified TPA party*: inserted, on 1 May 2006, by section 5 of the Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
 - Section 2(1) *specified TPA party*: amended, on 1 January 2010, by section 5(3) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
-- Section 2(1) *Standard Tariff*: amended, on 1 June 2000, by section 3(2)(a) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
+- Section 2(1) *Standard Tariff*: amended, on 1 June 2000, by section 3(2)﻿(a) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
 - Section 2(1) *Tariff*: substituted, on 1 January 2010, by section 6(1) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 2(1) *TPA*: added, on 1 May 2006, by section 5 of the Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
 - Section 2(1) *Working Tariff Document*: added, on 8 December 2009, by section 6(2) of the Tariff Amendment Act 2009 (2009 No 62).

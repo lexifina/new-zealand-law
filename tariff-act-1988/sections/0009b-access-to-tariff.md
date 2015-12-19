@@ -14,7 +14,7 @@
 
   - **(c)** Orders in Council amending or modifying the Tariff and made under section 9 or 10 on or after 1 January 2010.
 
-- **(3)** Every version of the Tariff referred to in subsection (2)(a) and published or made available under subsection (1) must—
+- **(3)** Every version of the Tariff referred to in subsection (2)﻿(a) and published or made available under subsection (1) must—
 
   - **(a)** indicate that it is the Tariff as in force at the beginning of a stated date; and
 
@@ -35,4 +35,4 @@
 ## History
 
 - Section 9B: inserted, on 1 January 2010, by section 8 of the Tariff Amendment Act 2009 (2009 No 62).
-- Section 9B(1)(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 9B(1)﻿(b): amended, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

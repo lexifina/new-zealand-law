@@ -20,13 +20,13 @@
 
   - **(b)** modify, in whole or in part, the Tariff rates of duty applicable to goods from that country.
 
-- **(3)** No modification under subsection (2)(b) relating to a specified TPA party or a specified AANZFTA party may have the effect of imposing on any goods a higher duty than that set out in respect of those goods in the Normal Tariff, unless the Governor-General is satisfied that the modification is—
+- **(3)** No modification under subsection (2)﻿(b) relating to a specified TPA party or a specified AANZFTA party may have the effect of imposing on any goods a higher duty than that set out in respect of those goods in the Normal Tariff, unless the Governor-General is satisfied that the modification is—
 
   - **(a)** necessary or advisable in the public interest; and
 
   - **(b)** consistent with New Zealand's international obligations.
 
-- **(4)** No modification under subsection (2)(b) relating to a less developed country or a least developed country may have the effect of imposing on any goods a higher duty than that set out in respect of those goods in the Normal Tariff.
+- **(4)** No modification under subsection (2)﻿(b) relating to a less developed country or a least developed country may have the effect of imposing on any goods a higher duty than that set out in respect of those goods in the Normal Tariff.
 
 ## History
 

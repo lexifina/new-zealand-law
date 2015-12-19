@@ -20,4 +20,4 @@
 
 - Section 15B: inserted, on 1 July 2005, by section 7 of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 - Section 15B(1): amended, on 1 October 2008, by section 8(1) of the Tariff Amendment Act 2008 (2008 No 49).
-- Section 15B(2)(b): amended, on 1 October 2008, by section 8(2) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15B(2)﻿(b): amended, on 1 October 2008, by section 8(2) of the Tariff Amendment Act 2008 (2008 No 49).

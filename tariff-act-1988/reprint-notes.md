@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015
+
 Tariff Amendment Act 2015
 
 Tariff Amendment Act 2013
@@ -33,7 +35,7 @@ Tariff Amendment Act 2009
 
 Tariff (AANZFTA) Amendment Act 2009
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Tariff Amendment Act 2008
 
