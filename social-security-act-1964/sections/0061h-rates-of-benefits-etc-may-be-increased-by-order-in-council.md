@@ -22,13 +22,13 @@
   In respect of lump sum payments on death, the Order in Council shall state that it applies in respect of persons who die on or after such date as may be specified in the Order in Council.
   Nothing in this subsection shall authorise any payment to be made before the order is made.
 
-- **(3)** An Order in Council made under this section and presented to the House of Representatives under section 41 of the Legislation Act 2012 expires on the close of the period of 12 months commencing with the date on which it was presented, except so far as it is expressly validated and confirmed by an Act of Parliament passed before that date.
+- **(3)**
 
-- **(4)** An Order in Council made under this section that is presented to the House of Representatives under section 41 of the Legislation Act 2012, and that has been revoked by a subsequent Order in Council before the close of 31 December in the calendar year following the calendar year during which it was presented to the House, must be treated as being invalid in respect of the period for which it purported to have effect except so far as it is expressly validated and confirmed in respect of that period by an Act passed before that date.
+- **(4)**
 
 - **(5)** Every Order in Council made under this section shall have the force of law as if it was enacted by this Act.
 
-- **(6)** The validity of any Order in Council made under this section shall not be affected by reason only of the repeal of an Act of Parliament validating and confirming it.
+- **(6)**
 
 - **(7)** In this section, **subsidy rate** means the first percentage figure set out in any particular clause of Part 2 of Schedule 18.
 
@@ -54,6 +54,7 @@
 - Section 61H(2): amended, on 1 July 1997, by section 3(2) of the Social Security Amendment Act 1997 (1997 No 21).
 - Section 61H(2): amended, on 1 April 1997, by section 30(2) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 61H(2): amended, on 1 July 1993, by section 12(4) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 61H(3): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
-- Section 61H(4): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 61H(3): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 61H(4): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 61H(6): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 61H(7): inserted, on 1 July 1997, by section 3(3) of the Social Security Amendment Act 1997 (1997 No 21).

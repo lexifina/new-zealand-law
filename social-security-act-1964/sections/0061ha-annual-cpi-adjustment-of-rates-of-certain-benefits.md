@@ -14,7 +14,7 @@
 
 - **(5)** Every Order in Council made under subsection (2) comes into force or is considered to come into force on 1 April of the calendar year in which it is made, and applies to benefits payable on and after that date.
 
-- **(6)** Section 61H(3) to (6) apply to every Order in Council made under subsection (2) as if that order were made under that section.
+- **(6)** Section 61H(2) and (5) applies to every Order in Council made under subsection (2) as if that order were made under that section.
 
 ## History
 
@@ -23,3 +23,4 @@
 - Section 61HA(2): amended, on 15 July 2013, by section 95(3) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61HA(2): amended, on 20 August 2012, by section 28(1) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 61HA(3): amended, on 24 October 2012, by section 3 of the Social Security (Indexation—Budget Measures) Amendment Act 2012 (2012 No 82).
+- Section 61HA(6): amended, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
+
 Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2015
 
 Social Security (Commencement of Benefits) Amendment Act 2015
@@ -53,8 +55,6 @@ Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (20
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013
 
 Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): section 16(1)
-
-Legislation Act 2012 (2012 No 119): section 77(3)
 
 Social Security Amendment Act (No 2) 2012
 
