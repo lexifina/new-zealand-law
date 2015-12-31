@@ -10,14 +10,12 @@
 
 - **(2)** An Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
-- **(3)** An Order in Council made under subsection (1),—
+- **(3)**
 
-  - **(a)** if made on or before 30 June in any year, expires on the close of 31 December of that year unless it is expressly confirmed by Act of Parliament passed during that year; and
-
-  - **(b)** if made on or after 1 July in any year, expires on the close of 31 December in the following year unless it is expressly confirmed by Act of Parliament passed before the end of that following year.
-
-- **(4)** The expiry of an Order in Council made under subsection (1) does not affect the validity of any act done pursuant to, or in accordance with, the Order in Council before the Order in Council expires.
+- **(4)**
 
 ## History
 
 - Section 27(2): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 27(3): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 27(4): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
