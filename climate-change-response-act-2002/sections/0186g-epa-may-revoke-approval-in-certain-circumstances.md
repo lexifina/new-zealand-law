@@ -6,7 +6,7 @@
 
   - **(b)** the EPA has not noted on the register specified in section 186D(3) that the offsetting forest land is pre-1990 offsetting forest land.
 
-- **(2)** If the EPA revokes an approval, the provisions of this Act, other than section 179A(1)(b), apply to the relevant pre-1990 forest land as if the relevant offsetting forest application had not been made.
+- **(2)** If the EPA revokes an approval, the provisions of this Act, other than section 179A(1)﻿(b), apply to the relevant pre-1990 forest land as if the relevant offsetting forest application had not been made.
 
 ## History
 

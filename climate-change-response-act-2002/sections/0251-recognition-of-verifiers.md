@@ -1,6 +1,6 @@
 # Section 251: Recognition of verifiers
 
-- **(1)** The EPA may, in accordance with regulations made under section 258, recognise a person or an organisation with the prescribed expertise, technical competence, or qualifications as a person or an organisation that may undertake verification functions for the purposes of section 248(1)(a).
+- **(1)** The EPA may, in accordance with regulations made under section 258, recognise a person or an organisation with the prescribed expertise, technical competence, or qualifications as a person or an organisation that may undertake verification functions for the purposes of section 248(1)﻿(a).
 
 - **(2)** A person or an organisation may be recognised by the EPA as able to verify information in respect of 1 or more classes of leviable motor vehicles or leviable goods, or 1 or more items of leviable goods.
 

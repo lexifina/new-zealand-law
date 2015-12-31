@@ -6,8 +6,6 @@
 
   - **(d)** a person, or an office holder in a department of the Public Service, approved by the entity's responsible Minister:
 
-  .
-
 ## History
 
 - Section 87A: inserted, on 5 December 2011, by section 13 of the Climate Change Response Amendment Act 2011 (2011 No 15).

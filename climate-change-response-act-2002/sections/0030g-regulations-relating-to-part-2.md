@@ -66,7 +66,7 @@
 
   - **(l)** prescribing procedures for transactions involving approved overseas units:
 
-  - **(m)** prescribing matters in respect of the taking of possession of an emissions unit for the purposes of section 18(1A)(b) of the Personal Property Securities Act 1999:
+  - **(m)** prescribing matters in respect of the taking of possession of an emissions unit for the purposes of section 18(1A)﻿(b) of the Personal Property Securities Act 1999:
 
   - **(n)** in respect of this Part, giving effect to the terms of the Convention and the Protocol, including any decisions, rules, guidelines, principles, measures, methodologies, modalities, procedures, mechanisms, or other matters adopted, agreed on, made, or approved in accordance with the Convention or the Protocol:
 
@@ -90,15 +90,15 @@
 
 - **(2)** Regulations made under subsection (1) may be made in respect of different units, transactions, persons, classes of units, subclasses of units, classes of transactions, or classes of persons.
 
-- **(3)** Any regulation made under subsection (1)(b)(i) or (c) does not apply to the transfer of units that are held in an account in the Registry at the time that the regulation comes into force.
+- **(3)** Any regulation made under subsection (1)﻿(b)﻿(i) or (c) does not apply to the transfer of units that are held in an account in the Registry at the time that the regulation comes into force.
 
-- **(3A)** The amount of fees set under regulations made under subsection (1)(f) must not exceed the amount necessary to enable the recovery of the direct and indirect costs of the Registrar in performing his or her functions under this Part.
+- **(3A)** The amount of fees set under regulations made under subsection (1)﻿(f) must not exceed the amount necessary to enable the recovery of the direct and indirect costs of the Registrar in performing his or her functions under this Part.
 
 - **(4)** Any regulations made under subsection (1) must be consistent with the Convention and the Protocol.
 
 ## History
 
 - Section 30G: inserted, on 26 September 2008, by section 34 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 30G(1)(p): inserted, on 1 January 2013, by section 16 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 30G(1)(q): inserted, on 1 January 2013, by section 16 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 30G(1)﻿(p): inserted, on 1 January 2013, by section 16 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 30G(1)﻿(q): inserted, on 1 January 2013, by section 16 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 30G(3A): inserted, on 5 December 2011, by section 9 of the Climate Change Response Amendment Act 2011 (2011 No 15).

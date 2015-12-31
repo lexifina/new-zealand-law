@@ -4,7 +4,7 @@
 
 - **(2)** An amended allocation plan comes into force at the time it is issued.
 
-- **(3)** Section 70(2)(b) and (3) do not apply to an amended allocation plan.
+- **(3)** Section 70(2)﻿(b) and (3) do not apply to an amended allocation plan.
 
 ## History
 

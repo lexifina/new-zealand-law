@@ -38,17 +38,17 @@
 
     - **(i)** if the return is submitted in response to a requirement of the EPA under subsection (2), the period specified by the EPA:
 
-    - **(ii)** if the return is made under subsection (3)(a) or (b), the period—
+    - **(ii)** if the return is made under subsection (3)﻿(a) or (b), the period—
 
       - **(A)** beginning on the later of 1 January in the year in which the return is submitted, or the day after the end of the period covered by the last emissions return submitted by the person for the activity; and
 
       - **(B)** ending on the day the person ceased to carry out the specified activity, or the last of the specified activities covered by the return:
 
-    - **(iii)** if the return is made under subsection (3)(c) or (d), the period determined by the submitter; and
+    - **(iii)** if the return is made under subsection (3)﻿(c) or (d), the period determined by the submitter; and
 
   - **(b)** be submitted in accordance with section 65(3).
 
-- **(5)** Following the submission of a final emissions return under this section, the person submitting the return must, within 20 working days, surrender the number of units in the assessment under section 65(2)(c)(i).
+- **(5)** Following the submission of a final emissions return under this section, the person submitting the return must, within 20 working days, surrender the number of units in the assessment under section 65(2)﻿(c)﻿(i).
 
 - **(6)** Despite anything in subsection (3),—
 
@@ -65,11 +65,11 @@
 ## History
 
 - Section 118: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 118(1)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 118(1)(ba): inserted, on 1 January 2013, by section 47 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 118(1)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 118(1)﻿(ba): inserted, on 1 January 2013, by section 47 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 118(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 118(3)(a): substituted, on 8 December 2009, by section 37(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 118(4)(a): substituted, on 8 December 2009, by section 37(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 118(4)(a)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 118(3)﻿(a): substituted, on 8 December 2009, by section 37(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 118(4)﻿(a): substituted, on 8 December 2009, by section 37(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 118(4)﻿(a)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 118(6): added, on 8 December 2009, by section 37(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 118(7): added, on 8 December 2009, by section 37(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

@@ -24,7 +24,7 @@
 
 - **(5)** An enforcement officer who exercises the power of investigation under this section may be accompanied by any person or persons reasonably necessary to assist the enforcement officer with the investigation.
 
-- **(6)** A person who provides assistance under subsection (5) may exercise the powers provided to enforcement officers under subsection (2)(a) to (c).
+- **(6)** A person who provides assistance under subsection (5) may exercise the powers provided to enforcement officers under subsection (2)﻿(a) to (c).
 
 - **(7)** Nothing in this section limits the privilege against self-incrimination.
 

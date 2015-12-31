@@ -34,6 +34,6 @@
 
 ## History
 
-- Section 32(1)(b)(i): amended, on 1 January 2013, by section 20 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 32(1)(b)(i): amended, on 14 November 2006, by section 25 of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 32(2)(b)(iii): amended, on 26 September 2008, by section 36 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 32(1)﻿(b)﻿(i): amended, on 1 January 2013, by section 20 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 32(1)﻿(b)﻿(i): amended, on 14 November 2006, by section 25 of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 32(2)﻿(b)﻿(iii): amended, on 26 September 2008, by section 36 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

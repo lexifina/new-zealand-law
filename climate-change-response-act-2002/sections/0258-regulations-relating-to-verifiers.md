@@ -32,7 +32,7 @@
 
   - **(c)** generally or at any specified time of each year.
 
-- **(3)** Before making a recommendation for the making of regulations under subsection (1)(a), the Minister must have regard to New Zealand’s international obligations in respect of the collection of data and information relating to specified synthetic greenhouse gases.
+- **(3)** Before making a recommendation for the making of regulations under subsection (1)﻿(a), the Minister must have regard to New Zealand’s international obligations in respect of the collection of data and information relating to specified synthetic greenhouse gases.
 
 ## History
 

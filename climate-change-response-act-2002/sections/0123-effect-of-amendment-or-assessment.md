@@ -8,7 +8,7 @@
 
   - **(c)** the right of the person to seek a review of the decision under section 144.
 
-- **(2)** A notice under subsection (1) must, if relevant, be accompanied by a penalty notice under section 134(3)(b).
+- **(2)** A notice under subsection (1) must, if relevant, be accompanied by a penalty notice under section 134(3)﻿(b).
 
 - **(3)** If the amendment or assessment results in a liability for the person to surrender units or any additional units, the participant must surrender those units within 60 working days of the date of the notice under subsection (1).
 

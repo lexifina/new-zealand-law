@@ -26,20 +26,13 @@
 
   - **(c)** recommending the order will not result in costs to the Crown that exceed the benefits that the Crown expects to receive after the order is made.
 
-- **(3)** An Order in Council made under subsection (1)—
+- **(3)** An Order in Council made under subsection (1) takes effect for the removal activity or activities concerned on and from—
 
-  - **(a)** takes effect on and from—
+  - **(a)** 1 January of the next year, if made on or before 30 June in any year; or
 
-    - **(i)** 1 January of the next year, if made on or before 30 June in any year; or
-
-    - **(ii)** 1 July the next year, if made on or after 1 July in any year; and
-
-  - **(b)** expires,—
-
-    - **(i)** if made on or before 30 June in any year, on the close of 31 December of that year, except so far as it is expressly confirmed by Act of Parliament passed during that year; or
-
-    - **(ii)** if made on or after 1 July in any year, on the close of 30 June in the following year, except so far as it is expressly confirmed by Act of Parliament passed before the latter date.
+  - **(b)** 1 July of the next year, if made on or after 1 July in any year.
 
 ## History
 
 - Section 202: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 202(3): replaced, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).

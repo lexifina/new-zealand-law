@@ -36,9 +36,9 @@
 
   - **(c)** present a copy of the direction to the House of Representatives.
 
-- **(5)** Each copy of the direction under subsection (4) must be accompanied by a statement setting out how the Minister has had regard to the matters specified in subsection (2)(b) and, if relevant, subsection (2)(c).
+- **(5)** Each copy of the direction under subsection (4) must be accompanied by a statement setting out how the Minister has had regard to the matters specified in subsection (2)﻿(b) and, if relevant, subsection (2)﻿(c).
 
 ## History
 
 - Section 68: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 68(4)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 68(4)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

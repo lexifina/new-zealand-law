@@ -1,6 +1,6 @@
 # Section 164: Regulations relating to unique emissions factors
 
-If regulations made under section 163(1)(b) require emissions or removals to be calculated by reference to a default emissions factor, the Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
+If regulations made under section 163(1)﻿(b) require emissions or removals to be calculated by reference to a default emissions factor, the Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
 
 - **(a)** providing for a process by which a participant may apply to the EPA for approval to use a unique emissions factor:
 

@@ -8,7 +8,7 @@
 
 - **(2)** If a participant is liable to surrender units under this Act, the participant must make an application under section 18C to transfer the required number of units from the participant’s holding account to a surrender account designated by the EPA.
 
-- **(3)** Subsection (1) is subject to section 191(1)(c).
+- **(3)** Subsection (1) is subject to section 191(1)﻿(c).
 
 ## History
 

@@ -599,7 +599,7 @@ United States of America
 
 | *a/* | Countries that are undergoing the process of transition to a market economy. |
 | --- | --- |
-| * | Countries added to Annex I by an amendment that entered into force on 13 August 1998 pursuant to decision 4/CP.3 adopted at COP 3. |
+| * | Countries added to Annex I by an amendment that entered into force on 13 August 1998 pursuant to decision 4/CP﻿.﻿3 adopted at COP 3. |
 
 ### *Annex II*
 

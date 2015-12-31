@@ -22,9 +22,9 @@
 
   - **(b)** the Registrar must notify in writing the person who holds the affected long-term certified emission reduction unit.
 
-- **(3)** A person notified under subsection (2)(b) must replace the affected long-term certified emission reduction unit within 30 days of receiving the notice.
+- **(3)** A person notified under subsection (2)﻿(b) must replace the affected long-term certified emission reduction unit within 30 days of receiving the notice.
 
-- **(4)** Sections 354 to 361 of the Property Law Act 2007 apply, with all necessary modifications, to any notice required under subsection (2)(b).
+- **(4)** Sections 354 to 361 of the Property Law Act 2007 apply, with all necessary modifications, to any notice required under subsection (2)﻿(b).
 
 ## History
 

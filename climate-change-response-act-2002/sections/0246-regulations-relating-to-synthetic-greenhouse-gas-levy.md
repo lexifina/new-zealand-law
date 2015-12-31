@@ -24,13 +24,13 @@
 
   - **(g)** specifying the information that persons collecting levies must provide to the EPA and when the information must be provided:
 
-  - **(h)** prescribing the data or other information that must be collected under section 248(1)(a) in relation to a class of leviable goods or synthetic greenhouse gases, and, if relevant, the mechanism or method by which the data or information must be collected:
+  - **(h)** prescribing the data or other information that must be collected under section 248(1)﻿(a) in relation to a class of leviable goods or synthetic greenhouse gases, and, if relevant, the mechanism or method by which the data or information must be collected:
 
   - **(i)** providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
 
-- **(2)** Before making a recommendation for the making of regulations under subsection (1)(a), the Minister must have regard to New Zealand’s international obligations relating to synthetic greenhouse gases.
+- **(2)** Before making a recommendation for the making of regulations under subsection (1)﻿(a), the Minister must have regard to New Zealand’s international obligations relating to synthetic greenhouse gases.
 
-- **(3)** Regulations made under subsection (1)(a) to (e) come into force on a date specified in the regulations that may not be earlier than 3 months after the date of their notification in the *Gazette*.
+- **(3)** Regulations made under subsection (1)﻿(a) to (e) come into force on a date specified in the regulations that may not be earlier than 3 months after the date of their notification in the *Gazette*.
 
 ## History
 

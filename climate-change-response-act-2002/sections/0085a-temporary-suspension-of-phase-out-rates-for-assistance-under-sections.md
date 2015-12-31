@@ -12,9 +12,9 @@
 
   - **(b)** the relevant phase-out rate applies for each year after the year of the closure date specified in that order.
 
-- **(3)** Before the Minister may make a recommendation under subsection (2)(a)(ii), the Minister must be satisfied that the relevant participants face full surrender obligations.
+- **(3)** Before the Minister may make a recommendation under subsection (2)﻿(a)﻿(ii), the Minister must be satisfied that the relevant participants face full surrender obligations.
 
-- **(4)** This section is repealed on the day after the closure date specified in the Order in Council made under subsection (2)(a)(ii) that specifies the end of all suspensions under this section.
+- **(4)** This section is repealed on the day after the closure date specified in the Order in Council made under subsection (2)﻿(a)﻿(ii) that specifies the end of all suspensions under this section.
 
 ## History
 

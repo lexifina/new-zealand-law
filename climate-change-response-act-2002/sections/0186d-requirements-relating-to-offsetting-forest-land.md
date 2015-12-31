@@ -1,6 +1,6 @@
 # Section 186D: Requirements relating to offsetting forest land
 
-- **(1)** A person who owns pre-1990 forest land must submit a declaration to the EPA in the prescribed form, before the end of the relevant period specified in section 179A(1)(b), stating that the offsetting forest land has become forest land.
+- **(1)** A person who owns pre-1990 forest land must submit a declaration to the EPA in the prescribed form, before the end of the relevant period specified in section 179A(1)﻿(b), stating that the offsetting forest land has become forest land.
 
 - **(2)** If the EPA is not satisfied that the land subject to an approved offsetting forest land application has become forest land by the time that the relevant pre-1990 forest land is deforested,—
 

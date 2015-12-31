@@ -14,7 +14,7 @@
 
   - **(a)** must include—
 
-    - **(i)** a copy of any application made to the EPA under section 86 or notice given to the EPA under section 83(6)(b) or 84(1)(c)(ii); and
+    - **(i)** a copy of any application made to the EPA under section 86 or notice given to the EPA under section 83(6)﻿(b) or 84(1)﻿(c)﻿(ii); and
 
     - **(ii)** any information used to prepare the application or notice; and
 
@@ -24,4 +24,4 @@
 
 - Section 86D: inserted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 86D(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 86D(2)(a)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 86D(2)﻿(a)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

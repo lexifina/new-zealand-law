@@ -20,11 +20,11 @@
 
   - **(b)** section 233(4) applies to the calculation of item B.
 
-- **(5)** Before the Minister may make a recommendation under subsection (2)(b), the Minister must be satisfied that section 63A no longer applies to any person and no person is liable to surrender, or is restricted to surrendering, 1 unit for each 2 whole tonnes of emissions.
+- **(5)** Before the Minister may make a recommendation under subsection (2)﻿(b), the Minister must be satisfied that section 63A no longer applies to any person and no person is liable to surrender, or is restricted to surrendering, 1 unit for each 2 whole tonnes of emissions.
 
-- **(6)** This section is repealed on the day after the closure date specified in an Order in Council made under subsection (2)(b).
+- **(6)** This section is repealed on the day after the closure date specified in an Order in Council made under subsection (2)﻿(b).
 
-- **(7)** An Order in Council made under subsection (2)(b) may be revoked, replaced, or amended at any time before the closure date specified in that order.
+- **(7)** An Order in Council made under subsection (2)﻿(b) may be revoked, replaced, or amended at any time before the closure date specified in that order.
 
 ## History
 

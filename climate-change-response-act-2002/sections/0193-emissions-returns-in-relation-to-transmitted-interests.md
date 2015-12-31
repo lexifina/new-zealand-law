@@ -1,6 +1,6 @@
 # Section 193: Emissions returns in relation to transmitted interests
 
-- **(1)** If section 192 applies, the transferor is not required to submit an emissions return under section 191 in respect of any post-1989 forest land to which the transmitted interest relates, but must submit an emissions return under this section by the date specified in section 192(3)(a) or 192(4)(b), as applicable.
+- **(1)** If section 192 applies, the transferor is not required to submit an emissions return under section 191 in respect of any post-1989 forest land to which the transmitted interest relates, but must submit an emissions return under this section by the date specified in section 192(3)﻿(a) or 192(4)﻿(b), as applicable.
 
 - **(2)** An emissions return under this section must—
 
@@ -14,7 +14,7 @@
 
       - **(B)** the date on which the land in the affected carbon accounting area became post-1989 forest land; or
 
-      - **(C)** the date of constitution of the carbon accounting area (as specified in section 190(5)), if the carbon accounting area was constituted following removal of land from a carbon accounting area under section 188(7)(b)(ii)(B) or transmission of an interest under section 192(3)(b); or
+      - **(C)** the date of constitution of the carbon accounting area (as specified in section 190(5)), if the carbon accounting area was constituted following removal of land from a carbon accounting area under section 188(7)﻿(b)﻿(ii)﻿(B) or transmission of an interest under section 192(3)﻿(b); or
 
       - **(D)** if an emissions return has been submitted under section 189(4A) in relation to the affected carbon accounting area, the day after the end of the period covered by the last emissions return submitted for the carbon accounting area under that section; and
 

@@ -32,7 +32,7 @@ Producing a product that contains a substance—
 
   - **(i)** a person is required to surrender units under this Act in respect of the emissions that would result if the substance was not embedded; and
 
-  - **(ii)** the result of the substance being embedded in the circumstances in paragraph (a)(i) or (ii) is a reduction from emissions reported in New Zealand's annual inventory report under the Convention or Protocol or any emissions report from New Zealand under a successor international agreement; and
+  - **(ii)** the result of the substance being embedded in the circumstances in paragraph (a)﻿(i) or (ii) is a reduction from emissions reported in New Zealand's annual inventory report under the Convention or Protocol or any emissions report from New Zealand under a successor international agreement; and
 
   - **(iii)** any prescribed threshold is met.
 

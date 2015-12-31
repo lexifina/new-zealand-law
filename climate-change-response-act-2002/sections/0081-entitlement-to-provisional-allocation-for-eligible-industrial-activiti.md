@@ -31,5 +31,5 @@ where—
 ## History
 
 - Section 81: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 81 formula item LA paragraph (a)(ii): replaced, on 1 January 2013, by section 31(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 81 formula item LA paragraph (b)(ii): replaced, on 1 January 2013, by section 31(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 81 formula item LA paragraph (a)﻿(ii): replaced, on 1 January 2013, by section 31(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 81 formula item LA paragraph (b)﻿(ii): replaced, on 1 January 2013, by section 31(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

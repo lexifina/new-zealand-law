@@ -56,7 +56,7 @@
 
   - **(b)** any such thing done by 1 member of the unincorporated body is sufficient compliance with the requirement.
 
-- **(5)** A notice that is addressed to an unincorporated body and given in accordance with this Act to the person nominated by the unincorporated body under subsection (2)(d)(ii) or (if relevant) notified under section 157A(2)(a) is to be treated as notice given to the unincorporated body and all members of the unincorporated body.
+- **(5)** A notice that is addressed to an unincorporated body and given in accordance with this Act to the person nominated by the unincorporated body under subsection (2)﻿(d)﻿(ii) or (if relevant) notified under section 157A(2)﻿(a) is to be treated as notice given to the unincorporated body and all members of the unincorporated body.
 
 - **(6)** To avoid doubt, if this Act requires a landowner, registered leaseholder, holder of a registered forestry right, or party to a Crown conservation contract to be treated as the person carrying out an eligible activity or an activity listed in Schedule 3 or 4, and the land, registered lease, registered forestry right, or Crown conservation contract is owned, held, or has been entered into, as the case may be, jointly by 2 persons, those persons—
 
@@ -69,7 +69,7 @@
 ## History
 
 - Section 157: substituted, on 8 December 2009, by section 55 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 157(2)(c)(ii)(A): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 157(2)(c)(ii)(C): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 157(2)(c)(iii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 157(2)(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 157(2)﻿(c)﻿(ii)﻿(A): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 157(2)﻿(c)﻿(ii)﻿(C): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 157(2)﻿(c)﻿(iii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 157(2)﻿(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

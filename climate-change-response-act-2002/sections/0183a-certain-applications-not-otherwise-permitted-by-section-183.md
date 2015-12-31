@@ -1,6 +1,6 @@
 # Section 183A: Certain applications not otherwise permitted by section 183
 
-- **(1)** Despite section 183(2)(c) and (3)(a), a person may make an application under section 183 by 31 December 2013 if—
+- **(1)** Despite section 183(2)﻿(c) and (3)﻿(a), a person may make an application under section 183 by 31 December 2013 if—
 
   - **(a)** the area concerned was owned, as at 1 September 2007, by a sole professional trustee or by professional trustees only; and
 

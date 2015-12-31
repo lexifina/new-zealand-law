@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
+
 Climate Change Response (Unit Restriction) Amendment Act 2014
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): section 126
@@ -43,7 +45,7 @@ Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009
 
 Climate Change Response (Emissions Trading) Amendment Act 2008
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Climate Change Response Act Commencement Order 2007
 

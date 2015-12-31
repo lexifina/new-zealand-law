@@ -34,9 +34,9 @@
 
 ## History
 
-- Section 18(1)(b): amended, on 19 November 2007, by section 13(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 18(2)(b)(i): amended, on 26 September 2008, by section 16(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 18(2)(b)(i): amended, on 19 November 2007, by section 13(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 18(2)(b)(iii): added, on 19 November 2007, by section 13(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 18(1)﻿(b): amended, on 19 November 2007, by section 13(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 18(2)﻿(b)﻿(i): amended, on 26 September 2008, by section 16(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18(2)﻿(b)﻿(i): amended, on 19 November 2007, by section 13(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 18(2)﻿(b)﻿(iii): added, on 19 November 2007, by section 13(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 18(3): added, on 19 November 2007, by section 13(4) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 18(3)(a): substituted, on 26 September 2008, by section 16(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18(3)﻿(a): substituted, on 26 September 2008, by section 16(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

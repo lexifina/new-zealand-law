@@ -27,8 +27,8 @@
 - Section 87: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 87 heading: amended, on 5 December 2011, by section 12(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 87(1): amended, on 5 December 2011, by section 12(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 87(1)(ba): inserted, on 8 December 2009, by section 33(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 87(1)(d): substituted, on 8 December 2009, by section 33(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 87(1)(e): amended, on 1 January 2013 (applying on and after 8 December 2009, being the commencement date of section 87(1)(ba)), by section 40 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 87(1)﻿(ba): inserted, on 8 December 2009, by section 33(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 87(1)﻿(d): substituted, on 8 December 2009, by section 33(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 87(1)﻿(e): amended, on 1 January 2013 (applying on and after 8 December 2009, being the commencement date of section 87(1)﻿(ba)), by section 40 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 87(2): amended, on 5 December 2011, by section 12(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 87(3): added, on 5 December 2011, by section 12(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).

@@ -28,7 +28,7 @@
 
   - **(b)** may publish the information specified in subsection (1), in whole or in part, at any other time and in whatever manner and format that the EPA considers appropriate.
 
-- **(3)** The EPA is not required to publish the information required under subsection (1)(b), (d), (g), and (h) in respect of an activity if the EPA is satisfied that publishing the information would result in the disclosure of the amount of synthetic greenhouse gas imported by an identifiable person or in motor vehicles registered by an identifiable person, unless—
+- **(3)** The EPA is not required to publish the information required under subsection (1)﻿(b), (d), (g), and (h) in respect of an activity if the EPA is satisfied that publishing the information would result in the disclosure of the amount of synthetic greenhouse gas imported by an identifiable person or in motor vehicles registered by an identifiable person, unless—
 
   - **(a)** the person to whom the information relates has consented to the publication of the information; or
 

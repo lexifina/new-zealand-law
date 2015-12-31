@@ -20,7 +20,7 @@
 
       - **(C)** annual allocation adjustment relating to the previous year calculated in accordance with section 83(3) or 84(4):
 
-      - **(D)** closing allocation adjustment for the year calculated as required under section 84(1)(b):
+      - **(D)** closing allocation adjustment for the year calculated as required under section 84(1)﻿(b):
 
     - **(ii)** in the case of an eligible agricultural activity, the person’s—
 
@@ -40,4 +40,4 @@
 
 - Section 86: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 86(1): replaced, on 1 January 2013, by section 37 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 86(2)(c)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 86(2)﻿(c)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

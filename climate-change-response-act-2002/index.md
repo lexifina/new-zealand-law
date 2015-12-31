@@ -101,8 +101,8 @@
 - [Section 30E: Conversion of New Zealand units into designated assigned amount units for sale overseas or cancellation](sections/0030e-conversion-of-new-zealand-units-into-designated-assigned-amount-units.md)
 - [Section 30F: Restrictions on certain New Zealand units allocated to landowners of pre-1990 forest land](sections/0030f-restrictions-on-certain-new-zealand-units-allocated-to-landowners-of-p.md)
 - [Section 30G: Regulations relating to Part 2](sections/0030g-regulations-relating-to-part-2.md)
-- [Section 30GA: Further provisions governing regulations made under section 30G(1)(p)](sections/0030ga-further-provisions-governing-regulations-made-under-section-30g-1-p.md)
-- [Section 30GB: Further provisions governing regulations made under section 30G(1)(q)](sections/0030gb-further-provisions-governing-regulations-made-under-section-30g-1-q.md)
+- [Section 30GA: Further provisions governing regulations made under section 30G(1)﻿(p)](sections/0030ga-further-provisions-governing-regulations-made-under-section-30g-1-p.md)
+- [Section 30GB: Further provisions governing regulations made under section 30G(1)﻿(q)](sections/0030gb-further-provisions-governing-regulations-made-under-section-30g-1-q.md)
 - [Section 30H: Procedure for certain regulations relating to units](sections/0030h-procedure-for-certain-regulations-relating-to-units.md)
 - [Section 30I: Incorporation by reference in regulations made under section 30G](sections/0030i-incorporation-by-reference-in-regulations-made-under-section-30g.md)
 - [Section 30J: Signing false declaration with respect to regulations made under section 30G](sections/0030j-signing-false-declaration-with-respect-to-regulations-made-under-secti.md)
@@ -347,6 +347,7 @@
 - [Section 161G: Regulations in relation to eligible agricultural activities](sections/0161g-regulations-in-relation-to-eligible-agricultural-activities.md)
 - [Section 161H: Power to request information showing output from eligible agricultural activities](sections/0161h-power-to-request-information-showing-output-from-eligible-agricultural.md)
 - [Section 162: Regulations adding further activity to Part 2 of Schedule 4](sections/0162-regulations-adding-further-activity-to-part-2-of-schedule-4.md)
+- [Section 162A: Orders are confirmable instruments](sections/0162a-orders-are-confirmable-instruments.md)
 - [Section 163: Regulations relating to methodologies and verifiers](sections/0163-regulations-relating-to-methodologies-and-verifiers.md)
 - [Section 164: Regulations relating to unique emissions factors](sections/0164-regulations-relating-to-unique-emissions-factors.md)
 - [Section 165: Regulations relating to offsetting of pre-1990 forest land](sections/0165-regulations-relating-to-offsetting-of-pre-1990-forest-land.md) *(repealed)*
@@ -450,6 +451,7 @@
 - [Section 200: Effect of purchasing less than threshold level of obligation fuel](sections/0200-effect-of-purchasing-less-than-threshold-level-of-obligation-fuel.md)
 - [Section 201: Effect of registration by purchasers of obligation fuel](sections/0201-effect-of-registration-by-purchasers-of-obligation-fuel.md)
 - [Section 202: Activities added to Part 2 of Schedule 3](sections/0202-activities-added-to-part-2-of-schedule-3.md)
+- [Section 202A: Orders are confirmable instruments](sections/0202a-orders-are-confirmable-instruments.md)
 - [Section 203: Treatment of obligation fuels](sections/0203-treatment-of-obligation-fuels.md)
 
 #### Subpart 3: Stationary energy sector

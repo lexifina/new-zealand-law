@@ -30,7 +30,7 @@
 
     - **(iv)** is signed by the person submitting the application; and
 
-  - **(b)** has surrendered, within 20 working days of submission of the emissions return under paragraph (a), the number of units listed in the assessment under paragraph (a)(ii); and
+  - **(b)** has surrendered, within 20 working days of submission of the emissions return under paragraph (a), the number of units listed in the assessment under paragraph (a)﻿(ii); and
 
   - **(c)** complies with subsection (1), if applicable.
 
@@ -53,9 +53,9 @@
 ## History
 
 - Section 187: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 187(2)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 187(2)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 187(3): amended, on 8 December 2009, by section 63(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 187(4): added, on 8 December 2009, by section 63(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 187(4)(b): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 187(4)﻿(b): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 187(5): inserted, on 1 January 2013, by section 82 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 187(6): inserted, on 1 January 2013, by section 82 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

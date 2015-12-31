@@ -20,5 +20,5 @@
 - Section 88 heading: amended, on 5 December 2011, by section 14(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 88(1): amended, on 5 December 2011, by section 14(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 88(1): amended, on 5 December 2011, by section 14(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 88(3)(b): amended, on 5 December 2011, by section 14(3) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 88(3)﻿(b): amended, on 5 December 2011, by section 14(3) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 88(4): added, on 5 December 2011, by section 14(4) of the Climate Change Response Amendment Act 2011 (2011 No 15).

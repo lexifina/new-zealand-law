@@ -8,7 +8,7 @@
 
   - **(b)** if not all the units transferred in error are repaid under paragraph (a), repay, within 30 working days of the date of the notice, the outstanding number of units by transferring units to the Crown holding account designated in the notice.
 
-- **(3)** Units repaid by any person under subsection (2)(b) must be of a type that may be transferred to a surrender account at the time the unit is repaid.
+- **(3)** Units repaid by any person under subsection (2)﻿(b) must be of a type that may be transferred to a surrender account at the time the unit is repaid.
 
 ## History
 

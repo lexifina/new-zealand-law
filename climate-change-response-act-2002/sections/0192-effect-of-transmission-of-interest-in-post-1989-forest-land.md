@@ -44,15 +44,15 @@
 
   - **(d)** **transmitted interest** means,—
 
-    - **(i)** in the circumstances described in subsection (1)(a), the post-1989 forest land, registered forestry right over post-1989 forest land, registered lease of post-1989 forest land, or Crown conservation contract that is transferred:
+    - **(i)** in the circumstances described in subsection (1)﻿(a), the post-1989 forest land, registered forestry right over post-1989 forest land, registered lease of post-1989 forest land, or Crown conservation contract that is transferred:
 
-    - **(ii)** in the circumstances described in subsection (1)(b), the registered forestry right over post-1989 forest land, registered lease of post-1989 forest land, or Crown conservation contract that is granted or entered into:
+    - **(ii)** in the circumstances described in subsection (1)﻿(b), the registered forestry right over post-1989 forest land, registered lease of post-1989 forest land, or Crown conservation contract that is granted or entered into:
 
-    - **(iii)** in the circumstances described in subsection (1)(c), the interest in the registered forestry right over post-1989 forest land, registered lease of post-1989 forest land, or Crown conservation contract that has expired or been terminated:
+    - **(iii)** in the circumstances described in subsection (1)﻿(c), the interest in the registered forestry right over post-1989 forest land, registered lease of post-1989 forest land, or Crown conservation contract that has expired or been terminated:
 
   - **(e)** **date of transmission** means,—
 
-    - **(i)** in the circumstances described in subsection (1)(a), the date of transfer of—
+    - **(i)** in the circumstances described in subsection (1)﻿(a), the date of transfer of—
 
       - **(A)** the post-1989 forest land:
 
@@ -62,9 +62,9 @@
 
       - **(D)** the Crown conservation contract:
 
-    - **(ii)** in the circumstances described in subsection (1)(b), the date of registration of the registered forestry right over post-1989 forest land, the date of registration of the registered lease of post-1989 forest land, or the date the Crown conservation contract is entered into:
+    - **(ii)** in the circumstances described in subsection (1)﻿(b), the date of registration of the registered forestry right over post-1989 forest land, the date of registration of the registered lease of post-1989 forest land, or the date the Crown conservation contract is entered into:
 
-    - **(iii)** in the circumstances described in subsection (1)(c), the date that the registered forestry right over post-1989 forest land, registered lease of post-1989 forest land, or Crown conservation contract expires or is terminated.
+    - **(iii)** in the circumstances described in subsection (1)﻿(c), the date that the registered forestry right over post-1989 forest land, registered lease of post-1989 forest land, or Crown conservation contract expires or is terminated.
 
 - **(3)** If this section applies, then,—
 
@@ -84,11 +84,11 @@
 
 - **(4)** If this section applies because a transmitted interest has been transmitted by operation of law, then—
 
-  - **(a)** the notice given under subsection (3)(a)(i) must be given as soon as practicable after the date of transmission; and
+  - **(a)** the notice given under subsection (3)﻿(a)﻿(i) must be given as soon as practicable after the date of transmission; and
 
   - **(b)** the emissions return required under section 193 must be submitted as soon as possible after the date of the transmission.
 
-- **(5)** A notice given under subsection (3)(a)(i) must be—
+- **(5)** A notice given under subsection (3)﻿(a)﻿(i) must be—
 
   - **(a)** in the prescribed form; and
 
@@ -108,9 +108,9 @@
 
     - **(i)** removing the affected carbon accounting areas from the transferor’s record (if the transferor remains a participant only in respect of an activity listed in Part 1 of Schedule 4); and
 
-    - **(ii)** recording any new carbon accounting areas constituted by operation of subsection (3)(b)(ii) or (iii) on the transferor's or transferee’s record; and
+    - **(ii)** recording any new carbon accounting areas constituted by operation of subsection (3)﻿(b)﻿(ii) or (iii) on the transferor's or transferee’s record; and
 
-    - **(iii)** recording the opening unit balance of any carbon accounting area referred to in subparagraph (ii), calculated in accordance with section 190(3)(a) or (c):
+    - **(iii)** recording the opening unit balance of any carbon accounting area referred to in subparagraph (ii), calculated in accordance with section 190(3)﻿(a) or (c):
 
   - **(e)** as applicable, give notice to the transferor and transferee of the action taken by the EPA under paragraphs (a) to (d).
 
@@ -120,14 +120,14 @@
 
   - **(b)** a transferor is not required to notify the EPA separately under section 59 if the result of the transfer is that the transferor is ceasing to carry out the activity; and
 
-  - **(c)** the EPA is not required to notify any person under section 188(6)(a) of the registration of the transferee under section 57 if that registration is in accordance with this section.
+  - **(c)** the EPA is not required to notify any person under section 188(6)﻿(a) of the registration of the transferee under section 57 if that registration is in accordance with this section.
 
 ## History
 
 - Section 192: substituted, on 8 December 2009, by section 66 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 192(3)(a)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 192(3)﻿(a)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 192(6): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 192(6)(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 192(6)(e): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 192(7)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 192(7)(c): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 192(6)﻿(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 192(6)﻿(e): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 192(7)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 192(7)﻿(c): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

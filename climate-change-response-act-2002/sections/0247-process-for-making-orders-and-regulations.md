@@ -1,6 +1,6 @@
 # Section 247: Process for making orders and regulations
 
-- **(1)** Before making a recommendation for the making of regulations under section 233(4)(a), 246(1)(a) to (e), or 258, the Minister must consult, or be satisfied that the chief executive has consulted, the persons (or representatives of those persons) that appear to the Minister or the chief executive likely to be substantially affected by any regulations made in accordance with the recommendation.
+- **(1)** Before making a recommendation for the making of regulations under section 233(4)﻿(a), 246(1)﻿(a) to (e), or 258, the Minister must consult, or be satisfied that the chief executive has consulted, the persons (or representatives of those persons) that appear to the Minister or the chief executive likely to be substantially affected by any regulations made in accordance with the recommendation.
 
 - **(2)** The process for consultation must include—
 
@@ -10,7 +10,7 @@
 
   - **(c)** giving adequate and appropriate consideration to submissions.
 
-- **(3)** A failure to comply with this section does not affect the validity of regulations made under section 233(4)(a), 246(1)(a) to (e), or 258.
+- **(3)** A failure to comply with this section does not affect the validity of regulations made under section 233(4)﻿(a), 246(1)﻿(a) to (e), or 258.
 
 ## History
 

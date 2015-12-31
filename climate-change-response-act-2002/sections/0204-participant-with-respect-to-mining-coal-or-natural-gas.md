@@ -12,7 +12,7 @@
 
   - **(b)** no permit is required to carry out the mining, then the owner of the mine is to be treated as the person carrying out the activity.
 
-- **(3)** Despite subsection (2)(a), subsection (4) applies if—
+- **(3)** Despite subsection (2)﻿(a), subsection (4) applies if—
 
   - **(a)** a permit relating to mining coal is held by 2 or more persons jointly under terms that entitle the individual holders to a proportion of the coal mined under the permit; or
 
@@ -31,6 +31,6 @@
 ## History
 
 - Section 204: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 204(2)(a): amended, on 1 January 2013, by section 93 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 204(2)﻿(a): amended, on 1 January 2013, by section 93 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 204(3): added, on 8 December 2009, by section 71 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 204(4): added, on 8 December 2009, by section 71 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

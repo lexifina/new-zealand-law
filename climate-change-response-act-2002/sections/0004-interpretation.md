@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **account number** means a unique account number assigned to a holding account by the Registrar under section 15(1)(a)
+  **account number** means a unique account number assigned to a holding account by the Registrar under section 15(1)﻿(a)
 
   **agency** means,—
 
@@ -50,7 +50,7 @@
 
   - **(b)** meets any relevant criteria specified in regulations made under this Act; or
 
-  - **(c)** is constituted as a carbon accounting area by operation of section 188(7)(b) or 192(3)(b)
+  - **(c)** is constituted as a carbon accounting area by operation of section 188(7)﻿(b) or 192(3)﻿(b)
 
   **carbon dioxide equivalent**, in relation to a gas in Annex A of the Protocol, means the amount, in tonnes, of carbon dioxide that would produce the same global warming as the amount of that gas, calculated by multiplying the tonnes of that gas by its global warming potential (as determined under Article 5.3 of the Protocol, as if the commitment period were binding on New Zealand)
 
@@ -260,7 +260,7 @@
 
   **goods** means all kinds of movable property, including motor vehicles
 
-  **goods levy** means the synthetic greenhouse gas levy imposed by section 227(1)(b)
+  **goods levy** means the synthetic greenhouse gas levy imposed by section 227(1)﻿(b)
 
   **greenhouse gas** means a gas listed in Annex A of the Protocol
 
@@ -350,7 +350,7 @@
 
   **motor vehicle** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
-  **motor vehicle levy** means the synthetic greenhouse gas levy imposed by section 227(1)(a)
+  **motor vehicle levy** means the synthetic greenhouse gas levy imposed by section 227(1)﻿(a)
 
   **natural gas** means—
 
@@ -364,7 +364,7 @@
 
   **New Zealand unit** means a unit issued by the Registrar and designated as a New Zealand unit
 
-  **nominated entity**, in relation to a consolidated group, means an entity appointed under section 150(4)(b) or 152(3)(b) as the nominated entity of a consolidated group
+  **nominated entity**, in relation to a consolidated group, means an entity appointed under section 150(4)﻿(b) or 152(3)﻿(b) as the nominated entity of a consolidated group
 
   **non-compliance cancellation account** means an account in the Registry for the purpose of holding any units on behalf of the Crown that are cancelled as a result of a determination that New Zealand is not in compliance with Article 3.1 of the Protocol
 
@@ -428,7 +428,7 @@
 
     - **(i)** has been deforested and in respect of which any liability to surrender units arising in respect of an activity listed in Part 1 of Schedule 3 has been satisfied; or
 
-    - **(ii)** was declared to be exempt land, has been deforested, and the number of units that would have been required to be surrendered in respect of an activity listed in Part 1 of Schedule 3 had the land not been exempt land have been surrendered under section 187(2)(b)
+    - **(ii)** was declared to be exempt land, has been deforested, and the number of units that would have been required to be surrendered in respect of an activity listed in Part 1 of Schedule 3 had the land not been exempt land have been surrendered under section 187(2)﻿(b)
 
   **pre-1990 forest land allocation plan** means an allocation plan that provides for the matters specified in section 72
 
@@ -534,7 +534,7 @@
 
   **solid biofuel** means wood, wood waste, sulphate lyes, or charcoal
 
-  **specified synthetic greenhouse gas** means a hydrofluorocarbon or perfluorocarbon specified in regulations made under section 246(1)(a)
+  **specified synthetic greenhouse gas** means a hydrofluorocarbon or perfluorocarbon specified in regulations made under section 246(1)﻿(a)
 
   **subsequent commitment period** means a commitment period that—
 
@@ -678,13 +678,13 @@
 - Section 4(1) *carbon dioxide equivalent*: amended, on 1 January 2013, by section 7(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *carbon dioxide equivalent*: amended, on 26 September 2008, by section 6(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *carbon equivalence*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 4(1) *carry-over*: amended, on 26 September 2008, by section 6(6)(a) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *carry-over*: amended, on 26 September 2008, by section 6(6)(b) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *carry-over*: amended, on 1 August 2003, by section 5(1)(a) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 4(1) *carry-over*: amended, on 26 September 2008, by section 6(6)﻿(a) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *carry-over*: amended, on 26 September 2008, by section 6(6)﻿(b) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *carry-over*: amended, on 1 August 2003, by section 5(1)﻿(a) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *certified emission reduction unit*: amended, on 26 September 2008, by section 6(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *chief executive*: substituted, on 5 December 2011, by section 4(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *chief executive responsible for the administration of this Act*: repealed, on 5 December 2011, by section 4(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 4(1) *clean development mechanism project*: amended, on 1 August 2003, by section 5(1)(b) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 4(1) *clean development mechanism project*: amended, on 1 August 2003, by section 5(1)﻿(b) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *clear*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *coal*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *commitment period*: repealed, on 1 August 2003, by section 5(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
@@ -727,8 +727,8 @@
 - Section 4(1) *Food Standards Code*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *forest land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *forest land* paragraph (a): amended, on 8 December 2009, by section 8(7) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *forest land* paragraph (c)(i): amended, on 8 December 2009, by section 8(8) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *forest land* paragraph (c)(ii): amended, on 8 December 2009, by section 8(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *forest land* paragraph (c)﻿(i): amended, on 8 December 2009, by section 8(8) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 4(1) *forest land* paragraph (c)﻿(ii): amended, on 8 December 2009, by section 8(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *forest species*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *forest species*: amended, on 8 December 2009, by section 8(10) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *fugitive coal seam gas*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
@@ -736,7 +736,7 @@
 - Section 4(1) *goods levy*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) ***group***: replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4(1) *holding account*: amended, on 26 September 2008, by section 6(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *holding account*: amended, on 1 August 2003, by section 5(1)(c) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 4(1) *holding account*: amended, on 1 August 2003, by section 5(1)﻿(c) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *import*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *importer*: inserted, on 1 January 2013, by section 7(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) *independent transaction log*: repealed, on 26 September 2008, by section 6(12) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

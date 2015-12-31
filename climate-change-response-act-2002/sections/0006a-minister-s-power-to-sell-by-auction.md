@@ -1,6 +1,6 @@
 # Section 6A: Minister's power to sell by auction
 
-If regulations are made under section 30G(1)(p), the Minister may, on behalf of the Crown,—
+If regulations are made under section 30G(1)﻿(p), the Minister may, on behalf of the Crown,—
 
 - **(a)** sell New Zealand units by auction within a prescribed overall limit:
 

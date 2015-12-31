@@ -6,11 +6,11 @@
 
   - **(b)** must submit an emissions return in respect of the period commencing on 1 January 2008 and ending on 31 December 2009.
 
-- **(2)** Section 65(2) and (3) apply to the return submitted under subsection (1)(b) with all necessary modifications, as if each reference to a year were a reference to the period commencing on 1 January 2008 and ending on 31 December 2009.
+- **(2)** Section 65(2) and (3) apply to the return submitted under subsection (1)﻿(b) with all necessary modifications, as if each reference to a year were a reference to the period commencing on 1 January 2008 and ending on 31 December 2009.
 
-- **(2A)** A participant referred to in subsection (1) must, by 31 May 2011 but not before 1 January 2011, surrender the number of units listed in the participant’s assessment in the emissions return submitted under subsection (1)(b) in relation to the activity.
+- **(2A)** A participant referred to in subsection (1) must, by 31 May 2011 but not before 1 January 2011, surrender the number of units listed in the participant’s assessment in the emissions return submitted under subsection (1)﻿(b) in relation to the activity.
 
-- **(3)** For all other purposes of this Act, the emissions return submitted under subsection (1)(b) is to be treated as an annual emissions return required to be submitted under section 65.
+- **(3)** For all other purposes of this Act, the emissions return submitted under subsection (1)﻿(b) is to be treated as an annual emissions return required to be submitted under section 65.
 
 - **(4)** Despite anything in this Act, a participant who carries out an activity listed in Part 1 of Schedule 3 may not submit an emissions return before 1 January 2010.
 
@@ -18,7 +18,7 @@
 
 - **(6)** To avoid doubt, a person who carried out an activity listed in Part 1 of Schedule 3 on or after 1 January 2008, but before this section came into force, must register as a participant under section 56(1) in accordance with subsection (5).
 
-- **(7)** Despite section 129(1)(b)(i), a person who carried out, before the commencement of this subsection, an activity listed in Part 1 of Schedule 3 for the period commencing with 1 January 2008 and ending with the close of 31 December 2009 is not liable under section 129(1)(b)(i) if the person notifies the EPA of that activity on or before 31 January 2010.
+- **(7)** Despite section 129(1)﻿(b)﻿(i), a person who carried out, before the commencement of this subsection, an activity listed in Part 1 of Schedule 3 for the period commencing with 1 January 2008 and ending with the close of 31 December 2009 is not liable under section 129(1)﻿(b)﻿(i) if the person notifies the EPA of that activity on or before 31 January 2010.
 
 ## History
 

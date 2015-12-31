@@ -1,6 +1,6 @@
-# Section 30GA: Further provisions governing regulations made under section 30G(1)(p)
+# Section 30GA: Further provisions governing regulations made under section 30G(1)﻿(p)
 
-- **(1)** If regulations are made under section 30G(1)(p),—
+- **(1)** If regulations are made under section 30G(1)﻿(p),—
 
   - **(a)** the Minister must recommend to the Governor-General that those regulations prescribe the overall limit on the number of New Zealand units that may, in any year for a period of 5 years from the date prescribed in the regulations,—
 
@@ -14,7 +14,7 @@
 
 - **(2)** Before the Minister makes a recommendation to the Governor-General under subsection (1), the Minister must have regard to—
 
-  - **(a)** the matters set out in section 68(2)(b)(i) to (iii) (with any necessary modifications); and
+  - **(a)** the matters set out in section 68(2)﻿(b)﻿(i) to (iii) (with any necessary modifications); and
 
   - **(b)** New Zealand's projected emission trends; and
 
@@ -30,23 +30,23 @@
 
   - **(h)** any other matters that the Minister considers relevant.
 
-- **(3)** Before making a recommendation under subsection (1)(a) to amend any regulations that prescribe the overall limit, the Minister must give notice in the *Gazette* of any proposal to amend the regulations not later than the date that is 1 year before the date when the amended regulations take effect.
+- **(3)** Before making a recommendation under subsection (1)﻿(a) to amend any regulations that prescribe the overall limit, the Minister must give notice in the *Gazette* of any proposal to amend the regulations not later than the date that is 1 year before the date when the amended regulations take effect.
 
-- **(4)** Any change to the overall limit prescribed by regulations made under section 30G(1)(p)(v) must not take effect in the same year as notice of that change is given under subsection (3).
+- **(4)** Any change to the overall limit prescribed by regulations made under section 30G(1)﻿(p)﻿(v) must not take effect in the same year as notice of that change is given under subsection (3).
 
-- **(5)** In prescribing an overall limit on the number of New Zealand units available, the regulations made under section 30G(1)(p)—
+- **(5)** In prescribing an overall limit on the number of New Zealand units available, the regulations made under section 30G(1)﻿(p)—
 
   - **(a)** must not prevent the number of New Zealand units that may be allocated from exceeding the prescribed overall limit; but
 
   - **(b)** must provide that no New Zealand units may be auctioned if the prescribed overall limit on the number of New Zealand units available is exceeded.
 
-- **(6)** In subsections (1)(a)(i) and (5)(a), the reference to New Zealand units allocated does not include—
+- **(6)** In subsections (1)﻿(a)﻿(i) and (5)﻿(a), the reference to New Zealand units allocated does not include—
 
   - **(a)** New Zealand units transferred in accordance with a determination of the Minister under section 77 or 78 that relates to an allocation under the pre-1990 forest land allocation plan; or
 
-  - **(b)** any requirement for an additional allocation in the circumstances described in section 86C(5)(b).
+  - **(b)** any requirement for an additional allocation in the circumstances described in section 86C(5)﻿(b).
 
-- **(7)** To avoid doubt, subsections (3) and (4) do not apply to regulations to which subsection (1)(b) applies.
+- **(7)** To avoid doubt, subsections (3) and (4) do not apply to regulations to which subsection (1)﻿(b) applies.
 
 ## History
 

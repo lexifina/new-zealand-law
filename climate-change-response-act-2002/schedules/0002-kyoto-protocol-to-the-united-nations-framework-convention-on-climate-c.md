@@ -2,7 +2,7 @@
 
 *Made under s 4*
 
-*The Parties to this Protocol,**Being* Parties to the United Nations Framework Convention on Climate Change, hereinafter referred to as the Convention,*In pursuit* of the ultimate objective of the Convention as stated in its Article 2,*Recalling* the provisions of the Convention,*Being guided* by Article 3 of the Convention,*Pursuant to* the Berlin Mandate adopted by decision 1/CP.1 of the Conference of the Parties to the Convention at its first session,Have agreed as follows:
+*The Parties to this Protocol,**Being* Parties to the United Nations Framework Convention on Climate Change, hereinafter referred to as the Convention,*In pursuit* of the ultimate objective of the Convention as stated in its Article 2,*Recalling* the provisions of the Convention,*Being guided* by Article 3 of the Convention,*Pursuant to* the Berlin Mandate adopted by decision 1/CP﻿.﻿1 of the Conference of the Parties to the Convention at its first session,Have agreed as follows:
 
 ### Article 1
 
@@ -45,7 +45,7 @@ In addition:
 
     - **(viii)** Limitation and/or reduction of methane emissions through recovery and use in waste management, as well as in the production, transport and distribution of energy;
 
-  - **(b)** Cooperate with other such Parties to enhance the individual and combined effectiveness of their policies and measures adopted under this Article, pursuant to Article 4, paragraph 2(e)(i), of the Convention.
+  - **(b)** Cooperate with other such Parties to enhance the individual and combined effectiveness of their policies and measures adopted under this Article, pursuant to Article 4, paragraph 2(e)﻿(i), of the Convention.
     To this end, these Parties shall take steps to share their experience and exchange information on such policies and measures, including developing ways of improving their comparability, transparency and effectiveness.
     The Conference of the Parties serving as the meeting of the Parties to this Protocol shall, at its first session or as soon as practicable thereafter, consider ways to facilitate such cooperation, taking into account all relevant information.
 
@@ -69,7 +69,7 @@ In addition:
   Such a decision shall apply in the second and subsequent commitment periods.
   A Party may choose to apply such a decision on these additional human-induced activities for its first commitment period, provided that these activities have taken place since 1990.
 
-- **(5.)** The Parties included in Annex I undergoing the process of transition to a market economy whose base year or period was established pursuant to decision 9/CP.2 of the Conference of the Parties at its second session shall use that base year or period for the implementation of their commitments under this Article.
+- **(5.)** The Parties included in Annex I undergoing the process of transition to a market economy whose base year or period was established pursuant to decision 9/CP﻿.﻿2 of the Conference of the Parties at its second session shall use that base year or period for the implementation of their commitments under this Article.
   Any other Party included in Annex I undergoing the process of transition to a market economy which has not yet submitted its first national communication under Article 12 of the Convention may also notify the Conference of the Parties serving as the meeting of the Parties to this Protocol that it intends to use an historical base year or period other than 1990 for the implementation of its commitments under this Article.
   The Conference of the Parties serving as the meeting of the Parties to this Protocol shall decide on the acceptance of such notification.
 

@@ -8,7 +8,7 @@ Every person—
 
   - **(ii)** wilfully interferes with any survey, investigation, test, or measurement carried out by an inspector under this Part; or
 
-  - **(iii)** refuses to provide information that an inspector has demanded from that person under section 39(2)(d) or section 40(2)(c), except on the grounds of self-incrimination; and
+  - **(iii)** refuses to provide information that an inspector has demanded from that person under section 39(2)﻿(d) or section 40(2)﻿(c), except on the grounds of self-incrimination; and
 
 - **(b)** is liable on conviction to a fine not exceeding,—
 
@@ -19,5 +19,5 @@ Every person—
 ## History
 
 - Section 47 heading: amended, on 26 September 2008, by section 43(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 47(a)(i): amended, on 26 September 2008, by section 43(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 47(a)(ii): amended, on 26 September 2008, by section 43(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 47(a)﻿(i): amended, on 26 September 2008, by section 43(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 47(a)﻿(ii): amended, on 26 September 2008, by section 43(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

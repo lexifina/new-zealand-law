@@ -6,9 +6,9 @@
 
   - **(b)** the Minister—
 
-    - **(i)** may, if practicable, amend or revoke any direction given under section 77(8)(d); or
+    - **(i)** may, if practicable, amend or revoke any direction given under section 77(8)﻿(d); or
 
-    - **(ii)** must otherwise give any new direction necessary under section 77(8)(d) in order to give effect to the new determination.
+    - **(ii)** must otherwise give any new direction necessary under section 77(8)﻿(d) in order to give effect to the new determination.
 
 - **(2)** Subject to subsection (3), a new determination does not change or otherwise affect any transfer of New Zealand units made to a person in accordance with a revoked determination before the date the new determination came into effect.
 
@@ -35,4 +35,4 @@
 ## History
 
 - Section 79: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 79(3)(b): amended, on 1 January 2013, by section 30 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 79(3)﻿(b): amended, on 1 January 2013, by section 30 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

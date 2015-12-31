@@ -48,7 +48,7 @@
 
   - **(b)** 1 January or 1 July in a year before the year in which the regulation is made provided the regulation comes into force on or before 31 December 2012.
 
-- **(3)** The Minister may recommend that regulations be made under subsection (1)(a) that prescribe an activity as an eligible industrial activity if the Minister is satisfied that the activity—
+- **(3)** The Minister may recommend that regulations be made under subsection (1)﻿(a) that prescribe an activity as an eligible industrial activity if the Minister is satisfied that the activity—
 
   - **(a)** is—
 

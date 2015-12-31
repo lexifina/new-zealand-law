@@ -8,13 +8,13 @@
 
   - **(A)** is the amount of synthetic greenhouse gas contained in the class of leviable motor vehicle or leviable goods, or the item of leviable goods
 
-  - **(B)** is the price of carbon specified under subsection (4)(b)
+  - **(B)** is the price of carbon specified under subsection (4)﻿(b)
 
   - **(GWP)** is the global warming potential specified in regulations for the specified synthetic greenhouse gas
 
   - **(R)** is the rate of the levy.
 
-- **(2)** In this section, **amount** means the weight or any other unit of measurement of a synthetic greenhouse gas prescribed for the purpose of this section in regulations made under section 246(1)(c) or (e).
+- **(2)** In this section, **amount** means the weight or any other unit of measurement of a synthetic greenhouse gas prescribed for the purpose of this section in regulations made under section 246(1)﻿(c) or (e).
 
 - **(3)** For the purpose of item A, the amount of synthetic greenhouse gas contained in a leviable motor vehicle or leviable good is—
 
@@ -28,7 +28,7 @@
 
   - **(b)** specify the price of carbon by applying the methodology.
 
-- **(5)** Regulations made under subsection (4)(a)—
+- **(5)** Regulations made under subsection (4)﻿(a)—
 
   - **(a)** must be made in accordance with the process set out in section 247; and
 

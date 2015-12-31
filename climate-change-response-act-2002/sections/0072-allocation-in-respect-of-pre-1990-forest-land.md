@@ -8,7 +8,7 @@
 
     - **(i)** landowners, or former landowners, of eligible land who are eligible persons; or
 
-    - **(ii)** a person appointed in accordance with section 73 to hold any New Zealand units allocated in respect of the eligible land specified in paragraph (b)(i)(A); and
+    - **(ii)** a person appointed in accordance with section 73 to hold any New Zealand units allocated in respect of the eligible land specified in paragraph (b)﻿(i)﻿(A); and
 
   - **(b)** an allocation of New Zealand units of—
 
@@ -28,19 +28,19 @@
 
 - **(3)** The pre-1990 forest land allocation plan must provide that the New Zealand units allocated under the plan will be transferred so that—
 
-  - **(a)** a person allocated 18 units for each hectare of eligible land in accordance with subsection (2)(b)(i) receives—
+  - **(a)** a person allocated 18 units for each hectare of eligible land in accordance with subsection (2)﻿(b)﻿(i) receives—
 
     - **(i)** 7 units for each hectare of eligible land by 31 December 2012; and
 
     - **(ii)** 11 units for each hectare of eligible land after 31 December 2012; and
 
-  - **(b)** a person allocated 39 units for each hectare of eligible land in accordance with subsection (2)(b)(ii) receives—
+  - **(b)** a person allocated 39 units for each hectare of eligible land in accordance with subsection (2)﻿(b)﻿(ii) receives—
 
     - **(i)** 15 units for each hectare of eligible land by 31 December 2012; and
 
     - **(ii)** 24 units for each hectare of eligible land after 31 December 2012; and
 
-  - **(c)** a person allocated 60 units for each hectare of eligible land in accordance with subsection (2)(b)(iii) receives—
+  - **(c)** a person allocated 60 units for each hectare of eligible land in accordance with subsection (2)﻿(b)﻿(iii) receives—
 
     - **(i)** 23 units for each hectare of eligible land by 31 December 2012; and
 
@@ -52,11 +52,11 @@
 
     - **(i)** the landowners, or former landowners, of the eligible land who are eligible persons; and
 
-    - **(ii)** the manner in which, and the extent to which, the ownership of eligible land must have changed to constitute a transfer for the purposes of subsection (2)(b)(ii)(A) or (B); and
+    - **(ii)** the manner in which, and the extent to which, the ownership of eligible land must have changed to constitute a transfer for the purposes of subsection (2)﻿(b)﻿(ii)﻿(A) or (B); and
 
-    - **(iii)** the circumstances, if any, in which a transfer for the purposes of subsection (2)(b)(ii) includes transmission; and
+    - **(iii)** the circumstances, if any, in which a transfer for the purposes of subsection (2)﻿(b)﻿(ii) includes transmission; and
 
-    - **(iv)** the manner in which, and the extent to which, the ownership of any body corporate owning eligible land must have changed for the purposes of subsection (2)(b)(ii)(B); and
+    - **(iv)** the manner in which, and the extent to which, the ownership of any body corporate owning eligible land must have changed for the purposes of subsection (2)﻿(b)﻿(ii)﻿(B); and
 
     - **(v)** the data and information, or the kind of data and information, that each eligible person must supply, and the form in which the person must supply the data and information, in order to—
 
@@ -74,13 +74,13 @@
 
   - **(b)** may specify—
 
-    - **(i)** the manner in which, and the extent to which, the beneficial ownership of eligible land must have changed to constitute a transfer for the purposes of subsection (2)(b)(ii)(A) or (B); and
+    - **(i)** the manner in which, and the extent to which, the beneficial ownership of eligible land must have changed to constitute a transfer for the purposes of subsection (2)﻿(b)﻿(ii)﻿(A) or (B); and
 
-    - **(ii)** the manner in which, and the extent to which, the beneficial ownership of any body corporate owning eligible land, or, if relevant, the beneficial ownership of the land owned by a body corporate, must have changed for the purposes of subsection (2)(b)(ii)(B); and
+    - **(ii)** the manner in which, and the extent to which, the beneficial ownership of any body corporate owning eligible land, or, if relevant, the beneficial ownership of the land owned by a body corporate, must have changed for the purposes of subsection (2)﻿(b)﻿(ii)﻿(B); and
 
   - **(c)** may provide for any other matters contemplated by this subpart, necessary for its administration, or necessary for giving it full effect.
 
-- **(5)** Despite subsection (2)(b), the pre-1990 forest land allocation plan must treat any Crown forest licence land transferred pursuant to the Te Uri o Hau Claims Settlement Act 2002 as if it were eligible land covered by subsection (2)(b)(iii).
+- **(5)** Despite subsection (2)﻿(b), the pre-1990 forest land allocation plan must treat any Crown forest licence land transferred pursuant to the Te Uri o Hau Claims Settlement Act 2002 as if it were eligible land covered by subsection (2)﻿(b)﻿(iii).
 
 - **(6)** For the purposes of—
 
@@ -90,7 +90,7 @@
 
     - **(ii)** **Crown forest licence land** means eligible land subject to a Crown forestry licence under section 14 of the Crown Forest Assets Act 1989; and
 
-  - **(b)** subsection (2)(b)(ii),—
+  - **(b)** subsection (2)﻿(b)﻿(ii),—
 
     - **(i)** **transfer** means a transfer specified in the pre-1990 forest land allocation plan, but does not include transmission unless the allocation plan specifies otherwise (for example, in relation to any land vested under an Act); and
 

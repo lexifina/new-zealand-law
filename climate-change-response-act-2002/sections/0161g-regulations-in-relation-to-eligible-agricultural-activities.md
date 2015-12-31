@@ -22,7 +22,7 @@
 
   - **(d)** prescribing information that must be kept for the purposes of section 86D.
 
-- **(2)** For the purposes of subsection (1)(a)(ii), the allocative baseline for each prescribed product of an eligible agricultural activity must be calculated using the following formula:
+- **(2)** For the purposes of subsection (1)﻿(a)﻿(ii), the allocative baseline for each prescribed product of an eligible agricultural activity must be calculated using the following formula:
 
 > AB = ∑(E) / ∑(PDCT)
 

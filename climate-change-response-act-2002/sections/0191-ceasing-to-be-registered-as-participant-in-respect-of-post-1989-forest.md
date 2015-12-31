@@ -22,19 +22,19 @@
 
   - **(c)** must, despite section 63, use only New Zealand units to surrender the unit balance that the person is liable to surrender under paragraph (b).
 
-- **(1A)** The purpose of subsection (1)(c) is to prevent reregistration arbitrage, which was an unintended consequence in the operation of the Act before the commencement of subsection (1)(c) and arose from significant differences between the price of New Zealand units and the price of certain Kyoto units.
+- **(1A)** The purpose of subsection (1)﻿(c) is to prevent reregistration arbitrage, which was an unintended consequence in the operation of the Act before the commencement of subsection (1)﻿(c) and arose from significant differences between the price of New Zealand units and the price of certain Kyoto units.
 
 - **(2)** An emissions return submitted under this section—
 
   - **(a)** must,—
 
-    - **(i)** if subsection (1)(a)(i) applies, be in respect of all the carbon accounting areas in respect of which the person is or was recorded as a participant in relation to that activity; or
+    - **(i)** if subsection (1)﻿(a)﻿(i) applies, be in respect of all the carbon accounting areas in respect of which the person is or was recorded as a participant in relation to that activity; or
 
-    - **(ii)** if subsection (1)(a)(ii) applies, be in respect of the carbon accounting area or areas being removed in respect of which the person is ceasing to be a participant; and
+    - **(ii)** if subsection (1)﻿(a)﻿(ii) applies, be in respect of the carbon accounting area or areas being removed in respect of which the person is ceasing to be a participant; and
 
   - **(b)** must record the unit balance of each carbon accounting area required to be covered by the return under paragraph (a), calculated in accordance with section 190(2).
 
-- **(3)** An emissions return submitted under this section because subsection (1)(a)(iii) applies must—
+- **(3)** An emissions return submitted under this section because subsection (1)﻿(a)﻿(iii) applies must—
 
   - **(a)** be in respect of each carbon accounting area from which land is removed or in respect of which the person is ceasing to carry out the activity on part of the land in the carbon accounting area; and
 
@@ -46,7 +46,7 @@
 
       - **(B)** the date on which the land in the carbon accounting area became post-1989 forest land; or
 
-      - **(C)** the date of constitution of the carbon accounting area (as specified in section 190(5)), if the carbon accounting area was constituted following removal of land from a carbon accounting area under section 188(7)(b)(ii)(B) or transmission of an interest under section 192(3)(b); or
+      - **(C)** the date of constitution of the carbon accounting area (as specified in section 190(5)), if the carbon accounting area was constituted following removal of land from a carbon accounting area under section 188(7)﻿(b)﻿(ii)﻿(B) or transmission of an interest under section 192(3)﻿(b); or
 
       - **(D)** if an emissions return has been submitted under section 189(4A) in relation to the carbon accounting area, the day after the end of the period covered by the last emissions return submitted for the carbon accounting area under that section; and
 
@@ -54,9 +54,9 @@
 
   - **(c)** in respect of each carbon accounting area required to be covered by the return under paragraph (a),—
 
-    - **(i)** comply with section 189(5)(a) and (6), as if any references in section 189(6) to subsection (4) of that section were references to this section; and
+    - **(i)** comply with section 189(5)﻿(a) and (6), as if any references in section 189(6) to subsection (4) of that section were references to this section; and
 
-    - **(ii)** record the notional unit balance of the carbon accounting area, calculated by taking the unit balance of the carbon accounting area (as calculated under section 190(2)) before submission of the return under this section and, if the assessment recorded in the return under section 189(5)(a)(v) shows the person would be—
+    - **(ii)** record the notional unit balance of the carbon accounting area, calculated by taking the unit balance of the carbon accounting area (as calculated under section 190(2)) before submission of the return under this section and, if the assessment recorded in the return under section 189(5)﻿(a)﻿(v) shows the person would be—
 
       - **(A)** entitled to receive units in respect of removals from the carbon accounting area during the emissions return period, adding that number of units to the unit balance; or
 
@@ -64,7 +64,7 @@
 
     - **(iii)** record the person’s assessment of the person’s net liability to surrender units or entitlement to receive units in respect of the post-1989 forest land being removed from and the land remaining in the carbon accounting area calculated in accordance with subsection (4).
 
-- **(4)** Net liability to surrender units or entitlement to receive units in respect of a carbon accounting area required to be covered by the return under subsection (3)(a) must be calculated in accordance with the following formula:
+- **(4)** Net liability to surrender units or entitlement to receive units in respect of a carbon accounting area required to be covered by the return under subsection (3)﻿(a) must be calculated in accordance with the following formula:
 
 > X = UBCAA – UBr
 
@@ -84,7 +84,7 @@
 
     where—
 
-    - **(NUBCAA)** is the notional unit balance of the carbon accounting area calculated under subsection (3)(c)(ii)
+    - **(NUBCAA)** is the notional unit balance of the carbon accounting area calculated under subsection (3)﻿(c)﻿(ii)
 
     - **(HCAA)** is the number of hectares in the carbon accounting area before removal of the land or before the person ceased to carry out the activity in respect of part of the land
 
@@ -96,7 +96,7 @@
 
   - **(a)** submits an emissions return under this section; or
 
-  - **(b)** submits an emissions return in respect of post-1989 forest land that is affected by a natural event that permanently prevents re-establishing a forest on that land because subsection (1)(a)(ii) or (iii) applies.
+  - **(b)** submits an emissions return in respect of post-1989 forest land that is affected by a natural event that permanently prevents re-establishing a forest on that land because subsection (1)﻿(a)﻿(ii) or (iii) applies.
 
 - **(7)** An emissions return submitted under this section must be—
 
@@ -107,8 +107,8 @@
 ## History
 
 - Section 191: substituted, on 8 December 2009, by section 66 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 191(1)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 191(1)(b)(ii)(B): amended (with effect on 16 May 2014), on 20 May 2014, by section 5(1) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
-- Section 191(1)(c): inserted (with effect on 16 May 2014), on 20 May 2014, by section 5(2) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
+- Section 191(1)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 191(1)﻿(b)﻿(ii)﻿(B): amended (with effect on 16 May 2014), on 20 May 2014, by section 5(1) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
+- Section 191(1)﻿(c): inserted (with effect on 16 May 2014), on 20 May 2014, by section 5(2) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
 - Section 191(1A): inserted (with effect on 16 May 2014), on 20 May 2014, by section 5(3) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
 - Section 191(6): replaced, on 1 January 2013, by section 87 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

@@ -18,9 +18,9 @@
 
   - **(a)** be submitted to the EPA by—
 
-    - **(i)** the date prescribed by regulations made under section 168(1)(ca); or
+    - **(i)** the date prescribed by regulations made under section 168(1)﻿(ca); or
 
-    - **(ii)** in the absence of a date prescribed by regulations made under section 168(1)(ca), the date specified by public notice given by the EPA; and
+    - **(ii)** in the absence of a date prescribed by regulations made under section 168(1)﻿(ca), the date specified by public notice given by the EPA; and
 
   - **(b)** be in the prescribed form and accompanied by the prescribed fee (if any); and
 
@@ -48,9 +48,9 @@
 
   - **(b)** notify the applicant that the land has been declared exempt land.
 
-- **(5)** Despite subsection (3)(a), the EPA may, at its discretion, accept applications after the date specified in the public notice given under subsection (3)(a)(ii) or prescribed by regulations under section 168(1)(ca).
+- **(5)** Despite subsection (3)﻿(a), the EPA may, at its discretion, accept applications after the date specified in the public notice given under subsection (3)﻿(a)﻿(ii) or prescribed by regulations under section 168(1)﻿(ca).
 
-- **(6)** The following rules apply for the purposes of determining, under subsection (2)(b), whether an area of pre-1990 forest land was owned on 1 September 2007 by a person or persons who, along with any associated persons, owned in total less than 50 hectares of pre-1990 forest land:
+- **(6)** The following rules apply for the purposes of determining, under subsection (2)﻿(b), whether an area of pre-1990 forest land was owned on 1 September 2007 by a person or persons who, along with any associated persons, owned in total less than 50 hectares of pre-1990 forest land:
 
   - **(a)** the EPA must consider only pre-1990 forest land in respect of which the person or associated person was a landowner on 1 September 2007; and
 
@@ -77,21 +77,21 @@
 ## History
 
 - Section 183: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 183(1)(a): amended, on 8 December 2009, by section 61(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 183(1)(b): amended, on 8 December 2009, by section 61(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 183(1)﻿(a): amended, on 8 December 2009, by section 61(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 183(1)﻿(b): amended, on 8 December 2009, by section 61(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 183(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 183(2)(c): amended, on 8 December 2009, by section 61(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 183(2)﻿(c): amended, on 8 December 2009, by section 61(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 183(3): amended, on 1 July 2009, by section 5(1) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
-- Section 183(3)(a): substituted, on 1 July 2009, by section 5(2) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
-- Section 183(3)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 183(3)(a)(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 183(3)(a)(ii): amended, on 8 December 2009, by section 61(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 183(3)(e): replaced, on 1 January 2013, by section 77(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 183(3)﻿(a): substituted, on 1 July 2009, by section 5(2) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
+- Section 183(3)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 183(3)﻿(a)﻿(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 183(3)﻿(a)﻿(ii): amended, on 8 December 2009, by section 61(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 183(3)﻿(e): replaced, on 1 January 2013, by section 77(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 183(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 183(5): amended, on 1 January 2013, by section 77(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 183(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 183(5): amended, on 1 July 2009, by section 5(3) of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
-- Section 183(6)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 183(6)(c): amended, on 1 January 2013, by section 77(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 183(6)(d): inserted, on 1 January 2013, by section 77(4) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 183(6)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 183(6)﻿(c): amended, on 1 January 2013, by section 77(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 183(6)﻿(d): inserted, on 1 January 2013, by section 77(4) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 183(7) *professional trustee*: replaced, on 1 January 2013, by section 77(5) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

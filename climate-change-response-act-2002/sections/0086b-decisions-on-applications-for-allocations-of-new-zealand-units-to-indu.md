@@ -8,7 +8,7 @@
 
     - **(i)** include any units to which the person is entitled in respect of an annual allocation adjustment for the previous year; or
 
-    - **(ii)** be net of any units required to be deducted from the person’s provisional allocation entitlement in accordance with section 83(6)(a).
+    - **(ii)** be net of any units required to be deducted from the person’s provisional allocation entitlement in accordance with section 83(6)﻿(a).
 
 - **(2)** If the EPA decides under subsection (1) that an applicant is entitled to receive an allocation in respect of the application, then the EPA must—
 
@@ -20,7 +20,7 @@
 
   - **(b)** direct the Registrar to transfer to the holding account notified in the person’s application the number of units notified under paragraph (a) (as adjusted, in the case of an eligible industrial activity, under subsection (1)).
 
-- **(3)** If the EPA decides under subsection (1) that an applicant is not eligible to receive an allocation in respect of the application, or that the allocation to which the person is entitled in respect of the application is the same as or less than the number of units that the person is liable to repay in respect of an annual allocation adjustment recorded in the application in accordance with section 83(6)(a), then the EPA must notify the applicant of—
+- **(3)** If the EPA decides under subsection (1) that an applicant is not eligible to receive an allocation in respect of the application, or that the allocation to which the person is entitled in respect of the application is the same as or less than the number of units that the person is liable to repay in respect of an annual allocation adjustment recorded in the application in accordance with section 83(6)﻿(a), then the EPA must notify the applicant of—
 
   - **(a)** the EPA's decision; and
 
@@ -30,7 +30,7 @@
 
   - **(d)** the person's right under section 144 to seek a review of the allocation decision.
 
-- **(4)** If a person has failed to notify the EPA of an annual allocation adjustment or a closing allocation adjustment when required by section 83(6)(b) or 84(1)(c)(ii), or if the EPA is satisfied that an annual allocation adjustment or closing allocation adjustment notified by a person to the EPA under section 83(6)(b) or 84(1)(c)(ii) is incorrect, then the EPA may make a decision as to the person’s annual allocation adjustment, or closing allocation adjustment or correct annual allocation adjustment or closing allocation adjustment.
+- **(4)** If a person has failed to notify the EPA of an annual allocation adjustment or a closing allocation adjustment when required by section 83(6)﻿(b) or 84(1)﻿(c)﻿(ii), or if the EPA is satisfied that an annual allocation adjustment or closing allocation adjustment notified by a person to the EPA under section 83(6)﻿(b) or 84(1)﻿(c)﻿(ii) is incorrect, then the EPA may make a decision as to the person’s annual allocation adjustment, or closing allocation adjustment or correct annual allocation adjustment or closing allocation adjustment.
 
 - **(5)** The EPA must, as soon as practicable, after deciding an eligible person’s final allocation for an eligible activity in respect of a year,—
 
@@ -48,12 +48,12 @@
 
 - Section 86B: inserted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 86B(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 86B(1)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 86B(1)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 86B(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 86B(2)(a)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 86B(2)﻿(a)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 86B(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 86B(3)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 86B(3)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 86B(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 86B(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 86B(5)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 86B(6)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 86B(5)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 86B(6)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

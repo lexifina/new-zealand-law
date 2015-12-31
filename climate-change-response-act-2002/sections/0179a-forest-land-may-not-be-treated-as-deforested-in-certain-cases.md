@@ -36,7 +36,7 @@
 
     - **(iv)** is used only for the purpose of implementing New Zealand's best practice forest management.
 
-- **(2)** Subsection (1)(b) does not apply if the EPA revokes its approval of an offsetting forest land application under section 186G(1).
+- **(2)** Subsection (1)﻿(b) does not apply if the EPA revokes its approval of an offsetting forest land application under section 186G(1).
 
 - **(3)** This section applies to land that was cleared before, on, or after the commencement of this section.
 

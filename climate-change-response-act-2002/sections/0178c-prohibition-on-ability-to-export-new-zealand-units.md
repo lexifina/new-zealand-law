@@ -2,7 +2,7 @@
 
 - **(1)** Despite anything in this Act,—
 
-  - **(a)** an account holder may not apply to the Registrar under section 30E(1)(a) to convert a New Zealand unit held by that person into a designated assigned amount unit for the purposes of transferring that assigned amount unit to an account in an overseas registry; and
+  - **(a)** an account holder may not apply to the Registrar under section 30E(1)﻿(a) to convert a New Zealand unit held by that person into a designated assigned amount unit for the purposes of transferring that assigned amount unit to an account in an overseas registry; and
 
   - **(b)** the Registrar must not transfer to an account in an overseas registry under section 18C—
 

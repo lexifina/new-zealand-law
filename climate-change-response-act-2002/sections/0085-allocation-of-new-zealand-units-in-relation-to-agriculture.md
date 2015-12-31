@@ -22,7 +22,7 @@
 
   - **(AB)** is the prescribed allocative baseline for the applicable product.
 
-- **(3)** Despite section 86(1)(c), a person who ceases to carry out an eligible agricultural activity in a year may, within 20 working days of ceasing to carry out the activity, apply under section 86 for an allocation for that year calculated in accordance with the formula in subsection (2).
+- **(3)** Despite section 86(1)﻿(c), a person who ceases to carry out an eligible agricultural activity in a year may, within 20 working days of ceasing to carry out the activity, apply under section 86 for an allocation for that year calculated in accordance with the formula in subsection (2).
 
 - **(4)** A person—
 

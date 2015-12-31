@@ -10,9 +10,9 @@
 
   - **(b)** ending on the close of the date specified for the purpose of this section as the closure date by an Order in Council made by the Governor-General on the recommendation of the Minister.
 
-- **(4)** Before the Minister may make a recommendation under subsection (3)(b), the Minister must be satisfied that the relevant participants face full surrender obligations.
+- **(4)** Before the Minister may make a recommendation under subsection (3)﻿(b), the Minister must be satisfied that the relevant participants face full surrender obligations.
 
-- **(5)** This section is repealed on the day after the closure date specified in an Order in Council made under subsection (3)(b).
+- **(5)** This section is repealed on the day after the closure date specified in an Order in Council made under subsection (3)﻿(b).
 
 ## History
 

@@ -10,9 +10,9 @@
 
   - **(b)** whether the person is a participant in respect of an activity listed in Schedule 3 or is eligible to register as a participant in respect of an activity listed in Schedule 4:
 
-  - **(c)** the correct application of any provision contained in regulations made under section 163(1)(a) to (c) in respect of a particular matter specified in the person’s application:
+  - **(c)** the correct application of any provision contained in regulations made under section 163(1)﻿(a) to (c) in respect of a particular matter specified in the person’s application:
 
-  - **(d)** any other matters prescribed in regulations made under section 168(1)(b).
+  - **(d)** any other matters prescribed in regulations made under section 168(1)﻿(b).
 
 - **(2)** Every application under subsection (1) must—
 

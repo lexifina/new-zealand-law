@@ -45,12 +45,12 @@
 ## History
 
 - Section 168: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 168(1)(c): repealed, on 8 December 2009, by section 59(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 168(1)(ca): inserted, on 1 July 2009, by section 4 of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
-- Section 168(1)(ca): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 168(1)(ca): amended, on 8 December 2009, by section 59(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 168(1)(d): amended, on 1 January 2013, by section 69(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 168(1)(f): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 168(1)(h): repealed, on 8 December 2009, by section 59(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 168(1)(i): repealed, on 8 December 2009, by section 59(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 168(1)(n): replaced, on 1 January 2013, by section 69(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 168(1)﻿(c): repealed, on 8 December 2009, by section 59(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 168(1)﻿(ca): inserted, on 1 July 2009, by section 4 of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
+- Section 168(1)﻿(ca): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 168(1)﻿(ca): amended, on 8 December 2009, by section 59(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 168(1)﻿(d): amended, on 1 January 2013, by section 69(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 168(1)﻿(f): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 168(1)﻿(h): repealed, on 8 December 2009, by section 59(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 168(1)﻿(i): repealed, on 8 December 2009, by section 59(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 168(1)﻿(n): replaced, on 1 January 2013, by section 69(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

@@ -14,7 +14,7 @@
 
   - **(c)** any costs associated with bringing and carrying out the action to recover the debt.
 
-- **(3)** For the purposes of subsection (2)(a), the following formula must be used to calculate the total cost of the units:
+- **(3)** For the purposes of subsection (2)﻿(a), the following formula must be used to calculate the total cost of the units:
 
 > A = B × C
 

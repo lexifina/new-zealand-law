@@ -24,15 +24,15 @@
 
   - **(b)** transfer to the account holder’s account an equivalent number of designated assigned amount units; and
 
-  - **(c)** subject to section 21(3), register the transaction applied for under subsection (2)(b).
+  - **(c)** subject to section 21(3), register the transaction applied for under subsection (2)﻿(b).
 
 - **(3A)** The Registrar's obligations under subsection (3) apply only if, and to the extent that, there are sufficient designated assigned amount units to meet a request under subsection (2) to convert New Zealand units.
 
-- **(4)** If the Registrar receives notification from the international transaction log under section 21(3) that there are discrepancies in the transaction relating to the application submitted under subsection (2)(b), the Registrar must—
+- **(4)** If the Registrar receives notification from the international transaction log under section 21(3) that there are discrepancies in the transaction relating to the application submitted under subsection (2)﻿(b), the Registrar must—
 
   - **(a)** comply with section 21(3); and
 
-  - **(b)** reverse the transfers in subsection (3)(a) and (b).
+  - **(b)** reverse the transfers in subsection (3)﻿(a) and (b).
 
 - **(5)** For the purposes of this section, **designated assigned amount unit** means an assigned amount unit that—
 

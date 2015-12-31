@@ -10,7 +10,7 @@
 
   - **(d)** knowingly fails to submit an emissions return when required to do so under section 65, 118, 189, 191, or 193; or
 
-  - **(da)** knowingly fails to comply with the requirements relating to the calculation of, application for, or notification of an annual allocation adjustment or a closing allocation adjustment under section 83 or 84, including when required to comply with section 84(1)(a) to (c) by the EPA under section 84(2)(c); or
+  - **(da)** knowingly fails to comply with the requirements relating to the calculation of, application for, or notification of an annual allocation adjustment or a closing allocation adjustment under section 83 or 84, including when required to comply with section 84(1)﻿(a) to (c) by the EPA under section 84(2)﻿(c); or
 
   - **(e)** knowingly fails to keep records as required—
 
@@ -26,7 +26,7 @@
 
   - **(h)** wilfully interferes with any survey, investigation, test, or measurement carried out by an enforcement officer or a person assisting an enforcement officer under section 100; or
 
-  - **(i)** refuses to provide information that an enforcement officer has demanded from that person under section 100(2)(d).
+  - **(i)** refuses to provide information that an enforcement officer has demanded from that person under section 100(2)﻿(d).
 
 - **(2)** Every person who is convicted of an offence against subsection (1) is liable on conviction,—
 
@@ -37,9 +37,9 @@
 ## History
 
 - Section 132: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 132(1)(da): inserted, on 8 December 2009, by section 43(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 132(1)(da): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 132(1)(e): substituted, on 8 December 2009, by section 43(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 132(1)(f): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 132(1)(f): amended, on 8 December 2009, by section 43(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 132(1)﻿(da): inserted, on 8 December 2009, by section 43(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 132(1)﻿(da): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 132(1)﻿(e): substituted, on 8 December 2009, by section 43(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 132(1)﻿(f): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 132(1)﻿(f): amended, on 8 December 2009, by section 43(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 132(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

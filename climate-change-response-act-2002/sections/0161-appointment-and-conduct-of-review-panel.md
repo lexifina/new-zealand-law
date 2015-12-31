@@ -40,4 +40,4 @@
 - Section 161(1): amended, on 1 January 2013, by section 62(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 161(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 161(3): replaced, on 1 January 2013, by section 62(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 161(4)(b): amended, on 1 January 2013, by section 62(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 161(4)﻿(b): amended, on 1 January 2013, by section 62(3) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

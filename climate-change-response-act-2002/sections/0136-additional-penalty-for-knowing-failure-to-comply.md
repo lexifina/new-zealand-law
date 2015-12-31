@@ -8,7 +8,7 @@
 
     - **(ii)** an amendment under section 120 or an assessment under section 121 to surrender units (or additional units) or to repay units, in respect of any period covered by, or that should have been covered by, an emissions return; and
 
-  - **(b)** is convicted of an offence under section 132(1)(c) to (f) or 133 that relates to—
+  - **(b)** is convicted of an offence under section 132(1)﻿(c) to (f) or 133 that relates to—
 
     - **(i)** the units allocated and transferred to the person (including, but not limited to, the provision of information); or
 
@@ -22,7 +22,7 @@
 
   - **(a)** as the case may require,—
 
-    - **(i)** transfer to the Crown holding account designated by the Minister or EPA in the notice referred to in section 79(3) or 86C(4) a number of units equivalent to the number of units specified as being repayable in that notice under section 79(3)(a) or 86C(4), or in any review or appeal proceedings relating to that determination or decision; or
+    - **(i)** transfer to the Crown holding account designated by the Minister or EPA in the notice referred to in section 79(3) or 86C(4) a number of units equivalent to the number of units specified as being repayable in that notice under section 79(3)﻿(a) or 86C(4), or in any review or appeal proceedings relating to that determination or decision; or
 
     - **(ii)** surrender a number of units equivalent to the number of units determined by the EPA in the amendment under section 120 or the assessment under section 121, or in any review or appeal proceedings relating to that determination; and
 
@@ -47,10 +47,10 @@
 ## History
 
 - Section 136: substituted, on 8 December 2009, by section 45 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 136(2)(a)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 136(2)(a)(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 136(2)﻿(a)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 136(2)﻿(a)﻿(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 136(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 136(3)(b): amended, on 1 January 2013, by section 53(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 136(3)﻿(b): amended, on 1 January 2013, by section 53(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 136(4): amended, on 1 January 2013, by section 53(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 136(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 136(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

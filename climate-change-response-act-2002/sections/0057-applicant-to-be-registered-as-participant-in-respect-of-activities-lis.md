@@ -46,7 +46,7 @@
 
   - **(a)** the applicant; and
 
-  - **(b)** by notice issued on the same date as the notice to the applicant, any other persons required to be notified under section 188(6)(a), 198(2)(a), or 209(2)(a), as the case may require.
+  - **(b)** by notice issued on the same date as the notice to the applicant, any other persons required to be notified under section 188(6)﻿(a), 198(2)﻿(a), or 209(2)﻿(a), as the case may require.
 
 - **(7)** If the EPA receives an application under subsection (1) in respect of an activity listed in Part 2, 3, or 4 of Schedule 4, then the EPA must, within 20 working days of receiving the application,—
 
@@ -54,7 +54,7 @@
 
   - **(b)** register the applicant under subsection (5), unless the EPA requires further information from the applicant in order to satisfy himself or herself that the person is carrying out the activity specified in the application, in which case the EPA must either register the person within 20 working days of receiving the further information or decline the application.
 
-- **(8)** The registration of a person takes effect from the date the person’s name is entered on the register under subsection (5) or any later date required by section 198(2)(b), or 209(2)(b).
+- **(8)** The registration of a person takes effect from the date the person’s name is entered on the register under subsection (5) or any later date required by section 198(2)﻿(b), or 209(2)﻿(b).
 
 - **(9)** If the EPA receives an application under subsection (1) from a person whose name is already on the register kept in accordance with subsection (5), and registers the person in respect of the activity specified in the application, the EPA need not re-enter the person’s name on the register, but must enter next to the person’s name the activity that is specified in the application, and notify the person that the activity has been entered on the register next to the person's name.
 
@@ -63,18 +63,18 @@
 - Section 57: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 57 heading: amended, on 1 January 2013, by section 24(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 57(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 57(2)(b)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 57(3)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 57(2)﻿(b)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 57(3)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 57(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 57(4)(a)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 57(4)(b): amended, on 8 December 2009, by section 24(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 57(4)(ba): inserted, on 1 January 2013, by section 24(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 57(4)(c): added, on 8 December 2009, by section 24(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 57(4)﻿(a)﻿(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 57(4)﻿(b): amended, on 8 December 2009, by section 24(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 57(4)﻿(ba): inserted, on 1 January 2013, by section 24(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 57(4)﻿(c): added, on 8 December 2009, by section 24(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 57(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 57(6): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 57(6)(b): amended, on 8 December 2009, by section 24(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 57(6)﻿(b): amended, on 8 December 2009, by section 24(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 57(7): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 57(7): amended, on 8 December 2009, by section 24(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 57(7)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 57(7)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 57(8): amended, on 8 December 2009, by section 24(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 57(9): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

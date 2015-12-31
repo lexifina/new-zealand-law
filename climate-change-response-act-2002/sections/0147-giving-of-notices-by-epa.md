@@ -26,7 +26,7 @@
 
       - **(C)** any other address, if the person has notified the EPA that the person accepts notices at the address.
 
-- **(3)** A notice given by post under subsection (2)(b)(iv) is to be treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
+- **(3)** A notice given by post under subsection (2)﻿(b)﻿(iv) is to be treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
 
 ## History
 
@@ -34,5 +34,5 @@
 - Section 147 heading: amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 147(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 147(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 147(2)(b)(iii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 147(2)(b)(iv)(C): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 147(2)﻿(b)﻿(iii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 147(2)﻿(b)﻿(iv)﻿(C): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

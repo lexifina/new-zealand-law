@@ -2,7 +2,7 @@
 
 - **(1)** A person who purchases more than 10 million litres per year of obligation jet fuel from 1 or more persons who are likely to become participants in respect of an activity listed in Part 2 of Schedule 3 from 1 January 2010 is, during the period from the date of commencement of this section until 31 December 2009, to be treated for the purposes of this Act as a person carrying out an activity listed in Part 3 of Schedule 4.
 
-- **(2)** Despite section 198(2)(b), the registration of a person who registers as a participant in respect of an activity listed in Part 3 of Schedule 4—
+- **(2)** Despite section 198(2)﻿(b), the registration of a person who registers as a participant in respect of an activity listed in Part 3 of Schedule 4—
 
   - **(a)** before 1 January 2010, takes effect on 1 July 2010; and
 

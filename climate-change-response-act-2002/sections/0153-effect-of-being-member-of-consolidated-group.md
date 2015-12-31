@@ -8,9 +8,9 @@
 
   - **(c)** submit a single annual emissions return for the consolidated group in respect of a year, which must—
 
-    - **(i)** meet the requirements of section 65(2) in respect of the activities listed in the notice under section 150(4)(a)(ii) or 151(2)(a)(ii) carried out by each member of the consolidated group:
+    - **(i)** meet the requirements of section 65(2) in respect of the activities listed in the notice under section 150(4)﻿(a)﻿(ii) or 151(2)﻿(a)﻿(ii) carried out by each member of the consolidated group:
 
-    - **(ii)** be signed by the nominated entity in accordance with section 65(2)(f) on behalf of the consolidated group.
+    - **(ii)** be signed by the nominated entity in accordance with section 65(2)﻿(f) on behalf of the consolidated group.
 
 - **(2)** Each member of a consolidated group is jointly and severally liable to surrender the amount of units assessed in relation to the consolidated group in any year, and that joint and several liability is in substitution for any liability of those members under this Part or Part 5 individually in respect of units to be surrendered for that year (to the extent that the surrender obligation relates to a period when the entity is a member of the consolidated group).
 
@@ -36,5 +36,5 @@
 
 - Section 153: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 153(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 153(6)(a)(ii): amended, on 8 December 2009, by section 51(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 153(6)﻿(a)﻿(ii): amended, on 8 December 2009, by section 51(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 153(7): added, on 8 December 2009, by section 51(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

@@ -24,7 +24,7 @@
 
 - **(3)** The following provisions apply if a person is required by this subpart to calculate the unit balance of a newly constituted carbon accounting area:
 
-  - **(a)** if a carbon accounting area (**CAA2**) has been constituted under section 192(3)(b)(iii) from the land remaining in an affected carbon accounting area (**CAA1**) following transmission of an interest in part of the CAA1, the person must calculate the opening unit balance of CAA2 in accordance with subsection (4), and for the purposes of that calculation—
+  - **(a)** if a carbon accounting area (**CAA2**) has been constituted under section 192(3)﻿(b)﻿(iii) from the land remaining in an affected carbon accounting area (**CAA1**) following transmission of an interest in part of the CAA1, the person must calculate the opening unit balance of CAA2 in accordance with subsection (4), and for the purposes of that calculation—
 
     - **(i)** H is the number of hectares of post-1989 forest land in CAA1; and
 
@@ -34,9 +34,9 @@
 
     - **(iv)** UBp is the opening unit balance for CAA2 for the purposes of subsection (2):
 
-  - **(b)** if a carbon accounting area (**CAA2**) has been constituted under section 188(7)(b)(ii)(B) from the land remaining in a carbon accounting area (**CAA1**) because the person has removed land from CAA1 or ceased carrying out an activity listed in Part 1 of Schedule 4 in respect of part of CAA1, the opening unit balance of CAA2 is the figure calculated under section 191(4) for UBr for the purposes of the person’s emissions return under section 191(3):
+  - **(b)** if a carbon accounting area (**CAA2**) has been constituted under section 188(7)﻿(b)﻿(ii)﻿(B) from the land remaining in a carbon accounting area (**CAA1**) because the person has removed land from CAA1 or ceased carrying out an activity listed in Part 1 of Schedule 4 in respect of part of CAA1, the opening unit balance of CAA2 is the figure calculated under section 191(4) for UBr for the purposes of the person’s emissions return under section 191(3):
 
-  - **(c)** if a carbon accounting area (**CAA2**) has been constituted by operation of section 192(3)(b)(ii), the person must calculate the opening unit balance of CAA2 by—
+  - **(c)** if a carbon accounting area (**CAA2**) has been constituted by operation of section 192(3)﻿(b)﻿(ii), the person must calculate the opening unit balance of CAA2 by—
 
     - **(i)** calculating the unit balance of any whole carbon accounting areas that form part of CAA2 in accordance with subsection (2), including (but not limited to) any units transferred or surrendered in respect of the removals or emissions reported in the emissions return under section 193(1); and
 
@@ -72,9 +72,9 @@
 
     - **(i)** the date the person’s registration as a participant in respect of the activity in the application took effect in accordance with section 57(8) for a carbon accounting area defined in an application referred to in section 188(1); and
 
-    - **(ii)** the date the participant’s record is updated under section 188(6) or (7) for a carbon accounting area where land has been removed from a carbon accounting area, a person has ceased to carry out the activity on part of a carbon accounting area, or a person has applied to add a carbon accounting area under section 188(3)(a)(i); and
+    - **(ii)** the date the participant’s record is updated under section 188(6) or (7) for a carbon accounting area where land has been removed from a carbon accounting area, a person has ceased to carry out the activity on part of a carbon accounting area, or a person has applied to add a carbon accounting area under section 188(3)﻿(a)﻿(i); and
 
-    - **(iii)** the date the carbon accounting area was constituted under that section for a carbon accounting area constituted by operation of section 192(3)(b); and
+    - **(iii)** the date the carbon accounting area was constituted under that section for a carbon accounting area constituted by operation of section 192(3)﻿(b); and
 
   - **(c)** **hectare** includes any fraction of a hectare.
 

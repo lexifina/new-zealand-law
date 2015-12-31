@@ -14,21 +14,21 @@
 
 - **(2)** An entity is treated as having ceased to be a member of a consolidated group,—
 
-  - **(a)** if subsection (1)(a) applies and the notice of election to cease to be a member of the consolidated group is received by the EPA—
+  - **(a)** if subsection (1)﻿(a) applies and the notice of election to cease to be a member of the consolidated group is received by the EPA—
 
     - **(i)** by 30 September in any year, on and after 1 January of that year; or
 
     - **(ii)** after 30 September in any year, on and after 1 January of the following year; and
 
-  - **(b)** if subsection (1)(b) applies, with effect from the date on which the entity ceased to be a member of the group in respect of which it is eligible to be a member of the consolidated group; and
+  - **(b)** if subsection (1)﻿(b) applies, with effect from the date on which the entity ceased to be a member of the group in respect of which it is eligible to be a member of the consolidated group; and
 
-  - **(c)** if subsection (1)(c) applies, with effect from the date the participant’s name is removed from the register of participants under section 58 or 59; and
+  - **(c)** if subsection (1)﻿(c) applies, with effect from the date the participant’s name is removed from the register of participants under section 58 or 59; and
 
-  - **(d)** if subsection (1)(d) applies, with effect from the date of receipt by the EPA of the notice under section 152(3) notifying that the entity has ceased to be the nominated entity for the consolidated group; and
+  - **(d)** if subsection (1)﻿(d) applies, with effect from the date of receipt by the EPA of the notice under section 152(3) notifying that the entity has ceased to be the nominated entity for the consolidated group; and
 
-  - **(e)** if subsection (1)(e) applies, with effect from the date on which the consolidated group ceased to have a nominated entity.
+  - **(e)** if subsection (1)﻿(e) applies, with effect from the date on which the consolidated group ceased to have a nominated entity.
 
-- **(3)** Subsection (1)(e) does not apply if—
+- **(3)** Subsection (1)﻿(e) does not apply if—
 
   - **(a)** the nominated entity ceases to be the nominated entity by reason of being liquidated; and
 
@@ -40,11 +40,11 @@
 
   - **(a)** the EPA receiving a notice under—
 
-    - **(i)** subsection (1)(a); or
+    - **(i)** subsection (1)﻿(a); or
 
     - **(ii)** section 152(3); or
 
-  - **(b)** the EPA becoming aware that subsection (1)(b) or (e) applies; or
+  - **(b)** the EPA becoming aware that subsection (1)﻿(b) or (e) applies; or
 
   - **(c)** the member being removed from the register of participants under section 58 or 59.
 
@@ -63,17 +63,17 @@
 ## History
 
 - Section 155: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 155(1)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 155(2)(a): substituted, on 8 December 2009, by section 53(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 155(2)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 155(2)(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 155(2)(d): amended, on 8 December 2009, by section 53(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 155(3)(b): amended, on 1 January 2013, by section 59 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 155(3)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 155(1)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 155(2)﻿(a): substituted, on 8 December 2009, by section 53(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 155(2)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 155(2)﻿(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 155(2)﻿(d): amended, on 8 December 2009, by section 53(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 155(3)﻿(b): amended, on 1 January 2013, by section 59 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 155(3)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 155(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 155(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 155(5)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 155(5)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 155(5)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 155(5)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 155(6): added, on 8 December 2009, by section 53(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 155(7): added, on 8 December 2009, by section 53(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 155(7)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 155(7)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

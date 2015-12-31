@@ -20,9 +20,9 @@
 
   - **(f)** any other matters the Minister considers relevant.
 
-- **(2)** For the purposes of section 161D(1)(c),—
+- **(2)** For the purposes of section 161D(1)﻿(c),—
 
-  - **(a)** the emissions that must be included in any information provided under section 161D(1)(e)(i)(B) and (C) may only include—
+  - **(a)** the emissions that must be included in any information provided under section 161D(1)﻿(e)﻿(i)﻿(B) and (C) may only include—
 
     - **(i)** emissions of greenhouse gases resulting from—
 
@@ -42,13 +42,13 @@
 
       where—
 
-      - **(E)** is the number of whole tonnes of emissions from the activity that may be included in any information submitted under section 161D(1)(e)(ii) and (iii)
+      - **(E)** is the number of whole tonnes of emissions from the activity that may be included in any information submitted under section 161D(1)﻿(e)﻿(ii) and (iii)
 
       - **(MWh)** is the number of megawatt hours of electricity used when the activity is carried out
 
       - **(pEAF)** is a prescribed electricity allocation factor; and
 
-  - **(b)** the emissions that may not be included in any information provided under section 161D(1)(e)(ii) and (iii) must include (but are not limited to) emissions resulting from—
+  - **(b)** the emissions that may not be included in any information provided under section 161D(1)﻿(e)﻿(ii) and (iii) must include (but are not limited to) emissions resulting from—
 
     - **(i)** the use of machinery and equipment, and other processes, that are not integral to, nor essential to, the physical, chemical, biological, or other transformation taking place when the activity is carried out; and
 
@@ -75,6 +75,6 @@
 ## History
 
 - Section 161E: inserted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 161E(2)(a): amended, on 1 January 2013, by section 65(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 161E(2)(a)(i)(D): inserted, on 1 January 2013, by section 65(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 161E(2)(a)(i)(E): inserted, on 1 January 2013, by section 65(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 161E(2)﻿(a): amended, on 1 January 2013, by section 65(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 161E(2)﻿(a)﻿(i)﻿(D): inserted, on 1 January 2013, by section 65(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 161E(2)﻿(a)﻿(i)﻿(E): inserted, on 1 January 2013, by section 65(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

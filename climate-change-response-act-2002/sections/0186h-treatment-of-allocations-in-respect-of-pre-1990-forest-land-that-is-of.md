@@ -18,11 +18,11 @@
 
   - **(b)** the Crown holding account to which the units must be transferred.
 
-- **(4)** If the owner of the pre-1990 forest land complies with subsection (2), but approval is revoked under section 186G or treated as revoked under section 186D(2)(a), the EPA must, in accordance with section 124, reimburse the owner for any New Zealand units that the owner has surrendered or repaid under subsection (2).
+- **(4)** If the owner of the pre-1990 forest land complies with subsection (2), but approval is revoked under section 186G or treated as revoked under section 186D(2)﻿(a), the EPA must, in accordance with section 124, reimburse the owner for any New Zealand units that the owner has surrendered or repaid under subsection (2).
 
 - **(5)** The EPA must, upon written request by a person who owns or owned (or is a prospective transferee of) pre-1990 forest land, provide a statement to the person or prospective transferee (as the case may be) about an allocation (if any) made under an allocation plan.
 
-- **(6)** For the purposes of subsection (2), **second tranche**, in relation to an allocation, means the New Zealand units that are allocated under section 72(3)(a)(ii), (b)(ii), or (c)(ii) to a person under an allocation plan in respect of the pre-1990 forest land on or after 1 January 2013.
+- **(6)** For the purposes of subsection (2), **second tranche**, in relation to an allocation, means the New Zealand units that are allocated under section 72(3)﻿(a)﻿(ii), (b)﻿(ii), or (c)﻿(ii) to a person under an allocation plan in respect of the pre-1990 forest land on or after 1 January 2013.
 
 ## History
 

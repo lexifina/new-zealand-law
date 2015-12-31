@@ -4,9 +4,9 @@
 
   - **(a)** a person—
 
-    - **(i)** has failed to surrender or repay units when required to do so and is liable to pay an excess emissions penalty in relation to those units under section 134(2)(b)(i) or (iii) or 134A(2)(b); or
+    - **(i)** has failed to surrender or repay units when required to do so and is liable to pay an excess emissions penalty in relation to those units under section 134(2)﻿(b)﻿(i) or (iii) or 134A(2)﻿(b); or
 
-    - **(ii)** is required to surrender or repay units under section 123 and is liable to pay an excess emissions penalty in relation to those units under section 134(2)(b)(ii) or 134A(2)(b); or
+    - **(ii)** is required to surrender or repay units under section 123 and is liable to pay an excess emissions penalty in relation to those units under section 134(2)﻿(b)﻿(ii) or 134A(2)﻿(b); or
 
     - **(iii)** is required to transfer units to a Crown holding account or surrender units and pay an excess emissions penalty under section 136; and
 
@@ -50,12 +50,12 @@
 
 - Section 137: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 137(1): substituted, on 8 December 2009, by section 46(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 137(1)(a)(i): amended, on 1 January 2013, by section 54(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 137(1)(a)(ii): amended, on 1 January 2013, by section 54(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 137(2)(b): substituted, on 8 December 2009, by section 46(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 137(1)﻿(a)﻿(i): amended, on 1 January 2013, by section 54(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 137(1)﻿(a)﻿(ii): amended, on 1 January 2013, by section 54(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 137(2)﻿(b): substituted, on 8 December 2009, by section 46(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 137(3): substituted, on 8 December 2009, by section 46(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 137(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 137(4)(a): substituted, on 8 December 2009, by section 46(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 137(4)﻿(a): substituted, on 8 December 2009, by section 46(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 137(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 137(6): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 137(7)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 137(7)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

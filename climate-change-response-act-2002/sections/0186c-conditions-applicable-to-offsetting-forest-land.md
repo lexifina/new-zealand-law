@@ -16,7 +16,7 @@
 
   - **(c)** any relevant conditions prescribed by regulations made under section 186F must be satisfied.
 
-- **(2)** Subsection (1)(a)(i) is subject to section 179A(1)(b).
+- **(2)** Subsection (1)﻿(a)﻿(i) is subject to section 179A(1)﻿(b).
 
 ## History
 

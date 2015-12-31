@@ -2,9 +2,9 @@
 
 Despite section 25 of the Criminal Procedure Act 2011, the limitation period for an offence against—
 
-- **(a)** section 260 or 261(1)(a), (b), or (e) ends on the date that is 2 years from the date on which the offence was committed:
+- **(a)** section 260 or 261(1)﻿(a), (b), or (e) ends on the date that is 2 years from the date on which the offence was committed:
 
-- **(b)** section 259 or 261(1)(c) or (d) ends on the date that is 7 years from the date on which the offence was committed.
+- **(b)** section 259 or 261(1)﻿(c) or (d) ends on the date that is 7 years from the date on which the offence was committed.
 
 ## History
 

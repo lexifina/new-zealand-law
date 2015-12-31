@@ -4,7 +4,7 @@
 
   - **(a)** a person who has made an application for an allocation of New Zealand units or notified an annual allocation adjustment or closing allocation adjustment:
 
-  - **(b)** a person who has failed to notify an annual allocation adjustment or closing allocation adjustment as required by section 83(6)(b) or 84(1)(c)(ii):
+  - **(b)** a person who has failed to notify an annual allocation adjustment or closing allocation adjustment as required by section 83(6)﻿(b) or 84(1)﻿(c)﻿(ii):
 
   - **(c)** a person who may be affected by a reconsideration of a determination or decision.
 

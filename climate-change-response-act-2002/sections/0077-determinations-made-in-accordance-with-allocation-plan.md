@@ -18,7 +18,7 @@
 
   - **(a)** a person is not entitled to receive an allocation of New Zealand units under an allocation plan unless the person applies to the Minister for an allocation under the allocation plan and supplies the required data and other information in the required format; and
 
-  - **(b)** the Minister is not required to make a determination in respect of an application for an allocation if the application is received after the date specified in the notice under subsection (2)(b).
+  - **(b)** the Minister is not required to make a determination in respect of an application for an allocation if the application is received after the date specified in the notice under subsection (2)﻿(b).
 
 - **(5)** The Minister must, in relation to each application received by the date specified in the notice given under subsection (1), make a preliminary determination in accordance with the allocation plan as to—
 
@@ -40,7 +40,7 @@
 
   - **(c)** the final date by which any further information must be received by the Minister (which must, in the case of a pre-1990 forest land allocation plan, be no earlier than 20 working days after the date on which the notice is given, and in the case of a fishing allocation plan, be no earlier than 10 working days after the date on which the notice is given).
 
-- **(7)** Following the expiry of the date referred to in subsection (6)(c), the Minister must, taking into account any information received by the due date in response to the notice, make a final determination of the matters specified in subsection (5).
+- **(7)** Following the expiry of the date referred to in subsection (6)﻿(c), the Minister must, taking into account any information received by the due date in response to the notice, make a final determination of the matters specified in subsection (5).
 
 - **(8)** As soon as practicable after making a final determination under subsection (7), the Minister must—
 
@@ -52,7 +52,7 @@
 
   - **(d)** if New Zealand units are allocated to an applicant, direct the Registrar to transfer the allocated New Zealand units to the applicant's holding account in the amounts and on the date or dates specified in the determination.
 
-- **(8A)** Despite subsection (8)(d), if the applicant does not have a holding account, the Registrar is not required to comply with a direction by the Minister until the applicant has opened a holding account that has been approved by the Registrar.
+- **(8A)** Despite subsection (8)﻿(d), if the applicant does not have a holding account, the Registrar is not required to comply with a direction by the Minister until the applicant has opened a holding account that has been approved by the Registrar.
 
 - **(9)** For the purposes of making a preliminary determination under subsection (5) or a final determination under subsection (7) in respect of a fishing allocation plan, the Minister may access, and rely on, the information set out in the quota register kept under Part 8 of the Fisheries Act 1996.
 
@@ -65,6 +65,6 @@
 ## History
 
 - Section 77: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 77(8)(c): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 77(8)﻿(c): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 77(8A): inserted, on 1 January 2013, by section 29 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 77(10): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

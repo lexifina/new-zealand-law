@@ -20,7 +20,7 @@
 
   - **(c)** 20 years after clearing, predominantly indigenous forest species are growing, but that hectare does not have tree crown cover of at least 30% from trees that have reached 5 metres in height.
 
-- **(1A)** Subsection (1)(a)(iii) applies only if the EPA is satisfied that the relevant local authority has determined that the soil erosion risk of the land is at least moderate.
+- **(1A)** Subsection (1)﻿(a)﻿(iii) applies only if the EPA is satisfied that the relevant local authority has determined that the soil erosion risk of the land is at least moderate.
 
 - **(2)** If forest land is to be treated as deforested under subsection (1),—
 

@@ -20,7 +20,7 @@
 
 - **(4)** An application for an exemption under subsection (3) must—
 
-  - **(a)** be submitted to the EPA before the date notified under subsection (2)(c); and
+  - **(a)** be submitted to the EPA before the date notified under subsection (2)﻿(c); and
 
   - **(b)** be in the prescribed form and accompanied by the prescribed fee (if any); and
 
@@ -82,20 +82,20 @@
 
 - Section 184: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 184(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 184(1)(a): substituted, on 8 December 2009, by section 62(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 184(1)(b): substituted, on 8 December 2009, by section 62(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 184(2)(b): amended, on 8 December 2009, by section 62(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 184(2)(c): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 184(2)(c): amended, on 8 December 2009, by section 62(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 184(2)(d): added, on 8 December 2009, by section 62(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 184(1)﻿(a): substituted, on 8 December 2009, by section 62(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 184(1)﻿(b): substituted, on 8 December 2009, by section 62(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 184(2)﻿(b): amended, on 8 December 2009, by section 62(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 184(2)﻿(c): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 184(2)﻿(c): amended, on 8 December 2009, by section 62(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 184(2)﻿(d): added, on 8 December 2009, by section 62(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 184(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 184(3): amended, on 8 December 2009, by section 62(5) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 184(4)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 184(4)(d)(ii): substituted, on 8 December 2009, by section 62(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 184(4)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 184(4)﻿(d)﻿(ii): substituted, on 8 December 2009, by section 62(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 184(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 184(5): amended, on 8 December 2009, by section 62(7) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 184(5)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 184(5)(b): amended, on 8 December 2009, by section 62(8) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 184(5)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 184(5)﻿(b): amended, on 8 December 2009, by section 62(8) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 184(6): substituted, on 8 December 2009, by section 62(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 184(8)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 184(8)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 184(9): repealed, on 1 January 2013, by section 79 of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).

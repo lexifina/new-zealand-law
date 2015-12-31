@@ -18,11 +18,11 @@
 
       - **(C)** post to the post office box number for the office.
 
-- **(3)** A notice given by post under subsection (2)(b)(ii)(C) is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
+- **(3)** A notice given by post under subsection (2)﻿(b)﻿(ii)﻿(C) is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
 
 ## History
 
 - Section 148: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 148 heading: amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 148(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 148(2)(b)(i): substituted, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 148(2)﻿(b)﻿(i): substituted, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

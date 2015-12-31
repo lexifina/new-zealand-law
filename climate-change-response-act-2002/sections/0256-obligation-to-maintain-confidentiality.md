@@ -4,7 +4,7 @@
 
   - **(a)** must keep confidential all information that comes into their knowledge when performing any function or exercising any power under this Part; and
 
-  - **(b)** may not disclose any information described in paragraph (a), except in the circumstances described in section 99(2)(b).
+  - **(b)** may not disclose any information described in paragraph (a), except in the circumstances described in section 99(2)﻿(b).
 
 - **(2)** However, to avoid doubt, the EPA may,—
 

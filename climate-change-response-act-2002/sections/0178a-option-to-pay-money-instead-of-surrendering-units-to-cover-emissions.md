@@ -6,9 +6,9 @@
 
     - **(i)** under section 65(4), 118(5), 189(8), or 193 for emissions from any activity; or
 
-    - **(ii)** under section 183A(2)(b), 187, or 191; or
+    - **(ii)** under section 183A(2)﻿(b), 187, or 191; or
 
-  - **(b)** the EPA is required under section 123(4), 186H, 187, 189(7)(d), or 191 to arrange for the reimbursement of units—
+  - **(b)** the EPA is required under section 123(4), 186H, 187, 189(7)﻿(d), or 191 to arrange for the reimbursement of units—
 
     - **(i)** for emissions from any activity; or
 
@@ -18,7 +18,7 @@
 
   - **(a)** in the case of a person other than the EPA, by—
 
-    - **(i)** surrendering or repaying the units in accordance with section 65(4), 118(5), 183A(2)(b), 186H, 187, 189(8), 191, or 193, as applicable; or
+    - **(i)** surrendering or repaying the units in accordance with section 65(4), 118(5), 183A(2)﻿(b), 186H, 187, 189(8), 191, or 193, as applicable; or
 
     - **(ii)** paying a sum of $25 for each unit that the person is liable to surrender or repay, into a Crown Bank Account, by the date or within the period by which the units are required to be surrendered or repaid; or
 
@@ -32,7 +32,7 @@
 
     - **(iii)** a combination of the actions provided for in subparagraphs (i) and (ii).
 
-- **(3)** For the purposes of subsection (2)(a)(ii) and (iii), a person’s obligation to surrender units or repay units is only satisfied when the funds paid into a Crown Bank Account are cleared.
+- **(3)** For the purposes of subsection (2)﻿(a)﻿(ii) and (iii), a person’s obligation to surrender units or repay units is only satisfied when the funds paid into a Crown Bank Account are cleared.
 
 - **(4)** For the purposes of subsection (3) and section 178B(1), funds paid into a Crown Bank Account are to be treated as cleared when it is no longer possible to reverse the payment and the funds are available for use by the Crown.
 

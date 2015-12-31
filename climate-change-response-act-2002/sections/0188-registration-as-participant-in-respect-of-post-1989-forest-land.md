@@ -48,11 +48,11 @@
 
 - **(6)** If the EPA—
 
-  - **(a)** registers a person as a participant under section 57 in relation to an activity listed in Part 1 of Schedule 4, the EPA must notify under section 57(6)(b),—
+  - **(a)** registers a person as a participant under section 57 in relation to an activity listed in Part 1 of Schedule 4, the EPA must notify under section 57(6)﻿(b),—
 
-    - **(i)** if section 187(1)(a) applies, any person with a registered forestry right or registered lease in respect of the post-1989 forest land; or
+    - **(i)** if section 187(1)﻿(a) applies, any person with a registered forestry right or registered lease in respect of the post-1989 forest land; or
 
-    - **(ii)** if section 187(1)(b) applies, the landowner of the post-1989 forest land; or
+    - **(ii)** if section 187(1)﻿(b) applies, the landowner of the post-1989 forest land; or
 
   - **(b)** receives an application to add a carbon accounting area and is satisfied as to the matters specified in subsection (5), the EPA must—
 
@@ -70,7 +70,7 @@
 
   - **(a)** an application under section 58 for the removal of a person’s name from the register as a participant in relation to an activity listed in Part 1 of Schedule 4, or is satisfied under section 59(2) that the person has ceased to carry out the activity, the EPA must—
 
-    - **(i)** notify under section 58(3)(c) or 59(2)(b),—
+    - **(i)** notify under section 58(3)﻿(c) or 59(2)﻿(b),—
 
       - **(A)** if the landowner is the participant, the holder of any registered forestry right or registered lease in respect of the post-1989 forest land; or
 
@@ -78,7 +78,7 @@
 
     - **(ii)** remove the person’s name from the register—
 
-      - **(A)** 10 working days after the date of the notification under section 58(3)(c); or
+      - **(A)** 10 working days after the date of the notification under section 58(3)﻿(c); or
 
       - **(B)** as required under section 59(2):
 
@@ -94,13 +94,13 @@
 
       - **(A)** if a carbon accounting area is removed or the person has ceased to carry out the activity in respect of all of the carbon accounting area, the removal of the carbon accounting area from the post-1989 forest land in respect of which the person is recorded as a participant; or
 
-      - **(B)** if land has been removed from a carbon accounting area or the person has ceased to carry out the activity in respect of part of a carbon accounting area, a new carbon accounting area constituted from the remaining land and the unit balance of the new carbon accounting area determined in accordance with section 190(3)(b); and
+      - **(B)** if land has been removed from a carbon accounting area or the person has ceased to carry out the activity in respect of part of a carbon accounting area, a new carbon accounting area constituted from the remaining land and the unit balance of the new carbon accounting area determined in accordance with section 190(3)﻿(b); and
 
     - **(iii)** notify the participant accordingly.
 
-- **(7A)** If the EPA is notified under subsection (3)(b)(ii), the EPA must, if satisfied that the post-1989 forest land is affected by a natural event that permanently prevents re-establishing a forest on that land, comply with the requirements specified in subsection (7)(b)(i) to (iii).
+- **(7A)** If the EPA is notified under subsection (3)﻿(b)﻿(ii), the EPA must, if satisfied that the post-1989 forest land is affected by a natural event that permanently prevents re-establishing a forest on that land, comply with the requirements specified in subsection (7)﻿(b)﻿(i) to (iii).
 
-- **(8)** A change made to the participant's record under subsection (6)(b)(ii) or (7)(b)(ii) has effect on and after the date of the relevant notice given under subsection (6)(b)(iii) or (7)(b)(iii), as the case may be.
+- **(8)** A change made to the participant's record under subsection (6)﻿(b)﻿(ii) or (7)﻿(b)﻿(ii) has effect on and after the date of the relevant notice given under subsection (6)﻿(b)﻿(iii) or (7)﻿(b)﻿(iii), as the case may be.
 
 - **(9)** Subsection (10) applies if a person terminates a forest sink covenant registered under section 67ZD of the Forests Act 1949 and then registers as a participant in respect of the post-1989 forest land that was covered by the covenant.
 
@@ -115,25 +115,25 @@
 ## History
 
 - Section 188: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 188(1)(c): substituted, on 8 December 2009, by section 64(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 188(1)(c)(ii): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 188(1)﻿(c): substituted, on 8 December 2009, by section 64(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(1)﻿(c)﻿(ii): amended, on 18 September 2012, by section 93 of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 188(2): substituted, on 8 December 2009, by section 64(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 188(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 188(3)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 188(3)(a)(i): amended, on 8 December 2009, by section 64(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 188(3)(a)(ii): amended, on 8 December 2009, by section 64(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 188(3)(b): replaced, on 1 January 2013, by section 84(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 188(3)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 188(3)﻿(a)﻿(i): amended, on 8 December 2009, by section 64(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(3)﻿(a)﻿(ii): amended, on 8 December 2009, by section 64(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(3)﻿(b): replaced, on 1 January 2013, by section 84(1) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 188(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 188(6): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 188(6)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 188(6)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 188(6)(b)(ii): substituted, on 8 December 2009, by section 64(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 188(6)(b)(iii): added, on 8 December 2009, by section 64(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(6)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 188(6)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 188(6)﻿(b)﻿(ii): substituted, on 8 December 2009, by section 64(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(6)﻿(b)﻿(iii): added, on 8 December 2009, by section 64(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 188(7): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 188(7)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 188(7)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 188(7)(b)(ii): substituted, on 8 December 2009, by section 64(7) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 188(7)(b)(iii): added, on 8 December 2009, by section 64(7) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(7)﻿(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 188(7)﻿(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 188(7)﻿(b)﻿(ii): substituted, on 8 December 2009, by section 64(7) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(7)﻿(b)﻿(iii): added, on 8 December 2009, by section 64(7) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 188(7A): inserted, on 1 January 2013, by section 84(2) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 188(8): substituted, on 8 December 2009, by section 64(8) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 188(9): substituted, on 8 December 2009, by section 64(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
