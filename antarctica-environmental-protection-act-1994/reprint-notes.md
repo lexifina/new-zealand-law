@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
+
 Antarctica (Environmental Protection) Amendment Act 2015
 
 Search and Surveillance Act 2012 (2012 No 24): section 200
@@ -27,7 +29,7 @@ Antarctica (Environmental Protection) Amendment Act 2012
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Bail Act 2000 (2000 No 38): section 74(2)
 

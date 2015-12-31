@@ -12,8 +12,8 @@
 
 - **(2)** In any proceedings for an offence against this Act,—
 
-  - **(a)** a certificate given under subsection (1)(a) is prima facie evidence of the matters specified in the certificate:
+  - **(a)** a certificate given under subsection (1)﻿(a) is prima facie evidence of the matters specified in the certificate:
 
-  - **(b)** a certificate given under subsection (1)(b) or (c) or (d) is conclusive evidence of the matters specified in the certificate.
+  - **(b)** a certificate given under subsection (1)﻿(b) or (c) or (d) is conclusive evidence of the matters specified in the certificate.
 
 - **(3)** For the purposes of this section, a document purporting to be a certificate under this section shall, unless the contrary is proved, be deemed to be such a certificate and to have been duly given.

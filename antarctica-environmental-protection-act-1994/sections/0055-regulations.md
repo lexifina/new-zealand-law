@@ -24,16 +24,13 @@
 
   - **(b)** revoke Schedule 2, and substitute a new Schedule 2 setting out in an up-to-date form the text of the Protocol set out in that schedule.
 
-- **(3)** Any regulations made under subsection (2) shall,—
-
-  - **(a)** if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as they are expressly confirmed by Act of Parliament passed during that year; and
-
-  - **(b)** if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as they are expressly confirmed by Act of Parliament passed before the end of that following year.
+- **(3)**
 
 - **(4)** Any regulations made under this section may prescribe offences for contravention of, or non-compliance with, their provisions and penalties, on the conviction of any offender, not exceeding in any case a fine of $5,000.
 
-- **(5)** No Order in Council shall be made under subsection (1)(g) except on the advice of the Minister given after consultation by that Minister with the Minister for the Environment and the Minister of Conservation and such other Ministers and persons as the Minister considers appropriate.
+- **(5)** No Order in Council shall be made under subsection (1)﻿(g) except on the advice of the Minister given after consultation by that Minister with the Minister for the Environment and the Minister of Conservation and such other Ministers and persons as the Minister considers appropriate.
 
 ## History
 
+- Section 55(3): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 55(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

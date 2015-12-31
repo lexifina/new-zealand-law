@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 27(3)(a): replaced, on 25 February 2012, by section 4 of the Antarctica (Environmental Protection) Amendment Act 2012 (2012 No 3).
+- Section 27(3)﻿(a): replaced, on 25 February 2012, by section 4 of the Antarctica (Environmental Protection) Amendment Act 2012 (2012 No 3).

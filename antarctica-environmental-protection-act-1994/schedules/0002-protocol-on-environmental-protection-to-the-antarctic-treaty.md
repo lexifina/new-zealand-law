@@ -409,7 +409,7 @@ Reservations to this Protocol shall not be permitted.
 
 ### Article 25: Modification or amendment
 
-- **(1.)** Without prejudice to the provisions of Article 9, this Protocol may be modified or amended at any time in accordance with the procedures set forth in Article XII(1)(a) and (b) of the Antarctic Treaty.
+- **(1.)** Without prejudice to the provisions of Article 9, this Protocol may be modified or amended at any time in accordance with the procedures set forth in Article XII(1)﻿(a) and (b) of the Antarctic Treaty.
 
 - **(2.)** If, after the expiration of 50 years from the date of entry into force of this Protocol, any of the Antarctic Treaty Consultative Parties so requests by a communication addressed to the Depositary, a conference shall be held as soon as practicable to review the operation of this Protocol.
 
@@ -432,7 +432,7 @@ The Depositary shall notify all Contracting Parties to the Antarctic Treaty of t
 
 - **(d)** the deposit of declaration and notices pursuant to Article 19; and
 
-- **(e)** any notification received pursuant to Article 25(5)(b).
+- **(e)** any notification received pursuant to Article 25(5)﻿(b).
 
 ### Article 27: Authentic texts and registration with the United Nations
 
@@ -517,7 +517,7 @@ The notification shall be transmitted by the Secretary to all Parties.
 - **(2.)** The parties to the dispute shall comply promptly with any provisional measure prescribed under paragraph 1(b) above pending an award under Article 10.
 
 - **(3.)** Notwithstanding the time period in Article 20 of the Protocol, a party to a dispute may at any time, by notification to the other party or parties to the dispute and to the Secretary in accordance with Article 4, request that the Arbitral Tribunal be constituted as a matter of exceptional urgency to indicate or prescribe emergency provisional measures in accordance with this Article.
-  In such case, the Arbitral Tribunal shall be constituted as soon as possible in accordance with Article 3, except that the time periods in Article 3(1)(b), (c) and (d) shall be reduced to 14 days in each case.
+  In such case, the Arbitral Tribunal shall be constituted as soon as possible in accordance with Article 3, except that the time periods in Article 3(1)﻿(b), (c) and (d) shall be reduced to 14 days in each case.
   The Arbitral Tribunal shall decide upon the request for emergency provisional measures within two months of the appointment of its Chairperson.
 
 - **(4.)** Following a decision by the Arbitral Tribunal upon a request for emergency provisional measures in accordance with paragraph 3 above, settlement of the dispute shall proceed in accordance with Articles 18, 19 and 20 of the Protocol.

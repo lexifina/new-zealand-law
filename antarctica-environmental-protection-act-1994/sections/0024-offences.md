@@ -18,7 +18,7 @@
 
   - **(f)** without reasonable excuse fails to supply any information required to be supplied under section 22.
 
-- **(2)** Subsection (1)(a) and subsection (1)(d) apply only to a person—
+- **(2)** Subsection (1)﻿(a) and subsection (1)﻿(d) apply only to a person—
 
   - **(a)** who is responsible for organising any expedition to Antarctica which is organised in New Zealand or which proceeds from New Zealand as its final point of departure for Antarctica; or
 

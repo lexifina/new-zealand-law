@@ -18,7 +18,7 @@
 
   except in accordance with a permit issued under this Part.
 
-- **(2)** Subsection (1)(e) shall not prevent any person introducing food into Antarctica to the extent permitted by, and that is in accordance with the requirements of, the Protocol.
+- **(2)** Subsection (1)﻿(e) shall not prevent any person introducing food into Antarctica to the extent permitted by, and that is in accordance with the requirements of, the Protocol.
 
 - **(3)** No person shall import into Antarctica any poultry or avian products knowing that an inspection in accordance with the Protocol revealed evidence of any disease referred to in Annex II to the Protocol.
 
@@ -26,8 +26,8 @@
 
 ## History
 
-- Section 28(1)(b): amended, on 26 March 2015, by section 4(1) of the Antarctica (Environmental Protection) Amendment Act 2015 (2015 No 7).
-- Section 28(1)(e): replaced, on 26 March 2015, by section 4(2) of the Antarctica (Environmental Protection) Amendment Act 2015 (2015 No 7).
-- Section 28(1)(ea): inserted, on 26 March 2015, by section 4(3) of the Antarctica (Environmental Protection) Amendment Act 2015 (2015 No 7).
-- Section 28(3): amended, on 26 March 2015, by section 4(4)(a) of the Antarctica (Environmental Protection) Amendment Act 2015 (2015 No 7).
-- Section 28(3): amended, on 26 March 2015, by section 4(4)(b) of the Antarctica (Environmental Protection) Amendment Act 2015 (2015 No 7).
+- Section 28(1)﻿(b): amended, on 26 March 2015, by section 4(1) of the Antarctica (Environmental Protection) Amendment Act 2015 (2015 No 7).
+- Section 28(1)﻿(e): replaced, on 26 March 2015, by section 4(2) of the Antarctica (Environmental Protection) Amendment Act 2015 (2015 No 7).
+- Section 28(1)﻿(ea): inserted, on 26 March 2015, by section 4(3) of the Antarctica (Environmental Protection) Amendment Act 2015 (2015 No 7).
+- Section 28(3): amended, on 26 March 2015, by section 4(4)﻿(a) of the Antarctica (Environmental Protection) Amendment Act 2015 (2015 No 7).
+- Section 28(3): amended, on 26 March 2015, by section 4(4)﻿(b) of the Antarctica (Environmental Protection) Amendment Act 2015 (2015 No 7).

@@ -18,8 +18,8 @@
 
 ## History
 
-- Section 42(1): amended, on 1 October 2012, by section 200(2)(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 42(1): amended, on 1 October 2012, by section 200(2)(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 42(1): amended, on 1 October 2012, by section 200(2)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 42(1): amended, on 1 October 2012, by section 200(2)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 42(2): replaced, on 1 October 2012, by section 200(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 42(3): repealed, on 1 October 2012, by section 200(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 42(4): repealed, on 1 October 2012, by section 200(3) of the Search and Surveillance Act 2012 (2012 No 24).
