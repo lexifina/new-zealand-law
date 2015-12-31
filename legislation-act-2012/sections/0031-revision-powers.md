@@ -30,6 +30,6 @@
 
   - **(m)** include any necessary repeals, savings, and transitional provisions.
 
-- **(3)** A revision Bill must not change the effect of the law, except as authorised by subsection (2)(i) or (j).
+- **(3)** A revision Bill must not change the effect of the law, except as authorised by subsection (2)﻿(i) or (j).
 
 - **(4)** To avoid doubt, the changes that may be made in a revision Bill include (without limitation) any of the changes that may be made in a reprint under subpart 2.

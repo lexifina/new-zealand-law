@@ -8,7 +8,7 @@
 
   - **(a)** the revision powers set out in section 31 have been exercised appropriately in the preparation of the revision; and
 
-  - **(b)** the revision Bill does not change the effect of the law, except as authorised by section 31(2)(i) or (j).
+  - **(b)** the revision Bill does not change the effect of the law, except as authorised by section 31(2)﻿(i) or (j).
 
 - **(4)** Before certifying a revision Bill, the certifiers may require the Chief Parliamentary Counsel to make whatever changes they consider necessary.
 

@@ -10,9 +10,9 @@
 
   - **(d)** the other members of the staff of the PCO become employees under section 69.
 
-- **(2)** The person to whom subsection (1)(a) applies continues to be engaged on the same terms and conditions applying to that person immediately before the commencement of this section.
+- **(2)** The person to whom subsection (1)﻿(a) applies continues to be engaged on the same terms and conditions applying to that person immediately before the commencement of this section.
 
-- **(3)** Each person to whom subsection (1)(c) applies—
+- **(3)** Each person to whom subsection (1)﻿(c) applies—
 
   - **(a)** is entitled to terms and conditions of employment no less favourable than the terms and conditions applying to the person immediately before the commencement of this section, except that the person is no longer to be regarded as serving at the Governor-General's pleasure; and
 

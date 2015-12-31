@@ -10,8 +10,6 @@
 
   - **(e)** an instrument that is a legislative instrument or a disallowable instrument for the purposes of the Legislation Act 2012:
 
-  .
-
 - **(5)** The repeal of the Statutes Drafting and Compilation Act 1920 by subsection (1) does not affect the application of section 59 of the Copyright Act 1994 to the PCO.
 
 - **(6)** Despite the repeal of the Acts and Regulations Publication Act 1989 by subsection (2),—

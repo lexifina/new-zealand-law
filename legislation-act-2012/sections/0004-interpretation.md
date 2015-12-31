@@ -4,6 +4,10 @@ In this Act, unless the context otherwise requires,—
 
 **Chief Parliamentary Counsel** means the person who for the time being holds that office under section 66
 
+**confirmable instrument** has the meaning given to it by section 47B
+
+**deadline**, for a confirmable instrument, means the time when (if no exception in section 47C(2) applies) the instrument is revoked by section 47C(1)﻿(a) or (b)
+
 **disallowable instrument** has the meaning given to it by section 38
 
 **Imperial enactment** means an Imperial enactment that has effect as part of the laws of New Zealand under the Imperial Laws Application Act 1988
@@ -41,3 +45,8 @@ In this Act, unless the context otherwise requires,—
 - **(a)** states, as at the date at which it is stated to be reprinted, the law enacted or made by the legislation reprinted and by the amendments (if any) to that legislation; and
 
 - **(b)** is published under this Act.
+
+## History
+
+- Section 4 *confirmable instrument*: inserted, on 1 January 2016, by section 5 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 4 *deadline*: inserted, on 1 January 2016, by section 5 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).

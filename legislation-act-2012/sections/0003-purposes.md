@@ -2,7 +2,7 @@
 
 The purposes of this Act are—
 
-- **(a)** to bring together in this Act the main provisions of New Zealand legislation that relate to the drafting, publication, and reprinting of legislation, and the disallowing of instruments:
+- **(a)** to bring together in this Act the main provisions of New Zealand legislation that relate to the drafting, publication, and reprinting of legislation, and the disallowing and confirming of instruments:
 
 - **(b)** to provide for electronic and printed copies of Acts and legislative instruments to be published:
 
@@ -23,3 +23,7 @@ The purposes of this Act are—
 - **(f)** to enable certain kinds of subordinate legislation to incorporate material by reference in reliance on this Act, subject to compliance with consultation and other requirements:
 
 - **(g)** to replace the Statutes Drafting and Compilation Act 1920 with modern legislation that continues the Parliamentary Counsel Office as a separate statutory office and facilitates the drafting and publishing of high-quality legislation.
+
+## History
+
+- Section 3(a): amended, on 1 January 2016, by section 4 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).

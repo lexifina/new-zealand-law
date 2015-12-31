@@ -11,6 +11,7 @@
 
 - [Section 3: Purposes](sections/0003-purposes.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
+- [Section 4A: Transitional, savings, and related provisions](sections/0004a-transitional-savings-and-related-provisions.md)
 - [Section 5: Act binds the Crown](sections/0005-act-binds-the-crown.md)
 
 ### Part 2: Law relating to publishing, reprinting, and revising legislation
@@ -101,7 +102,9 @@
 
 - [Section 36: Review after 6 years](sections/0036-review-after-6-years.md)
 
-### Part 3: Subordinate legislation: Disallowable instruments and incorporation of material by reference
+### Part 3: Subordinate legislation: Disallowable instruments, confirmable instruments, and incorporation of material by reference
+
+> Part 3 heading: amended, on 1 January 2016, by section 7 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 
 #### Subpart 1: Disallowable instruments
@@ -135,6 +138,20 @@
 *Notification of disallowance, amendment, or substitution*
 
 - [Section 47: Notice of resolution or motion](sections/0047-notice-of-resolution-or-motion.md)
+
+#### Subpart 1A: Confirmable instruments
+
+> Subpart 1A: inserted, on 1 January 2016, by section 11 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+- [Section 47A: Overview](sections/0047a-overview.md)
+- [Section 47B: Confirmable instruments, etc, defined](sections/0047b-confirmable-instruments-etc-defined.md)
+- [Section 47C: Instruments revoked unless confirmed](sections/0047c-instruments-revoked-unless-confirmed.md)
+- [Section 47D: Operation of annual instruments invalid if revoked before, and not confirmed by, deadline](sections/0047d-operation-of-annual-instruments-invalid-if-revoked-before-and-not-conf.md)
+- [Section 47E: How instrument is confirmed by Act](sections/0047e-how-instrument-is-confirmed-by-act.md)
+- [Section 47F: Effect of revocation: general](sections/0047f-effect-of-revocation-general.md)
+- [Section 47G: Effect of revocation: amendments, etc](sections/0047g-effect-of-revocation-amendments-etc.md)
+- [Section 47H: Effect of revocation: duties, levies, or charges](sections/0047h-effect-of-revocation-duties-levies-or-charges.md)
+- [Section 47I: Effect of revocation: exceptions to section 47H](sections/0047i-effect-of-revocation-exceptions-to-section-47h.md)
 
 #### Subpart 2: Incorporation by reference in instruments
 
@@ -188,4 +205,6 @@
 
 ### Schedules
 
-- [Schedule : Consequential amendments to Acts](schedules/9999-consequential-amendments-to-acts.md)
+- [Schedule 1AA: Transitional, savings, and related provisions](schedules/0001aa-transitional-savings-and-related-provisions/index.md)
+- [Schedule 1: Consequential amendments to Acts](schedules/0001-consequential-amendments-to-acts.md)
+- [Schedule 2: Confirmable instruments](schedules/0002-confirmable-instruments.md)

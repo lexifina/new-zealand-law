@@ -1,6 +1,6 @@
 # Section 79: Continuation of annual regulations series
 
-- **(1)** This section applies despite sections 11 and 12(2)(d).
+- **(1)** This section applies despite sections 11 and 12(2)﻿(d).
 
 - **(2)** The Chief Parliamentary Counsel—
 
@@ -10,4 +10,4 @@
 
 - **(3)** It is sufficient compliance with section 11 if a legislative instrument is given a number for the annual regulations series continued under subsection (2) and is published in that series.
 
-- **(4)** It is sufficient compliance with section 12(2)(d) if a notice published under that section gives an instrument’s number in the annual regulations series continued under subsection (2).
+- **(4)** It is sufficient compliance with section 12(2)﻿(d) if a notice published under that section gives an instrument’s number in the annual regulations series continued under subsection (2).

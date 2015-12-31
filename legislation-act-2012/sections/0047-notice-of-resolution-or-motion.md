@@ -22,6 +22,6 @@
 
     - **(ii)** the date of the 21st sitting day after the giving of the notice of motion.
 
-- **(4)** The notice is conclusive evidence of the matters stated in subsection (3)(b) and (c).
+- **(4)** The notice is conclusive evidence of the matters stated in subsection (3)﻿(b) and (c).
 
 - **(5)** The Chief Parliamentary Counsel must arrange for every notice forwarded under subsection (2) to be published under section 6 as if it were a legislative instrument.

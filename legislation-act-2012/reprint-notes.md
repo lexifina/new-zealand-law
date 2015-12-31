@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Confirmable Instruments) Amendment Act 2015
+
 Legislation Act Commencement Order (No 2) 2013
 
 Legislation Amendment Act 2013

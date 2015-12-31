@@ -26,10 +26,10 @@
 
   - **(b)** must, if paragraph (a) applies, give notice in the *Gazette* stating that the proposed material is available in other ways and giving details of where or how it can be accessed or obtained.
 
-- **(3)** The chief executive may comply with subsection (1)(c) (if applicable) by providing a hypertext link from an Internet site maintained by or on behalf of the department to a copy of the proposed material that is available, free of charge, on an Internet site that is maintained by or on behalf of someone else.
+- **(3)** The chief executive may comply with subsection (1)﻿(c) (if applicable) by providing a hypertext link from an Internet site maintained by or on behalf of the department to a copy of the proposed material that is available, free of charge, on an Internet site that is maintained by or on behalf of someone else.
 
 - **(4)** The references in this section to material include, if the material is not in an official New Zealand language, as well as the material itself, an accurate translation in an official New Zealand language of the material.
 
 - **(5)** A failure to comply with this section does not invalidate an instrument that incorporates material by reference in reliance on section 49.
 
-- **(6)** For the purposes of subsection (1)(c), a chief executive may not rely on section 66 of the Copyright Act 1994 as authority to make the proposed material available on an Internet site.
+- **(6)** For the purposes of subsection (1)﻿(c), a chief executive may not rely on section 66 of the Copyright Act 1994 as authority to make the proposed material available on an Internet site.
