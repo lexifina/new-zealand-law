@@ -150,7 +150,7 @@
 
 *Confirmation and expiry of orders*
 
-- [Section 51: Orders must be confirmed](sections/0051-orders-must-be-confirmed.md)
+- [Section 51: Orders are confirmable instruments](sections/0051-orders-are-confirmable-instruments.md)
 - [Section 52: Expiry of levy orders](sections/0052-expiry-of-levy-orders.md)
 
 *Savings and transitional provisions*
