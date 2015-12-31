@@ -8,7 +8,7 @@
 
   - **(c)** a person who ceases to be a person responsible for collecting a levy must continue to maintain the trust account until all the levy money payable to the Secretary in respect of the period during which the person was responsible for collecting the levy has been paid.
 
-- **(2)** Nothing in subsection (1)(c) affects any obligation or liability under this Act of any other person who has become responsible for collecting the levy concerned.
+- **(2)** Nothing in subsection (1)﻿(c) affects any obligation or liability under this Act of any other person who has become responsible for collecting the levy concerned.
 
 ## History
 

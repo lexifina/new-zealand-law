@@ -1,6 +1,6 @@
 # Section 67O: Beech coupe size
 
-- **(1)** Notwithstanding anything in clause 10(2)(c) of Schedule 2, an owner may apply to the Secretary for approval of the felling of beech in coupes having an area exceeding 0.5 hectares.
+- **(1)** Notwithstanding anything in clause 10(2)﻿(c) of Schedule 2, an owner may apply to the Secretary for approval of the felling of beech in coupes having an area exceeding 0.5 hectares.
 
 - **(2)** Subject to subsection (3), the Secretary may approve the felling of beech in coupes of such area not exceeding 20 hectares as he or she thinks appropriate.
 

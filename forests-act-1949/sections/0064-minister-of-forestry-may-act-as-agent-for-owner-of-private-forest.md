@@ -20,16 +20,16 @@
 
 ## History
 
-- Section 64 heading: amended, on 1 April 1987, by section 2(2)(a).
+- Section 64 heading: amended, on 1 April 1987, by section 2(2)﻿(a).
 - Section 64(1): amended, on 31 May 1996, by clause 3 of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
 - Section 64(1): amended, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
-- Section 64(1): amended, on 1 April 1987, by section 2(2)(a).
+- Section 64(1): amended, on 1 April 1987, by section 2(2)﻿(a).
 - Section 64(2): amended, on 31 May 1996, by clause 3 of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
 - Section 64(2): amended, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
-- Section 64(2): amended, on 1 April 1987, by section 2(2)(a).
+- Section 64(2): amended, on 1 April 1987, by section 2(2)﻿(a).
 - Section 64(3): repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 64(4): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 64(5): amended on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 64(5): amended, on 31 May 1996, by clause 3 of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
 - Section 64(5): amended, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
-- Section 64(6)(a): repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
+- Section 64(6)﻿(a): repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).

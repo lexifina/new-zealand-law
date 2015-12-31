@@ -18,7 +18,7 @@
 
 ### Forests Amendment Act 1925 (1925 No 37) (Reprint of Statutes, Vol III, p 448)
 
-### Forests Amendment Act 1926 (1926 No 69) (Reprint of Statutes, Vol II, p 451)
+### Forests Amendment Act 1926 (1926 No 69) (Reprint of Statutes, Vol III, p 451)
 
 *Amendment(s) incorporated in the Act(s)*.
 

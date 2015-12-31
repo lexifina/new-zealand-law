@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
+
 Forests Amendment Act 2015
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): section 8
@@ -33,7 +35,7 @@ Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 N
 
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): section 54
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Property Law Act 2007 (2007 No 91): section 364(1)
 
@@ -53,7 +55,7 @@ Ministry of Agriculture and Forestry (Restructuring) Act 1998 (1998 No 106): se
 
 Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): section 4
 
-Resource Management Amendment Act 1996 (1996 No 160): section 6(2)(a)
+Resource Management Amendment Act 1996 (1996 No 160): section 6(2)﻿(a)
 
 Forests Amendment Act (No 2) 1996 (1996 No 124)
 

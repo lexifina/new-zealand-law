@@ -36,7 +36,7 @@
 
   - **(e)** the timber has been seized under section 67R and sold, released, or disposed of in accordance with section 67S and the provisions of subparts 1, 6, 7, 9, and 10 of Part 4 of the Search and Surveillance Act 2012 and the Secretary has stated in writing that the person to whom the timber is sold, released, or disposed was not involved in the felling and harvesting of the timber in contravention of this Part.
 
-- **(2)** Before giving an approval under subsection (1)(d), the Secretary must be satisfied that the area concerned can continue to supply an annual or periodic non-diminishing yield of tree fern trunks in perpetuity, and that yield must include the harvesting of windthrown ferns or dead ferns as they become available.
+- **(2)** Before giving an approval under subsection (1)﻿(d), the Secretary must be satisfied that the area concerned can continue to supply an annual or periodic non-diminishing yield of tree fern trunks in perpetuity, and that yield must include the harvesting of windthrown ferns or dead ferns as they become available.
 
 - **(3)** On the application of the owner of any area of land not subject to a sustainable forest management plan or a sustainable forest management permit, the Secretary may, in consultation with the Director-General of Conservation,—
 
@@ -48,7 +48,7 @@
 
 - Section 67D: inserted, on 1 July 1993, by section 3 of the Forests Amendment Act 1993 (1993 No 7).
 - Section 67D(1): replaced, on 20 May 2004, by section 6(1) of the Forests Amendment Act 2004 (2004 No 49).
-- Section 67D(1)(b)(i)(D): inserted, on 14 November 2006, by section 31(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 67D(1)(e): amended, on 1 October 2012, by section 317(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 67D(1)﻿(b)﻿(i)﻿(D): inserted, on 14 November 2006, by section 31(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 67D(1)﻿(e): amended, on 1 October 2012, by section 317(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 67D(2): replaced, on 20 May 2004, by section 6(1) of the Forests Amendment Act 2004 (2004 No 49).
 - Section 67D(3): amended, on 20 May 2004, by section 6(2) of the Forests Amendment Act 2004 (2004 No 49).

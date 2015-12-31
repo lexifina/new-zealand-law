@@ -44,15 +44,15 @@
 - Section 71B(1): amended, on 1 October 2012, by section 317(5) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 71B(1): amended (with effect on 1 April 1987), on 1 July 1987, by section 16(a) of the Forests Amendment Act 1987 (1987 No 118).
 - Section 71B(1): amended (with effect on 1 April 1987), on 1 July 1987, by section 16(b) of the Forests Amendment Act 1987 (1987 No 118).
-- Section 71B(1)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 71B(1)(b): repealed, on 1 October 2012, by section 317(6) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 71B(1)(c): repealed, on 1 October 2012, by section 317(6) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 71B(1)(d): repealed, on 1 October 2012, by section 317(6) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 71B(1)(e): amended, on 26 March 2015, by section 4 of the Forests Amendment Act 2015 (2015 No 12).
-- Section 71B(1)(e): amended, on 1 October 2012, by section 317(7) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 71B(1)(f): repealed, on 1 October 2012, by section 317(6) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 71B(1)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 71B(1)﻿(b): repealed, on 1 October 2012, by section 317(6) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 71B(1)﻿(c): repealed, on 1 October 2012, by section 317(6) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 71B(1)﻿(d): repealed, on 1 October 2012, by section 317(6) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 71B(1)﻿(e): amended, on 26 March 2015, by section 4 of the Forests Amendment Act 2015 (2015 No 12).
+- Section 71B(1)﻿(e): amended, on 1 October 2012, by section 317(7) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 71B(1)﻿(f): repealed, on 1 October 2012, by section 317(6) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 71B(2): amended, on 1 October 2012, by section 317(8) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 71B(2)(b)(i): repealed, on 8 July 2003, by section 28(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 71B(2)(c): repealed, on 8 July 2003, by section 28(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 71B(2)﻿(b)﻿(i): repealed, on 8 July 2003, by section 28(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 71B(2)﻿(c): repealed, on 8 July 2003, by section 28(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 71B(3): inserted, on 1 October 2012, by section 317(9) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 71B(4): inserted, on 1 October 2012, by section 317(9) of the Search and Surveillance Act 2012 (2012 No 24).

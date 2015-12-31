@@ -33,11 +33,11 @@
 ## History
 
 - Section 72(1): replaced (with effect on 1 April 1987), on 1 July 1987, by section 17 of the Forests Amendment Act 1987 (1987 No 118).
-- Section 72(1)(ba): inserted, on 1 July 1993, by section 5(1) of the Forests Amendment Act 1993 (1993 No 7).
-- Section 72(1)(bb): inserted, on 1 July 1993, by section 5(1) of the Forests Amendment Act 1993 (1993 No 7).
-- Section 72(1)(bc): inserted, on 1 July 1993, by section 5(1) of the Forests Amendment Act 1993 (1993 No 7).
-- Section 72(1)(c): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 72(1)(d): replaced, on 1 July 1993, by section 5(2) of the Forests Amendment Act 1993 (1993 No 7).
+- Section 72(1)﻿(ba): inserted, on 1 July 1993, by section 5(1) of the Forests Amendment Act 1993 (1993 No 7).
+- Section 72(1)﻿(bb): inserted, on 1 July 1993, by section 5(1) of the Forests Amendment Act 1993 (1993 No 7).
+- Section 72(1)﻿(bc): inserted, on 1 July 1993, by section 5(1) of the Forests Amendment Act 1993 (1993 No 7).
+- Section 72(1)﻿(c): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 72(1)﻿(d): replaced, on 1 July 1993, by section 5(2) of the Forests Amendment Act 1993 (1993 No 7).
 - Section 72(1A): repealed, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
 - Section 72(2): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).
 - Section 72(4): repealed (with effect on 1 April 1987), on 1 July 1987, by section 18(2) of the Forests Amendment Act 1987 (1987 No 118).

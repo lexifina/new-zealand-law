@@ -31,5 +31,5 @@
 ## History
 
 - Section 67H: inserted, on 1 July 1993, by section 3 of the Forests Amendment Act 1993 (1993 No 7).
-- Section 67H(1)(a): replaced, on 20 May 2004, by section 11(1) of the Forests Amendment Act 2004 (2004 No 49).
+- Section 67H(1)﻿(a): replaced, on 20 May 2004, by section 11(1) of the Forests Amendment Act 2004 (2004 No 49).
 - Section 67H(1A): inserted, on 20 May 2004, by section 11(2) of the Forests Amendment Act 2004 (2004 No 49).

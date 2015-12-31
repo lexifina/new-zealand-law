@@ -14,7 +14,7 @@ Every person commits an offence who—
 
 - **(f)** carries out work for the harvesting of timber (including, but not limited to, the felling of timber and the construction of roads, tracks, or landings) on an area of land subject to a registered sustainable forest management plan, or a registered sustainable forest management permit, other than in accordance with an annual logging plan approved under section 67H; or
 
-- **(fa)** transports, mills (other than under section 67D(1)(e)), chips, cuts for firewood, or pulps any timber harvested from an indigenous forest, knowing that the timber is about to be, is being, or has been felled, harvested, milled, or exported in contravention of this Part; or
+- **(fa)** transports, mills (other than under section 67D(1)﻿(e)), chips, cuts for firewood, or pulps any timber harvested from an indigenous forest, knowing that the timber is about to be, is being, or has been felled, harvested, milled, or exported in contravention of this Part; or
 
 - **(fb)** fells any indigenous timber on land subject to a registered sustainable forest management plan, or a registered sustainable forest management permit, other than in accordance with that plan or permit; or
 

@@ -44,8 +44,8 @@
 - Section 67K(1): amended, on 20 May 2004, by section 13(a) of the Forests Amendment Act 2004 (2004 No 49).
 - Section 67K(4): amended, on 20 May 2004, by section 13(b) of the Forests Amendment Act 2004 (2004 No 49).
 - Section 67K(4): amended, on 1 June 2002, by section 68(1) of the Cadastral Survey Act 2002 (2002 No 12).
-- Section 67K(5): amended, on 30 March 1995, by section 5(1)(a) of the Forests Amendment Act 1995 (1995 No 10).
-- Section 67K(5): amended, on 30 March 1995, by section 5(1)(b) of the Forests Amendment Act 1995 (1995 No 10).
+- Section 67K(5): amended, on 30 March 1995, by section 5(1)﻿(a) of the Forests Amendment Act 1995 (1995 No 10).
+- Section 67K(5): amended, on 30 March 1995, by section 5(1)﻿(b) of the Forests Amendment Act 1995 (1995 No 10).
 - Section 67K(5): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 67K(6): amended, on 20 May 2004, by section 13(c) of the Forests Amendment Act 2004 (2004 No 49).
 - Section 67K(11): inserted, on 30 March 1995, by section 5(2) of the Forests Amendment Act 1995 (1995 No 10).

@@ -13,5 +13,5 @@
 ## History
 
 - Section 67Q: inserted, on 1 July 1993, by section 3 of the Forests Amendment Act 1993 (1993 No 7).
-- Section 67Q(1)(ab): inserted, on 20 May 2004, by section 15(1) of the Forests Amendment Act 2004 (2004 No 49).
+- Section 67Q(1)﻿(ab): inserted, on 20 May 2004, by section 15(1) of the Forests Amendment Act 2004 (2004 No 49).
 - Section 67Q(2): amended, on 20 May 2004, by section 15(2) of the Forests Amendment Act 2004 (2004 No 49).

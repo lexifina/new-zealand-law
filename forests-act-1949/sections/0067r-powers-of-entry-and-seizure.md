@@ -17,5 +17,5 @@
 ## History
 
 - Section 67R: inserted, on 1 July 1993, by section 3 of the Forests Amendment Act 1993 (1993 No 7).
-- Section 67R(1)(e): amended, on 20 May 2004, by section 16 of the Forests Amendment Act 2004 (2004 No 49).
+- Section 67R(1)﻿(e): amended, on 20 May 2004, by section 16 of the Forests Amendment Act 2004 (2004 No 49).
 - Section 67R(2): inserted, on 1 October 2012, by section 317(3) of the Search and Surveillance Act 2012 (2012 No 24).

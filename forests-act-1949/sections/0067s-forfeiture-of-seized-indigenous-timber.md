@@ -2,7 +2,7 @@
 
 - **(1)**
 
-- **(2)** If satisfied that any indigenous timber seized under this Part may perish, rot, or spoil, the Secretary may arrange for its sale (at a price that is reasonable in the circumstances) in any manner, the Secretary thinks fit.
+- **(2)** If satisfied that any indigenous timber seized under this Part may perish, rot, or spoil, the Secretary may arrange for its sale (at a price that is reasonable in the circumstances) in any manner the Secretary thinks fit.
 
 - **(3)**
 

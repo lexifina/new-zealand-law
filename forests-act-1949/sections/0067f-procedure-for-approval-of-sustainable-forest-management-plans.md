@@ -4,7 +4,7 @@
 
 - **(1A)** An application may be made by lodging the draft plan at a Ministry office.
 
-- **(2)** As soon as practicable after lodgment of a draft plan and before making a decision in respect of the draft, the Secretary shall consult the Director-General of Conservation in every case, and shall also consult the chief executive of the Ministry of Maori Development if the area of indigenous forest land specified in the plan as the area of land to which the plan applies includes any Maori land.
+- **(2)** As soon as practicable after lodgement of a draft plan and before making a decision in respect of the draft, the Secretary shall consult the Director-General of Conservation in every case, and shall also consult the chief executive of the Ministry of Maori Development if the area of indigenous forest land specified in the plan as the area of land to which the plan applies includes any Maori land.
 
 - **(3)** The Secretary may require the owner to incorporate in the draft plan such amendments as the Secretary may specify in writing.
 

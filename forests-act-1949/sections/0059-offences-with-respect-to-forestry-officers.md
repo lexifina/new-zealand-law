@@ -8,8 +8,8 @@ Every person commits an offence against this Act who—
 
 ## History
 
-- Section 59 heading: amended, on 1 April 1987, by section 2(2)(d).
-- Section 59(a): amended (with effect on 1 April 1987), on 1 July 1987, by section 19(1)(b) of the Forests Amendment Act 1987 (1987 No 118).
-- Section 59(a): amended, on 1 April 1987, by section 2(2)(c).
-- Section 59(a): amended, on 1 April 1987, by section 2(2)(d).
-- Section 59(b): amended (with effect on 1 April 1987), on 1 July 1987, by section 19(1)(c) of the Forests Amendment Act 1987 (1987 No 118).
+- Section 59 heading: amended, on 1 April 1987, by section 2(2)﻿(d).
+- Section 59(a): amended (with effect on 1 April 1987), on 1 July 1987, by section 19(1)﻿(b) of the Forests Amendment Act 1987 (1987 No 118).
+- Section 59(a): amended, on 1 April 1987, by section 2(2)﻿(c).
+- Section 59(a): amended, on 1 April 1987, by section 2(2)﻿(d).
+- Section 59(b): amended (with effect on 1 April 1987), on 1 July 1987, by section 19(1)﻿(c) of the Forests Amendment Act 1987 (1987 No 118).

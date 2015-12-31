@@ -8,7 +8,7 @@
 
   - **(c)** section 16 of that Act applies to allow the Secretary to withdraw, or refuse to provide the person in default with, any service of the kind to which the debt relates.
 
-- **(2)** For the purposes of subsection (1)(c) and section 16 of the Ministries of Agriculture and Forestry (Restructuring) Act 1997, and without limiting the generality of section 16 of that Act, the references in those provisions to the refusal to provide any service are to be treated as also authorising the Secretary, in an appropriate case, to refuse to perform any function under this Act leading to the issue of units in relation to the person in default.
+- **(2)** For the purposes of subsection (1)﻿(c) and section 16 of the Ministries of Agriculture and Forestry (Restructuring) Act 1997, and without limiting the generality of section 16 of that Act, the references in those provisions to the refusal to provide any service are to be treated as also authorising the Secretary, in an appropriate case, to refuse to perform any function under this Act leading to the issue of units in relation to the person in default.
 
 - **(3)** If the refusal requires the Secretary to provide any further service, or perform any further function involved in the refusal, the Secretary may recover any reasonable amount for the additional service, function, or costs as a debt due from the person who owns or is responsible for the operation concerned.
 

@@ -13,7 +13,7 @@
 
 ## History
 
-- Section 3 heading: replaced, on 1 April 1987, by section 2(2)(a).
-- Section 3(1): amended, on 1 April 1987, by section 2(2)(a).
-- Section 3(2): amended, on 1 April 1987, by section 2(2)(a).
-- Section 3(3): amended, on 1 April 1987, by section 2(2)(a).
+- Section 3 heading: replaced, on 1 April 1987, by section 2(2)﻿(a).
+- Section 3(1): amended, on 1 April 1987, by section 2(2)﻿(a).
+- Section 3(2): amended, on 1 April 1987, by section 2(2)﻿(a).
+- Section 3(3): amended, on 1 April 1987, by section 2(2)﻿(a).
