@@ -4,11 +4,11 @@
 
 - **(2)** An increase in the opportunities for casino gambling includes but is not limited to—
 
-  - **(a)** an increase in the number of gaming machines unless the increase is accompanied by a reduction in the number of table games that the Gambling  Commission believes is proportionate:
+  - **(a)** an increase in the number of gaming machines unless the increase is accompanied by a reduction in the number of table games that the Gambling Commission believes is proportionate:
 
-  - **(b)** an increase in the number of table games unless the increase is accompanied by a reduction in the number of gaming machines that the Gambling  Commission believes is proportionate:
+  - **(b)** an increase in the number of table games unless the increase is accompanied by a reduction in the number of gaming machines that the Gambling Commission believes is proportionate:
 
-  - **(c)** an increase in total player space at table games unless the increase is accompanied by a reduction in other opportunities for casino gambling that the Gambling  Commission believes is proportionate.
+  - **(c)** an increase in total player space at table games unless the increase is accompanied by a reduction in other opportunities for casino gambling that the Gambling Commission believes is proportionate.
 
 - **(3)** Opportunities for casino gambling are not increased—
 

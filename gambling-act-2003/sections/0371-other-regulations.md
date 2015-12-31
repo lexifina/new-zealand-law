@@ -14,7 +14,7 @@
 
   - **(db)** specifying the time frame within which, and the accounts from which, funds must be applied to or distributed for authorised purposes:
 
-  - **(dc)** prescribing requirements relating to the presentation of financial reports by holders of class 4 operator’s licences, and specifying matters that must be included in those reports, including, without limitation, key indicators of operational efficiency:
+  - **(dc)** prescribing requirements relating to the presentation of financial reports by holders of class 4 operators’ licences, and specifying matters that must be included in those reports, including, without limitation, key indicators of operational efficiency:
 
   - **(dd)** prescribing the payments that corporate societies may make to venue operators and, for that purpose, providing for 1 or more of the following:
 

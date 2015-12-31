@@ -20,10 +20,11 @@
 
   - **(g)** any other matters necessary or desirable to calculate, administer, collect, and enforce the levy.
 
-- **(4)** Regulations made under subsection (1),—
+- **(4)**
 
-  - **(a)** if made on or before 30 June in any year, expire on 30 June in the following year except in so far as they are expressly confirmed by Act of Parliament passed during that year; and
+- **(5)**
 
-  - **(b)** if made on or after 1 July in any year, expire on 31 December in the following year except in so far as they are expressly confirmed by Act of Parliament passed before the end of that following year.
+## History
 
-- **(5)** The expiry of regulations under subsection (4) does not affect the validity of an act done pursuant to, or in accordance with, the regulations before the date on which the regulations expire.
+- Section 319(4): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 319(5): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).

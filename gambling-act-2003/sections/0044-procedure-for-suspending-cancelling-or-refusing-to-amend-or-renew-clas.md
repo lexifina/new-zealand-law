@@ -38,7 +38,7 @@
 
   - **(b)** the consequences of not dealing with the matters identified.
 
-- **(5)** If the Secretary decides to cancel or refuse to amend or renew a licence, the Secretary must notify the society of—
+- **(5)** If the Secretary decides to cancel or refuse to amend or renew a licence, the Secretary must notify the society of,—
 
   - **(a)** for a cancellation, the date on which the cancellation takes effect and the reason for the cancellation:
 

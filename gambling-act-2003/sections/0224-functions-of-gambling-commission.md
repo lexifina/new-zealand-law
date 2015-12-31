@@ -2,7 +2,7 @@
 
 - **(1)** The Gambling Commission’s functions are to—
 
-  - **(a)** consider and decide whether to grant applications for casino operator’s licences:
+  - **(a)** consider and decide whether to grant applications for casino operators’ licences:
 
   - **(b)** consider and decide whether to grant applications for the renewal of casino venue licences:
 

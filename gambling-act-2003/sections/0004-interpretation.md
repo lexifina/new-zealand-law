@@ -240,7 +240,7 @@
 
     - **(i)** by the person; or
 
-    - **(ii)** the person’s spouse, civil union partner, de facto partner, family, whanau, or wider community; or
+    - **(ii)** by the person’s spouse, civil union partner, de facto partner, family, whanau, or wider community; or
 
     - **(iii)** in the workplace; or
 
