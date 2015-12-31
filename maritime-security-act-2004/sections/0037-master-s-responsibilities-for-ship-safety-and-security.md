@@ -18,7 +18,7 @@
 
   - **(d)** in the case of a New Zealand ship that enters a port outside the territorial limits of New Zealand, must inform the government of the State in which the port is located.
 
-- **(4)** If the chief executive is informed under subsection (3)(c), the chief executive must meet with the master of the ship to agree—
+- **(4)** If the chief executive is informed under subsection (3)﻿(c), the chief executive must meet with the master of the ship to agree—
 
   - **(a)** the nature of the conflict; and
 

@@ -30,7 +30,7 @@
 
 - **(2)** The *Gazette* notice must specify—
 
-  - **(a)** which of the screenings under subsection (1)(a) and which of the searches under subsection (1)(b) are part of the chief executive's directive; and
+  - **(a)** which of the screenings under subsection (1)﻿(a) and which of the searches under subsection (1)﻿(b) are part of the chief executive's directive; and
 
   - **(b)** the permitted extent of those screenings and searches.
 

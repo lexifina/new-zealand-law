@@ -36,13 +36,13 @@
 
     - **(iii)** in the case of a person, or his or her vehicle or things, who is to be screened or searched, with the consent of that person or the person in control of the vehicle or things; and
 
-  - **(b)** subsection (1)(b)(i) and (iv) may only be exercised if—
+  - **(b)** subsection (1)﻿(b)﻿(i) and (iv) may only be exercised if—
 
     - **(i)** the person has consented; or
 
     - **(ii)** the authorised person has a search warrant; and
 
-  - **(c)** subsection (1)(b)(v) may only be exercised if—
+  - **(c)** subsection (1)﻿(b)﻿(v) may only be exercised if—
 
     - **(i)** the company or master has consented; or
 
@@ -50,11 +50,11 @@
 
 - **(4)** An issuing officer (within the meaning of section 3 of the Search and Surveillance Act 2012) who, on an application made in the manner provided in subpart 3 of Part 4 of that Act, is satisfied that there are reasonable grounds to believe that an offence against this Act has been, is being, or is likely to be committed, may issue to an authorised person (named in the warrant) a warrant to search—
 
-  - **(a)** a person specified in subsection (1)(b)(i); or
+  - **(a)** a person specified in subsection (1)﻿(b)﻿(i); or
 
-  - **(b)** a person (including that person's personal effects) or vehicle specified in subsection (1)(b)(iv); or
+  - **(b)** a person (including that person's personal effects) or vehicle specified in subsection (1)﻿(b)﻿(iv); or
 
-  - **(c)** a ship specified in subsection (1)(b)(v).
+  - **(c)** a ship specified in subsection (1)﻿(b)﻿(v).
 
 - **(5)** If a search is conducted under a search warrant by an authorised person who is not a constable, that authorised person must be accompanied by a constable.
 
@@ -84,7 +84,7 @@
 
 - **(9)** To avoid doubt, things, personal effects, and vehicles may be screened or searched without consent if they are unattended.
 
-- **(10)** Despite subsection (1)(a)(ii) and (b)(ii), goods subject to the control of Customs may not be screened or searched without the authorisation of the New Zealand Customs Service.
+- **(10)** Despite subsection (1)﻿(a)﻿(ii) and (b)﻿(ii), goods subject to the control of Customs may not be screened or searched without the authorisation of the New Zealand Customs Service.
 
 - **(11)** Subsection (10) does not apply if the chief executive has specified that security level 3 applies to the port facility or ship where the screening or searching is to be done.
 
@@ -93,7 +93,7 @@
 ## History
 
 - Section 51(4): amended, on 1 October 2012, by section 277(2) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 51(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 51(5): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 51(6A): inserted, on 1 October 2012, by section 277(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 51(6B): inserted, on 1 October 2012, by section 277(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 51(12): repealed, on 1 October 2012, by section 277(4) of the Search and Surveillance Act 2012 (2012 No 24).

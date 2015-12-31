@@ -20,17 +20,17 @@
 
       - **(C)** the chief executive has complied with section 36(4).
 
-- **(2)** Before taking a step specified in subsection (1)(b), the chief executive must inform the master of the ship of the chief executive's intention to take the step by giving notice to the master as the chief executive considers necessary by means of communications, whether or not of a permanent nature, as the chief executive considers appropriate in the circumstances.
+- **(2)** Before taking a step specified in subsection (1)﻿(b), the chief executive must inform the master of the ship of the chief executive's intention to take the step by giving notice to the master as the chief executive considers necessary by means of communications, whether or not of a permanent nature, as the chief executive considers appropriate in the circumstances.
 
-- **(3)** A step that is taken under subsection (1)(b)—
+- **(3)** A step that is taken under subsection (1)﻿(b)—
 
   - **(a)** must be proportionate and reasonable, and of the minimum severity and duration necessary to rectify or mitigate any non-compliance; and
 
   - **(b)** may additionally or alternatively include other lesser administrative or corrective measures.
 
-- **(4)** A ship may be denied entry under subsection (1)(b)(iv) despite the provisions of any other enactment.
+- **(4)** A ship may be denied entry under subsection (1)﻿(b)﻿(iv) despite the provisions of any other enactment.
 
-- **(5)** If a ship is denied entry under subsection (1)(b)(iv),—
+- **(5)** If a ship is denied entry under subsection (1)﻿(b)﻿(iv),—
 
   - **(a)** all possible efforts must be made to avoid a ship being unduly detained or delayed; and
 
@@ -44,6 +44,6 @@
 
 - **(6)** On receiving the notice under subsection (2), the master may withdraw the intention to enter the port.
 
-- **(7)** If a ship is denied entry to the port under subsection (1)(b)(iv) or section 30(4), a port facility operator must cease providing services to that ship if the chief executive directs the port facility operator to do so.
+- **(7)** If a ship is denied entry to the port under subsection (1)﻿(b)﻿(iv) or section 30(4), a port facility operator must cease providing services to that ship if the chief executive directs the port facility operator to do so.
 
-- **(8)** A step taken under subsection (1)(b) may be imposed until the non-compliance that gave rise to the step is corrected to the satisfaction of the chief executive, taking into account actions proposed (if any) by the ship or the chief executive.
+- **(8)** A step taken under subsection (1)﻿(b) may be imposed until the non-compliance that gave rise to the step is corrected to the satisfaction of the chief executive, taking into account actions proposed (if any) by the ship or the chief executive.

@@ -1,6 +1,6 @@
 # Section 36: Additional requirements
 
-- **(1)** If a control measure is imposed under section 31(1) or if a step is taken under section 34(1)(b), the chief executive must—
+- **(1)** If a control measure is imposed under section 31(1) or if a step is taken under section 34(1)﻿(b), the chief executive must—
 
   - **(a)** advise, in writing, the ship's administration of—
 
@@ -18,7 +18,7 @@
 
       - **(B)** if a recognised security organisation did not issue a certificate, the ship's administration.
 
-- **(2)** If a ship is expelled from a port under section 31(1)(e), or entry into a port is denied under section 34(1)(b)(iv), the chief executive must communicate the appropriate facts to the relevant authorities of—
+- **(2)** If a ship is expelled from a port under section 31(1)﻿(e), or entry into a port is denied under section 34(1)﻿(b)﻿(iv), the chief executive must communicate the appropriate facts to the relevant authorities of—
 
   - **(a)** the State of the next appropriate port of call, if known; and
 
@@ -30,7 +30,7 @@
 
   - **(b)** be secure and confidential.
 
-- **(4)** The chief executive may not take any action under section 31(1)(e) or section 34(1)(b)(ii) or (iv) without consulting—
+- **(4)** The chief executive may not take any action under section 31(1)﻿(e) or section 34(1)﻿(b)﻿(ii) or (iv) without consulting—
 
   - **(a)** the chief executives of—
 

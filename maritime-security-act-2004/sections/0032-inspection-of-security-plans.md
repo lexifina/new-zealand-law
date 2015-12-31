@@ -20,4 +20,4 @@
 
   - **(b)** the ship's administration, if the State is a party to the Convention.
 
-- **(4)** Despite subsection (3)(b), if the ship is registered in New Zealand or if the ship is registered in a State that is not a party to the Convention, the chief executive may authorise the inspection.
+- **(4)** Despite subsection (3)﻿(b), if the ship is registered in New Zealand or if the ship is registered in a State that is not a party to the Convention, the chief executive may authorise the inspection.

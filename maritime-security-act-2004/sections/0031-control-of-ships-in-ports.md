@@ -26,7 +26,7 @@
 
     - **(iii)** the chief executive has complied with section 36(4).
 
-- **(2)** A ship may be expelled under subsection (1)(e) despite the provisions of any other enactment.
+- **(2)** A ship may be expelled under subsection (1)﻿(e) despite the provisions of any other enactment.
 
 - **(3)** A control measure that is imposed under subsection (1)—
 
@@ -36,7 +36,7 @@
 
 - **(4)** A control measure imposed under subsection (1) may continue until the non-compliance that gave rise to the control measure is corrected to the satisfaction of the chief executive, taking into account actions proposed (if any) by the ship or the chief executive.
 
-- **(5)** If a ship is expelled from a port under subsection (1)(e),—
+- **(5)** If a ship is expelled from a port under subsection (1)﻿(e),—
 
   - **(a)** the chief executive may require the ship to proceed to a specified location within New Zealand's territorial sea or internal waters or continental waters; and
 

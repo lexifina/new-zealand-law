@@ -1,6 +1,6 @@
 # Section 69: Failure to comply with steps
 
-Every person who, without reasonable excuse, acts in contravention of, or fails to comply with, a step taken by the chief executive under section 34(1)(b) commits an offence and is liable,—
+Every person who, without reasonable excuse, acts in contravention of, or fails to comply with, a step taken by the chief executive under section 34(1)﻿(b) commits an offence and is liable,—
 
 - **(a)** in the case of an individual, to—
 

@@ -20,7 +20,7 @@
 
   - **(b)** in any other case, the Governor-General, on the recommendation of the Minister, may extend the application of this Act to a ship or port facility by Order in Council.
 
-- **(5)** For the purposes of subsection (4)(b), the Minister must consult with the affected ship (if any) and the affected port facility (if any).
+- **(5)** For the purposes of subsection (4)﻿(b), the Minister must consult with the affected ship (if any) and the affected port facility (if any).
 
 - **(6)** A *Gazette* notice or Order in Council under subsection (4)—
 
@@ -38,25 +38,21 @@
 
     - **(ii)** any combination of ships and port facilities.
 
-- **(7)** A *Gazette* notice issued under subsection (4)(a)—
+- **(7)** A *Gazette* notice issued under subsection (4)﻿(a)—
 
   - **(a)** is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; and
 
   - **(b)** expires 90 days after the day on which it is published in the *Gazette*.
 
-- **(8)** An Order in Council made under subsection (4)(b),—
+- **(8)**
 
-  - **(a)** if made on or before 30 June in any year, expires on the close of 31 December of that year, except so far as it is expressly confirmed by Act of Parliament passed during that year; and
-
-  - **(b)** if made on or after 1 July in any year, expires on the close of 31 December in the following year, except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
-
-- **(9)** A *Gazette* notice issued under subsection (4)(a) may be replaced by an Order in Council made under subsection (4)(b).
+- **(9)** A *Gazette* notice issued under subsection (4)﻿(a) may be replaced by an Order in Council made under subsection (4)﻿(b).
 
 - **(10)** For the purposes of subsections (1) to (6),—
 
-  **port facility** means a port facility that is not included in section 4(1)(b)
+  **port facility** means a port facility that is not included in section 4(1)﻿(b)
 
-  **ship** means a ship that is not included in section 4(1)(a).
+  **ship** means a ship that is not included in section 4(1)﻿(a).
 
 - **(11)** To avoid doubt, the Minister may not extend the application of this Act to—
 
@@ -74,4 +70,5 @@
 
 ## History
 
-- Section 78(7)(a): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 78(7)﻿(a): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 78(8): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).

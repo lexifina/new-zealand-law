@@ -10,7 +10,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** a Customs officer
 
-**certificate** means a valid International Ship Security Certificate issued under section 9(1)(l) or a valid Interim International Ship Security Certificate issued under section 9(1)(l)
+**certificate** means a valid International Ship Security Certificate issued under section 9(1)﻿(l) or a valid Interim International Ship Security Certificate issued under section 9(1)﻿(l)
 
 **chief executive** means the person who for the time being is the chief executive officer of the Designated Authority
 
@@ -54,7 +54,7 @@ where is the displacement corresponding to the design waterline (m3)
 
 **in writing** means printed, typewritten, or otherwise visibly represented, copied, or reproduced, including by fax or email or other electronic means
 
-**International Safety Management Code** means the International Management Code for the Safe Operation of Ships and for Pollution Prevention adopted on 4 November 1993 by the International Maritime Organization by Resolution A.741(18), as amended from time to time by the International Maritime Organization
+**International Safety Management Code** means the International Management Code for the Safe Operation of Ships and for Pollution Prevention adopted on 4 November 1993 by the International Maritime Organization by Resolution A﻿.﻿741(18), as amended from time to time by the International Maritime Organization
 
 **maritime security document** means a document issued or approved by a party to the Convention for the purposes of the Code
 
@@ -142,4 +142,4 @@ where is the displacement corresponding to the design waterline (m3)
 
 ## History
 
-- Section 5 *authorised person* paragraph (b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 5 *authorised person* paragraph (b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

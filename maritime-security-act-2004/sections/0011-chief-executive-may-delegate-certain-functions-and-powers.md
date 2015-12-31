@@ -16,7 +16,7 @@
 
     - **(iv)** any amendment to an approved port facility security plan; and
 
-  - **(c)** exercising the control measures specified in section 31(1) or taking a step under section 34(1)(b); and
+  - **(c)** exercising the control measures specified in section 31(1) or taking a step under section 34(1)﻿(b); and
 
   - **(d)** specifying the requirements for a declaration of security.
 

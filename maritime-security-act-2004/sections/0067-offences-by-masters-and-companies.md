@@ -8,7 +8,7 @@
 
   - **(c)** a certificate is not held on board the company's ship as required under section 29(1).
 
-- **(2)** If an offence is committed against subsection (1)(a) or (b),—
+- **(2)** If an offence is committed against subsection (1)﻿(a) or (b),—
 
   - **(a)** the master is liable to a fine not exceeding $5,000; and
 
@@ -18,7 +18,7 @@
 
     - **(ii)** in the case of a body corporate, to a fine not exceeding $30,000.
 
-- **(3)** If an offence is committed against subsection (1)(c),—
+- **(3)** If an offence is committed against subsection (1)﻿(c),—
 
   - **(a)** the master is liable to a fine not exceeding $5,000; and
 

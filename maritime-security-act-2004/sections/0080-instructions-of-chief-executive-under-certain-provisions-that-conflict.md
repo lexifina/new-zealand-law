@@ -17,4 +17,4 @@
 ## History
 
 - Section 80(1): amended, on 23 October 2013, by section 90 of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 80(3)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 80(3)﻿(c): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
