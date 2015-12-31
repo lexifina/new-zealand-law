@@ -10,7 +10,7 @@
 
   - **(d)** acts in contravention of or, without lawful justification or excuse, fails to comply in any respect with any provision of this Act or of any regulations made thereunder or any requirement imposed under this Act or the regulations; or
 
-  - **(e)** aids, abets, or incites any other person to commit any offence against this Act or against any regulations made thereunder; or
+  - **(e)** aids, abets, or incites any other person to commit any offence against this Act or against any regulations made thereunder.
 
   - **(f)**
 
@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 21(1)(b): amended, on 2 January 1990, pursuant to section 4(c) of the Ministry of Energy (Abolition) Act 1989 (1989 No 140).
-- Section 21(1)(b): amended, on 1 April 1978, by section 20(1) of the Ministry of Energy Act 1977 (1977 No 33).
-- Section 21(1)(f): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 21(1)﻿(b): amended, on 2 January 1990, pursuant to section 4(c) of the Ministry of Energy (Abolition) Act 1989 (1989 No 140).
+- Section 21(1)﻿(b): amended, on 1 April 1978, by section 20(1) of the Ministry of Energy Act 1977 (1977 No 33).
+- Section 21(1)﻿(f): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 21(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

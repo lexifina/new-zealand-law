@@ -55,5 +55,5 @@
 - Section 2(1) *coal mine*: substituted, on 12 December 1983, by section 2 of the Energy Resources Levy Amendment Act 1983 (1983 No 70).
 - Section 2(1) *Commissioner*: repealed, on 1 April 1978, by section 20(1) of the Ministry of Energy Act 1977 (1977 No 33).
 - Section 2(1) *New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
-- Section 2(1) *New Zealand*: amended, on 1 October 1977, pursuant to section 33(2)(b) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
+- Section 2(1) *New Zealand*: amended, on 1 October 1977, pursuant to section 33(2)﻿(b) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28).
 - Section 2(1) *Secretary*: substituted, on 2 January 1990, by section 5 of the Ministry of Energy (Abolition) Act 1989 (1989 No 140).

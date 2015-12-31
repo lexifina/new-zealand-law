@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 37(1)(a): amended, on 2 January 1990, by section 5 of the Ministry of Energy (Abolition) Act 1989 (1989 No 140).
-- Section 37(1)(a): amended, on 1 April 1978, by section 20(1) of the Ministry of Energy Act 1977 (1977 No 33).
-- Section 37(1)(b): amended, on 1 April 1978, by section 20(1) of the Ministry of Energy Act 1977 (1977 No 33).
+- Section 37(1)﻿(a): amended, on 2 January 1990, by section 5 of the Ministry of Energy (Abolition) Act 1989 (1989 No 140).
+- Section 37(1)﻿(a): amended, on 1 April 1978, by section 20(1) of the Ministry of Energy Act 1977 (1977 No 33).
+- Section 37(1)﻿(b): amended, on 1 April 1978, by section 20(1) of the Ministry of Energy Act 1977 (1977 No 33).

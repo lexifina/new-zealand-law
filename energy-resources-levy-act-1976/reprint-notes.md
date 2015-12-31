@@ -9,7 +9,8 @@ This is a reprint of the Energy Resources Levy Act 1976 that incorporates all th
 ### 2: Legal status
 
 Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
-Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under section 17(1) of that Act.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3: Editorial and format changes
 
@@ -18,7 +19,7 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
-Legislation Act 2012 (2012 No 119): section 77(3)
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
 
 Criminal Procedure Act 2011 (2011 No 81): section 413
 
@@ -50,4 +51,4 @@ Energy Resources Levy Amendment Act 1978 (1978 No 1)
 
 Ministry of Energy Act 1977 (1977 No 33): section 20(1)
 
-Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28): section 33(2)(b)
+Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (1977 No 28): section 33(2)﻿(b)
