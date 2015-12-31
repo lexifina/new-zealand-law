@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
+
 National Animal Identification and Tracing Amendment Act 2015
 
 Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): section 123
