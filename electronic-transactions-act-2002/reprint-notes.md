@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
+
 Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): section 82
 
 Electronic Transactions (Contract Formation) Amendment Act 2014

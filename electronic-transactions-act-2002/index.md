@@ -37,6 +37,7 @@
 #### Subpart 1: Preliminary
 
 - [Section 14: When Part applies](sections/0014-when-part-applies.md)
+- [Section 14A: Orders making additions to Schedule are confirmable instruments](sections/0014a-orders-making-additions-to-schedule-are-confirmable-instruments.md)
 - [Section 15: When legal requirement can be met by electronic means](sections/0015-when-legal-requirement-can-be-met-by-electronic-means.md)
 - [Section 16: Consent to use of electronic technology](sections/0016-consent-to-use-of-electronic-technology.md)
 - [Section 17: When integrity of information maintained](sections/0017-when-integrity-of-information-maintained.md)

@@ -22,10 +22,11 @@
 
 - **(3)** The Governor-General may, by Order in Council, amend the Schedule or repeal the Schedule and substitute a new schedule.
 
-- **(4)** Every Order in Council that makes an addition to the Schedule and that is—
+- **(4)**
 
-  - **(a)** made on or before 30 June in any year expires on the close of 31 December of that year, except so far as it is expressly confirmed by Act of Parliament passed during that year; or
+- **(5)**
 
-  - **(b)** made on or after 1 July in any year expires on the close of 31 December in the following year, except so far as it is expressly confirmed by Act of Parliament passed before the end of the following year.
+## History
 
-- **(5)** The expiry of an Order in Council does not affect the validity of any act done pursuant to, or in accordance with, that Order in Council before the date on which the Order in Council expired.
+- Section 14(4): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 14(5): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
