@@ -78,7 +78,7 @@
 
 - **(8)** There is deemed to be held in trust for a Marketing Authority by a person required to keep a trust account—
 
-  - **(a)** the amount referred to in subsection (7)(c)(ii) held in the account; or
+  - **(a)** the amount referred to in subsection (7)﻿(c)﻿(ii) held in the account; or
 
   - **(b)** where the amount held in the account is less than that amount, all the money in the account.
 
@@ -100,15 +100,15 @@
 
 ## History
 
-- Section 3(2)(a): replaced, on 29 September 1993, by section 4(1) of the Primary Products Marketing Amendment Act 1993 (1993 No 152).
-- Section 3(2)(aa): inserted, on 29 September 1993, by section 4(1) of the Primary Products Marketing Amendment Act 1993 (1993 No 152).
-- Section 3(2)(ab): inserted, on 29 September 1993, by section 4(1) of the Primary Products Marketing Amendment Act 1993 (1993 No 152).
-- Section 3(2)(ka): repealed, on 1 January 1981, by section 26(2)(b) of the Poultry Board Act 1980 (1980 No 50).
-- Section 3(2)(kb): repealed, on 1 January 1981, by section 26(2)(b) of the Poultry Board Act 1980 (1980 No 50).
-- Section 3(2)(kc): repealed, on 1 January 1981, by section 26(2)(b) of the Poultry Board Act 1980 (1980 No 50).
-- Section 3(2)(l): replaced, on 8 November 1974, by section 3 of the Primary Products Marketing Amendment Act 1974 (1974 No 111).
-- Section 3(2)(l): amended, on 1 January 1981, by section 26(2)(c) of the Poultry Board Act 1980 (1980 No 50).
-- Section 3(2)(na): inserted, on 22 October 1981, by section 2 of the Primary Products Marketing Amendment Act 1981 (1981 No 88).
+- Section 3(2)﻿(a): replaced, on 29 September 1993, by section 4(1) of the Primary Products Marketing Amendment Act 1993 (1993 No 152).
+- Section 3(2)﻿(aa): inserted, on 29 September 1993, by section 4(1) of the Primary Products Marketing Amendment Act 1993 (1993 No 152).
+- Section 3(2)﻿(ab): inserted, on 29 September 1993, by section 4(1) of the Primary Products Marketing Amendment Act 1993 (1993 No 152).
+- Section 3(2)﻿(ka): repealed, on 1 January 1981, by section 26(2)﻿(b) of the Poultry Board Act 1980 (1980 No 50).
+- Section 3(2)﻿(kb): repealed, on 1 January 1981, by section 26(2)﻿(b) of the Poultry Board Act 1980 (1980 No 50).
+- Section 3(2)﻿(kc): repealed, on 1 January 1981, by section 26(2)﻿(b) of the Poultry Board Act 1980 (1980 No 50).
+- Section 3(2)﻿(l): replaced, on 8 November 1974, by section 3 of the Primary Products Marketing Amendment Act 1974 (1974 No 111).
+- Section 3(2)﻿(l): amended, on 1 January 1981, by section 26(2)﻿(c) of the Poultry Board Act 1980 (1980 No 50).
+- Section 3(2)﻿(na): inserted, on 22 October 1981, by section 2 of the Primary Products Marketing Amendment Act 1981 (1981 No 88).
 - Section 3(4): repealed, on 29 September 1993, by section 2 of the Primary Products Marketing Amendment Act 1993 (1993 No 152).
 - Section 3(6): replaced, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
 - Section 3(7): inserted, on 17 December 1997, by section 2 of the Primary Products Marketing Amendment Act 1997 (1997 No 108).

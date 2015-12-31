@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 7(2)(a): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 7(2)(a): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 7(2)﻿(a): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 7(2)﻿(a): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
