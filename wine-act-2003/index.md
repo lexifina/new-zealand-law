@@ -221,7 +221,7 @@
 - [Section 93: Fees, levies, and charges to constitute debt due to Director-General](sections/0093-fees-levies-and-charges-to-constitute-debt-due-to-director-general.md)
 - [Section 94: Penalties for failure to pay fee, levy, or charge](sections/0094-penalties-for-failure-to-pay-fee-levy-or-charge.md)
 - [Section 95: Obligation to pay fee, levy, or charge not suspended by dispute](sections/0095-obligation-to-pay-fee-levy-or-charge-not-suspended-by-dispute.md)
-- [Section 96: Levy regulations to be confirmed](sections/0096-levy-regulations-to-be-confirmed.md)
+- [Section 96: Levy regulations are confirmable instruments](sections/0096-levy-regulations-are-confirmable-instruments.md)
 
 ### Part 4: Offences, penalties, and miscellaneous provisions
 
