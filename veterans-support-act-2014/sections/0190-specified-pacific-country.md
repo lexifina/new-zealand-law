@@ -16,4 +16,8 @@
 
 - **(4)** The Order in Council applies to payments of the veteran’s pension under section 191 payable on or after the date on which the order takes effect.
 
-- **(5)** Section 61H(3) to (6) of the Social Security Act 1964 applies to every Order in Council made under subsection (2)﻿(a) as if it had been made under that section.
+- **(5)** Section 61H(5) of the Social Security Act 1964 applies to every Order in Council made under subsection (2)﻿(a) as if it had been made under that section.
+
+## History
+
+- Section 190(5): amended, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).

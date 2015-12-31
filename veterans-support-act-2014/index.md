@@ -362,6 +362,7 @@
 - [Section 188: Date of commencement of payment overseas](sections/0188-date-of-commencement-of-payment-overseas.md)
 - [Section 189: Relationship with other benefit provisions](sections/0189-relationship-with-other-benefit-provisions.md)
 - [Section 190: Specified Pacific country](sections/0190-specified-pacific-country.md)
+- [Section 190A: Orders are confirmable instruments](sections/0190a-orders-are-confirmable-instruments.md)
 - [Section 191: Entitlement to be paid veteran's pension in specified Pacific country](sections/0191-entitlement-to-be-paid-veteran-s-pension-in-specified-pacific-country.md)
 - [Section 192: Rates of payment of veteran's pension payable to people resident in specified Pacific countries](sections/0192-rates-of-payment-of-veteran-s-pension-payable-to-people-resident-in-sp.md)
 - [Section 193: Commencement and termination of payments](sections/0193-commencement-and-termination-of-payments.md)
