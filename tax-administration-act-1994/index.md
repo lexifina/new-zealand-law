@@ -1066,6 +1066,7 @@
 - [Section 225AA: Regulations: co-operative dairy and marketing companies](sections/0225aa-regulations-co-operative-dairy-and-marketing-companies.md)
 - [Section 225A: Power to make interim payments of WFF tax credit](sections/0225a-power-to-make-interim-payments-of-wff-tax-credit.md)
 - [Section 225B: Order in Council amending Schedule 27](sections/0225b-order-in-council-amending-schedule-27.md)
+- [Section 225BA: Order under section 225B is confirmable instrument](sections/0225ba-order-under-section-225b-is-confirmable-instrument.md)
 - [Section 225C: Order in Council amending Schedule 38 of Income Tax Act 2007](sections/0225c-order-in-council-amending-schedule-38-of-income-tax-act-2007.md)
 - [Section 225D: Regulations: community housing trusts and companies](sections/0225d-regulations-community-housing-trusts-and-companies.md)
 - [Section 226: Power to extend time for doing anything under Act](sections/0226-power-to-extend-time-for-doing-anything-under-act.md)
