@@ -27,7 +27,7 @@
 ## History
 
 - Section 82(1): amended, on 1 October 2012, by section 307(1) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 82(2)(a): amended, on 1 October 2012, by section 307(2) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 82(2)(b): amended, on 1 October 2012, by section 307(3) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 82(2)﻿(a): amended, on 1 October 2012, by section 307(2) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 82(2)﻿(b): amended, on 1 October 2012, by section 307(3) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 82(3): replaced, on 1 October 2012, by section 307(4) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 82(4): inserted, on 1 October 2012, by section 307(4) of the Search and Surveillance Act 2012 (2012 No 24).

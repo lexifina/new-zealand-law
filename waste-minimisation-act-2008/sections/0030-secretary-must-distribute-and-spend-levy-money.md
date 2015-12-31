@@ -2,7 +2,7 @@
 
 The Secretary must distribute and spend all levy money received by—
 
-- **(a)** paying any refunds to operators in accordance with regulations made under section 41(1)(k); and
+- **(a)** paying any refunds to operators in accordance with regulations made under section 41(1)﻿(k); and
 
 - **(b)** paying shares to territorial authorities in accordance with sections 31 and 33; and
 

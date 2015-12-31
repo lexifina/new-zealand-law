@@ -42,7 +42,7 @@
 
   - **(m)** providing for any other matter contemplated by this Part.
 
-- **(2)** Before recommending the making of regulations under subsection (1)(a), (b), (c), (d), or (e), the Minister must—
+- **(2)** Before recommending the making of regulations under subsection (1)﻿(a), (b), (c), (d), or (e), the Minister must—
 
   - **(a)** obtain and consider the advice of the Waste Advisory Board; and
 
@@ -50,12 +50,13 @@
 
   - **(c)** consider the costs and benefits expected from implementing the regulations.
 
-- **(3)** The Minister must not recommend the making of regulations under subsection (1)(b), (c), or (k) unless he or she is satisfied that exceptional circumstances justify the exemption or refund.
+- **(3)** The Minister must not recommend the making of regulations under subsection (1)﻿(b), (c), or (k) unless he or she is satisfied that exceptional circumstances justify the exemption or refund.
 
-- **(4)** Regulations made under subsection (1)(e),—
+- **(4)**
 
-  - **(a)** if made on or before 30 June in any year, expire on the close of 30 June in the following year, unless Parliament passes an Act confirming the regulations before they expire:
+- **(5)**
 
-  - **(b)** if made on or after 1 July in any year, expire on the close of 31 December in the following year, unless Parliament passes an Act confirming the regulations before they expire.
+## History
 
-- **(5)** To avoid doubt, if regulations expire under subsection (4), the levy rate specified in the regulations remains valid in respect of the period before expiry.
+- Section 41(4): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 41(5): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).

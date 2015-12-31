@@ -20,7 +20,7 @@
 
 - **(2)** A bylaw must not be inconsistent with the territorial authority's waste management and minimisation plan.
 
-- **(3)** Bylaws made under subsection (1)(b) may provide for the licensing of persons who carry out the collection and transportation of waste, and the conditions specified in the bylaws as conditions of the licences may include conditions requiring each licensee—
+- **(3)** Bylaws made under subsection (1)﻿(b) may provide for the licensing of persons who carry out the collection and transportation of waste, and the conditions specified in the bylaws as conditions of the licences may include conditions requiring each licensee—
 
   - **(a)** to provide a performance bond or security, or both, for the performance of the work licensed:
 

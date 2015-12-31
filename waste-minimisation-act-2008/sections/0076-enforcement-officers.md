@@ -2,13 +2,13 @@
 
 - **(1)** The Secretary may appoint—
 
-  - **(a)** a person to be an enforcement officer for the purposes of ensuring compliance with regulations made under this Act (except any regulations made under section 23(1)(a)); or
+  - **(a)** a person to be an enforcement officer for the purposes of ensuring compliance with regulations made under this Act (except any regulations made under section 23(1)﻿(a)); or
 
-  - **(b)** an auditor to be an enforcement officer for the purposes of exercising the power of entry under section 79(1)(a) in relation to an audit.
+  - **(b)** an auditor to be an enforcement officer for the purposes of exercising the power of entry under section 79(1)﻿(a) in relation to an audit.
 
 - **(2)** A territorial authority may appoint a person to be an enforcement officer in its district—
 
-  - **(a)** for the purposes of ensuring compliance with any regulations made under section 23(1)(a):
+  - **(a)** for the purposes of ensuring compliance with any regulations made under section 23(1)﻿(a):
 
   - **(b)** for the purposes of ensuring compliance with any bylaw made by the territorial authority under section 56.
 

@@ -46,9 +46,9 @@
 
 - **(2)** The Minister must not recommend the making of regulations—
 
-  - **(a)** under subsection (1)(a), unless he or she is satisfied that there is adequate infrastructure and facilities in place to provide a reasonably practicable alternative to disposal or, if not, that a reasonable time is provided before the regulations come into force for adequate infrastructure and facilities to be put in place:
+  - **(a)** under subsection (1)﻿(a), unless he or she is satisfied that there is adequate infrastructure and facilities in place to provide a reasonably practicable alternative to disposal or, if not, that a reasonable time is provided before the regulations come into force for adequate infrastructure and facilities to be put in place:
 
-  - **(b)** under subsection (1)(b), unless a reasonably practicable alternative to the specified materials is available.
+  - **(b)** under subsection (1)﻿(b), unless a reasonably practicable alternative to the specified materials is available.
 
 - **(3)** Before recommending the making of regulations under subsection (1), the Minister must—
 

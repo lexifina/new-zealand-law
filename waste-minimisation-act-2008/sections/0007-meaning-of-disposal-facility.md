@@ -12,4 +12,4 @@
 
   - **(b)** any other facility or class of facility at which waste is disposed of that is prescribed as a disposal facility.
 
-- **(2)** In subsection (1)(a)(ii), **household waste** means waste from a household that is not entirely from construction, renovation, or demolition of the house.
+- **(2)** In subsection (1)﻿(a)﻿(ii), **household waste** means waste from a household that is not entirely from construction, renovation, or demolition of the house.

@@ -11,7 +11,7 @@
 | where— |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | levy collected |  | is the total levy money collected in respect of the financial year |  |  |
-| levy refunded |  | is the total levy money refunded in respect of the financial year in accordance with regulations made under section 41(1)(k) |  |  |
+| levy refunded |  | is the total levy money refunded in respect of the financial year in accordance with regulations made under section 41(1)﻿(k) |  |  |
 | district’s population |  | is— |  |  |
 |  |  |  | (a) | the population of the district of the territorial authority as shown by the census of population published most recently before the start of the financial year; or |
 |  |  |  | (b) | if the district was constituted, or its boundaries were altered, after that census was published, the population of the district assessed by the Government Statistician as at the date of the district’s constitution or boundary alteration |

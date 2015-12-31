@@ -12,7 +12,7 @@
 
   - **(e)** prescribing the charges payable to the Secretary for the monitoring of an accredited scheme.
 
-- **(2)** Before recommending the making of regulations under subsection (1)(a), the Minister must—
+- **(2)** Before recommending the making of regulations under subsection (1)﻿(a), the Minister must—
 
   - **(a)** obtain and consider the advice of the Waste Advisory Board; and
 
@@ -24,13 +24,13 @@
 
       - **(A)** the objectives of any relevant accredited scheme cannot be met; or
 
-      - **(B)** the matters referred to in section 12(3)(b) or (d) that are included in any guidelines published under section 12 cannot be met; and
+      - **(B)** the matters referred to in section 12(3)﻿(b) or (d) that are included in any guidelines published under section 12 cannot be met; and
 
     - **(iii)** the benefits expected from implementing the regulations exceed the costs expected from implementing the regulations; and
 
     - **(iv)** the regulations are consistent with New Zealand’s international obligations.
 
-- **(3)** For the purposes of subsection (1)(e), regulations may provide for charges payable to the Secretary using 1 or more of the following methods:
+- **(3)** For the purposes of subsection (1)﻿(e), regulations may provide for charges payable to the Secretary using 1 or more of the following methods:
 
   - **(a)** fixed charges:
 

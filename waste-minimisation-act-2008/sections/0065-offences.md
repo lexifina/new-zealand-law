@@ -2,17 +2,17 @@
 
 - **(1)** The following persons commit an offence and are liable on conviction to a fine not exceeding $100,000:
 
-  - **(a)** a producer who contravenes regulations made under section 22(1)(a):
+  - **(a)** a producer who contravenes regulations made under section 22(1)﻿(a):
 
-  - **(b)** any person (other than a producer) who knowingly contravenes regulations made under section 22(1)(a):
+  - **(b)** any person (other than a producer) who knowingly contravenes regulations made under section 22(1)﻿(a):
 
-  - **(c)** a person who contravenes regulations made under section 23(1)(c), (d), (e), (f), or (i):
+  - **(c)** a person who contravenes regulations made under section 23(1)﻿(c), (d), (e), (f), or (i):
 
-  - **(d)** a person who knowingly contravenes regulations made under section 23(1)(a), (b), (g), or (h):
+  - **(d)** a person who knowingly contravenes regulations made under section 23(1)﻿(a), (b), (g), or (h):
 
-  - **(e)** a person who contravenes regulations made under section 86(1)(a) or (b):
+  - **(e)** a person who contravenes regulations made under section 86(1)﻿(a) or (b):
 
-  - **(f)** a person who, in providing records or other information required by regulations made under section 23(1)(i) or 86(1)(a), (b), or (c), knowingly—
+  - **(f)** a person who, in providing records or other information required by regulations made under section 23(1)﻿(i) or 86(1)﻿(a), (b), or (c), knowingly—
 
     - **(i)** supplies false or misleading information; or
 
@@ -41,5 +41,5 @@
 - Section 65(1): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 65(2): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 65(3): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 65(3)(b)(i): amended, on 1 October 2012, by section 306(1) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 65(3)(b)(ii): amended, on 1 October 2012, by section 306(1) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 65(3)﻿(b)﻿(i): amended, on 1 October 2012, by section 306(1) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 65(3)﻿(b)﻿(ii): amended, on 1 October 2012, by section 306(1) of the Search and Surveillance Act 2012 (2012 No 24).

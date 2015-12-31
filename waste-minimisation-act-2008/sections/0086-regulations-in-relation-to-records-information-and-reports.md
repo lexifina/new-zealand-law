@@ -44,4 +44,4 @@
 
   - **(c)** consider the costs and benefits expected from implementing the regulations.
 
-- **(3)** Before recommending the making of regulations under subsection (1)(b), the Minister must also consult the Government Statistician.
+- **(3)** Before recommending the making of regulations under subsection (1)﻿(b), the Minister must also consult the Government Statistician.

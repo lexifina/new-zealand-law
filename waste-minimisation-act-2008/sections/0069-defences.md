@@ -24,7 +24,7 @@
 
     - **(iii)** the effects of the defendant’s act or omission were adequately remedied or mitigated by the defendant after the offence occurred.
 
-- **(2)** It is a defence to an offence against section 65(1)(a), (c), or (e) if the court is satisfied that—
+- **(2)** It is a defence to an offence against section 65(1)﻿(a), (c), or (e) if the court is satisfied that—
 
   - **(a)** the defendant took all reasonable steps to prevent or stop the commission of the offence; and
 

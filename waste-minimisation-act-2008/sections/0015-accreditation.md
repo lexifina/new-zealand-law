@@ -12,7 +12,7 @@
 
   - **(e)** if the scheme relates to a priority product, is consistent with any guidelines published under section 12.
 
-- **(2)** Despite subsection (1)(e), the Minister may accredit a product stewardship scheme that is not consistent with any guidelines published under section 12 if, before accrediting the scheme, he or she has obtained and considered the advice of the Waste Advisory Board.
+- **(2)** Despite subsection (1)﻿(e), the Minister may accredit a product stewardship scheme that is not consistent with any guidelines published under section 12 if, before accrediting the scheme, he or she has obtained and considered the advice of the Waste Advisory Board.
 
 - **(3)** Before deciding whether to accredit a product stewardship scheme, the Minister may seek further information from—
 

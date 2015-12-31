@@ -30,7 +30,7 @@
 
   - **(d)** the possibility that the territorial authority may be directed under the Health Act 1956 to provide the services referred to in that Act.
 
-- **(4)** However, an assessment must indicate whether and, if so, to what extent, the matters referred to in subsection (3)(b) and (c) have impacted materially on the completeness of the assessment.
+- **(4)** However, an assessment must indicate whether and, if so, to what extent, the matters referred to in subsection (3)﻿(b) and (c) have impacted materially on the completeness of the assessment.
 
 - **(5)** In making an assessment, the territorial authority must—
 

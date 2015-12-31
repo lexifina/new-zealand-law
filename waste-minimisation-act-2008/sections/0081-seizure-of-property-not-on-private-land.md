@@ -20,7 +20,7 @@
 
   - **(b)** to any person who the enforcement officer can ascertain is the owner of, or has an interest in, the property, if paragraph (a) does not apply.
 
-- **(3)** A notice given in accordance with subsection (2)(b) must be delivered, or sent by registered mail, not later than 7 working days after the property concerned was seized.
+- **(3)** A notice given in accordance with subsection (2)﻿(b) must be delivered, or sent by registered mail, not later than 7 working days after the property concerned was seized.
 
 - **(4)** A notice must—
 

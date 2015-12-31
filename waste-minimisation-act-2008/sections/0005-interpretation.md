@@ -4,7 +4,7 @@
 
   **accredited scheme** means a product stewardship scheme accredited by the Minister under section 15
 
-  **appointed levy collector** means a person appointed in accordance with section 40(1)(a) to collect the levy
+  **appointed levy collector** means a person appointed in accordance with section 40(1)﻿(a) to collect the levy
 
   **auditor** means a person appointed under section 87(1)
 
@@ -42,7 +42,7 @@
 
   **nuisance** has the same meaning as in section 29 of the Health Act 1956
 
-  **objectives**, in relation to a product stewardship scheme, means the objectives for the product to which the scheme relates as set under section 14(c)(i)
+  **objectives**, in relation to a product stewardship scheme, means the objectives for the product to which the scheme relates as set under section 14(c)﻿(i)
 
   **operator** means the person in control of a disposal facility or other facility
 
@@ -128,4 +128,4 @@
 
 ## History
 
-- Section 5(1) *judicial officer*: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 5(1) *judicial officer*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

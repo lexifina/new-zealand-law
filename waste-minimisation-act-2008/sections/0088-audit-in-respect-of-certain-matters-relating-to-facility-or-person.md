@@ -14,17 +14,17 @@
 
   - **(d)** a territorial authority that receives levy money, in respect of the spending of the levy money:
 
-  - **(e)** any person who is paid levy money under section 30(c)(ii), in respect of the spending of the levy money:
+  - **(e)** any person who is paid levy money under section 30(c)﻿(ii), in respect of the spending of the levy money:
 
   - **(f)** the scheme manager of an accredited scheme, or any person who has agreed to participate in the scheme, in respect of their compliance with the scheme’s requirements to keep records or make reports:
 
-  - **(g)** any person, in respect of the person’s compliance with regulations made under section 22(1)(a) or 23.
+  - **(g)** any person, in respect of the person’s compliance with regulations made under section 22(1)﻿(a) or 23.
 
 - **(2)** For the purposes of subsection (1), an auditor may exercise—
 
-  - **(a)** the power of entry under section 79(1)(a) only if appointed an enforcement officer under section 76(1)(b); or
+  - **(a)** the power of entry under section 79(1)﻿(a) only if appointed an enforcement officer under section 76(1)﻿(b); or
 
-  - **(b)** the powers of an enforcement officer under section 79(1)(b) or (c), despite not being an enforcement officer, but must produce evidence of his or her identity and appointment as an auditor whenever reasonably required to do so.
+  - **(b)** the powers of an enforcement officer under section 79(1)﻿(b) or (c), despite not being an enforcement officer, but must produce evidence of his or her identity and appointment as an auditor whenever reasonably required to do so.
 
 - **(3)** An auditor must not disclose to any person information obtained in the exercise of the auditor’s powers, except—
 
