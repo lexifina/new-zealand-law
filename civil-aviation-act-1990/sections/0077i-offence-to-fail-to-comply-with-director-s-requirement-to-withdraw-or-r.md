@@ -2,9 +2,9 @@
 
 - **(1)** Every person commits an offence who fails, without reasonable excuse, to comply with the Director's requirement to—
 
-  - **(a)** withdraw an authorisation under section 77F(7)(e); or
+  - **(a)** withdraw an authorisation under section 77F(7)﻿(e); or
 
-  - **(b)** revoke an authorisation under section 77G(4)(b).
+  - **(b)** revoke an authorisation under section 77G(4)﻿(b).
 
 - **(2)** Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $10,000.
 

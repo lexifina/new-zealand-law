@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 32(1)(c): substituted, on 1 June 2004, by section 18(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 32(2)(c): substituted, on 1 June 2004, by section 18(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 32(1)﻿(c): substituted, on 1 June 2004, by section 18(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 32(2)﻿(c): substituted, on 1 June 2004, by section 18(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).

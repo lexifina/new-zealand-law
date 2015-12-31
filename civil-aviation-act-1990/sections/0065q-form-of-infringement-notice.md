@@ -22,9 +22,9 @@
 
 - **(2)** The infringement fee is,—
 
-  - **(a)** in the case of an offence against section 65I(1)(a), $1,000:
+  - **(a)** in the case of an offence against section 65I(1)﻿(a), $1,000:
 
-  - **(b)** in the case of an offence against section 65I(1)(b), $600:
+  - **(b)** in the case of an offence against section 65I(1)﻿(b), $600:
 
   - **(c)** in the case of an offence against section 65L, $500:
 

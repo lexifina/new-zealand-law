@@ -76,12 +76,12 @@ Without limiting the power conferred by section 28, the Minister may make ordina
 
 ## History
 
-- Section 30(a)(via): inserted, on 1 April 2002, by section 7(1) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 30(b)(vi): amended, on 10 August 1992, by section 19 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 30(b)(viii): amended, on 10 August 1992, by section 40(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 30(b)(ix): added, on 1 April 2002, by section 7(2) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 30(b)(x): added, on 1 April 2002, by section 7(2) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 30(b)(xi): added, on 1 April 2002, by section 7(2) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 30(b)(xii): added, on 1 April 2002, by section 7(2) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 30(a)﻿(via): inserted, on 1 April 2002, by section 7(1) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 30(b)﻿(vi): amended, on 10 August 1992, by section 19 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 30(b)﻿(viii): amended, on 10 August 1992, by section 40(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 30(b)﻿(ix): added, on 1 April 2002, by section 7(2) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 30(b)﻿(x): added, on 1 April 2002, by section 7(2) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 30(b)﻿(xi): added, on 1 April 2002, by section 7(2) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 30(b)﻿(xii): added, on 1 April 2002, by section 7(2) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 30(ca): inserted, on 30 March 2007, by section 17 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 30(e): added, on 13 August 1996, by section 13 of the Civil Aviation Amendment Act 1996 (1996 No 91).

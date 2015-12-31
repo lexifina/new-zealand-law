@@ -40,7 +40,7 @@
 
 - **((2))** The passenger ticket shall constitute *prima facie* evidence of the conclusion and conditions of the contract of carriage.
   The absence, irregularity or loss of the passenger ticket does not affect the existence or the validity of the contract of carriage which shall, none the less, be subject to the rules of this Convention.
-  Nevertheless, if, with the consent of the carrier, the passenger embarks without a passenger ticket having been delivered, or if the ticket does not include the notice required by paragraph (1)(c) of this Article, the carrier shall not be entitled to avail himself of the provisions of Article 22.
+  Nevertheless, if, with the consent of the carrier, the passenger embarks without a passenger ticket having been delivered, or if the ticket does not include the notice required by paragraph (1)﻿(c) of this Article, the carrier shall not be entitled to avail himself of the provisions of Article 22.
 
 ### Section 2: Baggage check
 
@@ -56,7 +56,7 @@
 
 - **((2))** The baggage check shall constitute *prima facie* evidence of the registration of the baggage and of the conditions of the contract of carriage.
   The absence, irregularity or loss of the baggage check does not affect the existence or the validity of the contract of carriage which shall, none the less, be subject to the rules of this Convention.
-  Nevertheless, if the carrier takes charge of the baggage without a baggage check having been delivered or if the baggage check (unless combined with or incorporated in the passenger ticket which complies with the provisions of Article 3, paragraph (1)(c)) does not include the notice required by paragraph (1)(c) of this Article, he shall not be entitled to avail himself of the provisions of Article 22, paragraph (2).
+  Nevertheless, if the carrier takes charge of the baggage without a baggage check having been delivered or if the baggage check (unless combined with or incorporated in the passenger ticket which complies with the provisions of Article 3, paragraph (1)﻿(c)) does not include the notice required by paragraph (1)﻿(c) of this Article, he shall not be entitled to avail himself of the provisions of Article 22, paragraph (2).
 
 ### Section III: Documentation relating to cargo
 

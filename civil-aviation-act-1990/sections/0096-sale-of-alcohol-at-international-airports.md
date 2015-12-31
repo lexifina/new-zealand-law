@@ -10,13 +10,13 @@
 
 - **(3)** The Governor-General may, from time to time, by Order in Council, make regulations for either or both of the following purposes:
 
-  - **(a)** prescribing the circumstances and conditions relating to the control of the sale of alcohol at international airports to passengers on aircraft departing from or arriving in New Zealand who are of or over the age referred to in subsection (1)(a) or (b) (as the case requires):
+  - **(a)** prescribing the circumstances and conditions relating to the control of the sale of alcohol at international airports to passengers on aircraft departing from or arriving in New Zealand who are of or over the age referred to in subsection (1)﻿(a) or (b) (as the case requires):
 
   - **(b)** prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under this section, and prescribing fines, not exceeding $1,000, that may, on conviction, be imposed in respect of any such offence.
 
 - **(4)** A person commits an offence who—
 
-  - **(a)** sells alcohol at any international airport to any passenger on an aircraft departing from or arriving in New Zealand who is under the age referred to in subsection (1)(a) or (b) (as the case requires); or
+  - **(a)** sells alcohol at any international airport to any passenger on an aircraft departing from or arriving in New Zealand who is under the age referred to in subsection (1)﻿(a) or (b) (as the case requires); or
 
   - **(b)** fails to comply with subsection (2).
 

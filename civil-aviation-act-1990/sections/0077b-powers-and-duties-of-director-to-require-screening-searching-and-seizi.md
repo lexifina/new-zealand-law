@@ -66,7 +66,7 @@
 
   - **(a)** the direction expires 28 days after that date unless the notice is published in the *Gazette* within 28 days of that date; and
 
-  - **(b)** if the notice is published in the *Gazette* within 28 days of that date, the direction expires 90 days after that date unless, before the expiry of the 90-day period, the Director, after complying with subsection (3)(b), extends the period for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days).
+  - **(b)** if the notice is published in the *Gazette* within 28 days of that date, the direction expires 90 days after that date unless, before the expiry of the 90-day period, the Director, after complying with subsection (3)﻿(b), extends the period for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days).
 
 - **(5)** A direction that takes effect on a date on or after the notice is published in the *Gazette* is a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 

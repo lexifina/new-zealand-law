@@ -28,7 +28,7 @@
 
 - **(1C)** To avoid doubt, an aviation security officer may search a person under this section whether or not an aviation security officer has previously searched the person under another section of this Act or under the Aviation Crimes Act 1972.
 
-- **(1D)** An aviation security officer who undertakes a search under this section must, within 3 working days of the search, give the Director a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable grounds to believe required by subsection (1A)(b).
+- **(1D)** An aviation security officer who undertakes a search under this section must, within 3 working days of the search, give the Director a written report of the search, the circumstances in which it was conducted, and the matters that gave rise to the reasonable grounds to believe required by subsection (1A)﻿(b).
 
 - **(2)** Any person called upon to do so by an aviation security officer is justified in assisting him or her in good faith to arrest any person.
 
@@ -39,11 +39,11 @@
 ## History
 
 - Section 85 heading: amended, on 26 September 2007, by section 16(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 85(1)(a): amended, on 26 September 2007, by section 16(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(1)﻿(a): amended, on 26 September 2007, by section 16(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 85(1A): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 85(1B): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 85(1C): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 85(1D): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 85(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 85(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 85(3): amended, on 26 September 2007, by section 16(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 85(4): added, on 26 September 2007, by section 16(5) of the Civil Aviation Amendment Act 2007 (2007 No 89).

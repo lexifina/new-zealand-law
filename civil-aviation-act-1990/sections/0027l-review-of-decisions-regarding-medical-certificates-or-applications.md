@@ -2,19 +2,19 @@
 
 - **(1)** A licence holder or an applicant may, within 20 working days of a decision being made, ask the convener in writing to review the following decisions made by the Director about that person's medical certificate or application:
 
-  - **(a)** any decision made under section 27B, other than a decision made under section 27B(5)(b):
+  - **(a)** any decision made under section 27B, other than a decision made under section 27B(5)﻿(b):
 
   - **(b)** any decision made under section 27I, other than a decision made under—
 
     - **(i)** section 27I(1); or
 
-    - **(ii)** section 27I(2)(a); or
+    - **(ii)** section 27I(2)﻿(a); or
 
-    - **(iii)** section 27I(2)(c); or
+    - **(iii)** section 27I(2)﻿(c); or
 
-    - **(iv)** section 27I(3)(a)(i); or
+    - **(iv)** section 27I(3)﻿(a)﻿(i); or
 
-    - **(v)** section 27I(3)(a)(iii).
+    - **(v)** section 27I(3)﻿(a)﻿(iii).
 
 - **(2)** If such a request is made, the convener must, as soon as practicable, review the decision.
 

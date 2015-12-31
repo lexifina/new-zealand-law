@@ -30,13 +30,13 @@
 
 - **(5)** An aviation security officer, or any person assisting an aviation security officer, may use reasonable force, or any assistance that is reasonably necessary in the circumstances, to—
 
-  - **(a)** prevent a person from entering a security enhanced area under subsection (2)(a):
+  - **(a)** prevent a person from entering a security enhanced area under subsection (2)﻿(a):
 
-  - **(b)** remove a person from a security enhanced area under subsection (2)(b):
+  - **(b)** remove a person from a security enhanced area under subsection (2)﻿(b):
 
   - **(c)** detain a person under subsection (3).
 
 ## History
 
 - Section 80E: inserted, on 18 January 2008, by section 14(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 80E(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 80E(4): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

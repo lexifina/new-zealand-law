@@ -13,5 +13,5 @@
 - Section 99B: inserted, on 10 August 1992, by section 36 of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 99B heading: amended, on 1 June 2002, by section 40 of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 99B(1): amended, on 1 June 2002, by section 40 of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 99B(1)(b): amended, on 1 June 2002, by section 40 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 99B(1)﻿(b): amended, on 1 June 2002, by section 40 of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 99B(2): amended, on 1 June 2002, by section 40 of the Civil Aviation Amendment Act 2002 (2002 No 15).

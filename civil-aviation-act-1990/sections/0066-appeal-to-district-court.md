@@ -26,13 +26,13 @@
 
   - **(d)** to decline to register an aircraft under section 6.
 
-  - **(e)** concerning the issue of a medical certificate under section 27B (other than a decision under subsection (5)(b) of that section):
+  - **(e)** concerning the issue of a medical certificate under section 27B (other than a decision under subsection (5)﻿(b) of that section):
 
-  - **(f)** to impose or amend conditions, restrictions, or endorsements on a medical certificate under section 27I(7)(a):
+  - **(f)** to impose or amend conditions, restrictions, or endorsements on a medical certificate under section 27I(7)﻿(a):
 
-  - **(g)** to disqualify a licence holder under section 27I(7)(c):
+  - **(g)** to disqualify a licence holder under section 27I(7)﻿(c):
 
-  - **(h)** to revoke a medical certificate under section 27I(7)(d) and (11):
+  - **(h)** to revoke a medical certificate under section 27I(7)﻿(d) and (11):
 
   - **(i)** concerning the implementation of the results of a report by the convener under section 27L or section 27M:
 
@@ -41,9 +41,9 @@
 ## History
 
 - Section 66: substituted, on 1 June 2002, by section 14 of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 66(5)(e): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 66(5)(f): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 66(5)(g): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 66(5)(h): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 66(5)(i): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 66(5)(j): added, on 30 March 2007, by section 29(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)﻿(e): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)﻿(f): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)﻿(g): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)﻿(h): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)﻿(i): added, on 24 February 2006, by section 29(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 66(5)﻿(j): added, on 30 March 2007, by section 29(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).

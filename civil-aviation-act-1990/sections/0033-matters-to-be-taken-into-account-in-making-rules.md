@@ -41,7 +41,7 @@
 ## History
 
 - Section 33(2): amended, on 1 August 2010, by section 6 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 33(2)(e): substituted, on 1 December 2004, by section 6 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 33(2)(f): substituted, on 1 December 2004, by section 6 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 33(2)(fa): inserted, on 1 December 2004, by section 6 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 33(2)(g): substituted, on 30 March 2007, by section 19 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 33(2)﻿(e): substituted, on 1 December 2004, by section 6 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 33(2)﻿(f): substituted, on 1 December 2004, by section 6 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 33(2)﻿(fa): inserted, on 1 December 2004, by section 6 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 33(2)﻿(g): substituted, on 30 March 2007, by section 19 of the Civil Aviation Amendment Act 2004 (2004 No 8).

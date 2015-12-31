@@ -6,7 +6,7 @@
 
 - **(1B)** The Crown Entities Act 2004 applies to the Authority except to the extent that this Act expressly provides otherwise.
 
-- **(2)** The Authority shall consist of 5 members appointed in accordance with section 28(1)(a) of the Crown Entities Act 2004.
+- **(2)** The Authority shall consist of 5 members appointed in accordance with section 28(1)﻿(a) of the Crown Entities Act 2004.
 
 - **(2A)** Members of the Authority are the board for the purposes of the Crown Entities Act 2004.
 

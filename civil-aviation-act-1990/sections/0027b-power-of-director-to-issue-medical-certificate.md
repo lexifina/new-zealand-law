@@ -24,7 +24,7 @@
 
 - **(7)** The Director must maintain a register of current medical certificates issued under this section.
 
-- **(8)** Any decision made under this section by the Director in relation to a medical certificate other than a decision under sub- section (5)(b) is subject to section 27L (review of decisions regarding medical certificates or applications).
+- **(8)** Any decision made under this section by the Director in relation to a medical certificate other than a decision under sub- section (5)﻿(b) is subject to section 27L (review of decisions regarding medical certificates or applications).
 
 ## History
 

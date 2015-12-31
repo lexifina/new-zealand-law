@@ -26,12 +26,12 @@
 
 ## History
 
-- Section 71(1)(a): amended, on 10 August 1992, by section 30(a) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 71(1)(b): amended, on 13 August 1996, by section 23(1) of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 71(1)(b): amended, on 10 August 1992, by section 30(b) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 71(1)(c): amended, on 10 August 1992, by section 30(c) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 71(1)(ca): inserted, on 1 April 2002, by section 10(1) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 71(1)(cb): inserted, on 1 August 2010, by section 11 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 71(1)(d): amended, on 10 August 1992, by section 30(d) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 71(1)(e): added, on 13 August 1996, by section 23(2) of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 71(1)﻿(a): amended, on 10 August 1992, by section 30(a) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 71(1)﻿(b): amended, on 13 August 1996, by section 23(1) of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 71(1)﻿(b): amended, on 10 August 1992, by section 30(b) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 71(1)﻿(c): amended, on 10 August 1992, by section 30(c) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 71(1)﻿(ca): inserted, on 1 April 2002, by section 10(1) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 71(1)﻿(cb): inserted, on 1 August 2010, by section 11 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 71(1)﻿(d): amended, on 10 August 1992, by section 30(d) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 71(1)﻿(e): added, on 13 August 1996, by section 23(2) of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 71(2): added, on 20 August 1993, by section 6 of the Civil Aviation Amendment Act 1993 (1993 No 90).

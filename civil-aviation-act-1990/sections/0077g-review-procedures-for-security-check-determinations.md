@@ -1,6 +1,6 @@
 # Section 77G: Review procedures for security check determinations
 
-- **(1)** If the Director makes an adverse security check determination with respect to a New Zealand person based on a recommendation made by the New Zealand Security Intelligence Service under section 4(1)(bb) of the New Zealand Security Intelligence Service Act 1969, the Director must advise the New Zealand person that the person may lodge a complaint regarding the recommendation with the Inspector-General of Intelligence and Security in accordance with sections 11 and 16 of the Inspector-General of Intelligence and Security Act 1996.
+- **(1)** If the Director makes an adverse security check determination with respect to a New Zealand person based on a recommendation made by the New Zealand Security Intelligence Service under section 4(1)﻿(bb) of the New Zealand Security Intelligence Service Act 1969, the Director must advise the New Zealand person that the person may lodge a complaint regarding the recommendation with the Inspector-General of Intelligence and Security in accordance with sections 11 and 16 of the Inspector-General of Intelligence and Security Act 1996.
 
 - **(2)** If the Director proposes to make an adverse security check determination with respect to a person based on information other than a recommendation made by the New Zealand Security Intelligence Service, the Director must—
 

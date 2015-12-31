@@ -30,13 +30,13 @@
 
 - **(2A)** The Authority must, if directed to do so by the Minister under section 14C, do any or all of the following:
 
-  - **(a)** operate and maintain the search and rescue co-ordination centre established under section 14B(1)(a):
+  - **(a)** operate and maintain the search and rescue co-ordination centre established under section 14B(1)﻿(a):
 
-  - **(b)** co-ordinate, or participate in the co-ordination of, any search and rescue operation specified in section 14B(1)(a):
+  - **(b)** co-ordinate, or participate in the co-ordination of, any search and rescue operation specified in section 14B(1)﻿(a):
 
-  - **(c)** perform, or participate in the performance of, any search and rescue operation specified in section 14B(1)(a):
+  - **(c)** perform, or participate in the performance of, any search and rescue operation specified in section 14B(1)﻿(a):
 
-  - **(d)** exercise any or all of the powers of the Minister under section 14B(1)(b) and (c) and section 14B(2).
+  - **(d)** exercise any or all of the powers of the Minister under section 14B(1)﻿(b) and (c) and section 14B(2).
 
 - **(3)** The Authority must carry out any other civil aviation functions and duties that—
 
@@ -55,16 +55,16 @@
 - Section 72B: inserted, on 10 August 1992, by section 31 of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 72B(1): repealed, on 1 December 2004, by section 8(1) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 72B(2): amended, on 1 December 2004, by section 8(2) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 72B(2)(a): substituted, on 1 December 2004, by section 8(3) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 72B(2)(b): substituted, on 1 December 2004, by section 8(3) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 72B(2)(c): repealed, on 1 December 2004, by section 8(3) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 72B(2)(ca): inserted, on 20 August 1993, by section 8(1) of the Civil Aviation Amendment Act 1993 (1993 No 90).
-- Section 72B(2)(i): substituted, on 1 December 2004, by section 8(4) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 72B(2)(ia): inserted, on 1 December 2004, by section 8(4) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 72B(2)(j): added, on 24 February 2006, by section 31 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 72B(2)﻿(a): substituted, on 1 December 2004, by section 8(3) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72B(2)﻿(b): substituted, on 1 December 2004, by section 8(3) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72B(2)﻿(c): repealed, on 1 December 2004, by section 8(3) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72B(2)﻿(ca): inserted, on 20 August 1993, by section 8(1) of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 72B(2)﻿(i): substituted, on 1 December 2004, by section 8(4) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72B(2)﻿(ia): inserted, on 1 December 2004, by section 8(4) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72B(2)﻿(j): added, on 24 February 2006, by section 31 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 72B(2A): substituted, on 1 December 2004, by section 8(5) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 72B(3): substituted, on 1 December 2004, by section 8(6) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 72B(3)(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 72B(3)﻿(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 72B(3A): inserted, on 20 August 1993, by section 8(2) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 - Section 72B(3B): inserted, on 20 August 1993, by section 8(2) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 - Section 72B(4): repealed, on 1 December 2004, by section 8(1) of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).

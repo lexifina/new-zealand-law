@@ -17,8 +17,8 @@
 ## History
 
 - Section 91T: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
-- Section 91T(1)(a): substituted, on 4 November 2003, by section 36 of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91T(1)(b): substituted, on 4 November 2003, by section 36 of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91T(1)(c): substituted, on 4 November 2003, by section 36 of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 91T(1)(d): substituted, on 4 November 2003, by section 36 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91T(1)﻿(a): substituted, on 4 November 2003, by section 36 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91T(1)﻿(b): substituted, on 4 November 2003, by section 36 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91T(1)﻿(c): substituted, on 4 November 2003, by section 36 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 91T(1)﻿(d): substituted, on 4 November 2003, by section 36 of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 91T(2): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

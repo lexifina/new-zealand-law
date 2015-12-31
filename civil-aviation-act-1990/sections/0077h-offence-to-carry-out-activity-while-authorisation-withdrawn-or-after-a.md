@@ -2,7 +2,7 @@
 
 - **(1)** Every person commits an offence who carries out an activity that requires an authorisation—
 
-  - **(a)** during a period when that authorisation has been withdrawn under section 77F(7)(d) or (e); or
+  - **(a)** during a period when that authorisation has been withdrawn under section 77F(7)﻿(d) or (e); or
 
   - **(b)** if that authorisation has been revoked under section 77G(4).
 

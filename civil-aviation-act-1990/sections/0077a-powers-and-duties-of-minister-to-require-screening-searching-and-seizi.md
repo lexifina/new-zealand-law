@@ -72,7 +72,7 @@
 
   - **(a)** the direction expires 28 days after that date unless the notice is published in the *Gazette* within 28 days of that date; and
 
-  - **(b)** if the notice is published in the *Gazette* within 28 days of that date, the direction expires 90 days after that date unless, before the expiry of the 90-day period, the Minister, after complying with subsection (3)(b) and (c), extends the period for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days).
+  - **(b)** if the notice is published in the *Gazette* within 28 days of that date, the direction expires 90 days after that date unless, before the expiry of the 90-day period, the Minister, after complying with subsection (3)﻿(b) and (c), extends the period for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days).
 
 - **(5)** A direction that takes effect on a date on or after the notice is published in the *Gazette* is a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
@@ -91,6 +91,6 @@
 - Section 77A(1): substituted, on 18 January 2008, by section 9(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 77A(1A): inserted, on 18 January 2008, by section 9(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 77A(2): amended, on 18 January 2008, by section 9(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 77A(2)(b): amended, on 18 January 2008, by section 9(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 77A(2)﻿(b): amended, on 18 January 2008, by section 9(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 77A(5): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
 - Section 77A(5A): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

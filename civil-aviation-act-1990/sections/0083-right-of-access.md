@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 83(2): amended, on 1 October 2008, pursuant to section 116(a)(v) of the Policing Act 2008 (2008 No 72).
-- Section 83(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 83(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(v) of the Policing Act 2008 (2008 No 72).
+- Section 83(3): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

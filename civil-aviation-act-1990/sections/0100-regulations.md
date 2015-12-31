@@ -58,27 +58,27 @@
 
 - **(2)** Any regulations made under this Act may be so made that different regulations shall apply with respect to different classes of persons, aerodromes, aircraft, aeronautical products, aviation related services, or aeronautical procedures, or with respect to the same class of person, aerodrome, aircraft, aeronautical product, aviation related service, or aeronautical procedure in different circumstances.
 
-- **(3)** To the extent that a rule made under section 28, 29, 29A, or 30 or a direction made under section 77A is inconsistent with a regulation made under subsection (1)(ee), the rule or direction is subject to the regulation.
+- **(3)** To the extent that a rule made under section 28, 29, 29A, or 30 or a direction made under section 77A is inconsistent with a regulation made under subsection (1)﻿(ee), the rule or direction is subject to the regulation.
 
-- **(4)** No regulation made under subsection (1)(ee) may be considered invalid because it confers any discretion upon or allows any matter to be determined or approved by the Authority or the Director or any other person, or allows the Authority or the Director or any other person to impose requirements as to the performance of any activities.
+- **(4)** No regulation made under subsection (1)﻿(ee) may be considered invalid because it confers any discretion upon or allows any matter to be determined or approved by the Authority or the Director or any other person, or allows the Authority or the Director or any other person to impose requirements as to the performance of any activities.
 
-- **(5)** So far as the bylaws of any local authority are inconsistent with or repugnant to any regulation made under subsection (1)(ee) in force in the same locality, the bylaws must be construed subject to the regulations made under subsection (1)(ee).
+- **(5)** So far as the bylaws of any local authority are inconsistent with or repugnant to any regulation made under subsection (1)﻿(ee) in force in the same locality, the bylaws must be construed subject to the regulations made under subsection (1)﻿(ee).
 
 ## History
 
-- Section 100(1)(ba): inserted, on 26 September 2007, by section 17(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 100(1)(ca): inserted, on 26 September 2007, by section 17(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 100(1)(d): amended, on 28 November 1991, by section 6(a) of the Civil Aviation Amendment Act 1991 (1991 No 116).
-- Section 100(1)(d)(i): amended, on 1 June 2004, by section 39(1)(a) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 100(1)(d)(ii): amended, on 1 June 2004, by section 39(1)(b) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 100(1)(d)(ii): amended, on 10 August 1992, by section 41 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 100(1)(e): amended, on 28 November 1991, by section 6(b) of the Civil Aviation Amendment Act 1991 (1991 No 116).
-- Section 100(1)(e)(ii): amended, on 10 August 1992, by section 41 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 100(1)(ea): inserted, on 13 August 1996, by section 32 of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 100(1)(eb): inserted, on 13 August 1996, by section 32 of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 100(1)(ec): inserted, on 13 August 1996, by section 32 of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 100(1)(ed): inserted, on 1 June 2004, by section 39(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 100(1)(ee): inserted, on 26 September 2007, by section 17(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 100(1)﻿(ba): inserted, on 26 September 2007, by section 17(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 100(1)﻿(ca): inserted, on 26 September 2007, by section 17(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 100(1)﻿(d): amended, on 28 November 1991, by section 6(a) of the Civil Aviation Amendment Act 1991 (1991 No 116).
+- Section 100(1)﻿(d)﻿(i): amended, on 1 June 2004, by section 39(1)﻿(a) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 100(1)﻿(d)﻿(ii): amended, on 1 June 2004, by section 39(1)﻿(b) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 100(1)﻿(d)﻿(ii): amended, on 10 August 1992, by section 41 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 100(1)﻿(e): amended, on 28 November 1991, by section 6(b) of the Civil Aviation Amendment Act 1991 (1991 No 116).
+- Section 100(1)﻿(e)﻿(ii): amended, on 10 August 1992, by section 41 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 100(1)﻿(ea): inserted, on 13 August 1996, by section 32 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 100(1)﻿(eb): inserted, on 13 August 1996, by section 32 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 100(1)﻿(ec): inserted, on 13 August 1996, by section 32 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 100(1)﻿(ed): inserted, on 1 June 2004, by section 39(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 100(1)﻿(ee): inserted, on 26 September 2007, by section 17(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 100(3): added, on 26 September 2007, by section 17(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 100(4): added, on 26 September 2007, by section 17(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 100(5): added, on 26 September 2007, by section 17(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).

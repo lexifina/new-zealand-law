@@ -24,7 +24,7 @@
 
 - Section 23A: inserted, on 10 August 1992, by section 15 of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 23A(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 23A(4)(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23A(4)﻿(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 23A(5): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 23A(6): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 23A(7): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

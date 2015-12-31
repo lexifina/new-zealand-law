@@ -17,4 +17,4 @@
 ## History
 
 - Section 12(2): amended, on 11 April 2008, by section 5 of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 12(4)(c): amended, on 28 November 1991, by section 3 of the Civil Aviation Amendment Act 1991 (1991 No 116).
+- Section 12(4)﻿(c): amended, on 28 November 1991, by section 3 of the Civil Aviation Amendment Act 1991 (1991 No 116).

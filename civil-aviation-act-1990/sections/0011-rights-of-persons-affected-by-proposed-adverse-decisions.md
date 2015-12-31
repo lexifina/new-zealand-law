@@ -42,7 +42,7 @@
 
 - **(5)** Where any notice or copy of a notice is given to any person under this section, the following provisions shall apply:
 
-  - **(a)** it shall be the responsibility of that person to ensure that all information that that person wishes to have considered by the Director in relation to the proposed decision is received by the Director within the period specified in the notice under subsection (2)(c), or within such further period as the Director may allow:
+  - **(a)** it shall be the responsibility of that person to ensure that all information that that person wishes to have considered by the Director in relation to the proposed decision is received by the Director within the period specified in the notice under subsection (2)﻿(c), or within such further period as the Director may allow:
 
   - **(b)** the Director may consider any information supplied by that person after the expiry of the period referred to in paragraph (a), other than information requested by the Director and supplied by that person within such reasonable time as the Director may specify:
 
@@ -52,7 +52,7 @@
 
   - **(a)** finally determine whether or not to make the proposed adverse decision; and
 
-  - **(b)** as soon as practicable thereafter, notify in writing the person directly affected, and any other person of a kind referred to in subsection (3)(a), of—
+  - **(b)** as soon as practicable thereafter, notify in writing the person directly affected, and any other person of a kind referred to in subsection (3)﻿(a), of—
 
     - **(i)** the Director's decision and the grounds for the decision; and
 
@@ -66,15 +66,15 @@
 - Section 11(1) *person on the basis of whose character the adverse decision arises*: amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 11(2): amended, on 10 August 1992, by section 8(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 11(2): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(2)(c): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(2)(d): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(2)(e): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(2)﻿(c): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(2)﻿(d): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(2)﻿(e): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 11(3): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(3)(a)(ii): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(5)(a): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(5)(b): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(5)(c): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(3)﻿(a)﻿(ii): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(5)﻿(a): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(5)﻿(b): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(5)﻿(c): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 11(6): amended, on 10 August 1992, by section 8(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 11(6): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(6)(b)(i): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 11(6)(b)(iii): substituted, on 10 August 1992, by section 8(4) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(6)﻿(b)﻿(i): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 11(6)﻿(b)﻿(iii): substituted, on 10 August 1992, by section 8(4) of the Civil Aviation Amendment Act 1992 (1992 No 75).

@@ -38,13 +38,13 @@
 
 ## History
 
-- Section 17(1)(c): substituted, on 10 August 1992, by section 11 of the Civil Aviation Act 1992 (1992 No 75).
-- Section 17(1)(d): amended, on 30 March 2007, by section 10(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 17(1)(e): added, on 30 March 2007, by section 10(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 17(1)﻿(c): substituted, on 10 August 1992, by section 11 of the Civil Aviation Act 1992 (1992 No 75).
+- Section 17(1)﻿(d): amended, on 30 March 2007, by section 10(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 17(1)﻿(e): added, on 30 March 2007, by section 10(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 17(3): substituted, on 1 June 2002, by section 6(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 17(4): substituted, on 1 June 2002, by section 6(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 17(4)(e): added, on 1 June 2004, by section 10(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 17(4)﻿(e): added, on 1 June 2004, by section 10(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 17(4A): inserted, on 1 June 2002, by section 6(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 17(4A): amended, on 1 June 2004, by section 10(3)(a) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 17(4A): amended, on 1 June 2004, by section 10(3)(b) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 17(4A): amended, on 1 June 2004, by section 10(3)﻿(a) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 17(4A): amended, on 1 June 2004, by section 10(3)﻿(b) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 17(5): amended, on 1 June 2002, by section 6(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).

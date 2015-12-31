@@ -82,7 +82,7 @@
 
   **ANZA** means Australia New Zealand Aviation
 
-  **ANZA mutual recognition agreements** means the agreements or arrangements specified in regulations made under section 100(1)(ed)
+  **ANZA mutual recognition agreements** means the agreements or arrangements specified in regulations made under section 100(1)﻿(ed)
 
   **approach control service** means an air traffic control service for arriving or departing controlled flights
 
@@ -98,13 +98,13 @@
 
   **aviation document** means any licence, permit, certificate, or other document issued under this Act to or in respect of any person, aircraft, aerodrome, aeronautical procedure, aeronautical product, or aviation related service
 
-  **aviation examiner** means a health professional; and includes any medical practitioner to whom the Director has issued an aviation document under section 27F(2) or section 27Q(2)(c) to conduct specified examinations under Part 2A
+  **aviation examiner** means a health professional; and includes any medical practitioner to whom the Director has issued an aviation document under section 27F(2) or section 27Q(2)﻿(c) to conduct specified examinations under Part 2A
 
   **aviation related service** means any equipment, facility, or service (including any air traffic service but excluding any service of the Transport Accident Investigation Commission) operated in support of or in conjunction with the civil aviation system; and includes the provision of aeronautical products
 
   **aviation security officer** means a person for the time being employed as such in the Aviation Security Service
 
-  **Aviation Security Service** means the Aviation Security Service established under section 72B(2)(ca)
+  **Aviation Security Service** means the Aviation Security Service established under section 72B(2)﻿(ca)
 
   **CASA** means—
 
@@ -164,11 +164,11 @@
 
   - **(b)** does not include areas set aside for loading, unloading, or maintenance of aircraft
 
-  **medical examiner** means a medical practitioner to whom the Director has issued an aviation document under section 27F(1) or section 27Q(2)(b) to conduct examinations under section 27D
+  **medical examiner** means a medical practitioner to whom the Director has issued an aviation document under section 27F(1) or section 27Q(2)﻿(b) to conduct examinations under section 27D
 
   **medical practitioner** means—
 
-  - **(a)** a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine; or
+  - **(a)** a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine; or
 
   - **(b)** a person in a jurisdiction other than New Zealand who is entitled, licensed, or registered to practise medicine in that jurisdiction
 
@@ -188,7 +188,7 @@
 
   **New Zealand Register of Aircraft** means the register of that name that is established under section 73
 
-  **New Zealand registered aircraft** means any aircraft that is for the time being registered by the Director under section 6(1)(a)
+  **New Zealand registered aircraft** means any aircraft that is for the time being registered by the Director under section 6(1)﻿(a)
 
   **New Zealand temporary stop notice** means a notice issued under section 11C(1)
 
@@ -259,7 +259,7 @@
 - Section 2(1) *Director*: substituted, on 10 August 1992, by section 2(4) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 2(1) *General Manager*: inserted, on 20 August 1993, by section 2(1) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 - Section 2(1) *health professional*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) *judicial officer*: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *judicial officer*: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *judicial officer*: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 2(1) *medical examiner*: inserted, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 2(1) *medical examiner*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

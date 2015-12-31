@@ -12,7 +12,7 @@
 
 - **(2)** To avoid doubt, a person may, in respect of an unruly passenger offence, be arrested, charged, remanded in custody, or released on bail before the Attorney-General decides whether or not to consent to proceedings.
 
-- **(3)** Despite subsection (1)(b), proceedings for an unruly passenger offence committed on a foreign aircraft outside of New Zealand may be commenced without the Attorney-General's consent if—
+- **(3)** Despite subsection (1)﻿(b), proceedings for an unruly passenger offence committed on a foreign aircraft outside of New Zealand may be commenced without the Attorney-General's consent if—
 
   - **(a)** a copy of the infringement notice is filed or particulars of the infringement notice are provided under section 65S(1); or
 
@@ -27,4 +27,4 @@
 ## History
 
 - Section 65D: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 65D(3)(a): substituted, on 1 March 2007, by section 32(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 65D(3)﻿(a): substituted, on 1 March 2007, by section 32(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).

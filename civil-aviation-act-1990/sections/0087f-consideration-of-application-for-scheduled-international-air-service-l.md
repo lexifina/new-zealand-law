@@ -14,7 +14,7 @@
 
   - **(f)** such other matters as the Minister thinks fit.
 
-- **(2)** If the granting of the licence would be contrary to any agreement, convention, or arrangement referred to in subsection (1)(a), the Minister shall refuse to grant the licence.
+- **(2)** If the granting of the licence would be contrary to any agreement, convention, or arrangement referred to in subsection (1)﻿(a), the Minister shall refuse to grant the licence.
 
 ## History
 

@@ -8,7 +8,7 @@
 
 - **(2)** Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $2,500.
 
-- **(3)** It is a defence in a prosecution under subsection (1)(b) for using offensive or insulting words if the defendant proves that he or she had reasonable grounds to believe that his or her words would not be overheard.
+- **(3)** It is a defence in a prosecution under subsection (1)﻿(b) for using offensive or insulting words if the defendant proves that he or she had reasonable grounds to believe that his or her words would not be overheard.
 
 ## History
 

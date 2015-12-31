@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
+
 Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3): section 21(1)
 
 Companies Amendment Act 2013 (2013 No 111): section 14
@@ -43,7 +45,7 @@ Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010
 
 Immigration Act 2009 (2009 No 51): section 406(1)
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii), (iii), (v), (vii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii), (iii), (v), (vii)
 
 Civil Aviation Amendment Act 2007
 

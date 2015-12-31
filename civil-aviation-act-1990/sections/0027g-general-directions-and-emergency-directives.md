@@ -16,7 +16,7 @@
 
 - **(2)** Before issuing general directions under subsection (1), the Director must consult with those persons, health professionals with aviation medical experience, representative groups within the aviation industry or elsewhere, government departments, and Crown agencies that he or she considers appropriate.
 
-- **(3)** General directions issued in relation to the matters specified in subsection (1)(a) or (c) must be—
+- **(3)** General directions issued in relation to the matters specified in subsection (1)﻿(a) or (c) must be—
 
   - **(a)** notified in writing to aviation examiners or medical examiners; and
 

@@ -58,7 +58,7 @@ In this Convention, except where the context otherwise requires, the following t
 
   - **(iii)** any other person having rights in or over the object;
 
-- **(n)** internal transaction means a transaction of a type listed in Article 2(2)(a) to (c) where the centre of the main interests of all parties to such transaction is situated, and the relevant object located (as specified in the Protocol), in the same Contracting State at the time of the conclusion of the contract and where the interest created by the transaction has been registered in a national registry in that Contracting State which has made a declaration under Article 50(1);
+- **(n)** internal transaction means a transaction of a type listed in Article 2(2)﻿(a) to (c) where the centre of the main interests of all parties to such transaction is situated, and the relevant object located (as specified in the Protocol), in the same Contracting State at the time of the conclusion of the contract and where the interest created by the transaction has been registered in a national registry in that Contracting State which has made a declaration under Article 50(1);
 
 - **(o)** international interest means an interest held by a creditor to which Article 2 applies;
 
@@ -74,7 +74,7 @@ In this Convention, except where the context otherwise requires, the following t
 
 - **(u)** object means an object of a category to which Article 2 applies;
 
-- **(v)** pre-existing right or interest means a right or interest of any kind in or over an object created or arising before the effective date of this Convention as defined by Article 60(2)(a);
+- **(v)** pre-existing right or interest means a right or interest of any kind in or over an object created or arising before the effective date of this Convention as defined by Article 60(2)﻿(a);
 
 - **(w)** proceeds means money or non-money proceeds of an object arising from the total or partial loss or physical destruction of the object or its total or partial confiscation, condemnation or requisition;
 
@@ -92,7 +92,7 @@ In this Convention, except where the context otherwise requires, the following t
 
 - **(dd)** registrable non-consensual right or interest means a non-consensual right or interest registrable pursuant to a declaration deposited under Article 40;
 
-- **(ee)** Registrar means, in respect of the Protocol, the person or body designated by that Protocol or appointed under Article 17(2)(b);
+- **(ee)** Registrar means, in respect of the Protocol, the person or body designated by that Protocol or appointed under Article 17(2)﻿(b);
 
 - **(ff)** regulations means regulations made or approved by the Supervisory Authority pursuant to the Protocol;
 
@@ -246,9 +246,9 @@ A remedy shall be deemed to be exercised in a commercially reasonable manner whe
 
 A chargee proposing to sell or grant a lease of an object under paragraph 1 shall give reasonable prior notice in writing of the proposed sale or lease to:
 
-- **(a)** interested persons specified in Article 1(m)(i) and (ii); and
+- **(a)** interested persons specified in Article 1(m)﻿(i) and (ii); and
 
-- **(b)** interested persons specified in Article 1(m)(iii) who have given notice of their rights to the chargee within a reasonable time prior to the sale or lease.
+- **(b)** interested persons specified in Article 1(m)﻿(iii) who have given notice of their rights to the chargee within a reasonable time prior to the sale or lease.
 
 ## 5.
 
@@ -274,12 +274,12 @@ The court shall grant an application under the preceding paragraph only if the a
 
 ## 4.
 
-At any time after default as provided in Article 11 and before sale of the charged object or the making of an order under paragraph 2, the chargor or any interested person may discharge the security interest by paying in full the amount secured, subject to any lease granted by the chargee under Article 8(1)(b) or ordered under Article 8(2).
+At any time after default as provided in Article 11 and before sale of the charged object or the making of an order under paragraph 2, the chargor or any interested person may discharge the security interest by paying in full the amount secured, subject to any lease granted by the chargee under Article 8(1)﻿(b) or ordered under Article 8(2).
 Where, after such default, the payment of the amount secured is made in full by an interested person other than the debtor, that person is subrogated to the rights of the chargee.
 
 ## 5.
 
-Ownership or any other interest of the chargor passing on a sale under Article 8(1)(b) or passing under paragraph 1 or 2 of this Article is free from any other interest over which the chargee’s security interest has priority under the provisions of Article 29.
+Ownership or any other interest of the chargor passing on a sale under Article 8(1)﻿(b) or passing under paragraph 1 or 2 of this Article is free from any other interest over which the chargee’s security interest has priority under the provisions of Article 29.
 
 ### Article 10: Remedies of conditional seller or lessor
 
@@ -853,11 +853,11 @@ Any such agreement shall be in writing or otherwise concluded in accordance with
 
 ## 1.
 
-The courts of a Contracting State chosen by the parties and the courts of the Contracting State on the territory of which the object is situated have jurisdiction to grant relief under Article 13(1)(a), (b), (c) and Article 13(4) in respect of that object.
+The courts of a Contracting State chosen by the parties and the courts of the Contracting State on the territory of which the object is situated have jurisdiction to grant relief under Article 13(1)﻿(a), (b), (c) and Article 13(4) in respect of that object.
 
 ## 2.
 
-Jurisdiction to grant relief under Article 13(1)(d) or other interim relief by virtue of Article 13(4) may be exercised either:
+Jurisdiction to grant relief under Article 13(1)﻿(d) or other interim relief by virtue of Article 13(4) may be exercised either:
 
 - **(a)** by the courts chosen by the parties; or
 

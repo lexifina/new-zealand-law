@@ -35,11 +35,11 @@
 ## History
 
 - Section 74(1): amended, on 10 August 1992, by section 40(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 74(2)(a): substituted, on 13 August 1996, by section 27(1) of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 74(2)(ab): inserted, on 30 March 2007, by section 33(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 74(2)(ca): inserted, on 13 August 1996, by section 27(2) of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 74(2)(da): inserted, on 13 August 1996, by section 27(3) of the Civil Aviation Amendment Act 1996 (1996 No 91).
-- Section 74(2)(h): added, on 10 August 1992, by section 32 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 74(2)(i): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 74(2)﻿(a): substituted, on 13 August 1996, by section 27(1) of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 74(2)﻿(ab): inserted, on 30 March 2007, by section 33(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 74(2)﻿(ca): inserted, on 13 August 1996, by section 27(2) of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 74(2)﻿(da): inserted, on 13 August 1996, by section 27(3) of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 74(2)﻿(h): added, on 10 August 1992, by section 32 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 74(2)﻿(i): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 74(3): amended, on 10 August 1992, by section 40(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 74(4): added, on 1 June 2004, by section 33(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).

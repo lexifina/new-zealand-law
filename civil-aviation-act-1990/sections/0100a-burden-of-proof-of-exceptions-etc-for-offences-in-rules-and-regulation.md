@@ -8,7 +8,7 @@
 
   - **(b)** need not be negatived in the charging document, and, whether or not it is so negatived, no proof in relation to the matter is required on the part of the prosecutor.
 
-- **(3)** Subsection (2)(b) is subject to section 17(4) of the Criminal Procedure Act 2011.
+- **(3)** Subsection (2)﻿(b) is subject to section 17(4) of the Criminal Procedure Act 2011.
 
 ## History
 

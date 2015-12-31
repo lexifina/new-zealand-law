@@ -1,6 +1,6 @@
 # Section 72O: References to Director to be read as General Manager of Aviation Security Service in certain circumstances
 
-- **(1)** Every reference in sections 23A, 23B, 42, 49(1)(a), and 50 to the Director shall be read as a reference to the General Manager in so far as the subject matter relates to aviation security services, the Aviation Security Service, or the office of the General Manager.
+- **(1)** Every reference in sections 23A, 23B, 42, 49(1)﻿(a), and 50 to the Director shall be read as a reference to the General Manager in so far as the subject matter relates to aviation security services, the Aviation Security Service, or the office of the General Manager.
 
 - **(2)** Where any doubt arises as to whether or not any subject matter relates to aviation security services, the Aviation Security Service, or the office of the General Manager, or relates to any other matter to which this Act relates, the issue shall be determined by the Authority.
 

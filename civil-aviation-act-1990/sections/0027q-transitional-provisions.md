@@ -20,7 +20,7 @@
 
   - **(c)** the Director may designate, by issuing an aviation document under section 9, 1 or more aviation examiners to conduct specified examinations that the Director may require under this Part.
 
-- **(3)** In the absence of rules under section 30(b)(x) or section 30(b)(xi), the Minister must establish the criteria for the grant of delegations, including—
+- **(3)** In the absence of rules under section 30(b)﻿(x) or section 30(b)﻿(xi), the Minister must establish the criteria for the grant of delegations, including—
 
   - **(a)** any requirements for the grant of delegations by the Director under section 27O(2); and
 

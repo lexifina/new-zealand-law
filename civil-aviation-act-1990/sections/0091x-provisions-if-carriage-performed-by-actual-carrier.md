@@ -14,7 +14,7 @@
 
   - **(d)** any special agreement under which the contracting carrier assumes obligations not imposed by this Part, or any waiver of rights conferred by this Part, does not affect the actual carrier unless agreed to by the actual carrier.
 
-- **(2)** An act or omission specified in subsection (1)(c) does not subject the actual carrier to liability exceeding the limits specified in section 91ZC.
+- **(2)** An act or omission specified in subsection (1)﻿(c) does not subject the actual carrier to liability exceeding the limits specified in section 91ZC.
 
 ## History
 

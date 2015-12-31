@@ -20,9 +20,9 @@
 
 - **(2)** The Minister may authorise the payment, out of money appropriated for the purpose by Parliament, of an amount that the Minister considers appropriate to—
 
-  - **(a)** any person who assisted in a search and rescue operation specified in subsection (1)(a) at the request of a person appointed under subsection (1)(c); or
+  - **(a)** any person who assisted in a search and rescue operation specified in subsection (1)﻿(a) at the request of a person appointed under subsection (1)﻿(c); or
 
-  - **(b)** the owner of any vehicle, ship, or aircraft used in a search and rescue operation specified in subsection (1)(a) in response to a request by a person appointed under subsection (1)(c).
+  - **(b)** the owner of any vehicle, ship, or aircraft used in a search and rescue operation specified in subsection (1)﻿(a) in response to a request by a person appointed under subsection (1)﻿(c).
 
 ## History
 
