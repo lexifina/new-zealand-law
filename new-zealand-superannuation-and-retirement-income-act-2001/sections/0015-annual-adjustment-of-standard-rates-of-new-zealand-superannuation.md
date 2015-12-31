@@ -22,7 +22,7 @@
 
 - **(4)** An adjustment under this section must not reduce the weekly amounts payable under this section.
 
-- **(5)** Subsections (3) to (6) of section 61H of the Social Security Act 1964 apply to every Order in Council made under subsection (2) as if that Order in Council were made under that section.
+- **(5)** Section 61H(5) of the Social Security Act 1964 applies to every Order in Council made under subsection (2) as if that Order in Council were made under that section.
 
 - **(6)** Every Order in Council made under subsection (2) comes into force or is considered to come into force on 1 April of the calendar year in which it is made, and applies to New Zealand superannuation payable on and after that date.
 
@@ -33,3 +33,4 @@
 - Section 15(1) *standard tax*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 15(2A): inserted (with effect on 20 May 2010), on 28 May 2010, by section 3(2) of the New Zealand Superannuation and Retirement Income Amendment Act 2010 (2010 No 32).
 - Section 15(2A): amended, on 24 October 2012, by section 3 of the New Zealand Superannuation and Retirement Income (Indexation—Budget Measures) Amendment Act 2012 (2012 No 81).
+- Section 15(5): amended, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
