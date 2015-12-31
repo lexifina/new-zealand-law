@@ -1,10 +1,10 @@
 # Section 7: Application of Tariff
 
-- **(1)** The Tariff applies to goods in a Tariff item that are the product or manufacture of a preferential country at the rate—
+- **(1)** The Tariff applies to goods in a Tariff item that are the produce or manufacture of a preferential country at the rate—
 
   - **(a)** specified after the preferential abbreviation (if any) in the column of the Tariff headed Preferential Tariff; or
 
-  - **(b)** specified in some other way (for example, in a footnote or other indicator) in the Tariff by reference to the preferential country or the preferential abbreviation.
+  - **(b)** specified in some other way (for example, in a footnote or other indicator) in the Tariff by reference to the preferential country or the preferential abbreviation; or
 
   - **(c)** specified in an agreement or document incorporated into an Order in Council in reliance on section 7C by reference to the preferential abbreviation or to the preferential country.
 
