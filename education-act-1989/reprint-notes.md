@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
+
 Education Amendment Act (No 2) 2015
 
 Education (Extension of Application Period) Order 2015 (LI 2015/191): clause 3
