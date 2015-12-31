@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
+
 Standards and Accreditation Act 2015 (2015 No 91): section 45(2)
 
 Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): section 16

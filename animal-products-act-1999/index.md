@@ -294,7 +294,7 @@
 - [Section 122: Fees, levies, and charges to constitute debt due to Director-General](sections/0122-fees-levies-and-charges-to-constitute-debt-due-to-director-general.md)
 - [Section 123: Penalties for failure to pay fee, levy, or charge](sections/0123-penalties-for-failure-to-pay-fee-levy-or-charge.md)
 - [Section 124: Obligation to pay fee, levy, or charge not suspended by dispute](sections/0124-obligation-to-pay-fee-levy-or-charge-not-suspended-by-dispute.md)
-- [Section 125: Levy regulations to be confirmed](sections/0125-levy-regulations-to-be-confirmed.md)
+- [Section 125: Levy regulations are confirmable instruments](sections/0125-levy-regulations-are-confirmable-instruments.md)
 
 ### Part 10: Offences, penalties, and proceedings
 
