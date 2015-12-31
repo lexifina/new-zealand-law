@@ -17,5 +17,5 @@
 ## History
 
 - Section 35: substituted, on 1 November 1992, by section 18 of the Arms Amendment Act 1992 (1992 No 95).
-- Section 35(5): added, on 9 December 1998, by section 30(4) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
+- Section 35(5): added, on 9 December 1998, by section 30(4) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
 - Section 35(5): amended, on 1 August 2010, by section 20(7) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).

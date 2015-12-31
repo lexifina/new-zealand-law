@@ -56,7 +56,7 @@
 
   **imitation firearm** means anything that has the appearance of being a firearm capable of discharging any shot, bullet, missile, or other projectile, whether or not it is capable of discharging any shot, bullet, missile, or other projectile
 
-  **kea gun** means a single shot pistol that is chambered for a .410 inch shot cartridge
+  **kea gun** means a single shot pistol that is chambered for a ﻿.﻿410 inch shot cartridge
 
   **licensed dealer** means a holder of a dealer's licence issued under this Act
 

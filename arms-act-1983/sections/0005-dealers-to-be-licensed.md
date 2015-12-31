@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 5(3A): inserted, on 9 December 1998, by section 30(1) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
+- Section 5(3A): inserted, on 9 December 1998, by section 30(1) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
 - Section 5(3A): amended, on 1 August 2010, by section 20(4) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
 - Section 5(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

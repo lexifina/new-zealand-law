@@ -141,7 +141,7 @@
 - [Section 73: Savings in respect of carriers and persons authorised to exercise powers of seizure](sections/0073-savings-in-respect-of-carriers-and-persons-authorised-to-exercise-powe.md)
 - [Section 74: Regulations](sections/0074-regulations.md)
 - [Section 74A: Orders relating to military style semi-automatic firearms](sections/0074a-orders-relating-to-military-style-semi-automatic-firearms.md)
-- [Section 74B: Certain orders relating to military style semi-automatic firearms to expire unless confirmed](sections/0074b-certain-orders-relating-to-military-style-semi-automatic-firearms-to-e.md)
+- [Section 74B: Certain orders relating to military style semi-automatic firearms are confirmable instruments](sections/0074b-certain-orders-relating-to-military-style-semi-automatic-firearms-are.md)
 - [Section 75: Consequential amendment to Summary Proceedings Act 1957](sections/0075-consequential-amendment-to-summary-proceedings-act-1957.md)
 - [Section 76: Consequential amendments to Trespass Act 1980](sections/0076-consequential-amendments-to-trespass-act-1980.md)
 - [Section 77: Repeals](sections/0077-repeals.md)
