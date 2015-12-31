@@ -10,11 +10,11 @@
 
   - **(b)** in accordance with any conditions of that licence or consent.
 
-- **(2)** Consent under subsection (1)(a)(ii) may be given unconditionally or upon or subject to such conditions, including the payment of fees, as the Minister thinks fit.
+- **(2)** Consent under subsection (1)﻿(a)﻿(ii) may be given unconditionally or upon or subject to such conditions, including the payment of fees, as the Minister thinks fit.
 
-- **(3)** Every person commits an offence and is liable to the penalty set out in section 252(2) who contravenes subsection (1)(a).
+- **(3)** Every person commits an offence and is liable to the penalty set out in section 252(2) who contravenes subsection (1)﻿(a).
 
-- **(4)** Every person commits an offence and is liable to the penalty set out in section 252(3) who contravenes subsection (1)(b).
+- **(4)** Every person commits an offence and is liable to the penalty set out in section 252(3) who contravenes subsection (1)﻿(b).
 
 ## History
 

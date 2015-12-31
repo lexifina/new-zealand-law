@@ -1,6 +1,6 @@
 # Section 25A: Alteration of quota management areas with agreement of quota owners
 
-- **(1)** The Minister may not recommend the alteration of any quota management area under section 25(1) in response to a request referred to in section 25(2)(a) unless the Minister is satisfied that—
+- **(1)** The Minister may not recommend the alteration of any quota management area under section 25(1) in response to a request referred to in section 25(2)﻿(a) unless the Minister is satisfied that—
 
   - **(a)** the purpose of this Act would be achieved better by altering the quota management area or areas; and
 
@@ -43,5 +43,5 @@
 ## History
 
 - Section 25A: inserted, on 1 October 2001, by section 10 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 25A(1)(e): substituted, on 1 October 2001, by section 6(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 25A(2)(d): substituted, on 1 October 2001, by section 6(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 25A(1)﻿(e): substituted, on 1 October 2001, by section 6(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 25A(2)﻿(d): substituted, on 1 October 2001, by section 6(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

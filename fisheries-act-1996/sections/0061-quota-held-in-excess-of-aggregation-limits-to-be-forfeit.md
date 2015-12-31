@@ -6,7 +6,7 @@
 
   - **(b)** shall notify in writing the owner that quota acquired in breach of section 59 or any consent given by the Minister under section 60 shall be forfeit to the Crown without compensation unless, within 60 working days after the date specified in the notice, the owner applies to the High Court for a declaration as to whether that quota was acquired in breach of section 59 or any consent given by the Minister under section 60.
 
-- **(2)** Any caveat directed to be registered under subsection (1)(a) shall remain on the register until removed by direction of the chief executive or order of a court pursuant to any proceedings referred to in subsection (1)(b).
+- **(2)** Any caveat directed to be registered under subsection (1)﻿(a) shall remain on the register until removed by direction of the chief executive or order of a court pursuant to any proceedings referred to in subsection (1)﻿(b).
 
 - **(3)** If any person whose quota has been caveated under subsection (1) fails to apply to the High Court under that subsection or the High Court declares the quota to have been acquired in breach of section 59 or any consent given by the Minister under section 60, then any quota held in breach of those sections (which quota shall be the quota acquired most recently in time) shall be forfeit to the Crown without compensation.
 

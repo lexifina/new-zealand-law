@@ -8,7 +8,7 @@
 
   - **(b)** be in the approved form (if any); and
 
-  - **(c)** include a copy of the registration notice issued under section 159(1)(b) that relates to the record on the register to which the application relates.
+  - **(c)** include a copy of the registration notice issued under section 159(1)﻿(b) that relates to the record on the register to which the application relates.
 
 ## History
 

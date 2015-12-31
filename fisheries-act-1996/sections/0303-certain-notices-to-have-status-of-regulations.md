@@ -8,7 +8,7 @@
 
 - **(2)** Subsection (1) does not apply to any notice given under any of sections 11, 13, 14, 16, 20, 60, 186K, 186Q, 186ZE, 188, 265A, 283, 295, 296P, 307, 341, 368, and 369.
 
-- **(3)** A notice given under section 11(4)(b)(i) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
+- **(3)** A notice given under section 11(4)﻿(b)﻿(i) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
 ## History
 

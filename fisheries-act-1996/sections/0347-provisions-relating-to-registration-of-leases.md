@@ -26,7 +26,7 @@
 
 - **(4)** If a lease registered on the Transitional Register under section 345 expires or otherwise ceases to have effect, the lessor is not entitled to receive a transfer back of any annual catch entitlement transferred to the lessee under subsection (1) or subsection (2).
 
-- **(5)** A transfer of annual catch entitlement under this section must be actioned in the order specified in regulations made under section 297(1)(sa).
+- **(5)** A transfer of annual catch entitlement under this section must be actioned in the order specified in regulations made under section 297(1)﻿(sa).
 
 - **(6)**
 

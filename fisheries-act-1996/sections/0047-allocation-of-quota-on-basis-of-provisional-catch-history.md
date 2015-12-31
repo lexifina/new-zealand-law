@@ -6,7 +6,7 @@
 
   - **(b)** the number of shares that bears the same proportion to the 80 000 000 shares of quota available for allocation for the stock as the person's provisional catch history bears to the total provisional catch history held by persons who are eligible to receive quota for the stock.
 
-- **(1A)** If the total allowable commercial catch for a stock is equal to zero, then the amount of provisional individual transferable quota or individual transferable quota to be allocated under subsection (1) must be determined in accordance with subsection (1)(b).
+- **(1A)** If the total allowable commercial catch for a stock is equal to zero, then the amount of provisional individual transferable quota or individual transferable quota to be allocated under subsection (1) must be determined in accordance with subsection (1)﻿(b).
 
 - **(2)** If an appeal has been lodged in respect of a person's provisional catch history and that person is eligible to receive quota for that stock, then the quota allocated to that person shall be provisional individual transferable quota.
 
@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 47(1): amended, on 1 October 2004, by section 19(1)(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 47(1): amended, on 1 October 2004, by section 19(1)(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 47(1): amended, on 1 October 2004, by section 19(1)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 47(1): amended, on 1 October 2004, by section 19(1)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 47(1): amended, on 1 July 2000, by section 9 of the Fisheries Amendment Act 2000 (2000 No 20).
 - Section 47(1A): inserted, on 1 October 2004, by section 19(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

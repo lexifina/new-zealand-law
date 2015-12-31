@@ -1,6 +1,6 @@
 # Section 63: Order of transactions
 
-If any regulations made under section 297(1)(sa) provide that any transactions must be actioned in a specified order, the chief executive must action those transactions in accordance with this Act in the specified order.
+If any regulations made under section 297(1)﻿(sa) provide that any transactions must be actioned in a specified order, the chief executive must action those transactions in accordance with this Act in the specified order.
 
 ## History
 

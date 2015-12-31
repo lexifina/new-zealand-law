@@ -360,15 +360,15 @@
 
 > Schedule 9A Part 1: amended, on 1 October 2004, by section 62 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 
-> Schedule 9A Part 1: amended, on 1 July 2004 (applying on and after 1 October 2004), by clause 3(1)(a) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
+> Schedule 9A Part 1: amended, on 1 July 2004 (applying on and after 1 October 2004), by clause 3(1)﻿(a) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
 
-> Schedule 9A Part 1: amended, on 1 July 2004, by clause 3(1)(b) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
+> Schedule 9A Part 1: amended, on 1 July 2004, by clause 3(1)﻿(b) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
 
-> Schedule 9A Part 1: amended, on 1 July 2004, by clause 3(1)(c) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
+> Schedule 9A Part 1: amended, on 1 July 2004, by clause 3(1)﻿(c) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
 
-> Schedule 9A Part 1: amended, on 1 July 2004 (applying on and after 1 October 2004), by clause 3(1)(d) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
+> Schedule 9A Part 1: amended, on 1 July 2004 (applying on and after 1 October 2004), by clause 3(1)﻿(d) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
 
-> Schedule 9A Part 1: amended, on 1 July 2004 (applying on and after 1 October 2004), by clause 3(1)(e) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
+> Schedule 9A Part 1: amended, on 1 July 2004 (applying on and after 1 October 2004), by clause 3(1)﻿(e) of the Fisheries (Schedule 9A) Order 2004 (SR 2004/171).
 
 ### Part 2: Amounts of settlement sum to be charged to stock
 

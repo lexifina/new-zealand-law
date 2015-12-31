@@ -14,9 +14,9 @@
 
       - **(B)** the person is not an overseas person or, if an overseas person, either has obtained consent under the overseas investment fishing provisions to acquire provisional catch history or quota or is exempt from the requirement for that consent; and
 
-  - **(c)** if section 33(a)(i) applies, determine both the relevant period of 12 consecutive months that is to be the person's qualifying year and the quantum of the person's eligible catch during that period; and
+  - **(c)** if section 33(a)﻿(i) applies, determine both the relevant period of 12 consecutive months that is to be the person's qualifying year and the quantum of the person's eligible catch during that period; and
 
-  - **(d)** if paragraph (a)(ii) or paragraph (b) or paragraph (c) of section 33 applies, decide the period of 12 consecutive months within the qualifying years which the chief executive will nominate for the purpose of calculating the person's provisional catch history (which period is to maximise the person's eligible catch) and the quantum of the person's eligible catch during that period.
+  - **(d)** if paragraph (a)﻿(ii) or paragraph (b) or paragraph (c) of section 33 applies, decide the period of 12 consecutive months within the qualifying years which the chief executive will nominate for the purpose of calculating the person's provisional catch history (which period is to maximise the person's eligible catch) and the quantum of the person's eligible catch during that period.
 
 - **(2)** The chief executive shall, as soon as practicable after deciding or determining the matters referred to in subsection (1), notify in writing every person whom the chief executive considers to be eligible for provisional catch history of the following matters:
 
@@ -34,7 +34,7 @@
 
   - **(f)** such other matters as the chief executive thinks relevant.
 
-- **(3)** Within 10 working days after the date specified in subsection (2)(e), the chief executive must publicly notify—
+- **(3)** Within 10 working days after the date specified in subsection (2)﻿(e), the chief executive must publicly notify—
 
   - **(a)** that eligibility for provisional catch history for the stock has been determined and notified under subsection (2); and
 
@@ -72,13 +72,13 @@
 
 ## History
 
-- Section 35(1)(b)(ii)(B): substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 35(1)(c): amended, on 1 October 2004, by section 14(1)(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 35(1)(d): amended, on 1 October 2004, by section 14(1)(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 35(2)(e): substituted, on 23 June 1998, by section 10(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 35(2)(ea): inserted, on 23 June 1998, by section 10(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 35(1)﻿(b)﻿(ii)﻿(B): substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 35(1)﻿(c): amended, on 1 October 2004, by section 14(1)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 35(1)﻿(d): amended, on 1 October 2004, by section 14(1)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 35(2)﻿(e): substituted, on 23 June 1998, by section 10(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 35(2)﻿(ea): inserted, on 23 June 1998, by section 10(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 35(3): substituted, on 1 October 2004, by section 14(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 35(3)(a): substituted, on 27 March 2008, by section 6 of the Fisheries Amendment Act 2008 (2008 No 11).
-- Section 35(4)(b): amended, on 1 October 2004, by section 14(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 35(3)﻿(a): substituted, on 27 March 2008, by section 6 of the Fisheries Amendment Act 2008 (2008 No 11).
+- Section 35(4)﻿(b): amended, on 1 October 2004, by section 14(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 35(6): repealed, on 1 October 2004, by section 14(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 35(7): repealed, on 1 July 2000, by section 6 of the Fisheries Amendment Act 2000 (2000 No 20).

@@ -6,7 +6,7 @@
 
   - **(b)** the reported catch (if any) for that stock, calculated in accordance with regulations made for that purpose under section 297, taken by that person during the first fishing year.
 
-- **(2)** If the amount of annual catch entitlement referred to in subsection (1)(a) is greater than the reported catch referred to in subsection (1)(b), the chief executive must—
+- **(2)** If the amount of annual catch entitlement referred to in subsection (1)﻿(a) is greater than the reported catch referred to in subsection (1)﻿(b), the chief executive must—
 
   - **(a)** calculate the difference between that annual catch entitlement and that reported catch; and
 
@@ -14,7 +14,7 @@
 
     - **(i)** the amount calculated under paragraph (a):
 
-    - **(ii)** 10% of the amount of annual catch entitlement referred to in subsection (1)(a).
+    - **(ii)** 10% of the amount of annual catch entitlement referred to in subsection (1)﻿(a).
 
 - **(3)** This section does not apply to—
 

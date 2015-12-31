@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 225(1)(da): inserted, on 8 August 2014, by section 12 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 225(1)(db): inserted, on 8 August 2014, by section 12 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 225(1)﻿(da): inserted, on 8 August 2014, by section 12 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 225(1)﻿(db): inserted, on 8 August 2014, by section 12 of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).

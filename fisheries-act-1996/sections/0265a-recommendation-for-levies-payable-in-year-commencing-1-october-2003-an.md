@@ -24,9 +24,9 @@
 
   - **(b)** any previous reduction in the amount of costs recovered or recoverable by virtue of the application of any settlement sum under this section must be disregarded.
 
-- **(5)** The Minister must, as soon as practicable after making any recommendation under section 264 that has required an adjustment under subsection (1)(b)(i) or subsection (2) or subsection (3), state the remaining balance for each affected stock or grouping by notice in the *Gazette*.
+- **(5)** The Minister must, as soon as practicable after making any recommendation under section 264 that has required an adjustment under subsection (1)﻿(b)﻿(i) or subsection (2) or subsection (3), state the remaining balance for each affected stock or grouping by notice in the *Gazette*.
 
-- **(6)** In this section, **remaining balance** means the relevant settlement sum allocated to a stock or grouping under Part 1 of Schedule 9A less all previous adjustments made by the Minister under subsection (1)(b)(i) or subsection (2), and less or plus (as the case may require) any adjustments made by the Minister under subsection (3).
+- **(6)** In this section, **remaining balance** means the relevant settlement sum allocated to a stock or grouping under Part 1 of Schedule 9A less all previous adjustments made by the Minister under subsection (1)﻿(b)﻿(i) or subsection (2), and less or plus (as the case may require) any adjustments made by the Minister under subsection (3).
 
 ## History
 

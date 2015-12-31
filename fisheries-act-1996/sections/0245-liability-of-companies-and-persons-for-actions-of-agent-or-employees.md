@@ -26,7 +26,7 @@
 
   - **(d)** in the case of a body corporate, whether or not any person responsible for, or closely associated with, the management of the body corporate appears to have benefited from the act or omission, or would have been likely to benefit if the alleged offence had remained undetected; and
 
-  - **(e)** whether or not the person or body corporate had taken all reasonable steps and exercised due diligence to control the activities of the relevant person referred to in subsection (1)(a) or (b) or subsection (2)(a) or (b), to ensure that the act or omission did not occur.
+  - **(e)** whether or not the person or body corporate had taken all reasonable steps and exercised due diligence to control the activities of the relevant person referred to in subsection (1)﻿(a) or (b) or subsection (2)﻿(a) or (b), to ensure that the act or omission did not occur.
 
 - **(4)** For the purposes of this section,—
 
@@ -36,5 +36,5 @@
 
 ## History
 
-- Section 245(3)(d): amended, on 1 October 2001, by section 56(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 245(3)(e): added, on 1 October 2001, by section 56(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 245(3)﻿(d): amended, on 1 October 2001, by section 56(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 245(3)﻿(e): added, on 1 October 2001, by section 56(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

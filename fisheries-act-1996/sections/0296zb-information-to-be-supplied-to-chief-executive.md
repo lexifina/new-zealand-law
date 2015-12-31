@@ -6,7 +6,7 @@
 
   - **(b)** any further statements, reports, agreements, particulars, or other information requested in writing by the chief executive that are reasonably necessary for the purpose of monitoring the organisation's compliance with those regulations.
 
-- **(2)** Every approved service delivery organisation to whom a request is made under subsection (1)(b) must comply with the request within 30 days after receiving it, or within such further period as the chief executive may, in any particular case, allow.
+- **(2)** Every approved service delivery organisation to whom a request is made under subsection (1)﻿(b) must comply with the request within 30 days after receiving it, or within such further period as the chief executive may, in any particular case, allow.
 
 - **(3)** All statements, reports, agreements, particulars, or information supplied to the chief executive under subsection (1) must be verified by statutory declaration by the persons and in the form prescribed by regulations made under section 296ZA(d).
 

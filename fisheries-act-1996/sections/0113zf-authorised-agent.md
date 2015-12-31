@@ -2,7 +2,7 @@
 
 A document required to be served on the holder of a high seas fishing permit is deemed to have been duly served if it is—
 
-- **(a)** delivered to a representative person for the time being specified under section 103(2)(c) or section 105(2)(c) in relation to the vessel; or
+- **(a)** delivered to a representative person for the time being specified under section 103(2)﻿(c) or section 105(2)﻿(c) in relation to the vessel; or
 
 - **(b)** sent to that person by post at the address notified or last notified to the chief executive; or
 

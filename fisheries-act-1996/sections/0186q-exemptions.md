@@ -1,6 +1,6 @@
 # Section 186Q: Exemptions
 
-- **(1)** The chief executive may, by notice in the *Gazette*, grant an exemption for the purposes of section 186P(1)(b).
+- **(1)** The chief executive may, by notice in the *Gazette*, grant an exemption for the purposes of section 186P(1)﻿(b).
 
 - **(2)** In deciding whether to grant an exemption, the chief executive must have regard to—
 

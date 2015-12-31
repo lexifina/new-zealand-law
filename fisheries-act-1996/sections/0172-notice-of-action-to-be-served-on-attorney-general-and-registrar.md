@@ -2,7 +2,7 @@
 
 - **(1)** Notice in writing of—
 
-  - **(a)** every action against the Crown under section 171(1A)(a); and
+  - **(a)** every action against the Crown under section 171(1A)﻿(a); and
 
   - **(b)** the cause of the action; and
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 172(1)(a): amended, on 1 October 2001, by section 49 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 172(1)﻿(a): amended, on 1 October 2001, by section 49 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

@@ -24,6 +24,6 @@
 
     - **(iv)** the amount of fish, aquatic life, or seaweed was included in the returns for the appropriate period that are required to be made by the commercial fisher under this Act.
 
-- **(6)** Any fish, aquatic life, or seaweed returned or abandoned in accordance with subsection (5)(c) shall be included in the commercial fisher's reported catch for the purposes of section 76.
+- **(6)** Any fish, aquatic life, or seaweed returned or abandoned in accordance with subsection (5)﻿(c) shall be included in the commercial fisher's reported catch for the purposes of section 76.
 
 - **(7)** The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister, add or omit from Schedule 6 the name of any stock, or amend any provision in that schedule or add new provisions to that schedule.

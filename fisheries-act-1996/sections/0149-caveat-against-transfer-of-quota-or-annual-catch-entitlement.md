@@ -14,11 +14,11 @@
 
   - **(a)** the person whose quota shares or annual catch entitlement is being caveated owns a number of quota shares or an amount of annual catch entitlement, as the case may be, in the relevant stock equal to or greater than the number of quota shares or amount of annual catch entitlement over which the caveat is to be registered; and
 
-  - **(b)** in the case of a caveat lodged under subsection (1)(a), the quota shares or annual catch entitlement to be the subject of the caveat are not already subject to any other caveat registered under this Act.
+  - **(b)** in the case of a caveat lodged under subsection (1)﻿(a), the quota shares or annual catch entitlement to be the subject of the caveat are not already subject to any other caveat registered under this Act.
 
 ## History
 
 - Section 149(1): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 149(1)(a): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 149(1)(c): amended, on 1 October 2001, by section 44 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 149(1)﻿(a): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 149(1)﻿(c): amended, on 1 October 2001, by section 44 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 149(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

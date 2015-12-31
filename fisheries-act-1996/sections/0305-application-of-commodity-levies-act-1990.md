@@ -2,7 +2,7 @@
 
 Notwithstanding anything in the Commodity Levies Act 1990, that Act shall apply to any fish, aquatic life, or seaweed, and any other commodity (as defined in that Act) to which this Act applies with the following modifications:
 
-- **(a)** it shall be sufficient compliance with section 5(2)(ac) of that Act if the ballot paper described the proposal clearly, specifying in relation to it all the matters required by section 6(1) of that Act to be specified in a levy order, and the Minister is satisfied that the ballot paper indicated that the imposition of the levy was proposed to be on the basis of 1 or more of the following:
+- **(a)** it shall be sufficient compliance with section 5(2)﻿(ac) of that Act if the ballot paper described the proposal clearly, specifying in relation to it all the matters required by section 6(1) of that Act to be specified in a levy order, and the Minister is satisfied that the ballot paper indicated that the imposition of the levy was proposed to be on the basis of 1 or more of the following:
 
   - **(i)** quota shares in respect of the commodity:
 
@@ -10,7 +10,7 @@ Notwithstanding anything in the Commodity Levies Act 1990, that Act shall apply 
 
   - **(iii)** the greenweight or meatweight of the commodity:
 
-- **(aa)** if it is proposed that the levy will be imposed on the basis of 2 or more of the units of measurement in paragraphs (a)(i) to (iii), the Minister may approve the conversion of 1 or more of those units into another unit, being one of the units in paragraph (a)(i) to (iii) or another unit, if—
+- **(aa)** if it is proposed that the levy will be imposed on the basis of 2 or more of the units of measurement in paragraphs (a)﻿(i) to (iii), the Minister may approve the conversion of 1 or more of those units into another unit, being one of the units in paragraph (a)﻿(i) to (iii) or another unit, if—
 
   - **(i)** the Minister is satisfied that it is reasonable to convert to another unit of measurement; and
 
@@ -18,7 +18,7 @@ Notwithstanding anything in the Commodity Levies Act 1990, that Act shall apply 
 
   - **(iii)** the method of conversion is stated in the ballot paper:
 
-- **(b)** section 5(2)(af), and (ah) to (ak) of that Act is complied with if the Minister is satisfied that, during any period before the support referendum that the Minister thinks fit, supporters held or landed (as the case may be) more than half of whichever of the following is specified in the ballot paper:
+- **(b)** section 5(2)﻿(af), and (ah) to (ak) of that Act is complied with if the Minister is satisfied that, during any period before the support referendum that the Minister thinks fit, supporters held or landed (as the case may be) more than half of whichever of the following is specified in the ballot paper:
 
   - **(i)** the quota shares:
 

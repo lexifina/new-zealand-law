@@ -4,7 +4,7 @@
 
 - **(2)** Quota for the following stocks must be allocated on the basis of provisional catch history:
 
-  - **(a)** any stock or species listed in Schedule 4C, or any stock or species the subject of a *Gazette* notice under section 17B(5)(b), that is brought into the quota management system on or before 1 October 2009:
+  - **(a)** any stock or species listed in Schedule 4C, or any stock or species the subject of a *Gazette* notice under section 17B(5)﻿(b), that is brought into the quota management system on or before 1 October 2009:
 
   - **(b)** any stock or species listed in Schedule 4D that is brought into the quota management system on or before 1 October 2009:
 

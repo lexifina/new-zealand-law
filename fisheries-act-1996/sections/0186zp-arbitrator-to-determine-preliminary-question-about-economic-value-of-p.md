@@ -14,7 +14,7 @@
 
   - **(b)** the quota owners concerned.
 
-- **(4)** In determining the question, the arbitrator must follow the methodology specified in any regulations made under section 186ZR(1)(a).
+- **(4)** In determining the question, the arbitrator must follow the methodology specified in any regulations made under section 186ZR(1)﻿(a).
 
 - **(5)** The arbitrator must determine the compensation payable to quota owners if the arbitrator determines the question in favour of the proposed aquaculture activities.
 

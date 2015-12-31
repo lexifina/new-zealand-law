@@ -41,6 +41,6 @@
 - Section 223(1): replaced, on 8 August 2014, by section 11(1) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 223(3): replaced, on 8 August 2014, by section 11(2) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 223(4): amended, on 8 August 2014, by section 11(3) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 223(4)(d): amended, on 8 August 2014, by section 11(4) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 223(4)(e): amended, on 8 August 2014, by section 11(5) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 223(4)(g): inserted, on 8 August 2014, by section 11(6) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 223(4)﻿(d): amended, on 8 August 2014, by section 11(4) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 223(4)﻿(e): amended, on 8 August 2014, by section 11(5) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 223(4)﻿(g): inserted, on 8 August 2014, by section 11(6) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).

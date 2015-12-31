@@ -30,7 +30,7 @@
 
     a notice requesting the chief executive to review that decision or purported decision.
 
-- **(5)** Notwithstanding anything in section 93 of this Act or in section 63(13) of the Fisheries Act 1983, if a person has been or is granted a special permit under section 64(1)(c) of that Act or section 97(1)(c) of this Act, being a special permit granted to rectify an administrative error, the following provisions shall apply:
+- **(5)** Notwithstanding anything in section 93 of this Act or in section 63(13) of the Fisheries Act 1983, if a person has been or is granted a special permit under section 64(1)﻿(c) of that Act or section 97(1)﻿(c) of this Act, being a special permit granted to rectify an administrative error, the following provisions shall apply:
 
   - **(a)** the chief executive may from time to time, but is not obliged to, issue to the person an appropriate fishing permit in place of the special permit:
 

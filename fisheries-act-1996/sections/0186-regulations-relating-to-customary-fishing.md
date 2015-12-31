@@ -14,7 +14,7 @@
 
   - **(e)** empower any such Maori Committee, marae committee, or kaitiaki to allow the taking of fish, aquatic life, or seaweed to continue for purposes which sustain the functions of the marae concerned, notwithstanding any such bylaws.
 
-- **(3)** The following provisions apply in relation to bylaws made under regulations made under subsection (2)(d):
+- **(3)** The following provisions apply in relation to bylaws made under regulations made under subsection (2)﻿(d):
 
   - **(a)** every restriction and every prohibition imposed on individuals by such bylaws shall apply generally to all individuals:
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 186(2)(a): substituted, on 23 June 1998, by section 16 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 186(2)﻿(a): substituted, on 23 June 1998, by section 16 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).

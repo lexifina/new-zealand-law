@@ -1,6 +1,6 @@
 # Section 186J: Judicial review of aquaculture decision
 
-- **(1)** Any person wishing to seek, under Part 1 of the Judicature Amendment Act 1972, judicial review of an aquaculture decision must do so within 30 working days after the notification of the decision under section 186H(2)(a).
+- **(1)** Any person wishing to seek, under Part 1 of the Judicature Amendment Act 1972, judicial review of an aquaculture decision must do so within 30 working days after the notification of the decision under section 186H(2)﻿(a).
 
 - **(2)** The chief executive must notify the relevant regional council of—
 

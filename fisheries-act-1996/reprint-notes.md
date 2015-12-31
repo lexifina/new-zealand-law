@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
+
 Fisheries (Schedule 6) Order 2014
 
 Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014
@@ -67,7 +69,7 @@ Fisheries Act 1996 Amendment Act 2008
 
 Fisheries Amendment Act (No 2) 2008
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)﻿(ii)
 
 Fisheries (Schedule 6) Order (No 2) 2008
 
@@ -95,7 +97,7 @@ Fisheries (Schedules 2 and 6) Order 2005
 
 Overseas Investment Act 2005 (2005 No 82): sections 73, 75
 
-Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005 (SR 2005/15): clause 7(1)(b)
+Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005 (SR 2005/15): clause 7(1)﻿(b)
 
 Fisheries (Schedules 3 and 6) Order 2004
 
@@ -183,7 +185,7 @@ Fisheries Act Commencement Order 1997
 
 Fisheries Act Commencement Order (No 2) 1996
 
-Resource Management Amendment Act 1996 (1996 No 160): section 6(2)(a)
+Resource Management Amendment Act 1996 (1996 No 160): section 6(2)﻿(a)
 
 Fisheries Act Commencement Order 1996
 

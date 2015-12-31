@@ -12,7 +12,7 @@
 
   - **(b)** recognising a customary fishing practice in that area.
 
-- **(3)** Before imposing a fishing method restriction or prohibition under subsection (1)(b), the Minister must be satisfied that the method is having an adverse effect on the use and management practices of tangata whenua in the exercise of non-commercial fishing rights.
+- **(3)** Before imposing a fishing method restriction or prohibition under subsection (1)﻿(b), the Minister must be satisfied that the method is having an adverse effect on the use and management practices of tangata whenua in the exercise of non-commercial fishing rights.
 
 - **(4)** A notice given under subsection (1) must be publicly notified.
 
@@ -22,7 +22,7 @@
 
   - **(b)** subject to paragraph (a), may be expressed to be in force for any particular year or period, or for any particular date or dates, or for any particular month or months of the year, week or weeks of the month, or day or days of the week.
 
-- **(6)** Nothing in subsection (5)(a) prevents a further notice being given under subsection (1) in respect of any species and area before or on or about the expiry of an existing notice that relates to that species and area.
+- **(6)** Nothing in subsection (5)﻿(a) prevents a further notice being given under subsection (1) in respect of any species and area before or on or about the expiry of an existing notice that relates to that species and area.
 
 - **(7)** Before giving a notice under subsection (1), the Minister must—
 
@@ -49,5 +49,5 @@
 ## History
 
 - Section 186A: inserted, on 23 June 1998, by section 17 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 186A(1)(a): amended, on 1 October 1998, by section 310 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
-- Section 186A(1)(b): amended, on 1 October 1998, by section 310 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 186A(1)﻿(a): amended, on 1 October 1998, by section 310 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 186A(1)﻿(b): amended, on 1 October 1998, by section 310 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).

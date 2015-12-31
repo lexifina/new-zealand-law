@@ -10,15 +10,15 @@
 
 - **(2)** A court may at any time, on application by the owner of any quota or the owner of any quota alleged to be associated quota, order that any caveat registered in respect of quota in accordance with a direction under subsection (1) shall not apply in respect of the quota or any part of the quota, whether generally or in respect of any specified dealing in the quota, and any such order may be subject to such sureties and conditions as the court may specify.
 
-- **(3)** A caveat registered in respect of quota in accordance with a direction to which subsection (1)(a) applies shall have effect until all proceedings in respect of the relevant offence have been finally determined.
+- **(3)** A caveat registered in respect of quota in accordance with a direction to which subsection (1)﻿(a) applies shall have effect until all proceedings in respect of the relevant offence have been finally determined.
 
-- **(4)** A caveat registered in respect of quota in accordance with a direction to which subsection (1)(b) applies shall lapse on the expiry of the 30th day after the date of its registration, or at such earlier date as may, at the direction of the chief executive, be specified in the caveat.
+- **(4)** A caveat registered in respect of quota in accordance with a direction to which subsection (1)﻿(b) applies shall lapse on the expiry of the 30th day after the date of its registration, or at such earlier date as may, at the direction of the chief executive, be specified in the caveat.
 
-- **(5)** Upon application to a court by the chief executive, or any fishery officer, the court may extend the duration of any caveat, registered in respect of quota in accordance with a direction to which subsection (1)(b) applies, for a period of up to 60 days from the date on which the caveat would otherwise expire, and upon such conditions as the court may specify.
+- **(5)** Upon application to a court by the chief executive, or any fishery officer, the court may extend the duration of any caveat, registered in respect of quota in accordance with a direction to which subsection (1)﻿(b) applies, for a period of up to 60 days from the date on which the caveat would otherwise expire, and upon such conditions as the court may specify.
 
 - **(6)** Any application under subsection (5) shall be made before the expiry of the current caveat and the application shall have the effect of extending the duration of the current caveat until the court makes an order determining the application.
 
-- **(7)** No application under subsection (5) shall be heard by the court unless it is satisfied that notice of the application has been served on any owner of quota, in respect of which quota a caveat has been registered in accordance with a direction to which subsection (1)(b) applies, at least 7 days before the hearing of the application.
+- **(7)** No application under subsection (5) shall be heard by the court unless it is satisfied that notice of the application has been served on any owner of quota, in respect of which quota a caveat has been registered in accordance with a direction to which subsection (1)﻿(b) applies, at least 7 days before the hearing of the application.
 
 - **(8)** On any decision being made not to file a charging document against the person, the chief executive must immediately arrange for any caveat registered in accordance with a direction under subsection (1) to be cancelled.
 
@@ -27,8 +27,8 @@
 ## History
 
 - Section 214(1): amended, on 1 October 2001, by section 21(1) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 214(1): amended, on 1 October 2001, by section 50(1)(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 214(1)(a): amended, on 1 October 2001, by section 50(1)(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 214(1): amended, on 1 October 2001, by section 50(1)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 214(1)﻿(a): amended, on 1 October 2001, by section 50(1)﻿(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 214(2): amended, on 1 October 2001, by section 21(2) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 214(8): substituted, on 1 October 2001, by section 50(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 214(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).

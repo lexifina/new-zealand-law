@@ -32,7 +32,7 @@
 
 - **(8)** If—
 
-  - **(a)** any determination of an appeal under section 336 necessitates a deduction of quota shares from any person in accordance with subsection (1)(d) of that section; and
+  - **(a)** any determination of an appeal under section 336 necessitates a deduction of quota shares from any person in accordance with subsection (1)﻿(d) of that section; and
 
   - **(b)** that person has entered into any lease or any other arrangement in relation to quota that is recorded on the Transitional Register whereby any other person is or may become entitled to acquire from that person any amount of quota shares under section 348 or annual catch entitlement under section 347,—
 

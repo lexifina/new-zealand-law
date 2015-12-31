@@ -14,7 +14,7 @@
 
 - **(5)** The Minister may, by notice in the *Gazette*, prohibit all or any fishing or fishing methods in an area either—
 
-  - **(a)** under subsection (1)(a), for the purpose of ensuring the maximum allowable fishing-related mortality level set by the relevant population management plan is not exceeded; or
+  - **(a)** under subsection (1)﻿(a), for the purpose of ensuring the maximum allowable fishing-related mortality level set by the relevant population management plan is not exceeded; or
 
   - **(b)** under subsection (2), for the purpose of ensuring that any limit on fishing-related mortality is not exceeded.
 

@@ -30,5 +30,5 @@
 
 ## History
 
-- Section 293(2)(c): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 293(2)﻿(c): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 293(5): amended, on 1 October 2001, by section 29 of the Fisheries Amendment Act 2001 (2001 No 65).

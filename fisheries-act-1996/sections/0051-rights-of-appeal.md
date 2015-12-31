@@ -6,7 +6,7 @@
 
   - **(b)** in any case,—
 
-    - **(i)** a decision of the chief executive to the effect that the person is or is not eligible to receive provisional catch history under section 32(1)(a) either because that person held or did not hold a fishing permit or high seas fishing permit (or authorisation referred to in section 45(a)(i)) or controlled fishery licence at any time during the applicable qualifying year or years; or
+    - **(i)** a decision of the chief executive to the effect that the person is or is not eligible to receive provisional catch history under section 32(1)﻿(a) either because that person held or did not hold a fishing permit or high seas fishing permit (or authorisation referred to in section 45(a)﻿(i)) or controlled fishery licence at any time during the applicable qualifying year or years; or
 
     - **(ii)** a decision of the chief executive to the effect that the person has, or does not have, eligible catch in the qualifying year or years entitling the person to be allocated provisional catch history; or
 
@@ -16,11 +16,11 @@
 
       - **(B)** the chief executive has excluded fish, aquatic life, or seaweed that was lawfully taken and lawfully reported in eligible returns from the person's eligible catch; or
 
-    - **(iv)** a decision of the chief executive to the effect that the person is or is not eligible to be allocated quota under paragraph (b)(i) or paragraph (b)(ii)(A) of section 35(1) either because that person held or did not hold a fishing permit or high seas fishing permit (or authorisation referred to in section 45(a)(i)) or controlled fishery licence as at the date of the publication of the notice under section 18 declaring the stock to be a quota management stock; or
+    - **(iv)** a decision of the chief executive to the effect that the person is or is not eligible to be allocated quota under paragraph (b)﻿(i) or paragraph (b)﻿(ii)﻿(A) of section 35(1) either because that person held or did not hold a fishing permit or high seas fishing permit (or authorisation referred to in section 45(a)﻿(i)) or controlled fishery licence as at the date of the publication of the notice under section 18 declaring the stock to be a quota management stock; or
 
     - **(v)** an allocation of provisional catch history that is different from the amount to which the person is entitled under section 34.
 
-- **(2)** Any person notified by the chief executive under section 36(1)(c)(ii) that he or she is not eligible to receive provisional catch history because of the operation of section 32(1)(b) may, on or before the date specified in the notification to that person,—
+- **(2)** Any person notified by the chief executive under section 36(1)﻿(c)﻿(ii) that he or she is not eligible to receive provisional catch history because of the operation of section 32(1)﻿(b) may, on or before the date specified in the notification to that person,—
 
   - **(a)** apply to the High Court for a declaration as to whether that person is, or is not, an overseas person; and
 
@@ -34,10 +34,10 @@
 
 ## History
 
-- Section 51(1): amended, on 1 October 2004, by section 24(1)(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 51(1)(a): repealed, on 1 October 2004, by section 24(1)(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 51(1)(b): amended, on 1 October 2004, by section 24(1)(c) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 51(1)(b)(i): amended, on 1 October 2004, by section 24(1)(d) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 51(1)(b)(iv): amended, on 1 October 2004, by section 24(1)(d) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 51(2): amended, on 1 October 2004, by section 24(2)(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 51(2): amended, on 1 October 2004, by section 24(2)(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 51(1): amended, on 1 October 2004, by section 24(1)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 51(1)﻿(a): repealed, on 1 October 2004, by section 24(1)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 51(1)﻿(b): amended, on 1 October 2004, by section 24(1)﻿(c) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 51(1)﻿(b)﻿(i): amended, on 1 October 2004, by section 24(1)﻿(d) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 51(1)﻿(b)﻿(iv): amended, on 1 October 2004, by section 24(1)﻿(d) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 51(2): amended, on 1 October 2004, by section 24(2)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 51(2): amended, on 1 October 2004, by section 24(2)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

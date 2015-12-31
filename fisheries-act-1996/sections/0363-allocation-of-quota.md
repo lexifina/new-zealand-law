@@ -16,21 +16,21 @@
 
   - **(f)** the reference in section 44(1) to 20 000 000 shares of individual transferable quota shall be read as a reference to an amount of individual transferable quota equivalent to 20% of the total allowable commercial catch:
 
-  - **(fa)** the reference in section 44(3)(a) to 80 000 000 quota shares must be read as a reference to an amount of quota equivalent to 80% of the total allowable commercial catch:
+  - **(fa)** the reference in section 44(3)﻿(a) to 80 000 000 quota shares must be read as a reference to an amount of quota equivalent to 80% of the total allowable commercial catch:
 
   - **(g)** the reference in section 46 to levies payable under Part 14 or to deemed value amounts shall be read as references to levies payable under the Fisheries Act 1983 and to deemed values demanded under section 28ZD of the Fisheries Act 1983, respectively, until the commencement of Part 14 or Part 4, as the case may be:
 
-  - **(h)** section 47(1)(a) shall be read as if the words the number of shares the quota weight equivalent of were omitted, and there were substituted the words an amount of individual transferable quota:
+  - **(h)** section 47(1)﻿(a) shall be read as if the words the number of shares the quota weight equivalent of were omitted, and there were substituted the words an amount of individual transferable quota:
 
-  - **(i)** section 47(1)(b) shall be read as if the words the number of shares that bears the same proportion to the 80 000 000 shares of quota were omitted, and there were substituted the words an amount of individual transferable quota that bears the same proportion to the 80% of the total allowable commercial catch:
+  - **(i)** section 47(1)﻿(b) shall be read as if the words the number of shares that bears the same proportion to the 80 000 000 shares of quota were omitted, and there were substituted the words an amount of individual transferable quota that bears the same proportion to the 80% of the total allowable commercial catch:
 
-  - **(j)** section 50B(2)(b)(i) must be read as if the words the number of shares the quota weight equivalent of were omitted, and there were substituted the words an amount of quota:
+  - **(j)** section 50B(2)﻿(b)﻿(i) must be read as if the words the number of shares the quota weight equivalent of were omitted, and there were substituted the words an amount of quota:
 
-  - **(k)** the reference in section 50B(2)(b)(ii) to 100 000 000 quota shares must be read as a reference to an amount of quota equivalent to 100% of the total allowable commercial catch:
+  - **(k)** the reference in section 50B(2)﻿(b)﻿(ii) to 100 000 000 quota shares must be read as a reference to an amount of quota equivalent to 100% of the total allowable commercial catch:
 
-  - **(l)** the reference in section 50D(2)(a) to a rate per quota share must be read as a reference to a rate per tonne:
+  - **(l)** the reference in section 50D(2)﻿(a) to a rate per quota share must be read as a reference to a rate per tonne:
 
-  - **(m)** the reference in section 50D(2)(b) to 20 000 000 quota shares must be read as a reference to an amount of quota equivalent to 20% of the total allowable commercial catch:
+  - **(m)** the reference in section 50D(2)﻿(b) to 20 000 000 quota shares must be read as a reference to an amount of quota equivalent to 20% of the total allowable commercial catch:
 
   - **(n)** the references in sections 50E and 50F(1) to 80 000 000 quota shares must be read as references to an amount of quota equivalent to 80% of the total allowable commercial catch:
 
@@ -38,9 +38,9 @@
 
   - **(p)** the reference in section 50G to the rate per quota share must be read as a reference to the rate per tonne:
 
-  - **(q)** section 53(3)(a) must be read as if the words the number of shares the quota weight equivalent of were omitted, and there were substituted the words an amount of quota:
+  - **(q)** section 53(3)﻿(a) must be read as if the words the number of shares the quota weight equivalent of were omitted, and there were substituted the words an amount of quota:
 
-  - **(r)** the reference in section 53(3)(b) to 80 000 000 must be read as a reference to the number of tonnes that is 80% of the current total allowable commercial catch:
+  - **(r)** the reference in section 53(3)﻿(b) to 80 000 000 must be read as a reference to the number of tonnes that is 80% of the current total allowable commercial catch:
 
   - **(s)** the reference in paragraph (a) of the definition of encumbered in section 2(1)—
 
@@ -60,16 +60,16 @@
 
 - Section 363(1): amended, on 1 October 2004, by section 58 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 363(1): amended, on 1 July 2000, by section 14(1) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)(b): repealed, on 1 October 1999, by section 31(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)(fa): inserted, on 1 July 2000, by section 14(2) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)(j): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)(k): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)(l): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)(m): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)(n): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)(o): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)(p): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)(q): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)(r): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
-- Section 363(2)(s): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(b): repealed, on 1 October 1999, by section 31(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(fa): inserted, on 1 July 2000, by section 14(2) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(j): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(k): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(l): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(m): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(n): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(o): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(p): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(q): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(r): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 363(2)﻿(s): added, on 1 July 2000, by section 14(3) of the Fisheries Amendment Act 2000 (2000 No 20).
 - Section 363(4): added, on 29 September 2000, by section 32 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

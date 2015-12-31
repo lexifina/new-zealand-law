@@ -6,7 +6,7 @@
 
   - **(b)** by notice in writing to any person other than an approved service delivery organisation, any rights and obligations of an approved service delivery organisation under any agreement or arrangement (including an employment contract) with that person that relate to the performance or exercise of those functions, duties, or powers.
 
-- **(2)** The Minister must send a copy of a notice given under subsection (1)(b) to the approved service delivery organisation.
+- **(2)** The Minister must send a copy of a notice given under subsection (1)﻿(b) to the approved service delivery organisation.
 
 - **(3)** In this section and sections 296I to 296N,—
 
@@ -16,7 +16,7 @@
 
   - **(b)** includes all intellectual property rights, including (without limitation) rights relating to circuit layouts and semi-conductor chip products, confidential information, copyright, geographical indications, patents, plant varieties, registered designs, registered and unregistered trade marks, and service marks
 
-  **specified person** means a person to whom a notice is given under subsection (1)(a) or (b) or subsection (2).
+  **specified person** means a person to whom a notice is given under subsection (1)﻿(a) or (b) or subsection (2).
 
 ## History
 

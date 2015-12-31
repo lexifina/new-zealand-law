@@ -21,9 +21,9 @@
 ## History
 
 - Section 186ZK: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 186ZK(2)(c): amended, on 1 October 2011, by section 22(1) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZK(2)(d): amended, on 1 October 2011, by section 22(2) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZK(2)(d): amended, on 1 October 2011, by section 22(3) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZK(2)(e): amended, on 1 October 2011, by section 22(4) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZK(2)(f): amended, on 1 October 2011, by section 22(5) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZK(2)(g): added, on 1 October 2011, by section 22(6) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZK(2)﻿(c): amended, on 1 October 2011, by section 22(1) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZK(2)﻿(d): amended, on 1 October 2011, by section 22(2) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZK(2)﻿(d): amended, on 1 October 2011, by section 22(3) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZK(2)﻿(e): amended, on 1 October 2011, by section 22(4) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZK(2)﻿(f): amended, on 1 October 2011, by section 22(5) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZK(2)﻿(g): added, on 1 October 2011, by section 22(6) of the Fisheries Amendment Act 2011 (2011 No 68).

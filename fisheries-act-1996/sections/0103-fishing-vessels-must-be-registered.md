@@ -42,9 +42,9 @@
 
   - **(d)** Labour Inspectors within the meaning of the Employment Relations Act 2000 may exercise their powers under that Act and under the enactments referred to in paragraph (a) within New Zealand fisheries waters in respect of any person deemed to be an employee or employer by virtue of paragraph (a) or paragraph (b):
 
-  - **(e)** if the operator of any vessel is not the employer by virtue of paragraph (b), then, notwithstanding any responsibility that may rest with the employer, the authorised agent referred to in subsection (2)(c) shall be responsible under the enactments referred to in paragraph (a) for providing any information and records to any Labour Inspector exercising powers under those Acts:
+  - **(e)** if the operator of any vessel is not the employer by virtue of paragraph (b), then, notwithstanding any responsibility that may rest with the employer, the authorised agent referred to in subsection (2)﻿(c) shall be responsible under the enactments referred to in paragraph (a) for providing any information and records to any Labour Inspector exercising powers under those Acts:
 
-  - **(f)** the authorised agent referred to in subsection (2)(c) may be served with any documents requiring service under any of the enactments referred to in paragraph (a), and such service shall be deemed to be service on the employer:
+  - **(f)** the authorised agent referred to in subsection (2)﻿(c) may be served with any documents requiring service under any of the enactments referred to in paragraph (a), and such service shall be deemed to be service on the employer:
 
   - **(g)** the Employment Relations Authority and the Employment Court may exercise jurisdiction in respect of any employment relationship that arises by virtue of paragraph (a) or paragraph (b) as if it were a lawful employment relationship subject to New Zealand law.
 
@@ -66,18 +66,18 @@
 
 ## History
 
-- Section 103(1)(c): replaced, on 8 August 2014, by section 4(1) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 103(2)(b): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 103(1)﻿(c): replaced, on 8 August 2014, by section 4(1) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 103(2)﻿(b): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 103(3): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 103(4): amended, on 8 August 2014, by section 4(2) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 103(4): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 103(4A): inserted, on 8 August 2014, by section 4(3) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 103(5): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 103(5): amended, on 1 October 2001, by section 38(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 103(5)(a): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 103(5)(d): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 103(5)(g): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 103(6)(a): substituted, on 1 October 2001, by section 12 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 103(6)(ba): inserted, on 8 August 2014, by section 4(4) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 103(5)﻿(a): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 103(5)﻿(d): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 103(5)﻿(g): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 103(6)﻿(a): substituted, on 1 October 2001, by section 12 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 103(6)﻿(ba): inserted, on 8 August 2014, by section 4(4) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 103(6AA): inserted, on 8 August 2014, by section 4(5) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 103(6A): inserted, on 1 October 2001, by section 38(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

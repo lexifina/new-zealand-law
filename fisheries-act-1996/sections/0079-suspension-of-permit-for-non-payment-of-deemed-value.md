@@ -43,5 +43,5 @@
 ## History
 
 - Section 79: substituted, on 1 October 2001, by section 14(1) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 79(6)(a): substituted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
-- Section 79(6)(b): substituted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 79(6)﻿(a): substituted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 79(6)﻿(b): substituted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

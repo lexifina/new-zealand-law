@@ -14,7 +14,7 @@
 
   - **(b)** state the period, which must not be less than 60 clear days after the notice is given, for A to make the application.
 
-- **(4)** A caveat that is directed to be registered under subsection (2)(a) must remain on the register until removed by direction of the chief executive or order of the court pursuant to an application by A for a declaration under subsection (3)(a).
+- **(4)** A caveat that is directed to be registered under subsection (2)﻿(a) must remain on the register until removed by direction of the chief executive or order of the court pursuant to an application by A for a declaration under subsection (3)﻿(a).
 
 - **(5)** If A fails to apply for a declaration within the time stipulated in the notice, the relevant interest in fishing quota is forfeit to the Crown without compensation at the end of that period.
 

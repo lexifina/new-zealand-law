@@ -26,7 +26,7 @@
 
     - **(ii)** that is not inconsistent with the objective of maintaining the stock at or above, or moving the stock towards or above, a level that can produce the maximum sustainable yield.
 
-- **(3)** In considering the way in which and rate at which a stock is moved towards or above a level that can produce maximum sustainable yield under subsection (2)(b) or (c), or (2A) (if applicable), the Minister shall have regard to such social, cultural, and economic factors as he or she considers relevant.
+- **(3)** In considering the way in which and rate at which a stock is moved towards or above a level that can produce maximum sustainable yield under subsection (2)﻿(b) or (c), or (2A) (if applicable), the Minister shall have regard to such social, cultural, and economic factors as he or she considers relevant.
 
 - **(4)** The Minister may from time to time, by notice in the *Gazette*, vary any total allowable catch set for any quota management stock under this section by increasing or reducing the total allowable catch.
   When considering any variation, the Minister is to have regard to the matters specified in subsections (2), (2A) (if applicable), and (3).
@@ -46,7 +46,7 @@
 ## History
 
 - Section 13(1): amended, on 23 June 1998, by section 4(1) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 13(2)(b): substituted, on 23 June 1998, by section 4(2) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 13(2)﻿(b): substituted, on 23 June 1998, by section 4(2) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 13(2A): inserted, on 28 September 2008, by section 4(1) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
 - Section 13(3): amended, on 28 September 2008, by section 4(2) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).
 - Section 13(4): amended, on 28 September 2008, by section 4(3) of the Fisheries Act 1996 Amendment Act 2008 (2008 No 96).

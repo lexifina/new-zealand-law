@@ -190,6 +190,7 @@
 - [Section 72: Dumping of fish prohibited](sections/0072-dumping-of-fish-prohibited.md)
 - [Section 73: Offence to transfer used annual catch entitlement](sections/0073-offence-to-transfer-used-annual-catch-entitlement.md) *(repealed)*
 - [Section 74: Minimum holdings of annual catch entitlement](sections/0074-minimum-holdings-of-annual-catch-entitlement.md)
+- [Section 74A: Orders under section 74(7) are confirmable instruments](sections/0074a-orders-under-section-74-7-are-confirmable-instruments.md)
 
 *Deemed values*
 

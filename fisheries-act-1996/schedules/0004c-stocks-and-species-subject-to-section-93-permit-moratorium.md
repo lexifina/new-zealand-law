@@ -50,7 +50,7 @@
 
 > Schedule 4C: amended, on 1 October 2006, by clause 7(1) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2005 (SR 2005/347).
 
-> Schedule 4C: amended, on 1 April 2006, by clause 7(1)(b) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005 (SR 2005/15).
+> Schedule 4C: amended, on 1 April 2006, by clause 7(1)﻿(b) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice 2005 (SR 2005/15).
 
 > Schedule 4C: amended, on 23 December 2005, by clause 5(a) of the Fisheries (Stocks Determined Not to be Subject to Quota Management System) Notice 2005 (SR 2005/349).
 

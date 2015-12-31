@@ -36,7 +36,7 @@
 
   - **(e)** is the number of quota shares to be transferred from the Crown to the eligible person in accordance with this section.
 
-- **(3)** Every person who was, immediately before the commencement of this section, entitled to quota under section 28OE(1)(a) of the Fisheries Act 1983 is entitled to a preferential allocation right equivalent to the amount (in kilogrammes) of the reduction in that person's provisional maximum individual transferable quota for the stock under section 28N of that Act less the amount (in kilogrammes) of any quota allocated to that person under section 28OE(1)(a) of that Act, but that preferential allocation right (which entitles the holder to receive quota shares under subsection (2))—
+- **(3)** Every person who was, immediately before the commencement of this section, entitled to quota under section 28OE(1)﻿(a) of the Fisheries Act 1983 is entitled to a preferential allocation right equivalent to the amount (in kilogrammes) of the reduction in that person's provisional maximum individual transferable quota for the stock under section 28N of that Act less the amount (in kilogrammes) of any quota allocated to that person under section 28OE(1)﻿(a) of that Act, but that preferential allocation right (which entitles the holder to receive quota shares under subsection (2))—
 
   - **(a)** shall have effect only while that person continues to be registered on the Quota Register as the owner of shares for that stock, and those shares have been continuously owned by that person since the commencement of this section; and
 
@@ -76,7 +76,7 @@
 
 ## History
 
-- Section 23(3)(a): amended, on 1 October 2001, by section 5(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 23(3)﻿(a): amended, on 1 October 2001, by section 5(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 23(4): substituted, on 1 October 2001, by section 5(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 23(4A): inserted, on 1 October 2001, by section 5(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 23(4B): inserted, on 1 October 2001, by section 5(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

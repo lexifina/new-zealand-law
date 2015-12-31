@@ -24,20 +24,20 @@
 
   - **(a)** means a lawfully completed catch landing return or a catch, effort, and landing return as referred to in the Fisheries (Reporting) Regulations 2001 or the Fisheries (Reporting) Regulations 1990 that—
 
-    - **(i)** in the case of any stock referred to in subparagraph (ii) or subparagraph (iii) of subsection (1)(a), was given to the chief executive on or before the 15th day after the close of each applicable qualifying year; or
+    - **(i)** in the case of any stock referred to in subparagraph (ii) or subparagraph (iii) of subsection (1)﻿(a), was given to the chief executive on or before the 15th day after the close of each applicable qualifying year; or
 
     - **(ii)** in any other case, was given to the chief executive on or before 15 October 1994:
 
   - **(b)** includes, in relation to any highly migratory species, any lawfully completed return that—
 
-    - **(i)** is of a kind required by or under section 113K, or recognised for the purposes of this section by regulations made under section 297(1)(ha); and
+    - **(i)** is of a kind required by or under section 113K, or recognised for the purposes of this section by regulations made under section 297(1)﻿(ha); and
 
-    - **(ii)** was given to the chief executive on or before the 15th day after the close of each applicable qualifying year, or on or before such later date as may be specified for the purpose by regulations made under section 297(1)(ha).
+    - **(ii)** was given to the chief executive on or before the 15th day after the close of each applicable qualifying year, or on or before such later date as may be specified for the purpose by regulations made under section 297(1)﻿(ha).
 
 ## History
 
-- Section 32(1): amended, on 1 October 2004, by section 10(1)(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 32(1)(a)(i): repealed, on 1 October 2004, by section 10(1)(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 32(1)(a)(iii): substituted, on 1 October 2004, by section 10(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 32(1)(b): substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 32(1): amended, on 1 October 2004, by section 10(1)﻿(a) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 32(1)﻿(a)﻿(i): repealed, on 1 October 2004, by section 10(1)﻿(b) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 32(1)﻿(a)﻿(iii): substituted, on 1 October 2004, by section 10(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 32(1)﻿(b): substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 32(2): substituted, on 1 October 2004, by section 10(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

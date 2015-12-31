@@ -10,7 +10,7 @@
 
 - **(2)** For the purpose of section 79(1),—
 
-  - **(a)** any reduction in the annual deemed value amount owed by an applicant that results from the recalculation under subsection (1)(a) takes effect on the date that written notice of the recalculated amount is given under subsection (1)(b); and
+  - **(a)** any reduction in the annual deemed value amount owed by an applicant that results from the recalculation under subsection (1)﻿(a) takes effect on the date that written notice of the recalculated amount is given under subsection (1)﻿(b); and
 
   - **(b)** if a fishing permit ceases to be suspended because of the recalculation, the suspension ends no earlier than the date the written notice of the recalculated amount is given.
 

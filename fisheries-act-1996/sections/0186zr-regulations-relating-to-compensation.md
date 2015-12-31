@@ -6,9 +6,9 @@
 
   - **(b)** for the purposes of section 186ZQ, a methodology for calculating the loss in value of affected quota due to the aquaculture activities authorised by a coastal permit.
 
-- **(2)** The methodology prescribed under subsection (1)(a) must set out the type of data and analysis required for determining whether the proposed aquaculture activities or the fishing in respect of which the chief executive has made a reservation is of greater economic value to New Zealand.
+- **(2)** The methodology prescribed under subsection (1)﻿(a) must set out the type of data and analysis required for determining whether the proposed aquaculture activities or the fishing in respect of which the chief executive has made a reservation is of greater economic value to New Zealand.
 
-- **(3)** The methodology prescribed under subsection (1)(b) must—
+- **(3)** The methodology prescribed under subsection (1)﻿(b) must—
 
   - **(a)** provide for compensation to be calculated in proportion to the impact on fishing, including—
 

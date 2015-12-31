@@ -62,7 +62,7 @@
 
     - **(iv)** the places where such accounts, records, returns, and information are to be kept or provided:
 
-  - **(ha)** recognising, for the purposes of section 32(2)(b), any form of return or evidence of highly migratory species catch taken in an area outside New Zealand fisheries waters, and specifying any relevant date for the delivery of such return or evidence to the chief executive:
+  - **(ha)** recognising, for the purposes of section 32(2)﻿(b), any form of return or evidence of highly migratory species catch taken in an area outside New Zealand fisheries waters, and specifying any relevant date for the delivery of such return or evidence to the chief executive:
 
   - **(hb)** providing for the method of calculating provisional catch history for any highly migratory species to ensure consistency with the method used by an international fisheries organisation in determining New Zealand's national allocation for that species:
 
@@ -162,27 +162,27 @@
 
 ## History
 
-- Section 297(1)(b): repealed, on 1 October 2004, by section 55(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 297(1)(ca): replaced, on 8 August 2014, by section 15(1) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 297(1)(ga): inserted, on 9 September 1999, by section 66(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 297(1)(ha): inserted, on 1 October 2004, by section 55(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 297(1)(hb): inserted, on 1 October 2004, by section 55(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 297(1)(i)(iii): substituted, on 9 September 1999, by section 66(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 297(1)(m): substituted, on 9 September 1999, by section 66(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 297(1)(ma): inserted, on 1 October 2011, by section 25 of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 297(1)(mb): inserted, on 8 August 2014, by section 15(2) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 297(1)(na): inserted, on 9 September 1999, by section 66(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 297(1)(nb): inserted, on 9 September 1999, by section 66(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 297(1)(nb): amended, on 1 October 2004, by section 55(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 297(1)(nc): inserted, on 9 September 1999, by section 66(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 297(1)(nd): inserted, on 9 September 1999, by section 66(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 297(1)(o): amended, on 1 October 2001, by section 30 of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 297(1)(oa): inserted, on 1 May 2001, by section 26(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 297(1)(p): repealed, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 297(1)(q): amended, on 1 January 2005, by section 17 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 297(1)(qa): inserted, on 26 May 2001, by section 25 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 297(1)(r): repealed, on 9 September 1999, by section 66(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 297(1)(s): amended, on 1 May 2001, by section 26(3) of the Fisheries Act 1996 Amendment Act (No 2) Act 1999 (1999 No 103).
-- Section 297(1)(sa): inserted, on 9 September 1999, by section 66(6) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 297(1)(t): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)﻿(b): repealed, on 1 October 2004, by section 55(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 297(1)﻿(ca): replaced, on 8 August 2014, by section 15(1) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 297(1)﻿(ga): inserted, on 9 September 1999, by section 66(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)﻿(ha): inserted, on 1 October 2004, by section 55(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 297(1)﻿(hb): inserted, on 1 October 2004, by section 55(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 297(1)﻿(i)﻿(iii): substituted, on 9 September 1999, by section 66(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)﻿(m): substituted, on 9 September 1999, by section 66(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)﻿(ma): inserted, on 1 October 2011, by section 25 of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 297(1)﻿(mb): inserted, on 8 August 2014, by section 15(2) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 297(1)﻿(na): inserted, on 9 September 1999, by section 66(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)﻿(nb): inserted, on 9 September 1999, by section 66(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)﻿(nb): amended, on 1 October 2004, by section 55(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 297(1)﻿(nc): inserted, on 9 September 1999, by section 66(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)﻿(nd): inserted, on 9 September 1999, by section 66(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)﻿(o): amended, on 1 October 2001, by section 30 of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 297(1)﻿(oa): inserted, on 1 May 2001, by section 26(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 297(1)﻿(p): repealed, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 297(1)﻿(q): amended, on 1 January 2005, by section 17 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 297(1)﻿(qa): inserted, on 26 May 2001, by section 25 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 297(1)﻿(r): repealed, on 9 September 1999, by section 66(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)﻿(s): amended, on 1 May 2001, by section 26(3) of the Fisheries Act 1996 Amendment Act (No 2) Act 1999 (1999 No 103).
+- Section 297(1)﻿(sa): inserted, on 9 September 1999, by section 66(6) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)﻿(t): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(3): substituted, on 1 May 2001, by section 26(4) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

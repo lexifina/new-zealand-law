@@ -4,7 +4,7 @@
 
   **annual catch entitlement** means an annual catch entitlement allocated under any of sections 67, 67A, 68, 340, and 340A
 
-  **Annual Catch Entitlement Register** means the relevant Annual Catch Entitlement Register kept under section 124(1)(b)
+  **Annual Catch Entitlement Register** means the relevant Annual Catch Entitlement Register kept under section 124(1)﻿(b)
 
   **Aotearoa Fisheries Limited** has the meaning given to it in section 5 of the Maori Fisheries Act 2004
 
@@ -262,7 +262,7 @@
 
   **high seas fishing permit** means a permit issued under section 113H
 
-  **High Seas Permit Register** means the High Seas Permit Register kept under section 98(1)(c)
+  **High Seas Permit Register** means the High Seas Permit Register kept under section 98(1)﻿(c)
 
   **highly migratory species** means a species or stock listed in Schedule 4B
 
@@ -288,9 +288,9 @@
 
   **information principles** means the information principles set out in section 10
 
-  **infringement fee**, in relation to an infringement offence, means the appropriate infringement fee set in respect of that offence by regulations made under section 297(1)(nc)
+  **infringement fee**, in relation to an infringement offence, means the appropriate infringement fee set in respect of that offence by regulations made under section 297(1)﻿(nc)
 
-  **infringement offence** means an offence prescribed as an infringement offence against this Act by regulations made under section 297(1)(na)
+  **infringement offence** means an offence prescribed as an infringement offence against this Act by regulations made under section 297(1)﻿(na)
 
   **interest in fishing quota**, in sections 56 to 58B, has the meaning set out in section 57A(1)
 
@@ -434,7 +434,7 @@
 
   **quota management system** means the quota management system established under Part 4
 
-  **Quota Register** means the relevant Quota Register kept under section 124(1)(a)
+  **Quota Register** means the relevant Quota Register kept under section 124(1)﻿(a)
 
   **quota share** has the meaning given to it by section 42
 
@@ -687,7 +687,7 @@
 - Section 2(1) *Registrar*: repealed, on 9 September 1999, by section 2(6) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *relevant Ministers*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) *reservation*: inserted, on 1 January 2005, by section 4(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 2(1) *sale* paragraph (a)(iv): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 2(1) *sale* paragraph (a)﻿(iv): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 2(1) *scampi*: inserted, on 13 August 2004, by section 3 of the Fisheries Amendment Act (No 2) 2004 (2004 No 71).
 - Section 2(1) *settlement quota*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 2(1) *settlement quota interest*: inserted, on 29 November 2004, by section 214 of the Maori Fisheries Act 2004 (2004 No 78).

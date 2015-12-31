@@ -34,9 +34,9 @@
 
   - **(c)** any amendment to a notice under section 18 that involves a minor or technical correction only.
 
-- **(5A)** Without limiting subsection (5)(c), the Minister may amend a declaration under section 18 at any time before the allocation of provisional catch history under section 36, if the declaration was made on the basis of incorrect or misleading information, or as a result of a mistake.
+- **(5A)** Without limiting subsection (5)﻿(c), the Minister may amend a declaration under section 18 at any time before the allocation of provisional catch history under section 36, if the declaration was made on the basis of incorrect or misleading information, or as a result of a mistake.
 
-- **(6)** A provision in a regulation made under this Act, or in a notice given under section 15 or section 16 or a regulation made under section 186(2)(b), shall not be construed as altering a quota management area merely because it prohibits, limits, or restricts fishing in the quota management area.
+- **(6)** A provision in a regulation made under this Act, or in a notice given under section 15 or section 16 or a regulation made under section 186(2)﻿(b), shall not be construed as altering a quota management area merely because it prohibits, limits, or restricts fishing in the quota management area.
 
 - **(7)** Before making a declaration under section 18 or amending a declaration under subsection (5A), the Minister must consult the persons or organisations considered by the Minister to be representative of those classes of persons having an interest in the matters referred to in subsection (1).
 
@@ -47,7 +47,7 @@
 - Section 19(2A): inserted, on 1 October 2004, by section 6(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 19(3): amended, on 1 May 2001, by section 9(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 19(4): amended, on 1 May 2001, by section 9(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 19(5)(b): amended, on 1 May 2001, by section 9(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 19(5)﻿(b): amended, on 1 May 2001, by section 9(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 19(5A): inserted, on 1 May 2001, by section 9(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 19(5A): amended, on 27 March 2008, by section 5 of the Fisheries Amendment Act 2008 (2008 No 11).
 - Section 19(7): substituted, on 1 May 2001, by section 9(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

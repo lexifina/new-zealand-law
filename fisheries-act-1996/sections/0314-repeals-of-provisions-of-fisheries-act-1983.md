@@ -76,6 +76,6 @@
 
 ## History
 
-- Section 314(1)(a), (b), (c): not yet in force.
-- Section 314(1)(x): repealed (without coming into force), on 1 January 2005, by section 19(2) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
+- Section 314(1)﻿(a), (b), (c): not yet in force.
+- Section 314(1)﻿(x): repealed (without coming into force), on 1 January 2005, by section 19(2) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 (2004 No 109).
 - Section 314(4): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).

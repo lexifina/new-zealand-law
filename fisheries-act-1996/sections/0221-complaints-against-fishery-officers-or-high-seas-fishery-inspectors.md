@@ -22,7 +22,7 @@
 
   - **(b)** notify the fishery officer, or high seas fishery inspector, and the complainant of the chief executive's decision.
 
-- **(6)** If the chief executive is satisfied that a complaint may, if proven, amount to serious misconduct or serious neglect of duty, the investigator appointed under subsection (3)(b) to inquire into the complaint and report in accordance with subsection (4) shall be a person who—
+- **(6)** If the chief executive is satisfied that a complaint may, if proven, amount to serious misconduct or serious neglect of duty, the investigator appointed under subsection (3)﻿(b) to inquire into the complaint and report in accordance with subsection (4) shall be a person who—
 
   - **(a)** is not an employee of the Ministry; and
 
@@ -36,6 +36,6 @@
 
 - Section 221 heading: substituted, on 1 October 2001, pursuant to section 24 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 221(1): substituted, on 1 October 2001, by section 24(1) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 221(3)(a): amended, on 1 October 2001, by section 24(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Section 221(3)﻿(a): amended, on 1 October 2001, by section 24(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 221(4): amended, on 1 October 2001, by section 24(2) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 221(5): substituted, on 1 October 2001, by section 24(3) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

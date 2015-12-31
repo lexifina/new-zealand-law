@@ -21,6 +21,6 @@ In this Part, unless the context otherwise requires, **specified functions, duti
 ## History
 
 - Section 296A: inserted, on 9 September 1999, by section 65 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 296A(a)(ii): amended, on 1 January 2005, by section 14(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 296A(a)(iii): added, on 1 January 2005, by section 14(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 296A(a)﻿(ii): amended, on 1 January 2005, by section 14(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 296A(a)﻿(iii): added, on 1 January 2005, by section 14(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 296A(b): amended, on 1 January 2005, by section 14(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).

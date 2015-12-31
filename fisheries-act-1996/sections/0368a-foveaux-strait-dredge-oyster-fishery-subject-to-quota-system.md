@@ -34,7 +34,7 @@
 
   - **(a)** the references to kilogrammes in this Act must be read as references to oyster numbers; and
 
-  - **(b)** the references to greenweight or meatweight in section 305(a)(iii) must be read as references to oyster numbers.
+  - **(b)** the references to greenweight or meatweight in section 305(a)﻿(iii) must be read as references to oyster numbers.
 
 - **(11)** Notwithstanding anything in this Act or in any regulations made under this Act or under the Fisheries Act 1983, where any such regulations or any records, returns, or other documents prescribed by or referred to in such regulations contain a weight-related reference or requirement the chief executive may, by notice in the *Gazette* or by individual written notice to any affected fisher or other person affected, specify that any such reference or requirement is to be treated in any specified situation or for any specified purpose (and requiring the application, if appropriate, of any conversion factor specified under section 188(5) of this Act or section 3A(6) of the Fisheries Act 1983) as a reference to oyster numbers in the case of matters affecting the Foveaux Strait dredge oyster fishery, and the regulations, records, returns, or other documents are to have effect accordingly.
 
@@ -43,6 +43,6 @@
 ## History
 
 - Section 368A: inserted, on 1 April 1998, by section 10 of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
-- Section 368A(6)(a): amended, on 26 May 2001, by section 40(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
-- Section 368A(6)(b): amended, on 26 May 2001, by section 40(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 368A(6)﻿(a): amended, on 26 May 2001, by section 40(1) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 368A(6)﻿(b): amended, on 26 May 2001, by section 40(2) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 368A(10): substituted, on 9 September 1999, by section 82 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

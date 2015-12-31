@@ -8,7 +8,7 @@
 
 - **(2)** Subsection (1) does not—
 
-  - **(a)** prevent a regional council from taking into account the effects of aquaculture activities on fishing or fisheries resources when carrying out its functions under section 30(1)(d) of the Resource Management Act 1991; or
+  - **(a)** prevent a regional council from taking into account the effects of aquaculture activities on fishing or fisheries resources when carrying out its functions under section 30(1)﻿(d) of the Resource Management Act 1991; or
 
   - **(b)** prevent any coastal permit authorising aquaculture activities from being granted.
 

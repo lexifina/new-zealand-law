@@ -14,7 +14,7 @@
 
     - **(ii)** the reported catch for that stock (in kilogrammes) calculated in accordance with regulations made for that purpose under section 297, taken by that commercial fisher during the fishing year up to the end of the preceding month; and
 
-  - **(b)** calculate, in respect of each stock, whether that commercial fisher's annual catch entitlement referred to in paragraph (a)(i) exceeds that commercial fisher's reported catch referred to in paragraph (a)(ii).
+  - **(b)** calculate, in respect of each stock, whether that commercial fisher's annual catch entitlement referred to in paragraph (a)﻿(i) exceeds that commercial fisher's reported catch referred to in paragraph (a)﻿(ii).
 
 - **(1B)** As soon as practicable after the 15th day after the end of the fishing year for each stock, the chief executive must, in accordance with regulations made for that purpose under section 297, in respect of every commercial fisher,—
 
@@ -24,7 +24,7 @@
 
     - **(ii)** the reported catch for that stock (in kilogrammes), calculated in accordance with regulations made for that purpose under section 297, taken by that commercial fisher during the fishing year up to the end of the fishing year; and
 
-  - **(b)** calculate, in respect of each stock, whether that commercial fisher's annual catch entitlement referred to in paragraph (a)(i) exceeds that commercial fisher's reported catch referred to in paragraph (a)(ii).
+  - **(b)** calculate, in respect of each stock, whether that commercial fisher's annual catch entitlement referred to in paragraph (a)﻿(i) exceeds that commercial fisher's reported catch referred to in paragraph (a)﻿(ii).
 
 - **(2)** Following the calculation referred to in subsection (1A), the chief executive shall calculate the amount of interim deemed value that is to be demanded from, or remitted to, that commercial fisher in accordance with regulations made for the purpose under section 297 and thereafter shall demand or remit the amount, as the case may be.
 
@@ -66,13 +66,13 @@
 - Section 76(1): amended, on 20 April 2010, by section 4(1) of the Fisheries Amendment Act 2010 (2010 No 16).
 - Section 76(1A): inserted, on 1 October 2001, by section 27(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 76(1B): inserted, on 1 October 2001, by section 27(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 76(2): amended, on 1 October 2001, by section 27(2)(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 76(2): amended, on 1 October 2001, by section 27(2)(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(2): amended, on 1 October 2001, by section 27(2)﻿(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(2): amended, on 1 October 2001, by section 27(2)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 76(2A): inserted, on 1 October 2001, by section 27(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 76(2B): inserted, on 1 October 2001, by section 27(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 76(2C): inserted, on 1 October 2001, by section 27(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 76(3): amended, on 1 October 2001, by section 27(4)(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 76(3)(b): amended, on 1 October 2001, by section 27(4)(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 76(3)(c): repealed (without coming into force), on 1 October 2001, by section 27(4)(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(3): amended, on 1 October 2001, by section 27(4)﻿(a) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(3)﻿(b): amended, on 1 October 2001, by section 27(4)﻿(b) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 76(3)﻿(c): repealed (without coming into force), on 1 October 2001, by section 27(4)﻿(c) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 76(3A): inserted, on 1 October 2001, by section 27(5) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 76(6)(ab): inserted, on 20 April 2010, by section 4(2) of the Fisheries Amendment Act 2010 (2010 No 16).
+- Section 76(6)﻿(ab): inserted, on 20 April 2010, by section 4(2) of the Fisheries Amendment Act 2010 (2010 No 16).

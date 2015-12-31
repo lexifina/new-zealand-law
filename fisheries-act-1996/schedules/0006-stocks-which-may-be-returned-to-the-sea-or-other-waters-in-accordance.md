@@ -60,9 +60,9 @@
 
 > Schedule 6: amended, on 1 October 2006, by clause 3 of the Fisheries (Schedule 6) Order 2006 (SR 2006/242).
 
-> Schedule 6: amended, on 5 January 2006, by clause 4(1)(a) of the Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
+> Schedule 6: amended, on 5 January 2006, by clause 4(1)﻿(a) of the Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
 
-> Schedule 6: amended, on 5 January 2006, by clause 4(1)(b) of the Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
+> Schedule 6: amended, on 5 January 2006, by clause 4(1)﻿(b) of the Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
 
 > Schedule 6: amended, on 5 January 2006, by clause 4(2) of the Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
 

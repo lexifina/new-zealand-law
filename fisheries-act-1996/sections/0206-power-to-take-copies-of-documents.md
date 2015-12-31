@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 206(2): amended, on 1 October 2012, by section 250(6)(a) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 206(2): amended, on 1 October 2012, by section 250(6)(b) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 206(2): amended, on 1 October 2012, by section 250(6)﻿(a) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 206(2): amended, on 1 October 2012, by section 250(6)﻿(b) of the Search and Surveillance Act 2012 (2012 No 24).

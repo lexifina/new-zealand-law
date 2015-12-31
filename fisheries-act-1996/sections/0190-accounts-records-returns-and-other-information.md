@@ -6,7 +6,7 @@
 
   - **(b)** specify the manner and form in which such accounts, records, returns, and other information are to be kept and provided.
 
-- **(2)** Every person who fails to comply with a specification of the chief executive under subsection (1)(b) commits an offence and is liable to the penalty specified in section 252(3).
+- **(2)** Every person who fails to comply with a specification of the chief executive under subsection (1)﻿(b) commits an offence and is liable to the penalty specified in section 252(3).
 
 ## History
 

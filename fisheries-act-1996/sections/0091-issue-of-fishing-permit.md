@@ -12,7 +12,7 @@
 
   - **(c)** any stocks or species listed in Schedule 4C that are listed on a fishing permit held by the commercial fisher.
 
-- **(4)** Despite section 93 but subject to section 306 of the Ngāi Tahu Claims Settlement Act 1998, the chief executive may issue a fishing permit under this section for any beach cast seaweed, except seaweed to which section 89(2)(f) applies.
+- **(4)** Despite section 93 but subject to section 306 of the Ngāi Tahu Claims Settlement Act 1998, the chief executive may issue a fishing permit under this section for any beach cast seaweed, except seaweed to which section 89(2)﻿(f) applies.
 
 - **(5)** Before issuing a fishing permit to an applicant, the chief executive may require the applicant to provide a suitable third party guarantee, or bond, in an amount specified by the chief executive.
 

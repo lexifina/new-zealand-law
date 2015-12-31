@@ -10,7 +10,7 @@
 
   - **(d)** the person is found guilty, or admits the commission, of the infringement offence.
 
-- **(2)** The following are forfeit to the Crown unless (if subsection (1)(d) applies) the court for special reasons relating to the offence orders otherwise:
+- **(2)** The following are forfeit to the Crown unless (if subsection (1)﻿(d) applies) the court for special reasons relating to the offence orders otherwise:
 
   - **(a)** any fish of an amount or quantity not exceeding 3 times the amateur individual daily prescribed limit; and
 
@@ -19,4 +19,4 @@
 ## History
 
 - Section 255A: inserted, on 1 October 2001, by section 59 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 255A(1)(b): substituted, on 1 March 2007, by section 33 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 255A(1)﻿(b): substituted, on 1 March 2007, by section 33 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

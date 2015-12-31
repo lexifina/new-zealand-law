@@ -12,7 +12,7 @@
 
   - **(e)** publish a new notice under section 35(3).
 
-- **(2)** If the chief executive revokes a notice under subsection (1)(b),—
+- **(2)** If the chief executive revokes a notice under subsection (1)﻿(b),—
 
   - **(a)** the chief executive must notify, in writing, the person who was issued the notice of—
 
@@ -22,7 +22,7 @@
 
   - **(b)** all objections lodged under section 35(4) in respect of that notice must be treated as having been withdrawn.
 
-- **(3)** If the chief executive revokes a notice under subsection (1)(c),—
+- **(3)** If the chief executive revokes a notice under subsection (1)﻿(c),—
 
   - **(a)** the chief executive must publicly notify—
 

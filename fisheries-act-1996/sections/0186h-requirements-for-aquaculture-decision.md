@@ -38,9 +38,9 @@
 
   - **(c)** any other matters required by regulations to be included.
 
-- **(5)** The chief executive must include, in the notification under subsection (1)(d),—
+- **(5)** The chief executive must include, in the notification under subsection (1)﻿(d),—
 
-  - **(a)** the information specified in subsections (1)(b) and (c), (3), and (4), as appropriate; and
+  - **(a)** the information specified in subsections (1)﻿(b) and (c), (3), and (4), as appropriate; and
 
   - **(b)** information about where a copy of the determination or reservation can be obtained.
 

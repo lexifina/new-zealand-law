@@ -4,7 +4,7 @@
 
   - **(a)** on the approved form and be accompanied by the prescribed fee; and
 
-  - **(b)** within 6 months after the notification of the reservation under section 186H(2)(a) in relation to the coastal permit concerned.
+  - **(b)** within 6 months after the notification of the reservation under section 186H(2)﻿(a) in relation to the coastal permit concerned.
 
 - **(2)** However, the chief executive may give a person a further 3 months to lodge an aquaculture agreement if the chief executive is satisfied that—
 
@@ -16,9 +16,9 @@
 
   - **(a)** once to a person in respect of aquaculture activities in the same area; and
 
-  - **(b)** if the person concerned applies in writing to the chief executive not later than 1 month before the expiry of the 6-month period specified in subsection (1)(b).
+  - **(b)** if the person concerned applies in writing to the chief executive not later than 1 month before the expiry of the 6-month period specified in subsection (1)﻿(b).
 
-- **(4)** The period of 6 months referred to in subsection (1)(b) does not include—
+- **(4)** The period of 6 months referred to in subsection (1)﻿(b) does not include—
 
   - **(a)** any extension of the time granted under subsection (2); and
 
@@ -30,8 +30,8 @@
 
 ## History
 
-- Section 186ZI(1)(a): amended, on 1 October 2011, by section 19(1) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZI(1)(b): substituted, on 1 October 2011, by section 19(2) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZI(2)(a): amended, on 1 October 2011, by section 19(3) of the Fisheries Amendment Act 2011 (2011 No 68).
-- Section 186ZI(4)(c): added, on 1 October 2011, by section 19(4) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZI(1)﻿(a): amended, on 1 October 2011, by section 19(1) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZI(1)﻿(b): substituted, on 1 October 2011, by section 19(2) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZI(2)﻿(a): amended, on 1 October 2011, by section 19(3) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZI(4)﻿(c): added, on 1 October 2011, by section 19(4) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 186ZI(5): repealed, on 1 October 2011, by section 19(5) of the Fisheries Amendment Act 2011 (2011 No 68).

@@ -12,7 +12,7 @@
 
   - **(a)** a registration notice has been issued in error or an entry or endorsement has been made in error:
 
-  - **(b)** a misdescription has occurred in any entry in the register or any registration notice issued under section 159(1)(b):
+  - **(b)** a misdescription has occurred in any entry in the register or any registration notice issued under section 159(1)﻿(b):
 
   - **(c)** an instrument has been obtained fraudulently or wrongfully, or retained fraudulently or wrongfully.
 
@@ -21,5 +21,5 @@
 ## History
 
 - Section 165(1): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 165(1)(b): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 165(1)﻿(b): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 165(2): amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

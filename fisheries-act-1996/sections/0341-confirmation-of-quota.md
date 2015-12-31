@@ -10,7 +10,7 @@
 
 - **(2)** Where a person applies to the chief executive for a review of the details notified to that person under subsection (1), in accordance with the notice referred to in paragraph (c) of that subsection, the chief executive shall review those details as soon as reasonably practicable and confirm or modify the details.
 
-- **(3)** If a person has been notified under subsection (1) of details referred to in that section, but does not seek a review of those details before the close of the date specified in the notice for the purposes of the review, the details notified to the person shall, as from the date specified in the notice under subsection (1)(a), be deemed to be correct.
+- **(3)** If a person has been notified under subsection (1) of details referred to in that section, but does not seek a review of those details before the close of the date specified in the notice for the purposes of the review, the details notified to the person shall, as from the date specified in the notice under subsection (1)﻿(a), be deemed to be correct.
 
 - **(4)** For the purposes of subsection (1), the chief executive may notify details to the same person on 1 or more occasions and may state details as shown on the relevant register at different dates, but,—
 
@@ -20,7 +20,7 @@
 
   then the details which formed the subject of the relevant notification under subsection (1)—
 
-  - **(c)** shall not be reviewed under that subsection to the extent that the details relate to any period before the date specified in the notice under subsection (1)(a); and
+  - **(c)** shall not be reviewed under that subsection to the extent that the details relate to any period before the date specified in the notice under subsection (1)﻿(a); and
 
   - **(b)** shall not be the subject of any review under the Fisheries (Catch Against Quota) Regulations 1993.
 
@@ -34,7 +34,7 @@
 
 - **(6)** After the date notified in the *Gazette* under subsection (5), the chief executive may make such entries in the relevant register kept under section 28P of the Fisheries Act 1983 and do such other things as may be necessary for the purposes of—
 
-  - **(a)** giving effect to any decision under subsection (2) relating to any detail referred to in subsection (1)(a); or
+  - **(a)** giving effect to any decision under subsection (2) relating to any detail referred to in subsection (1)﻿(a); or
 
   - **(b)** giving effect to any translation of guaranteed maximum individual transferable quota or guaranteed maximum transferable term quota into individual transferable quota under section 342; or
 
@@ -44,7 +44,7 @@
 
 - **(8)** No notice referred to in subsection (7) shall be made before the date of the making of the Order in Council bringing section 66 into effect.
 
-- **(9)** Notwithstanding anything in the Fisheries Act 1983 or this Act, no transaction or lease referred to in subsection (5)(a) that was entered into at any time after the date specified by notice in the *Gazette* under subsection (5) shall have any effect under this Act.
+- **(9)** Notwithstanding anything in the Fisheries Act 1983 or this Act, no transaction or lease referred to in subsection (5)﻿(a) that was entered into at any time after the date specified by notice in the *Gazette* under subsection (5) shall have any effect under this Act.
 
 ## History
 

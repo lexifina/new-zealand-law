@@ -28,9 +28,9 @@
 
   **revoked notices** means—
 
-  - **(a)** the 1 or more notices revoked by the Minister's new notice under subsection (1)(a); or
+  - **(a)** the 1 or more notices revoked by the Minister's new notice under subsection (1)﻿(a); or
 
-  - **(b)** the 1 or more notices revoked by the chief executive's new notice under subsection (2)(a).
+  - **(b)** the 1 or more notices revoked by the chief executive's new notice under subsection (2)﻿(a).
 
 ## History
 

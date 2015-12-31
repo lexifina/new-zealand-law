@@ -52,14 +52,14 @@
 
     - **(ii)** by recommending the making of regulations under section 298.
 
-- **(5)** Without limiting subsection (4)(a), when setting or varying a catch limit (including a commercial catch limit) for any stock not within the quota management system, the Minister shall have regard to the matters referred to in section 13(2) or section 21(1) or both those sections, as the case may require.
+- **(5)** Without limiting subsection (4)﻿(a), when setting or varying a catch limit (including a commercial catch limit) for any stock not within the quota management system, the Minister shall have regard to the matters referred to in section 13(2) or section 21(1) or both those sections, as the case may require.
 
 ## History
 
-- Section 11(2)(b): amended, on 27 February 2000, by section 12 of the Hauraki Gulf Marine Park Act 2000 (2000 No 1).
-- Section 11(2)(c): substituted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 11(2)(ca): inserted, on 28 June 2013, by section 175 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
-- Section 11(2)(d): added, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 11(2)﻿(b): amended, on 27 February 2000, by section 12 of the Hauraki Gulf Marine Park Act 2000 (2000 No 1).
+- Section 11(2)﻿(c): substituted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 11(2)﻿(ca): inserted, on 28 June 2013, by section 175 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
+- Section 11(2)﻿(d): added, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 11(2A): inserted, on 9 September 1999, by section 5(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 11(4)(b): substituted, on 9 September 1999, by section 5(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 11(4)﻿(b): substituted, on 9 September 1999, by section 5(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 11(5): amended, on 23 June 1998, by section 3 of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).

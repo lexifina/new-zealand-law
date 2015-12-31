@@ -34,11 +34,11 @@
 
 - **(5)** Any condition imposed under subsection (1) takes effect from the date of notification.
 
-- **(6)** Subsections (6), (7), (8), and (10) of section 78 apply to person B and person B's fishing permit as if the condition had been imposed on person B under subsection (2) of that section (and conditions imposed on person B under this section or section 78(6)(b) are not affected by decisions under section 78(6) in relation to person A).
+- **(6)** Subsections (6), (7), (8), and (10) of section 78 apply to person B and person B's fishing permit as if the condition had been imposed on person B under subsection (2) of that section (and conditions imposed on person B under this section or section 78(6)﻿(b) are not affected by decisions under section 78(6) in relation to person A).
 
 - **(7)** Any conditions imposed on person B under this section or section 78(6) cease to apply—
 
-  - **(a)** when the commercial fisher referred to in section 78(1) complies with section 78(9)(a); or
+  - **(a)** when the commercial fisher referred to in section 78(1) complies with section 78(9)﻿(a); or
 
   - **(b)** at the close of the relevant fishing year,—
 

@@ -14,7 +14,7 @@
 
   - **(b)** enter, pass across, or remain upon any land for the purpose of observing any public place, including by the use of a visual surveillance device:
 
-  - **(c)** stop any person and examine any thing referred to in paragraph (a)(i) to (iv) that is in the possession of that person:
+  - **(c)** stop any person and examine any thing referred to in paragraph (a)﻿(i) to (iv) that is in the possession of that person:
 
   - **(d)** for the purposes of any examination under paragraph (a) or (c),—
 

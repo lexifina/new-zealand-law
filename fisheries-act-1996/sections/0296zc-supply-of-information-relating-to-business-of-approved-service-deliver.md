@@ -12,9 +12,9 @@
 
   - **(c)** knowingly omits any material particular in any information or data that the organisation is required to supply under this section.
 
-- **(4)** The penalty on conviction for an offence against subsection (3)(a) is set out in section 252(3).
+- **(4)** The penalty on conviction for an offence against subsection (3)﻿(a) is set out in section 252(3).
 
-- **(5)** The penalty on conviction for an offence against subsection (3)(b) or (c) is set out in section 252(1).
+- **(5)** The penalty on conviction for an offence against subsection (3)﻿(b) or (c) is set out in section 252(1).
 
 ## History
 

@@ -4,4 +4,4 @@ If any party to any proceedings under section 181 before a tribunal appointed un
 
 ## History
 
-- Section 182: amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 182: amended, on 2 September 1996, pursuant to section 6(2)﻿(a) of the Resource Management Amendment Act 1996 (1996 No 160).

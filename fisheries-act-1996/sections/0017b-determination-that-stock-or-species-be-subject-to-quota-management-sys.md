@@ -8,7 +8,7 @@
 
 - **(2)** The Minister must determine to make the stock or species concerned subject to the quota management system, unless he or she determines that the purpose of this Act would be better met by setting 1 or more sustainability measures under section 11 (other than a total allowable catch set under section 13 or section 14).
 
-- **(3)** Before determining whether the criteria in subsection (1)(a) or (b) have been satisfied, and before making a determination under subsection (2) the Minister must consult those persons or organisations considered by the Minister to be representative of the classes of persons who have an interest in the relevant determination.
+- **(3)** Before determining whether the criteria in subsection (1)﻿(a) or (b) have been satisfied, and before making a determination under subsection (2) the Minister must consult those persons or organisations considered by the Minister to be representative of the classes of persons who have an interest in the relevant determination.
 
 - **(4)** As soon as practicable after making a determination under subsection (2), the Minister must give his or her reasons for the determination in writing to any persons or organisations consulted under subsection (3).
 
@@ -39,5 +39,5 @@
 ## History
 
 - Section 17B: inserted, on 1 October 2004, by section 5 of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 17B(5)(b)(ii): substituted, on 27 March 2008, by section 4 of the Fisheries Amendment Act 2008 (2008 No 11).
-- Section 17B(5)(b)(iii): substituted, on 27 March 2008, by section 4 of the Fisheries Amendment Act 2008 (2008 No 11).
+- Section 17B(5)﻿(b)﻿(ii): substituted, on 27 March 2008, by section 4 of the Fisheries Amendment Act 2008 (2008 No 11).
+- Section 17B(5)﻿(b)﻿(iii): substituted, on 27 March 2008, by section 4 of the Fisheries Amendment Act 2008 (2008 No 11).

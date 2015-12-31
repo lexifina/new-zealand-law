@@ -39,8 +39,8 @@
 ## History
 
 - Section 255C: inserted, on 1 October 2001, by section 59 of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 255C(1)(b): amended, on 1 October 2004, by section 49(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 255C(2)(c): amended, on 1 January 2005, by section 12 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 255C(2)(d): added, on 1 January 2005, by section 12 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 255C(1)﻿(b): amended, on 1 October 2004, by section 49(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 255C(2)﻿(c): amended, on 1 January 2005, by section 12 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 255C(2)﻿(d): added, on 1 January 2005, by section 12 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 255C(3): substituted, on 1 October 2001, by section 25 of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 255C(4): added, on 1 October 2004, by section 49(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

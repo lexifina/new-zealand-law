@@ -40,9 +40,9 @@
 
     - **(iv)** the rights of review and appeal available to a person directly affected under section 106B.
 
-- **(8)** A period of suspension may be extended by the chief executive from time to time if he or she is satisfied that any conditions and requirements referred to in subsection (7)(b)(iii) have not been met, and subsection (7) (except paragraph (b)(iv)) (with the necessary modifications) applies to any extension of the suspension.
+- **(8)** A period of suspension may be extended by the chief executive from time to time if he or she is satisfied that any conditions and requirements referred to in subsection (7)﻿(b)﻿(iii) have not been met, and subsection (7) (except paragraph (b)﻿(iv)) (with the necessary modifications) applies to any extension of the suspension.
 
-- **(9)** The chief executive may lift the suspension of consent if satisfied that suspension conditions and requirements referred to in subsection (7)(b)(iii) have been met.
+- **(9)** The chief executive may lift the suspension of consent if satisfied that suspension conditions and requirements referred to in subsection (7)﻿(b)﻿(iii) have been met.
 
 - **(10)** A person commits an offence and is liable to the penalty set out in section 252(5) if the person uses a fishing vessel, or any tender of that fishing vessel, to take fish, aquatic life, or seaweed for sale while the chief executive's consent to registration of the vessel is suspended.
 

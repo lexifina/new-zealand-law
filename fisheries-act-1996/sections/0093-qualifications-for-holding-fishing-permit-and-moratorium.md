@@ -20,11 +20,11 @@
 
   - **(a)** the stock—
 
-    - **(i)** is of the same species as 1 or more of the stocks referred to in subsection (1)(a)(iii)(A) that were caught as a target stock (other than bycatch) during the period referred to in subsection (1)(a)(ii); and
+    - **(i)** is of the same species as 1 or more of the stocks referred to in subsection (1)﻿(a)﻿(iii)﻿(A) that were caught as a target stock (other than bycatch) during the period referred to in subsection (1)﻿(a)﻿(ii); and
 
     - **(ii)** was named in the fishing permit held by that person on 30 September 1992; or
 
-  - **(b)** in the case of a fishing permit issued to a person referred to in subsection (1)(b), the stock was named on the permit issued to that person under section 2(2) of the Fisheries Amendment Act 1994.
+  - **(b)** in the case of a fishing permit issued to a person referred to in subsection (1)﻿(b), the stock was named on the permit issued to that person under section 2(2) of the Fisheries Amendment Act 1994.
 
 - **(3)** In satisfying himself or herself on any matter under this section, the chief executive shall only have regard to information from fishing records or returns duly completed and provided before 15 October 1992 in the prescribed manner or in accordance with requirements made under section 66(3) of the Fisheries Act 1983.
 

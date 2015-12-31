@@ -44,7 +44,7 @@
 
   - **(b)** the burden of proving that any exception or excuse applies lies on the defendant.
 
-- **(7)** For the purposes of subsection (2)(c), fish, aquatic life, or seaweed is acquired or possessed by a licensed fish receiver in accordance with this subsection if the fish, aquatic life, or seaweed—
+- **(7)** For the purposes of subsection (2)﻿(c), fish, aquatic life, or seaweed is acquired or possessed by a licensed fish receiver in accordance with this subsection if the fish, aquatic life, or seaweed—
 
   - **(a)** is held by the licensed fish receiver for a person for storage or processing; and
 
@@ -78,4 +78,4 @@
 
 - Section 192(3): repealed, on 1 January 2005, by section 9 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 192(6A): inserted, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 192(10)(b): amended, on 1 October 2001, by section 23 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Section 192(10)﻿(b): amended, on 1 October 2001, by section 23 of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

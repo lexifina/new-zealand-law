@@ -1,8 +1,8 @@
 # Section 186ZQ: Determination of compensation
 
-- **(1)** In determining the compensation to be awarded to quota owners, an arbitrator must follow the methodology specified in any regulations made under section 186ZR(1)(b).
+- **(1)** In determining the compensation to be awarded to quota owners, an arbitrator must follow the methodology specified in any regulations made under section 186ZR(1)﻿(b).
 
-- **(2)** For the purposes of section 186ZR(3)(a)(ii), the holder of the coastal permit and quota owners may submit proposals to the arbitrator that set out the maximum extent to which complementary use may be made of the site concerned for particular quota stocks and aquaculture activities.
+- **(2)** For the purposes of section 186ZR(3)﻿(a)﻿(ii), the holder of the coastal permit and quota owners may submit proposals to the arbitrator that set out the maximum extent to which complementary use may be made of the site concerned for particular quota stocks and aquaculture activities.
 
 - **(3)** The level of compensation provided under subsection (1) must be the same for each quota share for each quota stock.
 

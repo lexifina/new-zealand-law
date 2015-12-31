@@ -1,6 +1,6 @@
 # Section 25B: Alteration of quota management areas without agreement of quota owners
 
-The Minister may recommend the alteration of any quota management area under section 25(1) without receiving a request from quota owners in accordance with section 25(2)(a) if the Minister—
+The Minister may recommend the alteration of any quota management area under section 25(1) without receiving a request from quota owners in accordance with section 25(2)﻿(a) if the Minister—
 
 - **(a)** has approved a plan that provides for all of the following matters:
 

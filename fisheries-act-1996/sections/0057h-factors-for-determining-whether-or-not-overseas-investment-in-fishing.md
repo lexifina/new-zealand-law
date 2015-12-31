@@ -4,7 +4,7 @@
 
   - **(a)** must consider all the factors in subsection (2) to determine which factor or factors (or parts of them) are relevant to the overseas investment; and
 
-  - **(b)** must determine whether the criterion in section 57G(1)(g) is met after having regard to those relevant factors; and
+  - **(b)** must determine whether the criterion in section 57G(1)﻿(g) is met after having regard to those relevant factors; and
 
   - **(c)** may, in doing so, determine the relative importance to be given to each relevant factor (or part).
 

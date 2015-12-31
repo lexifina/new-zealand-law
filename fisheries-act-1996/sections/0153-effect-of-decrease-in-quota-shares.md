@@ -10,7 +10,7 @@
 
   - **(b)** as a result of the deduction, the number of quota shares in that stock held by the owner is less than the total number of quota shares in that stock subject to a mortgage or caveat immediately before the deduction.
 
-- **(2)** Where a deduction referred to in subsection (1)(a)(i) is required and there are 1 or more mortgages or caveats registered over the quota shares owned by the quota owner, then the number of shares secured by any 1 or more of those mortgages or caveats must be reduced in the manner prescribed by regulations made under this Act in accordance with the quota share reduction principles set out in subsection (4).
+- **(2)** Where a deduction referred to in subsection (1)﻿(a)﻿(i) is required and there are 1 or more mortgages or caveats registered over the quota shares owned by the quota owner, then the number of shares secured by any 1 or more of those mortgages or caveats must be reduced in the manner prescribed by regulations made under this Act in accordance with the quota share reduction principles set out in subsection (4).
 
 - **(3)** If any quota owner, or the chief executive, has appealed under section 51 in relation to any stock, then, when the appeal is finally determined,—
 
@@ -20,7 +20,7 @@
 
   - **(c)** if, as a result of such transfers, the number of individual transferable quota shares in the relevant stock owned by the quota owner is less than the number of provisional individual transferable quota shares that were subject to the mortgage or caveat and there are 1 or more mortgages or caveats registered over the provisional individual transferable quota shares owned by the quota owner, then the number of shares secured by any 1 or more of those mortgages or caveats must be reduced in the manner prescribed by regulations made under this Act in accordance with the quota share reduction principles set out in subsection (4).
 
-- **(4)** The quota share reduction principles referred to in subsections (2) and (3)(c) are as follows:
+- **(4)** The quota share reduction principles referred to in subsections (2) and (3)﻿(c) are as follows:
 
   - **(a)** the total number of shares subject to any individual caveat may not exceed the total number of shares owned by the quota owner concerned:
 

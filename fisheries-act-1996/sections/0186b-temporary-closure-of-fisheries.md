@@ -20,7 +20,7 @@
 
   - **(b)** subject to paragraph (a), may be expressed to be in force for any particular year or period, or for any particular date or dates, or for any particular month or months of the year, week or weeks of the month, or day or days of the week.
 
-- **(5)** Nothing in subsection (4)(a) prevents a further notice being given under subsection (1) in respect of any stock and area before or on or about the expiry of an existing notice that relates to that stock and area.
+- **(5)** Nothing in subsection (4)﻿(a) prevents a further notice being given under subsection (1) in respect of any stock and area before or on or about the expiry of an existing notice that relates to that stock and area.
 
 - **(6)** Before giving a notice under subsection (1), the chief executive must—
 

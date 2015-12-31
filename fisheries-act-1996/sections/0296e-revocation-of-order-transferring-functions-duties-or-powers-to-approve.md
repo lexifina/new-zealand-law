@@ -16,7 +16,7 @@
 
     - **(ii)** failed to comply with an applicable direction under section 296Q; or
 
-    - **(iii)** failed to maintain an alternative arrangement under section 296D(1)(b); or
+    - **(iii)** failed to maintain an alternative arrangement under section 296D(1)﻿(b); or
 
     - **(iv)** failed to comply with a requirement under section 296D(3) to increase the amount of a monetary deposit or bond; or
 

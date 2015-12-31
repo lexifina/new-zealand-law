@@ -2,7 +2,7 @@
 
 *[repealed]*
 
-*Made under ss 50D(2)(a), 50G(1)*
+*Made under ss 50D(2)﻿(a), 50G(1)*
 
 ## History
 

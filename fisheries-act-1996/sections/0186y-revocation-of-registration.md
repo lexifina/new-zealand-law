@@ -6,7 +6,7 @@
 
   - **(b)** the chief executive is satisfied that the fish farmer has ceased to be entitled to be registered.
 
-- **(2)** The chief executive must not revoke the registration of a fish farmer under subsection (1)(b) unless the chief executive has—
+- **(2)** The chief executive must not revoke the registration of a fish farmer under subsection (1)﻿(b) unless the chief executive has—
 
   - **(a)** given the fish farmer concerned notice in writing of the proposed revocation and the grounds on which it is based; and
 

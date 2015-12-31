@@ -16,9 +16,9 @@
 
   - **(g)** the granting of consent is in the national interest, as determined by the relevant Ministers under section 57H.
 
-- **(2)** *See* section 57I in relation to subsection (1)(d) and (e).
+- **(2)** *See* section 57I in relation to subsection (1)﻿(d) and (e).
 
 ## History
 
 - Section 57G: inserted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).
-- Section 57G(1)(e): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 57G(1)﻿(e): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

@@ -6,7 +6,7 @@
 
   - **(b)** whose permit has been suspended under section 79A(1); or
 
-  - **(c)** who has been refused a permit under section 91(6)(c).
+  - **(c)** who has been refused a permit under section 91(6)﻿(c).
 
 - **(2)** Such a person may apply to a District Court to—
 

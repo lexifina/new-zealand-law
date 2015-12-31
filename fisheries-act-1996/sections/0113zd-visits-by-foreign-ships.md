@@ -18,8 +18,8 @@
 
 - Section 113ZD: inserted, on 1 May 2001, by section 16 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 113ZD(1): amended, on 1 October 2004, by section 41(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 113ZD(2)(a): amended, on 1 October 2004, by section 41(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
-- Section 113ZD(2)(b): substituted, on 1 October 2004, by section 41(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 113ZD(2)﻿(a): amended, on 1 October 2004, by section 41(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 113ZD(2)﻿(b): substituted, on 1 October 2004, by section 41(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 113ZD(3): amended, on 1 October 2004, by section 41(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 113ZD(4): amended, on 1 October 2004, by section 41(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 113ZD(5): substituted, on 1 October 2004, by section 41(4) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

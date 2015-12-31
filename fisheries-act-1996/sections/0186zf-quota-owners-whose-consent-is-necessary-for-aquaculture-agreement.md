@@ -14,7 +14,7 @@
 
 - **(3)** After an aquaculture agreement is registered, no person whose consent is contained in the agreement may revoke the consent, but the consent and the aquaculture agreement itself come to an end when the coastal permit to which they relate comes to an end, unless the coastal permit is replaced by a new permit in accordance with section 165ZH of the Resource Management Act 1991.
 
-- **(4)** For the purposes of this section, subsection (2) applies to the persons specified in that subsection as at 5 pm on the date on which the chief executive gives notice of a reservation under section 186H(2)(a) in relation to the coastal permit concerned.
+- **(4)** For the purposes of this section, subsection (2) applies to the persons specified in that subsection as at 5 pm on the date on which the chief executive gives notice of a reservation under section 186H(2)﻿(a) in relation to the coastal permit concerned.
 
 ## History
 
