@@ -26,13 +26,9 @@
 
 - **(3)** The Minister must not make that recommendation without first consulting with any persons or organisations that the Minister considers appropriate, having regard to the subject matter of the proposed regulations.
 
-- **(4)** Regulations made under subsection (1)﻿(ad) or (ae),—
+- **(4)**
 
-  - **(a)** if made on or before 30 June in any year, expire on the close of December of that year except in so far as they are expressly confirmed by Act of Parliament passed during that year; and
-
-  - **(b)** if made on or after 1 July in any year, expire on the close of 31 December in the following year except in so far as they are expressly confirmed by Act of Parliament passed before the end of that following year.
-
-- **(5)** The expiry of regulations under subsection (4) does not affect the validity of any act done pursuant to, or in accordance with, the regulations before the date on which the regulations expire.
+- **(5)**
 
 - **(6)** A failure to comply with subsection (3) does not affect the validity of any regulation made under this Act.
 
@@ -47,6 +43,6 @@
 - Section 73(1)﻿(ae): inserted, on 31 March 2002, by section 5(1) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 73(2): added, on 31 March 2002, by section 5(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 73(3): added, on 31 March 2002, by section 5(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 73(4): added, on 31 March 2002, by section 5(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 73(5): added, on 31 March 2002, by section 5(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(4): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 73(5): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 73(6): added, on 31 March 2002, by section 5(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
