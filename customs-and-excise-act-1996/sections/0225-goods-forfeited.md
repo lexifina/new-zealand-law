@@ -20,7 +20,7 @@
 
     - **(viii)** section 212 (which relates to possession or custody of uncustomed goods or prohibited imports):
 
-    - **(ix)** section 213 (which relates to purchase, sale, exchange, etc of uncustomed goods or prohibited imports):
+    - **(ix)** section 213 (which relates to purchase, sale, exchange, etc, of uncustomed goods or prohibited imports):
 
     - **(x)** section 214 (which relates to possession or control of concealed goods):
 

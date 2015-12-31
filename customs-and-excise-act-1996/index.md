@@ -17,7 +17,7 @@
 - [Section 7: Identity cards](sections/0007-identity-cards.md)
 - [Section 8: Customs flag](sections/0008-customs-flag.md)
 
-### Part 2: Customs places Customs controlled areas, and Customs-approved areas for storing exports
+### Part 2: Customs places, Customs controlled areas, and Customs-approved areas for storing exports
 
 > Part 2 heading: amended, on 2 July 2004, by section 4 of the Customs and Excise Amendment Act 2004 (2004 No 55).
 
@@ -213,8 +213,10 @@
 ### Part 5: Prohibited imports and prohibited exports
 
 - [Section 54: Prohibited imports](sections/0054-prohibited-imports.md)
+- [Section 54A: Orders are confirmable instruments](sections/0054a-orders-are-confirmable-instruments.md)
 - [Section 55: Duration of Orders in Council prohibiting imports](sections/0055-duration-of-orders-in-council-prohibiting-imports.md)
 - [Section 56: Prohibited exports](sections/0056-prohibited-exports.md)
+- [Section 56A: Orders are confirmable instruments](sections/0056a-orders-are-confirmable-instruments.md)
 - [Section 57: Duration of Orders in Council prohibiting exports](sections/0057-duration-of-orders-in-council-prohibiting-exports.md)
 - [Section 58: Production of licence or permit for goods](sections/0058-production-of-licence-or-permit-for-goods.md)
 
@@ -266,10 +268,11 @@
 - [Section 78: Power to amend Excise and Excise-equivalent Duties Table for certain purposes](sections/0078-power-to-amend-excise-and-excise-equivalent-duties-table-for-certain-p.md)
 - [Section 79: Indexation of rates of excise duty and excise-equivalent duty on alcoholic beverages and tobacco products](sections/0079-indexation-of-rates-of-excise-duty-and-excise-equivalent-duty-on-alcoh.md)
 - [Section 79AA: Increases of 10% on 1 January 2011 and 2012 must be made in or by Excise and Excise-equivalent Duties Table (Tobacco Products Indexation or Other) Amendment Orders 2010 and 2011](sections/0079aa-increases-of-10-on-1-january-2011-and-2012-must-be-made-in-or-by-excis.md) *(repealed)*
-- [Section 79AB: Rates of duties for tobacco products increased by 10% if not indexed on 1 January in 2013 to 2016](sections/0079ab-rates-of-duties-for-tobacco-products-increased-by-10-if-not-indexed-on.md)
+- [Section 79AB: Rates of duties for tobacco products increased by 10% if not indexed on 1 January in 2013 to 2016](sections/0079ab-rates-of-duties-for-tobacco-products-increased-by-10-if-not-indexed-on.md) *(repealed)*
 - [Section 79AC: Rates of duties on motor spirits increased by 3 cents on 1 July in 2013, 2014, and 2015](sections/0079ac-rates-of-duties-on-motor-spirits-increased-by-3-cents-on-1-july-in-201.md) *(repealed)*
 - [Section 79A: Power to alter rates of excise duty and excise-equivalent duty on motor spirits by Order in Council](sections/0079a-power-to-alter-rates-of-excise-duty-and-excise-equivalent-duty-on-moto.md)
-- [Section 80: Certain Orders in Council subject to confirmation](sections/0080-certain-orders-in-council-subject-to-confirmation.md)
+- [Section 80: Orders are confirmable instruments](sections/0080-orders-are-confirmable-instruments.md)
+- [Section 80A: Orders may be revoked or varied by resolution of House of Representatives](sections/0080a-orders-may-be-revoked-or-varied-by-resolution-of-house-of-representati.md)
 - [Section 81: Power of Governor-General in Council to suspend, remit, refund, or create exemptions from excise duties and excise-equivalent duties on goods supplied to certain organisations and their members](sections/0081-power-of-governor-general-in-council-to-suspend-remit-refund-or-create.md)
 
 *Miscellaneous duty provisions*
@@ -657,7 +660,7 @@
 - [Section 285: Additional provision relating to notices under this Act](sections/0285-additional-provision-relating-to-notices-under-this-act.md)
 - [Section 286: Regulations](sections/0286-regulations.md)
 - [Section 286A: Regulations relating to information sharing](sections/0286a-regulations-relating-to-information-sharing.md)
-- [Section 286B: Regulations made under section 286A to be confirmed](sections/0286b-regulations-made-under-section-286a-to-be-confirmed.md)
+- [Section 286B: Regulations are confirmable instruments](sections/0286b-regulations-are-confirmable-instruments.md)
 - [Section 287: Regulations for fees, charges, and expenses](sections/0287-regulations-for-fees-charges-and-expenses.md)
 - [Section 287A: Incorporation of provisions by reference in regulations](sections/0287a-incorporation-of-provisions-by-reference-in-regulations.md)
 - [Section 287B: Effect of amendments to, or replacement of, provisions incorporated by reference](sections/0287b-effect-of-amendments-to-or-replacement-of-provisions-incorporated-by-r.md)

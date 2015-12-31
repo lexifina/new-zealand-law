@@ -98,13 +98,9 @@
 
   - **(b)** on or subject to any other prescribed conditions.
 
-- **(5)** An Order in Council made under subsection (2) shall,—
+- **(5)**
 
-  - **(a)** if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
-
-  - **(b)** if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
-
-- **(6)** The expiry of an Order in Council under subsection (5) shall not affect the validity of any act done pursuant to or in accordance with the provisions of that Order in Council before the date on which the Order in Council expires in accordance with that subsection.
+- **(6)**
 
 - **(7)** No prohibition under this section applies to goods that are already loaded into the exporting craft at the time when the prohibition comes into force.
 
@@ -132,3 +128,5 @@
 - Section 56(2I): inserted, on 6 March 2007, by section 8(3) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(3)﻿(b): amended, on 6 March 2007, by section 8(4) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(4): amended, on 6 March 2007, by section 8(5) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(5): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 56(6): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).

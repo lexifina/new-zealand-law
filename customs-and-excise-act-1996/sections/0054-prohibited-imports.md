@@ -40,13 +40,9 @@
 
   - **(b)** on or subject to any other prescribed conditions.
 
-- **(5)** An Order in Council made under subsection (2) shall,—
+- **(5)**
 
-  - **(a)** if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
-
-  - **(b)** if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
-
-- **(6)** The expiry of an Order in Council under subsection (5) shall not affect the validity of any act done pursuant to or in accordance with the provisions of that Order in Council before the date on which the Order in Council expires in accordance with that subsection.
+- **(6)**
 
 - **(7)** No goods otherwise dutiable are exempt from duty because their importation is unlawful.
 
@@ -60,4 +56,6 @@
 - Section 54(1)﻿(ab): inserted, on 7 November 2015, by section 4(1) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
 - Section 54(1)﻿(ac): inserted, on 7 November 2015, by section 4(1) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
 - Section 54(1A): inserted, on 9 October 2002, by section 5(2) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 54(5): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 54(6): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 54(9): inserted, on 7 November 2015, by section 4(2) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).

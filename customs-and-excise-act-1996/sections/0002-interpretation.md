@@ -208,7 +208,7 @@
 
   - **(ba)** provisional safeguard duty, safeguard duty, and extended safeguard duty imposed under the Trade (Safeguard Measures) Act 2014:
 
-  - **(c)** a duty imposed pursuant to sections 14, 16, 17, 17A, or 17B of the Dumping and Countervailing Duties Act 1988, including a duty resulting from the application of section 18 or section 19 of that Act; and
+  - **(c)** a duty imposed pursuant to sections 14, 16, 17, 17A, or 17B of the Dumping and Countervailing Duties Act 1988, including a duty resulting from the application of section 18 or section 19 of that Act:
 
   - **(d)** a duty or tax imposed by section 12 of the Goods and Services Tax Act 1985:
 

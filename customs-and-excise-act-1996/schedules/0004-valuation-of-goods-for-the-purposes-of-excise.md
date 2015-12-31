@@ -20,7 +20,7 @@ Where the value of the goods cannot be determined under clause 1 for the reason 
 
 ## 4: Fair market value
 
-- **(1)** For the purposes of this section,—
+- **(1)** For the purposes of this clause,—
 
   - **(a)** the expression **identical goods** means goods that are the same in all respects, including physical characteristics, quality, and reputation, as the goods being valued, except for minor differences (if any) in appearance that do not affect the value of the goods:
 
