@@ -409,7 +409,7 @@
 - [Section 211: Fees, charges, and levies to constitute debt](sections/0211-fees-charges-and-levies-to-constitute-debt.md)
 - [Section 212: Penalties for failure to pay fee, charge, or levy](sections/0212-penalties-for-failure-to-pay-fee-charge-or-levy.md)
 - [Section 213: Dispute does not suspend obligation to pay fee, charge, levy, or penalty](sections/0213-dispute-does-not-suspend-obligation-to-pay-fee-charge-levy-or-penalty.md)
-- [Section 214: Levy regulations to be confirmed](sections/0214-levy-regulations-to-be-confirmed.md)
+- [Section 214: Levy regulations are confirmable instruments](sections/0214-levy-regulations-are-confirmable-instruments.md)
 
 #### Subpart 4: Payment of statutory debt
 

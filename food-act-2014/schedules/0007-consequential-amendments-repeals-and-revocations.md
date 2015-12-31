@@ -56,13 +56,9 @@ Section 4(1): insert in its appropriate alphabetical order:
 
 **food control plan** has the meaning given to it in the Food Act 2014
 
-.
-
 Definition of *Food Act regime* in section 4(1): repeal and substitute:
 
 **Food Act regime** means the regime under the Food Act 2014
-
-.
 
 Definition of *food safety programme* in section 4(1): repeal.
 
@@ -70,21 +66,15 @@ Definition of *Food Standards Code* in section 4(1): repeal and substitute:
 
 **Food Standards Code** has the same meaning as adopted joint food standard under the Food Act 2014
 
-.
-
 Section 4(1): insert in its appropriate alphabetical order:
 
 **national programme** has the meaning given to it in the Food Act 2014
-
-.
 
 Definition of *regulated animal product* in section 4(1): omit Food Act 1981 and substitute Food Act 2014.
 
 Section 4(1): insert in its appropriate alphabetical order:
 
 **risk-based measure** has the meaning given to it in the Food Act 2014
-
-.
 
 Section 6A(4) (as enacted by section 16 of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014): omit and substitute:
 
@@ -247,8 +237,6 @@ Section 161(5)﻿(a): insert after subparagraph (xib):
 
 - **(xie)** the Food Act 2014:
 
-.
-
 Section 161(5)﻿(e): omit safety programmes and substitute control plans.
 
 Section 161(5): add:
@@ -266,8 +254,6 @@ Paragraph (c)﻿(i) of the definition of **Ministry-related border management fu
 Paragraph (g) of the definition of *other investigating authority* in section 9: repeal and substitute:
 
 - **(g)** a food safety officer as defined in section 8(1) of the Food Act 2014:
-
-.
 
 ### Crown Proceedings Act 1950 (1950 No 54)
 
@@ -352,8 +338,6 @@ Section 9(3): repeal paragraph (f) and substitute the following paragraph:
 
 - **(f)** anything that is ordinarily used or represented for use as food or drink for human beings:
 
-.
-
 ### Sale and Supply of Alcohol Act 2012 (2012 No 120)
 
 Section 58(3): omit section 11C of the Food Act 1981 and substitute the Food Act 2014.
@@ -403,21 +387,15 @@ Section 4(1): insert in its appropriate alphabetical order:
 
 - **(e)** it has been processed in such a way that it is not wine or a wine product
 
-.
-
 Section 4(1): insert in their appropriate alphabetical order:
 
 **food control plan** has the meaning given to it in the Food Act 2014
 
 **national programme** has the meaning given to it in the Food Act 2014
 
-.
-
 Definition of *Food Act regime* in section 4(1): repeal and substitute:
 
 **Food Act regime** means the regime under the Food Act 2014
-
-.
 
 Definition of *food safety programme* in section 4(1): repeal.
 
@@ -434,8 +412,6 @@ Section 4(1): insert in its appropriate alphabetical order:
 - **(c)** it is made by a winemaker; and
 
 - **(d)** it is made at the place or area covered by the winemaker’s wine standards management plan or subject to an exemption under section 6 or 11 from the requirement to have such a plan
-
-.
 
 Definition of *wine product* in section 4(1): omit Food Act 1981 and substitute Food Act 2014.
 
@@ -528,8 +504,6 @@ New heading and sections 15A to 15C: insert after section 15:
 
   - **(b)** this Act does not apply to the operator.
 
-.
-
 Section 24: insert after subsection (4):
 
 - **(4A)** The operator of a registered wine standards management plan may suspend all or any operations under the plan for a minimum of 3 months and a maximum of 12 months.
@@ -591,8 +565,6 @@ Section 119(1): insert after paragraph (b):
 - **(bb)** for the purposes of section 15B, if it is appropriate to allow exemptions in the interests of avoiding unnecessary or undesirable duplication of equivalent duties or matters under this Act and the Food Act 2014, exempting persons from compliance with specified requirements imposed under either Act, or providing for their exemption, whether wholly, partly, or conditionally:
 
 - **(bc)** for the purposes of section 15B, prescribing any other matters relating to the registration of food control plans as wine standards management plans:
-
-.
 
 ### Part 2: Amendments to regulations and revocation of regulations
 
