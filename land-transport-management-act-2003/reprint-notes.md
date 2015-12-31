@@ -54,3 +54,5 @@ Land Transport Management Amendment Act 2004
 Land Transport Management Act Commencement Order 2004
 
 Local Government (Auckland) Amendment Act 2004 (2004 No 57): section 45
+
+Land Transport Management Act 2003 (2003 No 118): section 159(5)

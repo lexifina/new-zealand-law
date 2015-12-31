@@ -459,7 +459,7 @@
 - [Section 156: Transitional provisions for certain existing documents or activities](sections/0156-transitional-provisions-for-certain-existing-documents-or-activities.md)
 - [Section 157: Transitional provision for existing contracted public transport services](sections/0157-transitional-provision-for-existing-contracted-public-transport-servic.md)
 - [Section 158: Savings provisions](sections/0158-savings-provisions.md)
-- [Section 159: Transitional regulations](sections/0159-transitional-regulations.md)
+- [Section 159: Transitional regulations](sections/0159-transitional-regulations.md) *(repealed)*
 
 ### Schedules
 
