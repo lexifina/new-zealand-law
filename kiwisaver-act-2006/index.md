@@ -93,7 +93,7 @@
 - [Section 46: Employer may choose scheme for employees](sections/0046-employer-may-choose-scheme-for-employees.md)
 - [Section 47: When employer choice of KiwiSaver scheme is effective](sections/0047-when-employer-choice-of-kiwisaver-scheme-is-effective.md)
 - [Section 48: Effect of employer choice of KiwiSaver scheme](sections/0048-effect-of-employer-choice-of-kiwisaver-scheme.md)
-- [Section 49: Effect on existing members of change, etc, in employer chosen scheme](sections/0049-effect-on-existing-members-of-change-etc-in-employer-chosen-scheme.md)
+- [Section 49: Effect on existing members of change, etc, in employer’s chosen KiwiSaver scheme](sections/0049-effect-on-existing-members-of-change-etc-in-employers-chosen-kiwisaver.md)
 
 *Default KiwiSaver schemes*
 
@@ -149,6 +149,7 @@
 
 - [Section 64: Contribution rate](sections/0064-contribution-rate.md)
 - [Section 65: Contribution rates may be changed by Order in Council](sections/0065-contribution-rates-may-be-changed-by-order-in-council.md)
+- [Section 65A: Orders are confirmable instruments](sections/0065a-orders-are-confirmable-instruments.md)
 - [Section 66: Obligation to make deductions: general rule](sections/0066-obligation-to-make-deductions-general-rule.md)
 - [Section 66A: Obligation to make deductions: transitional rule](sections/0066a-obligation-to-make-deductions-transitional-rule.md) *(repealed)*
 - [Section 67: PAYE rules apply to deductions](sections/0067-paye-rules-apply-to-deductions.md)

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
+
 KiwiSaver Budget Measures Act 2015
 
 KiwiSaver (HomeStart) Amendment Act 2015
@@ -32,8 +34,6 @@ Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): sections 74–109
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): section 147
-
-Legislation Act 2012 (2012 No 119): section 77(3)
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): sections 228–238
 

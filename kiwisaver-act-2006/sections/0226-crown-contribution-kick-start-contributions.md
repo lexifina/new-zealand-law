@@ -6,7 +6,7 @@
 
 - **(1B)** Unless subsection (1C) applies, the date for the purposes of subsection (1A) is the last day of the 3-month period that starts on either the date under paragraph (a) or the date under paragraph (b)—
 
-  - **(a)** the date under this paragraph is the earlier of––
+  - **(a)** the date under this paragraph is the earlier of—
 
     - **(i)** the date, decided by the Commissioner, when the Commissioner receives the first contribution in respect of A, if A is a person to whom subpart 1 of Part 3 applies:
 

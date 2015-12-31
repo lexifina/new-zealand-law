@@ -242,7 +242,7 @@
 
     - **(ib)**
 
-    - **(ii)** payments that are income under section CF (1)﻿(b) to (e), (g), or (h) of that Act; and
+    - **(ii)** payments that are income under section CF1 (1)﻿(b) to (e), (g), or (h) of that Act; and
 
     - **(iii)** expenditure on account of an employee and allowances calculated by reference to reasonable actual costs, if the expenditure or allowances are for accommodation overseas or other costs of living overseas; and
 

@@ -20,7 +20,7 @@
 
 - **(5)** For the avoidance of doubt,—
 
-  - **(a)** the duty of good faith described in section 4 of the Employment Relations Act 2000 always applies when parties to an employment relationship bargain for terms and conditions relating to compulsory contributions and associated matters; and
+  - **(a)** the duty of good faith described in section 4 of the Employment Relations Act 2000 always applies when parties to an employment relationship bargain for terms and conditions relating to compulsory contributions and associated matters.
 
   - **(b)**
 

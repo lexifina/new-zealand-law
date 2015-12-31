@@ -102,7 +102,7 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
   - **(a)** the date on which the member reaches the New Zealand superannuation qualification age; or
 
-  - **(b)** the 5 year qualification date; or
+  - **(b)** the 5 year qualification date.
 
   - **(c)**
 
@@ -116,7 +116,7 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 
   - **(b)** the provider gives notice to the member that the person’s membership is terminated.
 
-- **(6)** For the purposes of these rules, **5 year qualification date** means the earliest of––
+- **(6)** For the purposes of these rules, **5 year qualification date** means the earliest of—
 
   - **(a)** the date that is 5 years after the day on which the member first became a member of a KiwiSaver scheme; or
 
@@ -200,7 +200,7 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
 ## 8: Withdrawal for purpose of purchase of first home
 
-- **(1)** This clause applies to a member if the member has not made a withdrawal under this clause before (whether or not from the member's current KiwiSaver scheme or from a KiwiSaver scheme to which the person previously belonged) and,––
+- **(1)** This clause applies to a member if the member has not made a withdrawal under this clause before (whether or not from the member's current KiwiSaver scheme or from a KiwiSaver scheme to which the person previously belonged) and,—
 
   - **(a)** at least 3 years have expired after the Commissioner received the first contribution in respect of the person (whether or not a contribution in relation to the scheme of which the member is currently a member); or
 
@@ -262,7 +262,7 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
     - **(ii)** has no reasonable expectation of being entitled to occupy the land as the principal place of residence for the person or the person’s family until the death of the person who currently occupies the land (the **occupier**) or the death of the occupier’s survivor.
 
-- **(6)** In this clause,––
+- **(6)** In this clause,—
 
   **dwellinghouse** means a building that is intended to have as its principal use occupation as a private residence
 
@@ -336,7 +336,7 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
 ## 9: Withdrawal on death
 
-If a member dies, the manager must,––
+If a member dies, the manager must,—
 
 - **(a)** on application by the member's personal representative, pay to that person an amount that is equal to the value of the member's accumulation at the date on which the application is accepted as part of the member's estate; or
 
@@ -480,11 +480,11 @@ If a member dies, the manager must,––
 
 - **(3)** As soon as practicable after receiving a satisfactory application, the manager must transfer the whole of the member's accumulation to the relevant Australian complying superannuation scheme and provide that scheme with any necessary information it reasonably requires.
 
-- **(4)** An application under subclause (2) must be in the form required by the manager and must include––
+- **(4)** An application under subclause (2) must be in the form required by the manager and must include—
 
   - **(a)** a completed statutory declaration in respect of the member to the effect that the member has permanently emigrated to Australia; and
 
-  - **(b)** proof to the satisfaction of the manager––
+  - **(b)** proof to the satisfaction of the manager—
 
     - **(i)** of the member's departure from New Zealand (*see*, for examples of proof: clause 14(3)﻿(b)﻿(i)); and
 
@@ -546,7 +546,7 @@ If a member dies, the manager must,––
 
 ## 15: Contributions holiday
 
-A employee member may, at any time, take a contributions holiday in accordance with subpart 4 of Part 3.
+An employee member may, at any time, take a contributions holiday in accordance with subpart 4 of Part 3.
 
 ## 16: Transfer of members
 

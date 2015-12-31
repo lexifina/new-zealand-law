@@ -9,7 +9,7 @@
 
 - **(3)** The Commissioner must give notice to the provider of the default KiwiSaver scheme that A has been allocated to the scheme, and A’s name, address, date of birth (if known to the Commissioner), tax file number, and any other personal information that the Commissioner considers relevant.
 
-- **(4)** The final allocation date is—
+- **(4)** The final allocation date is,—
 
   - **(a)** in the case of a person referred to in section 50(1)﻿(a) or (b), as soon as practicable after 3 months after the Commissioner receives the first contribution in respect of A:
 

@@ -2,7 +2,7 @@
 
 - **(1)** The **contribution rate**, in relation to an employee and to an employer and to each payment of salary or wages, is—
 
-  - **(a)** 3% of the employee's gross salary or wages, if––
+  - **(a)** 3% of the employee's gross salary or wages, if—
 
     - **(i)** section 60(1)﻿(a), (b) or (c) first applied in respect of the employee on or after 1 April 2009 and the employee has not given his or her employer a notice under subsection (2); or
 

@@ -34,7 +34,7 @@
 
     - **(iii)** of any contribution holidays in force; and
 
-    - **(iv)** as to whether the Crown contribution under section 226 is included in the member’s accumulation transferred to the new scheme.
+    - **(iv)** as to whether the Crown contribution under section 226 is included in the member’s accumulation transferred to the new scheme; and
 
     - **(v)**
 
