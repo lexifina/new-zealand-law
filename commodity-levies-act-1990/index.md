@@ -18,7 +18,7 @@
 - [Section 9: Financial provisions](sections/0009-financial-provisions.md)
 - [Section 10: Use of levy](sections/0010-use-of-levy.md)
 - [Section 11: Resolution of disputes](sections/0011-resolution-of-disputes.md)
-- [Section 12: Orders to be confirmed](sections/0012-orders-to-be-confirmed.md)
+- [Section 12: Orders are confirmable instruments](sections/0012-orders-are-confirmable-instruments.md)
 - [Section 13: Levy orders to expire after 6 years](sections/0013-levy-orders-to-expire-after-6-years.md)
 
 ### Part 2: Miscellaneous provisions
