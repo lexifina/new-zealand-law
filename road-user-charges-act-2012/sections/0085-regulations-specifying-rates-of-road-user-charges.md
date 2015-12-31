@@ -14,12 +14,14 @@
 
   - **(b)** must be presented to the House of Representatives no later than 16 sitting days after the date on which they are made.
 
-- **(4)** Regulations made under subsection (1),—
+- **(4)**
 
-  - **(a)** if made on or before 30 June in any year, expire on the close of 31 December of that year unless they are expressly confirmed by an Act of Parliament passed during that year; and
+- **(5)**
 
-  - **(b)** if made on or after 1 July in any year, expire on the close of 31 December in the following year unless they are expressly confirmed by Act of Parliament passed before the end of that following year.
+- **(6)**
 
-- **(5)** If any regulations expire by virtue of subsection (4)﻿(a) or (b), any road user charges collected under those regulations in excess of the road user charges otherwise payable must, except as far as any other provision is made by an Act of Parliament, be refunded.
+## History
 
-- **(6)** The repeal of any Act of Parliament passed for the purpose of expressly validating or confirming regulations made under subsection (1) does not, unless there is any express provision to the contrary, affect the validity or confirmation of the Order in Council.
+- Section 85(4): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 85(5): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 85(6): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
