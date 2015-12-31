@@ -296,7 +296,7 @@
 - [Section 100P: Compliance audits for levy](sections/0100p-compliance-audits-for-levy.md)
 - [Section 100Q: Power of auditors to require production of documents](sections/0100q-power-of-auditors-to-require-production-of-documents.md)
 - [Section 100R: Management agency to account for levy](sections/0100r-management-agency-to-account-for-levy.md)
-- [Section 100S: Orders to be confirmed](sections/0100s-orders-to-be-confirmed.md)
+- [Section 100S: Orders are confirmable instruments](sections/0100s-orders-are-confirmable-instruments.md)
 
 *Funding from rates*
 
@@ -322,7 +322,7 @@
 - [Section 100ZE: Trust accounts for levy money](sections/0100ze-trust-accounts-for-levy-money.md)
 - [Section 100ZF: Compliance audits for levy](sections/0100zf-compliance-audits-for-levy.md)
 - [Section 100ZG: Power of auditors to require production of documents](sections/0100zg-power-of-auditors-to-require-production-of-documents.md)
-- [Section 100ZH: Orders to be confirmed](sections/0100zh-orders-to-be-confirmed.md)
+- [Section 100ZH: Orders are confirmable instruments](sections/0100zh-orders-are-confirmable-instruments.md)
 
 ### Part 6: Administrative provisions
 
@@ -397,7 +397,7 @@
 - [Section 135: Options for cost recovery](sections/0135-options-for-cost-recovery.md)
 - [Section 136: Failure to pay](sections/0136-failure-to-pay.md)
 - [Section 137: Levies](sections/0137-levies.md)
-- [Section 138: Orders to be confirmed](sections/0138-orders-to-be-confirmed.md)
+- [Section 138: Orders are confirmable instruments](sections/0138-orders-are-confirmable-instruments.md)
 - [Section 139: Restrictions on levies](sections/0139-restrictions-on-levies.md)
 - [Section 140: Contents of levy order](sections/0140-contents-of-levy-order.md)
 - [Section 140AA: Levies for recovering border processing costs](sections/0140aa-levies-for-recovering-border-processing-costs.md)
@@ -454,7 +454,7 @@
 - [Section 148: Revocation by House of Representatives of biosecurity emergency](sections/0148-revocation-by-house-of-representatives-of-biosecurity-emergency.md) *(repealed)*
 - [Section 149: Compensation](sections/0149-compensation.md) *(repealed)*
 - [Section 150: Biosecurity emergency regulations](sections/0150-biosecurity-emergency-regulations.md)
-- [Section 151: Emergency regulations to be confirmed](sections/0151-emergency-regulations-to-be-confirmed.md)
+- [Section 151: Emergency regulations are confirmable instruments](sections/0151-emergency-regulations-are-confirmable-instruments.md)
 - [Section 152: Provisional control action](sections/0152-provisional-control-action.md)
 - [Section 153: Compensation following investigation of pests](sections/0153-compensation-following-investigation-of-pests.md) *(repealed)*
 
