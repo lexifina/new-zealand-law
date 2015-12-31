@@ -63,13 +63,13 @@
 - Section 22(1) *proceedings*: amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 22(1) *proceedings*: amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22(1) *proceedings*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
-- Section 22(2)(b): substituted, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 22(2)﻿(b): substituted, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 22(4): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 22(4)(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 22(4)﻿(b): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 22(5): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 22(8): amended, on 1 July 2013, by section 413 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 22(8): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22(8): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 22(9): substituted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
-- Section 22(9)(a): repealed, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22(9)﻿(a): repealed, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22(10): substituted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).

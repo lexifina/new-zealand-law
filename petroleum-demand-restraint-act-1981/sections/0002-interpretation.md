@@ -50,7 +50,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(xii)** methanol derived from the conversion of natural gas; but
 
-- **(c)** subject to paragraph (b)(xi) and (xii), does not include natural gas
+- **(c)** subject to paragraph (b)﻿(xi) and (xii), does not include natural gas
 
 **production**, in relation to petroleum, includes processing; and **produce** has a corresponding meaning
 

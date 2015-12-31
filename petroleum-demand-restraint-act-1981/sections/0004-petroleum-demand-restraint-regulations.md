@@ -50,11 +50,11 @@
 
 ## History
 
-- Section 4(2)(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 4(2)(c): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 4(2)(f): amended, on 2 January 1990, by section 5 of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).
-- Section 4(2)(i): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 4(2)(ka): repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 4(4)(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 4(4)(b): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 4(2)﻿(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 4(2)﻿(c): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 4(2)﻿(f): amended, on 2 January 1990, by section 5 of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).
+- Section 4(2)﻿(i): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 4(2)﻿(ka): repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4(4)﻿(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 4(4)﻿(b): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 4(5): substituted, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).

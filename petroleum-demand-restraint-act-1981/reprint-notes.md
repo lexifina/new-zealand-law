@@ -18,6 +18,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
+
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): section 66
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): regulation 3(1)
@@ -44,7 +46,7 @@ Land Transport Act 1998 (1998 No 110): section 215(1)
 
 Energy (Fuels, Levies, and References) Act 1989 (1989 No 140): section 5
 
-Petroleum Sector Reform Act 1988 (1988 No 95): section 5(1)(h)
+Petroleum Sector Reform Act 1988 (1988 No 95): section 5(1)﻿(h)
 
 Public Safety Conservation Act Repeal Act 1987 (1987 No 181): section 2(c)
 

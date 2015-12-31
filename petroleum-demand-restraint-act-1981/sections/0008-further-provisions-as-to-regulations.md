@@ -20,8 +20,8 @@
 
 ## History
 
-- Section 8(1)(a): repealed, on 5 May 1988, by section 5(1)(h) of the Petroleum Sector Reform Act 1988 (1988 No 95).
-- Section 8(1)(b): repealed, on 5 May 1988, by section 5(1)(h) of the Petroleum Sector Reform Act 1988 (1988 No 95).
-- Section 8(1)(c): repealed, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 8(1)(d): added, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
-- Section 8(2)(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 8(1)﻿(a): repealed, on 5 May 1988, by section 5(1)﻿(h) of the Petroleum Sector Reform Act 1988 (1988 No 95).
+- Section 8(1)﻿(b): repealed, on 5 May 1988, by section 5(1)﻿(h) of the Petroleum Sector Reform Act 1988 (1988 No 95).
+- Section 8(1)﻿(c): repealed, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 8(1)﻿(d): added, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 8(2)﻿(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).

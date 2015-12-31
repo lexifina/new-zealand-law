@@ -12,7 +12,8 @@
 
 - [Section 4: Petroleum demand restraint regulations](sections/0004-petroleum-demand-restraint-regulations.md)
 - [Section 5: Restrictions on making of regulations](sections/0005-restrictions-on-making-of-regulations.md)
-- [Section 6: Regulations to expire unless confirmed by Act](sections/0006-regulations-to-expire-unless-confirmed-by-act.md)
+- [Section 6: Regulations to have force of law](sections/0006-regulations-to-have-force-of-law.md)
+- [Section 6A: Regulations are confirmable instruments](sections/0006a-regulations-are-confirmable-instruments.md)
 - [Section 7: Power of Minister to give directions](sections/0007-power-of-minister-to-give-directions.md)
 - [Section 8: Further provisions as to regulations](sections/0008-further-provisions-as-to-regulations.md)
 - [Section 9: Special provisions as to regulations](sections/0009-special-provisions-as-to-regulations.md)
