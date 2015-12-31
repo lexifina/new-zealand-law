@@ -193,7 +193,7 @@
 *Financial disclosure by registered banks*
 
 - [Section 81: Public disclosure of information or data by registered banks](sections/0081-public-disclosure-of-information-or-data-by-registered-banks.md)
-- [Section 81AA: Further matters that maybe prescribed](sections/0081aa-further-matters-that-maybe-prescribed.md)
+- [Section 81AA: Further matters that may be prescribed](sections/0081aa-further-matters-that-may-be-prescribed.md)
 - [Section 81AB: Disclosure statement not required to include information or data about customers or clients of registered banks](sections/0081ab-disclosure-statement-not-required-to-include-information-or-data-about.md)
 - [Section 81AC: Duty to supply information or data to registered bank](sections/0081ac-duty-to-supply-information-or-data-to-registered-bank.md)
 - [Section 81A: Bank to consult](sections/0081a-bank-to-consult.md)
@@ -333,6 +333,7 @@
 - [Section 150: Duty to deliver books and property to statutory manager](sections/0150-duty-to-deliver-books-and-property-to-statutory-manager.md)
 - [Section 151: Offence to destroy, alter, or conceal records](sections/0151-offence-to-destroy-alter-or-conceal-records.md)
 - [Section 152: Regulations relating to powers of Bank and statutory manager](sections/0152-regulations-relating-to-powers-of-bank-and-statutory-manager.md)
+- [Section 152A: Regulations are confirmable instruments](sections/0152a-regulations-are-confirmable-instruments.md)
 - [Section 153: Application of other Acts](sections/0153-application-of-other-acts.md)
 - [Section 154: Appointment of auditors](sections/0154-appointment-of-auditors.md)
 - [Section 155: Annual accounts](sections/0155-annual-accounts.md)

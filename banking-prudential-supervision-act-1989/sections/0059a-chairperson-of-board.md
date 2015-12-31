@@ -6,9 +6,9 @@
 
   - **(a)** resigns from that office; or
 
-    - **(b)** is removed from that office, at any time, by a majority vote of the non-executive directors; or
+  - **(b)** is removed from that office, at any time, by a majority vote of the non-executive directors; or
 
-    - **(c)** ceases to be a non-executive director.
+  - **(c)** ceases to be a non-executive director.
 
 - **(3)** A chairperson whose term of office has expired—
 

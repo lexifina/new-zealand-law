@@ -15,5 +15,5 @@
 ## History
 
 - Section 156ZM: inserted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-- Section 156ZM(1)(b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 156ZM(2)(b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 156ZM(1)﻿(b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 156ZM(2)﻿(b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -2,7 +2,7 @@
 
 - **(1)** In this Part, unless the context otherwise requires,—
 
-  **contact person**, in relation to a settlement system, means the person specified under section 156N(2)(d)
+  **contact person**, in relation to a settlement system, means the person specified under section 156N(2)﻿(d)
 
   **designated settlement system** means a settlement system that is declared to be a designated settlement system under section 156N
 
@@ -28,7 +28,7 @@
 
   **property** means personal property
 
-  **pure payment system** means a designated settlement system that is a payment system that is declared to be a pure payment system in accordance with section 156N(3)(d)
+  **pure payment system** means a designated settlement system that is a payment system that is declared to be a pure payment system in accordance with section 156N(3)﻿(d)
 
   **rules**,—
 
@@ -78,7 +78,7 @@
 
   - **(b)** includes a payment system
 
-  **specified operator** means the operator of a settlement system specified in an Order in Council in accordance with section 156N(2)(c).
+  **specified operator** means the operator of a settlement system specified in an Order in Council in accordance with section 156N(2)﻿(c).
 
 - **(2)** In this Part, a participant **becomes subject to an insolvency event** on the date on which, and (if specified) the time at which,—
 

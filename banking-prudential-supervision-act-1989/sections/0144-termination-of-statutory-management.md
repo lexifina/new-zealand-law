@@ -40,13 +40,13 @@
 
 - Section 144(2): replaced, on 1 July 1994, by section 7(1) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
 - Section 144(4): amended, on 1 July 1994, by section 7(2) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
-- Section 144(4)(a): amended, on 26 April 1999, by section 7(a) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 144(4)(b): amended, on 26 April 1999, by section 7(a) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 144(4)(c): amended, on 26 April 1999, by section 7(a) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 144(4)﻿(a): amended, on 26 April 1999, by section 7(a) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 144(4)﻿(b): amended, on 26 April 1999, by section 7(a) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 144(4)﻿(c): amended, on 26 April 1999, by section 7(a) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 144(5): amended, on 26 April 1999, by section 7(b) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 144(5)(a): amended, on 26 April 1999, by section 7(c) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 144(5)(b): replaced, on 1 July 1994, by section 7(3) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
-- Section 144(5)(b): amended, on 26 April 1999, by section 7(c) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 144(6)(a): amended, on 26 April 1999, by section 7(d) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 144(6)(b): amended, on 26 April 1999, by section 7(e) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Section 144(6)(c): amended, on 26 April 1999, by section 7(e) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 144(5)﻿(a): amended, on 26 April 1999, by section 7(c) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 144(5)﻿(b): replaced, on 1 July 1994, by section 7(3) of the Reserve Bank of New Zealand Amendment Act 1993 (1993 No 118).
+- Section 144(5)﻿(b): amended, on 26 April 1999, by section 7(c) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 144(6)﻿(a): amended, on 26 April 1999, by section 7(d) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 144(6)﻿(b): amended, on 26 April 1999, by section 7(e) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 144(6)﻿(c): amended, on 26 April 1999, by section 7(e) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).

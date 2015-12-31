@@ -16,7 +16,7 @@
 
   - **(f)** to any person who the Bank is satisfied has a proper interest in receiving the information.
 
-- **(3)** The Bank, any officer or employee of the Bank, or a person appointed under section 66E(2) must not publish or disclose any information or documents under subsection (2)(e) or (f) unless the Bank is satisfied that satisfactory provision exists to protect the confidentiality of that information or those documents.
+- **(3)** The Bank, any officer or employee of the Bank, or a person appointed under section 66E(2) must not publish or disclose any information or documents under subsection (2)﻿(e) or (f) unless the Bank is satisfied that satisfactory provision exists to protect the confidentiality of that information or those documents.
 
 - **(4)** A person referred to in subsection (5) commits an offence if the person contravenes this section.
 
@@ -31,4 +31,4 @@
 ## History
 
 - Section 66G: inserted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 66G(2)(e): amended, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 66G(2)﻿(e): amended, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).

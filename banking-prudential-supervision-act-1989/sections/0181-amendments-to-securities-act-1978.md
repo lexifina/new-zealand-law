@@ -33,4 +33,4 @@
 - Section 181(7): repealed, on 1 October 1997, by section 6(6) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 181(8): repealed, on 1 October 1997, by section 6(6) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 181(9): repealed, on 1 October 1997, by section 6(6) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 181(10): repealed, on 1 October 1997, by section 16(2)(b) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 181(10): repealed, on 1 October 1997, by section 16(2)﻿(b) of the Securities Amendment Act 1996 (1996 No 100).

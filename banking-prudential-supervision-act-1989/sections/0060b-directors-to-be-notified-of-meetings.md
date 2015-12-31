@@ -14,7 +14,7 @@
 
 - **(3)** A notice in writing may be given by personal delivery, by post, or by electronic transmission (for example, by fax or email).
 
-- **(4)** At a meeting of the Board, any director may, with the leave of the chairperson or the majority of the directors present, raise any matter for the consideration of the Board, even though that matter has not been included in the notice of meeting under subsection (2)(a).
+- **(4)** At a meeting of the Board, any director may, with the leave of the chairperson or the majority of the directors present, raise any matter for the consideration of the Board, even though that matter has not been included in the notice of meeting under subsection (2)﻿(a).
 
 - **(5)** For the purposes of subsection (1), it is enough if the person or persons calling a meeting made all reasonable efforts to ensure each director was given the notice by the time required under that subsection.
 

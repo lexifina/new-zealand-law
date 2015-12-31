@@ -6,7 +6,7 @@
 
     - **(i)** the Bank:
 
-    - **(ii)** a person appointed under section 99(2)(b), section 101, or section 119—
+    - **(ii)** a person appointed under section 99(2)﻿(b), section 101, or section 119—
 
     under, or for the purposes of, or in connection with the exercise of powers conferred by, this Part:
 
@@ -14,7 +14,7 @@
 
   - **(c)** information relating to the exercise, or possible exercise, of the powers conferred by this Part.
 
-- **(2)** Information, data, and forecasts to which this section applies shall not be published or disclosed by the Bank, any officer or employee of the Bank, or a person appointed under section 99(2)(b), section 101, or section 119, except—
+- **(2)** Information, data, and forecasts to which this section applies shall not be published or disclosed by the Bank, any officer or employee of the Bank, or a person appointed under section 99(2)﻿(b), section 101, or section 119, except—
 
   - **(a)** with the consent of the person to whom the information relates:
 
@@ -32,15 +32,15 @@
 
 - **(3)** No information, data, or forecasts shall be published or disclosed pursuant to paragraph (f) or paragraph (g) of subsection (2) unless the Bank is satisfied that satisfactory provision exists to protect the confidentiality of the information, data, or forecasts published or disclosed.
 
-- **(4)** No officer or employee of the Bank and no person appointed under section 99(2)(b), section 101, or section 119 shall use any information, data, or forecasts to which this section applies for a purpose not connected with the purpose for which such information, data, or forecasts was, or were, supplied, disclosed, or obtained.
+- **(4)** No officer or employee of the Bank and no person appointed under section 99(2)﻿(b), section 101, or section 119 shall use any information, data, or forecasts to which this section applies for a purpose not connected with the purpose for which such information, data, or forecasts was, or were, supplied, disclosed, or obtained.
 
-- **(5)** No person to whom any information, data, or forecasts to which this section applies is or are published or disclosed pursuant to subsection (2)(d) shall publish, disclose, or use such information, data, or forecasts except—
+- **(5)** No person to whom any information, data, or forecasts to which this section applies is or are published or disclosed pursuant to subsection (2)﻿(d) shall publish, disclose, or use such information, data, or forecasts except—
 
   - **(a)** for the purposes of, or in connection with the exercise of powers conferred by, this Part; and
 
   - **(b)** in accordance with such conditions as may be specified by the Bank.
 
-- **(6)** No person to whom any information, data, or forecasts to which this section applies is or are published or disclosed pursuant to subsection (2)(a) or subsection (2)(g), shall publish, disclose, or use such information, data, or forecasts unless the publication, disclosure, or use is—
+- **(6)** No person to whom any information, data, or forecasts to which this section applies is or are published or disclosed pursuant to subsection (2)﻿(a) or subsection (2)﻿(g), shall publish, disclose, or use such information, data, or forecasts unless the publication, disclosure, or use is—
 
   - **(a)** authorised by the Bank; or
 
@@ -52,7 +52,7 @@
 
   - **(a)** any officer or employee of the Bank; or
 
-  - **(b)** a person appointed under section 99(2)(b), section 101, or section 119.
+  - **(b)** a person appointed under section 99(2)﻿(b), section 101, or section 119.
 
 - **(7B)** The penalty for an offence against this section is set out in section 156AA.
 
@@ -60,9 +60,9 @@
 
 ## History
 
-- Section 105(1)(a)(ii): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 105(1)﻿(a)﻿(ii): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 105(2): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 105(2)(b): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 105(2)﻿(b): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 105(4): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 105(7): replaced, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 105(7A): inserted, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

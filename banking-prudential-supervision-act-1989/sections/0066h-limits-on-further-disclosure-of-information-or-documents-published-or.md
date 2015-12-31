@@ -2,15 +2,15 @@
 
 - **(1)** A person to whom any information or documents are published or disclosed under section 66G must not publish, disclose, or use that information or those documents unless the publication, disclosure, or use is,—
 
-  - **(a)** in the case of a publication or disclosure under section 66G(2)(a), in accordance with the terms and conditions of the consent referred to in that paragraph:
+  - **(a)** in the case of a publication or disclosure under section 66G(2)﻿(a), in accordance with the terms and conditions of the consent referred to in that paragraph:
 
-  - **(b)** in the case of a publication or disclosure under section 66G(2)(c),—
+  - **(b)** in the case of a publication or disclosure under section 66G(2)﻿(c),—
 
     - **(i)** for the purposes of, or in connection with, the exercise of powers conferred by this Part; and
 
     - **(ii)** in accordance with any conditions that the Bank may have imposed:
 
-  - **(c)** in the case of a publication or disclosure under section 66G(2)(f),—
+  - **(c)** in the case of a publication or disclosure under section 66G(2)﻿(f),—
 
     - **(i)** authorised by the Bank and in accordance with any conditions that the Bank may have imposed; or
 

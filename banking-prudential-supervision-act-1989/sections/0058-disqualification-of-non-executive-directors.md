@@ -23,7 +23,7 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 ## History
 
 - Section 58(b): amended, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
-- Section 58(b): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 58(b): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 58(f): repealed, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
 - Section 58(g): repealed, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
 - Section 58(h): replaced, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).

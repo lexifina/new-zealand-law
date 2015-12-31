@@ -2,7 +2,7 @@
 
 The Governor-General may, by Order in Council, on the advice of both the Minister and the Minister responsible for the Financial Markets Conduct Act 2013 given in accordance with a joint recommendation of the joint regulators, vary any designation made under section 156N—
 
-- **(a)** by amending any of the matters referred to in section 156N(2)(b) to (d) and (3)(b) to (d); or
+- **(a)** by amending any of the matters referred to in section 156N(2)﻿(b) to (d) and (3)﻿(b) to (d); or
 
 - **(b)** by making the designation subject to a requirement that an amendment be made to the documents that evidence the rules of the settlement system that is the subject of the designation; or
 

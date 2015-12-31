@@ -12,9 +12,9 @@
 
 - **(4)** Except with the consent of the Bank, a registered bank shall not give a notice under subsection (1) if—
 
-  - **(a)** a notice has been given to that registered bank under section 99(2)(a); or
+  - **(a)** a notice has been given to that registered bank under section 99(2)﻿(a); or
 
-  - **(b)** a person has been appointed under section 99(2)(b) to exercise, in relation to that registered bank, the powers conferred by that paragraph; or
+  - **(b)** a person has been appointed under section 99(2)﻿(b) to exercise, in relation to that registered bank, the powers conferred by that paragraph; or
 
   - **(c)** a person has been appointed under section 101 to carry out an investigation of the affairs of that registered bank; or
 
@@ -24,9 +24,9 @@
 
 - **(5)** The Bank may refuse to remove the name of a registered bank from the register if—
 
-  - **(a)** a notice has been given to the registered bank under section 99(2)(a); or
+  - **(a)** a notice has been given to the registered bank under section 99(2)﻿(a); or
 
-  - **(b)** a person has been appointed under section 99(2)(b) to exercise, in relation to that registered bank, the powers conferred by that paragraph; or
+  - **(b)** a person has been appointed under section 99(2)﻿(b) to exercise, in relation to that registered bank, the powers conferred by that paragraph; or
 
   - **(c)** a person has been appointed under section 101 to carry out an investigation into the affairs of that registered bank; or
 
@@ -37,9 +37,9 @@
 ## History
 
 - Section 71(3): replaced, on 21 August 2003, by section 12 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 71(4)(a): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 71(4)(b): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 71(4)(d): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 71(5)(a): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 71(5)(b): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 71(5)(d): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 71(4)﻿(a): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 71(4)﻿(b): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 71(4)﻿(d): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 71(5)﻿(a): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 71(5)﻿(b): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 71(5)﻿(d): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

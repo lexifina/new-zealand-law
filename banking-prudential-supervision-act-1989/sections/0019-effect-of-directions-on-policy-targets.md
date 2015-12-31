@@ -6,4 +6,4 @@
 
   - **(a)** the Bank is not required to achieve the existing policy targets:
 
-  - **(b)** the Minister and the Governor shall, within 1 month after the notice is given, substitute new policy targets in accordance with section 9(4)(b) and, in that event, the provisions of section 9(5) shall apply to those policy targets.
+  - **(b)** the Minister and the Governor shall, within 1 month after the notice is given, substitute new policy targets in accordance with section 9(4)﻿(b) and, in that event, the provisions of section 9(5) shall apply to those policy targets.

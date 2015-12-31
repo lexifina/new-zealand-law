@@ -1,4 +1,4 @@
-# Section 81AA: Further matters that maybe prescribed
+# Section 81AA: Further matters that may be prescribed
 
 - **(1)** An Order in Council made under section 81 may, in addition to the matters referred to in section 81(3), require a registered bank to disclose information or data—
 
@@ -39,6 +39,6 @@
 ## History
 
 - Section 81AA: inserted, on 21 August 2003, by section 21 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 81AA(2)(a): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 81AA(2)(g): inserted, on 10 September 2008, by section 16(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 81AA(2)﻿(a): replaced, on 1 April 2014, by section 126 of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 81AA(2)﻿(g): inserted, on 10 September 2008, by section 16(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 - Section 81AA(3): replaced, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).

@@ -15,5 +15,5 @@
 ## History
 
 - Section 179: replaced, on 21 August 2003, by section 46 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 179(1)(c): amended, on 1 November 2006, by section 9 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
-- Section 179(1)(d): inserted, on 1 November 2006, by section 9 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 179(1)﻿(c): amended, on 1 November 2006, by section 9 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 179(1)﻿(d): inserted, on 1 November 2006, by section 9 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).

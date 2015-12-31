@@ -17,4 +17,4 @@
 ## History
 
 - Section 68A: inserted, on 15 December 2006, by section 6 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
-- Section 68A(1): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 68A(1): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).

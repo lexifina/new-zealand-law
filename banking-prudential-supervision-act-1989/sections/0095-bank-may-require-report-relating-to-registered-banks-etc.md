@@ -16,7 +16,7 @@
 
     - **(ii)** a body incorporated in New Zealand, or an overseas company registered under section 337 of the Companies Act 1993, in which a holding company of the registered bank has a substantial interest.
 
-- **(2)** A person referred to in subsection (1)(e)(i) or (e)(ii) must, if required to do so by a registered bank, supply information relating to that person in order to enable the registered bank to comply with a notice under this section.
+- **(2)** A person referred to in subsection (1)﻿(e)﻿(i) or (e)﻿(ii) must, if required to do so by a registered bank, supply information relating to that person in order to enable the registered bank to comply with a notice under this section.
 
 - **(3)** A person commits an offence if, without lawful justification or excuse, the person fails to comply with this section.
 

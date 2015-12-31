@@ -20,7 +20,7 @@
 
 - **(4)** The Bank may impose conditions that relate to any of the following matters:
 
-  - **(a)** the matters to which the Bank must have regard under sections 73 to 73B in determining an application for registration, including any matters prescribed by regulations made under section 73(2)(g); and
+  - **(a)** the matters to which the Bank must have regard under sections 73 to 73B in determining an application for registration, including any matters prescribed by regulations made under section 73(2)﻿(g); and
 
   - **(b)** the matters referred to in section 78, including any matters prescribed by regulations made under that section; and
 

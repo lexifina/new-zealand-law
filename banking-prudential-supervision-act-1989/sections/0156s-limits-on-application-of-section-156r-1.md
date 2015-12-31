@@ -22,7 +22,7 @@
 
   - **(d)** a statutory manager appointed in accordance with section 117 of this Act; or
 
-  - **(e)** a person who performs a role similar to those set out in paragraphs (a) to (d) in respect of a process in New Zealand or in any other country in which the insolvent participant was incorporated, created, or established that is similar to those set out in section 156M(2)(a)(i) to (v); or
+  - **(e)** a person who performs a role similar to those set out in paragraphs (a) to (d) in respect of a process in New Zealand or in any other country in which the insolvent participant was incorporated, created, or established that is similar to those set out in section 156M(2)﻿(a)﻿(i) to (v); or
 
   - **(f)** a person who is authorised to do so under any enactment or rule of law of New Zealand or of any other country in which the insolvent participant was incorporated, created, or established; or
 

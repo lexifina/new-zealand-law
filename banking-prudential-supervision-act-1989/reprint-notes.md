@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): section 14
+
 Companies Amendment Act 2013 (2013 No 111): section 14
 
 Non-bank Deposit Takers Act 2013 (2013 No 104): section 92(1)
@@ -73,7 +75,7 @@ Reserve Bank of New Zealand Amendment Act 2003
 
 Human Rights Amendment Act 2001 (2001 No 96): section 70(1)
 
-Housing Corporation Amendment Act 2001 (2001 No 37): section 25(1)(c)
+Housing Corporation Amendment Act 2001 (2001 No 37): section 25(1)﻿(c)
 
 Public Audit Act 2001 (2001 No 10): section 53
 
@@ -87,7 +89,7 @@ Treasurer (Statutory References) Act 1997 (1997 No 20): section 2
 
 Financial Reporting Amendment Act 1997 (1997 No 17): section 6
 
-Securities Amendment Act 1996 (1996 No 100): sections 6(6), 16(2)(b)
+Securities Amendment Act 1996 (1996 No 100): sections 6(6), 16(2)﻿(b)
 
 Reserve Bank of New Zealand Act Commencement Order 1995
 

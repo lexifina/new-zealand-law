@@ -22,4 +22,4 @@
 
     - **(ii)** within 30 days of the expiry or revocation of the order, fix new policy targets for the carrying out by the Bank of its primary function.
 
-- **(8)** Subsections (4) and (5) of section 9 shall apply in relation to any policy targets fixed under subsection (7)(b) of this section.
+- **(8)** Subsections (4) and (5) of section 9 shall apply in relation to any policy targets fixed under subsection (7)﻿(b) of this section.

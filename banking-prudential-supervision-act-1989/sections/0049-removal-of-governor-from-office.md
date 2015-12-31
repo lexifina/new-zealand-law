@@ -10,11 +10,11 @@
 
   - **(c)** that the Governor has obstructed, hindered, or prevented the Board from discharging its responsibilities under this Act; or
 
-  - **(d)** that the performance of the Governor in ensuring that the Bank achieves the policy targets fixed under section 9 or section 12(7)(b) has been inadequate; or
+  - **(d)** that the performance of the Governor in ensuring that the Bank achieves the policy targets fixed under section 9 or section 12(7)﻿(b) has been inadequate; or
 
-  - **(e)** that, in a case where section 9(2) or subparagraph (i) or subparagraph (ii) of section 12(7)(b) applies, the Minister and the Governor have not been able, within the time prescribed, to agree on new policy targets; or
+  - **(e)** that, in a case where section 9(2) or subparagraph (i) or subparagraph (ii) of section 12(7)﻿(b) applies, the Minister and the Governor have not been able, within the time prescribed, to agree on new policy targets; or
 
-  - **(f)** that a policy statement made pursuant to section 15 is inconsistent in a material respect with the Bank's primary function or any policy target fixed under section 9 or section 12(7)(b); or
+  - **(f)** that a policy statement made pursuant to section 15 is inconsistent in a material respect with the Bank's primary function or any policy target fixed under section 9 or section 12(7)﻿(b); or
 
   - **(g)** that the resources of the Bank have not been properly or effectively managed; or
 
@@ -34,5 +34,5 @@
 
 ## History
 
-- Section 49(2)(h)(iii): amended, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
-- Section 49(2)(h)(iii): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 49(2)﻿(h)﻿(iii): amended, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 49(2)﻿(h)﻿(iii): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).

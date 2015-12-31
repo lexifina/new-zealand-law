@@ -18,14 +18,14 @@
 
   - **(a)** the whole or any substantial part of the business undertaking of a registered bank pursuant to subsection (1):
 
-  - **(b)** any of the shares of any body corporate formed and registered pursuant to subsection (2)(a):
+  - **(b)** any of the shares of any body corporate formed and registered pursuant to subsection (2)﻿(a):
 
-  - **(c)** the whole or any substantial part of the business undertaking of any body corporate formed and registered pursuant to subsection (2)(a),—
+  - **(c)** the whole or any substantial part of the business undertaking of any body corporate formed and registered pursuant to subsection (2)﻿(a),—
 
   unless the statutory manager has consulted with the Bank and the Bank, with the consent of the Minister, has given approval in writing to the sale or other disposition and the terms and conditions of it.
 
 ## History
 
-- Section 132(2)(a): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 132(2)(b): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 132(2)(d): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 132(2)﻿(a): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 132(2)﻿(b): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 132(2)﻿(d): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).

@@ -6,9 +6,9 @@
 
     - **(i)** a registered bank that issues or intends to issue covered bonds, or guarantees such covered bonds:
 
-    - **(ii)** an entity, or a member of a class of entities, specified in regulations made under section 139F(3)(a) that issues or intends to issue covered bonds, or guarantees such covered bonds; and
+    - **(ii)** an entity, or a member of a class of entities, specified in regulations made under section 139F(3)﻿(a) that issues or intends to issue covered bonds, or guarantees such covered bonds; and
 
-  - **(b)** includes a bank referred to in paragraph (a)(i) that—
+  - **(b)** includes a bank referred to in paragraph (a)﻿(i) that—
 
     - **(i)** has had its registration cancelled under section 77; and
 

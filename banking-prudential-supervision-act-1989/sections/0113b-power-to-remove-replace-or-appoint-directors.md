@@ -22,7 +22,7 @@
 
     - **(ii)** if applicable, the Registrar of Companies.
 
-- **(4)** A notice given under subsection (3)(b)(ii) is sufficient compliance with section 159 of the Companies Act 1993 as long as the notice is accompanied by the form of consent and certificate required under section 152 of that Act.
+- **(4)** A notice given under subsection (3)﻿(b)﻿(ii) is sufficient compliance with section 159 of the Companies Act 1993 as long as the notice is accompanied by the form of consent and certificate required under section 152 of that Act.
 
 - **(5)** This section has effect despite any enactment, rule of law, or the terms of the constitution of, or the instrument or contract creating, a registered bank or an associated person of a registered bank.
 

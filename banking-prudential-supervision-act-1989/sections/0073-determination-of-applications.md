@@ -18,7 +18,7 @@
 
   - **(g)** any other matters that may be prescribed in regulations.
 
-- **(3)** For the purposes of subsection (2)(g), the Governor-General may, from time to time, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations prescribing additional matters to which the Bank shall have regard in considering applications for registration.
+- **(3)** For the purposes of subsection (2)﻿(g), the Governor-General may, from time to time, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations prescribing additional matters to which the Bank shall have regard in considering applications for registration.
 
 - **(4)** The Bank shall give notice in the *Gazette* of the registration of any person as a registered bank under this section.
 

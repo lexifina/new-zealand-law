@@ -14,7 +14,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - **(f)** providing for and regulating the issue, registration, transfer, control, and redemption of any financial products issued by the Bank:
 
-- **(fa)** prescribing information for the purposes of section 69(2A)(c):
+- **(fa)** prescribing information for the purposes of section 69(2A)﻿(c):
 
 - **(g)** pescribing forms for the purposes of this Act or of any such regulations, in any case where a form is not prescribed by this Act:
 

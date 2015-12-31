@@ -18,11 +18,11 @@
 
     - **(i)** the up-to-date and accurate keeping of that register; and
 
-    - **(ii)** that the assets in the cover pool remain consistent with any asset class designation under section 139D(2)(b); and
+    - **(ii)** that the assets in the cover pool remain consistent with any asset class designation under section 139D(2)﻿(b); and
 
   - **(e)** that the covered bond programme specifies a test, or tests, to determine, in accordance with any procedures specified in that programme, whether the value of the cover pool assets is at least equal to the principal amount outstanding on the covered bonds; and
 
-  - **(f)** that the covered bond programme provides for the covered bond SPV to perform, or arrange to have performed on its behalf, the requirements of section 139H(1)(a) and (b)(i)—
+  - **(f)** that the covered bond programme provides for the covered bond SPV to perform, or arrange to have performed on its behalf, the requirements of section 139H(1)﻿(a) and (b)﻿(i)—
 
     - **(i)** in the event that any amounts become due and payable by the covered bond SPV under the covered bond programme; and
 
@@ -36,11 +36,11 @@
 
 - **(3)** The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations—
 
-  - **(a)** specifying entities, or classes of entities, for the purposes of section 139C(1)(a)(ii):
+  - **(a)** specifying entities, or classes of entities, for the purposes of section 139C(1)﻿(a)﻿(ii):
 
-  - **(b)** specifying persons or partnerships, or classes of persons or partnerships, for the purposes of subsection (2)(a)(ii):
+  - **(b)** specifying persons or partnerships, or classes of persons or partnerships, for the purposes of subsection (2)﻿(a)﻿(ii):
 
-  - **(c)** prescribing additional requirements for the purposes of subsection (2)(g)(ii):
+  - **(c)** prescribing additional requirements for the purposes of subsection (2)﻿(g)﻿(ii):
 
   - **(d)** prescribing conditions in relation to the entities, persons, or partnerships referred to in paragraphs (a) and (b).
 

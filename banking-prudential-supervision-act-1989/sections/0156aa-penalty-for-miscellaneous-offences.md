@@ -12,9 +12,9 @@
 
   - **(b)** section 94 (which relates to failing to comply with a requirement from the Bank that information, data, or forecasts be audited):
 
-  - **(c)** section 98B(2)(a) (which relates to failing to comply with the requirements notified by the Bank in relation to a home country supervisor):
+  - **(c)** section 98B(2)﻿(a) (which relates to failing to comply with the requirements notified by the Bank in relation to a home country supervisor):
 
-  - **(d)** section 98B(2)(b) (which relates to supplying any information or data to a home country supervisor that is false or misleading in a material particular):
+  - **(d)** section 98B(2)﻿(b) (which relates to supplying any information or data to a home country supervisor that is false or misleading in a material particular):
 
   - **(e)** section 105 (which relates to the misuse of confidential information):
 

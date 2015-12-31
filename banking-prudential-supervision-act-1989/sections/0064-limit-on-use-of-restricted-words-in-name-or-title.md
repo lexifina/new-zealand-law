@@ -18,15 +18,15 @@
 
   - **(d)** any person who is exempted under section 66 but only to the extent that the person is acting within the scope of that exemption.
 
-- **(3)** Despite subsection (2)(b), a registered bank must not use, without an authorisation from the Bank under section 65(1)(e), a name or title that includes a restricted word in respect of a managed investment scheme of which the registered bank is a supervisor or a manager within the meaning of section 6(1) of the Financial Markets Conduct Act 2013.
+- **(3)** Despite subsection (2)﻿(b), a registered bank must not use, without an authorisation from the Bank under section 65(1)﻿(e), a name or title that includes a restricted word in respect of a managed investment scheme of which the registered bank is a supervisor or a manager within the meaning of section 6(1) of the Financial Markets Conduct Act 2013.
 
-- **(4)** Subsection (2)(b) does not extend to a person carrying on any activity by means of, or through the agency of, a registered bank.
+- **(4)** Subsection (2)﻿(b) does not extend to a person carrying on any activity by means of, or through the agency of, a registered bank.
 
 - **(5)** A person commits an offence if the person contravenes this section.
 
 - **(6)** The penalty for an offence against this section is set out in section 66M.
 
-- **(7)** In this section (except subsection (1)(a) to (c)) and sections 65 and 66, **use**, in relation to a restricted word, means act in a manner prohibited by subsection (1)(a) to (c) (as the context requires).
+- **(7)** In this section (except subsection (1)﻿(a) to (c)) and sections 65 and 66, **use**, in relation to a restricted word, means act in a manner prohibited by subsection (1)﻿(a) to (c) (as the context requires).
 
 ## History
 

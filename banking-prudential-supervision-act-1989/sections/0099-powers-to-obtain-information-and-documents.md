@@ -24,9 +24,9 @@
 
 - **(4)** A registered bank or person commits an offence if, without lawful justification or excuse, the registered bank or person—
 
-  - **(a)** fails to comply with any requirement of the Bank under subsection (2)(a); or
+  - **(a)** fails to comply with any requirement of the Bank under subsection (2)﻿(a); or
 
-  - **(b)** supplies any information or data that is required to be supplied under subsection (2)(a) that is false or misleading in a material particular.
+  - **(b)** supplies any information or data that is required to be supplied under subsection (2)﻿(a) that is false or misleading in a material particular.
 
 - **(5)** The penalty for an offence against this section is set out,—
 

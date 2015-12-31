@@ -1,6 +1,6 @@
 # Section 162D: Amendments by Bank to statement of intent
 
-- **(1)** The Bank must amend its statement of intent if any matters arise that significantly affect or alter the information contained in the statement that relates to section 162B(1)(b), (d), or (e).
+- **(1)** The Bank must amend its statement of intent if any matters arise that significantly affect or alter the information contained in the statement that relates to section 162B(1)﻿(b), (d), or (e).
 
 - **(2)** To amend its statement of intent, the Bank must—
 

@@ -18,13 +18,13 @@
 
   - **(b)** that a particular operator is a participant in the settlement system that is the subject of the designation:
 
-  - **(c)** that the operator specified in accordance with subsection (2)(c) is an operator to whom section 103A of the Personal Property Securities Act 1999 applies:
+  - **(c)** that the operator specified in accordance with subsection (2)﻿(c) is an operator to whom section 103A of the Personal Property Securities Act 1999 applies:
 
   - **(d)** that the settlement system that is the subject of the designation is a pure payment system.
 
 - **(4)** Both of the joint regulators must, as soon as practicable after a settlement system has been declared to be a designated settlement system, post on their respective Internet sites the contact details and the name or title of the contact person of that designated settlement system.
 
-- **(5)** However, the FMA does not have to comply with subsection (4) if a settlement system is specified to be a pure payment system in accordance with subsection (3)(d).
+- **(5)** However, the FMA does not have to comply with subsection (4) if a settlement system is specified to be a pure payment system in accordance with subsection (3)﻿(d).
 
 - **(6)** To avoid doubt,—
 
@@ -37,4 +37,4 @@
 - Section 156N: replaced, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 156N(1): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 156N(5): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 156N(6)(a): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).
+- Section 156N(6)﻿(a): replaced, on 5 August 2013, by section 77(3) of the Legislation Act 2012 (2012 No 119).

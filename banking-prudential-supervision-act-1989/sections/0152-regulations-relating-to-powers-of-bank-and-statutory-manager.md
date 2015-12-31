@@ -4,12 +4,11 @@
 
 - **(2)** The regulations shall be laid before the House of Representatives within 12 sitting days after the date on which they are made if the House of Representatives is then in session, and, if not, shall be laid before the House of Representatives within 12 days after the commencement of the next ensuing session.
 
-- **(3)** Regulations laid before the House of Representatives in any session pursuant to subsection (2) shall expire on the close of the earlier of—
+- **(3)**
 
-  - **(a)** the end of the session in which the regulations are made:
+- **(4)**
 
-  - **(b)** the end of the calendar year following the year in which the regulations were made—
+## History
 
-  unless the regulations are expressly validated or confirmed by an Act of Parliament passed before they expire.
-
-- **(4)** Unless otherwise provided, the repeal of any Act passed pursuant to subsection (3) shall not, of itself, affect the validity of any regulations validated or confirmed by the Act repealed.
+- Section 152(3): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 152(4): repealed, on 1 January 2016, by section 14 of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).

@@ -24,7 +24,7 @@
 
 - **(5)** The date and time as specified must not be earlier than the date on which, and the time at which, the Order in Council is made.
 
-- **(6)** A person appointed under subsection (1)(b) has all the rights and powers conferred, and all the duties imposed, on a person appointed under section 101 and, without limitation, the following provisions apply, with any necessary modifications, as if that person were appointed under section 101:
+- **(6)** A person appointed under subsection (1)﻿(b) has all the rights and powers conferred, and all the duties imposed, on a person appointed under section 101 and, without limitation, the following provisions apply, with any necessary modifications, as if that person were appointed under section 101:
 
   - **(a)** section 102 (which relates to powers to carry out an investigation of the affairs of a registered bank); and
 
@@ -32,11 +32,11 @@
 
   - **(c)** section 104 (which sets out the requirements that must be complied with by a person carrying out an investigation).
 
-- **(7)** Subsections (1)(a) and (2) are subject to section 139J(4).
+- **(7)** Subsections (1)﻿(a) and (2) are subject to section 139J(4).
 
 ## History
 
-- Section 117(1)(b): amended, on 21 August 2003, by section 32(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(1)﻿(b): amended, on 21 August 2003, by section 32(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 117(1A): inserted, on 21 August 2003, by section 32(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 117(2): replaced, on 21 August 2003, by section 32(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 117(2A): inserted, on 21 August 2003, by section 32(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

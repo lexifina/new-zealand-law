@@ -2,19 +2,19 @@
 
 - **(1)** A person to whom any information or data is published or disclosed must not publish, disclose, or use that information or data unless the publication, disclosure, or use is,—
 
-  - **(a)** in the case of a publication or disclosure under section 156ZN(1)(c),—
+  - **(a)** in the case of a publication or disclosure under section 156ZN(1)﻿(c),—
 
     - **(i)** for the purposes of, or in connection with, the exercise of powers conferred by this Act; and
 
     - **(ii)** in accordance with any conditions that may be imposed by the joint regulators:
 
-  - **(b)** in the case of a publication or disclosure under section 156ZN(1)(e),—
+  - **(b)** in the case of a publication or disclosure under section 156ZN(1)﻿(e),—
 
     - **(i)** authorised by the joint regulators and in accordance with any conditions that may be imposed by the joint regulators; or
 
     - **(ii)** necessary or desirable for the performance of any function or duty, or the exercise of any power, conferred by any enactment:
 
-  - **(c)** in the case of a publication or disclosure under section 156ZN(1)(f), in accordance with the terms and conditions (if any) of the consent referred to in that paragraph.
+  - **(c)** in the case of a publication or disclosure under section 156ZN(1)﻿(f), in accordance with the terms and conditions (if any) of the consent referred to in that paragraph.
 
 - **(2)** A person commits an offence if the person contravenes this section.
 

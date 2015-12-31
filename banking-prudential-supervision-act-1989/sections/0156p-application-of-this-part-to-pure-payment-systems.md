@@ -1,6 +1,6 @@
 # Section 156P: Application of this Part to pure payment systems
 
-- **(1)** If a designated settlement system is specified to be a pure payment system in accordance with section 156N(3)(d), then this Part applies to that designated settlement system as follows:
+- **(1)** If a designated settlement system is specified to be a pure payment system in accordance with section 156N(3)﻿(d), then this Part applies to that designated settlement system as follows:
 
   - **(a)** all references to a settlement must be read as if they were references to a settlement as defined in subsection (4); and
 
@@ -22,7 +22,7 @@
 
 - **(3)** This section ceases to apply to a designated settlement system if, in accordance with section 156ZD (applied as set out in subsection (1)), that settlement system's designation is varied so that it is no longer specified to be a pure payment system.
 
-- **(4)** For the purposes of subsection (1)(a), **settlement** means—
+- **(4)** For the purposes of subsection (1)﻿(a), **settlement** means—
 
   - **(a)** the making of a payment—
 
@@ -37,6 +37,6 @@
 ## History
 
 - Section 156P: replaced, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-- Section 156P(1)(e): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 156P(1)(g): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 156P(1)﻿(e): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 156P(1)﻿(g): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 156P(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

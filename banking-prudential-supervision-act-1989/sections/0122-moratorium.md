@@ -24,13 +24,13 @@
 
 - **(4)** Subject to this Act, nothing in subsection (1) affects the existence of any security over the property of any registered bank or its priority over other debts.
 
-- **(5)** Nothing in subsection (1)(a), (b), and (d) to (h) limits or prevents any person from taking any of the actions specified in those paragraphs in relation to an obligation incurred or a right granted under a deed, instrument, trust, or contract entered into by a registered bank after the date on which, and the time at which, that registered bank was declared to be subject to statutory management.
+- **(5)** Nothing in subsection (1)﻿(a), (b), and (d) to (h) limits or prevents any person from taking any of the actions specified in those paragraphs in relation to an obligation incurred or a right granted under a deed, instrument, trust, or contract entered into by a registered bank after the date on which, and the time at which, that registered bank was declared to be subject to statutory management.
 
 - **(6)**
 
 - **(7)** In the case of a netting agreement to which sections 310A to 310O of the Companies Act 1993 or sections 255 to 263 of the Insolvency Act 2006 apply,—
 
-  - **(a)** nothing in subsection (1)(h) applies to any right of set-off provided for in the netting agreement; and
+  - **(a)** nothing in subsection (1)﻿(h) applies to any right of set-off provided for in the netting agreement; and
 
   - **(b)** nothing in subsection (1) limits or prevents the exercise of any of the following rights under the netting agreement:
 
@@ -56,17 +56,17 @@
 
 ## History
 
-- Section 122(1)(c): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 122(1)(c): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
-- Section 122(1)(d): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 122(1)(g): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 122(1)﻿(c): replaced, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 122(1)﻿(c): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 122(1)﻿(d): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 122(1)﻿(g): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 122(5): replaced, on 21 August 2003, by section 35(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 122(6): repealed, on 21 August 2003, by section 35(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 122(7): inserted, on 26 April 1999, by section 3(2) of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
 - Section 122(7): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Section 122(7)(c): replaced, on 21 August 2003, by section 35(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 122(7)﻿(c): replaced, on 21 August 2003, by section 35(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 122(8): inserted, on 21 August 2003, by section 35(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 122(8): amended, on 24 November 2009, by section 5 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
-- Section 122(8)(b)(i): amended, on 24 November 2009, by section 5 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 122(8)﻿(b)﻿(i): amended, on 24 November 2009, by section 5 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 122(9): inserted, on 21 August 2003, by section 35(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 122(10): inserted, on 10 December 2013, by section 5 of the Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103).

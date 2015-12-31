@@ -20,11 +20,11 @@
 
   - **(f)** section 89A (which relates to publishing a disclosure statement that includes information that is false or misleading):
 
-  - **(g)** section 89C(1)(a) (which relates to failing to publish a disclosure statement that does not contain false or misleading information after being required to do so under section 83):
+  - **(g)** section 89C(1)﻿(a) (which relates to failing to publish a disclosure statement that does not contain false or misleading information after being required to do so under section 83):
 
-  - **(h)** section 89C(1)(b) (which relates to failing to publish a disclosure statement that contains information that was previously omitted after being required to do so under section 83):
+  - **(h)** section 89C(1)﻿(b) (which relates to failing to publish a disclosure statement that contains information that was previously omitted after being required to do so under section 83):
 
-  - **(i)** section 9C(1)(c) (which relates to failing to take the corrective action specified by the Bank in a notice given under section 83 after being required to do so under that section):
+  - **(i)** section 9C(1)﻿(c) (which relates to failing to take the corrective action specified by the Bank in a notice given under section 83 after being required to do so under that section):
 
   - **(j)** section 95 (which relates to failing to supply a report required by the Bank):
 
@@ -44,9 +44,9 @@
 
   - **(r)** section 150 (which relates to failing to deliver books, records, etc, to a statutory manager):
 
-  - **(s)** section 151(1)(a) (which relates to destroying, altering, etc, any book, document, or record relating to a registered bank that is subject to statutory management):
+  - **(s)** section 151(1)﻿(a) (which relates to destroying, altering, etc, any book, document, or record relating to a registered bank that is subject to statutory management):
 
-  - **(t)** section 151(1)(b) (which relates to failing or refusing to answer a statutory manager's question about any book, document, etc, relating to a registered bank that is subject to statutory management, and giving a false answer to that question).
+  - **(t)** section 151(1)﻿(b) (which relates to failing or refusing to answer a statutory manager's question about any book, document, etc, relating to a registered bank that is subject to statutory management, and giving a false answer to that question).
 
 ## History
 

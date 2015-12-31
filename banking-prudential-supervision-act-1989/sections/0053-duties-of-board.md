@@ -12,9 +12,9 @@
 
   - **(b)** keep under constant review the performance of the Governor in discharging the responsibilities of that office:
 
-  - **(c)** keep under constant review the performance of the Governor in ensuring that the Bank achieves the policy targets agreed to with the Minister under section 9 or section 12(7)(b):
+  - **(c)** keep under constant review the performance of the Governor in ensuring that the Bank achieves the policy targets agreed to with the Minister under section 9 or section 12(7)﻿(b):
 
-  - **(d)** determine whether policy statements made pursuant to section 15 are consistent with the Bank's primary function and the policy targets agreed to with the Minister under section 9 or section 12(7)(b):
+  - **(d)** determine whether policy statements made pursuant to section 15 are consistent with the Bank's primary function and the policy targets agreed to with the Minister under section 9 or section 12(7)﻿(b):
 
   - **(e)** keep under constant review the use of the Bank's resources.
 
@@ -26,9 +26,9 @@
 
   - **(b)** that the Governor has not adequately discharged the responsibilities of that office; or
 
-  - **(c)** that the performance of the Governor in ensuring that the Bank achieves the policy targets fixed under section 9 or section 12(7)(b) has been inadequate; or
+  - **(c)** that the performance of the Governor in ensuring that the Bank achieves the policy targets fixed under section 9 or section 12(7)﻿(b) has been inadequate; or
 
-  - **(d)** that a policy statement made pursuant to section 15 is inconsistent in a material respect with the Bank's primary function or any policy target fixed under section 9 or section 12(7)(b); or
+  - **(d)** that a policy statement made pursuant to section 15 is inconsistent in a material respect with the Bank's primary function or any policy target fixed under section 9 or section 12(7)﻿(b); or
 
   - **(e)** that the resources of the Bank have not been properly or effectively managed; or
 
@@ -48,6 +48,6 @@
 
 ## History
 
-- Section 53(1)(a): replaced, on 10 September 2008, by section 14(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
-- Section 53(3)(f)(iii): amended, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
-- Section 53(3)(f)(iii): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 53(1)﻿(a): replaced, on 10 September 2008, by section 14(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 53(3)﻿(f)﻿(iii): amended, on 1 May 2014, by section 92(1) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 53(3)﻿(f)﻿(iii): amended, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).

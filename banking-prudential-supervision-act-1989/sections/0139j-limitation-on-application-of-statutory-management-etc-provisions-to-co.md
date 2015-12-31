@@ -28,7 +28,7 @@
 
 - **(4)** A covered bond SPV is not—
 
-  - **(a)** an associated person for the purposes of section 117(1)(a) of this Act, section 38(1)(a) of the Corporations (Investigation and Management) Act 1989, or section 170(1)(b) of the Insurance (Prudential Supervision) Act 2010; or
+  - **(a)** an associated person for the purposes of section 117(1)﻿(a) of this Act, section 38(1)﻿(a) of the Corporations (Investigation and Management) Act 1989, or section 170(1)﻿(b) of the Insurance (Prudential Supervision) Act 2010; or
 
   - **(b)** a subsidiary for the purposes of section 117(2) of this Act, section 38(2) of the Corporations (Investigation and Management) Act 1989, or section 170(2) of the Insurance (Prudential Supervision) Act 2010; or
 

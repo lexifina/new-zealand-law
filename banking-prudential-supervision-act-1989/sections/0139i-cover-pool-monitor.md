@@ -16,23 +16,23 @@
 
     - **(i)** assess, at a given point in time, and in accordance with any agreed procedures specified in the covered bond programme,—
 
-      - **(A)** the arithmetical accuracy of the tests carried out in accordance with section 139H(1)(a); and
+      - **(A)** the arithmetical accuracy of the tests carried out in accordance with section 139H(1)﻿(a); and
 
-      - **(B)** the issuer's compliance with the requirements of section 139H(1)(b); and
+      - **(B)** the issuer's compliance with the requirements of section 139H(1)﻿(b); and
 
-    - **(ii)** provide the issuer with reports on the matters required under paragraph (c)(i) at intervals of not more than 12 months; and
+    - **(ii)** provide the issuer with reports on the matters required under paragraph (c)﻿(i) at intervals of not more than 12 months; and
 
     - **(iii)** provide reports at intervals of not more than 3 months if the cover pool monitor is not satisfied—
 
-      - **(A)** as to the arithmetical accuracy of the tests carried out in accordance with section 139H(1)(a); or
+      - **(A)** as to the arithmetical accuracy of the tests carried out in accordance with section 139H(1)﻿(a); or
 
-      - **(B)** that the issuer has complied with the requirements of section 139H(1)(b); and
+      - **(B)** that the issuer has complied with the requirements of section 139H(1)﻿(b); and
 
     - **(iv)** if subparagraph (iii) applies, continue to provide 3-monthly reports until the cover pool monitor is satisfied that the issuer has remedied those matters; and
 
     - **(v)** report on any other matters required by regulations made under subsection (2).
 
-- **(2)** The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations specifying additional matters that the cover pool monitor must be required to report on, and the information to be provided with such a report, for the purposes of subsection (1)(c)(v).
+- **(2)** The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations specifying additional matters that the cover pool monitor must be required to report on, and the information to be provided with such a report, for the purposes of subsection (1)﻿(c)﻿(v).
 
 - **(3)** For the purposes of this section, **independent** means independent of both the issuer and any associated person of the issuer.
 

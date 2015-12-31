@@ -18,7 +18,7 @@
 
   - **(f)** a person that is not a financial institution.
 
-- **(2)** In the case of an authorisation under subsection (1)(a), the Bank must—
+- **(2)** In the case of an authorisation under subsection (1)﻿(a), the Bank must—
 
   - **(a)** give the authorisation by notice in writing to the person; and
 
@@ -28,13 +28,13 @@
 
     - **(ii)** the condition that the person carry on in New Zealand only those activities specified by the Bank in the notice.
 
-- **(3)** In the case of an authorisation under subsection (1)(b), the Bank must—
+- **(3)** In the case of an authorisation under subsection (1)﻿(b), the Bank must—
 
   - **(a)** give the authorisation by notice in the *Gazette* ; and
 
   - **(b)** impose the condition that each member of the class of persons carries on in New Zealand only those activities specified by the Bank in the notice in the *Gazette* in respect of the class to which that member belongs.
 
-- **(4)** In the case of an authorisation under subsection (1)(c) to (f), the Bank must—
+- **(4)** In the case of an authorisation under subsection (1)﻿(c) to (f), the Bank must—
 
   - **(a)** give the authorisation by notice in writing to the person; and
 
@@ -53,4 +53,4 @@
 ## History
 
 - Section 65: replaced, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 65(1)(e): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 65(1)﻿(e): amended, on 1 December 2014, by section 150 of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).

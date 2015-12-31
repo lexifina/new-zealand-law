@@ -1,6 +1,6 @@
 # Section 100: Requirements on entering and searching premises
 
-- **(1)** No person appointed pursuant to section 99(2)(b) shall enter and search any premises, or inspect, remove, or take copies of any documents, or extracts from documents, in the possession of, or under the control of, any person, or require the reproduction in usable form of any information recorded or stored in any documents, unless—
+- **(1)** No person appointed pursuant to section 99(2)﻿(b) shall enter and search any premises, or inspect, remove, or take copies of any documents, or extracts from documents, in the possession of, or under the control of, any person, or require the reproduction in usable form of any information recorded or stored in any documents, unless—
 
   - **(a)** the occupier of the premises, or the person who has possession of the documents, agrees; or
 

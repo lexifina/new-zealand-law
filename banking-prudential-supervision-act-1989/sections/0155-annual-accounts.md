@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 155(1)(a): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 155(1)(a): amended, on 1 October 1997, pursuant to section 6(2) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 155(1)﻿(a): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 155(1)﻿(a): amended, on 1 October 1997, pursuant to section 6(2) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 - Section 155(2): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).

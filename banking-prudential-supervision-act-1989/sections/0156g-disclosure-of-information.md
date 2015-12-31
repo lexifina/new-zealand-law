@@ -14,7 +14,7 @@
 
   - **(f)** the publication or disclosure of the information or data is with the consent of the person to whom the information relates or of the person to whom the information is confidential.
 
-- **(2)** The Bank must not publish or disclose information or data under subsection (1)(d) or (e) unless the Bank is satisfied that satisfactory provision exists to protect the confidentiality of that information or data.
+- **(2)** The Bank must not publish or disclose information or data under subsection (1)﻿(d) or (e) unless the Bank is satisfied that satisfactory provision exists to protect the confidentiality of that information or data.
 
 - **(3)** An officer or employee of the Bank must not publish or disclose any information or data supplied in accordance with section 156C except for the purposes of, or in connection with, the exercise of powers conferred by this Act.
 

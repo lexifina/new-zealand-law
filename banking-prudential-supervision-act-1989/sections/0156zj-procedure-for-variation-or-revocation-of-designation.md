@@ -12,7 +12,7 @@
 
   - **(c)** consider any submissions made by the contact person during that time period.
 
-- **(2)** The notice referred to in subsection (1)(a) may be given either in writing or orally depending on the circumstances of the particular case.
+- **(2)** The notice referred to in subsection (1)﻿(a) may be given either in writing or orally depending on the circumstances of the particular case.
 
 ## History
 

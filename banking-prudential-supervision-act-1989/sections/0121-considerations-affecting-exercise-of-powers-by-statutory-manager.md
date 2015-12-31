@@ -20,10 +20,10 @@
 
   - **(c)** provide the information that an advisory committee appointed under section 119 may reasonably require as to the affairs, business, and statutory management of the registered bank.
 
-- **(3)** A statutory manager may refuse to supply information to an advisory committee under subsection (2)(c) if the Bank considers that the refusal is appropriate and gives its written approval to the statutory manager accordingly.
+- **(3)** A statutory manager may refuse to supply information to an advisory committee under subsection (2)﻿(c) if the Bank considers that the refusal is appropriate and gives its written approval to the statutory manager accordingly.
 
 ## History
 
-- Section 121(2)(b): replaced, on 21 August 2003, by section 34(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
-- Section 121(2)(c): inserted, on 21 August 2003, by section 34(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 121(2)﻿(b): replaced, on 21 August 2003, by section 34(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 121(2)﻿(c): inserted, on 21 August 2003, by section 34(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 121(3): inserted, on 21 August 2003, by section 34(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
