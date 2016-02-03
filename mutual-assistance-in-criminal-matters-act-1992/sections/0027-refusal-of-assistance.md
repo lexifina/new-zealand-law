@@ -28,7 +28,7 @@
 
   - **(g)** in the case of a request made pursuant to section 37 or section 38 for the attendance of any person in that foreign country, the person to whom the request relates is not prepared to give his or her consent to the transfer; or
 
-  - **(h)** the request is for assistance of a kind that cannot be given under this Act, or would require steps to be taken for its implementation that could not be lawfully taken; or
+  - **(h)** the request is for assistance of a kind that cannot be given under this Act, or would require steps to be taken for its implementation that could not be lawfully taken.
 
   - **(i)**
 

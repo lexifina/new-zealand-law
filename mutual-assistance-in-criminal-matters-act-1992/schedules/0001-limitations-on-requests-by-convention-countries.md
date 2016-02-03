@@ -48,7 +48,7 @@
 |  | 9 |  | cultivation of prohibited plants |  |
 |  | 10 |  | aiding offences against corresponding law of another country |  |
 |  | 12A |  | equipment, material, and substances used in production or cultivation of controlled drugs |  |
-|  | 12AB |  | Offence to knowingly import or export precursor substances for unlawful use |  |
+|  | 12AB |  | knowingly import or export precursor substances for unlawful use |  |
 |  | 12B |  | laundering proceeds of drug offences |  |
 |  | 12C |  | commission of offences outside New Zealand |  |
 | 5The Single Convention on Narcotic Drugs, done at New York on 30 March 1961*or*6The Protocol to the Single Convention on Narcotic Drugs, done at Geneva on 25 March 1972*or*7The Convention on Psychotropic Substances, done at Vienna on 21 February 1971 |  | An offence against any of the following sections of the Misuse of Drugs Act 1975: |  |  |

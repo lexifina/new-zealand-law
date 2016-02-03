@@ -36,7 +36,7 @@
 
   - **(b)** in the case of any other person, approve and arrange the travel of the person to the foreign country to give evidence at the hearing, and may obtain such approvals, authorities, and permissions as are required for the purpose, including the variation, discharge, or suspension of the conditions of the person’s release, or the variation, cancellation, or suspension of the person’s sentence, or of the conditions of the person’s sentence.
 
-- **(4)** A direction given, pursuant to subsection (3)﻿(a), by the Attorney-General in respect of a prisoner shall be sufficient authority for the release of the prisoner from the penal institution in which he or she is detained for the purposes of the direction.
+- **(4)** A direction given, pursuant to subsection (3)﻿(a), by the Attorney-General in respect of a prisoner shall be sufficient authority for the release of the prisoner from the prison in which he or she is detained for the purposes of the direction.
 
 - **(5)** Every person released under a direction given pursuant to subsection (3)﻿(a) shall, while that person is in New Zealand during the period of that release, be deemed, for the purposes of section 120 of the Crimes Act 1961 (which relates to escaping from lawful custody) and for that purpose only, to continue to be in the legal custody of the person in whose custody he or she was when in the prison from which he or she is so released.
 
