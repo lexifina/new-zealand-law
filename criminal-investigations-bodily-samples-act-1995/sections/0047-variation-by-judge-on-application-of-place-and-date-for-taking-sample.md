@@ -22,7 +22,7 @@
 
   - **(a)** the application of a condition included in an order under section 24A(2), (3), or (5); or
 
-  - **(b)** the particulars included in a notice under section 39A(2)﻿(c), or (4).
+  - **(b)** the particulars included in a notice under section 39A(2)﻿(c) or (4).
 
 - **(6)** To avoid doubt, an application must not be made under subsection (1) to vary a date or place, or date and place, agreed to by the person to whom the compulsion order or databank compulsion notice relates and a constable under section 24A(2) or section 39A(2)﻿(c), or to vary a date agreed to by those persons under section 24A(4)﻿(b) or section 39A(3)﻿(b)﻿(ii), but that date or place, or date and place, may be varied by a further agreement between the parties.
 

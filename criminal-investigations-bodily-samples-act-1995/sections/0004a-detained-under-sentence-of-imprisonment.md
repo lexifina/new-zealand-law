@@ -8,9 +8,9 @@
 
   - **(c)** in, or on leave from, a hospital—
 
-    - **(i)** under section 46 of the Mental Health (Compulsory Assessment and Treatment) Act 1993; or
+    - **(i)** under section 46 of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
 
-    - **(ii)** following an application under section 45(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1993; or
+    - **(ii)** following an application under section 45(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
 
     - **(iii)** under an order under section 34(1)﻿(a)﻿(i) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
 
@@ -34,7 +34,7 @@
 
   - **(a)** serving a sentence of imprisonment by way of home detention; or
 
-  - **(ab)** subject to residential restrictions imposed under section 15 of the Parole Act 2002
+  - **(ab)** subject to residential restrictions imposed under section 15 of the Parole Act 2002; or
 
   - **(b)** detained in a prison subject to an interim recall order.
 

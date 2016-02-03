@@ -6,7 +6,13 @@
 
   - **(b)** for the purpose of making the information available, in accordance with the Privacy Act 1993, to the person to whom the information relates:
 
-  - **(c)** for the purpose of administering the DNA profile databank.
+  - **(c)** for the purpose of administering the DNA profile databank:
+
+  - **(d)** for the purpose of responding to a request under the Mutual Assistance in Criminal Matters Act 1992 if—
+
+    - **(i)** access to the information requested is authorised by the Attorney-General; and
+
+    - **(ii)** the request relates to an offence that corresponds to an offence in New Zealand that is punishable by a term of imprisonment of more than 1 year.
 
 - **(2)** Nothing in this section applies in relation to information that does not identify any person.
 
@@ -22,4 +28,5 @@
 
 ## History
 
+- Section 27(1)﻿(d): inserted, on 4 February 2016, by section 4 of the Criminal Investigations (Bodily Samples) Amendment Act 2015 (2015 No 98).
 - Section 27(4)﻿(ab): inserted, on 15 April 2004, by section 20 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).

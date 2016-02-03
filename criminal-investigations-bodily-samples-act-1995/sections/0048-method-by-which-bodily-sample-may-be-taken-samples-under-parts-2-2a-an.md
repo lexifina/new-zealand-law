@@ -30,7 +30,7 @@
 
 - **(6)** A constable may indicate to a person making an election under subsection (3) or (4)﻿(a) that the Police prefer a particular method for taking the sample be used.
 
-- **(7)** If a person has been given a reasonable opportunity under subsection (3) or (4)﻿(a) to chose the method by which the sample is to be taken and has indicated that he or she has no preference as to the method by which the sample is taken, a constable must choose which of the 3 methods is to be used to take the sample.
+- **(7)** If a person has been given a reasonable opportunity under subsection (3) or (4)﻿(a) to choose the method by which the sample is to be taken and has indicated that he or she has no preference as to the method by which the sample is taken, a constable must choose which of the 3 methods is to be used to take the sample.
 
 - **(8)** Section 54(2) and, if applicable, section 54(3) apply if a person refuses to allow a bodily sample to be taken after a decision has been made by a constable under subsection (7).
 

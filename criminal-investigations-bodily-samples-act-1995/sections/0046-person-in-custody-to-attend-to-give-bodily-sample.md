@@ -6,7 +6,7 @@
 
   - **(b)** in the custody of the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989; or
 
-  - **(c)** in custody any prison; or
+  - **(c)** in custody in any prison; or
 
   - **(d)** in a hospital under the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
 
