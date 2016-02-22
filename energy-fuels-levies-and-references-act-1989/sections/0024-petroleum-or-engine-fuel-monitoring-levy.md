@@ -1,35 +1,17 @@
 # Section 24: Petroleum or engine fuel monitoring levy
 
-- **(1)** A levy of 0.045 cents, or such lesser amount as may be prescribed, is payable for each complete litre of petroleum or engine fuel that is,—
-
-  - **(a)** if no Order in Council is in force under paragraph (b), specified in the Excise and Excise-equivalent Duties Table (as defined in section 76A of the Customs and Excise Act 1996) as a type of—
-
-    - **(i)** motor spirit; or
-
-    - **(ii)** diesel; or
-
-    - **(iii)** biodiesel; or
-
-    - **(iv)** ethyl alcohol specified under the heading *Fuels* in Part A or B of the Excise and Excise-equivalent Duties Table (as so defined); or
-
-  - **(b)** specified in the Excise and Excise-equivalent Duties Table (as so defined) and prescribed by an Order in Council made on the recommendation of the Minister.
+- **(1)** A levy is payable at the rate prescribed under section 33 for each complete litre of petroleum or engine fuel of a type specified in regulations made under section 35(1)﻿(fa).
 
 - **(2)** The levy must be paid to the New Zealand Customs Service—
 
-  - **(a)** by the person who would be liable to pay excise duty or excise-equivalent duty under the Customs and Excise Act 1996 if any were payable; and
+  - **(a)** by the person who would be liable to pay any excise duty or excise-equivalent duty on the petroleum or engine fuel under the Customs and Excise Act 1996 if any were payable; and
 
   - **(b)** when any excise duty or excise-equivalent duty would be paid if any were payable.
 
-- **(3)** The New Zealand Customs Service must collect the levy on behalf of the Secretary and must pay the amount collected to the Secretary.
+- **(3)** The New Zealand Customs Service must collect the levy on behalf of the Crown.
 
-- **(4)** In respect of the levy,—
-
-  - **(a)** sections 14, 26, and 29 to 34 apply:
-
-  - **(b)** sections 27 and 28 do not apply.
+- **(4)** Section 28 (which provides a penalty for late payment of a levy) does not apply in respect of the levy.
 
 ## History
 
-- Section 24: substituted, on 1 October 2008, by section 7 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 24(1)﻿(a): substituted, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 24(1)﻿(b): substituted, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 24: replaced, on 23 February 2016, by section 5 of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).

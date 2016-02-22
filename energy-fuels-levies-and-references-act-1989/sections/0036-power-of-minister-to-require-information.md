@@ -1,6 +1,6 @@
 # Section 36: Power of Minister to require information
 
-- **(1)** The Minister may, by notice in writing to a person described in subsection (1A), require that person to supply to the Minister, by a date specified in the notice, any information specified in the notice in relation to the following:
+- **(1)** The Minister may, by notice in writing to a person described in subsection (1B), require that person to supply to the Minister, by a date specified in the notice, any information specified in the notice in relation to the following:
 
   - **(a)** the price, suitability, quantity, or nature of petroleum, refined petroleum products, or engine fuel, or goods capable of being used to make engine fuel either in New Zealand or elsewhere:
 

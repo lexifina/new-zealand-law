@@ -50,7 +50,7 @@
 - [Section 27: Due dates for payment](sections/0027-due-dates-for-payment.md)
 - [Section 28: Penalty for late payment](sections/0028-penalty-for-late-payment.md)
 - [Section 29: Recovery of levies](sections/0029-recovery-of-levies.md)
-- [Section 30: Payment of levy into account](sections/0030-payment-of-levy-into-account.md)
+- [Section 30: Payment of levy into Crown Bank Account](sections/0030-payment-of-levy-into-crown-bank-account.md)
 - [Section 31: Power to inspect property, obtain information, and enter land](sections/0031-power-to-inspect-property-obtain-information-and-enter-land.md)
 - [Section 32: Offence to make incorrect statement, etc](sections/0032-offence-to-make-incorrect-statement-etc.md)
 - [Section 33: Regulations prescribing levy rates](sections/0033-regulations-prescribing-levy-rates.md)
