@@ -13,10 +13,14 @@
 
   - **(b)** in addition to paragraph (a), the number in each category of livestock listed in schedule 18, column 2 that a person has on hand at any time in an income year, applying to the number the relevant national standard costs determined under section EC 23:
 
-  - **(c)** the number of livestock bought, applying to the number the purchase costs associated with the livestock.
+  - **(c)** the number of livestock acquired other than by way of being homebred, applying to the number the acquisition costs associated with the livestock.
 
 ### Content of determination
 
 - **(3)** The matters that may be included in the determination are set out in section 91AAD of the Tax Administration Act 1994.
 
 *Defined in this Act: Commissioner, income year, national standard cost scheme, specified livestock*
+
+## History
+
+- Section EC 24(2)﻿(c): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

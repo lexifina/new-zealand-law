@@ -52,7 +52,7 @@
 
     - **(vi)** to vary the terms of a will or codicil or, in relation to an estate, to vary the application of the law relating to the distribution of intestate estates, in either case for the sole purpose of effecting a settlement out of court of an application made, or proposed to be made, under the Family Protection Act 1955 or a claim, or a proposed claim, to be made under the Law Reform (Testamentary Promises) Act 1949, if the terms are mainly the same as those likely to have been ordered by the court:
 
-  - **(b)** is not carried on for the private benefit of an individual whose funds are applied entirely or mainly for benevolent, philanthropic, cultural, or public purposes in New Zealand.
+  - **(b)** is not carried on for the private benefit of an individual, and whose funds are applied entirely or mainly for benevolent, philanthropic, cultural, or public purposes in New Zealand.
 
 ### Designated group investment fund
 
@@ -75,3 +75,7 @@
   - **(b)** money deposited between 22 June and 16 July 1983 with the trustee of the group investment fund for investment in the fund, which, on or before 22 June 1983, was subject to a binding commitment to deposit that money.
 
 *Defined in this Act: amount, business, category A income, category B income, Commissioner, current value, designated group investment fund, designated source investments, designated sources, group investment fund, income, income year, New Zealand, pre-1983 investments, trustee*
+
+## History
+
+- Section HR 3(5)﻿(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 193(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

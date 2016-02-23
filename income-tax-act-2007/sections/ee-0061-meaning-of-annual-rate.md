@@ -3,7 +3,7 @@
 ### Meaning
 
 - **(1)** **Annual rate** means the annual depreciation rate applying to an item of depreciable property that a person owns.
-  The rate is 1 of the rates described in subsections (2) to (5).
+  The rate is 1 of the rates described in subsections (2) to (5B).
 
 ### 1995–96 income year or later
 
@@ -37,6 +37,10 @@
 
 - **(5)** The rate is the rate set by section EE 34 if the item is a patent and section EE 34 applies to the item and the person.
 
+### Design registrations, applications
+
+- **(5B)** The rate is the rate set by section EE 34B if the item is a design registration and section EE 34B applies to the item and the person.
+
 ### 1994–95 income year
 
 - **(6)** The rate is the rate set by section EZ 13 (Annual rate for item acquired on or after 1 April 1993 and before end of person’s 1994–95 income year) if all the following apply to the item:
@@ -59,19 +63,23 @@
 
 - **(8)** Section FA 11B(7) (Adjustments for certain operating leases) overrides this section.
 
-*Defined in this Act: acquire, annual rate, building, depreciable property, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property, income year, international aircraft, own, provisional rate, special excluded depreciable property*
+*Defined in this Act: acquire, annual rate, building, depreciable property, design registration, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property, income year, international aircraft, own, provisional rate, special excluded depreciable property*
 
 ## History
 
+- Section EE 61(1): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 127(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 61(2): amended (with effect on 20 May 2010), on 28 May 2010, by section 81(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61(3): amended (with effect on 20 May 2010), on 28 May 2010, by section 81(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61(3B) heading: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 81(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61(3B): inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 81(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 61(5B) heading: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 127(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 61(5B): inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 127(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 61(7B) heading: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 81(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61(7B): inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 81(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61(8) heading: inserted, on 1 April 2008, by section 358 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EE 61(8): inserted, on 1 April 2008, by section 358 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EE 61 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 61 list of defined terms *design registration*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 127(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 61 list of defined terms *economic rate*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 81(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61 list of defined terms *estimated useful life*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 81(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 61 list of defined terms *provisional rate*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 81(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

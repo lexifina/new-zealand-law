@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person incurs expenditure for which they are allowed a deduction that is limited under section DG 7, DG 8, or DG 11, as applicable, for an income year; and
+  - **(a)** a person incurs expenditure or loss for which they are allowed a deduction that is limited under section DG 7, DG 8, or DG 11, as applicable, for an income year; and
 
   - **(b)** the amount of income derived for the income year from the use of an asset, other than an amount of exempt income, is less than 2% of—
 
@@ -77,6 +77,7 @@
 ## History
 
 - Section DG 16: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 16(1)﻿(a): amended (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 107(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DG 16(1)﻿(b)﻿(i): replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 30 June 2014, by section 56(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DG 16(1B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), by section 56(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DG 16(1B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), by section 56(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

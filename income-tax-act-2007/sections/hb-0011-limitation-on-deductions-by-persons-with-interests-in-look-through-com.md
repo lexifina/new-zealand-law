@@ -22,7 +22,7 @@
 
 - **(5)** *Investments* is the total of—
 
-  - **(a)** the market value of a person's shares in the LTC at the time that the person purchases or subscribes for them:
+  - **(a)** the market value of a person's shares in the LTC at the time that the person acquires or subscribes for them:
 
   - **(b)** amounts that the LTC is debtor for in relation to the person, including a loan to the LTC and a credit balance in a current account:
 
@@ -119,6 +119,7 @@
 ## History
 
 - Section HB 11: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by section 78(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HB 11(5)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HB 11(5)﻿(c): amended (with effect on 1 April 2011), on 2 November 2012, by section 80(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HB 11(7)﻿(a): replaced (with effect on 1 April 2011), on 2 November 2012, by section 80(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HB 11(7)﻿(ab): inserted (with effect on 1 April 2011), on 2 November 2012, by section 80(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

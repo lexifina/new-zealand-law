@@ -38,7 +38,7 @@
 
   - **(a)** the result of the formula; and
 
-  - **(b)** the amount of income tax paid by the mineral miner on net mining income derived for all earlier tax years to the extent to which it relates to the mining permit area, calculated on a year-by-year basis and aggregated.
+  - **(b)** the amount of income tax paid by the mineral miner on net income derived for all earlier tax years to the extent to which it relates to the mining permit area, calculated on a year-by-year basis and aggregated.
 
 ### Treatment of trustees
 
@@ -71,8 +71,11 @@
 
 - **(10)** Subsection (8) overrides sections IA 2 and IA 7 (which relate to losses generally) and IS 1, IS 2, and IS 6 (which relate to tax losses for mineral mining).
 
-*Defined in this Act: amount, income, income year, interest, land, mineral miner, mining development expenditure, mining rehabilitation expenditure, net mining income, net mining loss, pay, permit area, tax credit, tax loss, tax loss component, tax year*
+*Defined in this Act: amount, income, income year, interest, land, mineral miner, mining development expenditure, mining rehabilitation expenditure, net income, net mining loss, pay, permit area, tax credit, tax loss, tax loss component, tax year*
 
 ## History
 
 - Section LU 1: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 106(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section LU 1(4)﻿(b): amended (with effect on 1 April 2014), on 24 February 2016, by section 204(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section LU 1 list of defined terms *net income*: inserted (with effect on 1 April 2014), on 24 February 2016, by section 204(2)﻿(b) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section LU 1 list of defined terms *net mining income*: repealed (with effect on 1 April 2014), on 24 February 2016, by section 204(2)﻿(a) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -23,7 +23,7 @@
 - **(4)** **Income interest** is the person’s income interest in the FIF for the accounting period.
   The income interest is calculated under all the following CFC rules, applying as if the FIF were a CFC:
 
-  - **(a)** sections EX 8 to EX 11and EX 13:
+  - **(a)** sections EX 8 to EX 11 and EX 13:
 
   - **(b)** sections EX 16 and EX 17:
 
@@ -117,7 +117,7 @@
 
 ### Calculation of additional FIF income or loss
 
-- **(6)** If the FIF has an income interest in a foreign company for the accounting period and, as a result, the person has an indirect income interest (an *indirect attributing interest*) in the foreign company that would be an attributing interest for the person if held as a direct income interest, the person has additional FIF income or loss calculated using the formula—
+- **(6)** If the FIF has an income interest in a foreign company for the accounting period and, as a result, the person has an indirect attributing interest in the foreign company, the person has additional FIF income or loss calculated using the formula—
 
 > interest × FIF’s FIF income or loss.
 
@@ -194,7 +194,7 @@
 
 - **(12)** Subsection (10) also applies if the amount of FIF loss is more than any corresponding economic loss suffered by the person, whether because of the application of the rules for calculating the person’s income interest or any other reason.
 
-*Defined in this Act: accounting period, attributable FIF income method, amount, attributed CFC income, attributing interest, CFC, FIF, FIF income, FIF loss, foreign company, income interest, income tax, loss, net attributable CFC income, net attributable FIF income, non-attributing active CFC, non-complying trust, non-resident, NZIAS 28, NZIAS 31, NZIAS 39, quarter, tax, taxable distribution, taxed FIF relationship, voting interest*
+*Defined in this Act: accounting period, attributable FIF income method, amount, attributed CFC income, attributing interest, CFC, FIF, FIF income, FIF loss, foreign company, income interest, income tax, indirect attributing interest, loss, net attributable CFC income, net attributable FIF income, non-attributing active CFC, non-complying trust, non-resident, NZIAS 28, NZIAS 31, NZIAS 39, quarter, tax, taxable distribution, taxed FIF connection, voting interest*
 
 ## History
 
@@ -210,6 +210,7 @@
 - Section EX 50(4C)﻿(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 17 July 2013, by section 52(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 50(5)﻿(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50(5)﻿(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 50(6): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 24 February 2016, by section 148(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 50(6): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 95(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 50(7)﻿(b): amended (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 95(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 50(7B) heading: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 35(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -223,11 +224,13 @@
 - Section EX 50 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50 list of defined terms *branch equivalent income*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50 list of defined terms *indirect attributing interest*: inserted (with effect on 1 April 2014), on 24 February 2016, by section 148(2)﻿(b) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 50 list of defined terms *net attributable CFC income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50 list of defined terms *net attributable FIF income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50 list of defined terms *non-attributing active CFC*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50 list of defined terms *NZIAS 28*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50 list of defined terms *NZIAS 31*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 50 list of defined terms *NZIAS 39*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 50 list of defined terms *taxed FIF relationship*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 50 list of defined terms *taxed FIF connection*: inserted (with effect on 1 April 2014), on 24 February 2016, by section 148(2)﻿(b) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 50 list of defined terms *taxed FIF relationship*: repealed (with effect on 1 April 2014), on 24 February 2016, by section 148(2)﻿(a) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 50 list of defined terms *voting interest*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 35(8)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

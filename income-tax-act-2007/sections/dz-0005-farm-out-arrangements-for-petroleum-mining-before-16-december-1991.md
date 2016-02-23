@@ -28,11 +28,11 @@
 
 ### Amount of reduction
 
-- **(5)** The amount of the reduction under subsection (4), in an income year, is the same amount as would have been determined under section 214I(2) and (3) of the Income Tax Act 1976 immediately before its repeal by section 15 of the Income Tax Amendment Act (No 5) 1992, as if references in section 214I(2) and (3) to deferred deductions were references to any deductions, deferred or not, attributable to the relevant permit or asset, except deductions for—
+- **(5)** The amount of the reduction under subsection (3), in an income year, is the same amount as would have been determined under section 214I(2) and (3) of the Income Tax Act 1976 immediately before its repeal by section 15 of the Income Tax Amendment Act (No 5) 1992, as if references in section 214I(2) and (3) to deferred deductions were references to any deductions, deferred or not, attributable to the relevant permit or asset, except deductions for—
 
   - **(a)** residual expenditure; and
 
-  - **(b)** expenditure incurred on or before the date on which the application for an existing privilege or prospecting permit for petroleum was submitted for the relevant licence area; and
+  - **(b)** expenditure incurred on or before the date on which the application for an existing privilege that is a prospecting licence under Part 1 of the Petroleum Act 1937 or a prospecting permit for petroleum was submitted for the relevant licence area; and
 
   - **(c)** expenditure that is neither petroleum exploration expenditure nor petroleum development expenditure.
 
@@ -46,3 +46,8 @@
   The other general limitations still apply.
 
 *Defined in this Act: amount, capital limitation, deduction, excess expenditure, existing privilege, exploratory well expenditure, farm-out arrangement, general limitation, general permission, income year, licence-specific assets, permit-specific asset, petroleum, petroleum development expenditure, petroleum exploration expenditure, petroleum mining operations, petroleum permit, prospecting permit, residual expenditure, supplement, transferee, transferor*
+
+## History
+
+- Section DZ 5(5): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 113(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DZ 5(5)﻿(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 113(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

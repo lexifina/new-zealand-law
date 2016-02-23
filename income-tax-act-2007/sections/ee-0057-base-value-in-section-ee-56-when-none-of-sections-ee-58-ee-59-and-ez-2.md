@@ -18,7 +18,7 @@
 
   - **(c)** expenditure is excluded from it if it is expenditure for which a person has been allowed a deduction under any other subpart or the corresponding provision of the Income Tax Act 2004 or the Income Tax Act 1994; and
 
-  - **(cb)** expenditure is included in it if the item is a patent application, a patent, plant variety rights, or a resource consent under the Resource Management Act 1991 and the expenditure has given rise under section CG 7B (Disposals or applications after earlier deductions) to a corresponding amount of income relating to the item; and
+  - **(cb)** expenditure is included in it if the item is a patent application, a patent, a design registration, a design registration application, plant variety rights, or a resource consent under the Resource Management Act 1991 and the expenditure has given rise under section CG 7B (Disposals or applications after earlier deductions) to a corresponding amount of income relating to the item; and
 
   - **(d)** expenditure—
 
@@ -26,8 +26,11 @@
 
     - **(ii)** is excluded from it if it is described in section EZ 22(2)﻿(b).
 
-*Defined in this Act: amount, deduction, depreciation loss*
+*Defined in this Act: amount, deduction, depreciation loss, design registration, design registration application*
 
 ## History
 
 - Section EE 57(3)﻿(cb): inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by section 67(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EE 57(3)﻿(cb): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 125(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 57 list of defined terms *design registration*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 125(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 57 list of defined terms *design registration application*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 125(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

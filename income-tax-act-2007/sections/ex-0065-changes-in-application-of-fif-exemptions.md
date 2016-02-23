@@ -20,7 +20,7 @@
 
   - **(b)** reacquired them immediately after the change; and
 
-  - **(c)** received for the sale and paid for the repurchase an amount equal to their market value at the time.
+  - **(c)** received for the disposal and paid for the reacquisition an amount equal to their market value at the time.
 
 ### Calculation of reduction in FIF income or loss
 
@@ -58,7 +58,7 @@
 
   - **(b)** reacquired it immediately after the change; and
 
-  - **(c)** received for the sale and paid for the repurchase an amount equal to its market value at the time.
+  - **(c)** received for the disposal and paid for the reacquisition an amount equal to its market value at the time.
 
 ### Calculation of reduction in FIF income or loss
 
@@ -81,8 +81,10 @@
 ## History
 
 - Section EX 65(1)﻿(b)﻿(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 183(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 65(2)﻿(c): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 65(3): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 44(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 65(5)﻿(b)﻿(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 183(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 65(6)﻿(c): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 65(7): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 44(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 65 list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 44(3)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 65 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 44(3)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

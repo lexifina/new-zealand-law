@@ -1,5 +1,7 @@
 # Section RE 18B: Capital value increase under inflation-indexed instruments: RWT cap
 
+### Calculation of amount of tax
+
 - **(1)** For an interest payment under an inflation-indexed instrument, the payer is obliged, in addition to withholding under section RE 12, to withhold and pay to the Commissioner the lesser of the following amounts of tax:
 
   - **(a)** the net amount of the interest payment (the *current coupon payment*) remaining after the withholding of RWT under section RE 12:
@@ -43,3 +45,4 @@
 ## History
 
 - Section RE 18B: inserted, on 30 June 2014, by section 142 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section RE 18B(1) heading: inserted (with effect on 30 June 2014), on 24 February 2016, by section 226 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

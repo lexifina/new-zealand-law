@@ -66,7 +66,7 @@
 
   - **(b)** the change—
 
-    - **(i)** arises for a company that, with other companies, has its ownership or control purchased by a person (the *purchaser*) who is not an associated person of the former owner and that is restructured on being included in the purchaser's group (the *group*); and
+    - **(i)** arises for a company that, with other companies, has its ownership or control acquired by a person (the *purchaser*) who is not an associated person of the former owner and that is restructured on being included in the purchaser's group (the *group*); and
 
     - **(ii)** includes a change in value for the company's assets in New Zealand that is a reasonable proportion of the change in value of the group's total assets.
 
@@ -91,6 +91,7 @@
 - Section FE 16(1D): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 111(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 16(1E) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 111(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 16(1E): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 111(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 16(1E)﻿(b)﻿(i): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section FE 16 list of defined terms *associated person*: inserted, on 1 April 2015, by section 111(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 16 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 58(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 16 list of defined terms *CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

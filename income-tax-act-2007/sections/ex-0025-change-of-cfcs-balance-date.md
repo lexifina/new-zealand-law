@@ -6,7 +6,7 @@
 
   - **(a)** has an income interest in a CFC; and
 
-  - **(b)** has calculated attributed CFC income or loss or attributed repatriation from the CFC on the basis of 1 accounting year (the **old accounting year**); and
+  - **(b)** has calculated attributed CFC income or loss from the CFC on the basis of 1 accounting year (the **old accounting year**); and
 
   - **(c)** wants to change to use a different accounting year (the **new accounting year**) for the calculations.
 
@@ -24,16 +24,20 @@
 
   - **(c)** whether the change is sought to achieve consistent balance dates in a group of companies:
 
-  - **(d)** whether the change would postpone liability to income tax on attributed CFC income or on attributed repatriation.
+  - **(d)** whether the change would postpone liability to income tax on attributed CFC income.
 
 ### No transitional deferral
 
-- **(4)** If the new accounting year ends in a later income year than the year the old accounting year ends in, and that fact would result in an amount of attributed CFC income or attributed repatriation being derived in the later income year, the amount is not deferred to the later income year and instead is treated as derived in the previous income year.
+- **(4)** If the new accounting year ends in a later income year than the year the old accounting year ends in, and that fact would result in an amount of attributed CFC income being derived in the later income year, the amount is not deferred to the later income year and instead is treated as derived in the previous income year.
   However, this subsection applies only once, in the year of the transition.
 
-*Defined in this Act: accounting year, amount, attributed CFC income, attributed repatriation, business, CFC, Commissioner, group of companies, income interest, income tax, income year, loss*
+*Defined in this Act: accounting year, amount, attributed CFC income, business, CFC, Commissioner, group of companies, income interest, income tax, income year, loss*
 
 ## History
 
+- Section EX 25(1)﻿(b): amended, on 24 February 2016, by section 143(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 25(3)﻿(d): substituted (with effect on 30 June 2009), on 6 October 2009, by section 165(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 25(3)﻿(d): amended, on 24 February 2016, by section 143(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 25(4): amended, on 24 February 2016, by section 143(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 25 list of defined terms *attributed repatriation*: repealed, on 24 February 2016, by section 143(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 25 list of defined terms *FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 165(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

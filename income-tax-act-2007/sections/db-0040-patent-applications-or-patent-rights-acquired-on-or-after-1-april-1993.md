@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person sells a patent application with a complete specification or patent rights that they acquired on or after 1 April 1993.
+- **(1)** This section applies when a person disposes of a patent application with a complete specification or patent rights that they acquired on or after 1 April 1993.
 
 ### Deduction
 
-- **(2)** The person is allowed a deduction on the sale of the patent application with a complete specification or patent rights.
+- **(2)** The person is allowed a deduction on the disposal of the patent application with a complete specification or patent rights.
 
 ### Amount of deduction
 
@@ -28,3 +28,8 @@
   The general permission must still be satisfied and the other general limitations still apply.
 
 *Defined in this Act: amount, capital limitation, deduction, depreciation loss, general limitation, general permission, patent right*
+
+## History
+
+- Section DB 40(1): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 40(2): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

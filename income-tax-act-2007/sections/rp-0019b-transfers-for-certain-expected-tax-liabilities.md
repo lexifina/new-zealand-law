@@ -28,19 +28,19 @@
 
 ### Refunds
 
-- **(5)** If, as a result of a transfer under this section, excess tax arises for the person, the amount of excess tax is treated as follows:
+- **(5)** If an overpayment arises as a result of a transfer under this section, the amount of the overpayment is treated as follows:
 
-  - **(a)** first, the amount is transferred to meet a liability for the person, as applicable, for—
+  - **(a)** first, the amount is transferred to meet a liability of the person for—
 
-    - **(i)** provisional tax or terminal tax under section RP 17B(4)﻿(a) or (b):
+    - **(i)** provisional tax and terminal tax referred to in section RP 17B(4)﻿(a) or (b):
 
-    - **(ii)** an increased amount of tax under section RP 17B(5):
+    - **(ii)** an amount referred to in section RP 17B(5) consisting of an increased amount of tax and interest payable under Part 7 of the Tax Administration Act 1994 on the increased amount of tax:
 
-    - **(iii)** an obligation to pay deferrable tax under section RP 17B(6):
+    - **(iii)** an amount referred to in section RP 17B(6) consisting of deferrable tax, or agreed delay tax, and interest payable under Part 7 of the Tax Administration Act 1994 on the deferrable tax or agreed delay tax:
 
-  - **(b)** second, the amount is transferred with an effective date that is no earlier than the date on which the Commissioner received the later request:
+  - **(b)** secondly, the amount is transferred with an effective date that is no earlier than the date on which the Commissioner received the later request:
 
-  - **(c)** third, the amount is refunded to the person.
+  - **(c)** thirdly, the amount is refunded to the person.
 
 ### Relationship with section RP 17B
 
@@ -51,3 +51,4 @@
 ## History
 
 - Section RP 19B: inserted, on 29 August 2011, by section 128 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 19B(5): replaced (with effect on 3 July 2014), on 24 February 2016, by section 232 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

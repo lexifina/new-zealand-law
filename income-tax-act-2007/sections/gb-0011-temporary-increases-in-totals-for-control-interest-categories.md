@@ -10,7 +10,7 @@
 
   - **(c)** within 365 days after the total increase, a reduction occurs in the total for the control interest category (the **total reduction**); and
 
-  - **(d)** the interest reduction has the effect of reducing attributed CFC income or attributed repatriation of—
+  - **(d)** the interest reduction has the effect of reducing attributed CFC income of—
 
     - **(i)** the interest holder; or
 
@@ -24,4 +24,9 @@
 
 - **(2)** The interest reduction is treated as not having occurred, when the interest holder’s control interest or income interest in the foreign company at the end of the quarter is calculated, to the extent to which the total reduction reverses the interest reduction.
 
-*Defined in this Act: arrangement, associated person, attributed CFC income, attributed repatriation, CFC, control interest, control interest category, direct control interest, foreign company, income interest, international tax rules, quarter*
+*Defined in this Act: arrangement, associated person, attributed CFC income, CFC, control interest, control interest category, direct control interest, foreign company, income interest, international tax rules, quarter*
+
+## History
+
+- Section GB 11(1)﻿(d): amended, on 24 February 2016, by section 181(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section GB 11 list of defined terms *attributed repatriation*: repealed, on 24 February 2016, by section 181(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

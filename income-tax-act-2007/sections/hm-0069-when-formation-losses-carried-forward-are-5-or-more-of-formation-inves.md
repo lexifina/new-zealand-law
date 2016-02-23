@@ -32,3 +32,4 @@
 
 - Section HM 69: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 69(5): substituted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 74(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 69 list of defined terms *taxable amount*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -36,8 +36,9 @@
 
   - **(b)** **Z** is, for the financial arrangement, an amount equal to the item *s* in *Determination G22*, clause 6(1), if that item were calculated in accordance with that Determination at the time when it first applied.
 
-*Defined in this Act: amount, consideration, financial arrangement*
+*Defined in this Act: amount, consideration, financial arrangement, tax position*
 
 ## History
 
 - Section EZ 52D: inserted, on 26 September 2010, by section 51 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EZ 52D list of defined terms *tax position*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

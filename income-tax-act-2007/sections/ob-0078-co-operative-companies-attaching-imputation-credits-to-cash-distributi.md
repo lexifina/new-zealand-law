@@ -55,11 +55,12 @@
 
 - **(8)** Section OZ 15 (Attaching imputation credits and notional distributions: modifying amounts) may apply to modify subsection (3).
 
-*Defined in this Act: amount, association rebate, basic rate, Commissioner, co-operative company, deduction, dividend, ICA company, imputation credit, income tax, income year, notify, pay, produce transactions, shareholder*
+*Defined in this Act: amount, association rebate, Commissioner, co-operative company, deduction, dividend, ICA company, imputation credit, income tax, income year, notify, pay, produce transactions, shareholder*
 
 ## History
 
 - Section OB 78(4)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 78(8) heading: added, on 1 April 2008, by section 502 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 78(8): added, on 1 April 2008, by section 502 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 78 list of defined terms *basic rate*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section OB 78 list of defined terms *Maori Authority*: repealed (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

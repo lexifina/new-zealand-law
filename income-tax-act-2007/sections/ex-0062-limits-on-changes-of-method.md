@@ -8,11 +8,7 @@
 
 - **(2)** The person may change if it is not practical to continue with the same method because—
 
-  - **(a)** in the case of the accounting profits method,—
-
-    - **(i)** section EX 46(2) is repealed:
-
-    - **(ii)** before the date of the repeal of section EX 46(2), that section prevents its continued use or it is impossible to obtain enough information to continue to use it:
+  - **(a)**
 
   - **(b)** in the case of the attributable FIF income method, section EX 46(3)﻿(a) and (b) prevent its continued use or it is impossible to obtain enough information to continue to use it:
 
@@ -62,9 +58,9 @@
 
 - **(6)** A person may make an election under subsection (3) to change to or from the attributable FIF income method if—
 
-  - **(a)** they are changing from the branch equivalent method:
+  - **(a)**
 
-  - **(b)** this is the first time they have chosen to change to or from the attributable FIF income method for an attributing interest in the FIF, other than under paragraph (a):
+  - **(b)** this is the first time they have chosen to change to or from the attributable FIF income method for an attributing interest in the FIF, other than a change from the branch equivalent method:
 
   - **(c)** subsection (7) allows them to make another election.
 
@@ -104,12 +100,12 @@
 
 - **(10)** A person may change to the fair dividend rate method from the accounting profits method, the branch equivalent method, or the deemed rate of return method in the person's return of income for the first income year beginning on or after 1 July 2011.
 
-*Defined in this Act: accounting period, accounting profits method, attributable FIF income method, attributing interest, calculation method, Commissioner, comparative value method, complying trust, cost method, deemed rate of return method, exempt income, fair dividend rate method, FIF, FIF income, income tax liability, income year, loss, market value, notice, return, return of income, settlor, superannuation scheme, tax year, trustee*
+*Defined in this Act: accounting period, accounting profits method, attributable FIF income method, attributing interest, branch equivalent method, calculation method, Commissioner, comparative value method, complying trust, cost method, deemed rate of return method, exempt income, fair dividend rate method, FIF, FIF income, gifting settlor, income tax liability, income year, loss, market value, notice, return, return of income, superannuation scheme, tax year, trustee*
 
 ## History
 
 - Section EX 62(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 182(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 62(2)﻿(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 62(2)﻿(a): repealed, on 24 February 2016, by section 153(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 62(2)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62(2)﻿(b): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by section 50(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 62(2)﻿(c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -119,6 +115,8 @@
 - Section EX 62(3)﻿(b)﻿(ii): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62(6) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(8) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62(6): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(8) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 62(6)﻿(a): repealed, on 24 February 2016, by section 153(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 62(6)﻿(b): amended, on 24 February 2016, by section 153(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 62(7) heading: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(9) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62(7): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(9) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62(7)﻿(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(9) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -131,7 +129,9 @@
 - Section EX 62(10) heading: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(10) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62(10): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 41(10) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 62 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 41(11)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section EX 62 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 41(11)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 62 list of defined terms *branch equivalent method*: inserted, on 24 February 2016, by section 153(4)﻿(b) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 62 list of defined terms *gifting settlor*: inserted, on 24 February 2016, by section 153(4)﻿(b) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 62 list of defined terms *return*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 182(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 62 list of defined terms *return of income*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 182(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 62 list of defined terms *settlor*: repealed, on 24 February 2016, by section 153(4)﻿(a) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 62 list of defined terms *tax year*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 182(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

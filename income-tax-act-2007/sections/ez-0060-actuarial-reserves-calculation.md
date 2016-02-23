@@ -42,8 +42,10 @@
 
 - **(7)** The actuarial reserves of a life insurer who has partial life reinsurance must be reduced by an amount that the actuary responsible for actuarial control of the life insurer considers appropriate having regard to the nature of the life reinsurance policies.
 
-*Defined in this Act: actuarial reserves, actuary, amount, income year, life insurance policy, life insurer, life reinsurance policy, partial reinsurance, payment, shareholder, superannuation scheme*
+*Defined in this Act: actuarial reserves, actuary, amount, income year, life insurance policy, life insurer, life reinsurance policy, partial reinsurance, pay, shareholder, superannuation scheme*
 
 ## History
 
 - Section EZ 60: inserted, on 1 July 2010, by section 199(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EZ 60 list of defined terms *pay*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EZ 60 list of defined terms *payment*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

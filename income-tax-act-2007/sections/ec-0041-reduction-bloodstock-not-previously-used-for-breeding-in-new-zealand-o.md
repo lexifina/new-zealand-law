@@ -12,7 +12,7 @@
 
 - **(1B)** This section also applies to bloodstock that, before person A acquired it, was used by another person for breeding in New Zealand if—
 
-  - **(a)** the other person transferred the bloodstock to person A under a matrimonial agreement to which section FB 18 (Bloodstock) applies:
+  - **(a)** the other person transferred the bloodstock to person A under a relationship agreement to which section FB 18 (Bloodstock) applies:
 
   - **(b)** the other person was a company in the same wholly-owned group as person A at the time person A acquired the bloodstock from the other person:
 
@@ -51,7 +51,7 @@
 
 - **(6)** This section is overridden by section EZ 5 (Reduction: bloodstock not previously used for breeding in New Zealand: pre-1 August 2006).
 
-*Defined in this Act: bloodstock, broodmare, Commissioner, company, cost price, income year, matrimonial agreement, New Zealand, notice, return of income, stallion, wholly-owned group, year*
+*Defined in this Act: bloodstock, broodmare, Commissioner, company, cost price, income year, New Zealand, notice, relationship agreement, return of income, stallion, wholly-owned group, year*
 
 ## History
 
@@ -59,3 +59,6 @@
 - Section EC 41(1)﻿(b): substituted, on 1 April 2008, by section 354(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EC 41(1B) heading: inserted, on 1 April 2008, by section 354(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EC 41(1B): inserted, on 1 April 2008, by section 354(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EC 41(1B)﻿(a): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 115(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EC 41 list of defined terms *matrimonial agreement*: repealed (with effect on 1 April 2008), on 24 February 2016, by section 115(2)﻿(a) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EC 41 list of defined terms *relationship agreement*: inserted (with effect on 1 April 2008), on 24 February 2016, by section 115(2)﻿(b) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

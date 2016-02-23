@@ -20,7 +20,7 @@
 
 - **(5)** A person who pays an RWT substitution payment has a tax credit for a tax year equal to the payment.
 
-*Defined in this Act: amount of tax, investor, multi-rate PIE, replacement payment, resident passive income, resident withholding tax, RWT substitution payment, tax credit, tax withheld, tax year, trustee*
+*Defined in this Act: amount of tax, investor, multi-rate PIE, replacement payment, resident passive income, RWT substitution payment, tax credit, tax withheld, tax year, trustee*
 
 ## History
 
@@ -32,5 +32,6 @@
 - Section LB 3(5): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years if the trustee has taken a tax position in a tax return that is consistent with subsection (1)), by section 99(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LB 3 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 313(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LB 3 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 313(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LB 3 list of defined terms *resident withholding tax*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section LB 3 list of defined terms *RWT substitution payment*: inserted (with effect on 1 April 2008), on 29 August 2011, by section 99(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LB 3 list of defined terms *trustee*: added (with effect on 1 April 2008), on 29 August 2011, by section 99(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

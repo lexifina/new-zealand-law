@@ -11,7 +11,7 @@
 
 ### Revising estimates
 
-- **(3)** The person may choose to revise an estimate made under subsection (2) before an instalment date.
+- **(3)** On or before an instalment date, the person may choose to revise an estimate made under subsection (2).
   The amount last estimated is the amount taken into account under section RC 5(5).
 
 ### Reasonable care in making and maintaining assessment
@@ -38,6 +38,7 @@
 
 ## History
 
+- Section RC 7(3): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 221(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RC 7(6): substituted, on 1 April 2008, by section 527 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 7(7) heading: repealed, on 6 October 2009, pursuant to section 499(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RC 7(7): repealed, on 6 October 2009, by section 499(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

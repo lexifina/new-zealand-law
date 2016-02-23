@@ -16,6 +16,10 @@
 
   - **(d)** the person does not make an election that section CX 47(4) (Government grants to businesses) apply to the payment.
 
+### When this section does not apply
+
+- **(1BA)** This section does not apply to the extent to which a payment described in subsection (1) is the payment of an R&D loss tax credit and the person’s expenditure is attributable to that payment.
+
 ### When subsection (2) applies
 
 - **(1B)** Subsection (2) applies when, in the absence of this section, the person would be allowed a deduction for expenditure by the person to which the payment by the local or public authority corresponds.
@@ -48,15 +52,18 @@
 
 - **(7)** This section overrides the general permission.
 
-*Defined in this Act: amount, assessment, business, Commissioner, deduction, depreciable property, depreciation loss, general permission, grant-related suspensory loan, local authority, pay, public authority, time bar*
+*Defined in this Act: amount, assessment, business, Commissioner, deduction, depreciable property, depreciation loss, general permission, grant-related suspensory loan, local authority, pay, public authority, R&D loss tax credit, time bar*
 
 ## History
 
 - Section DF 1(1) heading: substituted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DF 1(1): substituted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section DF 1(1BA) heading: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by section 100(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DF 1(1BA): inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by section 100(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DF 1(1B) heading: inserted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DF 1(1B): inserted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DF 1(3): substituted (with effect on 1 October 2010), on 21 December 2010, by section 42(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DF 1(6) heading: repealed (with effect on 1 October 2009), on 6 October 2009, pursuant to section 87(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DF 1(6): repealed (with effect on 1 October 2009), on 6 October 2009, by section 87(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DF 1 list of defined terms *large budget screen production grant*: repealed (with effect on 1 October 2009), on 6 October 2009, by section 87(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DF 1 list of defined terms *R&D loss tax credit*: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by section 100(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

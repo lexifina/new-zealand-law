@@ -13,9 +13,21 @@
 
   - **(b)** under paragraph 68(a) of the new reporting standard applying, for the purposes of that paragraph, paragraphs 54 to 67 of that standard.
 
-### Person not recognising expenditure as asset
+### Expenditure on derecognised non-depreciable assets
 
-- **(3)**
+- **(3)** Subsection (1) applies to a person who—
+
+  - **(a)** incurs expenditure, on the development of an intangible asset that is not depreciable intangible property,—
+
+    - **(i)** on or after 7 November 2013; and
+
+    - **(ii)** before the intangible asset is derecognised or written off by the person as described in paragraph (b); and
+
+  - **(b)** derecognises or writes off the intangible asset for financial reporting purposes under—
+
+    - **(i)** paragraph 112(b) of the new reporting standard; or
+
+    - **(ii)** paragraph 5.14 of the old reporting standard.
 
 ### Person recognising expenditure otherwise
 
@@ -61,11 +73,19 @@
 
 ### Choice for allocation of deduction
 
-- **(7)** A person who is allowed a deduction under this section for expenditure that is not interest may choose to allocate all or part of the deduction—
+- **(7)** A person who is allowed a deduction under this section for expenditure that is not interest and is described in subsection (2), (4), or (5) may choose to allocate all or part of the deduction—
 
   - **(a)** to an income year after the income year in which the person incurs the expenditure; and
 
   - **(b)** in the way required by section EJ 23 (Allocation of deductions for research, development, and resulting market development).
+
+### Allocation of deduction for derecognised non-depreciable assets
+
+- **(7B)** A person who is allowed a deduction as provided by subsection (3) must allocate the deduction to the income year in which the relevant intangible asset is derecognised or written off by the person for financial reporting purposes under—
+
+  - **(a)** paragraph 112(b) of the new reporting standard; or
+
+  - **(b)** paragraph 5.14 of the old reporting standard.
 
 ### Section need not be applied
 
@@ -86,12 +106,15 @@
 
 - Section DB 34(2): substituted (with effect on 1 April 2008), on 7 December 2009, by section 11(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 34(2): amended, on 1 April 2008, by section 338(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section DB 34(3) heading: repealed, on 1 April 2008, pursuant to section 338(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section DB 34(3): repealed, on 1 April 2008, by section 338(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 34(3) heading: replaced (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 96(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 34(3): replaced (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 96(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DB 34(4)﻿(a): amended, on 1 April 2008, by section 338(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 34(4)﻿(b): substituted (with effect on 1 April 2008), on 7 December 2009, by section 11(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 34(4)﻿(b): substituted, on 1 April 2008, by section 338(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 34(5)﻿(b): substituted, on 1 April 2008, by section 338(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 34(7): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 96(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 34(7B) heading: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 96(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 34(7B): inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 96(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DB 34 list of defined terms *new reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 34 list of defined terms *old reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 34 list of defined terms *reporting standard*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

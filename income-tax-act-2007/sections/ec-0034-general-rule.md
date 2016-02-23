@@ -1,8 +1,8 @@
 # Section EC 34: General rule
 
-### Value in income year of purchase and later income years
+### Value in income year of acquisition and later income years
 
-- **(1)** The closing value of high-priced livestock at the end of the income year in which it is bought is its cost price minus the reduction applying in the income year.
+- **(1)** The closing value of high-priced livestock at the end of the income year in which it is acquired is its cost price minus the reduction applying in the income year.
   In a later income year, the value is its opening value minus the reduction applying in the income year until the value reaches or falls below the national average market value for the class to which the livestock belongs.
 
 ### Straight-line method
@@ -33,3 +33,8 @@
 - **(5)** This section does not apply in the cases described in sections EC 35 and EC 36.
 
 *Defined in this Act: amount, class, cost price, depreciation percentage, diminishing value equivalent, high-priced livestock, income year, national average market value*
+
+## History
+
+- Section EC 34(1) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EC 34(1): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -118,7 +118,7 @@
 
   - **(c)** the business of growing trees or plants—
 
-    - **(i)** for sale as growing trees or plants; or
+    - **(i)** for disposal as growing trees or plants; or
 
     - **(ii)** for the production of flowers; or
 
@@ -143,3 +143,7 @@
   **specified activity net loss** means, for a specified activity conducted by a person in a tax year preceding the 1986–87 tax year in the case of an activity referred to in paragraphs (a) to (i) of the definition of *specified activity* in section YA 1, and the 1990–91 tax year in the case of an activity referred to in paragraph (j) of that definition, a loss from that specified activity referred to in section 188A of the Income Tax Act 1976.
 
 *Defined in this Act: amount, business, Commissioner, conduct, deduction, established activity, existing farmer, income, income from personal exertion, land, net income, notice, related activity, return of income, settlement of relationship property, specified activity, specified activity net income, specified activity net loss, tax year*
+
+## History
+
+- Section IZ 1(12) *specified activity* paragraph (c)﻿(i): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

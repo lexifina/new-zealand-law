@@ -7,7 +7,7 @@
 
 ### Non-residents
 
-- **(2)** Subsection (1) applies to a person who is not resident in New Zealand only if subsection (3) or (4) applies.
+- **(2)** Subsection (1) does not apply to a person who is not resident in New Zealand unless the person is described in subsection (3) or (4).
 
 ### Non-resident with New Zealand fixed establishment
 
@@ -19,6 +19,16 @@
 
   - **(a)** the person is a trustee for a settlor who is resident in New Zealand; and
 
-  - **(b)** the trustee is not a person to whom section HC 25 (Foreign-sourced amounts: non-resident trustees) apply.
+  - **(b)** the person as trustee—
 
-*Defined in this Act: financial arrangement, financial arrangements rules, fixed establishment, income, New Zealand, resident in New Zealand, trustee*
+    - **(i)** meets the requirements of section HC 25(2)﻿(a) (Foreign-sourced amounts: non-resident trustees) for the derivation of assessable income from a foreign-sourced amount; and
+
+    - **(ii)** meets the requirements of neither of the exceptions, to section HC 25(2), in section HC 25(3) and (4).
+
+*Defined in this Act: financial arrangement, financial arrangements rules, fixed establishment, income, New Zealand, resident in New Zealand, settlor, trustee*
+
+## History
+
+- Section EW 9(2): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 131(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EW 9(4)﻿(b): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 131(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EW 9 list of defined terms *settlor*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

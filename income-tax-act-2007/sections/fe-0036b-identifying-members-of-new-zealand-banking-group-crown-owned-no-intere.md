@@ -24,7 +24,7 @@
 
   - **(b)** would be a member of the group referred to in paragraph (a) but for the relevant materiality thresholds.
 
-*Defined in this Act: direct voting interest, New Zealand, New Zealand banking group, registered bank, resident*
+*Defined in this Act: direct voting interest, New Zealand, New Zealand banking group, registered bank, resident in New Zealand*
 
 ## History
 
@@ -32,3 +32,5 @@
 - Section FE 36B(3) heading: amended, on 1 April 2014, by section 96(1) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section FE 36B(3)﻿(a): replaced, on 1 April 2014, by section 96(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section FE 36B(3)﻿(b): replaced, on 1 April 2014, by section 96(2) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section FE 36B list of defined terms *resident*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FE 36B list of defined terms *resident in New Zealand*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

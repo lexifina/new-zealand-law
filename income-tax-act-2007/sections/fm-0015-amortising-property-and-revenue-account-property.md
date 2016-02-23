@@ -32,11 +32,11 @@
 
 - **(5)** If subsections (3) and (4) do not apply, the amount in subsection (2) is the sum of the following amounts of expenditure incurred by company A before the property is transferred to company B for which no deduction has been allowed other than by the depreciation or amortisation of the acquisition cost of the property under section EE 1, EZ 7, or EZ 8 (which relate to depreciation), or another amortisation provision of this Act:
 
-  - **(a)** the original purchase price of the property:
+  - **(a)** the original acquisition cost of the property:
 
   - **(b)** expenditure incurred—
 
-    - **(i)** in purchasing or improving the property; or
+    - **(i)** in acquiring or improving the property; or
 
     - **(ii)** in securing or improving company A’s legal rights to the property.
 
@@ -55,3 +55,8 @@
 - **(7)** Company B is treated as allowed the pre-transfer deductions that company A is allowed for amounts of depreciation loss under section EZ 7 or EZ 8, or for an amount of expenditure or loss under another amortisation provision of this Act.
 
 *Defined in this Act: acquire, adjusted tax value, amortising property, amount, company, consolidated group, deduction, depreciation loss, financial arrangement, financial arrangements rules, income, market value, other amortisation provision, pool, revenue account property, trading stock*
+
+## History
+
+- Section FM 15(5)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FM 15(5)﻿(b)﻿(i): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

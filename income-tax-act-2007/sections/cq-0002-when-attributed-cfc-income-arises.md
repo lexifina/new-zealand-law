@@ -28,7 +28,7 @@
 
   - **(i)** the CFC is not a non-attributing Australian CFC for the accounting period, under section EX 22 (Non-attributing Australian CFCs).
 
-### Special rule: branch equivalent FIF with taxable distribution
+### Special rule: taxable distributions under the attributable FIF income method
 
 - **(2)** A person also has **attributed CFC income** if section EX 50(5) (Attributable FIF income method) applies because—
 
@@ -54,7 +54,7 @@
 
 - **(4)**
 
-*Defined in this Act: accounting period, attributable CFC amount, attributed CFC income, attributable FIF income method, attributed repatriation, attributing interest, CFC, distribution, dividend, FIF, FIF income, foreign company, grey list, income, income interest, income year, net attributable CFC income, New Zealand resident, non-attributing active CFC, non-attributing Australian CFC, non-complying trust, portfolio investment entity, taxable distribution, transitional resident*
+*Defined in this Act: accounting period, attributable CFC amount, attributed CFC income, attributable FIF income method, attributing interest, CFC, distribution, dividend, FIF, FIF income, foreign company, grey list, income, income interest, income year, net attributable CFC income, New Zealand resident, non-attributing active CFC, non-attributing Australian CFC, non-complying trust, portfolio investment entity, taxable distribution, transitional resident*
 
 ## History
 
@@ -63,6 +63,7 @@
 - Section CQ 2(1)﻿(g): repealed (with effect on 30 June 2009), on 6 October 2009, by section 29(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CQ 2(1)﻿(h): added (with effect on 30 June 2009), on 6 October 2009, by section 29(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CQ 2(1)﻿(i): added (with effect on 30 June 2009), on 6 October 2009, by section 29(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CQ 2(2) heading: replaced, on 24 February 2016, by section 81(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CQ 2(2): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 7(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 2(2)﻿(b): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 7(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 2(2B) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -71,6 +72,7 @@
 - Section CQ 2(4): repealed (with effect on 30 June 2009), on 6 October 2009, by section 29(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CQ 2 list of defined terms *attributable CFC amount*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(5)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CQ 2 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 7(4)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CQ 2 list of defined terms *attributed repatriation*: repealed, on 24 February 2016, by section 81(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CQ 2 list of defined terms *branch equivalent income*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 29(5)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CQ 2 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 7(4)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 2 list of defined terms *net attributable CFC income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 29(5)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

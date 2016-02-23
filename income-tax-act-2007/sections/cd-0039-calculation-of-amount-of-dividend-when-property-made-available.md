@@ -92,18 +92,19 @@
 
 ### Attributed repatriation dividends
 
-- **(13)** No amount of dividend arises under section CD 4 as a result of any difference between the interest, if any, payable by a person to a CFC in an accounting period of the CFC under a loan and the benchmark rate of interest specified in any of subsections (6) to (8) if—
-
-  - **(a)** the outstanding balance of the loan at the end of the accounting period is taken into account under sections CD 46 to CD 52 in calculating the New Zealand repatriation amount of the CFC for the accounting period; and
-
-  - **(b)** as a result, the person derives a dividend under section CD 21.
+- **(13)**
 
 ### When loan disregarded
 
-- **(14)** Subsection (13) does not apply to the extent to which the loan is a loan to which—
+- **(14)**
 
-  - **(a)** section CD 50(11) applies, meaning that the loan is disregarded for the accounting period; or
+*Defined in this Act: accounting period, amount, amount of tax, CFC, Commissioner, company, dividend, employee, extra pay, FBT rules, fringe benefit, fringe benefit tax, income, income year, interest, loan, New Zealand, notice, notify, NRWT rules, pay, PAYE rules, prescribed rate of interest, quarter, return of income, RWT rules, shareholder, tax year, variable principal debt instrument*
 
-  - **(b)** section CZ 10(4) (Transitional relief for calculation of attributed repatriation dividends: 2 July 1992) applies, meaning that the loan is effectively disregarded for the accounting period.
+## History
 
-*Defined in this Act: accounting period, amount, amount of tax, attributed repatriation, CFC, Commissioner, company, dividend, employee, extra pay, FBT rules, fringe benefit, fringe benefit tax, income, income year, interest, loan, New Zealand, New Zealand repatriation amount, notice, notify, NRWT rules, pay, PAYE rules, prescribed rate of interest, quarter, return of income, RWT rules, shareholder, tax year, variable principal debt instrument*
+- Section CD 39(13) heading: repealed, on 24 February 2016, pursuant to section 74(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 39(13): repealed, on 24 February 2016, by section 74(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 39(14) heading: repealed, on 24 February 2016, pursuant to section 74(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 39(14): repealed, on 24 February 2016, by section 74(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 39 list of defined terms *attributed repatriation*: repealed, on 24 February 2016, by section 74(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 39 list of defined terms *New Zealand repatriation amount*: repealed, on 24 February 2016, by section 74(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

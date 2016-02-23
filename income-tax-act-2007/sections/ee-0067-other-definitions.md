@@ -26,7 +26,9 @@ In this Act,—
 
 - **(a)** for an item to which paragraphs (b) to (d) do not apply, means the number of years, months, and days for which an owner’s interest in an item of intangible property exists under the contract or statute that creates the owner’s interest, assuming that the owner exercises any rights of renewal or extension that are either essentially unconditional or conditional on the payment of predetermined fees:
 
-- **(b)** for an item that is a patent application or a patent, means the legal life under paragraph (a) that a patent would have if granted when a patent application is first lodged:
+- **(b)** for an item that is a patent application, a design registration application, a patent, or a design registration, means the legal life under paragraph (a) that a patent or design registration would have if granted when the relevant application is first lodged:
+
+- **(bb)** for an item that is industrial artistic copyright, means the number of years, months, and days for which protection against copyright infringement is available as a result of section 75(1)﻿(c) to (e) of the Copyright Act 1994:
 
 - **(c)** for an item that is plant variety rights, means the total of—
 
@@ -62,13 +64,18 @@ In this Act,—
 
 **straight-line rate** means the rate that a person using the straight-line method applies to an item of depreciable property.
 
-*Defined in this Act: acquire, adjusted tax value, amount, building, depreciable intangible property, depreciable property, depreciation loss, depreciation method, diminishing value method, diminishing value rate, economic rate, estimated residual market value, estimated useful life, fixed life intangible property, improvement, income year, international aircraft, legal life, New Zealand, own, pay, petroleum, petroleum-related depreciable property, plant variety rights, pool, pool method, property, provisional rate, special excluded depreciable property, special rate, straight-line method, straight-line rate*
+*Defined in this Act: acquire, adjusted tax value, amount, building, depreciable intangible property, depreciable property, depreciation loss, depreciation method, design registration, design registration application, diminishing value method, diminishing value rate, economic rate, estimated residual market value, estimated useful life, fixed life intangible property, improvement, income year, industrial artistic copyright, international aircraft, legal life, New Zealand, own, pay, petroleum, petroleum-related depreciable property, plant variety rights, pool, pool method, property, provisional rate, special excluded depreciable property, special rate, straight-line method, straight-line rate*
 
 ## History
 
 - Section EE 67 *legal life* paragraph (a): amended, on 1 April 2015, by section 68(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EE 67 *legal life* paragraph (b): replaced (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 128(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 67 *legal life* paragraph (bb): inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 128(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 67 *legal life* paragraph (c)﻿(ii): amended, on 1 April 2015, by section 68(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EE 67 *legal life* paragraph (d): inserted, on 1 April 2015, by section 68(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EE 67 *special excluded depreciable property*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 83(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 67 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 67 list of defined terms *design registration*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 128(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 67 list of defined terms *design registration application*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 128(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 67 list of defined terms *industrial artistic copyright*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 128(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 67 list of defined terms *special excluded depreciable property*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 83(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

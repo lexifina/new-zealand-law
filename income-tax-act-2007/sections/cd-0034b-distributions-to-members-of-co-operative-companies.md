@@ -70,7 +70,7 @@
 
 - **(8)** In this section, **trading transactions** means transactions between the member and the co-operative company or subsidiary that are—
 
-  - **(a)** the sale and purchase of trading stock of the vendor that is not intangible property; and
+  - **(a)** the disposal and acquisition of trading stock of the vendor that is not intangible property; and
 
   - **(b)** not subject to section CB 2 (Amounts received on disposal of business assets that include trading stock).
 
@@ -87,3 +87,4 @@
 ## History
 
 - Section CD 34B: inserted (with effect on 1 April 2010), on 7 September 2010, by section 9 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CD 34B(8)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

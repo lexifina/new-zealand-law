@@ -12,7 +12,7 @@
 
 ### Commissioner’s power
 
-- **(2)** The Commissioner may make an assessment of the amount of attributed CFC income or loss, FIF income or loss, or attributed repatriation for the relevant period.
+- **(2)** The Commissioner may make an assessment of the amount of attributed CFC income or loss or FIF income or loss for the relevant period.
 
 ### Examples of methods
 
@@ -35,6 +35,7 @@
 ## History
 
 - Section EX 72(1)﻿(c): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 49(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 72(2): amended, on 24 February 2016, by section 155 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 72(3)﻿(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 49(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 72 list of defined terms *attributed repatriation*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 49(3)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 72 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 49(3)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

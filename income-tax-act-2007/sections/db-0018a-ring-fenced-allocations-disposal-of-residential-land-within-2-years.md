@@ -12,7 +12,7 @@
 
 ### Definition of items in formula
 
-- **(3)** In the formula,––
+- **(3)** In the formula,—
 
   - **(a)** *bright-line income* is income derived solely under section CB 6A:
 
@@ -20,7 +20,7 @@
 
 ### Excess allocations: carried forward and reinstated next year
 
-- **(4)** Any excess deductions not allocated to the income year because of subsection (2) are carried forward and treated as––
+- **(4)** Any excess deductions not allocated to the income year because of subsection (2) are carried forward and treated as—
 
   - **(a)** deductions under section DB 23 that relate to residential land for which the person derives income solely under section CB 6A; and
 

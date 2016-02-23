@@ -20,7 +20,7 @@
 
   - **(cb)** a company that is resident in New Zealand if the company has members who make up a non-resident owning body for the company—
 
-    - **(i)** holding total ownership interests in the company of 50% or more, determined as if the members in the non-resident owning body were associated persons:
+    - **(i)** holding total ownership interests in the company of 50% or more, after adjustment to the extent necessary to avoid multiple counting if ownership interests in the company would otherwise be counted more than once:
 
     - **(ii)** having control of the company by any other means:
 
@@ -91,6 +91,7 @@
 ## History
 
 - Section FE 2(1)﻿(cb): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 2(1)﻿(cb)﻿(i): replaced (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 171(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section FE 2(1)﻿(cc): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 2(1)﻿(d): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 2(1)﻿(db): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 106(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

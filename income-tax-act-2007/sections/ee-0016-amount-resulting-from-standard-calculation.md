@@ -23,11 +23,13 @@
 
   - **(b)** when the person uses the straight-line method,—
 
-    - **(i)** for a patent or plant variety rights in relation to which the person has been allowed a deduction for an amount of depreciation loss for the relevant application, the item’s adjusted tax value at the start of the month in which the person acquires it:
+    - **(i)** for a patent, design registration, or plant variety rights in relation to which the person has been allowed a deduction for an amount of depreciation loss for the relevant application, the item’s adjusted tax value at the start of the month in which the person acquires it:
+
+    - **(ib)** for a design registration to which subparagraph (i) does not apply, for a design registration application, or for industrial artistic copyright, its cost to the person, but excluding expenditure that the person incurred before 7 November 2013 or for which they are allowed a deduction under a provision of this Act outside this subpart:
 
     - **(ii)** for other items, its cost to the person excluding expenditure for which the person is allowed a deduction under a provision of this Act outside this subpart:
 
-  - **(c)** for the purposes of paragraph (b), variations to **cost** are in sections EE 18 and EE 19.
+  - **(c)** for the purposes of paragraph (b), variations to **cost** are in sections EE 18 to EE 19.
 
 ### Months: income year of normal length or shorter
 
@@ -49,8 +51,19 @@
 
   - **(b)** the person uses the item or has it available for use for any purpose.
 
-### Months: patent applications
+### Months: applications
 
-- **(7)** For the purposes of subsections (5) and (6), for a patent application, **months** refers to whole calendar months and whole months, as applicable.
+- **(7)** For the purposes of subsections (5) and (6), for a patent application and a design registration application, **months** refers to whole calendar months and whole months, as applicable.
 
-*Defined in this Act: adjusted tax value, amount, annual rate, deduction, depreciable property, depreciation loss, depreciation method, diminishing value method, income year, own, plant variety rights, straight-line method*
+*Defined in this Act: adjusted tax value, amount, annual rate, deduction, depreciable property, depreciation loss, depreciation method, design registration, design registration application, diminishing value method, income year, industrial artistic copyright, own, plant variety rights, straight-line method*
+
+## History
+
+- Section EE 16(4)﻿(b)﻿(i): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 116(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 16(4)﻿(b)﻿(ib): inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 116(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 16(4)﻿(c): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 116(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 16(7) heading: amended (with effect on 1 April 2015), on 24 February 2016, by section 116(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 16(7): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 116(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 16 list of defined terms *design registration*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 116(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 16 list of defined terms *design registration application*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 116(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 16 list of defined terms *industrial artistic copyright*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 116(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

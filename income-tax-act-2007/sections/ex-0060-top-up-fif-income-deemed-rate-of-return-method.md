@@ -24,9 +24,13 @@
 
   - **(b)** **total FIF income** is the total of FIF income, reduced by the total of any FIF losses, derived by the person from the interest until, and including, the relevant period.
 
-### Consequence of partial sales
+### Consequence of partial disposals
 
 - **(4)** If the person disposes of part of the interest, this section applies to the part disposed of and the part retained as if they were separate interests.
   If this means that an apportionment is necessary, it must be done on the basis of the respective market values at the time the part interest is disposed of.
 
 *Defined in this Act: amount, attributing interest, deemed rate of return method, FIF, FIF income, FIF loss, income, loss, market value*
+
+## History
+
+- Section EX 60(4) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

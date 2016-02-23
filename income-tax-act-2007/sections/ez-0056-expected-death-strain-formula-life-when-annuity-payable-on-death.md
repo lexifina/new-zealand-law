@@ -15,8 +15,10 @@
 
   - **(c)** using the same assumptions and bases of calculation as are used to calculate the life insurer’s actuarial reserves for the income year.
 
-*Defined in this Act: actuarial reserves, income year, life insurance policy, life insured, life insurer, payment, present value (net)*
+*Defined in this Act: actuarial reserves, income year, life insurance policy, life insured, life insurer, pay, present value (net)*
 
 ## History
 
 - Section EZ 56: inserted, on 1 July 2010, by section 199(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EZ 56 list of defined terms *pay*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EZ 56 list of defined terms *payment*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

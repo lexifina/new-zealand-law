@@ -30,6 +30,22 @@
 
     - **(ii)** comply with the applicable accounting standard.
 
+### CFC as part of test group for part of accounting period
+
+- **(2B)** An interest holder who acquires, or disposes of, an interest in a CFC (the *first CFC*) after the beginning of an accounting period may choose to apply this section to group the first CFC with other CFCs as a test group for the accounting period if—
+
+  - **(a)** the CFCs in the test group are all acquired, or all disposed of, in the accounting period by the interest holder or by members (the *wholly-owned members*) of a wholly-owned group of companies that includes the interest holder; and
+
+  - **(b)** for the period in the accounting period in which the interest holder holds the interest in the first CFC, the interest holder or the wholly-owned members hold an income interest under section EX 17 of more than 50% in the first CFC and in each other CFC in the test group; and
+
+  - **(c)** the interest holder, or the wholly-owned members, own the first CFC and each other CFC in the test group—
+
+    - **(i)** at the beginning of the accounting period; or
+
+    - **(ii)** at the end of the accounting period; and
+
+  - **(d)** the requirements of subsection (2)﻿(a), (b), (d), and (e) are met.
+
 ### Threshold ratio
 
 - **(3)** A CFC is a non-attributing active CFC under section EX 21B(2)﻿(b) for an accounting period and an interest holder if, under subsection (4),—
@@ -283,6 +299,8 @@
 - Section EX 21E: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21E(2)﻿(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 91(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(2)﻿(c): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21E(2B) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 24 February 2016, by section 141(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 21E(2B): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 24 February 2016, by section 141(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 21E(3)﻿(b): repealed (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(4)﻿(g)﻿(ii): amended (with effect on 30 June 2009), by section 91(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21E(4)﻿(h): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), by section 91(5) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

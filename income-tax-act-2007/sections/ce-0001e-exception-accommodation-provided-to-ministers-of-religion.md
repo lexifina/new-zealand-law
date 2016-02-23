@@ -24,6 +24,10 @@
 
     - **(ii)** the market rental value for the income year of accommodation that is reasonably commensurate with the duties of the person as a minister and for the location in which they perform their duties.
 
+### Calculation of remuneration for purposes of section
+
+- **(3B)** For the purposes of subsection (3)﻿(a), the calculation of the amount of the item *remuneration* excludes the value of accommodation described in subsection (1) that is provided to the person.
+
 ### Adjustments
 
 - **(4)** An adjustment referred to in subsection (3)﻿(b) is as follows:
@@ -55,3 +59,5 @@
 ## History
 
 - Section CE 1E: inserted, on 1 April 2015, by section 15 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CE 1E(3B) heading: inserted (with effect on 1 April 2015), on 24 February 2016, by section 77 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CE 1E(3B): inserted (with effect on 1 April 2015), on 24 February 2016, by section 77 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -1,6 +1,6 @@
 # Section CZ 7: Primary producer co-operative companies: 1987–88 income year
 
-### Income: sale of asset
+### Income: disposal of asset
 
 - **(1)** If a primary producer co-operative company disposes of an asset for which the company was allowed a deduction under section 200 of the Income Tax Act 1976 for the 1987–88 income year or an earlier income year, the company is treated as deriving income in the income year of disposal of an amount equal to the lesser of—
 
@@ -34,3 +34,7 @@
   **section 200** means section 200 of the Income Tax Act 1976 as it was in force before it was repealed by section 41(1) of the Income Tax Amendment Act (No 5) 1988 (which, in general, allowed primary producer co-operative companies to claim a deduction for profits that were reinvested in certain defined primary produce activities and assets).
 
 *Defined in this Act: amount, available subscribed capital, income, income year, liquidation, pay, primary producer co-operative company, section 200, share, shareholder, slice rule*
+
+## History
+
+- Section CZ 7(1) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

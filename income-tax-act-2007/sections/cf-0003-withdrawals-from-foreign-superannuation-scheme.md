@@ -2,15 +2,15 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a New Zealand resident derives a benefit (a *foreign superannuation withdrawal*) that—
+- **(1)** This section applies when a New Zealand resident derives a benefit (a *foreign superannuation withdrawal*) that is not a pension or annuity and arises from an interest in a foreign superannuation scheme (the *scheme*) that—
 
-  - **(a)** is not a pension or annuity; and
+  - **(a)** is not a FIF superannuation interest and is acquired—
 
-  - **(b)** arises from an interest other than a FIF superannuation interest, in a foreign superannuation scheme (the *scheme*), that the person acquires—
+    - **(i)** when the person is a non-resident or is treated under a double tax agreement as being resident in a foreign country or territory:
 
-    - **(i)** when the person is a non-resident:
+    - **(ii)** in a transaction referred to in subsection (21)﻿(b) or (d) from a person who acquired the interest in the scheme when being a non-resident or when treated under a double tax agreement as being resident in a foreign country or territory:
 
-    - **(ii)** in a transaction referred to in subsection (21)﻿(b) or (d) from a person who acquired the interest in the scheme as a non-resident.
+  - **(b)** is a FIF superannuation interest (a *low-value FIF superannuation interest*) from which the person does not have FIF income or loss because the person, although not acting as a trustee, does not meet the requirements of sections CQ 5(1)﻿(d) and DN 6(1)﻿(d) (which relate to when FIF income and FIF loss arise).
 
 ### Income
 
@@ -26,19 +26,21 @@
 
 ### Exception
 
-- **(3)** A foreign superannuation withdrawal is not income of the person under subsection (2)﻿(d) if the benefit is an interest of the person in the scheme withdrawn—
+- **(3)** A foreign superannuation withdrawal is not income of the person under subsection (2)﻿(d) if—
 
-  - **(a)** on the death of the person or under a relationship agreement arising from an event (the *relationship cessation*) that occurs when,—
+  - **(a)** the benefit is an interest of the person in the scheme that is withdrawn on the death of the person or under a relationship agreement arising from an event (the *relationship cessation*) that occurs when,—
 
-    - **(i)** for a marriage or civil union of the person, the marriage or civil union is dissolved or the person and the person's spouse or civil union partner separate or begin to live apart (whether or not they continue to live in the same residence):
+    - **(i)** for a marriage or civil union of the person, the marriage or civil union is dissolved or the person and the person’s spouse or civil union partner separate or begin to live apart (whether or not they continue to live in the same residence):
 
     - **(ii)** for a de facto relationship of the person, the de facto relationship ends; and
 
-  - **(b)** for immediate reinvestment as an interest, in a foreign superannuation scheme outside Australia, of another person who is—
+  - **(b)** immediately before the death or the relationship cessation, the person is a New Zealand resident who is treated under no double tax agreement as being resident in a foreign country or territory; and
+
+  - **(c)** the interest withdrawn is immediately reinvested as an interest, in a foreign superannuation scheme outside Australia, of another person who is—
 
     - **(i)** a spouse, civil union partner, or de facto partner of the person immediately before the death or the relationship cessation; and
 
-    - **(ii)** a New Zealand resident.
+    - **(ii)** a New Zealand resident who is treated under no double tax agreement as being resident in a foreign country or territory.
 
 ### Amounts within other provisions
 
@@ -58,7 +60,7 @@
 
 ### Eligibility for exemption period
 
-- **(5)** A person has an exemption period referred to in subsection (6) for an interest in the scheme if the person—
+- **(5)** A person has an exemption period referred to in subsection (6) for an interest in the scheme, other than a low-value FIF superannuation interest, if the person—
 
   - **(a)** does not have, before acquiring the interest, an exemption period for an interest in a foreign superannuation scheme; and
 
@@ -82,11 +84,15 @@
 
 - **(8)** The assessable period for the person and a foreign superannuation withdrawal arising from an interest in the foreign superannuation scheme—
 
-  - **(a)** begins on the later of—
+  - **(a)** if the person is a non-resident when they acquire the interest, begins on the later of—
 
     - **(i)** the date when the person becomes, for the first time after acquiring the interest in the scheme, a New Zealand resident who owns the interest in the scheme:
 
     - **(ii)** the end of the person's exemption period:
+
+  - **(ab)** if the person is a resident who is treated under a double tax agreement as being resident in a foreign country or territory when they acquire the interest in the scheme, begins on the date when the person becomes, for the first time after acquiring the interest, a New Zealand resident who is treated under no double tax agreement as being resident in a foreign country or territory and who owns the interest in the scheme:
+
+  - **(ac)** if the person is a resident when they acquire the interest and paragraph (ab) does not apply, begins when they acquire the interest:
 
   - **(b)** ends on the date when the person derives the foreign superannuation withdrawal (the *distribution time*):
 
@@ -101,6 +107,8 @@
   - **(b)** the formula method under subsection (16), if—
 
     - **(i)** the scheme is a foreign defined contribution scheme; and
+
+    - **(ib)** the interest is not a low-value FIF superannuation interest; and
 
     - **(ii)** the person has the information required for the application of the formula method; and
 
@@ -209,29 +217,29 @@
 
 ### Interests in superannuation scheme
 
-- **(20)** For the purposes of this section, an interest of a person in a foreign superannuation scheme consists of rights of the person to benefit as a member or beneficiary from distributions by the superannuation scheme.
+- **(20)** For the purposes of this section, if a person acquires, under an arrangement with a foreign superannuation scheme that provides for contributions to the superannuation scheme by or for the person, rights (*benefit rights*) in the foreign superannuation scheme to benefit as a member or beneficiary from distributions by the superannuation scheme, the person holds an interest in the foreign superannuation scheme under the arrangement for the period beginning when the person acquires benefit rights under the arrangement and ending when the arrangement ends.
 
-### Calculating assessable period
+### When person acquires rights
 
-- **(21)** In calculating under subsection (8) the assessable period for a person who acquires an interest in a foreign superannuation scheme,—
+- **(21)** In determining when a person who acquires rights in a foreign superannuation scheme acquires an interest in the foreign superannuation scheme,—
 
-  - **(a)** if none of paragraphs (b) to (d) apply, the person is treated as acquiring the interest when the first contribution is made to the superannuation scheme, in relation to the rights, by or for the person; or
+  - **(a)** if none of paragraphs (b) to (d) apply, the person is treated as acquiring the rights when the first contribution is made to the superannuation scheme, in relation to the rights, by or for the person; or
 
-  - **(b)** if the person is converting existing rights of the person in another foreign superannuation scheme (the *former scheme*) to corresponding rights of the person in the superannuation scheme, the person is treated as acquiring the interest when the person acquired the rights in the former scheme; or
+  - **(b)** if the person is converting existing rights of the person in another foreign superannuation scheme (the *former scheme*) to corresponding rights of the person in the superannuation scheme, the person is treated as acquiring the corresponding rights when the person acquired the rights in the former scheme; or
 
-  - **(c)** if the person is acquiring existing rights in the superannuation scheme from another person, other than by a transaction to which paragraph (d) applies, the person is treated as acquiring the interest when the person acquires the rights; or
+  - **(c)** if the person is acquiring existing rights in the superannuation scheme from another person, other than by a transaction to which paragraph (d) applies, the person is treated as acquiring the existing rights when the person acquires the rights; or
 
   - **(d)** if the person is acquiring existing rights in the superannuation scheme of a New Zealand resident (the *former owner*) as a surviving spouse, civil union partner, or de facto partner of the deceased former owner, or as a former spouse, civil union partner, or de facto partner of the former owner under a relationship agreement arising from the end of the marriage, civil union, or de facto relationship, the person is treated as—
 
-    - **(i)** having owned the interest from the time the former owner acquired the interest; and
+    - **(i)** having owned the existing rights from the time the former owner acquired the existing rights; and
 
     - **(ii)** having made all payments to the scheme that were made by or for the former owner; and
 
     - **(iii)** having derived all distributions from the scheme that the former owner derived; and
 
-    - **(iv)** having been a New Zealand resident owning the interest during the assessable period of the former owner, at the time of the transfer, for the interest; and
+    - **(iv)** having been a New Zealand resident who is treated under no double tax agreement as being resident in a foreign country or territory and as having owned the existing rights during the assessable period of the former owner, at the time of the transfer, for the interest consisting of the rights; and
 
-    - **(v)** continuing to own the interest from the time of the transfer.
+    - **(v)** continuing to own the existing rights from the time of the transfer.
 
 ### Relationship with rest of Act
 
@@ -246,3 +254,20 @@
 ## History
 
 - Section CF 3: inserted, on 1 April 2014, by section 8 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CF 3(1): replaced (with effect on 1 April 2015), on 24 February 2016, by section 78(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3(1): replaced (with effect on 1 April 2014), on 24 February 2016, by section 78(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3(3): replaced (with effect on 1 April 2014), on 24 February 2016, by section 78(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3(5): amended (with effect on 1 April 2015), on 24 February 2016, by section 78(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3(8)﻿(a): amended (with effect on 1 April 2014), on 24 February 2016, by section 78(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3(8)﻿(ab): inserted (with effect on 1 April 2014), on 24 February 2016, by section 78(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3(8)﻿(ac): inserted (with effect on 1 April 2015), on 24 February 2016, by section 78(7) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3(9)﻿(b)﻿(ib): inserted (with effect on 1 April 2015), on 24 February 2016, by section 78(8) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3(20): replaced (with effect on 1 April 2014), on 24 February 2016, by section 78(9) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3(21) heading: replaced (with effect on 1 April 2014), on 24 February 2016, by section 78(10) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3(21): amended (with effect on 1 April 2014), on 24 February 2016, by section 78(11) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3(21)﻿(a): amended (with effect on 1 April 2014), on 24 February 2016, by section 78(12) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3(21)﻿(b): amended (with effect on 1 April 2014), on 24 February 2016, by section 78(13) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3(21)﻿(c): amended (with effect on 1 April 2014), on 24 February 2016, by section 78(14) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3(21)﻿(d)﻿(i): replaced (with effect on 1 April 2014), on 24 February 2016, by section 78(15) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3(21)﻿(d)﻿(iv): replaced (with effect on 1 April 2014), on 24 February 2016, by section 78(16) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CF 3(21)﻿(d)﻿(v): amended (with effect on 1 April 2014), on 24 February 2016, by section 78(17) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -3,7 +3,7 @@
 ### When this section applies
 
 - **(1)** This section applies when a multi-rate PIE chooses for a tax year to calculate its income tax liability for exiting investors and remaining investors.
-  The PIE must notify the Commissioner under section 31B of the Tax Administration Act 1994 of this election.
+  The PIE must notify the Commissioner under section 31C of the Tax Administration Act 1994 of this election.
 
 ### Calculation for exiting investors
 
@@ -35,3 +35,4 @@
 ## History
 
 - Section HM 42: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 42(1): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 24 February 2016, by section 190(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

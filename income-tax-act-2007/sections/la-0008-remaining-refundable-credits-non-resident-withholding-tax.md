@@ -12,4 +12,8 @@
 
   - **(b)** second, refund the tax credit under sections RB 4, RM 2 to RM 8, and RM 10 (which relate to refunds and their use), as applicable.
 
-*Defined in this Act: Commissioner, non-resident withholding tax, tax credit, tax year*
+*Defined in this Act: Commissioner, tax credit, tax year*
+
+## History
+
+- Section LA 8 list of defined terms *non-resident withholding tax*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

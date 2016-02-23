@@ -30,4 +30,8 @@
 
   - **(b)** the person chose to treat the rights as an interest in a foreign investment fund for the 1996–97 income year and later income years by complying with the requirements of section CG 15(4) of the Income Tax Act 1994.
 
-*Defined in this Act: attributing interest, FIF, foreign investment fund, income year, matrimonial agreement, New Zealand resident, non-resident, relationship agreement, resident in New Zealand, superannuation fund, year*
+*Defined in this Act: attributing interest, FIF, foreign investment fund, income year, New Zealand resident, non-resident, relationship agreement, resident in New Zealand, superannuation fund, year*
+
+## History
+
+- Section EX 43 list of defined terms *matrimonial agreement*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

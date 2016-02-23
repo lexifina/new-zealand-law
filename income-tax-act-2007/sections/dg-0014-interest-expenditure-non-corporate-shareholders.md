@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for an income year when—
+- **(1)** This section applies for a person, for an income year and a company (*company A*) that is a close company or qualifying company, when—
 
   - **(a)** a net asset balance remains outstanding for an income year after the application of—
 
@@ -12,7 +12,7 @@
 
     - **(iii)** thirdly, section DG 11, if neither applies; and
 
-  - **(b)** a person exists who—
+  - **(b)** the person—
 
     - **(i)** is not a company, other than a company acting as a trustee; and
 
@@ -43,3 +43,5 @@
 ## History
 
 - Section DG 14: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 14(1): amended (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 106(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DG 14(1)﻿(b): amended (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 106(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

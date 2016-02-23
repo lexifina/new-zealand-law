@@ -16,7 +16,7 @@
 
 ### Exclusion
 
-- **(4)** Despite subsection (3), the Commissioner must not apply the amount of a refund under section LA 7(1)﻿(a) (Remaining refundable credits: tax credits under social policy schemes) or RM 8 to satisfy a liability of the person.
+- **(4)** Despite subsection (3), the Commissioner must not apply the amount of a refund under section LA 7(1)﻿(a) (Remaining refundable credits: tax credits for social policy and other initiatives) or RM 8 to satisfy a liability of the person.
 
 *Defined in this Act: amount, amount of tax, Commissioner, Inland Revenue Acts, refundable tax credit*
 
@@ -25,6 +25,7 @@
 - Section RM 10(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 543(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 10(1): amended (with effect on 1 April 2013), on 17 July 2013, by section 90 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RM 10(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 543(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RM 10(4): amended (with effect on 1 April 2015), on 24 February 2016, by section 228 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RM 10(4): amended (with effect on 1 April 2008), on 2 November 2012, by section 153 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RM 10(4): amended (with effect on 1 April 2008), on 6 October 2009, by section 543(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 10(4): amended, on 1 April 2008, by section 546 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

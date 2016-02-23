@@ -17,10 +17,11 @@
 
 - **(3)** Section FC 9 overrides this section for certain transfers of residential land.
 
-*Defined in this Act: close relative, de facto partner, residential land, settlement of relationship property, tax-base property*
+*Defined in this Act: close relative, de facto partner, property, residential land, settlement of relationship property, tax-base property*
 
 ## History
 
 - Section FC 3(3) heading: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 13(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section FC 3(3): inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 13(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FC 3 list of defined terms *property*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section FC 3 list of defined terms *residential land*: inserted (with effect on 1 October 2015), on 16 November 2015, by section 13(2) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).

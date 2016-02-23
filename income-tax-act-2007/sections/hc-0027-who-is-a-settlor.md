@@ -2,19 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of—
-
-  - **(a)** the trust rules; and
-
-  - **(b)** the consolidation rules; and
-
-  - **(c)** section CW 59 (New Zealand companies operating in Niue); and
-
-  - **(cb)** section MB 7 (Family scheme income of settlor of trust); and
-
-  - **(d)** section YA 1 (Definitions), the definition of **settlement**; and
-
-  - **(e)** subpart YB (Associated persons and nominees) as modified by section YB 10 (Who is a settlor?).
+- **(1)**
 
 ### Meaning of settlor
 
@@ -60,12 +48,12 @@
 
 - **(5)** The fact that a person is, or will become, a beneficiary of a trust does not constitute the giving or receiving of value.
 
-*Defined in this Act: amount, assessable income, Commissioner, consolidation rules, employee, employer, foreign superannuation scheme, income, pay, resident in New Zealand, settlor, share, share purchase agreement, superannuation fund, transfer of value, trust rules, trustee*
+*Defined in this Act: amount, assessable income, Commissioner, employee, employer, foreign superannuation scheme, income, pay, resident in New Zealand, settlor, share, share purchase agreement, superannuation fund, transfer of value, trust rules, trustee*
 
 ## History
 
-- Section HC 27(1)﻿(cb): inserted, on 1 April 2011, by section 79 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section HC 27(1)﻿(e): substituted, on 1 April 2010, by section 264(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HC 27(1) heading: repealed (with effect on 1 April 2014), on 24 February 2016, pursuant to section 186(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HC 27(1): repealed (with effect on 1 April 2014), on 24 February 2016, by section 186(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 27(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 264(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 27(3B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 44(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27(3B): inserted (with effect on 1 April 2008), on 7 December 2009, by section 44(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -75,6 +63,7 @@
 - Section HC 27 list of defined terms *amount*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *assessable income*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *Commissioner*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HC 27 list of defined terms *consolidation rules*: repealed (with effect on 1 April 2014), on 24 February 2016, by section 186(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 27 list of defined terms *income*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *share*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *share purchase agreement*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -1,6 +1,6 @@
 # Section CB 20: Business exclusion from sections CB 12 and CB 13
 
-Sections CB 12 and CB 13 do does not apply if—
+Sections CB 12 and CB 13 do not apply if—
 
 - **(a)** the work involved in the undertaking or scheme is to create or effect a development, division, or improvement; and
 

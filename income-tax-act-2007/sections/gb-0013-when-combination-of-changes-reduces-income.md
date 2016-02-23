@@ -10,13 +10,13 @@
 
     - **(ii)** an increase occurs in the total of direct control interests in a foreign company in any of the control interest categories (the **total increase**); and
 
-  - **(b)** in the case of the disposal, the disposal is not to a New Zealand resident who, immediately after the disposal, has an income interest of 10% or more in the foreign company from which they derive attributed CFC income or attributed repatriation; and
+  - **(b)** in the case of the disposal, the disposal is not to a New Zealand resident who, immediately after the disposal, has an income interest of 10% or more in the foreign company from which they derive attributed CFC income; and
 
   - **(c)** in the case of the disposal, within 365 days after the disposal, a reduction occurs in the total of direct control interests in the foreign company in any of the control interest categories (the **total reduction**); and
 
   - **(d)** in the case of the total increase, within 365 days after the total increase, a person directly or indirectly acquires a direct control interest or direct income interest in the foreign company (the **reacquisition**); and
 
-  - **(e)** the disposal or total increase has the effect of reducing attributed CFC income or attributed repatriation of—
+  - **(e)** the disposal or total increase has the effect of reducing attributed CFC income of—
 
     - **(i)** the person (the **interest holder**); or
 
@@ -30,4 +30,10 @@
 
 - **(2)** The disposal or total increase is treated as not having occurred, when the interest holder’s control interest or income interest in the foreign company at the end of the quarter is calculated, to the extent to which the total reduction or reacquisition has the effect of reversing the effect of the disposal or total increase on the level of the interest holder’s control interest or income interest.
 
-*Defined in this Act: arrangement, associated person, attributed CFC income, attributed repatriation, CFC, control interest, control interest category, direct control interest, direct income interest, foreign company, income interest, international tax rules, quarter*
+*Defined in this Act: arrangement, associated person, attributed CFC income, CFC, control interest, control interest category, direct control interest, direct income interest, foreign company, income interest, international tax rules, quarter*
+
+## History
+
+- Section GB 13(1)﻿(b): amended, on 24 February 2016, by section 182(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section GB 13(1)﻿(e): amended, on 24 February 2016, by section 182(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section GB 13 list of defined terms *attributed repatriation*: repealed, on 24 February 2016, by section 182(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

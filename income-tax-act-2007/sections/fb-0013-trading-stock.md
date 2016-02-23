@@ -32,4 +32,8 @@
 
 - **(7)** This section overrides sections GC 1 and GC 2 (which relate to the disposal of trading stock for inadequate consideration).
 
-*Defined in this Act: amount, business, consideration, income year, settlement of relationship property, specified livestock, trading stock, year of transfer*
+*Defined in this Act: amount, business, consideration, dispose, income year, settlement of relationship property, specified livestock, trading stock, year of transfer*
+
+## History
+
+- Section FB 13 list of defined terms *dispose*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

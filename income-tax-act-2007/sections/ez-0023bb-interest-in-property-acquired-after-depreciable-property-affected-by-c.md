@@ -168,8 +168,9 @@
 
 - **(15)** This section overrides subpart EE (Depreciation).
 
-*Defined in this Act: adjusted tax value, amount, assessable income, building, commercial building, commercial fit-out, depreciable property, depreciation loss, depreciation recovery income, grandparented structure, income year, liquidation, notice, return of income*
+*Defined in this Act: adjusted tax value, amount, assessable income, building, commercial building, commercial fit-out, depreciable property, depreciation loss, depreciation recovery income, grandparented structure, income year, liquidation, notice, return of income, settlor*
 
 ## History
 
 - Section EZ 23BB: inserted (with effect on 4 September 2010), on 27 February 2014, by section 65 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23BB list of defined terms *settlor*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

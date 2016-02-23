@@ -2,11 +2,11 @@
 
 ### Main home exclusion
 
-- **(1)** Section CB 6A does not apply to a person who disposes of residential land, if the land has been used predominantly, for most of the time the person owns the land, for a dwelling that was the main home for––
+- **(1)** Section CB 6A does not apply to a person who disposes of residential land, if the land has been used predominantly, for most of the time the person owns the land, for a dwelling that was the main home for—
 
   - **(a)** the person; or
 
-  - **(b)** a beneficiary of a trust, if the person is a trustee of the trust and––
+  - **(b)** a beneficiary of a trust, if the person is a trustee of the trust and—
 
     - **(i)** a principal settlor of the trust does not have a main home; or
 

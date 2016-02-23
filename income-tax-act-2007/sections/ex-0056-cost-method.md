@@ -137,7 +137,7 @@
 
 - **(19)** In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-*Defined in this Act: amount, attributing interest, cost method, FIF, FIF income, FIF loss, income year, market value, New Zealand, share reorganisation*
+*Defined in this Act: amount, attributing interest, cost method, FIF, FIF income, FIF loss, income year, market value, New Zealand, share reorganisation, shareholding*
 
 ## History
 
@@ -159,3 +159,5 @@
 - Section EX 56(15) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 179(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 56(18)﻿(a): amended, on 1 April 2008, by section 396(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 56 list of defined terms *close of trading spot exchange rate*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 179(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 56 list of defined terms *shareholding*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 56 list of defined terms *unit valuation period*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -11,12 +11,12 @@
 
 ### Deduction: devising invention
 
-- **(3)** If the person sells all the patent rights relating to the invention, they are allowed a deduction for the expenditure that they have incurred, whenever it is incurred, in connection with devising the invention to the extent to which a deduction has not already been allowed under subsection (2).
+- **(3)** If the person disposes of all the patent rights relating to the invention, they are allowed a deduction for the expenditure that they have incurred, whenever it is incurred, in connection with devising the invention to the extent to which a deduction has not already been allowed under subsection (2).
 
 ### Deduction: devising invention: proportion of expenditure
 
-- **(4)** If the person sells some of the patent rights relating to the invention, they are allowed a deduction for part of the expenditure described in subsection (3).
-  The part is calculated by dividing the amount derived from the sale by the market value of the whole of the patent rights on the date of the sale.
+- **(4)** If the person disposes of some of the patent rights relating to the invention, they are allowed a deduction for part of the expenditure described in subsection (3).
+  The part is calculated by dividing the amount derived from the disposal by the market value of the whole of the patent rights on the date of the disposal.
 
 ### Link with subpart DA
 
@@ -24,3 +24,8 @@
   The general permission must still be satisfied and the other general limitations still apply.
 
 *Defined in this Act: amount, capital limitation, deduction, general limitation, general permission, income, income year, patent right*
+
+## History
+
+- Section DB 38(3): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 38(4): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

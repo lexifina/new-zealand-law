@@ -1,4 +1,4 @@
-# Section EZ 69: IFRS financial reporting method: interest-free and low-interest loans
+# Section EZ 69: IFRS financial reporting method: interest-free and low-interest loans
 
 ### When this section applies
 

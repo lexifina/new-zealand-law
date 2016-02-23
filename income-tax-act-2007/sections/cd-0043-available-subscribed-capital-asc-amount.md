@@ -160,7 +160,7 @@
 
 - **(18)** The subscriptions amount does not include amounts included in calculating the 1 July 1994 balance.
 
-### Subscriptions amount: treasury stock sales excluded
+### Subscriptions amount: treasury stock disposals excluded
 
 - **(19)** The subscriptions amount does not include the amount of consideration received by a company for disposing of a share if the disposal is taken into account under section CD 25 to determine that the amount paid by the company on a previous share acquisition is not subject to section CD 25(4) to (6).
 
@@ -232,6 +232,7 @@
 - Section CD 43(7)﻿(a): amended (with effect on 1 October 2012), on 2 November 2012, by section 10(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CD 43(8)﻿(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 20(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 43(9)﻿(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 10(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CD 43(19) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 43(27)﻿(b): amended, on 1 April 2008, by section 316 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 43 list of defined terms *consideration*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 20(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 43 list of defined terms *look-through company*: inserted, on 1 April 2011, by section 29(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

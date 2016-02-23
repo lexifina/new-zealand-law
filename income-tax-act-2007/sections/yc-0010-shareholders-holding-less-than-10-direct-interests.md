@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person has a direct voting interest or direct market value interest of less than 10% in a company (the **issuing company**), calculated before section YC 4, as modified by section YC 11, is applied:
+  - **(a)** a person has a direct voting interest or direct market value interest of less than 10% in a company (the **issuing company**), calculated before section YC 4, as modified by section YC 11, is applied; and
 
   - **(b)** the person is not a company that is associated with the issuing company.
 
@@ -25,3 +25,7 @@
 - **(3)** This section overrides section YC 4.
 
 *Defined in this Act: associated person, company, direct market value interest, direct voting interest, market value interest, shareholder, voting interest*
+
+## History
+
+- Section YC 10(1)﻿(a): amended, on 24 February 2016, by section 236 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

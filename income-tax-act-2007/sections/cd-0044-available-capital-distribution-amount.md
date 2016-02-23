@@ -67,6 +67,8 @@
 
   - **(d)** an amount is derived by the company that is attributable to a revaluation of livestock in the 1992–93 tax year or a later tax year under section 86D of the Income Tax Act 1976 or section EC 16 (Valuation under herd scheme) or EC 20 (Herd livestock disposed of before values determined); or
 
+  - **(db)** an amount is derived by the company that is attributable to the difference between the consideration for disposal or acquisition of livestock and the value of that livestock under section EC 4C (Value and timing of transfers); or
+
   - **(e)** the amount is described in section CZ 9(1) (Available capital distribution amount: 1965 and 1985–1992).
 
 ### Capital gain amount: amalgamated company inheriting gain
@@ -81,6 +83,10 @@
 
 - **(9)** For the purposes of this section, a company incurs a capital loss if it disposes of capital property for an amount of consideration less than the cost of the property to the company.
   The capital loss amount is the deficit.
+
+### Capital losses amount: herd scheme
+
+- **(9B)** For the purposes of this section, a company incurs a capital loss if it incurs a loss that is attributable to the difference between the consideration for disposal or acquisition of livestock and the value of that livestock under section EC 4C.
 
 ### Capital losses amount: company existing before 1 April 1988
 
@@ -154,6 +160,9 @@
 ## History
 
 - Section CD 44(7)﻿(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 4(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section CD 44(7)﻿(db): inserted (with effect on 28 March 2012), on 24 February 2016, by section 75(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 44(9B) heading: inserted (with effect on 28 March 2012), on 24 February 2016, by section 75(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 44(9B): inserted (with effect on 28 March 2012), on 24 February 2016, by section 75(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 44(10B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(10B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(10C) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

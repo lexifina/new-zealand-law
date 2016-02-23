@@ -8,4 +8,9 @@
 
 - **(2)** Section DC 3 applies to the amount paid as if it were the payment of a pension to the former partner.
 
-*Defined in this Act: amount, deduction, pay, settlement of relationship property*
+*Defined in this Act: amount, deduction, partner, partnership, pay, settlement of relationship property*
+
+## History
+
+- Section FB 12 list of defined terms *partner*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FB 12 list of defined terms *partnership*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -28,9 +28,9 @@
 
 - **(5)** For an excess debt entity that is a company, the worldwide group is made up of all companies included as members of the worldwide group under—
 
-  - **(a)** sections FE 31 and FE 32, for an excess debt entity that is not an excess debt outbound company:
+  - **(a)** sections FE 31, FE 31D, and FE 32, for an excess debt entity that is not an excess debt outbound company:
 
-  - **(b)** sections FE 31B to FE 32, for an excess debt outbound company.
+  - **(b)** sections FE 31B, FE 31C, and FE 32, for an excess debt outbound company.
 
 ### Natural persons: membership of New Zealand groups
 
@@ -50,6 +50,8 @@
 - Section FE 12(2): amended (with effect on 30 June 2009), on 6 October 2009, by section 212(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(5) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 212(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(5): substituted (with effect on 30 June 2009), on 6 October 2009, by section 212(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 12(5)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 173(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FE 12(5)﻿(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 173(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section FE 12(6) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 212(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(6): substituted (with effect on 30 June 2009), on 6 October 2009, by section 212(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(7) heading: added (with effect on 30 June 2009), on 6 October 2009, by section 212(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

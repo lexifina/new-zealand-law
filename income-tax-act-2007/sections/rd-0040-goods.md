@@ -6,7 +6,7 @@
 
   - **(a)** when the person providing the goods manufactured, produced, or processed them, their market value:
 
-  - **(b)** when the person providing the goods bought them, or paid for them to be bought, dealing at arm’s length with the supplier of the goods, the cost of the goods to the person:
+  - **(b)** when the person providing the goods otherwise acquired them, or paid for them to be acquired, dealing at arm’s length with the supplier of the goods, the cost of the goods to the person:
 
   - **(c)** if the person providing the goods is a company included in a group of companies, then, as the person chooses, the value of the benefit under either paragraph (a) or (b), applying the provisions as if the group of companies were 1 company.
 
@@ -34,3 +34,7 @@
   **price**, for a registered person who may claim input tax for goods that they manufacture, produce, or process, means the GST-inclusive price of those goods to that person.
 
 *Defined in this Act: amount, company, cost, employee, employer, group of companies, GST, identical goods, input tax, market value, New Zealand, pay, price, registered person*
+
+## History
+
+- Section RD 40(1)﻿(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

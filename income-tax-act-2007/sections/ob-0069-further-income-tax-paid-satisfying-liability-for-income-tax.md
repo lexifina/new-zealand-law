@@ -47,8 +47,9 @@
 
 - **(10)** The tax loss referred to in subsection (5) is a loss for the income year corresponding to the tax year in which the company paid the further income tax.
 
-*Defined in this Act: amount, Australian ICA company, basic rate, consolidated imputation group, further income tax, ICA company, income tax, income tax liability, income year, pay, provisional tax, tax loss, tax year, wholly-owned group of companies*
+*Defined in this Act: amount, Australian ICA company, consolidated imputation group, further income tax, ICA company, income tax, income tax liability, income year, pay, provisional tax, tax loss, tax year, wholly-owned group of companies*
 
 ## History
 
 - Section OB 69(8)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 69 list of defined terms *basic rate*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

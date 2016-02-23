@@ -2,7 +2,11 @@
 
 ### Choosing to use market interest rate
 
-- **(1)** An employer who is in the business of lending money to the public may choose to value a benefit provided to their employee in an employment-related loan using the market interest on the loan.
+- **(1)** An employer may choose to value a benefit provided to their employee in an employment-related loan using the market interest on the loan if—
+
+  - **(a)** the employer is in the business of lending money to the public:
+
+  - **(b)** the employer is in a group of companies that has a member which is in the business of lending money to the public.
 
 ### Value of benefit
 
@@ -20,6 +24,22 @@
 
 - **(4)** An employer may not change the method of calculating the value of the benefit for an income year unless the employer notifies the Commissioner of the proposed change at least 1 year before the start of the income year in which the change is to occur.
 
+### Effectiveness of election in some cases
+
+- **(4B)** Despite subsections (3) and (4), the method chosen by an employer described in subsection (1)﻿(b) takes effect for the first quarter beginning after the Commissioner receives the election, if the employer—
+
+  - **(a)** is not in the business of lending money; and
+
+  - **(b)** does not pay FBT on an income year basis under section RD 60; and
+
+  - **(c)** does not pay FBT on an annual basis under section RD 61; and
+
+  - **(d)** notifies the Commissioner of the proposed change before 1 April 2016.
+
+### Minimum period of use for method in some cases
+
+- **(4C)** Despite subsections (3) and (4), if subsection (4B) applies to the employer’s chosen method, the employer must use the method for a period beginning with the start of the first quarter to which the election applies under subsection (4B) and ending with the finish of the income year following the income year that includes the start of the first quarter.
+
 ### Market interest
 
 - **(5)** In this section, **market interest** means the amount of interest calculated at the interest rate that would apply to a borrower belonging to a group of persons to whom a loan of the kind provided to the employee is offered when the group meets the following requirements:
@@ -34,4 +54,14 @@
 
 - **(6)** For the purposes of subsection (5), the amount of interest is the amount accrued on the loan during the quarter or tax year calculated on the daily balance of the loan at the rate referred to in the subsection.
 
-*Defined in this Act: amount, business, Commissioner, employee, employer, employment-related loan, financial arrangement, group of persons, income, income year, interest, market interest, notify, quarter, tax year*
+*Defined in this Act: amount, business, Commissioner, employee, employer, employment-related loan, financial arrangement, group of companies, group of persons, income, income year, interest, market interest, notify, quarter, tax year, year*
+
+## History
+
+- Section RD 35(1): replaced, on 24 February 2016, by section 225(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RD 35(4B) heading: inserted, on 24 February 2016, by section 225(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RD 35(4B): inserted, on 24 February 2016, by section 225(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RD 35(4C) heading: inserted, on 24 February 2016, by section 225(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RD 35(4C): inserted, on 24 February 2016, by section 225(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RD 35 list of defined terms *group of companies*: inserted, on 24 February 2016, by section 225(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RD 35 list of defined terms *year*: inserted, on 24 February 2016, by section 225(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

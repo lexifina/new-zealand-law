@@ -8,7 +8,11 @@
 
   - **(b)** the trustee or trustees of the trust, the society, or the institution is or are, at the time that the income is derived, a tax charity; and
 
-  - **(c)** no person with some control over the business is able to direct or divert, to their own benefit or advantage, an amount derived from the business.
+  - **(c)** no person with some control over the business is able to direct or divert an amount derived from the business to the benefit or advantage of,—
+
+    - **(i)** if subparagraph (ii) does not apply, a person other than the trust, society, or institution except for a purpose of the trust, society, or institution:
+
+    - **(ii)** if a trust, society, or institution (the *operating entity*) is carrying on the business for or for the benefit of another trust, society, or institution (the *controlling entity*), a person other than the operating entity or the controlling entity except for a purpose of the operating entity or the controlling entity.
 
   Subsections (3) to (8) expand on this subsection.
 
@@ -41,7 +45,7 @@
 
 ### Control over business
 
-- **(5)** For the purposes of subsection (1)﻿(c) and section CW 42B(2)﻿(c) and (4) for an income year, a person is treated as having some control over the business, and as being able to direct or divert amounts from the business to their own benefit or advantage if, in the tax year,—
+- **(5)** For the purposes of subsection (1)﻿(c) and section CW 42B(2)﻿(c) and (4) for an income year, a person is treated as having some control over the business, and as being able to direct or divert amounts from the business if, in the tax year,—
 
   - **(a)** they are, in any way, whether directly or indirectly, able to determine, or materially influence the determination of,—
 
@@ -122,7 +126,9 @@
 ## History
 
 - Section CW 42(1)﻿(b): amended, on 1 July 2008, by section 21(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 42(1)﻿(c): replaced (with effect on 1 July 2008), on 24 February 2016, by section 84(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CW 42(2): substituted, on 1 April 2008, by section 332 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 42(5): amended (with effect on 1 July 2008), on 24 February 2016, by section 84(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CW 42(5): amended (with effect on 14 April 2014), on 30 June 2014, by section 31(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 42(6): amended (with effect on 14 April 2014), on 30 June 2014, by section 31(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 42(7): amended (with effect on 14 April 2014), on 30 June 2014, by section 31(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

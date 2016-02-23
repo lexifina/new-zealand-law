@@ -6,7 +6,11 @@
 
 ### Income amount
 
-- **(2)** The amount included in the person's family scheme income is the greater of zero and the amount calculated using the formula in subsection (3).
+- **(2)** The amount included in the person’s family scheme income is the greater of—
+
+  - **(a)** zero; and
+
+  - **(b)** the amount calculated using the formula in subsection (3), adjusted, if applicable, by subsections (7) and (8) for main income equalisation account amounts.
 
 ### First formula: family scheme income
 
@@ -50,8 +54,24 @@
 
     - **(iii)** principal caregivers of the dependent children described in paragraph (a)﻿(i) and (ii), but ignoring principal caregivers already counted under subparagraphs (i) and (ii) of this paragraph.
 
-*Defined in this Act: amount, civil union partner, close company, de facto partner, dependent child, dividend, family scheme income, income year, major shareholder, net income, principal caregiver, share, spouse, voting interest*
+### Main income equalisation deposits
+
+- **(7)** For the purposes of subsection (2)﻿(b), if the company makes a main income equalisation deposit for the company’s income year, the amount of the deposit is added to the item *income* in the formula in subsection (3).
+
+### Main income equalisation refunds
+
+- **(8)** For the purposes of subsection (2)﻿(b), if the company receives a main income equalisation refund for the company’s income year, the amount of the refund is subtracted from the item *income* in the formula in subsection (3).
+
+*Defined in this Act: amount, civil union partner, close company, de facto partner, dependent child, dividend, family scheme income, income year, main income equalisation account, main income equalisation deposit, main income equalisation refund, major shareholder, net income, principal caregiver, share, spouse, voting interest*
 
 ## History
 
 - Section MB 4: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 109(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 4(2): replaced (with effect on 1 April 2011), on 24 February 2016, by section 207(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 4(7) heading: inserted (with effect on 1 April 2011), on 24 February 2016, by section 207(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 4(7): inserted (with effect on 1 April 2011), on 24 February 2016, by section 207(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 4(8) heading: inserted (with effect on 1 April 2011), on 24 February 2016, by section 207(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 4(8): inserted (with effect on 1 April 2011), on 24 February 2016, by section 207(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 4 list of defined terms *main income equalisation account*: inserted (with effect on 1 April 2011), on 24 February 2016, by section 207(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 4 list of defined terms *main income equalisation deposit*: inserted (with effect on 1 April 2011), on 24 February 2016, by section 207(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 4 list of defined terms *main income equalisation refund*: inserted (with effect on 1 April 2011), on 24 February 2016, by section 207(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -10,7 +10,7 @@
 
   - **(c)** person B assumes person A’s obligation to pay an amount of employment income to the employee; and
 
-  - **(d)** the employee’s becoming an employee of person B does not result from the sale by person A of a business, or a part of a business, to person B.
+  - **(d)** the employee’s becoming an employee of person B does not result from the disposal by person A of a business, or a part of a business, to person B.
 
 ### Deduction
 
@@ -22,3 +22,7 @@
   The general permission must still be satisfied and the other general limitations still apply.
 
 *Defined in this Act: amount, associated person, business, capital limitation, deduction, employee, employment income, general limitation, general permission, pay*
+
+## History
+
+- Section DC 11(1)﻿(d): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

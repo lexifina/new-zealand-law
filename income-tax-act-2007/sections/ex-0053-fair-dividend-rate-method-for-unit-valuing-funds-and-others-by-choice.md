@@ -148,7 +148,7 @@
 
 - **(17)** In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-*Defined in this Act: amount, attributing interest, direct income interest, fair dividend rate method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, New Zealand, original share, portfolio investment entity, returning share transfer, share, share reorganisation, share supplier, unit valuation period*
+*Defined in this Act: amount, attributing interest, direct income interest, fair dividend rate method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, New Zealand, original share, portfolio investment entity, returning share transfer, share, share reorganisation, share supplier, shareholding*
 
 ## History
 
@@ -188,3 +188,5 @@
 - Section EX 53 list of defined terms *returning share transfer*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms *share*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms *share supplier*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 53 list of defined terms *shareholding*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 53 list of defined terms *unit valuation period*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

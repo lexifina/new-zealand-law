@@ -4,15 +4,15 @@
 
 - **(1)** This section applies when a person holds rights that cease to be an attributing interest in a FIF because an entity ceases to be a FIF.
 
-### Treatment as sale and repurchase
+### Treatment as disposal and reacquisition
 
 - **(2)** The person is treated as having,—
 
   - **(a)** immediately before the change, disposed of the interest to an unrelated person; and
 
-  - **(b)** immediately after the change, repurchased the interest; and
+  - **(b)** immediately after the change, reacquired the interest; and
 
-  - **(c)** received for the sale and paid for the repurchase an amount equal to the market value of the interest at the end of the business day on which the change occurred.
+  - **(c)** received for the disposal and paid for the reacquisition an amount equal to the market value of the interest at the end of the business day on which the change occurred.
 
 ### Calculation of reduction in FIF income or loss
 
@@ -35,6 +35,9 @@
 ## History
 
 - Section EX 66B: inserted (with effect on 1 April 2009), on 6 October 2009, by section 184(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 66B(2) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 66B(2)﻿(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 66B(2)﻿(c): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 66B(3): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 46(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 66B list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 46(2)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 66B list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 46(2)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

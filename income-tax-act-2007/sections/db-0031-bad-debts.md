@@ -24,19 +24,27 @@
 
   - **(c)** subsection (5) does not limit the deduction.
 
-### Deduction: financial arrangement debt: dealers in arrangements
+### Deduction: financial arrangement debt: dealers and holders
 
-- **(3)** A person is allowed a deduction for an amount owing under a financial arrangement to which the financial arrangements rules apply, but only to the extent to which—
+- **(3)** A person is allowed a deduction, quantified in subsection (3B), for an amount of a bad debt owing under a financial arrangement to which the financial arrangement rules apply, if—
 
-  - **(a)** the amount is a bad debt and a requirement of subsection (1)﻿(a) is met; and
+  - **(a)** the person carries on a business for the purpose of deriving assessable income; and
 
-  - **(b)** the person carries on a business for the purpose of deriving assessable income that includes dealing in or holding financial arrangements that are the same as, or similar to, the financial arrangement; and
+  - **(b)** the business includes dealing in or holding financial arrangements that are the same as, or similar to, the financial arrangement; and
 
-  - **(c)** the person is not associated with the person owing the amount written off; and
+  - **(c)** a requirement of subsection (1)﻿(a) is met for the bad debt; and
 
-  - **(d)** subsections (4B) to (5) do not limit the deduction.
+  - **(d)** the person is not associated with the person owing the amount written off.
 
-### Deduction: financial arrangement debt: dealers in property or services sold
+### Amount of deduction under subsection (3)
+
+- **(3B)** For the purposes of subsection (3), the amount of the deduction for the amount owing under the financial arrangement is the lesser of—
+
+  - **(a)** the amount provided by subsection (4B); and
+
+  - **(b)** the amount provided by subsection (5).
+
+### Deduction: financial arrangement debt: dealers in property or services
 
 - **(4)** A person is allowed a deduction for an amount owing under a financial arrangement to which the financial arrangements rules apply, but only to the extent to which—
 
@@ -50,27 +58,37 @@
 
   - **(e)** subsection (5) does not limit the deduction.
 
-### Face value
+### Amount for purposes of subsections (3) and (3B)
 
-- **(4B)** A person is allowed a deduction, under subsection (3), for a debt acquired for less than its face value, only to the extent of the consideration the person pays for acquiring the debt.
+- **(4B)** For the purposes of subsections (3) and (3B), the amount is the least of—
 
-### Limited recourse
+  - **(a)** the amount of consideration that the person pays for acquiring the financial arrangement:
 
-- **(4C)** A person is allowed a deduction, under subsection (3), for a debt that a limited recourse arrangement relates to, only to the extent to which the amount of the debt, after applying subsection (4B), exceeds the consideration paid to the person under the limited-recourse arrangement in relation to that debt.
+  - **(b)** the amount owing under the financial arrangement:
 
-### Limited recourse: deduction when base price adjustment performed
+  - **(c)** the amount calculated using the following formula, treating the calculation of a negative amount as zero:
 
-- **(4D)** If subsection (4C) applies for a debt (the *debt*), then the person is allowed a deduction, at the time that the person performs a base price adjustment for the relevant limited-recourse arrangement, equal to the positive amount calculated using the following formula:
-
-> consideration paid to person − consideration paid by person.
+> amount owing − limited recourse consideration.
 
 ### Definition of items in formula
 
-- **(4E)** In the formula,—
+- **(4C)** In the formula in subsection (4B)﻿(c),—
 
-  - **(a)** *consideration paid to the person* is the consideration paid to the person under the relevant limited-recourse arrangement in relation to the debt:
+  - **(a)** *amount owing* is the lesser of—
 
-  - **(b)** *consideration paid by the person* is the consideration paid by the person under the relevant limited-recourse arrangement in relation to the debt.
+    - **(i)** the amount of consideration that the person pays for acquiring the financial arrangement:
+
+    - **(ii)** the amount owing under the financial arrangement:
+
+  - **(b)** *limited recourse consideration* is the amount of consideration paid to the person under a limited-recourse arrangement that relates to the financial arrangement.
+
+### Limited recourse: base price adjustment
+
+- **(4D)** If subsection (4B)﻿(c) applies for an amount owing under a financial arrangement, then the person is allowed a deduction, at the time the person performs a base price adjustment for the related limited-recourse arrangement, of an amount equal to the amount owing under the financial arrangement minus the total amount of deductions for the financial arrangement under subsections (2) and (3) that have arisen before the base price adjustment.
+
+### Definition of items in formula
+
+- **(4E)**
 
 ### Deduction: bad debt representing loss already offset
 
@@ -94,7 +112,7 @@
 
 ### A definition
 
-- **(5B)** In this section, **limited-recourse arrangement** means, in relation to a debt (the *debt*), an arrangement that is for the person's business of dealing in or holding financial arrangements, and that provides for payment or non-payment by the person, contingent upon—
+- **(5B)** In this section, **limited-recourse arrangement** means, in relation to an amount owing under a financial arrangement (the *debt*), an arrangement that is for the person's business of dealing in or holding financial arrangements, and that provides for payment or non-payment by the person, contingent upon—
 
   - **(a)** payment of some or all of the debt to the person:
 
@@ -112,7 +130,7 @@
 
     - **(ii)** they override the general permission, to the extent to which they deny a deduction that is allowed under the general permission; and
 
-    - **(iii)** the other general limitations still apply.
+    - **(iii)** the general limitations still apply, except that subsections (3) and (4D) override the capital limitation for a financial arrangement held as part of a business that includes dealing in or holding financial arrangements.
 
 *Defined in this Act: agreement for the sale and purchase of property or services, amount, arrangement, assessable income, associated person, business, company, deduction, financial arrangement, financial arrangements rules, general limitation, general permission, group of companies, income year, limited-recourse arrangement, supplement, tax loss, tax year*
 
@@ -120,18 +138,24 @@
 
 - Section DB 31(1)﻿(a): replaced (with effect on 1 April 2008 and applying for a debt that goes bad in the 2008–09 and later income years), on 27 February 2014, by section 34(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 31(2)﻿(a): amended (with effect on 1 April 2008 and applying for a debt that goes bad in the 2008–09 and later income years), on 27 February 2014, by section 34(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DB 31(3)﻿(a): amended (with effect on 1 April 2008 and applying for a debt that goes bad in the 2008–09 and later income years), on 27 February 2014, by section 34(3) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DB 31(3)﻿(d): amended (with effect on 20 May 2013), on 27 February 2014, by section 34(4) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 31(3) heading: replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 31(3): replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 31(3B) heading: inserted (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 31(3B): inserted (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 31(4) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DB 31(4)﻿(a): amended (with effect on 1 April 2008 and applying for a debt that goes bad in the 2008–09 and later income years), on 27 February 2014, by section 34(5) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DB 31(4B) heading: inserted (with effect on 20 May 2013), on 27 February 2014, by section 34(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DB 31(4B): inserted (with effect on 20 May 2013), on 27 February 2014, by section 34(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DB 31(4C) heading: inserted (with effect on 20 May 2013), on 27 February 2014, by section 34(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DB 31(4C): inserted (with effect on 20 May 2013), on 27 February 2014, by section 34(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DB 31(4D) heading: inserted (with effect on 20 May 2013), on 27 February 2014, by section 34(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DB 31(4D): inserted (with effect on 20 May 2013), on 27 February 2014, by section 34(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DB 31(4E) heading: inserted (with effect on 20 May 2013), on 27 February 2014, by section 34(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section DB 31(4E): inserted (with effect on 20 May 2013), on 27 February 2014, by section 34(6) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 31(4B) heading: replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 31(4B): replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 31(4C) heading: replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 31(4C): replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 31(4D) heading: replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 31(4D): replaced (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 31(4E) heading: repealed (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 31(4E): repealed (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DB 31(5B) heading: inserted (with effect on 20 May 2013), on 27 February 2014, by section 34(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 31(5B): inserted (with effect on 20 May 2013), on 27 February 2014, by section 34(7) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DB 31(5B): amended (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 31(6)﻿(b)﻿(iii): amended (with effect on 20 May 2013 and applying for a debt that goes bad in the 2008–09 or later income year), on 24 February 2016, by section 95(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 31(6)﻿(b)﻿(iii): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 95(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DB 31 list of defined terms *arrangement*: inserted (with effect on 20 May 2013), on 27 February 2014, by section 34(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DB 31 list of defined terms *limited-recourse arrangement*: inserted (with effect on 20 May 2013), on 27 February 2014, by section 34(8) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

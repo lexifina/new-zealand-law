@@ -14,7 +14,7 @@
 
     - **(ii)** resident in New Zealand under section YD 1 (Residence of natural persons) on the days for which a tax credit arises under section MD 1 (Abating WFF tax credit) or ME 1 (Minimum family tax credit); and
 
-  - **(b)** is not a transitional resident, and has not made an election under section HR 8(4) (Transitional residents), and is not the spouse, civil union partner, or de facto partner of a transitional resident.
+  - **(b)** is not a transitional resident and is not the spouse, civil union partner, or de facto partner of a transitional resident.
 
 ### When child meets residence requirements
 
@@ -26,5 +26,6 @@
 
 - Section MC 5(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 354(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MC 5(2)﻿(a): replaced (with effect on 1 April 2008), on 2 November 2012, by section 124 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MC 5(2)﻿(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 211(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MC 5(3): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 108(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section MC 5 list of defined terms *resident*: repealed (with effect on 1 April 2008), on 29 August 2011, by section 108(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

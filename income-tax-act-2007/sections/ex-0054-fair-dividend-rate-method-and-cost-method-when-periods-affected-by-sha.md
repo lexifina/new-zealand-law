@@ -55,3 +55,4 @@
 ## History
 
 - Section EX 54(1)﻿(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for income years beginning on or after 1 April 2008), by section 41(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EX 54 list of defined terms *unit valuation period*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

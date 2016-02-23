@@ -36,10 +36,11 @@
 
   - **(c)** *risk margin* is the appropriate margin for the life risk components of claims described in paragraph (a) or (b), to the extent to which the margin is actuarially determined, reflects the uncertainty of the estimates that arise from the use of the relevant best estimate assumptions, and is not already included in the life risk components of the claims.
 
-*Defined in this Act: amount, best estimate assumptions, claim, class of policies, income year, life insurer, life reinsurance, life risk, life risk component, mortality profit, present value (gross)*
+*Defined in this Act: amount, best estimate assumptions, claim, class of policies, income year, life insurer, life reinsurance, life risk, life risk component, present value (gross)*
 
 ## History
 
 - Section EY 24: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 24(2)﻿(a)﻿(ii): amended (with effect on 1 July 2010), on 21 December 2010, by section 58(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 24(2)﻿(a)﻿(ii): amended (with effect on 1 July 2010), on 7 September 2010, by section 46(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 24 list of defined terms *mortality profit*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

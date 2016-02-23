@@ -66,7 +66,7 @@
 ### Interest payable by Commissioner
 
 - **(8)** For interest payable under Part 7 of the Tax Administration Act 1994, NRWT withheld by the Commissioner is treated as paid on the date it is withheld.
-  Sections 50, 55, 100, and Part 9 of that Act do not apply to the Commissioner and that interest, but the other provisions of the NRWT rules do apply.
+  Section 100 and Part 9 of that Act do not apply to the Commissioner and that interest, but the other provisions of the NRWT rules do apply.
 
 *Defined in this Act: amount, amount of tax, associated person, business, Commissioner, company, dividend, excluded income, exempt income, filing taxpayer, financial arrangements rules, fixed establishment, income, income tax liability, inflation-indexed instrument, interest, investment society dividend, life insurer, New Zealand, non-resident, non-resident passive income, NRWT, NRWT rules, pay, resident in New Zealand, royalty, schedular income, schedular income tax liability, source in New Zealand, tax year*
 
@@ -81,6 +81,7 @@
 - Section RF 2(2)﻿(c): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 130(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RF 2(2)﻿(c): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 531(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 531(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 2(8): amended (with effect on 1 April 2008), on 24 February 2016, by section 227 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RF 2 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 130(3)﻿(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RF 2 list of defined terms *excluded income*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 531(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 2 list of defined terms *inflation-indexed instrument*: inserted, on 30 June 2014, by section 143(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

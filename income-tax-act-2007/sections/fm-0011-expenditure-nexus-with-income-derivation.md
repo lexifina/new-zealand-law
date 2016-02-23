@@ -16,4 +16,10 @@
 
   - **(b)** the deriving of assessable or excluded income, or the carrying on of a business by another company in the consolidated group.
 
-*Defined in this Act: amount, assessable income, business, company, consolidated group, deduction, depreciation loss, excluded income loss, tax year*
+*Defined in this Act: amount, assessable income, business, company, consolidated group, deduction, depreciation loss, excluded income, loss, tax year*
+
+## History
+
+- Section FM 11 list of defined terms *excluded income*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FM 11 list of defined terms *excluded income loss*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FM 11 list of defined terms *loss*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

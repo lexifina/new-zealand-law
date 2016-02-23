@@ -4,7 +4,7 @@
 
 - **(1)** An amount that a person derives from disposing of residential land is income of the person, if the bright-line date for the residential land is within 2 years of—
 
-  - **(a)** the date on which the instrument to transfer the land to the person was registered––
+  - **(a)** the date on which the instrument to transfer the land to the person was registered—
 
     - **(i)** under the Land Transfer Act 1952; or
 
@@ -16,7 +16,7 @@
 
 - **(2)** Despite subsection (1), an amount that a person derives from disposing of residential land that results from the person subdividing other land (the *undivided land*) is income of the person if the bright-line date for the residential land is within 2 years of—
 
-  - **(a)** the date on which the instrument to transfer the undivided land to the person was registered––
+  - **(a)** the date on which the instrument to transfer the undivided land to the person was registered—
 
     - **(i)** under the Land Transfer Act 1952; or
 

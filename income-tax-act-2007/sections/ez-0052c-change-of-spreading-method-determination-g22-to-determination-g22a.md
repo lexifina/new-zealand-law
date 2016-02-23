@@ -24,8 +24,9 @@
 
 - **(3)** In the income year in which subsection (2) applies, for the financial arrangement, *Determination G22* applies for the part-year before the change to *Determination G22A*, and *Determination G22A* applies for the part-year after the change from *Determination G22*.
 
-*Defined in this Act: amount, assessment, financial arrangement, spreading method*
+*Defined in this Act: amount, assessment, financial arrangement, spreading method, tax position*
 
 ## History
 
 - Section EZ 52C: inserted, on 26 September 2010, by section 51 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EZ 52C list of defined terms *tax position*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

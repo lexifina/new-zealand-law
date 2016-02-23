@@ -11,11 +11,11 @@
 
   - **(a)** acquires the item on or before 20 May 2010; or
 
-  - **(b)** decides to purchase or construct the item, meets the administrative requirements in subsection (4), and—
+  - **(b)** decides to acquire or construct the item, meets the administrative requirements in subsection (4), and—
 
-    - **(i)** enters into a binding contract for the purchase or construction of the item on or before 20 May 2010:
+    - **(i)** enters into a binding contract for the acquisition or construction of the item on or before 20 May 2010:
 
-    - **(ii)** after deciding to purchase or construct the item, incurs expenditure in relation to its purchase or construction on or before 20 May 2010.
+    - **(ii)** after deciding to acquire or construct the item, incurs expenditure in relation to its acquisition or construction on or before 20 May 2010.
 
 ### Rate for item acquired on or before 20 May 2010
 
@@ -43,11 +43,11 @@
 
   - **(a)** acquires the item after 20 May 2010; or
 
-  - **(b)** decides to purchase or construct the item, and—
+  - **(b)** decides to acquire or construct the item, and—
 
-    - **(i)** enters into a binding contract for the purchase or construction of the item after 20 May 2010:
+    - **(i)** enters into a binding contract for the acquisition or construction of the item after 20 May 2010:
 
-    - **(ii)** incurs expenditure in relation to the item's purchase or construction after 20 May 2010.
+    - **(ii)** incurs expenditure in relation to the item's acquisition or construction after 20 May 2010.
 
 ### Rate for item acquired after 20 May 2010
 
@@ -63,9 +63,9 @@
 
 - **(4)** For the purposes of subsection (2A)﻿(b), a person must—
 
-  - **(a)** have available for the Commissioner documents dated on or before 20 May 2010 that evidence that the person had, on or before 20 May 2010, decided to purchase or construct the relevant item:
+  - **(a)** have available for the Commissioner documents dated on or before 20 May 2010 that evidence that the person had, on or before 20 May 2010, decided to acquire or construct the relevant item:
 
-  - **(b)** send to the Commissioner a statutory declaration that the person had, on or before 20 May 2010, decided to purchase or construct the relevant item.
+  - **(b)** send to the Commissioner a statutory declaration that the person had, on or before 20 May 2010, decided to acquire or construct the relevant item.
 
 *Defined in this Act: acquire, annual rate, building, Commissioner, depreciable property, diminishing value rate, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property, income year, international aircraft, New Zealand, straight-line rate*
 
@@ -75,6 +75,9 @@
 - Section EE 31(1): amended (with effect on 20 May 2010), on 28 May 2010, by section 77(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 31(2A) heading: inserted (with effect on 20 May 2010), on 21 December 2010, by section 49(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31(2A): inserted (with effect on 20 May 2010), on 21 December 2010, by section 49(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 31(2A)﻿(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 31(2A)﻿(b)﻿(i): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 31(2A)﻿(b)﻿(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 31(2) heading: substituted (with effect on 20 May 2010), on 28 May 2010, by section 77(2)﻿(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 31(2): amended (with effect on 20 May 2010), on 21 December 2010, by section 49(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31(2): amended (with effect on 20 May 2010), on 28 May 2010, by section 77(2)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -85,6 +88,9 @@
 - Section EE 31(2)﻿(d): added, on 1 April 2011 (applying for the 2011–12 and later income years), by section 77(4)﻿(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 31(3A) heading: inserted (with effect on 20 May 2010), on 21 December 2010, by section 49(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31(3A): inserted (with effect on 20 May 2010), on 21 December 2010, by section 49(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 31(3A)﻿(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 31(3A)﻿(b)﻿(i): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 31(3A)﻿(b)﻿(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 31(3) heading: added (with effect on 20 May 2010), on 28 May 2010, by section 77(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 31(3): amended (with effect on 20 May 2010), on 21 December 2010, by section 49(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31(3): added (with effect on 20 May 2010), on 28 May 2010, by section 77(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -93,6 +99,8 @@
 - Section EE 31(3)﻿(c): added, on 1 April 2011 (applying for the 2011–12 and later income years), by section 77(4)﻿(d) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 31(4) heading: added (with effect on 20 May 2010), on 21 December 2010, by section 49(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31(4): added (with effect on 20 May 2010), on 21 December 2010, by section 49(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 31(4)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 31(4)﻿(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 31 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 31 list of defined terms *Commissioner*: inserted (with effect on 20 May 2010), on 21 December 2010, by section 49(7) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 31 list of defined terms *estimated useful life*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 77(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

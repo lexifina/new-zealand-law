@@ -66,7 +66,7 @@
 
 ### When 56-day period includes 31 March
 
-- **(9)** If a person who qualifies under section MC 2receives instalments of the parental tax credit in a 56-day period that includes 31 March, the formula is applied so that—
+- **(9)** If a person who qualifies under section MC 2 receives instalments of the parental tax credit in a 56-day period that includes 31 March, the formula is applied so that—
 
   - **(a)** instalments of the parental tax credit received in the first tax year are abated against the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for that tax year; and
 

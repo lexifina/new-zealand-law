@@ -33,9 +33,9 @@
 
 - **(7)** A party to a financial arrangement who makes a legal defeasance of all the party’s obligations under the arrangement must calculate a base price adjustment as at the date of the legal defeasance.
 
-### Sale at discount to associated person
+### Disposal at discount to associated person
 
-- **(8)** A party to a financial arrangement that is a debt must calculate a base price adjustment as at the date on which the creditor sells the debt to a person associated with the debtor and at a discount in the circumstances described in section EW 43.
+- **(8)** A party to a financial arrangement that is a debt must calculate a base price adjustment as at the date on which the creditor disposes of the debt to a person associated with the debtor and at a discount in the circumstances described in section EW 43.
 
 ### Discharge without consideration
 
@@ -65,6 +65,8 @@
 
 ## History
 
+- Section EW 29(8) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EW 29(8): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EW 29(13) heading: added, on 1 April 2008, by section 378(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 29(13): amended (with effect on 1 April 2008), on 29 August 2011, by section 33 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EW 29(13): substituted (with effect on 1 April 2008), on 6 October 2009, by section 146(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

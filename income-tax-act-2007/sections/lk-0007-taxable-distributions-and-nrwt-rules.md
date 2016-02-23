@@ -38,4 +38,8 @@
 
   - **(b)** **amount of tax** is the amount of tax determined under subsection (3).
 
-*Defined in this Act: accounting period, amount, amount of tax, attributed CFC income, CFC, distribution, income interest, non-resident withholding tax, NRWT, NRWT rules, pay, tax year, taxable distribution*
+*Defined in this Act: accounting period, amount, amount of tax, attributed CFC income, CFC, distribution, income interest, NRWT, NRWT rules, pay, tax year, taxable distribution*
+
+## History
+
+- Section LK 7 list of defined terms *non-resident withholding tax*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -6,7 +6,7 @@
 
   - **(a)** a person carries on a farming or agricultural business on land in New Zealand; and
 
-  - **(b)** the person incurs expenditure in buying fertiliser or lime or applying fertiliser or lime to some or all of the land; and
+  - **(b)** the person incurs expenditure in acquiring fertiliser or lime or applying fertiliser or lime to some or all of the land; and
 
   - **(c)** the expenditure is expenditure for which the person is allowed a deduction.
 
@@ -47,3 +47,7 @@
 - **(6)** An election under subsection (4) may be made by a deceased’s personal representative.
 
 *Defined in this Act: business, Commissioner, deduction, income year, New Zealand, notice, return of income*
+
+## History
+
+- Section EJ 3(1)﻿(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

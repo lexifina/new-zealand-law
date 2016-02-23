@@ -40,7 +40,7 @@
 
     - **(i)** is a party to the financial arrangement:
 
-    - **(ii)** guarantees, or provides security for, the performance of obligations under the financial arrangement, if the worldwide group is given by section FE 3(e) or FE 31D:
+    - **(ii)** guarantees, or provides security for, the performance of obligations under the financial arrangement, if the worldwide group is given by section FE 3(1)﻿(d) or FE 31D:
 
     - **(iii)** provides, or undertakes to provide, funds for the use of a person who agrees to provide funds under the financial arrangement; and
 
@@ -84,6 +84,7 @@
 - Section FE 18(3): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 112(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18(3B) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 112(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18(3B): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 112(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 18(3B)﻿(b)﻿(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 174(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section FE 18(4): amended (with effect on 30 June 2009), on 6 October 2009, by section 217(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 18(5): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 90(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section FE 18(5)﻿(a)﻿(iii): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 112(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

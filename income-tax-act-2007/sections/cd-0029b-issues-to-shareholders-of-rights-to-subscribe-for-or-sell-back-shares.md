@@ -2,7 +2,7 @@
 
 ### Issue of rights to subscribe for shares
 
-- **(1)** The issue by a company to a shareholder of a right to subscribe for a share, or to sell a share in the company to the company, is not a dividend.
+- **(1)** The issue by a company to a shareholder of a right to subscribe for a share, or to sell or otherwise dispose of a share in the company to the company, is not a dividend.
 
 ### Issue of shares under rights to subscribe for shares
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section CD 29B: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later tax years), on 17 July 2013, by section 8(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CD 29B(1): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

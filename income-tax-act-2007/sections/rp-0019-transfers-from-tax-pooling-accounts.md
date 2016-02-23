@@ -6,7 +6,7 @@
 
 ### Treatment of transferred amounts
 
-- **(1B)** An amount transferred and credited to the tax account of a person is treated as follows:
+- **(1B)** An amount transferred and credited to the tax account of a person for provisional tax or terminal tax is treated as follows:
 
   - **(a)** for an amount credited on or before the person's terminal tax date for a tax year, as income tax paid to meet a provisional tax obligation under the provisional tax rules:
 
@@ -54,5 +54,6 @@
 - Section RP 19(1): substituted, on 6 October 2009, by section 553(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 19(1B) heading: inserted, on 6 October 2009, by section 553(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 19(1B): inserted, on 6 October 2009, by section 553(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 19(1B): amended (with effect on 3 July 2014), on 24 February 2016, by section 231 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 19(2): amended, on 6 October 2009, by section 553(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 19(3): substituted, on 29 August 2011, by section 127 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

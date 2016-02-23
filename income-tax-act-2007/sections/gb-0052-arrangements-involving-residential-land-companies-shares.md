@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when––
+- **(1)** This section applies when—
 
   - **(a)** a company owns residential land directly or indirectly for which the relevant date in sections CB 6A(1)﻿(a) or (b) (Disposal within 2 years: bright-line test for residential land) is within 2 years of a disposal of shares that paragraph (c) of this section applies to (*company residential land*); and
 

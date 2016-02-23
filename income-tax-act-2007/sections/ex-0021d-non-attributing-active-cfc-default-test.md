@@ -24,6 +24,22 @@
 
     - **(ii)** eliminating in full all balances, transactions, income, and expenses arising between members of the test group.
 
+### CFC as part of test group for part of accounting period
+
+- **(1B)** An interest holder who acquires, or disposes of, an interest in a CFC (the *first CFC*) after the beginning of an accounting period may choose to apply this section to group the first CFC with other CFCs as a test group for the accounting period if—
+
+  - **(a)** the CFCs in the test group are all acquired, or all disposed of, in the accounting period by the interest holder or by members (the *wholly-owned members*) of a wholly-owned group of companies that includes the interest holder; and
+
+  - **(b)** for the period in the accounting period in which the interest holder holds the interest in the first CFC, the interest holder or the wholly-owned members hold an income interest under section EX 17 of more than 50% in the first CFC and in each other CFC in the test group; and
+
+  - **(c)** the interest holder, or the wholly-owned members, own the first CFC and each other CFC in the test group—
+
+    - **(i)** at the beginning of the accounting period; or
+
+    - **(ii)** at the end of the accounting period; and
+
+  - **(d)** the requirements of subsection (1)﻿(a), (c), and (d) are met.
+
 ### Threshold ratio
 
 - **(2)** A CFC is a non-attributing active CFC under section EX 21B(2)﻿(a) for an accounting period and a person if the amount calculated under subsection (3) using the formula in subsection (4)—
@@ -115,6 +131,8 @@
 - Section EX 21D: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21D(1)﻿(a): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 90(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 21D(1)﻿(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 90(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 21D(1B) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 24 February 2016, by section 140(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 21D(1B): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 24 February 2016, by section 140(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 21D(7): amended (with effect on 30 June 2009), on 7 September 2010, by section 44 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EX 21D(7)﻿(b): amended (with effect on 30 June 2009), on 7 December 2009, by section 27(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21D(9)﻿(cb): inserted (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by section 90(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

@@ -70,7 +70,7 @@
 
 - **(3)** If the person cannot use all of the maximum amount referred to in subsection (1) because there is insufficient net income, the surplus is no longer available to them as a CFC net loss, but becomes a tax loss component under section IA 2(4) (Tax losses).
 
-*Defined in this Act: amount, attributed CFC income, attributable FIF income, attributed CFC net loss, branch equivalent method, CFC, company, deduction, elective attributing CFC, elective attributing FIF, FIF, FIF income, FIF net loss, income year, net income, tax loss component, tax year*
+*Defined in this Act: amount, attributable FIF income method, attributed CFC income, attributed CFC net loss, branch equivalent method, CFC, company, deduction, elective attributing CFC, elective attributing FIF, FIF, FIF income, FIF net loss, income year, net income, tax loss component, tax year*
 
 ## History
 
@@ -91,7 +91,8 @@
 - Section IQ 2(2)﻿(b): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 94(7) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 2(2)﻿(c): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 94(7) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 2(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 302(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section IQ 2 list of defined terms *attributable FIF income*: inserted (with effect on 30 June 2009), on 29 August 2011, by section 94(9) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 2 list of defined terms *attributable FIF income*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section IQ 2 list of defined terms *attributable FIF income method*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section IQ 2 list of defined terms *company*: inserted (with effect on 1 April 2008), on 29 August 2011, by section 94(8) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 2 list of defined terms *elective attributing CFC*: inserted (with effect on 30 June 2009), on 2 November 2012, by section 114(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section IQ 2 list of defined terms *elective attributing FIF*: inserted (with effect on 30 June 2009), on 2 November 2012, by section 114(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

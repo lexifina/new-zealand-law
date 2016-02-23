@@ -214,7 +214,9 @@
 
   - **(d)** 80% or more of the CFC's total income in the accounting period from supplying personal services is derived through personal services meeting the requirements of paragraph (a) performed by working persons meeting the requirements of paragraph (b); and
 
-  - **(e)** to derive the income, the CFC uses a business structure that requires depreciable property having, at the end of the accounting period, a total cost under section GB 28(7) (Interpretation of terms used in section GB 27) less than or equal to the greater of $75,000 and 25% of the CFC's total income from personal services performed in the accounting period.
+  - **(e)** to derive the income, the CFC uses a business structure that requires depreciable property having, at the end of the accounting period, a total cost under section GB 28(7) (Interpretation of terms used in section GB 27) less than or equal to the greater of $75,000 and 25% of the CFC's total income from personal services performed in the accounting period; and
+
+  - **(f)** a person who holds an attributing interest in the CFC files, after the date on which the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 receives the Royal assent, a return of income in which the amount attributed to the working person is determined under this section.
 
 ### Exclusions from attributable CFC amount: shares
 
@@ -338,6 +340,8 @@
 - Section EX 20B(5)﻿(d)﻿(iii): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(7)﻿(a): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(9)﻿(c): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 157(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20B(9)﻿(e): amended, on 24 February 2016, by section 137(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 20B(9)﻿(f): inserted, on 24 February 2016, by section 137(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 20B(11)﻿(a): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(11)﻿(b): substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B(11)﻿(b): amended, on 11 May 2014, by section 123 of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).

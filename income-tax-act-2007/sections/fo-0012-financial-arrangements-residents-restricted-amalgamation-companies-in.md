@@ -10,7 +10,7 @@
 
   - **(c)** the method of calculating income and expenditure from the financial arrangement does not change after the amalgamation, and the amalgamated company’s return of income for the corresponding tax year is made on this basis; and
 
-  - **(d)** sections IA 3 to IA 6 and subpart ID (which relate to tax losses of companies and consolidated groups) do not apply to allow the amalgamating company to carry a loss balance forward from an earlier tax year for use in the tax year corresponding to the income year unless section IE 2 (Treatment of tax losses by amalgamating company) applies when the tax losses are those of the consolidated group.
+  - **(d)** sections IA 3 to IA 6 and subpart ID (which relate to tax losses of companies and consolidated groups) do not apply to allow the amalgamating company to carry a loss balance forward from an earlier tax year for use in the tax year corresponding to the income year except to the extent to which the loss balance is attributed to the amalgamated company under section IE 2 (Treatment of tax losses by amalgamating company).
 
 ### Amalgamated company’s election
 
@@ -35,4 +35,9 @@
 
   - **(e)** the returns of income provided.
 
-*Defined in this Act: amalgamated company, amalgamating company, consideration, consolidated group, corresponding income year, financial arrangement, financial arrangements rules, income, income year, loss balance, resident’s restricted amalgamation, return of income, tax loss, tax year, wholly-owned group of companies*
+*Defined in this Act: amalgamated company, amalgamating company, consideration, corresponding income year, financial arrangement, financial arrangements rules, income, income year, loss balance, resident’s restricted amalgamation, return of income, tax loss, tax year, wholly-owned group of companies*
+
+## History
+
+- Section FO 12(1)﻿(d): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 177(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FO 12 list of defined terms *consolidated group*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -2,37 +2,40 @@
 
 ### When this section applies
 
-- **(1)** This section applies in the circumstances described in section FC 1(1)﻿(b) when tax-base property is transferred on a person's death when the only beneficiaries of the deceased person are—
+- **(1)** This section applies in the circumstances described in section FC 1(1)﻿(b) when tax-base property is transferred on a person’s death if—
+
+  - **(a)** each beneficiary of the deceased person is described in subsection (2); and
+
+  - **(b)** no life interest in the property is created; and
+
+  - **(c)** no trust over the property is created, other than a trust to execute the will and administer the estate; and
+
+  - **(d)** the net income of the estate is distributed as described in subsection (3).
+
+### Beneficiaries of deceased
+
+- **(2)** A beneficiary of the deceased person must be—
 
   - **(a)** a close relative of the deceased person:
 
-  - **(b)** a person exempt under section CW 43 (Charitable bequests).
+  - **(b)** a person exempt under section CW 41, CW 42, or CW 43 (which relate to exempt income of charities).
 
-### Treated as transfer under settlement of relationship property
+### Income from estate must be distributed
 
-- **(2)** The transfer is treated as a transfer of property on a settlement of relationship property for the purposes of subpart FB (Transfers of relationship property) if the following requirements are met:
+- **(3)** While the administration of the estate is continuing, the net income of the estate is distributed to the extent allowed—
 
-  - **(a)** no life interest in the property is created; and
+  - **(a)** under the will or the rules governing intestacy; and
 
-  - **(b)** no trust over the property is created, other than a trust to execute the will and administer the estate; and
+  - **(b)** by the trustee’s legal obligations.
 
-  - **(c)** while the administration of the estate is continuing, the net income of the estate is distributed to the extent allowed—
+### Transfer subject to subpart FB
 
-    - **(i)** under the will or the rules governing intestacy; and
+- **(4)** The transfer is treated as a transfer of property on a settlement of relationship property under subpart FB (Transfers of relationship property).
 
-    - **(ii)** by the trustee’s legal obligations.
-
-### Relationship with subject matter
-
-- **(3)** Section FC 9 overrides this section for certain transfers of residential land.
-
-*Defined in this Act: close relative, net income, residential land, settlement of relationship property, tax-base property, trustee*
+*Defined in this Act: close relative, net income, property, settlement of relationship property, tax-base property, trustee*
 
 ## History
 
-- Section FC 4(1): substituted, on 6 October 2009, by section 205(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FC 4(2): amended, on 6 October 2009, by section 205(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FC 4(3) heading: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 14(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section FC 4(3): inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 14(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section FC 4 list of defined terms *residential land*: inserted (with effect on 1 October 2015), on 16 November 2015, by section 14(2) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section FC 4 list of defined terms *tax-base property*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 205(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FC 4: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 167(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FC 4(1): amended (with effect on 6 October 2009), on 24 February 2016, by section 168(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FC 4(4): amended (with effect on 6 October 2009), on 24 February 2016, by section 168(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

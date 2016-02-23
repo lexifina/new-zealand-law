@@ -42,7 +42,7 @@
 
   - **(b)** includes a small boat belonging to any boat that is so registered
 
-  **fishing business** means a business of catching or taking fish, including crustaceans and shellfish, for the purposes of sale.
+  **fishing business** means a business of catching or taking fish, including crustaceans and shellfish, for the purposes of sale or exchange.
 
 *Defined in this Act: amount, business, deduction, fishing boat, fishing business, income year, New Zealand, tax year*
 
@@ -50,3 +50,4 @@
 
 - Section EJ 2(1): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 39(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EJ 2(6) *fishing boat* paragraph (a): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by section 39(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EJ 2(6) *fishing business*: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

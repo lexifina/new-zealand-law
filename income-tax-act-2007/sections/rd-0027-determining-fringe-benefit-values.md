@@ -11,9 +11,9 @@
 
 ### Meaning of market value
 
-- **(3)** In subsection (2), **market value** means the price, at the time at which the goods or services were provided to the employee, for which the goods or services would normally be sold in a sale—
+- **(3)** In subsection (2), **market value** means the price normally paid, at the time when the fringe benefit is received by the employee, for the fringe benefit in a sale—
 
-  - **(a)** in the open market in New Zealand; and
+  - **(a)** in the open market; and
 
   - **(b)** freely offered; and
 
@@ -22,3 +22,7 @@
   - **(d)** to a member of the public at arm’s length.
 
 *Defined in this Act: amount, Commissioner, employee, employer, employment, fringe benefit, market value, New Zealand, pay*
+
+## History
+
+- Section RD 27(3): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 224(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -34,10 +34,11 @@
 
 - **(6)** Section OZ 15 (Attaching imputation credits and notional distributions: modifying amounts) may apply to modify subsection (2).
 
-*Defined in this Act: amount, basic rate, Commissioner, company, dividend, imputation credit, income tax, income year, member, pay, return of income, statutory producer board, tax year*
+*Defined in this Act: amount, Commissioner, company, dividend, imputation credit, income tax, income year, member, pay, return of income, statutory producer board, tax year*
 
 ## History
 
 - Section OB 75(3)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 75(6) heading: added, on 1 April 2008, by section 501 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 75(6): added, on 1 April 2008, by section 501 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 75 list of defined terms *basic rate*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

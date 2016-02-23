@@ -19,6 +19,9 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1):
+Part 3
+
 Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111):
 Part 1
 

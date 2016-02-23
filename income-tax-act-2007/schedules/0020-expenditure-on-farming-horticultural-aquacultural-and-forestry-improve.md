@@ -68,11 +68,11 @@
 
 > Schedule 20: amended (with effect on 1 April 2013 and applying for an improvement made on or after the first day of the 2013–14 income year), on 30 June 2014, by section 148(1)﻿(c) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
-> Schedule 20: amended (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 104(1)﻿(a) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+> Schedule 20: amended (with effect on 1 April 2013), on 17 July 2013, by section 104(1)﻿(a) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52); and applying (as amended, with effect on 17 July 2013, on 24 February 2016) for an improvement made on or after the first day of the 2013–14 income year.
 
-> Schedule 20: amended (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 104(1)﻿(b) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+> Schedule 20: amended (with effect on 1 April 2013), on 17 July 2013, by section 104(1)﻿(b) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52); and applying (as amended, with effect on 17 July 2013, on 24 February 2016) for an improvement made on or after the first day of the 2013–14 income year.
 
-> Schedule 20: amended (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by section 104(1)﻿(c) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+> Schedule 20: amended (with effect on 1 April 2013), on 17 July 2013, by section 104(1)﻿(c) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52); and applying (as amended, with effect on 17 July 2013, on 24 February 2016) for an improvement made on or after the first day of the 2013–14 income year.
 
 > Schedule 20 part G clause 6(a): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 

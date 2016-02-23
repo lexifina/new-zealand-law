@@ -23,9 +23,10 @@
 
 - **(4)** The credit date is the last day of the tax year corresponding to the income year in which the expenditure is deducted.
 
-*Defined in this Act: amount, basic rate, ICA company, imputation credit, imputation credit account, income tax, master fund*
+*Defined in this Act: amount, ICA company, imputation credit, imputation credit account, income tax, master fund*
 
 ## History
 
 - Section OB 19(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 387(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 19(2)﻿(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 19 list of defined terms *basic rate*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

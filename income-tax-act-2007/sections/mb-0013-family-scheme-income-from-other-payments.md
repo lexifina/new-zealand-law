@@ -44,7 +44,7 @@
 
   - **(e)** a charitable distribution from a charitable entity registered under the Charities Act 2005:
 
-  - **(f)** an educational scholarship:
+  - **(f)** an educational scholarship or educational bursary:
 
   - **(g)** a student loan under the Student Loan Scheme Act 2011:
 
@@ -90,6 +90,7 @@
 - Section MB 13(2)﻿(bd): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 137(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section MB 13(2)﻿(be): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 137(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section MB 13(2)﻿(bf): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 137(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section MB 13(2)﻿(f): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 24 February 2016, by section 210(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MB 13(2)﻿(g): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section MB 13(2)﻿(kb): inserted (with effect on 1 April 2011), on 2 November 2012, by section 123 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MB 13(2)﻿(m): amended, on 7 December 2014, by section 278 of the Veterans' Support Act 2014 (2014 No 56).

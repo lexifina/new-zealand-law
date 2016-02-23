@@ -22,8 +22,9 @@
 
 - **(3)** This section overrides Part 7 of the Tax Administration Act 1994.
 
-*Defined in this Act: Commissioner, income year, return of income, tax position, terminal tax*
+*Defined in this Act: Commissioner, income year, return of income, terminal tax*
 
 ## History
 
 - Section EZ 32E: inserted (with effect on 30 June 2009) on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by section 65(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EZ 32E list of defined terms *tax position*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

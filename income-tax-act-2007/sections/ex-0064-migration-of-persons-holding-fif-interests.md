@@ -18,11 +18,11 @@
 
     - **(iv)** the cost method.
 
-### Treatment as sale at market value
+### Treatment as disposal at market value
 
 - **(2)** The person is treated as—
 
-  - **(a)** having sold the interest immediately before the change of residence for an amount equal to its market value at the time; and
+  - **(a)** having disposed of the interest immediately before the change of residence for an amount equal to its market value at the time; and
 
   - **(b)** not holding the interest when not resident in New Zealand, unless they become resident again and subsections (3) and (4) apply.
 
@@ -46,11 +46,11 @@
 
     - **(iv)** the cost method.
 
-### Treatment as purchase at market value
+### Treatment as acquisition at market value
 
 - **(4)** The person is treated as—
 
-  - **(a)** having bought the interest immediately after the change of residence or status for an amount equal to its market value at the time; and
+  - **(a)** having acquired the interest immediately after the change of residence or status for an amount equal to its market value at the time; and
 
   - **(b)** not holding it when the person is a transitional resident or not a New Zealand resident, unless they had previously ceased being resident and subsections (1) and (2) applied.
 
@@ -78,6 +78,10 @@
 
 ## History
 
+- Section EX 64(2) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 64(2)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 64(4) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 64(4)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 64(5)﻿(c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 43(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 64 list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 43(2)﻿(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 64 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 43(2)﻿(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

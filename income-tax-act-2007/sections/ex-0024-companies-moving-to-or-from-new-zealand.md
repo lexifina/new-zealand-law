@@ -10,7 +10,7 @@
 
 ### Pro-rating
 
-- **(3)** If subsection (1) or (2) applies to shorten an accounting period of a CFC, a person with attributed CFC income or loss from the CFC for the period may choose to calculate the branch equivalent income or loss of the CFC—
+- **(3)** If subsection (1) or (2) applies to shorten an accounting period of a CFC, a person with attributed CFC income or loss from the CFC for the period may choose to calculate the CFC attributable income or loss of the CFC—
 
   - **(a)** using the results for the shortened period only; or
 
@@ -18,8 +18,15 @@
 
 ### Formula
 
-- **(4)** The formula for calculating branch equivalent income or loss under subsection (3)﻿(b) is—
+- **(4)** The formula for calculating CFC attributable income or loss under subsection (3)﻿(b) is—
 
-> unshortened period branch equivalent income or loss× days in shortened period ÷ days in unshortened period.
+> unshortened period CFC attributable income or loss× days in shortened period ÷ days in unshortened period.
 
-*Defined in this Act: accounting period, attributed CFC income, branch equivalent income, CFC, company, foreign company, loss, New Zealand*
+*Defined in this Act: accounting period, attributed CFC income, CFC, company, foreign company, loss, New Zealand*
+
+## History
+
+- Section EX 24(3): amended, on 24 February 2016, by section 142(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 24(4): amended, on 24 February 2016, by section 142(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 24(4) formula: amended, on 24 February 2016, by section 142(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 24 list of defined terms *branch equivalent income*: repealed, on 24 February 2016, by section 142(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

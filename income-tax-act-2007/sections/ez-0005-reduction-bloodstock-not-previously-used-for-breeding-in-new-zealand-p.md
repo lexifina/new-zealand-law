@@ -8,7 +8,7 @@
 
   - **(b)** before a person (**person A**) acquired it, was not used for breeding in New Zealand by any other person, unless—
 
-    - **(i)** the other person transferred the bloodstock to person A under a matrimonial agreement to which section FB 18 (Bloodstock) applies; or
+    - **(i)** the other person transferred the bloodstock to person A under a relationship agreement to which section FB 18 (Bloodstock) applies; or
 
     - **(ii)** the other person and person A were companies in the same wholly-owned group at the time person A acquired the bloodstock from the other person; and
 
@@ -55,4 +55,10 @@
 
   - **(b)** the actual age in years, if the broodmare is 7 years of age or less at the end of the income year.
 
-*Defined in this Act: bloodstock, broodmare, Commissioner, company, cost price, income year, matrimonial agreement, New Zealand, notice, return of income, stallion, wholly-owned group, year*
+*Defined in this Act: bloodstock, broodmare, Commissioner, company, cost price, income year, New Zealand, notice, relationship agreement, return of income, stallion, wholly-owned group, year*
+
+## History
+
+- Section EZ 5(1)﻿(b)﻿(i): amended (with effect on 1 April 2008), on 24 February 2016, by section 156(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EZ 5 list of defined terms *matrimonial agreement*: repealed (with effect on 1 April 2008), on 24 February 2016, by section 156(2)﻿(a) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EZ 5 list of defined terms *relationship agreement*: inserted (with effect on 1 April 2008), on 24 February 2016, by section 156(2)﻿(b) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

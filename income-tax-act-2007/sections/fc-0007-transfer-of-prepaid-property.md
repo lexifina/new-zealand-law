@@ -8,4 +8,8 @@
 
 - **(2)** If section EA 3 applies to the property transferred, the property must be valued under section EA 3(4) to (7), as if the date of transfer were the end of an income year.
 
-*Defined in this Act: income year, year*
+*Defined in this Act: income year, property, year*
+
+## History
+
+- Section FC 7 list of defined terms *property*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

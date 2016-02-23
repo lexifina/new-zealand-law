@@ -8,4 +8,8 @@
 
 - **(2)** If the deceased person was a cash basis person and the trustee of the deceased person’s estate is a cash basis person under section EW 60(1) (Trustee of deceased’s estate), the property must be valued at cost.
 
-*Defined in this Act: cash basis person, financial arrangement, trustee*
+*Defined in this Act: cash basis person, financial arrangement, property, trustee*
+
+## History
+
+- Section FC 8 list of defined terms *property*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

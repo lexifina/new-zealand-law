@@ -12,7 +12,7 @@
 
 - **(3)** A person is treated as having a conditional entitlement to an investor interest if—
 
-  - **(a)** the investor interest is bought by or for the person’s employer; and
+  - **(a)** the investor interest is acquired by or for the person’s employer; and
 
   - **(b)** the person and the employer have agreed that the person will have an unconditional entitlement to the interest at the end of a vesting period that—
 
@@ -39,5 +39,6 @@
 ## History
 
 - Section HM 38: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 38(3)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HM 38(3)﻿(b): replaced, on 1 April 2012 (applying for the 2012–13 and later income years), by section 71(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 38(3)﻿(bb): inserted, on 1 April 2012 (applying for the 2012–13 and later income years), by section 71(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

@@ -6,7 +6,7 @@
 
 ### Order in Council
 
-- **(2)** The Governor-General may make an Order in Council varying the threshold in section IC 3(1)﻿(a) and (b)applying to company A if satisfied that the company—
+- **(2)** The Governor-General may make an Order in Council varying the threshold in section IC 3(1)﻿(a) and (b) applying to company A if satisfied that the company—
 
   - **(a)** is carrying on a business or enterprise that—
 

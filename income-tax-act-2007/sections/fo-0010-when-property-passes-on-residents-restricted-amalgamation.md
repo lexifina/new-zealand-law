@@ -27,7 +27,7 @@
 
   - **(a)** the price paid for the property; and
 
-  - **(b)** any expenditure incurred in buying or improving the property; and
+  - **(b)** any expenditure incurred in acquiring or improving the property; and
 
   - **(c)** any expenditure incurred in securing or improving the amalgamating company’s legal rights to the property.
 
@@ -48,4 +48,5 @@
 
 ## History
 
+- Section FO 10(4)﻿(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section FO 10(6): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by section 16(1) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).

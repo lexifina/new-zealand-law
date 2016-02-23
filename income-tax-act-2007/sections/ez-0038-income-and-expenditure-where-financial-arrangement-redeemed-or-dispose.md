@@ -124,7 +124,7 @@
 
     - **(iii)** all of the remaining payments under the financial arrangement have become irrecoverable or unenforceable by action through the lapse of time; or
 
-    - **(iv)** the financial arrangement is a debt that is sold at a discount to a person associated with the debtor under the circumstances described in section EZ 41; and
+    - **(iv)** the financial arrangement is a debt that is disposed of at a discount to a person associated with the debtor under the circumstances described in section EZ 41; and
 
   - **(e)** where a person ceases to be a New Zealand resident any financial arrangement in relation to which that person is an issuer or a holder is deemed, in relation to the person, to have been transferred for its market value at that date.
 
@@ -132,3 +132,4 @@
 
 - Section EZ 38(6)﻿(a)﻿(iii): amended (with effect on 1 April 2008), on 6 October 2009, by section 197(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EZ 38(8)﻿(d)﻿(ii): amended, on 5 December 2013, by section 14 of the Companies Amendment Act 2013 (2013 No 111).
+- Section EZ 38(8)﻿(d)﻿(iv): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

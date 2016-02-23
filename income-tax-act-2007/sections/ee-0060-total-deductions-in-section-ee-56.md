@@ -30,6 +30,8 @@
 
     - **(i)** if the item is a patent, for the patent application in relation to which the item was granted:
 
+    - **(ib)** if the item is a design registration, for the design registration application in relation to which the item was granted:
+
     - **(ii)** if the item is a geothermal well that a person acquired under section EE 53(2), for the well before the person acquired it under that section; or
 
   - **(b)** the person would have been allowed if they had used the item wholly in deriving assessable income or carrying on a business for the purpose of deriving assessable income.
@@ -53,27 +55,38 @@
 
   - **(a)** for an item to which section EE 57 applies,—
 
-    - **(i)** unless subparagraph (ii) or (iii) applies, the date on which the person acquired the item; or
+    - **(i)** unless subparagraph (ii), (iii), or (iv) applies, the date on which the person acquired the item; or
 
     - **(ii)** if the item is a geothermal well that a person acquired under section EE 53(2), the earliest date on which the person acquired the well under section EE 6(4) or otherwise; or
 
     - **(iii)** if the item is a patent and the person acquired the patent application in relation to which the patent was granted, the date on which the person acquired the patent application; or
 
+    - **(iv)** if the item is a design registration and the person acquired the design registration application in relation to which the design registration was granted, the date on which the person acquired the design registration application; or
+
   - **(b)** for an item to which section EE 58 applies,—
 
-    - **(i)** unless subparagraph (ii) applies, the beginning of the month in which the person started to use the item, or to have it available for use for the purpose of deriving assessable income or carrying on a business for the purpose of deriving assessable income; or
+    - **(i)** unless subparagraph (ii) or (iii) applies, the beginning of the month in which the person started to use the item, or to have it available for use for the purpose of deriving assessable income or carrying on a business for the purpose of deriving assessable income; or
 
     - **(ii)** if the item is a patent and the person acquired the patent application in relation to which the patent was granted, the beginning of the month in which the person acquired the patent application; or
+
+    - **(iii)** if the item is a design registration and the person acquired the design registration application in relation to which the design registration was granted, the beginning of the month in which the person acquired the design registration application; or
 
   - **(c)** for an item to which section EE 59 applies, the date on which person A or the relevant associated person acquired the item; or
 
   - **(d)** for an item to which section EZ 22(1) applies, to the item, the end of the 1992–93 income year.
 
-*Defined in this Act: acquire, adjusted tax value, amount, assessable income, associated person, business, deduction, depreciation loss, depreciation method, diminishing value method, geothermal well, income year*
+*Defined in this Act: acquire, adjusted tax value, amount, assessable income, associated person, business, deduction, depreciation loss, depreciation method, design registration, design registration application, diminishing value method, geothermal well, income year*
 
 ## History
 
+- Section EE 60(3)﻿(a)﻿(ib): inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 126(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 60(3B) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 47(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EE 60(3B): inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 31(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EE 60(3B): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by section 47(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EE 60(5)﻿(a)﻿(i): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 126(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 60(5)﻿(a)﻿(ii): amended (with effect on 1 April 2008), on 2 November 2012, by section 37 of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EE 60(5)﻿(a)﻿(iv): inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 126(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 60(5)﻿(b)﻿(i): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 126(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 60(5)﻿(b)﻿(iii): inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 126(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 60 list of defined terms *design registration*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 126(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 60 list of defined terms *design registration application*: inserted (with effect on 1 April 2015), on 24 February 2016, by section 126(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

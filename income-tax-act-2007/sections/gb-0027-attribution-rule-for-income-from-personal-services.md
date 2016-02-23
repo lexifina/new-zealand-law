@@ -4,7 +4,7 @@
 
 - **(1)** An amount of income in an income year of a person (the **associated entity**) is attributed to another person (the **working person**) under section GB 29 for the working person’s corresponding tax year if,—
 
-  - **(a)** during the income year, a third person (the **buyer**) purchases services from the associated entity, and the services are personally performed by the working person; and
+  - **(a)** during the income year, a third person (the **buyer**) acquires services from the associated entity, and the services are personally performed by the working person; and
 
   - **(b)** the working person is associated with the associated entity; and
 
@@ -16,7 +16,7 @@
 
 - **(2)** The attribution occurs only if—
 
-  - **(a)** 80% or more of the associated entity’s total income from personal services during the income year is derived from the sale of services to the buyer, a person associated with the buyer, or a combination of them; and
+  - **(a)** 80% or more of the associated entity’s total income from personal services during the income year is derived from the supply of services to the buyer, a person associated with the buyer, or a combination of them; and
 
   - **(b)** 80% or more of the associated entity’s income from personal services during the income year is derived through services personally performed by the working person, a relative of the working person, or a combination of them; and
 
@@ -34,13 +34,17 @@
 
   - **(c)** to the extent to which the services personally performed by the working person are essential support for a product supplied by the associated entity:
 
-  - **(d)** if the total amount to be attributed to the working person, for the associated entity and the income year, is less than $5,000, unless this paragraph applies to prevent income being attributed to the working person for the income year in relation to another associated entity:
+  - **(d)** if the total amount to be attributed to the working person, for the associated entity and the income year, is less than $5,000, unless—
 
-  - **(e)** if the associated entity is a CFC and the amount—
+    - **(i)** the application of this paragraph would prevent income being attributed to the working person for the income year in relation to another associated entity:
 
-    - **(i)** is an attributable CFC amount for the CFC under section EX 20B(3)﻿(h) (Attributable CFC amount):
+    - **(ii)** the associated entity is a CFC and a person who holds an attributing interest in the CFC files, after the date (the *Royal assent date*) on which the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 receives the Royal assent, a return of income in which the amount of income attributed to the working person is determined under this section:
 
-    - **(ii)** gives rise to attributed CFC income under section CQ 2(2B) (When attributed CFC income arises) or attributed CFC loss under section DN 2(2) (When attributed CFC loss arises).
+  - **(e)** if the associated entity is a CFC and—
+
+    - **(i)** the amount gives rise to attributed CFC income under section CQ 2(2B) (When attributed CFC income arises) or attributed CFC loss under section DN 2(2) (When attributed CFC loss arises) for a person who holds an attributing interest in the CFC; and
+
+    - **(ii)** the person who holds the attributing interest in the CFC files, after the Royal assent date, a return of income in which the amount attributed to the working person is determined under section EX 20B (Attributable CFC amount).
 
 ### Treatment of certain dividends
 
@@ -60,9 +64,11 @@
 
 ## History
 
+- Section GB 27(1)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section GB 27(2)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section GB 27(2)﻿(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 238(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section GB 27(3)﻿(d): amended (with effect on 30 June 2009), on 6 October 2009, by section 238(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section GB 27(3)﻿(e): added (with effect on 30 June 2009), on 6 October 2009, by section 238(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GB 27(3)﻿(d): replaced, on 24 February 2016, by section 184 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section GB 27(3)﻿(e): replaced, on 24 February 2016, by section 184 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section GB 27(4) heading: added, on 1 April 2008, by section 407(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27(4): added, on 1 April 2008, by section 407(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 27(5) heading: added (with effect on 1 April 2008), on 7 December 2009, by section 41(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

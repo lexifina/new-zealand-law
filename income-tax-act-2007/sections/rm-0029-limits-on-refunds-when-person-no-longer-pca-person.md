@@ -8,4 +8,8 @@
 
 - **(2)** The amount refunded must be no more than the final balance of the policyholder credit account just before the person stopped being a PCA person.
 
-*Defined in this Act: amount, PCA person, PCA return, policyholder credit account, return, tax year*
+*Defined in this Act: amount, PCA person, policyholder credit account, return, tax year*
+
+## History
+
+- Section RM 29 list of defined terms *PCA return*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

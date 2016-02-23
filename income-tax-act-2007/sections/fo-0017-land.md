@@ -6,7 +6,7 @@
 
 ### Disposal at market value
 
-- **(2)** The amalgamating company is treated as having disposed of the land to the amalgamated company at the market value of the land at the date of the amalgamation if––
+- **(2)** The amalgamating company is treated as having disposed of the land to the amalgamated company at the market value of the land at the date of the amalgamation if—
 
   - **(a)** the land is not revenue account property of the amalgamating company, and the disposal of the land would give rise to income for the amalgamated company under any of sections CB 6A to CB 14 (which relate to the disposal of land):
 

@@ -6,9 +6,9 @@
 
 ### Definition
 
-- **(2)** In this section and section LD 3 (Meaning of charitable or other public benefit gift), **community housing entity** means a trust and its trustees, or a company (as applicable, the *entity*), whose activities are predominantly the provision of housing (the *activities*), and—
+- **(2)** In this section and section LD 3 (Meaning of charitable or other public benefit gift), **community housing entity** means a trustee or company (the *entity*) whose activities involve the provision of housing or housing assistance (the *activities*), and—
 
-  - **(aa)** the trust and its trustee or the company, as the case may be, are a registered community housing provider under the Housing Restructuring and Tenancy Matters Act 1992; and
+  - **(aa)** the entity is a registered community housing provider under the Housing Restructuring and Tenancy Matters Act 1992; and
 
   - **(a)** the activities are not carried on for the private pecuniary profit of any individual; and
 
@@ -22,19 +22,23 @@
 
     - **(iv)** persons to whom distributions would be in accordance with charitable purposes; and
 
-  - **(c)** no person with some control over the activities is able to direct or divert, to their own benefit or advantage, an amount derived from the activities.
+  - **(c)** no person with some control over the activities is able to direct or divert an amount derived from the activities to the benefit or advantage of,—
+
+    - **(i)** if subparagraph (ii) does not apply, a person other than the entity except for a purpose of the entity or a charitable purpose:
+
+    - **(ii)** if the entity (the *operating entity*) is carrying on the activities for or for the benefit of a community housing entity or charity (the *controlling entity*), a person other than the operating entity or the controlling entity except for a purpose of the operating entity or the controlling entity or for a charitable purpose.
 
 ### Definition: exception
 
-- **(3)** Despite subsection (2), **community housing entity** does not include a trust and its trustees, or a company (as applicable, the *entity*) if—
+- **(3)** Despite subsection (2), **community housing entity** does not include a trustee or company (the *entity*) if—
 
-  - **(a)** less than 85% of the beneficiaries or clients of the entity are, at the time of first becoming beneficiaries or clients, persons, or classes of persons, described in regulations made under section 225D of the Tax Administration Act 1994 (the *regulations*):
+  - **(a)** more than 15% of the people who become beneficiaries or clients of the entity on a date that is or is after 14 April 2014 have, on that date, income or assets exceeding a value (the *entry threshold*) set out in schedule 34 (Community housing trusts and companies: income and assets of beneficiaries and clients) that is relevant to the beneficiary or client:
 
-  - **(b)** the provision of housing to beneficiaries or clients who, at the time of first becoming beneficiaries or clients, are persons, or classes of persons, described in the regulations (the *regulated people*) is substantially different from the provision of housing to beneficiaries and clients who, at the time of first becoming beneficiaries or clients, are not regulated people.
+  - **(b)** the provision of housing or housing assistance to a beneficiary or client who has income and assets not exceeding the entry thresholds is substantially different from the provision of housing or housing assistance to a beneficiary or client who has income or assets exceeding an entry threshold.
 
 ### Control over activities
 
-- **(4)** For the purposes of subsection (2)﻿(c), for an income year, a person is treated as having some control over the activities, and as being able to direct or divert amounts from the activities to their own benefit or advantage if, in the tax year, they are described in section CW 42(5)﻿(a) and (b) and (6) (Charities: business income).
+- **(4)** For the purposes of subsection (2)﻿(c), for an income year, a person is treated as having some control over the activities, and as being able to direct or divert amounts from the activities if, in the tax year, they are described in section CW 42(5)﻿(a) and (b) and (6) (Charities: business income).
 
 ### No control
 
@@ -49,4 +53,10 @@
 ## History
 
 - Section CW 42B: inserted (with effect on 14 April 2014), on 30 June 2014, by section 32(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CW 42B(2)﻿(aa): inserted (with effect on 14 April 2014), on 30 June 2014, by section 32(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 42B(2): amended (with effect on 14 April 2014), on 24 February 2016, by section 85(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CW 42B(2)﻿(aa): inserted (with effect on 14 April 2014), on 30 June 2014, by section 32(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39) (as amended by the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016).
+- Section CW 42B(2)﻿(c): replaced (with effect on 14 April 2014), on 24 February 2016, by section 85(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CW 42B(3): amended (with effect on 14 April 2014), on 24 February 2016, by section 85(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CW 42B(3)﻿(a): replaced (with effect on 14 April 2014), on 24 February 2016, by section 85(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CW 42B(3)﻿(b): replaced (with effect on 14 April 2014), on 24 February 2016, by section 85(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CW 42B(4): amended (with effect on 14 April 2014), on 24 February 2016, by section 85(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -24,37 +24,37 @@
 
 - **(2)** A person is a **transitional resident** if—
 
-  - **(a)** they are resident in New Zealand through acquiring a permanent place of abode as described in section YD 1(2) or through the 183-day rule set out in section YD 1(3); and
+  - **(a)** they are a natural person; and
 
-  - **(b)** for a continuous period (the **non-residence period**) of at least 10 years immediately before they meet the requirements of section YD 1(2) or (3), ignoring the rule in section YD 1(4), (Residence of natural persons) for becoming resident in New Zealand, they—
+  - **(b)** they are resident in New Zealand through acquiring a permanent place of abode as described in section YD 1(2) or through the 183-day rule set out in section YD 1(3); and
+
+  - **(c)** for a continuous period (the *non-residence period*) of at least 10 years immediately before they meet the requirements of section YD 1(2) or (3) for becoming resident in New Zealand, ignoring the rule in section YD 1(4), they—
 
     - **(i)** did not meet the requirements of that section:
 
     - **(ii)** were not resident in New Zealand; and
 
-  - **(c)** they were not a transitional resident before the non-residence period; and
+  - **(d)** they were not a transitional resident before the non-residence period; and
 
-  - **(d)** they have not ceased to be a transitional resident after the end of the non-residence period.
+  - **(e)** the period described in subsection (3) has not ended.
 
-### Natural persons
+### Period of transitional residence
 
-- **(3)** A natural person who meets the requirements of subsection (2) and does not make an election under subsection (4) is a transitional resident for a period—
+- **(3)** The period for a person—
 
-  - **(a)** beginning from the first day of the residence required by subsection (2)﻿(a); and
+  - **(a)** begins on the first day of the residence required by subsection (2)﻿(b); and
 
-  - **(b)** ending on the day that is the earlier of—
+  - **(b)** ends on the earliest of—
 
-    - **(i)** the day before the person stops being a New Zealand resident:
+    - **(i)** the day they nominate under subsection (4):
 
-    - **(ii)** the last day of the 48th month after the month in which they meet the requirements of section YD 1(2) or (3), ignoring the rule in section YD 1(4).
+    - **(ii)** the day before the person stops being a New Zealand resident:
+
+    - **(iii)** the last day of the 48th month after the month in which the non-residence period ends.
 
 ### Choosing not to be transitional resident
 
-- **(4)** A person who would otherwise be a transitional resident in an income year may choose by notice to the Commissioner or by notice under subsection (5) not to be a transitional resident for a period—
-
-  - **(a)** beginning on or after the start of the income year; and
-
-  - **(b)** ending immediately before the person stops meeting the requirements of subsection (2).
+- **(4)** A person who would otherwise be a transitional resident in an income year may choose by notice to the Commissioner or by notice under subsection (5) not to be a transitional resident on and after a date nominated by the person, which may be on or after the start of the income year.
 
 ### Applying for tax credits
 
@@ -83,12 +83,11 @@
 - Section HR 8(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 293(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 293(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(1)﻿(a): amended, on 1 April 2014, by section 93 of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section HR 8(2)﻿(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 293(2)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HR 8(2)﻿(b): amended (with effect on 1 April 2008), on 7 September 2010, by section 75(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 8(2)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 293(2)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HR 8(3)﻿(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 293(3)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HR 8(3)﻿(b)﻿(ii): amended (with effect on 1 April 2008), on 7 September 2010, by section 75(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section HR 8(3)﻿(b)﻿(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 293(3)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HR 8(4): amended (with effect on 1 April 2008), on 6 October 2009, by section 293(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HR 8(2) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 194(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HR 8(2): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 194(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HR 8(3) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 194(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HR 8(3): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 194(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HR 8(4) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 194(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HR 8(4): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by section 194(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HR 8(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 293(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(7): added (with effect on 1 April 2008), on 6 October 2009, by section 293(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

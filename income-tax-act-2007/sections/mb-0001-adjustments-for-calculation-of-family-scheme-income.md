@@ -52,14 +52,18 @@
 
 - **(5B)** For the purposes of subsection (1), an amount of retirement scheme contribution that is not excluded income of the person and would be their excluded income in the absence of section CX 50B(2) (Contributions to retirement savings schemes) is not included in family scheme income.
 
-### Amounts of depreciation loss on sale of building
+### Amounts of depreciation loss on disposal of building
 
-- **(5C)** For the purposes of subsection (1), in relation to a building from the sale of which the person derives assessable income, an amount of depreciation loss allowed in the 2002–03 or earlier income year is not included in family scheme income.
+- **(5C)** For the purposes of subsection (1), in relation to a building from the disposal of which the person derives assessable income, an amount of depreciation loss allowed in the 2002–03 or earlier income year is not included in family scheme income.
   However, this subsection does not apply to an amount of depreciation loss of a business or investment activity that under section MB 3 is treated as having no net income for the purposes of calculating family scheme income.
+
+### Deposits in main income equalisation accounts
+
+- **(5D)** For the purposes of subsection (1), the person’s family scheme income is increased by the amount of a main income equalisation deposit the person makes for the income year.
 
 ### Refunds from main income equalisation accounts
 
-- **(5D)** For the purposes of subsection (1), a refund under sections EH 8 to EH 26 (which relate to refunds from main income equalisation accounts) of a deposit made on or after 1 April 2011 is not included in family scheme income of a person, except to the extent that the refund is interest payable to the person under section EH 6 (Interest on deposits in main income equalisation account).
+- **(5E)** For the purposes of subsection (1), the person’s family scheme income does not include the amount of a main income equalisation refund the person receives for the income year.
 
 ### All known income sources
 
@@ -69,7 +73,7 @@
 
 - **(7)** The amounts described in section MZ 2 (Calculation of child tax credit) are not included in the person’s family scheme income.
 
-*Defined in this Act: amount, assessable income, business, Commissioner, deduction, depreciation loss, excluded income, exempt income, family scheme, family scheme income, income, income from employment, income tax, income-tested benefit, income year, listed PIE, main income equalisation account, net income, pay, portfolio investment entity, qualifying company, relationship period, retirement savings scheme, retirement scheme contribution, salary or wages, shareholder, superannuation fund, tax credit, tax loss, tax year*
+*Defined in this Act: amount, assessable income, business, Commissioner, deduction, depreciation loss, excluded income, exempt income, family scheme, family scheme income, income, income from employment, income tax, income-tested benefit, income year, listed PIE, main income equalisation account, main income equalisation deposit, main income equalisation refund, net income, pay, portfolio investment entity, qualifying company, relationship period, retirement savings scheme, retirement scheme contribution, salary or wages, shareholder, superannuation fund, tax credit, tax loss, tax year*
 
 ## History
 
@@ -84,10 +88,14 @@
 - Section MB 1(5B) heading: inserted, on 1 April 2008, by section 456(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MB 1(5B): inserted, on 1 April 2008, by section 456(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MB 1(5C) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 84(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section MB 1(5C) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MB 1(5C): inserted (with effect on 1 April 2008), on 7 December 2009, by section 84(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section MB 1(5C): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MB 1(5C): amended (with effect on 1 April 2011), on 30 June 2014, by section 135 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section MB 1(5D) heading: inserted, on 1 April 2011, by section 111(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section MB 1(5D): inserted, on 1 April 2011, by section 111(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MB 1(5D) heading: replaced (with effect on 1 April 2011), on 24 February 2016, by section 206(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 1(5D): replaced (with effect on 1 April 2011), on 24 February 2016, by section 206(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 1(5E) heading: inserted (with effect on 1 April 2011), on 24 February 2016, by section 206(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 1(5E): inserted (with effect on 1 April 2011), on 24 February 2016, by section 206(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MB 1(6) heading: repealed, on 1 April 2011, pursuant to section 111(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1(6): repealed, on 1 April 2011, by section 111(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1 list of defined terms *business*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -97,6 +105,8 @@
 - Section MB 1 list of defined terms *LAQC*: repealed, on 17 July 2013, by section 172 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section MB 1 list of defined terms *listed PIE*: inserted, on 1 April 2011, by section 111(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MB 1 list of defined terms *main income equalisation account*: inserted, on 1 April 2011, by section 111(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MB 1 list of defined terms *main income equalisation deposit*: inserted (with effect on 1 April 2011), on 24 February 2016, by section 206(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 1 list of defined terms *main income equalisation refund*: inserted (with effect on 1 April 2011), on 24 February 2016, by section 206(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MB 1 list of defined terms *portfolio investment entity*: inserted, on 1 April 2010, by section 351(2)﻿(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MB 1 list of defined terms *portfolio investor allocated income*: repealed, on 1 April 2010, by section 351(2)﻿(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MB 1 list of defined terms *retirement savings scheme*: inserted, on 1 April 2011, by section 111(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

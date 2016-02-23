@@ -18,9 +18,13 @@
 
   - **(e)** the person and the members of the person's family are not permitted to benefit from the person's trust except under an order of a court.
 
+### Income amount
+
+- **(2B)** The amount included in the person’s family scheme income is the amount calculated using the formulas in subsections (3) and (5), adjusted, if applicable, by subsections (7) and (8) for main income equalisation account amounts.
+
 ### First formula: family scheme income
 
-- **(3)** The person's family scheme income for the income year includes the amount calculated using the formula—
+- **(3)** For the purposes of subsection (2B), the relevant amount is calculated using the formula—
 
 > (trustee income + companies income) ÷ settlor number.
 
@@ -50,19 +54,45 @@
 
   - **(c)** *dividends* is the total dividends paid by the relevant company for the company's income year.
 
-*Defined in this Act: amount, beneficiary income, company, dividend, exempt income, family scheme income, income, income year, interest, local authority, net income, settlor, superannuation fund, trustee, trustee income, voting interest*
+### Main income equalisation deposits
+
+- **(7)** For the purposes of subsection (2B), if the trustee or a company described in subsection (4)﻿(b) makes a main income equalisation deposit for an income year, the amount of the deposit is added to—
+
+  - **(a)** the item *trustee income* in the formula in subsection (3), if the trustee makes the deposit:
+
+  - **(b)** the item *income* in the formula in subsection (5), if the company makes the deposit.
+
+### Main income equalisation refunds
+
+- **(8)** For the purposes of subsection (2B), if the trustee or a company described in subsection (4)﻿(b) receives a main income equalisation refund for an income year, the amount of the refund is subtracted from—
+
+  - **(a)** the item *trustee income* in the formula in subsection (3), if the trustee receives the refund:
+
+  - **(b)** the item *income* in the formula in subsection (5), if the company receives the refund.
+
+*Defined in this Act: amount, beneficiary income, company, dividend, exempt income, family scheme income, income, income year, interest, local authority, main income equalisation account, main income equalisation deposit, main income equalisation refund, net income, settlor, superannuation fund, trustee, trustee income, voting interest*
 
 ## History
 
 - Section MB 7: added, on 1 April 2011, by section 112 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MB 7(2B) heading: inserted (with effect on 1 April 2011), on 24 February 2016, by section 208(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 7(2B): inserted (with effect on 1 April 2011), on 24 February 2016, by section 208(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MB 7(3) heading: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 110(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MB 7(3): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 110(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 7(3): amended (with effect on 1 April 2011), on 24 February 2016, by section 208(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MB 7(4) heading: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 110(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MB 7(4): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by section 110(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MB 7(5) heading: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 110(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MB 7(5): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 110(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MB 7(6) heading: inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 110(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MB 7(6): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by section 110(1) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section MB 7(7) heading: inserted (with effect on 1 April 2011), on 24 February 2016, by section 208(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 7(7): inserted (with effect on 1 April 2011), on 24 February 2016, by section 208(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 7(8) heading: inserted (with effect on 1 April 2011), on 24 February 2016, by section 208(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 7(8): inserted (with effect on 1 April 2011), on 24 February 2016, by section 208(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 7 list of defined terms *main income equalisation account*: inserted (with effect on 1 April 2011), on 24 February 2016, by section 208(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 7 list of defined terms *main income equalisation deposit*: inserted (with effect on 1 April 2011), on 24 February 2016, by section 208(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MB 7 list of defined terms *main income equalisation refund*: inserted (with effect on 1 April 2011), on 24 February 2016, by section 208(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MB 7 list of defined terms *market value*: repealed, on 1 April 2014, by section 110(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MB 7 list of defined terms *market value circumstance*: repealed, on 1 April 2014, by section 110(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MB 7 list of defined terms *market value interest*: repealed, on 1 April 2014, by section 110(2) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).

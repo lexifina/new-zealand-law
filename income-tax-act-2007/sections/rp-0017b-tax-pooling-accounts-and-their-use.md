@@ -6,7 +6,15 @@
 
 ### Use of funds in tax pooling accounts
 
-- **(2)** An amount held in a tax pooling account on behalf of a person may be refunded, transferred, sold, or used to satisfy a person's liability for terminal tax, provisional tax, or an increased amount of tax described in subsection (3).
+- **(2)** An amount held in a tax pooling account on behalf of a person may be refunded, transferred, sold, or used to satisfy a person’s liability for—
+
+  - **(a)** provisional tax:
+
+  - **(b)** terminal tax:
+
+  - **(c)** an increased amount of tax described in subsection (3):
+
+  - **(d)** interest under Part 7 of the Tax Administration Act 1994 on an increased amount of tax described in subsection (3).
 
 ### When original liability increased
 
@@ -36,6 +44,14 @@
 
   - **(b)** includes deferrable tax as defined in section 3(1) of the Tax Administration Act 1994 payable by the person:
 
+  - **(bb)** includes an amount of tax (the *agreed delay tax*) for which the person has initiated a dispute under Part 4A of the Tax Administration Act 1994, if—
+
+    - **(i)** the facts and questions of law in the dispute closely resemble the facts and questions of law for an assessment that is at the time the subject of proceedings in a court or Taxation Review Authority; and
+
+    - **(ii)** the Commissioner and the person have agreed that the dispute will be determined by the final outcome of the proceedings; and
+
+    - **(iii)** the Commissioner and the person enter the agreement on or after the date on which the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 receives the Royal assent:
+
   - **(c)** does not include the amount of the previous assessment or the amount that was previously payable under paragraph (ab) or (ac), as applicable.
 
 ### Transfers for provisional tax or terminal tax
@@ -56,13 +72,13 @@
 
 - **(4B)** For the purposes of subsection (4)﻿(c), if the person is part of a group of companies, the person includes the other companies in the group at the time at which a deposit to the tax pooling account is made, or funds purchased or used, as applicable.
 
-### Transfer within 60 days for increased amounts
+### Transfer within 60 days for increased amounts and use of money interest
 
-- **(5)** If a person chooses to use funds in a tax pooling account to satisfy an obligation for an increased amount of tax as described in subsection (3)﻿(a) to (ac), the tax pooling intermediary must ask the Commissioner within 60 days from the date on which the Commissioner issues the notice of assessment increasing the amount to transfer the amount to the person's tax account with the Commissioner.
+- **(5)** If a person chooses to use funds in a tax pooling account to satisfy an obligation for an increased amount of tax as described in subsection (3)﻿(a) to (ac), or for interest under Part 7 of the Tax Administration Act 1994 on the increased amount of tax, the tax pooling intermediary must ask the Commissioner within 60 days from the date on which the Commissioner issues the notice of assessment increasing the amount to transfer the amount to the person's tax account with the Commissioner.
 
-### Transfer within 60 days for deferrable tax
+### Transfer within 60 days for deferrable tax, agreed delay tax, and use of money interest
 
-- **(6)** If a person chooses to use funds in a tax pooling account to satisfy an obligation for deferrable tax under subsection (3)﻿(b), the tax pooling intermediary must ask the Commissioner within 60 days from the date on which the court proceedings are finally determined to transfer the amount to the person's tax account with the Commissioner.
+- **(6)** If a person chooses to use funds in a tax pooling account to satisfy an obligation for deferrable tax under subsection (3)﻿(b), for agreed delay tax referred to in subsection (3)﻿(bb), or for interest under Part 7 of the Tax Administration Act 1994 on deferrable tax or agreed delay tax, the tax pooling intermediary must ask the Commissioner within 60 days from the date on which the court proceedings are finally determined to transfer the amount to the person's tax account with the Commissioner.
   For the purposes of this subsection, court proceedings include proceedings before the Taxation Review Authority.
 
 ### Maximum amount of transfer
@@ -73,9 +89,17 @@
 
   - **(b)** for a transfer under subsection (4)﻿(c), the amount of the funds deposited by the person under section RP 18:
 
-  - **(c)** for a transfer under subsection (5), the increased amount of tax payable:
+  - **(c)** for a transfer under subsection (5), the total of—
 
-  - **(d)** for a transfer under subsection (6), the amount of deferrable tax payable.
+    - **(i)** the increased amount of tax payable:
+
+    - **(ii)** interest payable under Part 7 of the Tax Administration Act 1994 on the increased amount of tax:
+
+  - **(d)** for a transfer under subsection (6), the total of—
+
+    - **(i)** the amount of deferrable tax or agreed delay tax payable:
+
+    - **(ii)** interest payable under Part 7 of the Tax Administration Act 1994 on the amount of deferrable tax or agreed delay tax.
 
 ### Extended meaning for increased amount of tax and deferrable tax
 
@@ -97,9 +121,9 @@
 
 ### Commissioner's discretion to allow use of funds
 
-- **(10)** On application by the person, the Commissioner may agree in writing that they may use funds in a tax pooling account for the increased amount of tax if the Commissioner is satisfied that—
+- **(10)** On application by the person, the Commissioner may agree in writing that the person may use funds in a tax pooling account for the increased amount of tax, or for interest under Part 7 of the Tax Administration Act 1994 on that increased amount of tax, if the Commissioner is satisfied that—
 
-  - **(a)** the increased amount arises as a result of an event or circumstance beyond the person's control; and
+  - **(a)** the increased amount of tax arises as a result of an event or circumstance beyond the person’s control; and
 
   - **(b)** the person has a reasonable justification or excuse for not filing the return by the required date; and
 
@@ -122,22 +146,30 @@
 ## History
 
 - Section RP 17B: inserted, on 6 October 2009, by section 551 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 17B(2): replaced (with effect on 3 July 2014), on 24 February 2016, by section 230(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(3)﻿(ab): inserted, on 29 August 2011, by section 126(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(3)﻿(ac): inserted, on 29 August 2011, by section 126(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 17B(3)﻿(bb): inserted (with effect on 3 July 2014), on 24 February 2016, by section 230(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(3)﻿(c): amended, on 29 August 2011, by section 126(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4) heading: substituted, on 29 August 2011, pursuant to section 126(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4): substituted, on 29 August 2011, by section 126(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4B) heading: inserted, on 29 August 2011, by section 126(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4B): inserted, on 29 August 2011, by section 126(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 17B(5) heading: replaced (with effect on 3 July 2014), on 24 February 2016, by section 230(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RP 17B(5): amended (with effect on 3 July 2014), on 24 February 2016, by section 230(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(5): amended, on 29 August 2011, by section 126(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 17B(6) heading: replaced (with effect on 3 July 2014), on 24 February 2016, by section 230(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RP 17B(6): amended (with effect on 3 July 2014), on 24 February 2016, by section 230(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(7) heading: added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(7): added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 17B(7)﻿(c): replaced (with effect on 3 July 2014), on 24 February 2016, by section 230(7) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RP 17B(7)﻿(d): replaced (with effect on 3 July 2014), on 24 February 2016, by section 230(8) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(8) heading: added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(8): added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(9) heading: added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(9): added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(10) heading: added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section RP 17B(10): added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 17B(10): replaced (with effect on 3 July 2014), on 24 February 2016, by section 230(9) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(11) heading: added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(11): added, on 29 August 2011, by section 126(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B list of defined terms *balance date*: inserted, on 29 August 2011, by section 126(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

@@ -10,7 +10,7 @@
 
     - **(ii)** is controlled by a non-resident owning body:
 
-    - **(iii)** is controlled by a group of entities, including non-residents and entities controlled by non-residents, that act together:
+    - **(iii)** is controlled by a trustee of a trust, if 50% or more by value of settlements on the trust are from persons who are, or are controlled by, non-residents or non-resident owning bodies and who act in concert:
 
     - **(iv)** is a person (an *outbound entity*) with an income interest in a CFC or with an interest in a FIF that satisfies the requirements of section EX 35 (Exemption for FIF resident in Australia) or for which the person uses the attributable FIF income method:
 
@@ -42,6 +42,7 @@
 
 - Section FE 1(1) heading: replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 105(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 1(1): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by section 105(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 1(1)﻿(a)﻿(iii): replaced (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 170(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section FE 1 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 50(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 1 list of defined terms *CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 206(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 1 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

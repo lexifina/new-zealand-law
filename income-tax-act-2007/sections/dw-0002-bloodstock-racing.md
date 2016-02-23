@@ -14,7 +14,7 @@
 
   - **(a)** the person is in the business of breeding bloodstock; and
 
-  - **(b)** they incur the expenditure or loss in preparing for sale bloodstock that they are preparing for racing; and
+  - **(b)** they incur the expenditure or loss in preparing for disposal of bloodstock that they are preparing for racing; and
 
   - **(c)** they do not race the bloodstock on which they incur the expenditure or loss.
 
@@ -33,3 +33,7 @@
 - **(4)** This section overrides the general permission.
 
 *Defined in this Act: bloodstock, business, deduction, general permission, income, loss*
+
+## History
+
+- Section DW 2(2)﻿(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

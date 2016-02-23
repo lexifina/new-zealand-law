@@ -25,8 +25,10 @@
 
 - **(4)** If the application of sections HG 11 and HG 12, as modified by this section, calculates a partner’s basis as less than zero, then the partner’s basis is treated as being zero.
 
-*Defined in this Act: disposal, limited partnership, partner, partner’s interests, partnership*
+*Defined in this Act: dispose, limited partnership, partner, partner’s interests, partnership*
 
 ## History
 
 - Section HZ 3: added, on 1 April 2008, by section 21(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section HZ 3 list of defined terms *disposal*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HZ 3 list of defined terms *dispose*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

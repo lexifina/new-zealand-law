@@ -24,7 +24,7 @@
 
 - **(3)** The owner is denied a deduction—
 
-  - **(a)** if the owner is not a beneficiary but a person who has bought the property subject to the condition that they assume the liability for the annuity, or a part of it:
+  - **(a)** if the owner is not a beneficiary but a person who has acquired the property subject to the condition that they assume the liability for the annuity, or a part of it:
 
   - **(b)** to the extent to which the annuity is payable under a court order or under a deed of family arrangement and represents consideration for the purchase of the property, or the substituted property, by the owner.
 
@@ -40,7 +40,7 @@
 
     - **(i)** a person to whom a testator has left the property in their will; or
 
-    - **(ii)** a person to whom the testator has given a right to buy the property in their will; and
+    - **(ii)** a person to whom the testator has given a right to acquire the property in their will; and
 
   - **(b)** includes a person who is entitled to the property under—
 
@@ -54,3 +54,8 @@
   The other general limitations still apply.
 
 *Defined in this Act: amount, arrangement, beneficiary, deduction, general limitation, general permission, income, income year, net income, pay, private limitation, supplement, tax year*
+
+## History
+
+- Section DX 1(3)﻿(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DX 1(5)﻿(a)﻿(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

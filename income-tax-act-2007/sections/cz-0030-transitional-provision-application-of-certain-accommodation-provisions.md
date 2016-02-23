@@ -28,8 +28,9 @@
 
   - **(b)** applying for the person's income year that includes 1 January 2011 or 1 April 2011, as applicable, and for all later income years.
 
-*Defined in this Act: accommodation, distant workplace, employee, employer, out-of-town secondment, period of continuous work, project of limited duration, tax*
+*Defined in this Act: accommodation, distant workplace, employee, employer, out-of-town secondment, period of continuous work, project of limited duration, tax, tax position*
 
 ## History
 
 - Section CZ 30: inserted (with effect on 1 January 2011 and applying for a person's income year that includes that date and for later income years), on 30 June 2014, by section 38(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CZ 30 list of defined terms *tax position*: inserted, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

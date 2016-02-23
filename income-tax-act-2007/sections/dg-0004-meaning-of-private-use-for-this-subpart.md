@@ -16,11 +16,11 @@
 
 ### Use by natural persons
 
-- **(2)** The person referred to in subsection (1)﻿(a) is a natural person who is—
+- **(2)** The person referred to in subsection (1)﻿(a) is a natural person who—
 
-  - **(a)** the person who owns, leases, licenses, or otherwise has the asset; or
+  - **(a)** owns, leases, licenses, or otherwise has the asset:
 
-  - **(b)** a person associated with them.
+  - **(b)** is associated with a person who owns, leases, licenses, or otherwise has the asset.
 
 ### Ordinary business use
 
@@ -28,7 +28,11 @@
 
   - **(a)** the asset is used to derive income for a particular period; and
 
-  - **(b)** the person uses the asset during the period solely in the ordinary course of their business.
+  - **(b)** during the period, use of the asset by the person is limited to:
+
+    - **(i)** use in the ordinary course of business:
+
+    - **(ii)** deriving the person’s employment income.
 
 ### Repairs
 
@@ -73,3 +77,5 @@
 ## History
 
 - Section DG 4: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 4(2): replaced (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 101(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DG 4(3): replaced (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 101(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

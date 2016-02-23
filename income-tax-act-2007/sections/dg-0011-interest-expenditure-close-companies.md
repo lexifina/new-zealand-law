@@ -14,11 +14,31 @@
 
 ### Debt value less than asset value
 
-- **(3)** If the debt value for the income year is equal to or less than the asset value for the income year, the company is allowed a deduction of a portion of interest expenditure incurred for the income year—
+- **(3)** If the debt value for the income year is equal to or less than the asset value for the income year, the company is allowed a deduction for interest expenditure incurred for the income year of an amount calculated using the formula in subsection (3B).
 
-  - **(a)** of an amount calculated using the formula in section DG 9(2); and
+### Formula
 
-  - **(b)** treating the company's total interest expenditure for the income year as if it were the item **expenditure** in the formula.
+- **(3B)** The formula is—
+
+> interest expenditure × (income-earning days + capital-use days) ÷ (income-earning days + counted days).
+
+### Definition of items in formula
+
+- **(3C)** In the formula in subsection (3B),—
+
+  - **(a)** *interest expenditure* is the amount of interest expenditure incurred by the company for the income year:
+
+  - **(b)** *income-earning days* is the number of days in the income year for which the company derives income from the use of the asset, other than exempt income, including days on which—
+
+    - **(i)** the use of the asset is described in section DG 4(3) to (5):
+
+    - **(ii)** the asset has become unavailable for use because another person who had earlier reserved the asset for their own use, subsequently did not take advantage of that reservation:
+
+    - **(iii)** a fringe benefit tax liability arises:
+
+  - **(c)** *capital-use days* is the number of days in the income year on which the asset is used in such a way that the expenditure relating to the use is of a capital nature:
+
+  - **(d)** *counted days* is the number of days in the income year on which the asset is in use, each of which is not an income-earning day as described in paragraph (b).
 
 ### Debt value more than asset value
 
@@ -28,7 +48,7 @@
 
 ### Definition of items in formula
 
-- **(5)** In the formula,—
+- **(5)** In the formula in subsection (4),—
 
   - **(a)** **interest expenditure** is the total amount of interest expenditure incurred by the company for the income year:
 
@@ -40,9 +60,27 @@
 
 - **(6)** The company is allowed a deduction for the income year of a portion of the reduced amount described in subsection (4),—
 
-  - **(a)** of an amount calculated using the formula in section DG 9(2); and
+  - **(a)** of an amount calculated using the formula in subsection (3B); and
 
-  - **(b)** treating the reduced amount as if it were the item *expenditure* in the formula.
+  - **(b)** treating the reduced amount as if it were the item *interest expenditure* in the formula.
+
+### Deductions for interest expenditure in excess of reduced amounts
+
+- **(6B)** The company is allowed a deduction for the amount of interest expenditure calculated under subsection (6C) to the extent to which the amount would be a deduction under Part D (Deductions) in the absence of this subpart.
+
+### Formula
+
+- **(6C)** The formula is—
+
+> interest expenditure − reduced amount.
+
+### Definition of items in formula
+
+- **(6D)** In the formula in subsection (6C),—
+
+  - **(a)** *interest expenditure* is the amount of interest expenditure incurred by the company for the income year:
+
+  - **(b)** *reduced amount* is the reduced amount of interest expenditure calculated using the formula in subsection (4).
 
 ### Net asset balance
 
@@ -86,19 +124,36 @@
 >
 > Holiday Home Ltd holds a holiday home with a rateable value of $200,000.
 > The company has debt of $40,000, with associated interest expenditure of $4,000.
-> Since the debt value is less than the asset value, all the interest expenditure must be apportioned (section DG 11(3)).
+> Since the debt value is less than the asset value, all the interest expenditure must be apportioned (section DG 11(3)–(3C)).
 >
 > Boat Ltd has a charter boat whose adjusted tax value is $60,000.
 > The company has debt of $100,000, with associated interest expenditure of $10,000.
-> Since the debt value is more than the asset value, the company must apportion interest expenditure of $6,000 (section DG 11(4)–(6)).
+> Since the debt value is more than the asset value, the company must apportion the interest expenditure of $6,000 (section DG 11(4)–(6)).
 > The formula is $10,000 × ($60,000/$100,000) = $6,000.
+>
+> The remaining interest expenditure of $4,000 is not subject to apportionment under subpart DG and is allowed as a deduction under section DB 7 (section DG 11(6B)–(6D)).
+> The formula is $10,000−$6,000 = $4,000.
 
 *Defined in this Act: adjusted tax value, amount, asset, asset value, associated person, close company, cost, debt value, deduction, income, income year, interest, interest expenditure, land, market value, net asset balance, pay*
 
 ## History
 
 - Section DG 11: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 17 July 2013, by section 30(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section DG 11(3): replaced (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DG 11(3B) heading: inserted (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DG 11(3B): inserted (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DG 11(3C) heading: inserted (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DG 11(3C): inserted (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DG 11(5): amended (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DG 11(6)﻿(a): amended (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(4) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DG 11(6)﻿(b): amended (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(5) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DG 11(6B) heading: inserted (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DG 11(6B): inserted (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DG 11(6C) heading: inserted (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DG 11(6C): inserted (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DG 11(6D) heading: inserted (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DG 11(6D): inserted (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(6) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DG 11(8)﻿(a): replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 30 June 2014, by section 55(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DG 11(8B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 30 June 2014, by section 55(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section DG 11(8B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 30 June 2014, by section 55(2) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section DG 11 example: amended (with effect on 1 April 2013), on 30 June 2014, by section 59 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section DG 11 example: replaced (with effect on 1 April 2013 and applying, for the 2013–14 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(i); for the 2014–15 and later income years, for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii)), on 24 February 2016, by section 103(7) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

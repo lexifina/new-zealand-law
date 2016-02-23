@@ -18,6 +18,10 @@
 
 ### Apportionment of difference required
 
-- **(2)** If any difference arises between the estimated costs of production included in the financial statements of the business for the income year and the actual costs of production, the person must apportion the difference between the cost of trading stock sold during the income year and the closing stock.
+- **(2)** If any difference arises between the estimated costs of production included in the financial statements of the business for the income year and the actual costs of production, the person must apportion the difference between the cost of trading stock sold or exchanged during the income year and the closing stock.
 
 *Defined in this Act: business, closing stock, cost, financial statements, income year, low-turnover trader, trading stock*
+
+## History
+
+- Section EB 8(2): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

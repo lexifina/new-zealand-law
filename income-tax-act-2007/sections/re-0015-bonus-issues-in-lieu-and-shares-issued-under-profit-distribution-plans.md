@@ -24,7 +24,7 @@
 
     - **(i)** the net amount of money offered as an alternative to the bonus issue before the amount of tax is determined; or
 
-    - **(ii)** for a share issued under a profit distribution plan, the net amount offered by the company for the repurchase of the share before the amount of tax is determined:
+    - **(ii)** for a share issued under a profit distribution plan, the net amount offered by the company for the reacquisition of the share before the amount of tax is determined:
 
   - **(c)** **tax paid or credit attached** is the total of the following amounts:
 
@@ -42,6 +42,7 @@
 - Section RE 15(1): replaced (with effect on 1 October 2012), on 2 November 2012, by section 148(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 15(3)﻿(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 15(3)﻿(b) *alternative amount*: replaced (with effect on 1 October 2012), on 2 November 2012, by section 148(3) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RE 15(3)﻿(b)﻿(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by section 242(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RE 15 list of defined terms *Commissioner*: inserted (with effect on 1 October 2012), on 2 November 2012, by section 148(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 15 list of defined terms *profit distribution plan*: inserted (with effect on 1 October 2012), on 2 November 2012, by section 148(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 15 list of defined terms *RWT rules*: inserted (with effect on 1 October 2012), on 2 November 2012, by section 148(4) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).

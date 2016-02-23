@@ -62,15 +62,15 @@
 
   - **(a)** whose principal purpose is to create, build, develop, restore, replace, or demolish a capital asset; and
 
-  - **(b)** which is carried out under a contract between an employer and 1 or more persons who are not associated with the employer; and
+  - **(b)** which is carried out under a contract between an employer (the **contractor**) and 1 or more persons who are not associated with the contractor; and
 
-  - **(c)** in relation to which the engagement of an employee of the employer at the distant workplace—
+  - **(c)** in relation to which the engagement of an employee of the contractor at the distant workplace—
 
     - **(i)** has, at the outset, clear start and end dates; and
 
     - **(ii)** involves work that, apart from incidental activities, is undertaken solely for the purposes of the project; and
 
-    - **(iii)** in their employer's expectation at the start of the project, will last for a period of no more than 3 years
+    - **(iii)** in the contractor’s expectation at the start of the project, will last for a period of no more than 3 years
 
   **workplace** means a particular place or base—
 
@@ -83,3 +83,5 @@
 ## History
 
 - Section CW 16B: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by section 24(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 16B(5) *project of limited duration* paragraph (b): replaced (with effect on 1 April 2015), on 24 February 2016, by section 83 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CW 16B(5) *project of limited duration* paragraph (c): replaced (with effect on 1 April 2015), on 24 February 2016, by section 83 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

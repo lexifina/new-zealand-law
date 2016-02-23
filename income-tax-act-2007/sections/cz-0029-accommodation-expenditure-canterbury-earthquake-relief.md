@@ -12,6 +12,8 @@
 
 - **(2)** The value provided or expenditure incurred by the employer of the employee for or in relation to the accommodation is exempt income of the employee.
 
+### Modified definition of project of limited duration
+
 - **(3)** Despite paragraph (c)﻿(iii) of the definition of **project of limited duration** and section CW 16C(2)﻿(d) (Time periods for certain accommodation expenditure), for the purposes of this section, the 3-year limit is ignored and is replaced by the following:
 
   - **(a)** 5 years, if the employee starts work at the distant workplace in the period commencing on 4 September 2010 and ending on 31 March 2015:
@@ -53,3 +55,4 @@
 ## History
 
 - Section CZ 29: inserted (with effect on 4 September 2010 and applying for a person's income year that includes that date and for all later income years), on 30 June 2014, by section 37(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CZ 29(3) heading: inserted (with effect on 4 September 2010), on 24 February 2016, by section 91 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

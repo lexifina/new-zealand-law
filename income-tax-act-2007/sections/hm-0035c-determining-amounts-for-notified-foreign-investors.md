@@ -37,7 +37,7 @@
 
 - **(7)** For the purposes of section HM 35(3)﻿(a), the assessable income of the PIE is the total amount of the PIE's assessable income attributed to the class of qualifying investors for the attribution period, including any supplementary dividends to which the qualifying investors are entitled.
 
-*Defined in this Act: amount, assessable income, attributed PIE income, attribution period, foreign investment PIE, income tax liability, investor class, notified foreign investor, prescribed investor rate, taxable amount, transitional resident*
+*Defined in this Act: amount, assessable income, attributed PIE income, attribution period, foreign investment PIE, income tax liability, investor class, notified foreign investor, prescribed investor rate, transitional resident*
 
 ## History
 
@@ -49,4 +49,5 @@
 - Section HM 35C(7) heading: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 101(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 35C(7): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by section 101(1) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 35C list of defined terms *prescribed investor rate*: inserted, on 1 April 2013, by section 101(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 35C list of defined terms *taxable amount*: repealed, on 24 February 2016, by section 243 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HM 35C list of defined terms *transitional resident*: inserted, on 1 April 2013, by section 101(2) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
