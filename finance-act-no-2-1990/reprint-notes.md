@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): section 301
+
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
 Legislation Act 2012 (2012 No 119): section 77(3)
