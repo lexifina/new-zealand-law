@@ -4,11 +4,9 @@
 
   - **(a)** is under the age of 18, or is aged 18 and enrolled at and attending a school; and
 
-  .
-
 - **(2)** Section 5 is amended by adding the following subsections as subsections (2), (3), and (4):
 
-  - **(2)** In subsection (1)(a), **school** means—
+  - **(2)** In subsection (1)﻿(a), **school** means—
 
     - **(a)** a registered school (as defined in section 2(1) of the Education Act 1989); or
 

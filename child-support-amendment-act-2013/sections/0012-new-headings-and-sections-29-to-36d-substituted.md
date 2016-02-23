@@ -12,7 +12,7 @@ Sections 29 to 36 and the heading above section 32 are repealed and the followin
 
   - **(c)** where the application for a formula assessment was made in the previous child support year, make such assessments in relation to the previous child support year.
 
-- **(2)** Before, or as soon as practicable after, the start of each later child support year in which child support continues, or appears likely to continue, to be payable in respect of any qualifying child of the parent, the Commissioner must make the assessments referred to in subsection (1)(a) and (b) in relation to that later child support year.
+- **(2)** Before, or as soon as practicable after, the start of each later child support year in which child support continues, or appears likely to continue, to be payable in respect of any qualifying child of the parent, the Commissioner must make the assessments referred to in subsection (1)﻿(a) and (b) in relation to that later child support year.
 
 - **(3)** Every assessment must be done in accordance with this Part and Part 5.
 
@@ -91,9 +91,9 @@ Sections 29 to 36 and the heading above section 32 are repealed and the followin
 
 ## 32: Minimum annual rate of child support
 
-If, after assessing the annual amount of child support payable by a liable parent in respect of each of his or her qualifying children, the Commissioner determines that the total amount payable by the parent is less than the minimum annual rate referred to in section 72(1)(a), the Commissioner must, despite sections 30 and 31(2),—
+If, after assessing the annual amount of child support payable by a liable parent in respect of each of his or her qualifying children, the Commissioner determines that the total amount payable by the parent is less than the minimum annual rate referred to in section 72(1)﻿(a), the Commissioner must, despite sections 30 and 31(2),—
 
-- **(a)** assess the parent's annual rate of child support as the minimum annual rate referred to in section 72(1)(a); and
+- **(a)** assess the parent's annual rate of child support as the minimum annual rate referred to in section 72(1)﻿(a); and
 
 - **(b)** determine the proportion of that minimum annual rate of child support that is payable in respect of each receiving carer, on the basis of the number of qualifying children of the liable parent that each carer provides care for.
 
@@ -201,7 +201,7 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 
   - **(b)** is not a child in relation to whom any person is a liable parent or receiving carer, or for whom, under the law of another country, any person is required to make payments that are of the same nature as child support; and
 
-  - **(c)** meets the requirements of section 5(1)(a) to (c) (which describe which children qualify for child support).
+  - **(c)** meets the requirements of section 5(1)﻿(a) to (c) (which describe which children qualify for child support).
 
 ## 36: Multi-group allowance
 

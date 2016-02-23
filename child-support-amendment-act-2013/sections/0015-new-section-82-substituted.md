@@ -28,7 +28,7 @@ Section 82 is repealed and the following section substituted:
 
     - **(iii)** where notice of the change is received by the Commissioner within 28 days after the date on which the change occurred; or
 
-  - **(b)** on the date on which the Commissioner receives notice of the change, in either of the following cases (unless paragraph (a)(iii) applies):
+  - **(b)** on the date on which the Commissioner receives notice of the change, in either of the following cases (unless paragraph (a)﻿(iii) applies):
 
     - **(i)** in relation to a liable parent, where the change has the effect of decreasing the amount of the parent's child support liability:
 

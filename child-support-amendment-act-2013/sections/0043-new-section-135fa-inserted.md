@@ -20,7 +20,7 @@ The following section is inserted after section 135F:
 
   - **(b)** involve an inefficient use of the Commissioner's resources.
 
-- **(3)** Before making a decision under subsection (2)(b), the Commissioner must have regard to the matters referred to in sections 6 and 6A of the Tax Administration Act 1994.
+- **(3)** Before making a decision under subsection (2)﻿(b), the Commissioner must have regard to the matters referred to in sections 6 and 6A of the Tax Administration Act 1994.
 
 ## History
 

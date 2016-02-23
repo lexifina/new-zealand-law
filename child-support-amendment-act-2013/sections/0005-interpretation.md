@@ -60,8 +60,6 @@
 
   **taxable income** has the meaning in section YA 1 of the Income Tax Act 2007
 
-  .
-
 ## History
 
 - Section 5(1): amended, on 17 July 2013, by section 166(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).

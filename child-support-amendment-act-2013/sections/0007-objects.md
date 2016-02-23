@@ -8,8 +8,6 @@
 
   - **(fa)** to affirm the right of carers who provide significant care to children to receive financial support in respect of those children from a parent or parents of the children:
 
-  .
-
 - **(4)** Section 4(g) is amended by omitting caregivers and substituting carers.
 
 - **(5)** Section 4(h) is amended by omitting between custodial and non-custodial parents and substituting between parents and, where applicable, carers.

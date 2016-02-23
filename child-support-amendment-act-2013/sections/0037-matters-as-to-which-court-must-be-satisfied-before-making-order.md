@@ -6,7 +6,7 @@
 
 - **(2)** Section 105 is amended by adding the following subsections:
 
-  - **(7)** A re-establishment costs situation exists under this subsection for the purposes of subsection (2)(d) if, and only if,—
+  - **(7)** A re-establishment costs situation exists under this subsection for the purposes of subsection (2)﻿(d) if, and only if,—
 
     - **(a)** the adjusted taxable income of a parent of the child for the child support year concerned includes a proportion that is—
 
@@ -16,4 +16,4 @@
 
     - **(b)** some or all of that proportion of that income is used, or needs to be used, by a parent of the child in that child support year to meet, wholly or partly, actual and reasonable costs incurred to re-establish himself or herself, and any child or other person that he or she has a duty to maintain, after the child's parents ceased to live together in a marriage, civil union, or de facto relationship.
 
-  - **(8)** In computing, for the purposes of subsection (2)(d), the 3-year period after the child's parents ceased to live together in a marriage, civil union, or de facto relationship, the court may exclude a period or periods of resumed cohabitation with, or each with, the sole or main motive of reconciliation if that period does not exceed, or those periods in aggregate do not exceed, 3 months.
+  - **(8)** In computing, for the purposes of subsection (2)﻿(d), the 3-year period after the child's parents ceased to live together in a marriage, civil union, or de facto relationship, the court may exclude a period or periods of resumed cohabitation with, or each with, the sole or main motive of reconciliation if that period does not exceed, or those periods in aggregate do not exceed, 3 months.

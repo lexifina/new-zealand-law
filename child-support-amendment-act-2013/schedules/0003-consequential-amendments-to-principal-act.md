@@ -18,8 +18,6 @@ Definition of **inflation percentage**: omit and substitute:
 
 **inflation percentage** means, in relation to a child support year, the movement in the all groups index number of the New Zealand Consumers Price Index during the 12-month period that ends with 31 December before the start of the child-support year
 
-.
-
 Definition of **living allowance**: omit section 30 and substitute section 35A.
 
 Definition of **payee**: omit the person who is the qualifying custodian and substitute a person who is a receiving carer.
@@ -28,17 +26,15 @@ Definition of **properly made**: omit and substitute:
 
 **properly made**, in relation to an application for acceptance of a voluntary agreement, means made in accordance with section 55
 
-.
-
 ### Section 26
 
 Heading: omit *custodian* and substitute *carer*.
 
 Omit eligible custodian in each place where it appears and substitute in each case receiving carer.
 
-Subsection (1): omit 25(1)(c)(i) and substitute 25(3)(a)(i).
+Subsection (1): omit 25(1)﻿(c)﻿(i) and substitute 25(3)﻿(a)﻿(i).
 
-Subsection (2): omit 25(1)(c)(ii) and substitute 25(3)(a)(ii).
+Subsection (2): omit 25(1)﻿(c)﻿(ii) and substitute 25(3)﻿(a)﻿(ii).
 
 ### Section 27
 
@@ -52,9 +48,9 @@ Omit custodian and substitute carer.
 
 ### Section 38
 
-Subsection (5)(a): omit the annual rate of child support payable by a liable parent and substitute the annual amount of child support payable by a person.
+Subsection (5)﻿(a): omit the annual rate of child support payable by a liable parent and substitute the annual amount of child support payable by a person.
 
-Subsection (5)(b): omit the liable parent and substitute any parent.
+Subsection (5)﻿(b): omit the liable parent and substitute any parent.
 
 ### Section 38A
 
@@ -72,17 +68,17 @@ Omit liable in each place where it appears.
 
 Subsection (1): omit , being income that is taxable in that country,.
 
-Subsection (3)(a): repeal.
+Subsection (3)﻿(a): repeal.
 
-### Section 47(2)(b)
+### Section 47(2)﻿(b)
 
 Omit an eligible custodian and substitute a carer.
 
-### Section 48(1)(a)(i)
+### Section 48(1)﻿(a)﻿(i)
 
 Omit the eligible custodian and substitute a carer.
 
-### Section 62(1)(a)
+### Section 62(1)﻿(a)
 
 Omit qualifying custodian and substitute carer of the child.
 
@@ -108,11 +104,11 @@ Subsection (2): omit liable parent in each place where it appears and substitute
 
 Subsection (3): repeal.
 
-### Section 87(3)(d)
+### Section 87(3)﻿(d)
 
 Omit to the acceptance of an application for and substitute to a.
 
-### Section 89N(1)(b)
+### Section 89N(1)﻿(b)
 
 Omit qualifying custodian in each place where it appears and substitute in each case receiving carer.
 
@@ -124,11 +120,11 @@ Omit both and substitute all.
 
 Omit accepts an application for formula assessment of child support under section 17(1) and substitute receives a properly completed application for formula assessment under Part 1.
 
-### Section 95(2)(a)
+### Section 95(2)﻿(a)
 
 Omit section 100 and substitute section 102.
 
-### Section 96C(1)(b)(ii)(A)
+### Section 96C(1)﻿(b)﻿(ii)﻿(A)
 
 Omit , the qualifying custodian, and the liable parent and substitute and all parties to the application.
 
@@ -142,7 +138,7 @@ Heading: omit *party* and substitute *parties*.
 
 Subsection (1): omit the other and substitute each other.
 
-Subsection (2)(b)(i): omit the other party and substitute the party.
+Subsection (2)﻿(b)﻿(i): omit the other party and substitute the party.
 
 Subsection (3): replace with:
 
@@ -150,11 +146,11 @@ Subsection (3): replace with:
 
 ### Section 96I
 
-Subsection (1)(a): omit the reply (if any) and substitute any reply received.
+Subsection (1)﻿(a): omit the reply (if any) and substitute any reply received.
 
 Subsection (2): omit the other party and substitute each other party.
 
-Subsection (3)(a): omit the other party and substitute any other party.
+Subsection (3)﻿(a): omit the other party and substitute any other party.
 
 Subsection (4): omit the other party and substitute any other party.
 
@@ -162,7 +158,7 @@ Subsection (4): omit the other party and substitute any other party.
 
 Omit *qualifying custodian* and substitute *receiving carer*.
 
-### Section 96R(1)(b)(i)
+### Section 96R(1)﻿(b)﻿(i)
 
 Omit the qualifying custodian and substitute the receiving carer.
 
@@ -188,11 +184,11 @@ Heading: omit *liable* and substitute *subject*.
 
 Subsection (1): omit liable and substitute subject.
 
-Subsection (2)(a): omit liable parent of the rights of the liable and substitute subject parent with the rights of the subject.
+Subsection (2)﻿(a): omit liable parent of the rights of the liable and substitute subject parent with the rights of the subject.
 
-Subsection (2)(a): omit the qualifying custodian (if the qualifying custodian elects to become a party under section 96Y) and substitute any receiving carer or liable parent who elects to become a party under section 96Y.
+Subsection (2)﻿(a): omit the qualifying custodian (if the qualifying custodian elects to become a party under section 96Y) and substitute any receiving carer or liable parent who elects to become a party under section 96Y.
 
-Subsection (2)(b): omit liable and substitute subject.
+Subsection (2)﻿(b): omit liable and substitute subject.
 
 ### Section 96X
 
@@ -232,9 +228,9 @@ Subsection (1): omit A liable parent, and a qualifying custodian who elects to b
 
 Subsection (2): omit a liable parent or qualifying custodian and substitute a party.
 
-Subsection (2)(b)(i): omit liable in each place where it appears and substitute in each case subject.
+Subsection (2)﻿(b)﻿(i): omit liable in each place where it appears and substitute in each case subject.
 
-Subsection (2)(b)(ii): omit qualifying custodian in each place where it appears and substitute in each case receiving carer or a liable parent who is not the subject parent.
+Subsection (2)﻿(b)﻿(ii): omit qualifying custodian in each place where it appears and substitute in each case receiving carer or a liable parent who is not the subject parent.
 
 Subsections (3), (4), and (5): omit liable in each place where it appears and substitute in each case subject.
 
@@ -262,9 +258,9 @@ Subsection (3): omit the qualifying custodian and substitute the receiving carer
 
 Omit eligible custodian in each place where it appears and substitute in each case receiving carer.
 
-Subsection (2)(b): omit each custodian and substitute each receiving carer.
+Subsection (2)﻿(b): omit each custodian and substitute each receiving carer.
 
-Subsection (2)(b): omit eligible custodians and substitute receiving carers.
+Subsection (2)﻿(b): omit eligible custodians and substitute receiving carers.
 
 ### Section 99
 
@@ -290,13 +286,13 @@ Subsection (6): omit liable person and substitute persons.
 
 Subsection (1): omit qualifying custodian in each place where it appears and substitute in each case receiving carer.
 
-Subsection (4)(b): omit the other party and substitute any other party.
+Subsection (4)﻿(b): omit the other party and substitute any other party.
 
 ### Section 103C
 
 Subsection (1): omit A qualifying custodian or a liable parent and substitute Any party referred to in section 96Q(2).
 
-Subsection (3)(b): omit the other party (if any) and substitute any other party.
+Subsection (3)﻿(b): omit the other party (if any) and substitute any other party.
 
 ### Section 103E
 
@@ -308,17 +304,17 @@ Omit qualifying custodian in each place where it appears and substitute in each 
 
 ### Section 105
 
-Subsection (1)(b)(i): omit qualifying custodian and substitute receiving carer.
+Subsection (1)﻿(b)﻿(i): omit qualifying custodian and substitute receiving carer.
 
-Subsection (2)(c)(ii): omit to the child, to the qualifying custodian and substitute or a receiving carer to the child, to a liable parent or a receiving carer.
+Subsection (2)﻿(c)﻿(ii): omit to the child, to the qualifying custodian and substitute or a receiving carer to the child, to a liable parent or a receiving carer.
 
-Subsection (2)(c)(iii): omit custodian and substitute liable parent or receiving carer.
+Subsection (2)﻿(c)﻿(iii): omit custodian and substitute liable parent or receiving carer.
 
-Subsection (2)(c)(iii): omit liable parent and substitute liable parent or receiving carer.
+Subsection (2)﻿(c)﻿(iii): omit liable parent and substitute liable parent or receiving carer.
 
 Subsection (4): omit the qualifying custodian in the first place where it appears and substitute a receiving carer.
 
-Subsection (4)(f) and (g): omit qualifying custodian in each place where it appears and substitute in each case receiving carer.
+Subsection (4)﻿(f) and (g): omit qualifying custodian in each place where it appears and substitute in each case receiving carer.
 
 ### Section 107
 
@@ -338,7 +334,7 @@ Paragraph (a): omit qualifying custodian and substitute receiving carer.
 
 Paragraphs (b) and (c): omit custodian and substitute in each case receiving carer.
 
-### Section 111(2)(a)
+### Section 111(2)﻿(a)
 
 Omit custodian and substitute receiving carer.
 
@@ -358,13 +354,13 @@ Subsection (2): omit section 100 and substitute section 102.
 
 ### Section 116
 
-Subsection (2)(b): omit eligible custodian and substitute carer.
+Subsection (2)﻿(b): omit eligible custodian and substitute carer.
 
 Subsection (3): omit an eligible custodian in each place where it appears and substitute in each case a carer.
 
 ### Section 119
 
-Subsection (1)(c)(i)(B): omit qualifying custodian and substitute receiving carer.
+Subsection (1)﻿(c)﻿(i)﻿(B): omit qualifying custodian and substitute receiving carer.
 
 Subsection (2): omit spousal and substitute domestic.
 
@@ -372,13 +368,11 @@ Subsection (2): omit spousal and substitute domestic.
 
 Omit sections 100 to 103 and substitute section 102 or 103.
 
-### Section 122(1)(a)
+### Section 122(1)﻿(a)
 
 Repeal and substitute:
 
 - **(a)** who is a parent or carer of a qualifying child; and
-
-.
 
 ### Section 125(2)
 
@@ -420,9 +414,9 @@ Subsection (2): omit a liable person and substitute a carer of a qualifying chil
 
 ### Section 240
 
-Subsection (2)(a)(i): omit the custodian and substitute any carer.
+Subsection (2)﻿(a)﻿(i): omit the custodian and substitute any carer.
 
-Subsection (2)(a)(ii): omit spouse or partner in each place where it appears and substitute in each case parent.
+Subsection (2)﻿(a)﻿(ii): omit spouse or partner in each place where it appears and substitute in each case parent.
 
 Subsection (9): omit returns of income supplied by and substitute income of.
 

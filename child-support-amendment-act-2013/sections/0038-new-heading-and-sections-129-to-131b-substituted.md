@@ -16,7 +16,7 @@ Sections 129 to 131 and the heading above section 129 are repealed and the follo
 
   - **(c)** the automatic deduction person is, in the Commissioner's discretion, permitted for cultural reasons, privacy reasons, or other exceptional reasons to pay that financial support (or that part of it) by a payment method or methods (other than automatic deduction under Part 10) acceptable to the Commissioner.
 
-- **(3)** The Commissioner's discretion under subsection (2)(c) is exercisable on an application for the purpose or on the Commissioner's own motion.
+- **(3)** The Commissioner's discretion under subsection (2)﻿(c) is exercisable on an application for the purpose or on the Commissioner's own motion.
 
 - **(4)** **Automatic deduction person**, in this section and section 130, means (subject to subsections (5) to (7)) a person who is 1 or more of the following:
 
@@ -28,17 +28,17 @@ Sections 129 to 131 and the heading above section 129 are repealed and the follo
 
   - **(d)** a person who is in receipt of a basic grant or an independent circumstances grant under the Student Allowances Regulations 1998.
 
-- **(5)** **PAYE or ACC income recipient**, in subsection (4)(a), means a person whose income is or includes either or both of the following:
+- **(5)** **PAYE or ACC income recipient**, in subsection (4)﻿(a), means a person whose income is or includes either or both of the following:
 
   - **(a)** income specified in paragraph (a) of the definition of withholding income in section 2(1):
 
   - **(b)** earnings related compensation (as defined in section 82(9) of the Tax Administration Act 1994).
 
-- **(6)** A person mentioned in subsection (4)(a) to (d) is an automatic deduction person regardless of whether the person's liability to pay that financial support arises before, on, or after 1 April 2016.
+- **(6)** A person mentioned in subsection (4)﻿(a) to (d) is an automatic deduction person regardless of whether the person's liability to pay that financial support arises before, on, or after 1 April 2016.
 
-- **(7)** A person mentioned in subsection (4)(a), (c), and (d) is an automatic deduction person regardless of whether the person defaults or has defaulted in a payment or payments of that financial support.
+- **(7)** A person mentioned in subsection (4)﻿(a), (c), and (d) is an automatic deduction person regardless of whether the person defaults or has defaulted in a payment or payments of that financial support.
 
-- **(8)** Automatic deduction required by subsection (1) in respect of a person specified in subsection (4)(c) must be from an instalment of a benefit to which the person is or may become entitled under the Act or Part specified in subsection (4)(c).
+- **(8)** Automatic deduction required by subsection (1) in respect of a person specified in subsection (4)﻿(c) must be from an instalment of a benefit to which the person is or may become entitled under the Act or Part specified in subsection (4)﻿(c).
 
 ## 130: Payments to be made by other methods if automatic deduction not required or inappropriate
 
@@ -64,7 +64,7 @@ All financial support that a person is required by this Act to pay on or after 1
 
   - **(b)** if, and only if, there is compliance with the conditions in section 131A.
 
-- **(4)** The Commissioner may, in the Commissioner's discretion (and despite section 131A(1)(e)(i)), recognise under subsection (3), for child support for a child in respect of a child support year, a payment made within the last 12 months.
+- **(4)** The Commissioner may, in the Commissioner's discretion (and despite section 131A(1)﻿(e)﻿(i)), recognise under subsection (3), for child support for a child in respect of a child support year, a payment made within the last 12 months.
 
 - **(5)** If asked to recognise a payment (or under section 131B to amend or revoke recognition of a payment) under subsection (3), the Commissioner may require a parent or carer of the child to produce any evidence that the Commissioner, in his or her discretion, considers appropriate to enable the Commissioner to decide whether to do so.
 
@@ -90,7 +90,7 @@ All financial support that a person is required by this Act to pay on or after 1
 
     - **(ii)** the amount of the payment or payments to be recognised is at least 10% of the child support liability for the child for the child support year at the time that the application for recognition is made.
 
-- **(2)** An agreement referred to in subsection (1)(b) complies with this subsection if it—
+- **(2)** An agreement referred to in subsection (1)﻿(b) complies with this subsection if it—
 
   - **(a)** is in a form acceptable to, and contains all the material information required by, the Commissioner; and
 

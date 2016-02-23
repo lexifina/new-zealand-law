@@ -9,5 +9,3 @@
     - **(i)** waived under section 179A the right to the payment to which the penalty relates; or
 
     - **(ii)** uplifted under section 180 the debt to which the penalty relates; and
-
-  .

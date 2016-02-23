@@ -10,21 +10,21 @@ Section 135H is repealed and the following sections are inserted:
 
   - **(b)** a payment arrangement was entered into or made on or after 1 April 2016 and within the 3 months that began on the date of issue or making of the assessment, agreement, or order under which that first payment is payable, and has been fully or substantially complied with in accordance with subsection (5).
 
-- **(2)** The payment arrangement referred to in subsection (1)(b) must be a payment agreement specified in subsection (3) or a deduction notice specified in subsection (4).
+- **(2)** The payment arrangement referred to in subsection (1)﻿(b) must be a payment agreement specified in subsection (3) or a deduction notice specified in subsection (4).
 
 - **(3)** The payment agreement is one that the liable person entered into with the Commissioner to pay, in 1 sum or 2 or more instalments of specified amounts,—
 
-  - **(a)** the first payment mentioned in subsection (1)(a); and
+  - **(a)** the first payment mentioned in subsection (1)﻿(a); and
 
-  - **(b)** other payments of financial support that were or would become payable (under the assessment, agreement, or order mentioned in subsection (1)(a), or any other assessment, voluntary agreement, or order of the court) by the liable person.
+  - **(b)** other payments of financial support that were or would become payable (under the assessment, agreement, or order mentioned in subsection (1)﻿(a), or any other assessment, voluntary agreement, or order of the court) by the liable person.
 
 - **(4)** The deduction notice is one that the Commissioner gave a person under section 154 in relation to the liable person in order to collect, in 1 sum or 2 or more deductions and payments,—
 
-  - **(a)** the first payment mentioned in subsection (1)(a); and
+  - **(a)** the first payment mentioned in subsection (1)﻿(a); and
 
-  - **(b)** other payments of financial support that were or would become payable (under the assessment, agreement, or order mentioned in subsection (1)(a) or any other assessment, voluntary agreement, or order of the court) by the liable person.
+  - **(b)** other payments of financial support that were or would become payable (under the assessment, agreement, or order mentioned in subsection (1)﻿(a) or any other assessment, voluntary agreement, or order of the court) by the liable person.
 
-- **(5)** The payment arrangement referred to in subsection (1)(b) has been fully or substantially complied with in accordance with this subsection if the arrangement has operated for a period that the Commissioner considers reasonable and—
+- **(5)** The payment arrangement referred to in subsection (1)﻿(b) has been fully or substantially complied with in accordance with this subsection if the arrangement has operated for a period that the Commissioner considers reasonable and—
 
   - **(a)** it is a payment agreement, and to date there has been either no default in the payment in accordance with that agreement of the 1 sum, or every one of the 2 or more instalments, specified in subsection (3), or only default of that kind to an extent, or arising from a cause, that the Commissioner considers reasonable; or
 
@@ -40,21 +40,21 @@ Section 135H is repealed and the following sections are inserted:
 
   - **(b)** a payment arrangement was entered into or made on or after 26 September 2006 and before 1 April 2016 and within the 3 months that began on the date of issue or making of the assessment, agreement, or order under which that first payment is payable, and has been fully complied with in accordance with subsection (5).
 
-- **(2)** The payment arrangement referred to in subsection (1)(b) must be a payment agreement specified in subsection (3) or a deduction notice specified in subsection (4).
+- **(2)** The payment arrangement referred to in subsection (1)﻿(b) must be a payment agreement specified in subsection (3) or a deduction notice specified in subsection (4).
 
 - **(3)** The payment agreement is one that the liable person entered into with the Commissioner to pay, in 1 sum or 2 or more instalments of specified amounts,—
 
-  - **(a)** the first payment mentioned in subsection (1)(a); and
+  - **(a)** the first payment mentioned in subsection (1)﻿(a); and
 
-  - **(b)** other payments of financial support that were or would become payable (under the assessment, agreement, or order mentioned in subsection (1)(a), or any other assessment, voluntary agreement, or order of the court) by the liable person.
+  - **(b)** other payments of financial support that were or would become payable (under the assessment, agreement, or order mentioned in subsection (1)﻿(a), or any other assessment, voluntary agreement, or order of the court) by the liable person.
 
 - **(4)** The deduction notice is one that the Commissioner gave a person under section 154 in relation to the liable person in order to collect, in 1 sum or 2 or more deductions and payments,—
 
-  - **(a)** the first payment mentioned in subsection (1)(a); and
+  - **(a)** the first payment mentioned in subsection (1)﻿(a); and
 
-  - **(b)** other payments of financial support that were or would become payable (under the assessment, agreement, or order mentioned in subsection (1)(a) or any other assessment, voluntary agreement, or order of the court) by the liable person.
+  - **(b)** other payments of financial support that were or would become payable (under the assessment, agreement, or order mentioned in subsection (1)﻿(a) or any other assessment, voluntary agreement, or order of the court) by the liable person.
 
-- **(5)** The payment arrangement referred to in subsection (1)(b) has been fully complied with in accordance with this subsection if—
+- **(5)** The payment arrangement referred to in subsection (1)﻿(b) has been fully complied with in accordance with this subsection if—
 
   - **(a)** it is a payment agreement, and the 1 sum, or every one of the 2 or more instalments, specified in subsection (3) is paid in full in accordance with that agreement; or
 

@@ -114,11 +114,11 @@ where—
 
 - **(2)** The income amount to be used for the assessment is the least of the following:
 
-  - **(a)** the person's actual taxable income earned in the election period (which is the actual taxable income earned in the full year less the year-to-date income specified in a notice of election), annualised in accordance with the formula in subsection (3) (which gives the **annualised actual taxable income in the election period**), and adjusted in accordance with section 41(1)(b):
+  - **(a)** the person's actual taxable income earned in the election period (which is the actual taxable income earned in the full year less the year-to-date income specified in a notice of election), annualised in accordance with the formula in subsection (3) (which gives the **annualised actual taxable income in the election period**), and adjusted in accordance with section 41(1)﻿(b):
 
   - **(b)** the person's original adjusted taxable income:
 
-  - **(c)** the value of any adjustments made under section 41(1)(b), but only in the case where the actual taxable income earned by the person during the year is equal to or less than the year-to-date income specified in the notice of election.
+  - **(c)** the value of any adjustments made under section 41(1)﻿(b), but only in the case where the actual taxable income earned by the person during the year is equal to or less than the year-to-date income specified in the notice of election.
 
 - **(3)** The formula for annualising a person's actual taxable income in an election period is—
 

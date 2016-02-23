@@ -4,9 +4,9 @@ Section 180 is amended by repealing subsection (2) and substituting the followin
 
 - **(2)** This section does not entitle an election to be made in relation to an amount of child support payable to a payee, other than pursuant to a lump sum order made under section 109,—
 
-  - **(a)** under subsection (1)(a), if the amount of child support was payable in respect of a period during which the payee was a social security beneficiary (as defined in section 2(1)); or
+  - **(a)** under subsection (1)﻿(a), if the amount of child support was payable in respect of a period during which the payee was a social security beneficiary (as defined in section 2(1)); or
 
-  - **(b)** under subsection (1)(b), if the payee—
+  - **(b)** under subsection (1)﻿(b), if the payee—
 
     - **(i)** is a social security beneficiary (as so defined) at the time of making the election; or
 

@@ -14,7 +14,7 @@ The following sections are inserted after section 180:
 
     - **(ii)** involve an inefficient use of the Commissioner's resources.
 
-- **(2)** The **benefit component** of an amount of child support, in subsection (1), means so much of that amount as is not payable to the receiving carer under section 142(1)(f).
+- **(2)** The **benefit component** of an amount of child support, in subsection (1), means so much of that amount as is not payable to the receiving carer under section 142(1)﻿(f).
 
 ## 180B: Commissioner may write off child support debt if liable person has died and his or her estate is insufficient
 

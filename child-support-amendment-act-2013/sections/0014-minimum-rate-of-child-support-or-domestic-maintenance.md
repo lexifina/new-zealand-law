@@ -8,6 +8,4 @@
 
     - **(ii)** for each later child support year, the minimum annual rate of child support under this paragraph for the immediately preceding child support year, adjusted by the applicable inflation percentage:
 
-  .
-
-- **(2)** Section 72(1)(b) is amended by omitting qualifying custodian and substituting receiving carer.
+- **(2)** Section 72(1)﻿(b) is amended by omitting qualifying custodian and substituting receiving carer.

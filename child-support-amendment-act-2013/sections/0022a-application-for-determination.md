@@ -2,7 +2,7 @@
 
 - **(1)** Section 96B(1) is amended by omitting A qualifying custodian or a liable parent and substituting Any liable parent or receiving carer of a qualifying child.
 
-- **(2)** Section 96B(2)(a) is amended by omitting , the qualifying custodian, and the liable parent concerned.
+- **(2)** Section 96B(2)﻿(a) is amended by omitting , the qualifying custodian, and the liable parent concerned.
 
 - **(3)** Section 96B is amended by repealing subsection (3) and substituting the following subsection:
 
