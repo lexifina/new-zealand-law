@@ -162,7 +162,7 @@
 - [Section 24L: Schedular notification](sections/0024l-schedular-notification.md)
 - [Section 24M: Exemption certificates for schedular payments](sections/0024m-exemption-certificates-for-schedular-payments.md)
 - [Section 24N: Special tax rate certificates for schedular payments](sections/0024n-special-tax-rate-certificates-for-schedular-payments.md)
-- [Section 24O: Certain information required from agricultural, horticultural, or viticultural employers](sections/0024o-certain-information-required-from-agricultural-horticultural-or-viticu.md)
+- [Section 24O: Certain information required from agricultural, horticultural, or viticultural employers](sections/0024o-certain-information-required-from-agricultural-horticultural-or-viticu.md) *(repealed)*
 - [Section 24P: Variation of requirements](sections/0024p-variation-of-requirements.md)
 
 *Payroll donations*
@@ -290,13 +290,14 @@
 - [Section 68A: Statement when CTR credit attached to dividend](sections/0068a-statement-when-ctr-credit-attached-to-dividend.md) *(repealed)*
 - [Section 68B: Distribution statement required when Maori authority makes distribution](sections/0068b-distribution-statement-required-when-maori-authority-makes-distributio.md)
 - [Section 68C: Tax credit relating to KiwiSaver and complying superannuation fund members: member credit form](sections/0068c-tax-credit-relating-to-kiwisaver-and-complying-superannuation-fund-mem.md)
-- [Section 68D: Statements in relation to research and development tax credits: single persons](sections/0068d-statements-in-relation-to-research-and-development-tax-credits-single.md)
-- [Section 68E: Statements in relation to research and development tax credits: internal software development groups](sections/0068e-statements-in-relation-to-research-and-development-tax-credits-interna.md)
-- [Section 68F: Requirements for statements in relation to research and development tax credits](sections/0068f-requirements-for-statements-in-relation-to-research-and-development-ta.md)
+- [Section 68D: Statements in relation to research and development tax credits: single persons](sections/0068d-statements-in-relation-to-research-and-development-tax-credits-single.md) *(repealed)*
+- [Section 68E: Statements in relation to research and development tax credits: internal software development groups](sections/0068e-statements-in-relation-to-research-and-development-tax-credits-interna.md) *(repealed)*
+- [Section 68F: Requirements for statements in relation to research and development tax credits](sections/0068f-requirements-for-statements-in-relation-to-research-and-development-ta.md) *(repealed)*
 - [Section 69: Annual ICA return](sections/0069-annual-ica-return.md)
 - [Section 69B: Annual Maori authority credit account return required by Maori authority](sections/0069b-annual-maori-authority-credit-account-return-required-by-maori-authori.md)
 - [Section 70: Annual ICA return to be furnished if: required by Commissioner; requirement for imputation credit account ceases; or balance retrospectively reduced to debit or to less than refund](sections/0070-annual-ica-return-to-be-furnished-if-required-by-commissioner-requirem.md)
 - [Section 70B: Annual Maori authority credit account return to be furnished in particular cases](sections/0070b-annual-maori-authority-credit-account-return-to-be-furnished-in-partic.md)
+- [Section 70C: Statements in relation to R&D loss tax credits and R&D repayment tax](sections/0070c-statements-in-relation-to-r-d-loss-tax-credits-and-r-d-repayment-tax.md)
 - [Section 71: Annual FDPA return](sections/0071-annual-fdpa-return.md)
 
 *Foreign dividends*
@@ -425,6 +426,7 @@
 
 - [Section 89A: Purpose of this Part](sections/0089a-purpose-of-this-part.md)
 - [Section 89AB: Response periods](sections/0089ab-response-periods.md)
+- [Section 89AC: Response period when initiating notice filed late](sections/0089ac-response-period-when-initiating-notice-filed-late.md)
 
 *Notices of proposed adjustment*
 
@@ -598,7 +600,7 @@
 ### Part 6: Assessments
 
 - [Section 92: Taxpayer assessment of income tax](sections/0092-taxpayer-assessment-of-income-tax.md)
-- [Section 92AAA: Determination on cost of timber](sections/0092aaa-determination-on-cost-of-timber.md)
+- [Section 92AAA: Determination on cost of timber](sections/0092aaa-determination-on-cost-of-timber.md) *(repealed)*
 - [Section 92AA: Assessment for tax credits under Part M of Income Tax Act 2007](sections/0092aa-assessment-for-tax-credits-under-part-m-of-income-tax-act-2007.md)
 - [Section 92AB: Assessments of liabilities of shareholders of qualifying companies](sections/0092ab-assessments-of-liabilities-of-shareholders-of-qualifying-companies.md)
 - [Section 92A: Basic rates of income tax](sections/0092a-basic-rates-of-income-tax.md)
@@ -613,6 +615,7 @@
 - [Section 96: Assessment of New Zealand superannuitant surcharge](sections/0096-assessment-of-new-zealand-superannuitant-surcharge.md) *(repealed)*
 - [Section 97: Assessment of imputation penalty tax](sections/0097-assessment-of-imputation-penalty-tax.md)
 - [Section 97B: Assessment of Maori authority distribution penalty tax](sections/0097b-assessment-of-maori-authority-distribution-penalty-tax.md)
+- [Section 97C: Assessment of R&D repayment tax](sections/0097c-assessment-of-r-d-repayment-tax.md)
 - [Section 98: Assessment of ESCT](sections/0098-assessment-of-esct.md)
 - [Section 98B: Assessment of retirement scheme contribution withholding tax](sections/0098b-assessment-of-retirement-scheme-contribution-withholding-tax.md)
 - [Section 99: Assessment of RWT](sections/0099-assessment-of-rwt.md)
@@ -639,7 +642,7 @@
 - [Section 113: Commissioner may at any time amend assessments](sections/0113-commissioner-may-at-any-time-amend-assessments.md)
 - [Section 113A: Correction of minor errors in subsequent returns](sections/0113a-correction-of-minor-errors-in-subsequent-returns.md)
 - [Section 113B: Amended assessments if dividend recovered or repaid](sections/0113b-amended-assessments-if-dividend-recovered-or-repaid.md)
-- [Section 113C: Amended assessments for attributed repatriation dividends](sections/0113c-amended-assessments-for-attributed-repatriation-dividends.md)
+- [Section 113C: Amended assessments for attributed repatriation dividends](sections/0113c-amended-assessments-for-attributed-repatriation-dividends.md) *(repealed)*
 - [Section 113D: Amended assessments for research and development tax credits](sections/0113d-amended-assessments-for-research-and-development-tax-credits.md)
 - [Section 114: Validity of assessments](sections/0114-validity-of-assessments.md)
 - [Section 115: Determination of claims for foreign tax credits](sections/0115-determination-of-claims-for-foreign-tax-credits.md) *(repealed)*
@@ -944,7 +947,7 @@
 - [Section 177B: Instalment arrangements](sections/0177b-instalment-arrangements.md)
 - [Section 177C: Write-off of tax by Commissioner](sections/0177c-write-off-of-tax-by-commissioner.md)
 - [Section 177CA: Proof of debt](sections/0177ca-proof-of-debt.md)
-- [Section 177D: Relief to taxpayers to whom new start grants payable](sections/0177d-relief-to-taxpayers-to-whom-new-start-grants-payable.md)
+- [Section 177D: Relief to taxpayers to whom new start grants payable](sections/0177d-relief-to-taxpayers-to-whom-new-start-grants-payable.md) *(repealed)*
 - [Section 178: Remission of underestimation penalty tax](sections/0178-remission-of-underestimation-penalty-tax.md) *(repealed)*
 - [Section 179: Relief from additional tax or incremental tax](sections/0179-relief-from-additional-tax-or-incremental-tax.md) *(repealed)*
 - [Section 180: Remissions and refunds of imputation penalty tax](sections/0180-remissions-and-refunds-of-imputation-penalty-tax.md)

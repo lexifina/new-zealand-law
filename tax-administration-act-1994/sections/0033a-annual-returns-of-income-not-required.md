@@ -12,7 +12,7 @@
 
     - **(iiib)** a taxable Maori authority distribution; or
 
-    - **(iiic)** a personal service rehabilitation payment for a claimant under the Accident Compensation Act 2001; or
+    - **(iiic)** a schedular payment; or
 
     - **(iv)** a source or sources other than those listed in subparagraphs (i) to (iiic) and the total amount derived is $200 or less; and
 
@@ -112,15 +112,13 @@
 
   - **(cb)**
 
-  - **(d)** received total income of more than $200 that included—
+  - **(d)** derives from schedular payments a total amount of more than $200 that is not—
 
-    - **(i)** a schedular payment, if it is not—
+    - **(i)** an amount or proportion of a schedular payment for which the Commissioner has made a determination under section RD 8(3) of the Income Tax Act 2007:
 
-      - **(A)** an amount or proportion of a schedular payment for which the Commissioner has made a determination under section RD 8(3) of the Income Tax Act 2007:
+    - **(ii)** income that is a personal service rehabilitation payment for a claimant under the Accident Compensation Act 2001; or
 
-      - **(B)** income that is a personal service rehabilitation payment for a claimant under the Accident Compensation Act 2001:
-
-    - **(ii)** beneficiary income; or
+  - **(dba)** derives assessable income of more than $200 that includes beneficiary income; or
 
   - **(db)**
 
@@ -173,8 +171,7 @@
 - Section 33A(1)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)﻿(a)﻿(iii): amended, on 17 October 2002 (applying to 2002–03 and subsequent income years), by section 75(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 33A(1)﻿(a)﻿(iiib): inserted (with effect on 26 March 2003), on 25 November 2003 (applying for 2004–05 and subsequent income years), by section 107(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 33A(1)﻿(a)﻿(iiic): replaced, on 1 July 2008, by section 197(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 33A(1)﻿(a)﻿(iiic): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 33A(1)﻿(a)﻿(iiic): replaced (with effect on 1 April 2014), on 24 February 2016, by section 249(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 33A(1)﻿(a)﻿(iv): inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by section 75(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 33A(1)﻿(a)﻿(iv): amended, on 1 July 2008, by section 197(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33A(1)﻿(a)﻿(iv): amended (with effect on 26 March 2003), on 25 November 2003 (applying for 2004–05 and subsequent income years), by section 107(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -242,9 +239,8 @@
 - Section 33A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(2)﻿(a): replaced (with effect on 1 April 2009), on 21 December 2010 (applying for 2009–10 and later income years), by section 146(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(2)﻿(cb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)﻿(d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)﻿(d)﻿(i): replaced, on 1 July 2008, by section 197(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 33A(2)﻿(d)﻿(i)﻿(B): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 33A(2)﻿(d): replaced (with effect on 1 April 2014), on 24 February 2016, by section 249(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 33A(2)﻿(dba): inserted (with effect on 1 April 2014), on 24 February 2016, by section 249(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 33A(2)﻿(db): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(2)﻿(e): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(2)﻿(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

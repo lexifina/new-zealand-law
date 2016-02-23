@@ -2,7 +2,7 @@
 
 - **(1)** This section applies for a taxpayer if—
 
-  - **(a)** an emergency event physically prevents the taxpayer from making a payment required by a tax law on or before the due date for the payment; and
+  - **(a)** an emergency event, declared in an Order in Council under this section, physically prevents the taxpayer from making a payment required by a tax law on or before the due date for the payment; and
 
   - **(b)** the taxpayer is charged with interest under Part 7 for failing to make the payment by the due date; and
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 183ABA: replaced, on 6 October 2009, by section 698 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 183ABA(1)﻿(a): amended, on 24 February 2016, by section 269 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

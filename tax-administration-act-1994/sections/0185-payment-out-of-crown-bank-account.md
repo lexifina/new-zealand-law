@@ -6,7 +6,7 @@
 
   - **(b)** under sections LA 6 and LF 8 of the Income Tax Act 2007 by way of a refund of FDP credit; or
 
-  - **(c)** by way of interest under this Act; or
+  - **(c)** by way of interest under this Act or the Income Tax Act 2007; or
 
   - **(d)**
 
@@ -27,6 +27,7 @@
 - Section 185(1)﻿(a): amended, on 21 December 2004, by section 140 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 185(1)﻿(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 185(1)﻿(c): replaced, on 26 July 1996, by section 63 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 185(1)﻿(c): amended (with effect on 1 April 2008 and applying for 2008–09 and later income years), on 24 February 2016, by section 270(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 185(1)﻿(d): repealed, on 26 July 1996, by section 63 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 185(1)﻿(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 185(1)﻿(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

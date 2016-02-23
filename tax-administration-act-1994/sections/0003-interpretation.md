@@ -228,13 +228,13 @@
 
   **decision**, for the purposes of the definition of disputable decision, includes the making, giving, or exercising of a discretion, judgment, direction, opinion, approval, consent, or determination by the Commissioner
 
-  **deferrable tax** means—
+  **deferrable tax**, for a person who is a taxpayer or disputant, means—
 
-  - **(a)** the amount of tax assessed under a tax law as payable by a taxpayer or disputant; or
+  - **(a)** an amount of tax, assessed under a tax law as payable by the person, in relation to which the person makes a competent objection under Part 8 or that the person challenges under Part 8A:
 
-  - **(b)** goods and services tax payable (as defined in section 20A(1) of the Goods and Services Tax Act 1985) by a taxpayer or disputant on a due date,—
+  - **(b)** goods and services tax, payable (as defined in section 20A(1) of the Goods and Services Tax Act 1985) by the person on a due date, in relation to which the person makes a competent objection under Part 8 or that the person challenges under Part 8A:
 
-  in relation to which the taxpayer makes a competent objection under Part 8, or that the disputant challenges as payable under Part 8A
+  - **(c)** an amount of tax assessed under a tax law as payable by the person and described in section RP 17B(3)﻿(bb) of the Income Tax Act 2007
 
   **department** means the Inland Revenue Department
 
@@ -400,8 +400,6 @@
 
   **interest period** is defined in section 120C for the purposes of Part 7
 
-  **IR5 taxpayer** is defined in section 37(6) for the purposes of that section
-
   **issuing officer** is defined in sections 16(7) and 16C(8) for the purposes of those sections
 
   **late filing penalty** means a civil penalty imposed under section 139A or 139AAA for not providing on time a tax return described in section 139A(1) or 139AAA(1), as applicable
@@ -412,11 +410,11 @@
 
   - **(b)** for sections 157, 183A, and 183D includes:
 
-    - **(i)** additional tax imposed on unpaid tax under section 139:
+    - **(i)**
 
-    - **(ii)** additional tax imposed on any tax remaining unpaid under section 41 of the Goods and Services Tax Act 1985 for supplies made in taxable periods:
+    - **(ii)**
 
-    - **(iii)** interest on gift duty imposed under section 84 of the Estate and Gift Duties Act 1968 for gifts made:
+    - **(iii)**
 
     - **(iv)**
 
@@ -987,10 +985,7 @@
 - Section 3(1) *day of determination of final liability* paragraph (b)﻿(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *day of determination of final liability* paragraph (b)﻿(ii): repealed, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by section 142(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) *decision*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(12) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) *deferrable tax*: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(13) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) *deferrable tax*: amended, on 1 April 2003, by section 82(7)﻿(a) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 3(1) *deferrable tax*: amended, on 1 April 2003, by section 82(7)﻿(b) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 3(1) *deferrable tax* paragraph (a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 189(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 3(1) *deferrable tax*: replaced, on 24 February 2016, by section 245(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 3(1) *deficient tax*: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(14) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *Deputy Commissioner of Inland Revenue* or *Deputy Commissioner*: repealed, on 10 April 1995, by section 3(3) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) *determination*: repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 189(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
@@ -1076,12 +1071,16 @@
 - Section 3(1) *interest instalment date*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *interest paid to a taxpayer*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(32) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *interest period*: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by section 3(32) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *IR5 taxpayer*: repealed, on 24 February 2016, by section 245(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 3(1) *issuer*: repealed, on 20 May 1999 (applying on and after 20 May 1999), by section 62(1)﻿(i) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *issuing officer*: inserted, on 1 September 2013, by section 302(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 3(1) *judicial officer*: repealed, on 1 September 2013, by section 302(2) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 3(1) *late filing penalty*: replaced (with effect on 1 April 2008), on 6 October 2009, by section 596(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) *late payment penalty*: replaced, on 20 May 1999 (applying on and after 1 April 1997), by section 62(1)﻿(d) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *late payment penalty* paragraph (b): amended, on 27 March 2001 (applying on and after 1 April 2002), by section 44(4) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 3(1) *late payment penalty* paragraph (b)﻿(i): repealed, on 24 February 2016, by section 245(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 3(1) *late payment penalty* paragraph (b)﻿(ii): repealed, on 24 February 2016, by section 245(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 3(1) *late payment penalty* paragraph (b)﻿(iii): repealed, on 24 February 2016, by section 245(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 3(1) *late payment penalty* paragraph (b)﻿(iv): repealed, on 21 December 2010, by section 143(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3(1) *late payment penalty* paragraph (b)﻿(viii): amended, on 21 December 2004, by section 88(6) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) *life insurer*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

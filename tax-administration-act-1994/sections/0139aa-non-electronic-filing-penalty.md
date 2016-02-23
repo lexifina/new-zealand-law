@@ -6,6 +6,8 @@
 
   - **(ab)** a portfolio investment entity; and
 
+  - **(ac)** a portfolio investor proxy; and
+
   - **(b)** a PAYE intermediary.
 
 - **(2)** A person who is an employer, a portfolio investment entity, a portfolio investor proxy, or a PAYE intermediary is liable to a non-electronic filing penalty if the person furnishes a return required to be in electronic format in a format that is not prescribed.
@@ -21,4 +23,5 @@
 - Section 139AA(1)﻿(a): amended, on 1 December 2010 (applying for 2008–09 and later income years), by section 156(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 139AA(1)﻿(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 139AA(1)﻿(ab): inserted, on 1 October 2007, by section 199(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 139AA(1)﻿(ac): inserted (with effect on 1 October 2007), on 24 February 2016, by section 265 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 139AA(2): replaced, on 1 October 2007, by section 199(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

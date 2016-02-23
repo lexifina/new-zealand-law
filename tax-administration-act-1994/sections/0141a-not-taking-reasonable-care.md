@@ -20,7 +20,7 @@
 
 - **(4)** Subsection (3) and section 141B(1B) do not exclude a taxpayer who makes a mistake in the calculation or recording of numbers in a return from being liable for a penalty for not taking reasonable care.
 
-- **(5)** If the Commissioner assesses a shortfall penalty under this section in relation to a tax position of a taxpayer after deciding under section 141KB(1) that the taxpayer is not liable to pay a shortfall penalty that has been assessed under section 141B in relation to the tax position, the liability for the shortfall penalty under this section is treated as arising at the time of the decision under section 141KB(1).
+- **(5)**
 
 ## History
 
@@ -30,4 +30,4 @@
 - Section 141A(3): replaced (with effect on 1 April 1997), on 23 September 1997, by section 93(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141A(3): amended, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by section 124(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 141A(4): inserted, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by section 124(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 141A(5): inserted, on 1 October 2007 (applying for a tax position taken by a taxpayer after 1 April 2003), by section 250(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 141A(5): repealed (with effect on 1 April 2008), on 24 February 2016, by section 267 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
