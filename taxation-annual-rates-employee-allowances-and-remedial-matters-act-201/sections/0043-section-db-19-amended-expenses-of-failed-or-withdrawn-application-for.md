@@ -2,7 +2,7 @@
 
 - **(1)** Replace the heading to section DB 19 with *Expenses in application for resource consent*.
 
-- **(2)** Replace section DB 19(1) with:
+- **(2)** Replace section DB 19(1) with:
 
 ### When this section applies
 
@@ -22,7 +22,7 @@
 
     - **(c)** for which the person is not allowed a deduction under another provision.
 
-- **(3)** Replace section DB 19(2), other than the heading, with:
+- **(3)** Replace section DB 19(2), other than the heading, with:
 
   - **(2)** The deduction is allocated to the income year in which—
 

@@ -1,6 +1,6 @@
 # Section 110: Section FE 14 amended (Consolidation of debts and assets)
 
-- **(1)** After section FE 14(3), insert:
+- **(1)** After section FE 14(3), insert:
 
 ### When entity is part of more than 1 group
 
@@ -10,7 +10,7 @@
 
   - **(3C)** For the purposes of subsection (3B), the debts and assets of the common member referred to in subsection (3B) are included with the debts and assets of the other members of the New Zealand group—
 
-    - **(a)** given by section FE 26, in the absence of section FE 26(2)(bb) and (bc), (3)(d), (4D), and (6), for the common member; or
+    - **(a)** given by section FE 26, in the absence of section FE 26(2)﻿(bb) and (bc), (3)﻿(d), (4D), and (6), for the common member; or
 
     - **(b)** if paragraph (a) does not specify 1 New Zealand group, chosen by the excess debt entity to which the interest apportionment rules are being applied for the common member and the excess debt entity.
 

@@ -1,6 +1,6 @@
 # Section 148: Schedule 20 amended (Expenditure on farming, horticultural, aquacultural, and forestry improvements)
 
-- **(1)** In schedule 20, parts A to G, column 3,––
+- **(1)** In schedule 20, parts A to G, column 3,—
 
   - **(a)** replace 6 with 5 in each place where it appears:
 

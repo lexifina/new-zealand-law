@@ -1,6 +1,6 @@
 # Section 121: Section HA 31 amended (Revocation of directors' elections)
 
-- **(1)** Replace section HA 31(2), other than the heading, with:
+- **(1)** Replace section HA 31(2), other than the heading, with:
 
   - **(2)** The revocation of an election takes effect at the later of—
 

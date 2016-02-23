@@ -10,7 +10,7 @@
 
     - **(c)** similarly allocate a portion to each of the next 5 income years.
 
-- **(2)** In section EI 7(3)(a), replace give a notice to the Commissioner requesting the Commissioner to make the allocation with notify the Commissioner of their election.
+- **(2)** In section EI 7(3)﻿(a), replace give a notice to the Commissioner requesting the Commissioner to make the allocation with notify the Commissioner of their election.
 
 - **(3)** After section EI 7(4), insert:
 

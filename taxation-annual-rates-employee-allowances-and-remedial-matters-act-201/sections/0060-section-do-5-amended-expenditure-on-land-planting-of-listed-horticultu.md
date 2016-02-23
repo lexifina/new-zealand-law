@@ -2,7 +2,6 @@
 
 - **(1)** In section DO 5(4), replace the formula with:
 
-| rate × diminished value. |
-| --- |
+> rate × diminished value.
 
 - **(2)** Subsection (1) applies for listed horticultural plants that are planted on land on or after the first day of the 2013–14 income year.

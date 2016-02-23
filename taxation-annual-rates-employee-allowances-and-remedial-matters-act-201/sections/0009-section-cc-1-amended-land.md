@@ -1,6 +1,6 @@
 # Section 9: Section CC 1 amended (Land)
 
-After section CC 1(2B), insert:
+After section CC 1(2B), insert:
 
 ### Exception for amount from grant of easement
 

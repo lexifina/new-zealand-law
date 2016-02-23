@@ -6,7 +6,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when, for a person's financial arrangement, section EW 32(2B) applies, and––
+- **(1)** This section applies when, for a person's financial arrangement, section EW 32(2B) applies, and—
 
   - **(a)** the financial arrangement is a foreign ASAP that relates to:
 
@@ -18,7 +18,7 @@
 
 ### When this section applies
 
-- **(2)** This section applies when, for a person's financial arrangement, section EW 32(2C), (2D), or (2E) applies, and––
+- **(2)** This section applies when, for a person's financial arrangement, section EW 32(2C), (2D), or (2E) applies, and—
 
   - **(a)** the financial arrangement is a foreign ASAP that relates to:
 
@@ -26,7 +26,7 @@
 
     - **(ii)** services, the sale or purchase of which, as relevant for the person, gives rise to assessable income or deductions under this Act outside of the financial arrangements rules; and
 
-  - **(b)** the person has made, at the time of filing a return of income for the income year in which they enter into the financial arrangement or at the time of filing a return of income for an earlier income year, an irrevocable election in writing to apply this section to all financial arrangements for property and services described in paragraph (a)(i) and (ii); and
+  - **(b)** the person has made, at the time of filing a return of income for the income year in which they enter into the financial arrangement or at the time of filing a return of income for an earlier income year, an irrevocable election in writing to apply this section to all financial arrangements for property and services described in paragraph (a)﻿(i) and (ii); and
 
   - **(c)** the person holds a non-IFRS designated FX hedge in relation to the financial arrangement.
 
@@ -62,13 +62,11 @@
 
   - **(b)** the spot rate on the date an amount of consideration is paid or payable, if it is paid or payable within 93 days of the end of the current income year.
 
-  .
-
-- **(2)** Subsection (1) applies for a financial arrangement entered into by a person––
+- **(2)** Subsection (1) applies for a financial arrangement entered into by a person—
 
   - **(a)** in the 2014–15 income year and later income years, unless paragraph (b) applies:
 
-  - **(b)** in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and––
+  - **(b)** in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and—
 
     - **(i)** the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year; and
 

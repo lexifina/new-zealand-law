@@ -1,6 +1,6 @@
 # Section 50: New heading and sections DB 63 to DB 63C inserted
 
-- **(1)** After section DB 62, insert:
+- **(1)** After section DB 62, insert:
 
 ### Miscellaneous company administration costs
 
@@ -45,7 +45,5 @@
 - **(3)** Subsection (1) supplements the general permission and overrides the capital limitation.
   Subsection (2) overrides the general permission.
   The other general limitations still apply.
-
-  .
 
 - **(2)** Subsection (1) applies for the 2014–15 and later income years.

@@ -1,6 +1,6 @@
 # Section 88: Section EX 20D amended (Adjustment of cost fraction for excessively debt funded CFC)
 
-- **(1)** Replace section EX 20D(7)(b) with:
+- **(1)** Replace section EX 20D(7)﻿(b) with:
 
   - **(b)** if the interest holder chooses to rely on this paragraph and the item *total CFC's assets* is greater than the item *total CFC's debts*, the lesser of the item *total CFC's debts* and the total of amounts, each of which is the outstanding balance for a financial arrangement, a fixed-rate foreign equity, or a share giving a right to a deductible foreign equity distribution,—
 

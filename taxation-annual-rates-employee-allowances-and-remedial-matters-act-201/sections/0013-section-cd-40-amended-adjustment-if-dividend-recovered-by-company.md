@@ -1,6 +1,6 @@
 # Section 13: Section CD 40 amended (Adjustment if dividend recovered by company)
 
-- **(1)** Replace section CD 40(2), other than the heading, with:
+- **(1)** Replace section CD 40(2), other than the heading, with:
 
   - **(2)** Section 113B of the Tax Administration Act 1994 requires the Commissioner, if given notice of the recovery of the dividend from a shareholder, to amend an assessment of the company or the shareholder in relation to income tax or under the imputation rules, the NRWT rules, the RWT rules, the FDP rules, or under subpart LP (Tax credits for supplementary dividends), as applicable.
 

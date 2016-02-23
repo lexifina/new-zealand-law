@@ -4,7 +4,7 @@
 
 - **(2)** In section CW 46(a), replace club, society, or association with promoter.
 
-- **(3)** In section CW 46(c),––
+- **(3)** In section CW 46(c),—
 
   - **(a)** replace club, society, or association with promoter; and
 

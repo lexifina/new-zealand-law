@@ -2,7 +2,7 @@
 
 Replace section HF 11(3), other than the heading, with:
 
-- **(3)** The election takes effect on––
+- **(3)** The election takes effect on—
 
   - **(a)** the first day of the income year in which the person's notice is given; or
 

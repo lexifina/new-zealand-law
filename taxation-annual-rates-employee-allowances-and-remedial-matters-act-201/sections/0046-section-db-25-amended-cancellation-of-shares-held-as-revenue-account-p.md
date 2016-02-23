@@ -2,7 +2,7 @@
 
 - **(1)** In section DB 25, in the list of defined terms, delete profit-related debenture and substituting debenture.
 
-- **(2)** Subsection (1) does not apply, for an income year, to a debenture that a person is party to, if––
+- **(2)** Subsection (1) does not apply, for an income year, to a debenture that a person is party to, if—
 
   - **(a)** the debenture is issued under an arrangement entered into before 22 November 2013; and
 

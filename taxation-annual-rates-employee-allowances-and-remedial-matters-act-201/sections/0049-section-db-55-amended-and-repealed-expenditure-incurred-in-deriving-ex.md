@@ -1,11 +1,11 @@
 # Section 49: Section DB 55 amended and repealed (Expenditure incurred in deriving exempt income)
 
-- **(1)** Replace section DB 55(3), other than the heading, with:
+- **(1)** Replace section DB 55(3), other than the heading, with:
 
   - **(3)** This section supplements the general permission and overrides the exempt income limitation.
     The other general limitations still apply.
 
-- **(2)** Repeal section DB 55.
+- **(2)** Repeal section DB 55.
 
 - **(3)** Subsection (1) applies for the 2008–09 and later income years.
 

@@ -1,6 +1,6 @@
 # Section 109: Section FE 13 amended (Financial arrangements entered into with persons outside group)
 
-- **(1)** Replace section FE 13(1), other than the heading, with:
+- **(1)** Replace section FE 13(1), other than the heading, with:
 
   - **(1)** This section applies when—
 
@@ -16,6 +16,6 @@
 
       - **(ii)** is the trustee of a trust with no trust property other than financial arrangements and property incidental to financial arrangements.
 
-- **(2)** In section FE 13, in the list of defined terms, insert trustee.
+- **(2)** In section FE 13, in the list of defined terms, insert trustee.
 
 - **(3)** Subsection (1) applies for the 2015–16 and later income years.

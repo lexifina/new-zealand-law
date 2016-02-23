@@ -29,5 +29,3 @@ After section CW 17C, insert:
 ### Exempt amount
 
 - **(4)** The amount that the employer pays to or on behalf of the employee as an allowance for the plain clothes is exempt income of the employee.
-
-.

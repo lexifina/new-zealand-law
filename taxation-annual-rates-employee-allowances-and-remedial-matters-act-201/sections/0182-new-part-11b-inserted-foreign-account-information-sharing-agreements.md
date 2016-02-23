@@ -10,7 +10,7 @@ The purpose of this Part is to give effect to and implement foreign account info
 
 ## 185F: Permitted choices in relation to foreign account information-sharing agreements
 
-- **(1)** This section applies for a person, as described in a foreign account information-sharing agreement (the *agreement*), if––
+- **(1)** This section applies for a person, as described in a foreign account information-sharing agreement (the *agreement*), if—
 
   - **(a)** the agreement describes or contemplates a choice or a course of action or inaction (a *permitted choice*) in relation to them:
 
@@ -52,7 +52,7 @@ A person, as described in a foreign account information-sharing agreement (the *
 
   - **(b)** other information that the person is authorised to obtain and provide to the New Zealand competent authority.
 
-- **(2)** Information described in subsection (1) must be obtained and provided in accordance with––
+- **(2)** Information described in subsection (1) must be obtained and provided in accordance with—
 
   - **(a)** the agreement; and
 
@@ -66,7 +66,7 @@ A person, as described in a foreign account information-sharing agreement (the *
   If the person chooses to provide that information, section 185F applies to authorise that choice.
   The person would then have to provide that information to the third party in accordance with their choice and the agreement).
 
-- **(3)** Information described in subsections (1) and (2) must be obtained and provided in accordance with––
+- **(3)** Information described in subsections (1) and (2) must be obtained and provided in accordance with—
 
   - **(a)** the agreement; and
 
@@ -74,7 +74,7 @@ A person, as described in a foreign account information-sharing agreement (the *
 
 ## 185K: Information provided in form prescribed by Commissioner
 
-The information in section 185I(1)(a) and (b) must be provided to the New Zealand competent authority in the prescribed form or electronic format.
+The information in section 185I(1)﻿(a) and (b) must be provided to the New Zealand competent authority in the prescribed form or electronic format.
 
 ## 185L: Foreign account information-sharing agreements: anti-avoidance
 
@@ -82,6 +82,6 @@ If a person enters into an arrangement, and a main purpose of the person in ente
 
 ## 185M: Timeframes not specified
 
-- **(1)** If an instrument described in section 185I(2)(a) and (b) does not specify, or is discretionary as to, the period to which the information in section 185I(1)(a) and (b) must relate, then the information must relate to a tax year.
+- **(1)** If an instrument described in section 185I(2)﻿(a) and (b) does not specify, or is discretionary as to, the period to which the information in section 185I(1)﻿(a) and (b) must relate, then the information must relate to a tax year.
 
-- **(2)** If an instrument described in section 185I(2)(a) and (b) does not specify, or is discretionary as to, a time when the information in section 185I(1)(a) and (b) must be provided, then the information must be provided within 3 months of the end of the period that the information relates to.
+- **(2)** If an instrument described in section 185I(2)﻿(a) and (b) does not specify, or is discretionary as to, a time when the information in section 185I(1)﻿(a) and (b) must be provided, then the information must be provided within 3 months of the end of the period that the information relates to.

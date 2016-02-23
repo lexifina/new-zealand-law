@@ -1,10 +1,8 @@
 # Section 14: Section CE 1 amended (Amounts derived in connection with employment)
 
-- **(1)** After section CE 1(1)(b), insert:
+- **(1)** After section CE 1(1)﻿(b), insert:
 
   - **((bb))** the value of accommodation referred to in sections CE 1B to CE 1E:
-
-  .
 
 - **(2)** Repeal section CE 1(1B).
 

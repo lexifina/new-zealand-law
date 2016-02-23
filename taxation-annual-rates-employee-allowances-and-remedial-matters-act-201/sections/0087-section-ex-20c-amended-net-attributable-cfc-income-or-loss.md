@@ -1,19 +1,18 @@
 # Section 87: Section EX 20C amended (Net attributable CFC income or loss)
 
-- **(1)** In section EX 20C(2), replace the formula with:
+- **(1)** In section EX 20C(2), replace the formula with:
 
-|  | attributable CFC – apportioned funding costs – other deductions. |  |
-| --- | --- | --- |
+> attributable CFC – apportioned funding costs – other deductions.
 
-- **(2)** Repeal section EX 20C(3)(b).
+- **(2)** Repeal section EX 20C(3)﻿(b).
 
 - **(3)** Replace section EX 20C(4), other than the heading, with:
 
-  - **(4)** The items in the formula in subsection (3)(c) are defined in subsections (6), (10), and (11).
+  - **(4)** The items in the formula in subsection (3)﻿(c) are defined in subsections (6), (10), and (11).
 
-- **(4)** Repeal section EX 20C(5).
+- **(4)** Repeal section EX 20C(5).
 
-- **(5)** Replace section EX 20C(7)(b) with:
+- **(5)** Replace section EX 20C(7)﻿(b) with:
 
   - **(b)** *group funding* is the lesser of the item funding and the total of amounts, each of which is the outstanding balance for a financial arrangement, a fixed-rate foreign equity, or a share giving a right to a deductible foreign equity distribution,—
 

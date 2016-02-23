@@ -15,5 +15,3 @@ After section CZ 30, insert:
 ### Market value
 
 - **(2)** The value is an amount equal to the rent paid by the person for the accommodation.
-
-.

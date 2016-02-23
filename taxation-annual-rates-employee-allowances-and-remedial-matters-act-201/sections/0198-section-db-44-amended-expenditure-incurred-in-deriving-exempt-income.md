@@ -1,6 +1,6 @@
 # Section 198: Section DB 44 amended (Expenditure incurred in deriving exempt income)
 
-- **(1)** Replace section DB 44(3), other than the heading, with:
+- **(1)** Replace section DB 44(3), other than the heading, with:
 
   - **(3)** This section supplements the general permission and overrides the exempt income limitation.
     The other general limitations still apply.

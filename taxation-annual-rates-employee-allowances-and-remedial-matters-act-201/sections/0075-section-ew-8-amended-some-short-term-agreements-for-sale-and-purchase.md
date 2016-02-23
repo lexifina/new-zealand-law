@@ -1,8 +1,8 @@
 # Section 75: Section EW 8 amended (Some short-term agreements for sale and purchase acquired in business: election to treat as financial arrangements)
 
-- **(1)** In section EW 8, replace the heading with *Election to treat certain excepted financial arrangements as financial arrangements*.
+- **(1)** In section EW 8, replace the heading with *Election to treat certain excepted financial arrangements as financial arrangements*.
 
-- **(2)** Replace section EW 8(1) and (2) with:
+- **(2)** Replace section EW 8(1) and (2) with:
 
 ### Election
 
@@ -19,7 +19,7 @@
 
     - **(c)** both the currency and the term.
 
-- **(3)** Replace section EW 8(1) and (2) with:
+- **(3)** Replace section EW 8(1) and (2) with:
 
 ### Election
 
@@ -34,11 +34,11 @@
 
     - **(b)** the term of the agreements.
 
-- **(4)** In section EW 8(3), replace acquired with chosen.
+- **(4)** In section EW 8(3), replace acquired with chosen.
 
 - **(5)** Subsections (2) and (4) apply for a person and an excepted financial arrangement on and after 27 September 2012, except if the person—
 
-  - **(a)** takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 as amended by section 50 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 and before its amendment by subsections (2) and (4),—
+  - **(a)** takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 as amended by section 50 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 and before its amendment by subsections (2) and (4),—
 
     - **(i)** in a return of income received by the Commissioner before 14 April 2014:
 
@@ -46,4 +46,4 @@
 
   - **(b)** chooses after 14 April 2014 to continue taking the tax position.
 
-- **(6)** Subsection (3) applies for a person and an excepted financial arrangement on and after 17 July 2013, except if the person takes a tax position for the excepted financial arrangement referred to in subsection (5)(a) and chooses under subsection (5)(b) to continue taking the tax position.
+- **(6)** Subsection (3) applies for a person and an excepted financial arrangement on and after 17 July 2013, except if the person takes a tax position for the excepted financial arrangement referred to in subsection (5)﻿(a) and chooses under subsection (5)﻿(b) to continue taking the tax position.

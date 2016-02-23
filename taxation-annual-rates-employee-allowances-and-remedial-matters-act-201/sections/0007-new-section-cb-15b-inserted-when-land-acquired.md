@@ -1,6 +1,6 @@
 # Section 7: New section CB 15B inserted (When land acquired)
 
-- **(1)** After section CB 15, insert:
+- **(1)** After section CB 15, insert:
 
 ## CB 15B: When land acquired
 
@@ -19,7 +19,5 @@
 ### Relationship with subparts FB and FC
 
 - **(4)** Subsections (1) to (3) are overridden, for a transaction, by a provision in subpart FB or FC (which relate to transfers of property) providing for the timing of the transaction.
-
-  .
 
 - **(2)** Subsection (1) applies for disposals of land occurring on or after 22 November 2013.

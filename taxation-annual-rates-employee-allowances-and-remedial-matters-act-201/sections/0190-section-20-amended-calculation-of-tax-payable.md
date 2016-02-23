@@ -5,7 +5,7 @@
 - **(2)** After section 20(3L), insert:
 
   - **(3LB)** Subsection (3LC) applies for the purposes of subsection (3) and despite subsection (3L), when a non-resident person who is registered under section 54B has paid tax under section 12(1) in relation to the importation of goods.
-    However, subsection (3LC) does not apply if the non-resident person––
+    However, subsection (3LC) does not apply if the non-resident person—
 
     - **(a)** is the person in New Zealand who receives the goods; and
 

@@ -1,6 +1,6 @@
 # Section 105: Section FE 1 amended (What this subpart does)
 
-- **(1)** Replace section FE 1(1) with:
+- **(1)** Replace section FE 1(1) with:
 
 ### Interest adjustment
 
@@ -20,6 +20,6 @@
 
     - **(b)** if the taxpayer is a foreign-owned bank and the level of equity for the taxpayer's New Zealand banking group (identified in *sections FE 33 to FE 37*) is less than the acceptable threshold level.
 
-- **(2)** In section FE 1, in the list of defined terms, insert non-resident owning body, ownership interest, and trustee.
+- **(2)** In section FE 1, in the list of defined terms, insert non-resident owning body, ownership interest, and trustee.
 
 - **(3)** Subsection (1) applies for the 2015–16 and later income years.

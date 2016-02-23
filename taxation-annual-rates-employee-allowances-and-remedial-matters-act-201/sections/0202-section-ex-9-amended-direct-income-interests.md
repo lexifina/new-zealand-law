@@ -1,6 +1,6 @@
 # Section 202: Section EX 9 amended (Direct income interests)
 
-- **(1)** Replace section EX 9(1)(c) with:
+- **(1)** Replace section EX 9(1)﻿(c) with:
 
   - **(c)** a right to—
 
@@ -8,9 +8,7 @@
 
     - **(ii)** have the income of the company for the accounting period in which the time falls dealt with in their interest or on their behalf:
 
-  .
-
-- **(2)** Replace section EX 9(1)(d) with:
+- **(2)** Replace section EX 9(1)﻿(d) with:
 
   - **(d)** a right to—
 

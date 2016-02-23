@@ -1,8 +1,8 @@
 # Section 125: Section HD 14 amended (Companies issuing debentures)
 
-- **(1)** In section HD 14(2)(a), delete or substituting debenture.
+- **(1)** In section HD 14(2)﻿(a), delete or substituting debenture.
 
-- **(2)** Subsection (1) does not apply, for an income year, to a debenture that a person is party to, if––
+- **(2)** Subsection (1) does not apply, for an income year, to a debenture that a person is party to, if—
 
   - **(a)** the debenture is issued under an arrangement entered into before 22 November 2013; and
 

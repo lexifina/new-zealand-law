@@ -1,6 +1,6 @@
 # Section 124: Section HC 31 amended (When existing trusts come into tax base)
 
-- **(1)** Repeal HC 31(1)(b).
+- **(1)** Repeal HC 31(1)﻿(b).
 
 - **(2)** After section HC 31(1), insert:
 

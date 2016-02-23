@@ -1,19 +1,16 @@
 # Section 86: Section EX 20B amended (Attributable CFC amount)
 
-- **(1)** In section EX 20B(1), replace the formula with:
+- **(1)** In section EX 20B(1), replace the formula with:
 
-| gross + arrangement – apportioned funding income. |
-| --- |
+> gross + arrangement – apportioned funding income.
 
-- **(2)** In section EX 20B(2), replace subsections (3) and (4) with subsections (3) to (4B).
+- **(2)** In section EX 20B(2), replace subsections (3) and (4) with subsections (3) to (4B).
 
-- **(3)** Replace section EX 20B(3)(c) with:
+- **(3)** Replace section EX 20B(3)﻿(c) with:
 
   - **(c)** an amount that is a deductible foreign equity distribution or a distribution for fixed-rate equity and is not a distribution from an associated non-attributing active CFC:
 
-  .
-
-- **(4)** After section EX 20B(4), insert:
+- **(4)** After section EX 20B(4), insert:
 
 ### Apportioned funding income
 
@@ -23,12 +20,11 @@
 
     - **(b)** if paragraph (a) does not apply, the amount calculated using the formula—
 
-| funding income × funding fraction × (1 – asset fraction). |
-| --- |
+> funding income × funding fraction × (1 – asset fraction).
 
 ### Definition of items in formula
 
-  - **(4C)** The items in the formula in subsection (4B)(b) are defined in subsections (4D) to (4F).
+  - **(4C)** The items in the formula in subsection (4B)﻿(b) are defined in subsections (4D) to (4F).
 
 ### Funding income
 

@@ -10,12 +10,11 @@ After section RE 18, insert:
 
   - **(b)** the amount given by the formula in subsection (2).
 
-### Formula for subsection (1)(b)
+### Formula for subsection (1)﻿(b)
 
-- **(2)** The formula for the purposes of subsection (1)(b) is:
+- **(2)** The formula for the purposes of subsection (1)﻿(b) is:
 
-| CV increase × tax rate. |
-| --- |
+> CV increase × tax rate.
 
 ### Definition of items in formula in subsection (2)
 
@@ -25,12 +24,11 @@ After section RE 18, insert:
 
   - **(b)** *tax rate* is the basic rate set out in schedule 1, part D, clause 3 or 4 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
-### Formula for subsection (3)(a)
+### Formula for subsection (3)﻿(a)
 
-- **(4)** The formula for the purposes of subsection (3)(a) is:
+- **(4)** The formula for the purposes of subsection (3)﻿(a) is:
 
-| CV current coupon payment− CV previous coupon payment. |
-| --- |
+> CV current coupon payment − CV previous coupon payment.
 
 ### Definition of items in formula in subsection (4)
 
@@ -43,5 +41,3 @@ After section RE 18, insert:
     - **(i)** an amount that is or will be payable for the money lent under the instrument, to the extent to which the amount has accrued at the time of the interest payment before the current coupon payment and the amount is determined by a fixed relationship to 1 or more indices of general price inflation in New Zealand; or
 
     - **(ii)** the face value of the instrument, if there has been no interest payment before the current coupon payment.
-
-.

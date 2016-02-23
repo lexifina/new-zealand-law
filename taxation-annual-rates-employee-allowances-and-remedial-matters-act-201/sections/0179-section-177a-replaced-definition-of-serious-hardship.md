@@ -14,11 +14,11 @@ Replace section 177A with:
 
   - **(d)** for the purposes of section 177C, recovery of the outstanding tax would place the taxpayer, being a natural person, in serious hardship.
 
-- **(2)** The Commissioner makes a decision under this section by determining whether financial information, after allowing for payment of a relevant amount of outstanding tax, and subject to subsections (3) and (4), shows that the taxpayer would, after the application under section 177 (the*application*), likely have significant financial difficulties because, after the application,––
+- **(2)** The Commissioner makes a decision under this section by determining whether financial information, after allowing for payment of a relevant amount of outstanding tax, and subject to subsections (3) and (4), shows that the taxpayer would, after the application under section 177 (the*application*), likely have significant financial difficulties because, after the application,—
 
   - **(a)** the taxpayer or their dependant has a serious illness:
 
-  - **(b)** the taxpayer would likely be unable to meet––
+  - **(b)** the taxpayer would likely be unable to meet—
 
     - **(i)** minimum living expenses estimated according to normal community standards of cost and quality:
 

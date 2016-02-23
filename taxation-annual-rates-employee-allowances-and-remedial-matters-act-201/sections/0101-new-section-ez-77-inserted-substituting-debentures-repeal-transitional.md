@@ -10,7 +10,7 @@ After section EZ 76, insert:
 
 ### Substituting debenture: last day
 
-- **(2)** On 31 March 2015––
+- **(2)** On 31 March 2015—
 
   - **(a)** the substituting debenture is treated as cancelled; and
 
@@ -18,11 +18,11 @@ After section EZ 76, insert:
 
 ### Financial arrangement: first day
 
-- **(3)** On 1 April 2015, the debenture's issuer and holder are treated as entering into the financial arrangement on the same terms and conditions as the debenture described in subsection (2), except that the amount of principal treated as advanced to the issuer is an amount equal to the amount described in subsection (2)(b).
+- **(3)** On 1 April 2015, the debenture's issuer and holder are treated as entering into the financial arrangement on the same terms and conditions as the debenture described in subsection (2), except that the amount of principal treated as advanced to the issuer is an amount equal to the amount described in subsection (2)﻿(b).
 
 ### Subsections (2) and (3) modified
 
-- **(4)** If the repeal of section FA 2(5) arises because a debenture that a person is party to fails to meet a requirement described in section 102(5) of the repealing Act, then––
+- **(4)** If the repeal of section FA 2(5) arises because a debenture that a person is party to fails to meet a requirement described in section 102(5) of the repealing Act, then—
 
   - **(a)** subsection (2) is modified to apply on the last day of the tax year immediately before the tax year that corresponds to the income year in which the failure to meet a requirement occurs; and
 
@@ -31,5 +31,3 @@ After section EZ 76, insert:
 ### Continuity
 
 - **(5)** A change in voting interest or market value interest that arises from the application of section 102 of the repealing Act is ignored for the purposes of the continuity provisions.
-
-.

@@ -1,6 +1,6 @@
 # Section 120: New heading and new section GB 51 inserted
 
-After section GB 50, insert:
+After section GB 50, insert:
 
 ### Arrangements involving interest apportionment rules
 
@@ -19,5 +19,3 @@ After section GB 50, insert:
 ### Arrangement disregarded
 
 - **(2)** The effect of the arrangement on the proportionality between the level of an ownership interest in the company relating to the person and the company's debt relating to the person is disregarded for the purposes of subpart FE.
-
-.

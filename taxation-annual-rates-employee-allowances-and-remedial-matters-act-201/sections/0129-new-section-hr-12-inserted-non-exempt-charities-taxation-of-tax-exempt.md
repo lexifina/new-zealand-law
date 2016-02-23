@@ -24,7 +24,7 @@
 
   - **(b)** assets distributed or applied in the year after the end date, in accordance with the person's rules contained on the register; and
 
-  - **(c)** assets received from the Crown––
+  - **(c)** assets received from the Crown—
 
     - **(i)** to settle a Treaty of Waitangi claim:
 
@@ -36,10 +36,14 @@
 
 - **(4)** In this section, **net assets** means the assets of the person held on the end date, less the liabilities of the person on the end date.
 
-  .
+- **(2)** Subsection (1) applies—
 
-- **(2)** Subsection (1) applies––
+  - **(a)** on and after 1 April 2015, unless paragraph (b) or (c) applies:
 
-  - **(a)** on and after 1 April 2015, unless paragraph (b) applies:
+  - **(b)** on and after 14 April 2014, if the person is removed from the register of charitable entities before 1 April 2015 because section 32(1)﻿(f) of the Charities Act 2005 applies:
 
-  - **(b)** on and after 14 April 2014, if the person is removed from the register of charitable entities before 1 April 2015 because section 32(1)(f) of the Charities Act 2005 applies.
+  - **(c)** on and after 1 April 2017, if the person’s activities involve the provision of housing as part of achieving the person’s objectives and purposes and paragraph (b) does not apply.
+
+## History
+
+- Section 129(2): replaced (with effect on 14 April 2014), on 24 February 2016, by section 299 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

@@ -32,6 +32,4 @@
 
   - **(b)** applying for the person's income year that includes 1 January 2011 or 1 April 2011, as applicable, and for all later income years.
 
-  .
-
 - **(2)** Subsection (1) applies for a person's income year that includes 1 January 2011 and for later income years.

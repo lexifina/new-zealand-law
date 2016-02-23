@@ -34,7 +34,7 @@ After section CE 1, insert:
 
 ### Adjustments: allowances and amounts paid
 
-- **(5)** Subsection (4)(b) and (c) may apply to adjust the value of an accommodation allowance or an amount paid for or towards the provision of accommodation under subsections (2) and (3).
+- **(5)** Subsection (4)﻿(b) and (c) may apply to adjust the value of an accommodation allowance or an amount paid for or towards the provision of accommodation under subsections (2) and (3).
 
 ### Exceptions
 
@@ -59,7 +59,7 @@ After section CE 1, insert:
 
 ### When location in New Zealand is uncertain
 
-- **(3)** For the purposes of subsection (1)(a), if the location where the person would be likely to work for their employer in New Zealand is uncertain, the relevant market rental value is taken as either the average market rental value or the median market rental value, as applicable, for the whole of New Zealand.
+- **(3)** For the purposes of subsection (1)﻿(a), if the location where the person would be likely to work for their employer in New Zealand is uncertain, the relevant market rental value is taken as either the average market rental value or the median market rental value, as applicable, for the whole of New Zealand.
 
 ## CE 1D: Exception: accommodation provided by Defence Force
 
@@ -89,7 +89,7 @@ After section CE 1, insert:
 
 ### Three-yearly review
 
-- **(4)** A determination under subsection (3)(c) and (d) must be reviewed every 3 years.
+- **(4)** A determination under subsection (3)﻿(c) and (d) must be reviewed every 3 years.
   Either the Commissioner or the Chief of the Defence Force may instigate the review.
 
 ## CE 1E: Exception: accommodation provided to ministers of religion
@@ -102,8 +102,7 @@ After section CE 1, insert:
 
 - **(2)** The amount of income for an income year is calculated using the formula—
 
-| remuneration × (1 – adjustment) + excess rental. |
-| --- |
+> remuneration × (1 – adjustment) + excess rental.
 
 ### Definition of items in formula
 
@@ -121,7 +120,7 @@ After section CE 1, insert:
 
 ### Adjustments
 
-- **(4)** An adjustment referred to in subsection (3)(b) is as follows:
+- **(4)** An adjustment referred to in subsection (3)﻿(b) is as follows:
 
   - **(a)** if the person to whom the accommodation is provided uses part of the accommodation wholly or mainly for work purposes related to their duties as a minister, the amount is apportioned between that business use and private use:
 
@@ -144,5 +143,3 @@ After section CE 1, insert:
     - **(iii)** whose accommodation is used as an integral part of performing their duties:
 
   - **(b)** does not include a member of a religious society or order referred to in section CW 25 (Value of board for religious society members).
-
-.

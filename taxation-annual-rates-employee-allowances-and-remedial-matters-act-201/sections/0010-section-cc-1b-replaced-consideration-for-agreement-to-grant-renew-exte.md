@@ -1,6 +1,6 @@
 # Section 10: Section CC 1B replaced (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence)
 
-- **(1)** Replace section CC 1B with:
+- **(1)** Replace section CC 1B with:
 
 ## CC 1B: Consideration relating to grant, renewal, extension, or transfer of leasehold estate or licence
 
@@ -47,7 +47,5 @@
 ### Exception for payment of capital contribution
 
 - **(5)** The amount is not income of the payee if the amount is derived as a capital contribution.
-
-  .
 
 - **(2)** Subsection (1) applies to an amount derived on or after 1 April 2015.

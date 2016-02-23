@@ -10,18 +10,17 @@
 
 ### Income
 
-- **(2)** An amount to which the remission or cancellation applies is income of the person, but only to the extent of the lesser of––
+- **(2)** An amount to which the remission or cancellation applies is income of the person, but only to the extent of the lesser of—
 
   - **(a)** the total of the amounts to which the remission or cancellation applies; and
 
-  - **(b)** either––
+  - **(b)** either—
 
     - **(i)** the amount of the person's loss balance at the end of the tax year corresponding to the income year immediately before the income year in which the discharge occurs (the *preceding tax year loss balance*), if the Commissioner has not claimed a provable debt referred to in section 231(1) of the Insolvency Act 2006 in relation to the person; or
 
     - **(ii)** the amount calculated using the following formula, if the Commissioner has claimed a provable debt referred to in section 231(1) of the Insolvency Act 2006 in relation to the person:
 
-| loss balance – debt adjustment. |
-| --- |
+> loss balance – debt adjustment.
 
 ### Definition of items in formula
 
@@ -38,8 +37,6 @@
 ### Relationship with section CG 2
 
 - **(5)** This section overrides section CG 2.
-
-  .
 
 - **(2)** Before section CG 3, insert:
 
@@ -111,7 +108,7 @@
 
 ### Income of profit company
 
-- **(2)** An amount equal to the amount of the unpaid liability referred to in subsection (1)(f) is income of company D.
+- **(2)** An amount equal to the amount of the unpaid liability referred to in subsection (1)﻿(f) is income of company D.
 
 ### Timing of income
 
@@ -119,7 +116,7 @@
 
 ### When subsection (5) applies
 
-- **(4)** Subsection (5) applies for the purposes of subsection (1)(e)(ii) when—
+- **(4)** Subsection (5) applies for the purposes of subsection (1)﻿(e)﻿(ii) when—
 
   - **(a)** a transaction results in an amount being received by a creditor of company C within a period of 2 years before either company C or company D, or both, leaves the group; and
 
@@ -163,7 +160,7 @@
 
 ### Limited amount
 
-- **(3)** The amount of the income referred to in subsection (2) must be no more than the total tax loss referred to in section CG 2C(1)(e) or CG 2D(1)(d), as applicable, for all previous tax years.
+- **(3)** The amount of the income referred to in subsection (2) must be no more than the total tax loss referred to in section CG 2C(1)﻿(e) or CG 2D(1)﻿(d), as applicable, for all previous tax years.
 
 ### Default apportionment
 
@@ -180,8 +177,6 @@
 ### Application to consolidated groups
 
 - **(6)** This section does not apply to a company that is part of a consolidated group of companies, for which, *see* section FM 5(3) to (5) (Liability when company leaves consolidated group).
-
-  .
 
 - **(3)** Subsection (1) applies to discharges from bankruptcy on or after 1 April 2014.
 

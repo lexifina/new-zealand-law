@@ -6,7 +6,7 @@ Before Part F, insert:
 
 ### When this section applies
 
-- **(1)** This section applies when a person uses IFRSs to prepare financial statements and to report for financial arrangements, and––
+- **(1)** This section applies when a person uses IFRSs to prepare financial statements and to report for financial arrangements, and—
 
   - **(a)** the person has a financial arrangement that is a foreign ASAP (the *financial arrangement*) for which section EW 32 (Consideration for agreement for sale and purchase (ASAP) of property or services, hire purchase agreement, specified option, or finance lease) applies to value the relevant property or services; and
 
@@ -16,7 +16,7 @@ Before Part F, insert:
 
 ### Treatment
 
-- **(2)** The person, applying sections 81 and 82 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 as if in force, may––
+- **(2)** The person, applying sections 81 and 82 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 as if in force, may—
 
   - **(a)** treat sections EW 32 and EW 33B (Foreign ASAPs: designated FX hedges) as applying to the financial arrangement for the 2013–14 income year and every earlier income year; or
 
@@ -31,7 +31,7 @@ Before Part F, insert:
 
 ### When this section applies
 
-- **(1)** This section applies when a person does not use IFRSs to prepare financial statements and to report for financial arrangements, and––
+- **(1)** This section applies when a person does not use IFRSs to prepare financial statements and to report for financial arrangements, and—
 
   - **(a)** the person has a financial arrangement that is a foreign ASAP (the *financial arrangement*) for which section EW 32 applies to value the relevant property or services; and
 
@@ -43,5 +43,3 @@ Before Part F, insert:
 
 - **(2)** The person, applying sections 81 and 82 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 as if in force, may treat sections EW 32 and EW 33C (which relate to certain financial arrangements) as applying to the financial arrangement for the 2013–14 income year and every earlier income year.
   Section EW 33B (Foreign ASAPs: designated FX hedges) is excluded.
-
-.

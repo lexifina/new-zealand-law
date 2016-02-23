@@ -1,6 +1,6 @@
 # Section 48: New section DB 40BA inserted (Expenses in application for plant variety rights)
 
-- **(1)** After section DB 40, insert:
+- **(1)** After section DB 40, insert:
 
 ## DB 40BA: Expenses in application for plant variety rights
 
@@ -22,7 +22,5 @@
 
 - **(3)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
-
-  .
 
 - **(2)** Subsection (1) applies for the 2014–15 and later income years.

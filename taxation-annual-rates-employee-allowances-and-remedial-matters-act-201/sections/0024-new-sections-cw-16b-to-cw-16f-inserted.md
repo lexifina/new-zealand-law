@@ -34,7 +34,7 @@
 
 ### Estimated expenditure
 
-- **(4)** For the purposes of subsection (1)(c)(ii),—
+- **(4)** For the purposes of subsection (1)﻿(c)﻿(ii),—
 
   - **(a)** an employer may make, for a relevant period, a reasonable estimate of the amount of expenditure likely to be incurred on an employee's accommodation; and
 
@@ -123,7 +123,7 @@
 ### Period of exemption
 
 - **(4)** Section CW 16B applies to the amount that is the value provided or expenditure incurred by the employer for the remainder of the period for which the employee is required to remain at the distant workplace under the out-of-town secondment or project of limited duration.
-  For these purposes, the period starts on the date on which the employer revises their expectation, and ends at the earliest of the dates referred to in subsection (1)(a) to (d) or (2)(a) to (d), as applicable.
+  For these purposes, the period starts on the date on which the employer revises their expectation, and ends at the earliest of the dates referred to in subsection (1)﻿(a) to (d) or (2)﻿(a) to (d), as applicable.
 
 ### Time limits in exceptional circumstances
 
@@ -168,7 +168,7 @@
 
 ## CW 16E: Accommodation expenditure: new employees
 
-Despite section CW 16B(2)(b), section CW 16B applies to a new employee in the following circumstances:
+Despite section CW 16B(2)﻿(b), section CW 16B applies to a new employee in the following circumstances:
 
 - **(a)** when the employer intends, at the time of employing the new employee, that the new employee would work permanently at a workplace of the employer that is not a distant workplace, but instead requires the employee to work temporarily at another of their workplaces that is a distant workplace:
 
@@ -203,7 +203,5 @@ Despite section CW 16B(2)(b), section CW 16B applies to a new employee in the 
 ### Exempt income
 
 - **(3)** The amount that is the value provided or the payment by the employer is exempt income of the employee.
-
-  .
 
 - **(2)** Subsection (1) applies for the 2015–16 and later income years.

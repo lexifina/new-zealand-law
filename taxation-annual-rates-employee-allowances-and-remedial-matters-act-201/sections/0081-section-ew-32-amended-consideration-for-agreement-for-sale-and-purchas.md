@@ -33,11 +33,11 @@
 
 - **(5)** In section EW 32, in the list of defined terms, insert 12 month ASAP, foreign ASAP, FX hedge, IFRS, and rights date.
 
-- **(6)** Subsections (1), (2), (3), and (5) apply for a financial arrangement entered into by a person––
+- **(6)** Subsections (1), (2), (3), and (5) apply for a financial arrangement entered into by a person—
 
   - **(a)** in the 2014–15 income year and later income years, unless paragraph (b) applies:
 
-  - **(b)** in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and––
+  - **(b)** in an income year (the *first income year*) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and—
 
     - **(i)** the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year; and
 

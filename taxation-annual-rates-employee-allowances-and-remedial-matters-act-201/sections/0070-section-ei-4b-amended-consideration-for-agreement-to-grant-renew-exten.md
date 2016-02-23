@@ -1,6 +1,6 @@
 # Section 70: Section EI 4B amended (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence)
 
-- **(1)** After section EI 4B(5), insert:
+- **(1)** After section EI 4B(5), insert:
 
 ### Effect for deduction of early termination of leasehold estate or licence
 
@@ -10,7 +10,7 @@
 
     - **(b)** the land right is surrendered or terminated in the balance year.
 
-- **(2)** Replace section EI 4B(6), other than the heading, with:
+- **(2)** Replace section EI 4B(6), other than the heading, with:
 
   - **(6)** Subsections (4), (5), and (5B) override subsection (3).
 

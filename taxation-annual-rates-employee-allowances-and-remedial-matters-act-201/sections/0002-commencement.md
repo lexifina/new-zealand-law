@@ -62,7 +62,7 @@
 
 - **(31)** Section 155 comes into force on 1 April 2016 or on an earlier date set by Order in Council.
 
-- **(32)** Section 32(2) comes into force on the earlier of––
+- **(32)** Section 32(2) comes into force on the earlier of—
 
   - **(a)** the date appointed by the Governor-General by Order in Council to bring into force new Part 10 of the Housing Restructuring and Tenancy Matters Act 1992, as described in the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013; and
 

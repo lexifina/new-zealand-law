@@ -2,8 +2,6 @@
 
 - **(1)** Replace the formula in section RE 14(2) with:
 
-| tax rate × dividend paid |  | − |  | tax paid or credit attached. |
-| --- | --- | --- | --- | --- |
-| (1 − tax rate) |  |  |  |  |
+> (tax rate × dividend paid ÷ (1 − tax rate)) − tax paid or credit attached.
 
 - **(2)** Subsection (1) applies for the 2008–09 and later income years.

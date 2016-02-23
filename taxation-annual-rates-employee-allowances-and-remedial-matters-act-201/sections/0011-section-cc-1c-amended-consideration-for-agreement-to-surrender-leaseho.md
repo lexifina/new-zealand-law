@@ -1,10 +1,10 @@
 # Section 11: Section CC 1C amended (Consideration for agreement to surrender leasehold estate or terminate licence)
 
-- **(1)** Replace section CC 1C(1), other than the heading, with:
+- **(1)** Replace section CC 1C(1), other than the heading, with:
 
   - **(1)** This section applies when—
 
-    - **(a)** a person (the *payee*) is the owner of––
+    - **(a)** a person (the *payee*) is the owner of—
 
       - **(i)** an estate in land from which is granted a right (the *land right*) that is a leasehold estate not including a perpetual right of renewal, or is a licence to use land:
 

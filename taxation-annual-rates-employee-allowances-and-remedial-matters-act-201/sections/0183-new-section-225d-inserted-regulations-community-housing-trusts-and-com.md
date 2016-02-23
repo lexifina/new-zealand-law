@@ -4,7 +4,7 @@ After section 225C, insert:
 
 ## 225D: Regulations: community housing trusts and companies
 
-- **(1)** The Governor-General may, from time to time, by Order in Council make regulations, on the combined recommendation of the Minister of Revenue and the Minister for Housing, specifying persons or classes of person, using all, some, or a combination of all or some, of the factors listed in subsection (2), that are counted as beneficiaries or clients, as the case may be, of entities for the purposes of section CW 42B(3)(a) of the Income Tax Act 2007.
+- **(1)** The Governor-General may, from time to time, by Order in Council make regulations, on the combined recommendation of the Minister of Revenue and the Minister for Housing, specifying persons or classes of person, using all, some, or a combination of all or some, of the factors listed in subsection (2), that are counted as beneficiaries or clients, as the case may be, of entities for the purposes of section CW 42B(3)﻿(a) of the Income Tax Act 2007.
 
 - **(2)** The factors that may be used to specify persons or classes of persons for the purposes of subsection (1) are—
 

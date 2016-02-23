@@ -1,6 +1,6 @@
 # Section 84: Section EX 5 amended (Direct control interests)
 
-- **(1)** Replace section EX 5(1)(c) with:
+- **(1)** Replace section EX 5(1)﻿(c) with:
 
   - **(c)** a right to—
 
@@ -8,9 +8,7 @@
 
     - **(ii)** have the income of the company for the accounting period in which the time falls dealt with in their interest or on their behalf:
 
-  .
-
-- **(2)** Replace section EX 5(1)(d) with:
+- **(2)** Replace section EX 5(1)﻿(d) with:
 
   - **(d)** a right to—
 

@@ -4,8 +4,6 @@
 
   - **(a)** an agreement under which goods are let or hired with an option to purchase, however the agreement describes the payments; and
 
-  .
-
 - **(2)** Subsection (1) applies for the 2005–06 and later income years.
   However, subsection (1) does not apply to a person in relation to a tax position taken by them—
 

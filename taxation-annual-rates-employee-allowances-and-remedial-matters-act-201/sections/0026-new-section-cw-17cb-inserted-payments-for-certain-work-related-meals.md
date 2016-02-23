@@ -61,5 +61,3 @@ After section CW 17C, insert:
 ### Relationship with FBT rules
 
 - **(8)** To the extent to which the expenditure of an employer described in subsection (1) gives rise to a fringe benefit, the fringe benefit tax rules override this section.
-
-.

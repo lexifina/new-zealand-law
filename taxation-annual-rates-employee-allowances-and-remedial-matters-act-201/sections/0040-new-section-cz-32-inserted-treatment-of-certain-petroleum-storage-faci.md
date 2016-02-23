@@ -12,9 +12,7 @@ After section CZ 31, insert:
 
 - **(2)** Despite section CT 1(2) (Disposal of exploratory material or petroleum mining asset), the miner has an amount of income from the disposal of the storage facility for the income year calculated using the formula—
 
-| past expenditure |  | × |  | amount on disposal. |
-| --- | --- | --- | --- | --- |
-| total expenditure |  |  |  |  |
+> (past expenditure ÷ total expenditure) × amount on disposal.
 
 ### Definition of items in formula
 
@@ -34,5 +32,3 @@ After section CZ 31, insert:
 
 - **(4)** Despite section CT 7(2) (Meaning of petroleum mining asset), an underground gas storage facility covered by petroleum mining permit number 52278 is a petroleum mining asset to the extent to which the expenditure incurred by the permit holder relates to activities specified in the work programme set out in schedule 3 of the permit.
   Permit number 52278 includes a replacement or supplementary permit to the extent to which it covers activities specified in the work programme in schedule 3 of permit 52278.
-
-.

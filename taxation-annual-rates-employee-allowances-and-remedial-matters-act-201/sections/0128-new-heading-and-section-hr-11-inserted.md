@@ -18,12 +18,11 @@ After section HR 10, insert:
 
 - **(3)** For the purposes of this Act, the consideration for a financial arrangement of the person is the value calculated using the following formula:
 
-| consideration paid to person + expenditure– consideration paid by person – income. |
-| --- |
+> consideration paid to person + expenditure– consideration paid by person – income.
 
 ### Definition of items in formula
 
-- **(4)** In the formula,––
+- **(4)** In the formula,—
 
   - **(a)** *consideration paid to person* is the consideration that is paid to the person before the date of cessation:
 
@@ -41,5 +40,3 @@ After section HR 10, insert:
 ### Information
 
 - **(6)** For the purpose of applying this section, the person may use information from their annual returns contained on the register of charitable entities under the Charities Act 2005, if they have no other information that is more readily available.
-
-.

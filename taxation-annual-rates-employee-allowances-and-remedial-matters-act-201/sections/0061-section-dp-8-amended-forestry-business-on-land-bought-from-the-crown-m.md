@@ -8,7 +8,7 @@
 
 - **(2)** In section DP 8, in the list of defined terms, delete substituting debenture.
 
-- **(3)** Subsections (1) and (2) do not apply, for an income year, to a debenture that a person is party to, if––
+- **(3)** Subsections (1) and (2) do not apply, for an income year, to a debenture that a person is party to, if—
 
   - **(a)** the debenture is issued under an arrangement entered into before 22 November 2013; and
 
