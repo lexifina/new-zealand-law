@@ -1,6 +1,6 @@
 # Section 8: New section CD 29B inserted (Issues to shareholders of rights to subscribe for or sell back shares)
 
-- **(1)** After section CD 29, insert:
+- **(1)** After section CD 29, insert:
 
 ## CD 29B: Issues to shareholders of rights to subscribe for or sell back shares
 
@@ -31,7 +31,5 @@
     - **(ii)** greater than the shareholder price, for the issue of a share under the shareholder right; and
 
   - **(d)** the distribution is from the amount of the payment that does not increase the company's available subscribed capital.
-
-  .
 
 - **(2)** Subsection (1) applies for the 2008–09 and later tax years.

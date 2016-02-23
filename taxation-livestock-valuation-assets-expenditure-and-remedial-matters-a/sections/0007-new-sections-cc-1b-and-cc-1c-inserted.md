@@ -1,6 +1,6 @@
 # Section 7: New sections CC 1B and CC 1C inserted
 
-- **(1)** After section CC 1, insert:
+- **(1)** After section CC 1, insert:
 
 ## CC 1B: Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence
 
@@ -24,8 +24,6 @@
 
 - **(4)** The amount is not income if a payee is a natural person and derives the amount as a tenant or licensee of residential premises whose expenditure on the residential premises does not meet the requirements of the general permission.
 
-  .
-
 - **(2)** After section CC 1B, insert:
 
 ## CC 1C: Consideration for agreement to surrender leasehold estate or terminate licence
@@ -45,8 +43,6 @@
 ### Exception for tenant or licensee of residential premises
 
 - **(3)** The amount is not income if the payee is a natural person and derives the amount as a tenant or licensee of residential premises whose expenditure on the residential premises does not meet the requirements of the general permission.
-
-  .
 
 - **(3)** Subsection (1) applies to an amount that is derived on or after 1 April 2013 in relation to a lease or licence entered, renewed, extended, or transferred on or after that date.
 

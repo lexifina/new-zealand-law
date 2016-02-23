@@ -1,6 +1,6 @@
 # Section 103: Schedule 17 amended (Types and classes of livestock)
 
-- **(1)** In schedule 17, column 2,––
+- **(1)** In schedule 17, column 2,—
 
   - **(a)** replace *Friesian and related breeds* with *Friesian and related breeds, Jersey, and other dairy breeds*; and
 

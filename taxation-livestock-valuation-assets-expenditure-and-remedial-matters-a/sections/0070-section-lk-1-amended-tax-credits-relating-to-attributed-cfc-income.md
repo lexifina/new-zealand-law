@@ -1,6 +1,6 @@
 # Section 70: Section LK 1 amended (Tax credits relating to attributed CFC income)
 
-- **(1)** Replace section LK 1(1)(d) with:
+- **(1)** Replace section LK 1(1)﻿(d) with:
 
   - **(d)** the amount of foreign income tax paid by the person in relation to the CFC from which the income is derived:
 

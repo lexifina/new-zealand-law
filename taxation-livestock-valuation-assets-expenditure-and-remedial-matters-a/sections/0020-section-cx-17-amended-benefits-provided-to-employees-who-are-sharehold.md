@@ -6,5 +6,5 @@
 
   - **(6)** Section DG 2(4) (Application of this subpart) may apply to require a company to treat a benefit under this section as a dividend.
 
-- **(2)** Subsection (1) applies for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i).
-  Subsection (1) applies for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii).
+- **(2)** Subsection (1) applies for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i).
+  Subsection (1) applies for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii).

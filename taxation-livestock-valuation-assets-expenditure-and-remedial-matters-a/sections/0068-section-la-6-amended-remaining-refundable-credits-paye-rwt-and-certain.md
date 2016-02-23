@@ -1,6 +1,6 @@
 # Section 68: Section LA 6 amended (Remaining refundable credits: PAYE, RWT, and certain other items)
 
-- **(1)** In section LA 6(1)(f), replace PIEs). with PIEs): and insert:
+- **(1)** In section LA 6(1)﻿(f), replace PIEs). with PIEs): and insert:
 
   - **(g)** section LS 2 (Tax credits for investors in multi-rate PIEs), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
 

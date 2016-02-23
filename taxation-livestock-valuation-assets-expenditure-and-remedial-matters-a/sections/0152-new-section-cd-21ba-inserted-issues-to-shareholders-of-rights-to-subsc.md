@@ -1,6 +1,6 @@
 # Section 152: New section CD 21BA inserted (Issues to shareholders of rights to subscribe for or sell back shares)
 
-- **(1)** After section CD 21, insert:
+- **(1)** After section CD 21, insert:
 
 ## CD 21BA: Issues to shareholders of rights to subscribe for or sell back shares
 
@@ -31,7 +31,5 @@
     - **(ii)** greater than the shareholder price, for the issue of a share under the shareholder right; and
 
   - **(d)** the distribution is from the amount of the payment that does not increase the company's available subscribed capital.
-
-  .
 
 - **(2)** Subsection (1) applies for the 2005–06 and later tax years.

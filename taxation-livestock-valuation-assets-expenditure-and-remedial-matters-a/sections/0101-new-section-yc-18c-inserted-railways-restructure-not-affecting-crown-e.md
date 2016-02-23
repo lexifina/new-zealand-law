@@ -16,7 +16,7 @@ After section YC 18B, insert:
 
 ### Loss balance, credit account, and restructuring continuity
 
-- **(2)** Starting from when New Zealand Railways Corporation is first treated as having a notional single person under section YC 5, KiwiRail Holdings Limited is treated as––
+- **(2)** Starting from when New Zealand Railways Corporation is first treated as having a notional single person under section YC 5, KiwiRail Holdings Limited is treated as—
 
   - **(a)** existing and having the same notional single person under section YC 5 that KiwiRail Holdings Limited has immediately after the Railways vesting:
 
@@ -32,10 +32,8 @@ After section YC 18B, insert:
 
 ### Definitions
 
-- **(5)** In this section,––
+- **(5)** In this section,—
 
   **ownership interest** has the same meaning as in section YC 18(6)
 
   **Railways vesting** has the same meaning as in section EZ 68 (Definitions).
-
-.

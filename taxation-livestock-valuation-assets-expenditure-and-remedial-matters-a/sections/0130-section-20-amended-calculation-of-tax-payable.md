@@ -1,14 +1,12 @@
 # Section 130: Section 20 amended (Calculation of tax payable)
 
-- **(1)** After section 20(3)(h), insert:
+- **(1)** After section 20(3)﻿(h), insert:
 
   - **(hb)** an amount calculated in accordance with section 20G in relation to the supply of an asset during the taxable period:
 
-  .
-
 - **(2)** In section 20(3C), replace subsection (3D) does with subsections (3D) or (3L) do.
 
-- **(3)** In section 20(3J)(b), replace sections 21 to 21H with sections 20G and 21 to 21H.
+- **(3)** In section 20(3J)﻿(b), replace sections 21 to 21H with sections 20G and 21 to 21H.
 
 - **(4)** After section 20(3J), insert:
 

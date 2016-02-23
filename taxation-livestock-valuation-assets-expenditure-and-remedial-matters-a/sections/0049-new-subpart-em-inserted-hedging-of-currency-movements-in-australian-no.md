@@ -8,15 +8,15 @@ After subpart EK, insert:
 
 ### Application of this subpart
 
-- **(1)** This subpart applies to determine the income and expenditure for a person's hedges, to the extent to which their hedges have a fair dividend rate hedge portion (*see*: subsection (2) below, and sections EM 5 to EM 7), and their hedges hedge––
+- **(1)** This subpart applies to determine the income and expenditure for a person's hedges, to the extent to which their hedges have a fair dividend rate hedge portion (*see*: subsection (2) below, and sections EM 5 to EM 7), and their hedges hedge—
 
-  - **(a)** Australian non-attributing shares for which––
+  - **(a)** Australian non-attributing shares for which—
 
     - **(i)** amounts derived from disposal would be either excluded income of the person under section CX 55 (Proceeds from disposal of investment shares), or the person's capital receipt; and
 
     - **(ii)** the person determines the market value for each of a number of periods making up the income year:
 
-  - **(b)** attributing interests in a FIF for which the person––
+  - **(b)** attributing interests in a FIF for which the person—
 
     - **(i)** calculates FIF income using the fair dividend rate method; and
 
@@ -24,7 +24,7 @@ After subpart EK, insert:
 
 ### Specific rules
 
-- **(2)** In this subpart,––
+- **(2)** In this subpart,—
 
   - **(a)** section EM 2 provides rules for who this subpart applies to:
 
@@ -48,7 +48,7 @@ After subpart EK, insert:
 
 ### Who does this subpart apply to?
 
-- **(1)** This subpart applies to a person if section EM 1 applies to the person, to the extent to which the person––
+- **(1)** This subpart applies to a person if section EM 1 applies to the person, to the extent to which the person—
 
   - **(a)** is listed in schedule 29, part A or B (Portfolio investment entities: listed investors), but is not a life insurer:
 
@@ -56,7 +56,7 @@ After subpart EK, insert:
 
   - **(c)** is a fund that is equivalent to an investor class described in section HM 22(1) (Exceptions for certain funds):
 
-  - **(d)** is a group investment fund, superannuation fund, or unit trust in which––
+  - **(d)** is a group investment fund, superannuation fund, or unit trust in which—
 
     - **(i)** 20 or more people hold an investor interest, and each person who holds an investor interest has 20% or less of the total investor interests for the fund or trust:
 
@@ -64,7 +64,7 @@ After subpart EK, insert:
 
 ### Combining people and investor interests
 
-- **(2)** For the purposes of applying subsection (1)(d)(i) and (ii), if a person is associated with another person, they are treated as 1 person who holds their combined investor interests, if their combined investor interests total 5% or more of the total investor interests for the fund or trust.
+- **(2)** For the purposes of applying subsection (1)﻿(d)﻿(i) and (ii), if a person is associated with another person, they are treated as 1 person who holds their combined investor interests, if their combined investor interests total 5% or more of the total investor interests for the fund or trust.
   Subsection (3) overrides this subsection.
 
 ### Exception to combining people and investor interests
@@ -73,7 +73,7 @@ After subpart EK, insert:
 
 ## EM 3: What hedges does this subpart apply to?
 
-This subpart applies to a person's hedge (an *eligible hedge*) if section EM 1 applies to the hedge, and the hedge––
+This subpart applies to a person's hedge (an *eligible hedge*) if section EM 1 applies to the hedge, and the hedge—
 
 - **(a)** is a contract to conditionally or unconditionally acquire or dispose of foreign exchange in return for New Zealand currency, or is a swap with one leg denominated in a foreign currency and the other leg denominated in New Zealand currency; and
 
@@ -93,7 +93,7 @@ This subpart applies to a person's hedge (an *eligible hedge*) if section EM 1 a
 
 ### Elections: specific
 
-- **(2)** For the purposes of subsection (1), for each eligible hedge, an election under this subsection must, unless subsection (3) applies, be made––
+- **(2)** For the purposes of subsection (1), for each eligible hedge, an election under this subsection must, unless subsection (3) applies, be made—
 
   - **(a)** when the hedge is first entered into; and
 
@@ -131,21 +131,19 @@ This subpart applies to a person's hedge (an *eligible hedge*) if section EM 1 a
 
 - **(4)** The maximum fair dividend rate hedge portion for a person's eligible hedge (the *calculation hedge*) is the lesser of 100% and the amount, expressed as a percentage, calculated, using the formula in this subsection, when the hedge is first entered into.
   Subsection (8) overrides this subsection.
-  The formula is––
+  The formula is—
 
-| 1.05 × (eligible currency assets + proxied currency assets) – FDR hedges amount |
-| --- |
-| calculation hedge amount. |
+> (1.05 × (eligible currency assets + proxied currency assets)– FDR hedges amount) ÷ calculation hedge amount.
 
 ### Definition of items in formula
 
-- **(5)** In the formula in subsection (4), all items are expressed in the calculation currency (*see*: **eligible currency assets**), and––
+- **(5)** In the formula in subsection (4), all items are expressed in the calculation currency (*see*: **eligible currency assets**), and—
 
-  - **(a)** **eligible currency assets** is the total market value of a person's assets described in section EM 1(1)(a) and (b) that are denominated in the same currency (the *calculation currency*) that the calculation hedge hedges:
+  - **(a)** **eligible currency assets** is the total market value of a person's assets described in section EM 1(1)﻿(a) and (b) that are denominated in the same currency (the *calculation currency*) that the calculation hedge hedges:
 
-  - **(b)** **proxied currency assets** is,––
+  - **(b)** **proxied currency assets** is,—
 
-    - **(i)** unless subparagraph (ii) or (iii) applies, the total market value of a person's assets described in section EM 1(1)(a) and (b) that are denominated in a currency (the *proxied currency*) other than the calculation currency, if an eligible hedge that is denominated in the calculation currency acts like hedging for the assets due to a relationship between exchange rate movements in the proxied currency and the calculation currency:
+    - **(i)** unless subparagraph (ii) or (iii) applies, the total market value of a person's assets described in section EM 1(1)﻿(a) and (b) that are denominated in a currency (the *proxied currency*) other than the calculation currency, if an eligible hedge that is denominated in the calculation currency acts like hedging for the assets due to a relationship between exchange rate movements in the proxied currency and the calculation currency:
 
     - **(ii)** zero, if the person has hedges denominated in the proxied currency:
 
@@ -159,21 +157,19 @@ This subpart applies to a person's hedge (an *eligible hedge*) if section EM 1 a
 
 - **(6)** The maximum fair dividend rate hedge portion for a person's eligible hedge (the *calculation hedge*) is the lesser of the amounts, expressed as percentages, calculated using the formula in this subsection and the formula in subsection (9), when the hedge is first entered into.
   Subsection (8) overrides this subsection.
-  The formula is––
+  The formula is—
 
-| 1 |  | – |  | non-eligible currency assets |
-| --- | --- | --- | --- | --- |
-|  |  | hedges amount. |  |  |
+> 1 – (non-eligible currency assets ÷ hedges amount).
 
 ### Definition of items in formula
 
-- **(7)** In the formula in subsection (6), all items are expressed in New Zealand currency, and––
+- **(7)** In the formula in subsection (6), all items are expressed in New Zealand currency, and—
 
   - **(a)** **non-eligible currency assets** is the total market value of a person's assets that:
 
     - **(i)** are denominated in a foreign currency; and
 
-    - **(ii)** are not described in section EM 1(1)(a) and (b):
+    - **(ii)** are not described in section EM 1(1)﻿(a) and (b):
 
   - **(b)** **hedges amount** is the amount of foreign currency that is hedged by a person's hedges including the calculation hedge.
 
@@ -185,15 +181,13 @@ This subpart applies to a person's hedge (an *eligible hedge*) if section EM 1 a
 
 - **(9)** The formula for the purposes of subsection (6) is:
 
-| 1.05 × eligible currency assets – FDR hedges amount |
-| --- |
-| current hedge amount. |
+> (1.05 × eligible currency assets – FDR hedges amount)÷ current hedge amount.
 
 ### Definition of items in formula
 
-- **(10)** In the formula in subsection (9), all items are expressed in New Zealand currency, and––
+- **(10)** In the formula in subsection (9), all items are expressed in New Zealand currency, and—
 
-  - **(a)** **eligible currency assets** is the total market value of a person's assets described in section EM 1(1)(a) and (b):
+  - **(a)** **eligible currency assets** is the total market value of a person's assets described in section EM 1(1)﻿(a) and (b):
 
   - **(b)** **FDR hedges amount** is the amount of foreign currency hedged by a person’s fair dividend rate hedge portions, but excluding the portion for the calculation hedge:
 
@@ -207,27 +201,25 @@ This subpart applies to a person's hedge (an *eligible hedge*) if section EM 1 a
 
 ### Using the formula to calculate income and expenditure
 
-- **(1)** A person uses the formula in subsection (2) for each valuation period described in subsection (3)(b) that this subpart applies to them.
+- **(1)** A person uses the formula in subsection (2) for each valuation period described in subsection (3)﻿(b) that this subpart applies to them.
   A positive amount from the formula is a person's income for their fair dividend rate hedge portions.
   A negative amount from the formula is a person's expenditure for their fair dividend rate hedge portions.
 
 ### Formula
 
-- **(2)** The formula for determining a person's income and expenditure for their fair dividend rate hedge portions is––
+- **(2)** The formula for determining a person's income and expenditure for their fair dividend rate hedge portions is—
 
-| FDR portions' value × 0.05 |  | × |  | valuation period |
-| --- | --- | --- | --- | --- |
-|  |  | days in the year. |  |  |
+> FDR portions' value × 0.05 × valuation period ÷ days in the year.
 
 ### Definition of items in formula
 
-- **(3)** In the formula,––
+- **(3)** In the formula,—
 
   - **(a)** **FDR portions' value** is the market value of a person's fair dividend rate hedge portions at the start of a relevant valuation period in New Zealand currency:
 
   - **(b)** **valuation period** is the number of days in whichever of the following periods is relevant:
 
-    - **(i)** the period described in section EM 1(1)(a)(ii):
+    - **(i)** the period described in section EM 1(1)﻿(a)﻿(ii):
 
     - **(ii)** the unit valuation period described in section EX 53 (Fair dividend rate method for unit-valuing funds and others by choice):
 
@@ -241,31 +233,27 @@ This subpart applies to a person's hedge (an *eligible hedge*) if section EM 1 a
 
 ### First formula
 
-- **(2)** The formula for calculating the person's quarterly FDR hedging ratio is––
+- **(2)** The formula for calculating the person's quarterly FDR hedging ratio is—
 
-| FDR hedges amount |
-| --- |
-| eligible currency assets. |
+> FDR hedges amount ÷ eligible currency assets.
 
 ### Definition of items in formula
 
-- **(3)** In the formula in subsection (2), all items are expressed in New Zealand currency, and––
+- **(3)** In the formula in subsection (2), all items are expressed in New Zealand currency, and—
 
   - **(a)** **FDR hedges amount** is the total amount of foreign currency that is hedged by a person’s fair dividend rate hedge portions:
 
-  - **(b)** **eligible currency assets** is the total market value of a person's assets described in section EM 1(1)(a) and (b).
+  - **(b)** **eligible currency assets** is the total market value of a person's assets described in section EM 1(1)﻿(a) and (b).
 
 ### Second formula
 
-- **(4)** If a person's quarterly FDR hedging ratio for a quarter is greater than 1.05 and subsection (6) does not apply, then, despite section EM 5, the fair dividend rate hedge portion of each eligible hedge, from 5 working days after the last day of the quarter, is calculated using the formula––
+- **(4)** If a person's quarterly FDR hedging ratio for a quarter is greater than 1.05 and subsection (6) does not apply, then, despite section EM 5, the fair dividend rate hedge portion of each eligible hedge, from 5 working days after the last day of the quarter, is calculated using the formula—
 
-| 0.85 |  | × |  | FDR hedge portion. |
-| --- | --- | --- | --- | --- |
-| quarterly FDR hedging ratio |  |  |  |  |
+> (0.85 ÷ quarterly FDR hedging ratio) × FDR hedge portion.
 
 ### Definition of items in second formula
 
-- **(5)** In the formula in subsection (4),––
+- **(5)** In the formula in subsection (4),—
 
   - **(a)** **FDR hedge portion** is the fair dividend rate hedge portion of the relevant eligible hedge:
 
@@ -278,9 +266,9 @@ This subpart applies to a person's hedge (an *eligible hedge*) if section EM 1 a
 
 ## EM 8: Some definitions
 
-In this subpart,––
+In this subpart,—
 
-**Australian non-attributing shares** means a person's rights in a FIF in an income year if the rights––
+**Australian non-attributing shares** means a person's rights in a FIF in an income year if the rights—
 
 - **(a)** are a share in a company resident in Australia at all times in the year when the person holds a right in the company; and
 
@@ -290,13 +278,13 @@ In this subpart,––
 
 **fair dividend rate hedge portion** means the percentage portion of the hedging of the foreign currency exchange rate movements in the value of a person's assets for an eligible hedge under this subpart
 
-**hedge**––
+**hedge**—
 
 - **(a)** means 1 or more related financial arrangements that a person enters into with the sole purpose and net effect of offsetting exposure to foreign currency exchange rate movements in the value of their assets, and **hedging** is the effect of holding a hedge for that purpose; and
 
 - **(b)** includes, in a hedge described in paragraph (a), a hedge of that hedge
 
-**investor interest** means––
+**investor interest** means—
 
 - **(a)** if the relevant entity is a company, a shareholding that gives the holder an entitlement to a distribution of the proceeds from the entity's investments; or
 

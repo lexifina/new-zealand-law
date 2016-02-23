@@ -14,16 +14,10 @@
 
     - **(ii)** partly by chance and partly by the performance of an activity as described in subparagraph (i), whether or not it may also be performed successfully by chance:
 
-  .
-
 - **(2)** In section 2(1), insert, in appropriate alphabetical order:
 
   **Railways assets and liabilities, Railways assets**, and **Railways liabilities** have the same meaning as in section EZ 68 of the Income Tax Act 2007
 
-  .
-
 - **(3)** In section 2(1), insert, in appropriate alphabetical order:
 
   **Railways vesting** has the same meaning as in section EZ 68 of the Income Tax Act 2007
-
-  .

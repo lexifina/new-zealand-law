@@ -11,5 +11,3 @@ Replace section CX 12 with:
 ### Relationship with sections CX 5 and CX 28
 
 - **(2)** This section overrides sections CX 5 and CX 28.
-
-.

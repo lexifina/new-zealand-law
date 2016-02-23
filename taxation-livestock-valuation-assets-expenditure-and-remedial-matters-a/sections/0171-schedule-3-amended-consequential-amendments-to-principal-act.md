@@ -2,9 +2,9 @@
 
 - **(1)** In Schedule 3, item relating to section 38, delete the first item.
 
-- **(2)** In Schedule 3, replace the items relating to sections 96B and 96C(1)(b)(ii)(A) with:
+- **(2)** In Schedule 3, replace the items relating to sections 96B and 96C(1)﻿(b)﻿(ii)﻿(A) with:
 
-### Section 96C(1)(b)(ii)(A)
+### Section 96C(1)﻿(b)﻿(ii)﻿(A)
 
   Omit , the qualifying custodian, and the liable parent and substitute and all parties to the application.
 
@@ -18,7 +18,7 @@
 
   Subsection (1): omit the other and substitute each other.
 
-  Subsection (2)(b)(i): omit the other party and substitute the party.
+  Subsection (2)﻿(b)﻿(i): omit the other party and substitute the party.
 
   Subsection (3): replace with:
 
@@ -26,11 +26,11 @@
 
 ### Section 96I
 
-  Subsection (1)(a): omit the reply (if any) and substitute any reply received.
+  Subsection (1)﻿(a): omit the reply (if any) and substitute any reply received.
 
   Subsection (2): omit the other party and substitute each other party.
 
-  Subsection (3)(a): omit the other party and substitute any other party.
+  Subsection (3)﻿(a): omit the other party and substitute any other party.
 
   Subsection (4): omit the other party and substitute any other party.
 
@@ -40,4 +40,4 @@
 
   Subsection (1): omit qualifying custodian in each place where it appears and substitute in each case receiving carer.
 
-  Subsection (4)(b): omit the other party and substitute any other party.
+  Subsection (4)﻿(b): omit the other party and substitute any other party.

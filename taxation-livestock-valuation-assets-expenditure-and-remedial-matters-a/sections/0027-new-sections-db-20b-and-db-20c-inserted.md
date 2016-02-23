@@ -1,6 +1,6 @@
 # Section 27: New sections DB 20B and DB 20C inserted
 
-- **(1)** After section DB 20, insert:
+- **(1)** After section DB 20, insert:
 
 ## DB 20B: Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence
 
@@ -27,8 +27,6 @@
 - **(3)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
 
-  .
-
 - **(2)** After section DB 20B, insert:
 
 ## DB 20C: Consideration for agreement to surrender leasehold estate or terminate licence
@@ -51,8 +49,6 @@
 
 - **(3)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
-
-  .
 
 - **(3)** Subsection (1) applies to an amount that is incurred on or after 1 April 2013 in relation to a lease or licence entered, renewed, extended, or transferred on or after that date.
 

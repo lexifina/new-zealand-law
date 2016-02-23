@@ -12,5 +12,3 @@ After section DV 24, insert:
 
 - **(2)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
-
-.

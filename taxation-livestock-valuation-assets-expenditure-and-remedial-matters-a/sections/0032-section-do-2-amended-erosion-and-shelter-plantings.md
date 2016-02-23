@@ -1,8 +1,8 @@
 # Section 32: Section DO 2 amended (Erosion and shelter plantings)
 
-- **(1)** In section DO 2, replace the heading with *Plantings for erosion, shelter, and water protection purposes*.
+- **(1)** In section DO 2, replace the heading with *Plantings for erosion, shelter, and water protection purposes*.
 
-- **(2)** Replace section DO 2(2), other than the heading, with:
+- **(2)** Replace section DO 2(2), other than the heading, with:
 
   - **(2)** The person is allowed a deduction for expenditure that they incur in planting or maintaining trees or plants, whether or not on the land, for the purpose of—
 

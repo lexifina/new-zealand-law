@@ -73,7 +73,7 @@ This subpart sets out the rules for the deductibility and apportionment of expen
 
     - **(iii)** an aircraft; and
 
-  - **(b)** for an item referred to in paragraph (a)(ii) and (iii), has—
+  - **(b)** for an item referred to in paragraph (a)﻿(ii) and (iii), has—
 
     - **(i)** a cost to the person of $50,000 or more; or
 
@@ -109,7 +109,7 @@ This subpart sets out the rules for the deductibility and apportionment of expen
 
 ### Meaning of market value
 
-- **(5)** For the purposes of this subpart, other than subsection (2)(b)(ii), **market value** means the price at which the asset is provided for use at a particular time or for a particular season—
+- **(5)** For the purposes of this subpart, other than subsection (2)﻿(b)﻿(ii), **market value** means the price at which the asset is provided for use at a particular time or for a particular season—
 
   - **(a)** in the open market; and
 
@@ -152,7 +152,7 @@ This subpart sets out the rules for the deductibility and apportionment of expen
 
 ### Use by natural persons
 
-- **(2)** The person referred to in subsection (1)(a) is a natural person who is—
+- **(2)** The person referred to in subsection (1)﻿(a) is a natural person who is—
 
   - **(a)** the person who owns, leases, licenses, or otherwise has the asset; or
 
@@ -218,7 +218,7 @@ This subpart sets out the rules for the deductibility and apportionment of expen
 
 - **(2)** For the purposes of this subpart,—
 
-  - **(a)** if the person is not a company, an amount of interest expenditure incurred in relation to an asset is included in the item *expenditure* in section DG 9(3)(a):
+  - **(a)** if the person is not a company, an amount of interest expenditure incurred in relation to an asset is included in the item *expenditure* in section DG 9(3)﻿(a):
 
   - **(b)** if the person is a company other than a qualifying company, an amount of interest expenditure incurred in relation to an asset is apportioned under section DG 11:
 
@@ -300,9 +300,7 @@ Despite section YB 3(1), for the purposes of this subpart, a company and a pers
 
 - **(2)** The apportionment formula is—
 
-| expenditure |  | × |  | income-earning days |
-| --- | --- | --- | --- | --- |
-|  |  | (income-earning days + counted days). |  |  |
+> expenditure × income-earning days ÷ (income-earning days + counted days).
 
 ### Definition of items in formula
 
@@ -326,8 +324,8 @@ Despite section YB 3(1), for the purposes of this subpart, a company and a pers
 
 ### Other units of measurement
 
-- **(4)** A unit of measurement of time other than days, whether relating to hours, or nights, or anything else, is to be used in the formula and in subsection (3)(b) and (c), if it achieves a more appropriate apportionment.
-  For this purpose, the same unit must be used in relation to both items in subsection (3)(b) and (c).
+- **(4)** A unit of measurement of time other than days, whether relating to hours, or nights, or anything else, is to be used in the formula and in subsection (3)﻿(b) and (c), if it achieves a more appropriate apportionment.
+  For this purpose, the same unit must be used in relation to both items in subsection (3)﻿(b) and (c).
 
 > Example
 >
@@ -407,9 +405,7 @@ Despite section YB 3(1), for the purposes of this subpart, a company and a pers
 
 - **(4)** If the debt value for the income year is more than the asset value for the income year, the company must calculate a reduced amount of interest expenditure for the income year using the formula—
 
-| interest expenditure |  | × |  | company's asset value |
-| --- | --- | --- | --- | --- |
-|  |  | company's debt value. |  |  |
+> interest expenditure × company's asset value ÷ company's debt value.
 
 ### Definition of items in formula
 
@@ -447,7 +443,7 @@ Despite section YB 3(1), for the purposes of this subpart, a company and a pers
 
   - **(a)** means the average outstanding amount that gives rise to the interest payable by the company, measured by reference to the amounts outstanding at the start of and at the end of an income year; and
 
-  - **(b)** for a person who has, in the income year, more than 1 asset to which this subpart applies, is reduced in subsection (5)(c), sections DG 12(6)(c) and DG 13(8)(c), by an amount previously taken into account under this subpart for the income year.
+  - **(b)** for a person who has, in the income year, more than 1 asset to which this subpart applies, is reduced in subsection (5)﻿(c), sections DG 12(6)﻿(c) and DG 13(8)﻿(c), by an amount previously taken into account under this subpart for the income year.
 
 > Example
 >
@@ -496,9 +492,7 @@ Despite section YB 3(1), for the purposes of this subpart, a company and a pers
 
 - **(5)** If company B's debt value for the income year is more than the net asset balance for the income year, company B must calculate a reduced amount of interest expenditure for the income year using the formula—
 
-| interest expenditure |  | × |  | net asset balance |
-| --- | --- | --- | --- | --- |
-|  |  | company B's debt value. |  |  |
+> interest expenditure × net asset balance ÷ company B's debt value.
 
 ### Definition of items in formula
 
@@ -556,7 +550,7 @@ Despite section YB 3(1), for the purposes of this subpart, a company and a pers
 
 - **(2)** This section applies sequentially as follows:
 
-  - **(a)** first, to the companies referred to in subsection (1)(b)(i) and (ii); and
+  - **(a)** first, to the companies referred to in subsection (1)﻿(b)﻿(i) and (ii); and
 
   - **(b)** secondly, to the extent to which the debt value of the company for the income year remains less than the company's share of the net asset balance, to the companies that are shareholders in a company referred to in paragraph (a); and
 
@@ -571,8 +565,7 @@ Despite section YB 3(1), for the purposes of this subpart, a company and a pers
 - **(3)** The deduction that the company is allowed for interest expenditure incurred for the income year is limited by its share of the net asset balance.
   The share of the asset balance is calculated using the formula—
 
-| net asset balance × company's interest. |  |
-| --- | --- |
+> net asset balance × company's interest.
 
 ### Definition of items in formula
 
@@ -598,9 +591,7 @@ Despite section YB 3(1), for the purposes of this subpart, a company and a pers
 
 - **(7)** If the debt value for the company for the income year is more than its share of the net asset balance, the company must calculate a reduced amount of interest expenditure incurred for the income year using the formula—
 
-| interest expenditure |  | × |  | company's share of net asset balance |
-| --- | --- | --- | --- | --- |
-|  |  | company's debt value. |  |  |
+> interest expenditure × company's share of net asset balance÷ company's debt value.
 
 ### Definition of items in formula
 
@@ -660,7 +651,7 @@ Despite section YB 3(1), for the purposes of this subpart, a company and a pers
 
 ### Amount to be apportioned
 
-- **(2)** For a natural person, the amount of interest expenditure that must be apportioned is only the amount of interest that the person incurs on money borrowed to acquire shares in company A or in a company referred to in section DG 13(1)(b).
+- **(2)** For a natural person, the amount of interest expenditure that must be apportioned is only the amount of interest that the person incurs on money borrowed to acquire shares in company A or in a company referred to in section DG 13(1)﻿(b).
 
 ### Method of apportionment
 
@@ -703,8 +694,7 @@ Companies must provide information disclosure statements under section 30D of th
 
 - **(2)** The amount of the person's excess expenditure for the income year is calculated using the formula—
 
-| expenditure – asset income. |  |
-| --- | --- |
+> expenditure – asset income.
 
 ### Definition of items in formula
 
@@ -754,12 +744,11 @@ Companies must provide information disclosure statements under section 30D of th
 
 - **(2)** The amount of previously quarantined expenditure that the person is allowed as a deduction for the current year must not be more than the lesser of—
 
-  - **(a)** the amount referred to in subsection (1)(a):
+  - **(a)** the amount referred to in subsection (1)﻿(a):
 
   - **(b)** the amount calculated using the formula—
 
-| asset income − expenditure. |  |
-| --- | --- |
+> asset income − expenditure.
 
 ### Definition of items in formula
 
@@ -771,7 +760,7 @@ Companies must provide information disclosure statements under section 30D of th
 
 ### Outstanding profit balance
 
-- **(4)** If the lesser amount in subsection (2) is the quarantined amount referred to in subsection (2)(a), an outstanding profit balance arises of an amount that is the difference between the amount of income for the current year and the amount of expenditure for the current year, including the quarantined amount allocated to the current year.
+- **(4)** If the lesser amount in subsection (2) is the quarantined amount referred to in subsection (2)﻿(a), an outstanding profit balance arises of an amount that is the difference between the amount of income for the current year and the amount of expenditure for the current year, including the quarantined amount allocated to the current year.
   The outstanding profit balance is available for use under section DG 19.
 
 ### Zero result
@@ -780,7 +769,7 @@ Companies must provide information disclosure statements under section 30D of th
 
 ### Modification for certain assets
 
-- **(6)** For the purposes of subsection (1)(a), a quarantined amount that is related to an asset may be used in relation to another asset of the person if—
+- **(6)** For the purposes of subsection (1)﻿(a), a quarantined amount that is related to an asset may be used in relation to another asset of the person if—
 
   - **(a)** the first asset is damaged, destroyed, or lost, and is no longer held by the person; and
 
@@ -804,7 +793,7 @@ Companies must provide information disclosure statements under section 30D of th
 
   - **(a)** a person incurs expenditure for an income year for which they are allowed a deduction that is limited under 1 or more of sections DG 12 to DG 14; and
 
-  - **(b)** the income year is an income year in which section DG 16(1)(b) applies.
+  - **(b)** the income year is an income year in which section DG 16(1)﻿(b) applies.
 
 ### How this section applies: first looping rule
 
@@ -828,8 +817,7 @@ Companies must provide information disclosure statements under section 30D of th
 
 - **(4)** The amount of the person's excess expenditure for the income year is calculated using the formula—
 
-| expenditure – outstanding profit balance. |  |
-| --- | --- |
+> expenditure – outstanding profit balance.
 
 ### Definition of items in formula
 
@@ -853,7 +841,7 @@ Companies must provide information disclosure statements under section 30D of th
 
 ### Recalculation of outstanding profit balance
 
-- **(7)** For the purposes of subsections (4) and (5)(b), the amount that is the outstanding profit balance must be recalculated on each application, being reduced by an amount equal to the amount of any deduction counted.
+- **(7)** For the purposes of subsections (4) and (5)﻿(b), the amount that is the outstanding profit balance must be recalculated on each application, being reduced by an amount equal to the amount of any deduction counted.
 
 ### Zero result
 
@@ -888,12 +876,11 @@ Companies must provide information disclosure statements under section 30D of th
 
 - **(3)** The amount of previously quarantined expenditure that the person is allowed as a deduction for the current year must not be more than the lesser of—
 
-  - **(a)** the quarantined amount referred to in subsection (1)(a):
+  - **(a)** the quarantined amount referred to in subsection (1)﻿(a):
 
   - **(b)** the amount calculated using the formula—
 
-| outstanding profit balance − expenditure. |  |
-| --- | --- |
+> outstanding profit balance − expenditure.
 
 ### Definition of items in formula
 
@@ -909,7 +896,7 @@ Companies must provide information disclosure statements under section 30D of th
 
 ### Recalculation of outstanding profit balance
 
-- **(5)** For the purposes of subsections (3) and (4)(a), the amount that is the outstanding profit balance must be recalculated on each application, being reduced by an amount equal to the amount of any deduction for quarantined expenditure counted.
+- **(5)** For the purposes of subsections (3) and (4)﻿(a), the amount that is the outstanding profit balance must be recalculated on each application, being reduced by an amount equal to the amount of any deduction for quarantined expenditure counted.
 
 ### Zero result
 
@@ -984,11 +971,9 @@ Companies must provide information disclosure statements under section 30D of th
 
 ### Non-use period
 
-- **(2)** For the purposes of section DG 3(1)(b), the number of days is calculated using the formula—
+- **(2)** For the purposes of section DG 3(1)﻿(b), the number of days is calculated using the formula—
 
-| days |  | × |  | 62. |
-| --- | --- | --- | --- | --- |
-| 365 |  |  |  |  |
+> (days ÷ 365) × 62.
 
 ### When assets acquired during year: debt value
 
@@ -1008,17 +993,13 @@ Companies must provide information disclosure statements under section 30D of th
 
 ### Ring-fenced losses in part years
 
-- **(7)** For the purposes of section DG 16(1)(b), the threshold is calculated using the formula—
+- **(7)** For the purposes of section DG 16(1)﻿(b), the threshold is calculated using the formula—
 
-| days |  | × |  | 2%. |
-| --- | --- | --- | --- | --- |
-| 365 |  |  |  |  |
+> (days ÷ 365) × 2%.
 
 ### Definition of item in formulas
 
 - **(8)** In the formulas in subsections (2) and (7), *days* is the number of days in the income year on which the person has the asset, and for the purposes of the calculation, section DG 9(4) similarly applies.
 
-  .
-
-- **(2)** Subsection (1) applies for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i).
-  Subsection (1) applies for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii).
+- **(2)** Subsection (1) applies for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i).
+  Subsection (1) applies for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii).

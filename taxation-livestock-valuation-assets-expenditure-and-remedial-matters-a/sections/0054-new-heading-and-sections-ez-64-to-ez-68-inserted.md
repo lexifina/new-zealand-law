@@ -17,7 +17,7 @@ After section EZ 63, insert:
 
 ### Financial arrangements: consideration
 
-- **(3)** KiwiRail Holdings Limited is treated as––
+- **(3)** KiwiRail Holdings Limited is treated as—
 
   - **(a)** paying an amount of consideration, for a Railways asset that is a financial arrangement, equal to the amount recorded in KiwiRail Holdings Limited's financial accounts for that arrangement on 31 December 2012:
 
@@ -53,7 +53,7 @@ After section EZ 63, insert:
 
 ### Unexpired portion
 
-- **(2)** For the purposes of subsection (1), the *unexpired portion* is the unexpired portion that New Zealand Railways Corporation would have had by applying section EA 3(4) to (7) (Prepayments) on 30 December 2012 to an amount of expenditure incurred by New Zealand Railways Corporation in connection with a Railways asset or liability, treating––
+- **(2)** For the purposes of subsection (1), the *unexpired portion* is the unexpired portion that New Zealand Railways Corporation would have had by applying section EA 3(4) to (7) (Prepayments) on 30 December 2012 to an amount of expenditure incurred by New Zealand Railways Corporation in connection with a Railways asset or liability, treating—
 
   - **(a)** 30 December 2012 as the end of an income year; and
 
@@ -75,13 +75,13 @@ After section EZ 63, insert:
 
 ## EZ 68: Definitions
 
-In sections EZ 64 to EZ 67,––
+In sections EZ 64 to EZ 67,—
 
-**asset**––
+**asset**—
 
 - **(a)** means property of any kind, whether or not situated in New Zealand, whether tangible or intangible, real or personal, corporeal or incorporeal, and whether or not subject to rights; and
 
-- **(b)** includes––
+- **(b)** includes—
 
   - **(i)** land, including legal and equitable rights of occupation of land or buildings:
 
@@ -102,5 +102,3 @@ In sections EZ 64 to EZ 67,––
 **Railways assets and liabilities** means assets and liabilities, or parts of assets and liabilities, as the case may be, specified in an Order in Council made under the New Zealand Railways Corporation Restructuring Act 1990, and **Railways assets** and **Railways liabilities** have corresponding meanings
 
 **Railways vesting** means the vesting of the Railways assets and liabilities in KiwiRail Holdings Limited on 31 December 2012 in accordance with the New Zealand Railways Corporation Restructuring Act 1990.
-
-.

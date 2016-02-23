@@ -20,7 +20,5 @@
 
 - **(3)** An amount of income that the person derives in relation to the private use of an asset as described in section DG 4(1) (Meaning of private use for this subpart) is exempt income.
 
-  .
-
-- **(2)** Subsection (1) applies for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i).
-  Subsection (1) applies for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii).
+- **(2)** Subsection (1) applies for the 2013–14 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(i).
+  Subsection (1) applies for the 2014–15 and later income years for an item of property referred to in section DG 3(2)﻿(a)﻿(ii) and (iii).

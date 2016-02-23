@@ -1,6 +1,6 @@
 # Section 67: New section IQ 2C inserted (Effect of FIF net loss if attributed FIF income method not available)
 
-- **(1)** After section IQ 2B, insert:
+- **(1)** After section IQ 2B, insert:
 
 ## IQ 2C: Effect of FIF net loss if attributed FIF income method not available
 
@@ -18,7 +18,7 @@
 
   - **(b)** the person is not able to use the attributable FIF income method in the current year for the person's interest in the FIF; and
 
-  - **(c)** the person would be able to use the attributable FIF income method in the current year for the person's interest in the FIF if the interest met the requirements of section EX 46(3)(a)(ii) (Limits on choice of calculation methods); and
+  - **(c)** the person would be able to use the attributable FIF income method in the current year for the person's interest in the FIF if the interest met the requirements of section EX 46(3)﻿(a)﻿(ii) (Limits on choice of calculation methods); and
 
   - **(d)** the person does not have an income interest of 10% or more in a CFC in the jurisdiction in the current year; and
 
@@ -31,7 +31,5 @@
 ### Treatment of surplus
 
 - **(3)** If the person cannot use all of the available BE loss in the current year, the surplus is available to be carried forward for use under subsection (2) in another tax year.
-
-  .
 
 - **(2)** Subsection (1) applies for income years beginning on or after 1 July 2011.

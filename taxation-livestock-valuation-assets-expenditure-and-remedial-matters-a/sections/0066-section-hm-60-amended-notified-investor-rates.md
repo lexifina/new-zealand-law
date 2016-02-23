@@ -1,6 +1,6 @@
 # Section 66: Section HM 60 amended (Notified investor rates)
 
-- **(1)** Replace section HM 60(3), other than the heading, with:
+- **(1)** Replace section HM 60(3), other than the heading, with:
 
   - **(3)** For an investor for an income year, a multi-rate PIE must apply the most recent notified investor rate to every day in the calculation period beginning with—
 
@@ -14,7 +14,7 @@
 
 - **(2)** In section HM 60(3B), replace the period with a period.
 
-- **(3)** After section HM 60(3B), insert:
+- **(3)** After section HM 60(3B), insert:
 
 ### Exception for 2010–11 income year
 

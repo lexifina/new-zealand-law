@@ -1,6 +1,6 @@
 # Section 125: Section 11 amended (Zero-rating of goods)
 
-In section 11(1)(o)(ii), replace section 11A(1)(s) or (t). with section 11A(1)(s) or (t); or and insert:
+In section 11(1)﻿(o)﻿(ii), replace section 11A(1)﻿(s) or (t). with section 11A(1)﻿(s) or (t); or and insert:
 
 - **(p)** the goods are—
 

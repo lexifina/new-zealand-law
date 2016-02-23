@@ -4,6 +4,6 @@
 
 - **(2)** Revoke the Income Tax (Non-Resident Investment Companies) Order 1972 (SR 1972/19).
 
-- **(3)** Revoke the Income Tax (Non-Resident Investment Companies) Order (No 2) 1972 (SR 1972/248).
+- **(3)** Revoke the Income Tax (Non-Resident Investment Companies) Order (No 2) 1972 (SR 1972/248).
 
-- **(4)** Revoke the Income Tax (Non-Resident Investment Companies) Order (No 3) 1974 (SR 1974/277).
+- **(4)** Revoke the Income Tax (Non-Resident Investment Companies) Order (No 3) 1974 (SR 1974/277).

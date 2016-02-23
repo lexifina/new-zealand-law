@@ -1,10 +1,10 @@
 # Section 43: Section EC 20 amended (Herd livestock disposed of before values determined)
 
-- **(1)** In section EC 20(1)(a), replace specified livestock with the disposal of specified livestock.
+- **(1)** In section EC 20(1)﻿(a), replace specified livestock with the disposal of specified livestock.
 
-- **(2)** In section EC 20(1)(b), replace herd livestock before the 1 February with specified livestock before the 1 November.
+- **(2)** In section EC 20(1)﻿(b), replace herd livestock before the 1 February with specified livestock before the 1 November.
 
-- **(3)** Repeal section EC 20(l)(c).
+- **(3)** Repeal section EC 20(l)﻿(c).
 
 - **(4)** After section EC 20(1), insert:
 

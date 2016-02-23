@@ -1,6 +1,6 @@
 # Section 76: New section MB 7B inserted (Family scheme income from employment benefits: employees not controlling shareholders)
 
-After section MB 7, insert:
+After section MB 7, insert:
 
 ## MB 7B: Family scheme income from employment benefits: employees not controlling shareholders
 
@@ -16,12 +16,10 @@ After section MB 7, insert:
 
 - **(2)** The person's family scheme income for the income year includes an amount equal to the total for the person and the income year of amounts, each of which is—
 
-  - **(a)** the amount by which the employment income of the person would be greater in the absence of a benefit referred to in subsection (1)(a):
+  - **(a)** the amount by which the employment income of the person would be greater in the absence of a benefit referred to in subsection (1)﻿(a):
 
-  - **(b)** the value, including fringe benefit tax, of a fringe benefit provided to the person under a short-term charge facility referred to in subsection (1)(b), if the total value of such fringe benefits, not including fringe benefit tax, provided in the income year is more than the lesser for the income year of—
+  - **(b)** the value, including fringe benefit tax, of a fringe benefit provided to the person under a short-term charge facility referred to in subsection (1)﻿(b), if the total value of such fringe benefits, not including fringe benefit tax, provided in the income year is more than the lesser for the income year of—
 
     - **(i)** 5% of the employee's salary or wages:
 
     - **(ii)** $1,200.
-
-.

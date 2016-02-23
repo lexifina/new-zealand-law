@@ -29,5 +29,3 @@ After section DZ 20, insert:
 > The boat has a market value of $75,000, and an adjusted tax value of $55,000.
 > BoatCo transfers the boat to Michelle without payment (which is treated as a dividend of $75,000).
 > For depreciation purposes, BoatCo is treated as disposing of the boat for $55,000, and Michelle is treated as acquiring it for $55,000.
-
-.

@@ -12,6 +12,4 @@
 
 - **(2)** This section overrides sections CX 5 and CX 24.
 
-  .
-
 - **(2)** Subsection (1) applies for the 2005–06 and later income years.

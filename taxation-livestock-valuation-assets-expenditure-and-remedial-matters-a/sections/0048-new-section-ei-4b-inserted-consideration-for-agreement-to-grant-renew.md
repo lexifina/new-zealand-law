@@ -1,6 +1,6 @@
 # Section 48: New section EI 4B inserted (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence)
 
-- **(1)** After the heading following section EI 4, insert:
+- **(1)** After the heading following section EI 4, insert:
 
 ## EI 4B: Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence
 
@@ -65,7 +65,5 @@
 ### Relationship between subsections
 
 - **(6)** Subsections (4) and (5) override subsection (3).
-
-  .
 
 - **(2)** Subsection (1) applies to an amount that is incurred or derived on or after 1 April 2013 in relation to a lease or licence entered, renewed, extended, or transferred on or after that date.

@@ -1,6 +1,6 @@
 # Section 45: New section ED 4 inserted (Valuation of certain excepted financial arrangements denominated in foreign currency)
 
-- **(1)** After section ED 3, insert:
+- **(1)** After section ED 3, insert:
 
 ## ED 4: Valuation of certain excepted financial arrangements denominated in foreign currency
 
@@ -20,9 +20,7 @@
 
 - **(3)** If foreign currency payments under a person's excepted financial arrangement are valued under subsection (2) for an income year, the amounts of foreign currency payable or receivable under all of the person's excepted financial arrangements of the arrangement type are valued in the same way for the income year and later income years.
 
-  .
-
-- **(2)** Subsection (1) applies for a person and an excepted financial arrangement on and after 27 September 2012, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 before its amendment by this Act,—
+- **(2)** Subsection (1) applies for a person and an excepted financial arrangement on and after 27 September 2012, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under section EW 8 before its amendment by this Act,—
 
   - **(a)** in a return of income received by the Commissioner before 27 September 2012:
 

@@ -42,4 +42,4 @@
 
     - **(c)** withdraw the authorisation, upon request by the person or after giving reasonable notice of the withdrawal:
 
-    - **(d)** give public notice of an action under subsection (6)(b) or this subsection, in a publication chosen by the Commissioner.
+    - **(d)** give public notice of an action under subsection (6)﻿(b) or this subsection, in a publication chosen by the Commissioner.

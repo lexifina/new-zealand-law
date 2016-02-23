@@ -10,13 +10,13 @@ After section EC 4, insert:
 
 ### When this section does not apply
 
-- **(2)** This section does not apply to the transfer of livestock if,––
+- **(2)** This section does not apply to the transfer of livestock if,—
 
   - **(a)** the transferor and the transferee would not be associated if the transferee or an associate were not the descendants in relation to the transferor or an associate of the transferor; and
 
   - **(b)** the transfer is at market value and the transfer’s consideration is wholly on arm’s length commercial terms and conditions, ignoring terms and conditions relating to financing; and
 
-  - **(c)** for the transferor and associates of the transferor, but excluding their descended associates,––
+  - **(c)** for the transferor and associates of the transferor, but excluding their descended associates,—
 
     - **(i)** all of their specified livestock in the income year of the transfer have been disposed of; and
 
@@ -33,10 +33,9 @@ After section EC 4, insert:
 
 ### Formula
 
-- **(5)** The formula, for the purposes of subsections (1) and (4), is––
+- **(5)** The formula, for the purposes of subsections (1) and (4), is—
 
-|  | hypothetical end herd scheme amount – minimum herd scheme amount. |
-| --- | --- |
+> hypothetical end herd scheme amount – minimum herd scheme amount.
 
 ### Definition of items in formula
 
@@ -56,7 +55,7 @@ After section EC 4, insert:
 
   - **(a)** **descendant** means the son, daughter, or grandchild of the transferor or of an associate of the transferor:
 
-  - **(b)** **descended associate** means––
+  - **(b)** **descended associate** means—
 
     - **(i)** an associate (the *associate*) of the transferor that would not be associated if the associate or another associate were not descendants in relation to the transferor or another associate of the transferor:
 
@@ -82,10 +81,8 @@ After section EC 4, insert:
 
 ### Different tax year: transferee later
 
-- **(5)** If the transferee acquires the relevant livestock in a tax year (the*later tax year*) later than the tax year in which the transferor disposes of it, then––
+- **(5)** If the transferee acquires the relevant livestock in a tax year (the*later tax year*) later than the tax year in which the transferor disposes of it, then—
 
   - **(a)** the transfer is treated as a disposal and acquisition at the value of the relevant livestock under the herd scheme at the end of the transferor's corresponding income year:
 
   - **(b)** for the purposes of the transferee's opening value under section EC 16, the transferee is treated as owning and valuing the relevant livestock under the herd scheme on the last day of the transferee's income year corresponding to the tax year before the later tax year.
-
-.

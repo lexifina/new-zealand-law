@@ -19,5 +19,3 @@
   - **(a)** in a case where a parent's taxable income for the most recent tax year was derived solely from withholding income, and has no adjustments of the sort referred to in section 35(1), the calendar year ending in that tax year:
 
   - **(b)** in any other case, the tax year immediately preceding the most recent tax year
-
-  .
