@@ -66,15 +66,17 @@
 
   - **(ea)**
 
-  - **(f)** any amount of input tax in relation to any supply in respect of which paragraph (a) of, or the proviso to, subsection (2) has operated to deny a deduction of input tax, and that registered person has obtained, during the taxable period, a tax invoice in relation to that supply:
+  - **(f)** any amount of input tax in relation to any supply in respect of which paragraph (a) of, or the proviso to, subsection (2) has operated to deny a deduction of input tax, and that registered person has obtained, during the taxable period, a tax invoice in relation to that supply; and
 
   - **(g)** any amount calculated in accordance with section 20A in relation to any goods and services so supplied during that taxable period; and
 
-  - **(h)** any amount calculated in accordance with section 20C in relation to supplies of financial services in respect of that taxable period:
+  - **(h)** any amount calculated in accordance with section 20C in relation to supplies of financial services in respect of that taxable period; and
 
-  - **(hb)** an amount calculated in accordance with section 20G in relation to the supply of an asset during the taxable period:
+  - **(hb)** an amount calculated in accordance with section 20G in relation to the supply of an asset during the taxable period; and
 
-  - **(i)** any amount calculated in accordance with section 26:
+  - **(hc)** an amount calculated in accordance with section 21HC in relation to a supply acquired in the taxable period by a unit title body corporate of which the registered person is a member; and
+
+  - **(i)** any amount calculated in accordance with section 26; and
 
   provided that a registered person who is entitled to deduct an amount from the output tax attributable to a taxable period may deduct that amount from the output tax attributable to a later taxable period if the amount has not previously been deducted from the output tax of the registered person and—
 
@@ -168,7 +170,7 @@
 - **(3L)** For the purposes of subsection (3), for a non-resident person who is registered under section 54B, input tax may be deducted only to the extent to which the goods or services are used for, or are available for use in, making taxable supplies, treating all the supplies made by the person as if they were made and received in New Zealand.
 
 - **(3LB)** Subsection (3LC) applies for the purposes of subsection (3) and despite subsection (3L), when a non-resident person who is registered under section 54B has paid tax under section 12(1) in relation to the importation of goods.
-  However, subsection (3LC) does not apply if the non-resident person––
+  However, subsection (3LC) does not apply if the non-resident person—
 
   - **(a)** is the person in New Zealand who receives the goods; and
 
@@ -251,6 +253,7 @@
 - Section 20(3)﻿(g): amended, on 25 November 2003, by section 154(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3)﻿(h): added, on 25 November 2003, by section 154(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3)﻿(hb): inserted (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by section 130(1) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 20(3)﻿(hc): inserted (with effect on 1 October 2011), on 24 February 2016, by section 276 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 20(3)﻿(i): added, on 25 November 2003, by section 154(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3) proviso: substituted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by section 149(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 20(3) second proviso: repealed (with effect on 1 April 1988), on 24 March 1988 (applying to supplies made on or after 1 April 1988), by section 10(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).

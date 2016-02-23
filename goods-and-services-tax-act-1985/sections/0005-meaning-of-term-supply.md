@@ -109,6 +109,10 @@
 
 - **(7E)**
 
+- **(8A)** For the purposes of this Act, a levy or other amount paid to a unit title body corporate by a member of the body corporate is treated as being consideration received for services supplied by the body corporate to the member.
+
+- **(8AB)** For the purposes of this Act, a unit title body corporate is treated as receiving, on the day when the body corporate becomes a registered person (the *registration day*), consideration for a service, supplied on the registration day by the body corporate in the course of its taxable activity, equal in value to the total value held by the body corporate on the registration day of money and of assets that are not common property and were received by the body corporate as exempt supplies.
+
 - **(8)** Despite any other provision of this Act, for the purposes of this Act, if any racing betting or sports betting (within the meaning of section 5 of the Racing Act 2003) is conducted by the Board (as defined in section 5 of the Racing Act 2003), the betting must be regarded as a supply of services by the Board.
 
 - **(9)**
@@ -151,7 +155,7 @@
 
   - **(b)** if the supplier of the goods and services and the issuer or seller of the token, stamp or voucher are, or could be, different persons, the issuer and the supplier, or the seller and the supplier, agree, or are parties to an agreement.
 
-- **(11GA)** For the purpose of subsection (11G)﻿(b), a situation in which it may not be practical to treat the issue or sale as a supply of goods and services includes one in which the issuer or seller of a token, stamp or voucher and the supplier of the goods and services for which the token, stamp or voucher is redeemed may be different persons.
+- **(11GA)** For the purpose of subsection (11G)﻿(a), a situation in which it may not be practical to treat the issue or sale as a supply of goods and services includes one in which the issuer or seller of a token, stamp or voucher and the supplier of the goods and services for which the token, stamp or voucher is redeemed may be different persons.
 
 - **(11H)** Subsection (11G) does not apply to the extent that the consideration that is received for the supply is more than the face value of the token, stamp or voucher.
 
@@ -275,6 +279,8 @@
 - Section 5(7C): inserted, on 25 November 2003, by section 144(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 5(7D): repealed, on 6 August 2010, by section 5(2) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 - Section 5(7E): repealed, on 6 August 2010, by section 5(2) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
+- Section 5(8A): inserted (with effect on 1 October 1986), on 24 February 2016, by section 274(1) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 5(8AB): inserted (with effect on 26 February 2015), on 24 February 2016, by section 274(2) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 5(8): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 5(9): repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 5(10): replaced, on 17 July 2013, by section 121(2) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -293,6 +299,7 @@
 - Section 5(11G)﻿(a): amended, on 24 October 2001 (applying on and after 10 October 2000), by section 238(1)﻿(b) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 5(11G)﻿(b): amended, on 24 October 2001 (applying on and after 10 October 2000), by section 238(1)﻿(c) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 5(11GA): inserted, on 27 March 2001 (applying on and after 10 October 2000), by section 62(5) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 5(11GA): amended (with effect on 10 October 2000), on 24 February 2016, by section 274(3) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 5(11H): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 86(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(11I): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 86(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(11I)﻿(a): substituted, on 3 April 2006 (applying for supplies that are made on or after 3 April 2006), by section 285(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

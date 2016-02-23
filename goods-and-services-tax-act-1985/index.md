@@ -71,6 +71,7 @@
 - [Section 21G: Definitions and requirements for apportioned supplies and adjustment periods](sections/0021g-definitions-and-requirements-for-apportioned-supplies-and-adjustment-p.md)
 - [Section 21H: Transitional accounting rules](sections/0021h-transitional-accounting-rules.md)
 - [Section 21HB: Transitional rules related to treatment of dwellings](sections/0021hb-transitional-rules-related-to-treatment-of-dwellings.md)
+- [Section 21HC: Transitional rules relating to members of unit title bodies corporate](sections/0021hc-transitional-rules-relating-to-members-of-unit-title-bodies-corporate.md)
 - [Section 21I: Fringe benefits and entertainment expenses](sections/0021i-fringe-benefits-and-entertainment-expenses.md)
 - [Section 22: Goods and services acquired before incorporation](sections/0022-goods-and-services-acquired-before-incorporation.md)
 - [Section 23: Payment of tax](sections/0023-payment-of-tax.md)
@@ -122,7 +123,7 @@
 - [Section 46: Commissioner's right to withhold payments](sections/0046-commissioner-s-right-to-withhold-payments.md)
 - [Section 47: Tax paid in excess may be credited towards tax payable when assessment re-opened](sections/0047-tax-paid-in-excess-may-be-credited-towards-tax-payable-when-assessment.md)
 - [Section 48: Power of Commissioner in respect of small amounts](sections/0048-power-of-commissioner-in-respect-of-small-amounts.md) *(repealed)*
-- [Section 48A: Relief from tax where new start grant made](sections/0048a-relief-from-tax-where-new-start-grant-made.md)
+- [Section 48A: Relief from tax where new start grant made](sections/0048a-relief-from-tax-where-new-start-grant-made.md) *(repealed)*
 - [Section 49: Relief from additional tax](sections/0049-relief-from-additional-tax.md) *(repealed)*
 - [Section 50: Appropriation of refunds](sections/0050-appropriation-of-refunds.md) *(repealed)*
 

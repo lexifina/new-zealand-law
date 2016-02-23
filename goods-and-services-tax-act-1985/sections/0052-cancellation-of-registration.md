@@ -22,6 +22,14 @@
 
 - **(7)** In subsections (5) and (5A), for a non-resident person who is not registered under section 54B, a taxable activity means a taxable activity carried on in New Zealand.
 
+- **(8)** If a unit title body corporate is a registered person on the date of introduction of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Bill and the registration is later cancelled after an application under subsection (2), the cancellation must take effect on or after the date on which the unit title body corporate applies for cancellation of the registration.
+
+- **(9)** If a unit title body corporate is registered under this Act with effect from a date (the *registration date*) after the date of introduction of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Bill and the registration is later cancelled after an application under subsection (2), the cancellation must take effect on or after the later of—
+
+  - **(a)** the date on which the unit title body corporate applies for cancellation of the registration:
+
+  - **(b)** the day that is 4 years after the registration date.
+
 ## History
 
 - Section 52(1): amended, on 22 June 1987, by section 9 of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
@@ -34,3 +42,5 @@
 - Section 52(6): repealed (with effect on 3 December 1985), on 8 August 1986, by section 27(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 52(7): added, on 21 June 2005 (applying to a person who becomes registered under this Act on or after 21 June 2005), by section 160(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 52(7): amended, on 1 April 2014, by section 140 of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 52(8): inserted (with effect on 26 February 2015), on 24 February 2016, by section 282 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 52(9): inserted (with effect on 26 February 2015), on 24 February 2016, by section 282 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).

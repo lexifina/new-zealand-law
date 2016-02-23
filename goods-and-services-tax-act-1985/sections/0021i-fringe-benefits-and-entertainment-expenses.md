@@ -24,7 +24,7 @@
 
     - **(ii)** the date by which the person must furnish a return of income under section 37 of the Tax Administration Act 1994 for the tax year for which the deduction is allowed.
 
-- **(4B)** Despite subsection (4)﻿(b), for a registered person who is treated as supplying entertainment as described in subsection (4), the time of supply for that entertainment is treated as being 30 September 2010 if––
+- **(4B)** Despite subsection (4)﻿(b), for a registered person who is treated as supplying entertainment as described in subsection (4), the time of supply for that entertainment is treated as being 30 September 2010 if—
 
   - **(a)** the relevant expenditure or loss for the entertainment is incurred before 1 October 2010; and
 

@@ -6,7 +6,7 @@
 
 - **(2)** In the formula,—
 
-  - **(a)** **input tax for asset** is the input tax on expenditure that the person incurs in relation to the use of the asset, other than expenditure that is––
+  - **(a)** **input tax for asset** is the input tax on expenditure that the person incurs in relation to the use of the asset, other than expenditure that is—
 
     - **(i)** related solely to the income-earning use of the asset as described in section DG 7 of that Act; or
 

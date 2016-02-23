@@ -10,7 +10,7 @@
 
 - **(3)** Despite subsection (2), for a person to whom section 15B applies, the Commissioner must adjust the effective date of the change in taxable period if, as a result of the change, the person's taxable period is not aligned with the person's balance date.
 
-- **(4)** Section RC 27 of the Income Tax Act 2007 override this section.
+- **(4)** Section RC 27 of the Income Tax Act 2007 overrides this section.
 
 ## History
 

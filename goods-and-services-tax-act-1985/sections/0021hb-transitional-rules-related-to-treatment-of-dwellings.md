@@ -7,9 +7,13 @@
 
 - **(3)** The person must treat the goods or services as acquired on 1 April 2011 at the original cost of the supply.
 
-- **(4)** A person who is required to treat a dwelling as a commercial dwelling because of the amendments to the definitions of **commercial dwelling** and **dwelling** made by section 4(3) and (4) of the Taxation (GST and Remedial Matters) Act 2010 may choose not to treat a supply of accommodation in a dwelling affected by the amendments as a taxable supply.
+- **(4)** A person may choose that a supply of accommodation in premises not be a taxable supply if the premises—
 
-- **(5)** Subsection (4) does not apply if the total value of the person's supplies of accommodation in dwellings affected by the amendments exceeds the threshold set out in section 51(1)﻿(a).
+  - **(a)** met the requirements of the definition of **dwelling** immediately before section 4(3) and (4) of the Taxation (GST and Remedial Matters) Act 2010 amended the definitions of **commercial dwelling** and **dwelling**; and
+
+  - **(b)** do not meet the requirements of the definition of **dwelling** because of the amendments referred to in paragraph (a).
+
+- **(5)** Subsection (4) does not apply if the value of the person’s supplies of accommodation in premises affected by the amendments exceeds the threshold value given by section 51(1)﻿(a).
 
 - **(6)** Subsection (7) applies to a person who—
 
@@ -29,7 +33,7 @@
 - Section 21HB heading: amended, on 30 June 2014, by section 192(1) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 21HB(1): amended, on 30 June 2014 (applying to a tax position taken by a person after 22 November 2013), by section 192(2)﻿(a) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 21HB(1): amended, on 30 June 2014 (applying to a tax position taken by a person after 22 November 2013), by section 192(2)﻿(b) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 21HB(4): inserted (with effect on 1 April 2011 and applying to supplies of accommodation in dwellings affected by the amendments that were acquired before 1 April 2011), on 30 June 2014, by section 192(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 21HB(5): inserted (with effect on 1 April 2011 and applying to supplies of accommodation in dwellings affected by the amendments that were acquired before 1 April 2011), on 30 June 2014, by section 192(3) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 21HB(4): replaced (with effect on 1 April 2011), on 24 February 2016, by section 278 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 21HB(5): replaced (with effect on 1 April 2011), on 24 February 2016, by section 278 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 21HB(6): inserted, on 1 April 2015 (applying to supplies of accommodation in dwellings affected by the amendments that are acquired before that date), by section 192(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 21HB(7): inserted, on 1 April 2015 (applying to supplies of accommodation in dwellings affected by the amendments that are acquired before that date), by section 192(4) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).

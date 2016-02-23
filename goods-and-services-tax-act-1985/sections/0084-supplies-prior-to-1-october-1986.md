@@ -24,7 +24,7 @@
 
   those services shall for the purposes of subsection (1)﻿(b) be deemed to be performed by that registered person continuously and uniformly during the whole of that period or those periods.
 
-- **(1B)** Where any services are supplied pursuant to any contract, agreement, or enactment which provides that any right is to be granted or exerciseable by an individual for a period which will end with the termination of the life of that individual, and where that contract, agreement, or enactment provides for a single non-refundable payment as consideration for the granting or exercising of that right, those services shall, for the purposes of subsection (1)﻿(b), be deemed to have been performed at the earlier of the time that that right is granted by the supplier or first becomes exerciseable.
+- **(1B)** Where any services are supplied pursuant to any contract, agreement, or enactment which provides that any right is to be granted or exercisable by an individual for a period which will end with the termination of the life of that individual, and where that contract, agreement, or enactment provides for a single non-refundable payment as consideration for the granting or exercising of that right, those services shall, for the purposes of subsection (1)﻿(b), be deemed to have been performed at the earlier of the time that that right is granted by the supplier or first becomes exercisable.
 
 - **(2)** Notwithstanding anything in this Act, for the purposes of subsection (1), goods supplied under an agreement to hire as defined in section 9(3)﻿(c) shall be deemed to be a supply of services.
 
@@ -40,7 +40,7 @@
 
     - **(iii)** for the purposes of sections 20(3)﻿(b)﻿(i) and 20(4)﻿(b)﻿(i), where and to the extent that any payment has been made or, as the case may be, received in respect of that supply before 1 October 1986, that payment shall be deemed to have been made or, as the case may be, received on 1 October 1986.
 
-- **(4)** Notwithstanding anything in subsection (3), where and to the extent that any supply of goods is the construction, major reconstruction, manufacture, or extension of a buiding or a civil engineering work by the supplier, and the goods,—
+- **(4)** Notwithstanding anything in subsection (3), where and to the extent that any supply of goods is the construction, major reconstruction, manufacture, or extension of a building or a civil engineering work by the supplier, and the goods,—
 
   - **(a)** are sold pursuant to any written contract entered into before 1 October 1986; and
 

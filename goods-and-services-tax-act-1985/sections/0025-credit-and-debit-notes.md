@@ -28,7 +28,7 @@
 
   - **(a)** the amount shown as tax charged on that tax invoice exceeds the actual tax charged in respect of that supply, the supplier shall provide the recipient with a credit note, containing the following particulars:
 
-    - **(i)** the word credit note in a prominent place:
+    - **(i)** the words credit note in a prominent place:
 
     - **(ii)** the name and registration number of the registered person:
 
@@ -48,7 +48,7 @@
 
   - **(b)** the actual tax charged in respect of that supply exceeds the tax charged shown on the tax invoice, the supplier shall provide the recipient with a debit note, containing the following particulars:
 
-    - **(i)** the word debit note in a prominent place:
+    - **(i)** the words debit note in a prominent place:
 
     - **(ii)** the name and registration number of the registered person:
 

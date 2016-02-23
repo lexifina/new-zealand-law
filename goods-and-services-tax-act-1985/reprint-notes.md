@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): sections 273–282
+
 Taxation (Social Housing Reform) Act 2015
 
 Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): sections 185–195
@@ -87,7 +89,7 @@ Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79):
 
 Goods and Services Tax Amendment Act 2005
 
-Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111): sections 144, 145, 147–151, 153–162
+Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111): sections 144–162
 
 Local Government (Auckland) Amendment Act 2004 (2004 No 57): section 47
 
